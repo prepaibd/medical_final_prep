@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import random
@@ -8,7 +9,7 @@ from typing import Optional
 
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException, Query
-from fastapi.responses import FileResponse
+from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
 
 from app.expert_review import create_router as create_review_router
@@ -231,9 +232,16 @@ app.include_router(
 )
 
 
+def _asset_version(filename: str) -> str:
+    return hashlib.sha1((STATIC_DIR / filename).read_bytes()).hexdigest()[:10]
+
+
 @app.get("/", include_in_schema=False)
-def serve_index() -> FileResponse:
-    return FileResponse(STATIC_DIR / "index.html")
+def serve_index() -> HTMLResponse:
+    html = (STATIC_DIR / "index.html").read_text(encoding="utf-8")
+    html = html.replace("/static/styles.css", f"/static/styles.css?v={_asset_version('styles.css')}")
+    html = html.replace("/static/app.js", f"/static/app.js?v={_asset_version('app.js')}")
+    return HTMLResponse(html, headers={"Cache-Control": "no-cache"})
 
 
 @app.get("/api/config")
