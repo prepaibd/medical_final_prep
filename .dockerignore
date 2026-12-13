@@ -1,0 +1,17 @@
+.git
+.venv
+.env
+.claude
+__pycache__
+*.pyc
+sources
+rendered_pages
+raw_facts
+biology_facts
+pipeline
+*.zip
+*.md
+data/*/_review
+data/*/_backup_*
+data/*/_work
+data/*/_parts

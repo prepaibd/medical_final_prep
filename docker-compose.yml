@@ -1,0 +1,23 @@
+# Medical Final Prep — Docker service behind the shared Cloudflare tunnel on Contabo.
+# Cloudflare Zero Trust Public Hostname target: http://medical_final_prep_web:8000
+# Ensure `prepai_tunnel_network` exists (already running via ~/projects/cloudflare-tunnel).
+name: medical_final_prep
+
+services:
+  web:
+    build: .
+    container_name: medical_final_prep_web
+    restart: always
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8000
+      - SECONDS_PER_QUESTION=${SECONDS_PER_QUESTION:-30}
+      - RIGHT_ANSWER_MARK=${RIGHT_ANSWER_MARK:-1.0}
+      - NEGATIVE_MARK=${NEGATIVE_MARK:-0.25}
+      - REVIEW_MODE=${REVIEW_MODE:-false}
+    networks:
+      - prepai_tunnel_network
+
+networks:
+  prepai_tunnel_network:
+    external: true
