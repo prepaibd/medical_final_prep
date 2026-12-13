@@ -1,0 +1,6981 @@
+{
+ "chapter_id": "paper1_rapid_review",
+ "chapter_title": "Rapid Review",
+ "paper": "রসায়ন ১ম পত্র",
+ "reference_book": "",
+ "facts": [
+  {
+   "fact_id": "R1.01",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "ক্রোমিক এসিড মিশ্রণ → K₂Cr₂O₇ + গাঢ় H₂SO₄",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "ক্রোমিক এসিড মিশ্রণ",
+    "K₂Cr₂O₇ + গাঢ় H₂SO₄"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.02",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "রেকটিফাইড স্পিরিট → 95.6% C₂H₅OH + 4.4% H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "রেকটিফাইড স্পিরিট",
+    "95.6% C₂H₅OH + 4.4% H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.03",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "মিথিলেটেড স্পিরিট → 95% রেকটিফাইড স্পিরিট + 5% মিথানল মিশ্রণ",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "মিথিলেটেড স্পিরিট",
+    "95% রেকটিফাইড স্পিরিট + 5% মিথানল মিশ্রণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.04",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "গ্লুবার লবণ → Na₂SO₄·10H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "গ্লুবার লবণ",
+    "Na₂SO₄·10H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.05",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "কাপড় কাচা সোডা → Na₂CO₃·10H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "কাপড় কাচা সোডা",
+    "Na₂CO₃·10H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.06",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "সোডা অ্যাস → Na₂CO₃",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "সোডা অ্যাস",
+    "Na₂CO₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.07",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "সোডালাইম → NaOH·CaO",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "সোডালাইম",
+    "NaOH·CaO"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.08",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "সোডা অথবা বেকিং সোডা → NaHCO₃",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "সোডা অথবা বেকিং সোডা",
+    "NaHCO₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.09",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "কস্টিক সোডা → NaOH",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "কস্টিক সোডা",
+    "NaOH"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.10",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "কস্টিক পটাস → KOH",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "কস্টিক পটাস",
+    "KOH"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.11",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "লিকার অ্যামোনিয়া → 35 – 40% NH₃",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "লিকার অ্যামোনিয়া",
+    "35 – 40% NH₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.12",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "ফরমালিন → ফরম্যালডিহাইড (H – CHO) এর 40% জলীয় দ্রবণ",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "ফরমালিন",
+    "ফরম্যালডিহাইড (H – CHO) এর 40% জলীয় দ্রবণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.13",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "চুন/কুইক লাইম → CaO",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "চুন/কুইক লাইম",
+    "CaO"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.14",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "কলিচুন/স্লাকড লাইম/চুনের পানি → Ca(OH)₂",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "কলিচুন/স্লাকড লাইম/চুনের পানি",
+    "Ca(OH)₂"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.15",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "চুনাপাথর বা মার্বেল পাথর বা খড়িমাটি → CaCO₃",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "চুনাপাথর বা মার্বেল পাথর বা খড়িমাটি",
+    "CaCO₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.16",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "মিল্ক অফ ম্যাগনেসিয়া → Mg(OH)₂",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "মিল্ক অফ ম্যাগনেসিয়া",
+    "Mg(OH)₂"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.17",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "নিশাদল → NH₄Cl",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "নিশাদল",
+    "NH₄Cl"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.18",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "কোক বা চারকোল → C",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "কোক বা চারকোল",
+    "C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.19",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "রাবিং অ্যালকোহল → 70% আইসোপ্রোপাইল অ্যালকোহল",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "রাবিং অ্যালকোহল",
+    "70% আইসোপ্রোপাইল অ্যালকোহল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.20",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "রাজ অম্ল বা অ্যাকুয়া রেজিয়া → 1 mol HNO₃ + 3 mol HCl",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "রাজ অম্ল বা অ্যাকুয়া রেজিয়া",
+    "1 mol HNO₃ + 3 mol HCl"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.21",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "থায়ো অ্যাসিট্যামাইড → CH₃CSNH₂",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "থায়ো অ্যাসিট্যামাইড",
+    "CH₃CSNH₂"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.22",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "নেসলার দ্রবণ → NaOH / KOH + K₂HgI₄",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "নেসলার দ্রবণ",
+    "NaOH / KOH + K₂HgI₄"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.23",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "রক সল্ট/খাবার লবণ → NaCl",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "রক সল্ট/খাবার লবণ",
+    "NaCl"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.24",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "চিলি সল্টপিটার → NaNO₃",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "চিলি সল্টপিটার",
+    "NaNO₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.25",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "বোরাক্স → Na₂B₄O₇·10H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "বোরাক্স",
+    "Na₂B₄O₇·10H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.26",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "ম্যাগনেসাইট → MgCO₃",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "ম্যাগনেসাইট",
+    "MgCO₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.27",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "জিপসাম → CaSO₄·2H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "জিপসাম",
+    "CaSO₄·2H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.28",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "ডলোমাইট → CaCO₃·MgCO₃",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "ডলোমাইট",
+    "CaCO₃·MgCO₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.29",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "নাইটার → KNO₃",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "নাইটার",
+    "KNO₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.30",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "সিলভাইন → KCl",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "সিলভাইন",
+    "KCl"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.31",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "প্লাস্টার অব প্যারিস → 2CaSO₄·H₂O বা CaSO₄·½H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "প্লাস্টার অব প্যারিস",
+    "2CaSO₄·H₂O বা CaSO₄·½H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.32",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "জিপসাম → CaSO₄·2H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "জিপসাম",
+    "CaSO₄·2H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.33",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "ক্রায়োলাইট → AlF₃·3NaF",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "ক্রায়োলাইট",
+    "AlF₃·3NaF"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.34",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "বক্সাইট → Al₂O₃·2H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "বক্সাইট",
+    "Al₂O₃·2H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.35",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "কোরান্ডাম → Al₂O₃",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "কোরান্ডাম",
+    "Al₂O₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.36",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "কেওলিন → Al₂O₃·2SiO₂·2H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "কেওলিন",
+    "Al₂O₃·2SiO₂·2H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.37",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "কার্বোরান্ডাম → SiC",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "কার্বোরান্ডাম",
+    "SiC"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.38",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "লাফিং গ্যাস/ নাইট্রাস অক্সাইড → N₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "লাফিং গ্যাস/ নাইট্রাস অক্সাইড",
+    "N₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.39",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "ব্লিচিং পাউডার/ক্যালসিয়াম ক্লোরো হাইপোক্লোরাইট → Ca(OCl)Cl",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "ব্লিচিং পাউডার/ক্যালসিয়াম ক্লোরো হাইপোক্লোরাইট",
+    "Ca(OCl)Cl"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.40",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "Correction Fluid → জৈব তরল ট্রাইক্লোরো ইথেনের সঙ্গে সাদা রং এর মিশ্রণ",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "Correction Fluid",
+    "জৈব তরল ট্রাইক্লোরো ইথেনের সঙ্গে সাদা রং এর মিশ্রণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.41",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "তুঁতে → CuSO₄·5H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "তুঁতে",
+    "CuSO₄·5H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.42",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "পারসালফিউরিক এসিড → H₂S₂O₈",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "পারসালফিউরিক এসিড",
+    "H₂S₂O₈"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.43",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "পারঅক্সোসালফিউরিক এসিড → H₂SO₅",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "পারঅক্সোসালফিউরিক এসিড",
+    "H₂SO₅"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.44",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "সালফিউরিক এসিড/ওয়েল অব ভিট্রিওল → H₂SO₄",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "সালফিউরিক এসিড/ওয়েল অব ভিট্রিওল",
+    "H₂SO₄"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.45",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "অ্যাকুয়া ফর্টিস → HNO₃",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "অ্যাকুয়া ফর্টিস",
+    "HNO₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.46",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "হাইড্রোজেন ক্লোরাইড → HCl",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "হাইড্রোজেন ক্লোরাইড",
+    "HCl"
+   ],
+   "resolution": "fixed printed typo (was: হাইড্রোনিয়াম ক্লোরাইড for HCl)",
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.47",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "ভিনেগার → CH₃ – COOH",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "ভিনেগার",
+    "CH₃ – COOH"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.48",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "ব্লু-ভিট্রিওল → CuSO₄·5H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "ব্লু-ভিট্রিওল",
+    "CuSO₄·5H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.49",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "গ্রীন-ভিট্রিওল → FeSO₄·7H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "গ্রীন-ভিট্রিওল",
+    "FeSO₄·7H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.50",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "হোয়াইট-ভিট্রিওল → ZnSO₄·7H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "হোয়াইট-ভিট্রিওল",
+    "ZnSO₄·7H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.51",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "ইপসম লবণ → MgSO₄·7H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "ইপসম লবণ",
+    "MgSO₄·7H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.52",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "পটাশ অ্যালাম/ফিটকিরি → K₂SO₄·Al₂(SO₄)₃·24H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "পটাশ অ্যালাম/ফিটকিরি",
+    "K₂SO₄·Al₂(SO₄)₃·24H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.53",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "বোরাক্স → Na₂B₄O₇·10H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "বোরাক্স",
+    "Na₂B₄O₇·10H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.54",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "হাইড্রোজোয়িক এসিড বা হাইড্রোজেন অ্যাজাইড → N₃H",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "হাইড্রোজোয়িক এসিড বা হাইড্রোজেন অ্যাজাইড",
+    "N₃H"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.55",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "ফসফিন → PH₃",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "ফসফিন",
+    "PH₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.56",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "আরসিন → AsH₃",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "আরসিন",
+    "AsH₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.57",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "হাইড্রাজিন বা ডাইঅ্যামিন → NH₂ – NH₂",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "হাইড্রাজিন বা ডাইঅ্যামিন",
+    "NH₂ – NH₂"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.58",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "ড্রাই আইস (শুষ্ক বরফ) → CO₂",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "ড্রাই আইস (শুষ্ক বরফ)",
+    "CO₂"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.59",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "খাদ্য লবণ/রকসল্ট → NaCl",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "খাদ্য লবণ/রকসল্ট",
+    "NaCl"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.60",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "মার্বেল/চক/চুনাপাথর → CaCO₃",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "মার্বেল/চক/চুনাপাথর",
+    "CaCO₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.61",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "কোয়ার্টজ/সিলিকা বালি → SiO₂",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "কোয়ার্টজ/সিলিকা বালি",
+    "SiO₂"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.62",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "সিলেন → SiH₄",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "সিলেন",
+    "SiH₄"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.63",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "গ্যালেনা → PbS",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "গ্যালেনা",
+    "PbS"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.64",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "জিংক ব্লেন্ড → ZnS",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "জিংক ব্লেন্ড",
+    "ZnS"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.65",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "সিন্নাবার → HgS",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "সিন্নাবার",
+    "HgS"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.66",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "সিলিসিক এসিড → Si(OH)₄",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "সিলিসিক এসিড",
+    "Si(OH)₄"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.67",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "Zeigler- Natta প্রভাবক → TiCl₃ ও Al (C₂H₅)₃ এর মিশ্রণ",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "Zeigler- Natta প্রভাবক",
+    "TiCl₃ ও Al (C₂H₅)₃ এর মিশ্রণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.68",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "TSP (ট্রিপল সুপার ফসফেট) → Ca(H₂PO₄)₂",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "TSP (ট্রিপল সুপার ফসফেট)",
+    "Ca(H₂PO₄)₂"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.69",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "মিউরেট অব পটাশ → KCl",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "মিউরেট অব পটাশ",
+    "KCl"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.70",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "ডাই অ্যামোনিয়াম ফসফেট (DAP) → (NH₄)₂HPO₄",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "ডাই অ্যামোনিয়াম ফসফেট (DAP)",
+    "(NH₄)₂HPO₄"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.71",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "টেলক → 3MgO·4SiO₂·H₂O",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "টেলক",
+    "3MgO·4SiO₂·H₂O"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R1.72",
+   "page": 27,
+   "section": "table",
+   "section_heading": "একত্রে সব যৌগের সংকেত",
+   "author": null,
+   "raw_text": "ডিটারজেন্ট → C₁₂H₂₅ SO₄Na",
+   "table_columns": [
+    "রাসায়নিক পদার্থ",
+    "বিশেষ নাম"
+   ],
+   "table_row": [
+    "ডিটারজেন্ট",
+    "C₁₂H₂₅ SO₄Na"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.01",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "মৃদু এসিড → অ্যাসিটিক এসিড (CH₃COOH), HCN, H₂S",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "মৃদু এসিড",
+    "অ্যাসিটিক এসিড (CH₃COOH), HCN, H₂S"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.02",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "মৃদু ক্ষার → NH₄OH",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "মৃদু ক্ষার",
+    "NH₄OH"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.03",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "তীব্র এসিড → HCl, HBr, HI, HNO₃, H₂SO₄ ও HClO₄",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "তীব্র এসিড",
+    "HCl, HBr, HI, HNO₃, H₂SO₄ ও HClO₄"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.04",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "তীব্র ক্ষার → NaOH, KOH",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "তীব্র ক্ষার",
+    "NaOH, KOH"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.05",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "প্রাইমারি স্ট্যান্ডার্ড পদার্থ → Na₂CO₃ H₂C₂O₄·2H₂O, K₂Cr₂O₇, Na₂C₂O₄·2H₂O, KBrO₃, KIO₃, As₂O₃",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "প্রাইমারি স্ট্যান্ডার্ড পদার্থ",
+    "Na₂CO₃ H₂C₂O₄·2H₂O, K₂Cr₂O₇, Na₂C₂O₄·2H₂O, KBrO₃, KIO₃, As₂O₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.06",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "সেকেন্ডারি স্ট্যান্ডার্ড পদার্থ → NaOH, HCl, H₂SO₄, KMnO₄, Na₂S₂O₃·5H₂O, KOH",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সেকেন্ডারি স্ট্যান্ডার্ড পদার্থ",
+    "NaOH, HCl, H₂SO₄, KMnO₄, Na₂S₂O₃·5H₂O, KOH"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.07",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "শুষ্ককারক → গাঢ় H₂SO₄ এসিড(তরল) , অনার্দ্র CaCl₂, KCl, MgSO₄, সাদা দানাদার P₂O₅, সিলিকা (SiO₂) জেল",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "শুষ্ককারক",
+    "গাঢ় H₂SO₄ এসিড(তরল) , অনার্দ্র CaCl₂, KCl, MgSO₄, সাদা দানাদার P₂O₅, সিলিকা (SiO₂) জেল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.08",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "নিরুদক → অ্যালুমিনা (Al₂O₃), অনার্দ্র KHSO₄, গাঢ় H₂SO₄, (তরল) গাঢ় H₃PO₄(তরল)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "নিরুদক",
+    "অ্যালুমিনা (Al₂O₃), অনার্দ্র KHSO₄, গাঢ় H₂SO₄, (তরল) গাঢ় H₃PO₄(তরল)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.09",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "পানিগ্রাসী পদার্থ → অনার্দ্র CaCl₂, অনার্দ্র MgCl₂, অনার্দ্র ZnCl₂ ইত্যাদি।",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "পানিগ্রাসী পদার্থ",
+    "অনার্দ্র CaCl₂, অনার্দ্র MgCl₂, অনার্দ্র ZnCl₂ ইত্যাদি।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.10",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "পানিগ্রাহী পদার্থ → অনার্দ্র কপার সালফেট (CuSO₄), চুন (CaO), তরল গ্লিসারিন, গাঢ় H₂SO₄, হাইড্রোজেন ক্লোরাইড গ্যাস, হাইড্রোজেন ব্রোমাইড গ্যাস",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "পানিগ্রাহী পদার্থ",
+    "অনার্দ্র কপার সালফেট (CuSO₄), চুন (CaO), তরল গ্লিসারিন, গাঢ় H₂SO₄, হাইড্রোজেন ক্লোরাইড গ্যাস, হাইড্রোজেন ব্রোমাইড গ্যাস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.11",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "পানিত্যাগী পদার্থ → গ্লুবার লবণ (Na₂SO₄·10H₂O), কাপড় কাচা সোডা (Na₂CO₃·10H₂O)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "পানিত্যাগী পদার্থ",
+    "গ্লুবার লবণ (Na₂SO₄·10H₂O), কাপড় কাচা সোডা (Na₂CO₃·10H₂O)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.12",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "মারাত্মক দাহ্য পদার্থ, F⁺ → ডাই ইথাইল ইথার, LPG, CNG, অ্যাসিটিলিন গ্যাস ও অ্যারোসোল মিশ্রণ",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "মারাত্মক দাহ্য পদার্থ, F⁺",
+    "ডাই ইথাইল ইথার, LPG, CNG, অ্যাসিটিলিন গ্যাস ও অ্যারোসোল মিশ্রণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.13",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "বিস্ফোরক, E → জৈব পার-অক্সাইড, NH₄NO₃, TNT গান পাউডার। ধাতব অ্যাজাইড, ডায়াজোনিয়াম লবণ, ওজোনাইড, অ্যাসিটিলাইড",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "বিস্ফোরক, E",
+    "জৈব পার-অক্সাইড, NH₄NO₃, TNT গান পাউডার। ধাতব অ্যাজাইড, ডায়াজোনিয়াম লবণ, ওজোনাইড, অ্যাসিটিলাইড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.14",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "অত্যন্ত বিষাক্ত, T⁺ → মারকারি লবণসমূহ, HCN, সায়ানাইড যৌগসমূহ ও নিকোটিন অন্তর্ভুক্ত।",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "অত্যন্ত বিষাক্ত, T⁺",
+    "মারকারি লবণসমূহ, HCN, সায়ানাইড যৌগসমূহ ও নিকোটিন অন্তর্ভুক্ত।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.15",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "বিষাক্ত, T → ক্যাডমিয়াম ও ক্রোমিয়াম (VI) লবণ, BaCl₂, NaH, LiAlH₄ প্রভৃতি।",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "বিষাক্ত, T",
+    "ক্যাডমিয়াম ও ক্রোমিয়াম (VI) লবণ, BaCl₂, NaH, LiAlH₄ প্রভৃতি।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.16",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "ক্ষয়কারী, C → ব্লিচিং সল্যুশন, গাঢ় এসিড (যেমন HCl, HNO₃, H₂SO₄) ও ক্ষার দ্রবণ (যেমন-NaOH, KOH, NH₄OH), ড্রেইন ক্লিনার H₂O₂, AgNO₃, H₂O₂, অ্যামোনিয়া ইত্যাদি",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "ক্ষয়কারী, C",
+    "ব্লিচিং সল্যুশন, গাঢ় এসিড (যেমন HCl, HNO₃, H₂SO₄) ও ক্ষার দ্রবণ (যেমন-NaOH, KOH, NH₄OH), ড্রেইন ক্লিনার H₂O₂, AgNO₃, H₂O₂, অ্যামোনিয়া ইত্যাদি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.17",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "প্রাকৃতিক তেজস্ক্রিয় আইসোটোপ → Rn(86), Fr(87), Ra(88), U(92)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "প্রাকৃতিক তেজস্ক্রিয় আইসোটোপ",
+    "Rn(86), Fr(87), Ra(88), U(92)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.18",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "কৃত্রিম তেজস্ক্রিয় আইসোটোপ → Tc(43), Pm(61), Np(93) থেকে Og(118)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "কৃত্রিম তেজস্ক্রিয় আইসোটোপ",
+    "Tc(43), Pm(61), Np(93) থেকে Og(118)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.19",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "স্থায়ী কণিকা → ইলেকট্রন, প্রোটন ও নিউট্রন।",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "স্থায়ী কণিকা",
+    "ইলেকট্রন, প্রোটন ও নিউট্রন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.20",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "অস্থায়ী কণিকা → নিউট্রিনো, অ্যান্টি নিউট্রিনো, গ্র্যাভিট্রন, পজিট্রন, পজিট্রিনো, মেসন, বোসন, পাইওন, মিউওন ইত্যাদি",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "অস্থায়ী কণিকা",
+    "নিউট্রিনো, অ্যান্টি নিউট্রিনো, গ্র্যাভিট্রন, পজিট্রন, পজিট্রিনো, মেসন, বোসন, পাইওন, মিউওন ইত্যাদি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.21",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "কম্পোজিট কণিকা → আলফা (α) কণা (⁴₂He²⁺) ও ডিউটেরন কণা (²₁H⁺ বা ²₁D⁺)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "কম্পোজিট কণিকা",
+    "আলফা (α) কণা (⁴₂He²⁺) ও ডিউটেরন কণা (²₁H⁺ বা ²₁D⁺)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.22",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "প্রতিপ্রভা সৃষ্টিকারী পদার্থ → Ba, Na, Ca, U, I₂ বাষ্প, KCN, এরিথ্রোসিন, ডাইফিনাইল হেক্সাট্রাইন, লুসিফার ইয়োলো ইত্যাদি",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "প্রতিপ্রভা সৃষ্টিকারী পদার্থ",
+    "Ba, Na, Ca, U, I₂ বাষ্প, KCN, এরিথ্রোসিন, ডাইফিনাইল হেক্সাট্রাইন, লুসিফার ইয়োলো ইত্যাদি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.23",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "অনুপ্রভা সৃষ্টিকারী পদার্থ → মৃৎক্ষার ধাতুর সালফাইড যেমন- CaS, MgS, SrS, BaS ইত্যাদি",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "অনুপ্রভা সৃষ্টিকারী পদার্থ",
+    "মৃৎক্ষার ধাতুর সালফাইড যেমন- CaS, MgS, SrS, BaS ইত্যাদি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.24",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "পোলার দ্রাবক → পানি, তরল NH₃ নাইট্রিক এসিড, তরল SO₂, তরল HX এসিডসমূহ পোলার দ্রাবক",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "পোলার দ্রাবক",
+    "পানি, তরল NH₃ নাইট্রিক এসিড, তরল SO₂, তরল HX এসিডসমূহ পোলার দ্রাবক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.25",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "অপোলার দ্রাবক → অপোলার দ্রাবকসমূহের মধ্যে কার্বন টেট্রাক্লোরাইড (CCl₄), বেনজিন (C₆H₆), হেপ্টেন (C₇H₁₆), কেরোসিন, ডিজেল প্রভৃতি উল্লেখযোগ্য",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "অপোলার দ্রাবক",
+    "অপোলার দ্রাবকসমূহের মধ্যে কার্বন টেট্রাক্লোরাইড (CCl₄), বেনজিন (C₆H₆), হেপ্টেন (C₇H₁₆), কেরোসিন, ডিজেল প্রভৃতি উল্লেখযোগ্য"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.26",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "ঊর্ধ্বপাতনযোগ্য পদার্থ → কর্পূর, ন্যাফথালিন, বেনজয়িক এসিড, আয়োডিন, নিশাদল (NH₄Cl), AlCl₃, S (গন্ধক), শুষ্ক বরফ (কঠিন CO₂) ইত্যাদি",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "ঊর্ধ্বপাতনযোগ্য পদার্থ",
+    "কর্পূর, ন্যাফথালিন, বেনজয়িক এসিড, আয়োডিন, নিশাদল (NH₄Cl), AlCl₃, S (গন্ধক), শুষ্ক বরফ (কঠিন CO₂) ইত্যাদি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.27",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "ক্ষার ধাতু → Li, Na, K, Rb, Cs, Fr",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "ক্ষার ধাতু",
+    "Li, Na, K, Rb, Cs, Fr"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.28",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "মৃৎক্ষার ধাতু → Be, Mg, Ca, Sr, Ba, Ra",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "মৃৎক্ষার ধাতু",
+    "Be, Mg, Ca, Sr, Ba, Ra"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.29",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "মুদ্রা ধাতু → Cu, Ag, Au",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "মুদ্রা ধাতু",
+    "Cu, Ag, Au"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.30",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "চ্যালকোজেন\\আকরিক উৎপন্নকারী → O, S, Se, Te",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "চ্যালকোজেন\\আকরিক উৎপন্নকারী",
+    "O, S, Se, Te"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.31",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "হ্যালোজেন মৌল → F, Cl, Br, I, At",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "হ্যালোজেন মৌল",
+    "F, Cl, Br, I, At"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.32",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "নিষ্ক্রিয়/অভিজাত মৌল → He, Ne, Ar, Kr, Xe, Rn, Og",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "নিষ্ক্রিয়/অভিজাত মৌল",
+    "He, Ne, Ar, Kr, Xe, Rn, Og"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.33",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "বিরল মৃত্তিকা ধাতু → ল্যান্থানাইড মৌল (কৃত্রিম সংশ্লেষিত মৌল প্রোমেথিয়াম Pm(61) বাদে) + স্ক্যান্ডেনিয়াম (Sc) + ইটরিয়াম (Y)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "বিরল মৃত্তিকা ধাতু",
+    "ল্যান্থানাইড মৌল (কৃত্রিম সংশ্লেষিত মৌল প্রোমেথিয়াম Pm(61) বাদে) + স্ক্যান্ডেনিয়াম (Sc) + ইটরিয়াম (Y)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.34",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "অপধাতু/উপধাতু → B, Ge, Si, As, Sb, Te",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "অপধাতু/উপধাতু",
+    "B, Ge, Si, As, Sb, Te"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.35",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "নিকটোজেন/শ্বাসরোধকারী মৌল → N, P, As, Sb, Bi",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "নিকটোজেন/শ্বাসরোধকারী মৌল",
+    "N, P, As, Sb, Bi"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.36",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "অভিজাত/নোবেল ধাতু → Ag, Au, Pt",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "অভিজাত/নোবেল ধাতু",
+    "Ag, Au, Pt"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.37",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "ভারী ধাতু → Zn, Cd, Hg, Pb, As, Cr, Ni",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "ভারী ধাতু",
+    "Zn, Cd, Hg, Pb, As, Cr, Ni"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.38",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "অম্লীয় অক্সাইড → CO₂, SO₂, SO₃, NO₂, N₂O₅, P₂O₅ ইত্যাদি",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "অম্লীয় অক্সাইড",
+    "CO₂, SO₂, SO₃, NO₂, N₂O₅, P₂O₅ ইত্যাদি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.39",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "ক্ষারকীয় অক্সাইড → Na₂O, K₂O, CuO, FeO, CaO, MgO ইত্যাদি",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "ক্ষারকীয় অক্সাইড",
+    "Na₂O, K₂O, CuO, FeO, CaO, MgO ইত্যাদি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.40",
+   "page": 28,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "নিরপেক্ষ বা প্রশম অক্সাইড → H₂O, CO, N₂O, NO ইত্যাদি",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "নিরপেক্ষ বা প্রশম অক্সাইড",
+    "H₂O, CO, N₂O, NO ইত্যাদি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.41",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "উভধর্মী অক্সাইড → ZnO, Al₂O₃, SnO₂, PbO, PbO₂ ইত্যাদি",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "উভধর্মী অক্সাইড",
+    "ZnO, Al₂O₃, SnO₂, PbO, PbO₂ ইত্যাদি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.42",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "পার-অক্সাইড → H₂O₂, Na₂O₂, BaO₂ ইত্যাদি",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "পার-অক্সাইড",
+    "H₂O₂, Na₂O₂, BaO₂ ইত্যাদি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.43",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "পলি-অক্সাইড → PbO₂, MnO₂ ইত্যাদি",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "পলি-অক্সাইড",
+    "PbO₂, MnO₂ ইত্যাদি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.44",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "সাব-অক্সাইড → লেড সাব-অক্সাইড (Pb₂O)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সাব-অক্সাইড",
+    "লেড সাব-অক্সাইড (Pb₂O)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.45",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "সুপার অক্সাইড → পটাসিয়াম সুপার অক্সাইড (KO₂)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সুপার অক্সাইড",
+    "পটাসিয়াম সুপার অক্সাইড (KO₂)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.46",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "যুগ্ম বা মিশ্র অক্সাইড → Fe₃O₄ (FeO ও Fe₂O₃ এর মিশ্রণ), Pb₃O₄ (2PbO ও PbO₂ এর মিশ্রণ), Mn₃O₄ (2MnO ও MnO₂ এর মিশ্রণ) ইত্যাদি",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "যুগ্ম বা মিশ্র অক্সাইড",
+    "Fe₃O₄ (FeO ও Fe₂O₃ এর মিশ্রণ), Pb₃O₄ (2PbO ও PbO₂ এর মিশ্রণ), Mn₃O₄ (2MnO ও MnO₂ এর মিশ্রণ) ইত্যাদি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.47",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "d-ব্লক কিন্তু অবস্থান্তর মৌল নয় → Sc, Y, Zn, Cd, Hg",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "d-ব্লক কিন্তু অবস্থান্তর মৌল নয়",
+    "Sc, Y, Zn, Cd, Hg"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.48",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "হাইড্রোজেন বন্ধন গঠন করে → N, O, F",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "হাইড্রোজেন বন্ধন গঠন করে",
+    "N, O, F"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.49",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "ধনাত্মক প্রভাবক → MnO₂",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "ধনাত্মক প্রভাবক",
+    "MnO₂"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.50",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "ঋণাত্মক প্রভাবক → H₃PO₄, H₂SO₄, গ্লিসারিন",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "ঋণাত্মক প্রভাবক",
+    "H₃PO₄, H₂SO₄, গ্লিসারিন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.51",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "অটো প্রভাবক বা স্ব-প্রভাবক → ম্যাঙ্গানাস আয়ন (Mn²⁺)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "অটো প্রভাবক বা স্ব-প্রভাবক",
+    "ম্যাঙ্গানাস আয়ন (Mn²⁺)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.52",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "আবিষ্ট প্রভাবক → সোডিয়াম সালফাইট",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "আবিষ্ট প্রভাবক",
+    "সোডিয়াম সালফাইট"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.53",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "অ্যান্টি মাইক্রোবায়েল এজেন্ট → সোডিয়াম বেনজোয়েট ও বেনজয়িক এসিড, পটাসিয়াম সরবেট, সোডিয়াম সরবেট ও ক্যালসিয়াম সরবেট (কঠিন), সায়ট্রিক এসিড, অ্যাসিটিক এসিড, ক্যালসিয়াম প্রোপানোয়েট, নাইট্রেট ও নাইট্রাইট লবণ, সালফাইট, SO₂ গ্যাস, পটাসিয়াম মেটা বাইসালফাইট, K₂S₂O₅",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "অ্যান্টি মাইক্রোবায়েল এজেন্ট",
+    "সোডিয়াম বেনজোয়েট ও বেনজয়িক এসিড, পটাসিয়াম সরবেট, সোডিয়াম সরবেট ও ক্যালসিয়াম সরবেট (কঠিন), সায়ট্রিক এসিড, অ্যাসিটিক এসিড, ক্যালসিয়াম প্রোপানোয়েট, নাইট্রেট ও নাইট্রাইট লবণ, সালফাইট, SO₂ গ্যাস, পটাসিয়াম মেটা বাইসালফাইট, K₂S₂O₅"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.54",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "প্রাকৃতিক অ্যান্টি অক্সিডেন্ট → ভিটামিন–C বা এসকরবিক এসিড, ভিটামিন–E বা টকোফেরল, বিটা (β) ক্যারোটিন, অধাতু সেলেনিয়াম, Se",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "প্রাকৃতিক অ্যান্টি অক্সিডেন্ট",
+    "ভিটামিন–C বা এসকরবিক এসিড, ভিটামিন–E বা টকোফেরল, বিটা (β) ক্যারোটিন, অধাতু সেলেনিয়াম, Se"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.55",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "কৃত্রিম অ্যান্টি অক্সিডেন্ট → BHA, BHT, TBHQ ও প্রোপাইল গ্যালেট",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "কৃত্রিম অ্যান্টি অক্সিডেন্ট",
+    "BHA, BHT, TBHQ ও প্রোপাইল গ্যালেট"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.56",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "মুক্ত মূলক শোষণকারী অ্যান্টি-অক্সিডেন্ট → BHA, BHT, TBHQ, প্রোপাইল গ্যালেট",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "মুক্ত মূলক শোষণকারী অ্যান্টি-অক্সিডেন্ট",
+    "BHA, BHT, TBHQ, প্রোপাইল গ্যালেট"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.57",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "অক্সিজেন শোষণকারী অ্যান্টি অক্সিডেন্ট → ভিটামিন-C, ভিটামিন-E, সালফাইট লবণ, বিটা (β) ক্যারোটিন (ভিটামিন-A).",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "অক্সিজেন শোষণকারী অ্যান্টি অক্সিডেন্ট",
+    "ভিটামিন-C, ভিটামিন-E, সালফাইট লবণ, বিটা (β) ক্যারোটিন (ভিটামিন-A)."
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.58",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "কিলেটিং এজেন্ট → EDTA",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "কিলেটিং এজেন্ট",
+    "EDTA"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.59",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "জেল → জেলি, পনির, মাখন, দই, জুতোর কালি, পুডিং",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "জেল",
+    "জেলি, পনির, মাখন, দই, জুতোর কালি, পুডিং"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.60",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "তরল-তরল ইমালশন → দুধ, শ্যাম্পু, ক্রিম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "তরল-তরল ইমালশন",
+    "দুধ, শ্যাম্পু, ক্রিম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.61",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "কঠিন সল → সংকর ধাতু, জেম পাথর, রঙিন কাঁচ",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "কঠিন সল",
+    "সংকর ধাতু, জেম পাথর, রঙিন কাঁচ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R2.62",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ উদাহরণ",
+   "author": null,
+   "raw_text": "তরল সল → গোল্ড সল, রং, মিল্ক অব ম্যাগনেসিয়া, দেহকোষ তরল, ঘোলা পানি",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "তরল সল",
+    "গোল্ড সল, রং, মিল্ক অব ম্যাগনেসিয়া, দেহকোষ তরল, ঘোলা পানি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.01",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "স্থায়ী মৌলিক কণিকাসমূহের মধ্যে সবচেয়ে ক্ষুদ্রতম → ইলেকট্রন",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "স্থায়ী মৌলিক কণিকাসমূহের মধ্যে সবচেয়ে ক্ষুদ্রতম",
+    "ইলেকট্রন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.02",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "স্থায়িত্ব সবচেয়ে কম → মেসন কণিকা",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "স্থায়িত্ব সবচেয়ে কম",
+    "মেসন কণিকা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.03",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বাধিক সক্রিয় অস্থায়ী ধাতব মৌল → ফ্র্যান্সিয়াম (Fr)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বাধিক সক্রিয় অস্থায়ী ধাতব মৌল",
+    "ফ্র্যান্সিয়াম (Fr)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.04",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বাধিক সক্রিয় স্থায়ী ধাতু → সিজিয়াম (Cs)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বাধিক সক্রিয় স্থায়ী ধাতু",
+    "সিজিয়াম (Cs)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.05",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বাধিক তড়িৎ ঋণাত্মক অধাতব মৌল → ফ্লোরিন (F)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বাধিক তড়িৎ ঋণাত্মক অধাতব মৌল",
+    "ফ্লোরিন (F)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.06",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বপেক্ষা ভারী তরল ধাতু → পারদ (Hg)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বপেক্ষা ভারী তরল ধাতু",
+    "পারদ (Hg)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.07",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বাপেক্ষা ঘাতসহ ধাতু → স্বর্ণ (Au)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বাপেক্ষা ঘাতসহ ধাতু",
+    "স্বর্ণ (Au)"
+   ],
+   "resolution": "fixed printed typo (was: খাদসহ)",
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.08",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বাপেক্ষা বিদ্যুৎ সুপরিবাহী ধাতু → রুপা (Ag)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বাপেক্ষা বিদ্যুৎ সুপরিবাহী ধাতু",
+    "রুপা (Ag)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.09",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "প্রকৃতিতে সবচেয়ে হালকা মৌল → হাইড্রোজেন",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "প্রকৃতিতে সবচেয়ে হালকা মৌল",
+    "হাইড্রোজেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.10",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "প্রকৃতিতে সবচেয়ে ভারী মৌল → ইউরেনিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "প্রকৃতিতে সবচেয়ে ভারী মৌল",
+    "ইউরেনিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.11",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সবচেয়ে ভারী ধাতু → অসমিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সবচেয়ে ভারী ধাতু",
+    "অসমিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.12",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সবচেয়ে হালকা ধাতু → লিথিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সবচেয়ে হালকা ধাতু",
+    "লিথিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.13",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বাধিক ইলেকট্রন আসক্তির মৌল → ক্লোরিন",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বাধিক ইলেকট্রন আসক্তির মৌল",
+    "ক্লোরিন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.14",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সবচেয়ে নমনীয় ধাতু → প্লাটিনাম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সবচেয়ে নমনীয় ধাতু",
+    "প্লাটিনাম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.15",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সবচেয়ে বেশি গলনাঙ্ক বিশিষ্ট ধাতু → টাংস্টেন",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সবচেয়ে বেশি গলনাঙ্ক বিশিষ্ট ধাতু",
+    "টাংস্টেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.16",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সবচেয়ে কম স্ফুটনাঙ্ক বিশিষ্ট মৌল → হিলিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সবচেয়ে কম স্ফুটনাঙ্ক বিশিষ্ট মৌল",
+    "হিলিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.17",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বাপেক্ষা শক্তিশালী বিজারক → লিথিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বাপেক্ষা শক্তিশালী বিজারক",
+    "লিথিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.18",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বাধিক পোলার যৌগ → HF",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বাধিক পোলার যৌগ",
+    "HF"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.19",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সবচেয়ে মূল্যবান ধাতু → রোডিয়াম (Rh)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সবচেয়ে মূল্যবান ধাতু",
+    "রোডিয়াম (Rh)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.20",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সবচেয়ে তেজস্ক্রিয় মৌল → পোলোনিয়াম (Po)",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সবচেয়ে তেজস্ক্রিয় মৌল",
+    "পোলোনিয়াম (Po)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.21",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "ভূ-ত্বকে সর্বাধিক প্রাপ্ত ধাতু → অ্যালুমিনিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "ভূ-ত্বকে সর্বাধিক প্রাপ্ত ধাতু",
+    "অ্যালুমিনিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.22",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বাধিক আয়নীকরণ শক্তির মৌল → হিলিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বাধিক আয়নীকরণ শক্তির মৌল",
+    "হিলিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.23",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বনিম্ন আয়নীকরণ শক্তির মৌল → সিজিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বনিম্ন আয়নীকরণ শক্তির মৌল",
+    "সিজিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.24",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বনিম্ন ঘনত্বের d-ব্লক মৌল → স্ক্যান্ডিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বনিম্ন ঘনত্বের d-ব্লক মৌল",
+    "স্ক্যান্ডিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.25",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বোচ্চ ঘনত্বের d-ব্লক মৌল → ইরিডিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বোচ্চ ঘনত্বের d-ব্লক মৌল",
+    "ইরিডিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.26",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সবচেয়ে কম স্ফুটনাঙ্ক বিশিষ্ট মৌল → হিলিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সবচেয়ে কম স্ফুটনাঙ্ক বিশিষ্ট মৌল",
+    "হিলিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.27",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সবচেয়ে বেশি গলনাঙ্ক বিশিষ্ট ধাতু → টাংস্টেন",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সবচেয়ে বেশি গলনাঙ্ক বিশিষ্ট ধাতু",
+    "টাংস্টেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.28",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বোচ্চ গলনাঙ্কের ক্ষার ধাতু → লিথিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বোচ্চ গলনাঙ্কের ক্ষার ধাতু",
+    "লিথিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.29",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বনিম্ন গলনাঙ্কের ক্ষার ধাতু → সিজিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বনিম্ন গলনাঙ্কের ক্ষার ধাতু",
+    "সিজিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.30",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বোচ্চ গলনাঙ্কের মৃৎক্ষার ধাতু → বেরিলিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বোচ্চ গলনাঙ্কের মৃৎক্ষার ধাতু",
+    "বেরিলিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.31",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বনিম্ন গলনাঙ্কের মৃৎক্ষার ধাতু → ম্যাগনেসিয়াম",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বনিম্ন গলনাঙ্কের মৃৎক্ষার ধাতু",
+    "ম্যাগনেসিয়াম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.32",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বাধিক শক্ত কাঠামোর কঠিন বস্তু → কার্বোরান্ডাম: SiC",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বাধিক শক্ত কাঠামোর কঠিন বস্তু",
+    "কার্বোরান্ডাম: SiC"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.33",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বোচ্চ ল্যাকটোজ থাকে → মায়ের দুধে",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বোচ্চ ল্যাকটোজ থাকে",
+    "মায়ের দুধে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.34",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বোচ্চ প্রোটিন থাকে → ভেড়ার দুধে",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বোচ্চ প্রোটিন থাকে",
+    "ভেড়ার দুধে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.35",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বোচ্চ চর্বি থাকে → মহিষের দুধে",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বোচ্চ চর্বি থাকে",
+    "মহিষের দুধে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.36",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সর্বোচ্চ খাদ্য ক্যালরি থাকে → মহিষের দুধে",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সর্বোচ্চ খাদ্য ক্যালরি থাকে",
+    "মহিষের দুধে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R3.37",
+   "page": 29,
+   "section": "table",
+   "section_heading": "একত্রে সকল সর্বোচ্চ ও সর্বনিম্ন",
+   "author": null,
+   "raw_text": "সবচেয়ে বেশি ব্যবহৃত কিলেটিং এজেন্ট → EDTA",
+   "table_columns": [
+    "বিষয়",
+    "উদাহরণ"
+   ],
+   "table_row": [
+    "সবচেয়ে বেশি ব্যবহৃত কিলেটিং এজেন্ট",
+    "EDTA"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R4.01",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সকল ধ্রুবক/মান",
+   "author": null,
+   "raw_text": "α-কণার গতি → 1.0 × 10⁷ms⁻¹ হতে 2.5 × 10⁷ms⁻¹",
+   "table_columns": [
+    "বিষয়",
+    "মান"
+   ],
+   "table_row": [
+    "α-কণার গতি",
+    "1.0 × 10⁷ms⁻¹ হতে 2.5 × 10⁷ms⁻¹"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R4.02",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সকল ধ্রুবক/মান",
+   "author": null,
+   "raw_text": "স্বর্ণপাতের পুরুত্ব → 0.00004 cm",
+   "table_columns": [
+    "বিষয়",
+    "মান"
+   ],
+   "table_row": [
+    "স্বর্ণপাতের পুরুত্ব",
+    "0.00004 cm"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R4.03",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সকল ধ্রুবক/মান",
+   "author": null,
+   "raw_text": "বোর ব্যাসার্ধ → 5.292 × 10⁻¹¹m বা 0.5292Å",
+   "table_columns": [
+    "বিষয়",
+    "মান"
+   ],
+   "table_row": [
+    "বোর ব্যাসার্ধ",
+    "5.292 × 10⁻¹¹m বা 0.5292Å"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R4.04",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সকল ধ্রুবক/মান",
+   "author": null,
+   "raw_text": "রিডবার্গ ধ্রুবক → 109739cm⁻¹",
+   "table_columns": [
+    "বিষয়",
+    "মান"
+   ],
+   "table_row": [
+    "রিডবার্গ ধ্রুবক",
+    "109739cm⁻¹"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R4.05",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সকল ধ্রুবক/মান",
+   "author": null,
+   "raw_text": "ইলেকট্রন এর প্রকৃত চার্জ → –1.6 × 10⁻¹⁹C বা, –4.8 × 10⁻¹⁰esu",
+   "table_columns": [
+    "বিষয়",
+    "মান"
+   ],
+   "table_row": [
+    "ইলেকট্রন এর প্রকৃত চার্জ",
+    "–1.6 × 10⁻¹⁹C বা, –4.8 × 10⁻¹⁰esu"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R4.06",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সকল ধ্রুবক/মান",
+   "author": null,
+   "raw_text": "1 dalton /amu → 1.6605 × 10⁻²⁴g",
+   "table_columns": [
+    "বিষয়",
+    "মান"
+   ],
+   "table_row": [
+    "1 dalton /amu",
+    "1.6605 × 10⁻²⁴g"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R4.07",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সকল ধ্রুবক/মান",
+   "author": null,
+   "raw_text": "প্ল্যাঙ্ক ধ্রুবক, h → 6.626 × 10⁻³⁴ Js বা 6.626 × 10⁻²⁷ erg.s",
+   "table_columns": [
+    "বিষয়",
+    "মান"
+   ],
+   "table_row": [
+    "প্ল্যাঙ্ক ধ্রুবক, h",
+    "6.626 × 10⁻³⁴ Js বা 6.626 × 10⁻²⁷ erg.s"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R4.08",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সকল ধ্রুবক/মান",
+   "author": null,
+   "raw_text": "1 আইনস্টাইন (Einstein) → 6.022 × 10²³ কোয়ান্টা",
+   "table_columns": [
+    "বিষয়",
+    "মান"
+   ],
+   "table_row": [
+    "1 আইনস্টাইন (Einstein)",
+    "6.022 × 10²³ কোয়ান্টা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R4.09",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সকল ধ্রুবক/মান",
+   "author": null,
+   "raw_text": "MRI মেশিনে ব্যবহৃত চৌম্বক ক্ষেত্রের মান → 0.5 – 3.0 টেসলা",
+   "table_columns": [
+    "বিষয়",
+    "মান"
+   ],
+   "table_row": [
+    "MRI মেশিনে ব্যবহৃত চৌম্বক ক্ষেত্রের মান",
+    "0.5 – 3.0 টেসলা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R4.10",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সকল ধ্রুবক/মান",
+   "author": null,
+   "raw_text": "1 Debye → 3.336 × 10⁻³⁰ C·m.",
+   "table_columns": [
+    "বিষয়",
+    "মান"
+   ],
+   "table_row": [
+    "1 Debye",
+    "3.336 × 10⁻³⁰ C·m."
+   ],
+   "resolution": "fixed printed unit casing typo (was: cm.; coulomb-meter = C·m)",
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R4.11",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সকল ধ্রুবক/মান",
+   "author": null,
+   "raw_text": "K_w, পানির আয়নিক গুণফল → 1 × 10⁻¹⁴",
+   "table_columns": [
+    "বিষয়",
+    "মান"
+   ],
+   "table_row": [
+    "K_w, পানির আয়নিক গুণফল",
+    "1 × 10⁻¹⁴"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R4.12",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সকল ধ্রুবক/মান",
+   "author": null,
+   "raw_text": "25°C তাপমাত্রায় বিয়োজিত ও অবিয়োজিত পানির অণুর অনুপাত → 1 : 5555 × 10⁵",
+   "table_columns": [
+    "বিষয়",
+    "মান"
+   ],
+   "table_row": [
+    "25°C তাপমাত্রায় বিয়োজিত ও অবিয়োজিত পানির অণুর অনুপাত",
+    "1 : 5555 × 10⁵"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R4.13",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সকল ধ্রুবক/মান",
+   "author": null,
+   "raw_text": "25°C বিশুদ্ধ পানির মোলার ঘনমাত্রা → প্রায় 55.5M",
+   "table_columns": [
+    "বিষয়",
+    "মান"
+   ],
+   "table_row": [
+    "25°C বিশুদ্ধ পানির মোলার ঘনমাত্রা",
+    "প্রায় 55.5M"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.01",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "অনুজ্জ্বল শিখায়/জারণ শিখায় তাপমাত্রা → 1570°C/1600°C",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "অনুজ্জ্বল শিখায়/জারণ শিখায় তাপমাত্রা",
+    "1570°C/1600°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.02",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "স্পিরিট ল্যাম্পের তাপমাত্রা → 480°C",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "স্পিরিট ল্যাম্পের তাপমাত্রা",
+    "480°C"
+   ],
+   "resolution": "removed stray quotation mark (was: স্পিরিট\")",
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.03",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "পোর্সেলিন বাটিতে সর্বোচ্চ তাপ দেওয়া যায় → 1500°C",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "পোর্সেলিন বাটিতে সর্বোচ্চ তাপ দেওয়া যায়",
+    "1500°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.04",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "মোমবাতির তাপমাত্রা → 1000°C",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "মোমবাতির তাপমাত্রা",
+    "1000°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.05",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "ওয়াটার বাথের সর্বোচ্চ তাপমাত্রা → 99°C",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "ওয়াটার বাথের সর্বোচ্চ তাপমাত্রা",
+    "99°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.06",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "নিউক্লীয় ফিউশান → 10⁸ K",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "নিউক্লীয় ফিউশান",
+    "10⁸ K"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.07",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "Glauber's salt নিরুদিত হয় → 32.4°C তাপমাত্রায়",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "Glauber's salt নিরুদিত হয়",
+    "32.4°C তাপমাত্রায়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.08",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "সাধারণ পাতন প্রযোজ্য স্ফুটনাঙ্কের ব্যবধান → 40°C এর বেশি হলে",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "সাধারণ পাতন প্রযোজ্য স্ফুটনাঙ্কের ব্যবধান",
+    "40°C এর বেশি হলে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.09",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "আংশিক পাতন প্রযোজ্য স্ফুটনাঙ্কের ব্যবধান → 40°C এর কম হলে",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "আংশিক পাতন প্রযোজ্য স্ফুটনাঙ্কের ব্যবধান",
+    "40°C এর কম হলে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.10",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "HF এর স্ফুটনাঙ্ক → 19.5 °C",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "HF এর স্ফুটনাঙ্ক",
+    "19.5 °C"
+   ],
+   "resolution": "fixed printed typo (was: ফুটনাঙ্ক)",
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.11",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "NaCl এর গলনাঙ্ক → 801°C",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "NaCl এর গলনাঙ্ক",
+    "801°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.12",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "MgCl₂ এর গলনাঙ্ক → 714°C",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "MgCl₂ এর গলনাঙ্ক",
+    "714°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.13",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "AlCl₃ এর গলনাঙ্ক → 190°C",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "AlCl₃ এর গলনাঙ্ক",
+    "190°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.14",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "পানির ঘনত্ব বা আপেক্ষিক গুরুত্ব সর্বোচ্চ হয় → 4°C তাপমাত্রায়",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "পানির ঘনত্ব বা আপেক্ষিক গুরুত্ব সর্বোচ্চ হয়",
+    "4°C তাপমাত্রায়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.15",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "প্রায় সব বিক্রিয়ার হার দ্বিগুণ বা তিনগুণ বৃদ্ধি পায়। → সাধারণভাবে 10°C তাপমাত্রা বৃদ্ধির জন্য",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "প্রায় সব বিক্রিয়ার হার দ্বিগুণ বা তিনগুণ বৃদ্ধি পায়।",
+    "সাধারণভাবে 10°C তাপমাত্রা বৃদ্ধির জন্য"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.16",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "হেবার-বস পদ্ধতিতে অ্যামোনিয়া গ্যাস উৎপাদনে অত্যানুকূল তাপমাত্রা → 400 – 500°C",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "হেবার-বস পদ্ধতিতে অ্যামোনিয়া গ্যাস উৎপাদনে অত্যানুকূল তাপমাত্রা",
+    "400 – 500°C"
+   ],
+   "resolution": "added omitted unit C (was: 400 – 500°)",
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.17",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "স্পর্শ পদ্ধতিতে সালফিউরিক এসিড শিল্পোৎপাদনে অত্যানুকূল তাপমাত্রা → 400 – 500°C.",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "স্পর্শ পদ্ধতিতে সালফিউরিক এসিড শিল্পোৎপাদনে অত্যানুকূল তাপমাত্রা",
+    "400 – 500°C."
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.18",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "নিম্ন অম্লতার (pH > 4.6) খাদ্যের জন্য স্টেরিলাইজিং তাপমাত্রা → 115° – 121°C",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "নিম্ন অম্লতার (pH > 4.6) খাদ্যের জন্য স্টেরিলাইজিং তাপমাত্রা",
+    "115° – 121°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.19",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "উচ্চ অম্লীয় (pH < 4.6) খাদ্যের জন্য স্টেরিলাইজিং তাপমাত্রা → 82°C থেকে 100°C",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "উচ্চ অম্লীয় (pH < 4.6) খাদ্যের জন্য স্টেরিলাইজিং তাপমাত্রা",
+    "82°C থেকে 100°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.20",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "অতি উচ্চ তাপমাত্রায় স্বল্পসময়ে (2 সেকেন্ড) পাস্তুরায়ন তাপমাত্রা → 138° – 140°C",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "অতি উচ্চ তাপমাত্রায় স্বল্পসময়ে (2 সেকেন্ড) পাস্তুরায়ন তাপমাত্রা",
+    "138° – 140°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R5.21",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ তাপমাত্রা",
+   "author": null,
+   "raw_text": "উচ্চ তাপমাত্রায় পাস্তুরায়ন তাপমাত্রা সময় (15 – 16 সেকেন্ড) → 74°C – 75°C",
+   "table_columns": [
+    "ঘটনা",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "উচ্চ তাপমাত্রায় পাস্তুরায়ন তাপমাত্রা সময় (15 – 16 সেকেন্ড)",
+    "74°C – 75°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.01",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "হ্যালোজেন হাইড্রাসিডের শক্তি ক্রম → HI(aq) > HBr(aq) > HCl(aq) > HF(aq)",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "হ্যালোজেন হাইড্রাসিডের শক্তি ক্রম",
+    "HI(aq) > HBr(aq) > HCl(aq) > HF(aq)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.02",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "আয়নীকরণ শক্তি ক্রম → Se < S < Cl",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "আয়নীকরণ শক্তি ক্রম",
+    "Se < S < Cl"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.03",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "হ্যালোজেনের ইলেকট্রন আসক্তির ক্রম → Cl > F > Br > I > At",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "হ্যালোজেনের ইলেকট্রন আসক্তির ক্রম",
+    "Cl > F > Br > I > At"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.04",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "হ্যালোজেনের তড়িৎ ঋণাত্মকতার ক্রম → I₂ < Br₂ < Cl₂ < F₂",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "হ্যালোজেনের তড়িৎ ঋণাত্মকতার ক্রম",
+    "I₂ < Br₂ < Cl₂ < F₂"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.05",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "হ্যালোজেনের সক্রিয়তার ক্রম → I < Br < Cl < F",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "হ্যালোজেনের সক্রিয়তার ক্রম",
+    "I < Br < Cl < F"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.06",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "আয়নীকরণ শক্তি পর্যায়ভিত্তিক বৃদ্ধি → d-উপশক্তিস্তর > p- উপশক্তিস্তর > s- উপশক্তিস্তর",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "আয়নীকরণ শক্তি পর্যায়ভিত্তিক বৃদ্ধি",
+    "d-উপশক্তিস্তর > p- উপশক্তিস্তর > s- উপশক্তিস্তর"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.07",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "উপশক্তিস্তর ভিত্তিক আয়নীকরণ শক্তির ক্রম → পূর্ণ উপশক্তিস্তর > অর্ধপূর্ণ উপশক্তিস্তর > আংশিক পূর্ণ উপস্তর",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "উপশক্তিস্তর ভিত্তিক আয়নীকরণ শক্তির ক্রম",
+    "পূর্ণ উপশক্তিস্তর > অর্ধপূর্ণ উপশক্তিস্তর > আংশিক পূর্ণ উপস্তর"
+   ],
+   "resolution": "fixed printed typo (was: অর্ধপূর্ণ উপশক্তির)",
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.09",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "ফাজানের নীতি অনুসারে আয়ন বিকৃতির বৃদ্ধি → F⁻ < Cl⁻ < Br⁻ < I⁻",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "ফাজানের নীতি অনুসারে আয়ন বিকৃতির বৃদ্ধি",
+    "F⁻ < Cl⁻ < Br⁻ < I⁻"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.10",
+   "page": 30,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "যৌগের সমযোজী বৈশিষ্ট্যের ক্রম → HI > HBr > HCl > HF",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "যৌগের সমযোজী বৈশিষ্ট্যের ক্রম",
+    "HI > HBr > HCl > HF"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.11",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "মেরু প্রবণতা ক্রম → HF > HCl > HBr > HI",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "মেরু প্রবণতা ক্রম",
+    "HF > HCl > HBr > HI"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.12",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "সমযোজী বৈশিষ্ট্য বৃদ্ধির ক্রম → CaI₂ > CaBr₂ > CaCl₂",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "সমযোজী বৈশিষ্ট্য বৃদ্ধির ক্রম",
+    "CaI₂ > CaBr₂ > CaCl₂"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.13",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "সমযোজী বৈশিষ্ট্যের ক্রম → AlCl₃ > MgCl₂ > NaCl",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "সমযোজী বৈশিষ্ট্যের ক্রম",
+    "AlCl₃ > MgCl₂ > NaCl"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.14",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "যৌগের সমযোজী বৈশিষ্ট্যের ক্রম → LiCl > NaCl > KCl > RbCl > CsCl",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "যৌগের সমযোজী বৈশিষ্ট্যের ক্রম",
+    "LiCl > NaCl > KCl > RbCl > CsCl"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.15",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "সমযোজী বৈশিষ্ট্যের বৃদ্ধি → AgI > AgBr > AgCl > AgF",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "সমযোজী বৈশিষ্ট্যের বৃদ্ধি",
+    "AgI > AgBr > AgCl > AgF"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.16",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "অনার্দ্র ক্লোরাইডসমূহের গলনাঙ্কের হ্রাসের ক্রম → BaCl₂ > SrCl₂ > CaCl₂ > MgCl₂ > BeCl₂",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "অনার্দ্র ক্লোরাইডসমূহের গলনাঙ্কের হ্রাসের ক্রম",
+    "BaCl₂ > SrCl₂ > CaCl₂ > MgCl₂ > BeCl₂"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.17",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "Na₂O, MgO, Al₂O₃, SiO₂ এর ক্ষেত্রে ক্যাটায়নের পোলারায়ন ক্ষমতার ক্রম → Si⁴⁺ > Al³⁺ > Mg²⁺ > Na⁺",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "Na₂O, MgO, Al₂O₃, SiO₂ এর ক্ষেত্রে ক্যাটায়নের পোলারায়ন ক্ষমতার ক্রম",
+    "Si⁴⁺ > Al³⁺ > Mg²⁺ > Na⁺"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.18",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "পোলারায়নের ক্রম → Be²⁺ > Mg²⁺ > Ca²⁺ > Sr²⁺ > Ba²⁺",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "পোলারায়নের ক্রম",
+    "Be²⁺ > Mg²⁺ > Ca²⁺ > Sr²⁺ > Ba²⁺"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.19",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "কার্বনেটের বিয়োজন প্রবণতার ক্রম → BeCO₃ > MgCO₃ > CaCO₃ > SrCO₃ > BaCO₃",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "কার্বনেটের বিয়োজন প্রবণতার ক্রম",
+    "BeCO₃ > MgCO₃ > CaCO₃ > SrCO₃ > BaCO₃"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.20",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "আয়নিক বন্ধনে পোলারায়ন ক্ষমতার ক্রম → H⁺ > Na⁺ > K⁺",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "আয়নিক বন্ধনে পোলারায়ন ক্ষমতার ক্রম",
+    "H⁺ > Na⁺ > K⁺"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.21",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "মৌলের অক্সাইডের ধর্মে (অম্ল-ক্ষার ধর্ম) পর্যায়ক্রমিক পরিবর্তন → ক্ষারধর্মের তীব্রতা: Li₂O < Na₂O < K₂O < Rb₂O < Cs₂O; অম্লধর্মের তীব্রতা: Cl₂O₇ > Br₂O₇ > I₂O₇",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "মৌলের অক্সাইডের ধর্মে (অম্ল-ক্ষার ধর্ম) পর্যায়ক্রমিক পরিবর্তন",
+    "ক্ষারধর্মের তীব্রতা: Li₂O < Na₂O < K₂O < Rb₂O < Cs₂O; অম্লধর্মের তীব্রতা: Cl₂O₇ > Br₂O₇ > I₂O₇"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R6.22",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ক্রম",
+   "author": null,
+   "raw_text": "সমযোজী বৈশিষ্ট্য বৃদ্ধির ক্রম → CaI₂ > CaBr₂ > CaCl₂ > CaF₂",
+   "table_columns": [
+    "বিষয়",
+    "ক্রম"
+   ],
+   "table_row": [
+    "সমযোজী বৈশিষ্ট্য বৃদ্ধির ক্রম",
+    "CaI₂ > CaBr₂ > CaCl₂ > CaF₂"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.01",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "পরমাণুর নিউক্লিয়াসে নিউট্রন ও প্রোটন বিদ্যমান → হাইড্রোজেন–1 ব্যতীত",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "পরমাণুর নিউক্লিয়াসে নিউট্রন ও প্রোটন বিদ্যমান",
+    "হাইড্রোজেন–1 ব্যতীত"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.02",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "ইলেকট্রন বিন্যাসের সাধারণ নিয়মের কিছু ব্যতিক্রম → 21টি মৌলের ইলেক্ট্রন বিন্যাসে ব্যতিক্রম দেখা যায়। Cr, Cu, Mo, Pd, Ag, La, Pt, Au ইত্যাদি",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "ইলেকট্রন বিন্যাসের সাধারণ নিয়মের কিছু ব্যতিক্রম",
+    "21টি মৌলের ইলেক্ট্রন বিন্যাসে ব্যতিক্রম দেখা যায়। Cr, Cu, Mo, Pd, Ag, La, Pt, Au ইত্যাদি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.03",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "ক্লোরাইড লবণ পানিতে দ্রবণীয় → AgCl, HgCl, CuCl ও CuBr ব্যতীত",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "ক্লোরাইড লবণ পানিতে দ্রবণীয়",
+    "AgCl, HgCl, CuCl ও CuBr ব্যতীত"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.04",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "ধাতুর সালফেট পানিতে দ্রবণীয় → Pb, Hg, Ag, Ca, Sr, Ba ধাতুর সালফেট ব্যতীত",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "ধাতুর সালফেট পানিতে দ্রবণীয়",
+    "Pb, Hg, Ag, Ca, Sr, Ba ধাতুর সালফেট ব্যতীত"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.05",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "Gr-1 এর যৌগসমূহ পানিতে খুবই দ্রবণীয় → Na-পাইরোঅ্যান্টিমোনেট এবং K-কোবাল্টিনাইট্রাইট ব্যতীত",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "Gr-1 এর যৌগসমূহ পানিতে খুবই দ্রবণীয়",
+    "Na-পাইরোঅ্যান্টিমোনেট এবং K-কোবাল্টিনাইট্রাইট ব্যতীত"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.06",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "সকল s-ব্লক মৌল আয়নিক যৌগ গঠন করে → Be ব্যতীত",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "সকল s-ব্লক মৌল আয়নিক যৌগ গঠন করে",
+    "Be ব্যতীত"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.07",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "সকল s-ব্লক মৌল বুনসেন শিখায় বর্ণ দেয় → Be ও Mg ব্যতীত",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "সকল s-ব্লক মৌল বুনসেন শিখায় বর্ণ দেয়",
+    "Be ও Mg ব্যতীত"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.08",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "গ্রুপ-১৫ মৌলগুলো বহুরূপতা প্রদর্শন করে → বিসমাথ ব্যতীত",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "গ্রুপ-১৫ মৌলগুলো বহুরূপতা প্রদর্শন করে",
+    "বিসমাথ ব্যতীত"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.09",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "গ্রুপ-১৫ এর হ্যালাইড পানির সংস্পর্শে আর্দ্র বিশ্লেষিত হয় → NF₃ ব্যতীত",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "গ্রুপ-১৫ এর হ্যালাইড পানির সংস্পর্শে আর্দ্র বিশ্লেষিত হয়",
+    "NF₃ ব্যতীত"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.10",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "গ্রুপ-১৬ এর মৌলগুলোর জারণ অবস্থা পরিবর্তনশীল → অক্সিজেন ব্যতীত",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "গ্রুপ-১৬ এর মৌলগুলোর জারণ অবস্থা পরিবর্তনশীল",
+    "অক্সিজেন ব্যতীত"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.11",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "হ্যালোজেন পরিবর্তনশীল জারণ অবস্থা +1, +3, +5, +7 প্রদর্শন করে → F ব্যতীত",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "হ্যালোজেন পরিবর্তনশীল জারণ অবস্থা +1, +3, +5, +7 প্রদর্শন করে",
+    "F ব্যতীত"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.12",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "d-ব্লক কিন্তু অবস্থান্তর মৌল নয় → Sc, Y, Zn, Cd, Hg",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "d-ব্লক কিন্তু অবস্থান্তর মৌল নয়",
+    "Sc, Y, Zn, Cd, Hg"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.13",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "সকল দহন বিক্রিয়া তাপোৎপাদী → নাইট্রজেন এর দহন বিক্রিয়াটি তাপহারী",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "সকল দহন বিক্রিয়া তাপোৎপাদী",
+    "নাইট্রজেন এর দহন বিক্রিয়াটি তাপহারী"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.14",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "অরবিটালে ইলেকট্রন বিন্যাসে হুন্ডের নিয়ম প্রযোজ্য → s অরবিটাল ব্যতীত",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "অরবিটালে ইলেকট্রন বিন্যাসে হুন্ডের নিয়ম প্রযোজ্য",
+    "s অরবিটাল ব্যতীত"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.15",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "তরল অধাতু → ব্রোমিন",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "তরল অধাতু",
+    "ব্রোমিন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R7.16",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ ব্যতিক্রম",
+   "author": null,
+   "raw_text": "তরল ধাতু → Fr, Ga, Hg, Cs",
+   "table_columns": [
+    "বিবরণ",
+    "ব্যতিক্রম"
+   ],
+   "table_row": [
+    "তরল ধাতু",
+    "Fr, Ga, Hg, Cs"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.01",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "রাদারফোর্ড → 1911 সালে α-কণা বিচ্ছুরণ পরীক্ষা ও নিউক্লিয়াস আবিষ্কার।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "রাদারফোর্ড",
+    "1911 সালে α-কণা বিচ্ছুরণ পরীক্ষা ও নিউক্লিয়াস আবিষ্কার।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.02",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "নীলস্ বোর → 1913 সালে পরমাণু মডেল প্রস্তাব করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "নীলস্ বোর",
+    "1913 সালে পরমাণু মডেল প্রস্তাব করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.03",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "পাউলি → বর্জন নীতির প্রস্তাব করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "পাউলি",
+    "বর্জন নীতির প্রস্তাব করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.04",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "ডি ব্রগলি → তরঙ্গ কণার দ্বৈত প্রকৃতি λ = h/mv নির্ণয় করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "ডি ব্রগলি",
+    "তরঙ্গ কণার দ্বৈত প্রকৃতি λ = h/mv নির্ণয় করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.05",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "হাইজেনবার্গ → অনিশ্চয়তা নীতি প্রবর্তন করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "হাইজেনবার্গ",
+    "অনিশ্চয়তা নীতি প্রবর্তন করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.06",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "স্রোডিঞ্জার → কোয়ান্টাম মেকানিক্সের উৎকর্ষ সাধন, সম্ভাব্যতা সাধন করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "স্রোডিঞ্জার",
+    "কোয়ান্টাম মেকানিক্সের উৎকর্ষ সাধন, সম্ভাব্যতা সাধন করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.07",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "থমসন → ইলেকট্রন আবিষ্কার করেন। e/m = 1.76 × 10⁸ C/g পরিমাপ করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "থমসন",
+    "ইলেকট্রন আবিষ্কার করেন। e/m = 1.76 × 10⁸ C/g পরিমাপ করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.08",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "জন ডাল্টন → আধুনিক ‘পরমাণু মতবাদ’ এর জনক।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "জন ডাল্টন",
+    "আধুনিক ‘পরমাণু মতবাদ’ এর জনক।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.09",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "জেমস চ্যাডউইক → পরমাণুর কেন্দ্রে চার্জবিহীন কণা নিউট্রন আবিষ্কার করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "জেমস চ্যাডউইক",
+    "পরমাণুর কেন্দ্রে চার্জবিহীন কণা নিউট্রন আবিষ্কার করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.10",
+   "page": 31,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "বিজ্ঞানী গোল্ডস্টাইন → ক্যানাল রশ্মীর উপর পরীক্ষাকালে প্রোটন আবিষ্কার করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "বিজ্ঞানী গোল্ডস্টাইন",
+    "ক্যানাল রশ্মীর উপর পরীক্ষাকালে প্রোটন আবিষ্কার করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.11",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "মিলিকান → তৈল-বিন্দু পরীক্ষার সাহায্যে ইলেকট্রনের চার্জ নির্ণয় করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "মিলিকান",
+    "তৈল-বিন্দু পরীক্ষার সাহায্যে ইলেকট্রনের চার্জ নির্ণয় করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.12",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "L. Wilhelmy → বিক্রিয়ার হার বা গতিবেগ প্রধানত বিক্রিয়কসমূহের ঘনমাত্রার ওপর নির্ভর করে।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "L. Wilhelmy",
+    "বিক্রিয়ার হার বা গতিবেগ প্রধানত বিক্রিয়কসমূহের ঘনমাত্রার ওপর নির্ভর করে।"
+   ],
+   "resolution": "fixed printed name typo (was: L. Wilhetmy)",
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.13",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "এস. অ্যারহেনিয়াস → সর্বপ্রথম বিক্রিয়ার হারের ওপর তাপমাত্রার প্রভাব অনুধাবন করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "এস. অ্যারহেনিয়াস",
+    "সর্বপ্রথম বিক্রিয়ার হারের ওপর তাপমাত্রার প্রভাব অনুধাবন করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.14",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "গুল্ডবার্গ ও পি. ভাগে → ভর ক্রিয়া সূত্র উপস্থাপন করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "গুল্ডবার্গ ও পি. ভাগে",
+    "ভর ক্রিয়া সূত্র উপস্থাপন করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.15",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "কোলরাস্ ও হেডউইলার → বিশুদ্ধ পানির পরিবাহিতা নির্ণয় করে দেখান যে, অতি বিশুদ্ধ পানি অতি সামান্য বিদ্যুৎ পরিবহন করে।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "কোলরাস্ ও হেডউইলার",
+    "বিশুদ্ধ পানির পরিবাহিতা নির্ণয় করে দেখান যে, অতি বিশুদ্ধ পানি অতি সামান্য বিদ্যুৎ পরিবহন করে।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.16",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "অসওয়াল্ড → মৃদু তড়িৎ বিশ্লেষ্যের লঘু দ্রবণের ক্ষেত্রে উভমুখী সাম্যাবস্থায় ভরক্রিয়া সূত্র প্রয়োগ করে বিয়োজন মাত্রা ভিত্তিক একটি সমীকরণ প্রতিষ্ঠা করেন, যা অসওয়াল্ডের লঘুকরণ সূত্র নামে পরিচিত।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "অসওয়াল্ড",
+    "মৃদু তড়িৎ বিশ্লেষ্যের লঘু দ্রবণের ক্ষেত্রে উভমুখী সাম্যাবস্থায় ভরক্রিয়া সূত্র প্রয়োগ করে বিয়োজন মাত্রা ভিত্তিক একটি সমীকরণ প্রতিষ্ঠা করেন, যা অসওয়াল্ডের লঘুকরণ সূত্র নামে পরিচিত।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.17",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "লিনাস পলিং → বিজ্ঞানী লিনাস পলিং অরবিটাল সংকরণ বা হাইব্রিডিজেশন মতবাদ প্রদান করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "লিনাস পলিং",
+    "বিজ্ঞানী লিনাস পলিং অরবিটাল সংকরণ বা হাইব্রিডিজেশন মতবাদ প্রদান করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.18",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "সোরেনসেন → pH স্কেল প্রবর্তন করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "সোরেনসেন",
+    "pH স্কেল প্রবর্তন করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.19",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "উইলিয়ামসন → সাম্যাবস্থার গতিশীল প্রকৃতির ধারণা প্রস্তাব করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "উইলিয়ামসন",
+    "সাম্যাবস্থার গতিশীল প্রকৃতির ধারণা প্রস্তাব করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.20",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "লা শাতেলিয়ার → একটি উভমুখী বিক্রিয়ার সাম্যের অবস্থানের উপর এসব বিভিন্ন নিয়ামকের প্রভাব কী সে সম্পর্কে একটি নীতি উপস্থাপন করেন যা “লা-শাতেলিয়ার-এর সচল সাম্যের নীতি” নামে পরিচিত।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "লা শাতেলিয়ার",
+    "একটি উভমুখী বিক্রিয়ার সাম্যের অবস্থানের উপর এসব বিভিন্ন নিয়ামকের প্রভাব কী সে সম্পর্কে একটি নীতি উপস্থাপন করেন যা “লা-শাতেলিয়ার-এর সচল সাম্যের নীতি” নামে পরিচিত।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.21",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "ল্যাভয়সিয়ে → পদার্থের অবিনাশিতাবাদ সূত্র আবিষ্কার করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "ল্যাভয়সিয়ে",
+    "পদার্থের অবিনাশিতাবাদ সূত্র আবিষ্কার করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.22",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "জি. এইচ. হেস → তাপ সমষ্টির নিত্যতার সূত্র বা ধ্রুব তাপ সমষ্টিকরণ সূত্র আবিষ্কার করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "জি. এইচ. হেস",
+    "তাপ সমষ্টির নিত্যতার সূত্র বা ধ্রুব তাপ সমষ্টিকরণ সূত্র আবিষ্কার করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.23",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "মি. পল অ্যানাস্তাস এবং ওয়ারনার → গ্রিন কেমিস্ট্রি'র বিষয়টি প্রস্তাব করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "মি. পল অ্যানাস্তাস এবং ওয়ারনার",
+    "গ্রিন কেমিস্ট্রি'র বিষয়টি প্রস্তাব করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.24",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "বার্থোলে → রাসায়নিক সাম্যাবস্থা সম্পর্কে প্রথম ধারণা করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "বার্থোলে",
+    "রাসায়নিক সাম্যাবস্থা সম্পর্কে প্রথম ধারণা করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R8.25",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব উল্লেখযোগ্য বিজ্ঞানী",
+   "author": null,
+   "raw_text": "জে.জে. বার্জেলিয়াস → প্রভাবন শক্তি, প্রভাবক এবং প্রভাবন ক্রিয়া প্রথম প্রকাশ করেন।",
+   "table_columns": [
+    "বিজ্ঞানীর নাম",
+    "অবদান"
+   ],
+   "table_row": [
+    "জে.জে. বার্জেলিয়াস",
+    "প্রভাবন শক্তি, প্রভাবক এবং প্রভাবন ক্রিয়া প্রথম প্রকাশ করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R9.01",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ অপর নাম",
+   "author": null,
+   "raw_text": "আয়তনিক ফ্লাস্ক → মেজারিং ফ্লাস্ক",
+   "table_columns": [
+    "নাম",
+    "অপর নাম"
+   ],
+   "table_row": [
+    "আয়তনিক ফ্লাস্ক",
+    "মেজারিং ফ্লাস্ক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R9.02",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ অপর নাম",
+   "author": null,
+   "raw_text": "কনিকেল ফ্লাস্ক → টাইট্রেশন ফ্লাস্ক/ Erlenmeyer flask",
+   "table_columns": [
+    "নাম",
+    "অপর নাম"
+   ],
+   "table_row": [
+    "কনিকেল ফ্লাস্ক",
+    "টাইট্রেশন ফ্লাস্ক/ Erlenmeyer flask"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R9.03",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ অপর নাম",
+   "author": null,
+   "raw_text": "শক্ত গ্লাস → পাইরেক্স গ্লাস",
+   "table_columns": [
+    "নাম",
+    "অপর নাম"
+   ],
+   "table_row": [
+    "শক্ত গ্লাস",
+    "পাইরেক্স গ্লাস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R9.04",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ অপর নাম",
+   "author": null,
+   "raw_text": "থমসনের পরমাণু মডেল → Plum-pudding পরমাণু মডেল",
+   "table_columns": [
+    "নাম",
+    "অপর নাম"
+   ],
+   "table_row": [
+    "থমসনের পরমাণু মডেল",
+    "Plum-pudding পরমাণু মডেল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R9.05",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ অপর নাম",
+   "author": null,
+   "raw_text": "গ্রুপ-18 → নিষ্ক্রিয় বা অভিজাত মৌল/ বিরল গ্যাস/ সেতু মৌল",
+   "table_columns": [
+    "নাম",
+    "অপর নাম"
+   ],
+   "table_row": [
+    "গ্রুপ-18",
+    "নিষ্ক্রিয় বা অভিজাত মৌল/ বিরল গ্যাস/ সেতু মৌল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R9.06",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ অপর নাম",
+   "author": null,
+   "raw_text": "La সিরিজ → বিরল মৃত্তিকা ধাতু",
+   "table_columns": [
+    "নাম",
+    "অপর নাম"
+   ],
+   "table_row": [
+    "La সিরিজ",
+    "বিরল মৃত্তিকা ধাতু"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R9.07",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ অপর নাম",
+   "author": null,
+   "raw_text": "গ্রুপ-15 → নিকটোজেন/শ্বাসরোধকারী মৌল",
+   "table_columns": [
+    "নাম",
+    "অপর নাম"
+   ],
+   "table_row": [
+    "গ্রুপ-15",
+    "নিকটোজেন/শ্বাসরোধকারী মৌল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R9.08",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ অপর নাম",
+   "author": null,
+   "raw_text": "H → দুষ্ট মৌল",
+   "table_columns": [
+    "নাম",
+    "অপর নাম"
+   ],
+   "table_row": [
+    "H",
+    "দুষ্ট মৌল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R9.09",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ অপর নাম",
+   "author": null,
+   "raw_text": "Ag, Au, Pt → অভিজাত ধাতু/নোবেল ধাতু",
+   "table_columns": [
+    "নাম",
+    "অপর নাম"
+   ],
+   "table_row": [
+    "Ag, Au, Pt",
+    "অভিজাত ধাতু/নোবেল ধাতু"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R9.10",
+   "page": 32,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ অপর নাম",
+   "author": null,
+   "raw_text": "Ti → বিস্ময়কর মৌল",
+   "table_columns": [
+    "নাম",
+    "অপর নাম"
+   ],
+   "table_row": [
+    "Ti",
+    "বিস্ময়কর মৌল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R10.01",
+   "page": 32,
+   "section": "table",
+   "section_heading": "ধাতব আয়নের বৈশিষ্ট্যপূর্ণ বর্ণের শিখা",
+   "author": null,
+   "raw_text": "১. কাঁচা আপেলের মত হলুদাভ সবুজ → পর্যবেক্ষণ (নীল কাচের মধ্যে দিয়ে): নীলাভ সবুজ; সিদ্ধান্ত: Ba²⁺ লবণ",
+   "table_columns": [
+    "পর্যবেক্ষণ (খালি চোখে)",
+    "পর্যবেক্ষণ (নীল কাচের মধ্যে দিয়ে)",
+    "সিদ্ধান্ত"
+   ],
+   "table_row": [
+    "১. কাঁচা আপেলের মত হলুদাভ সবুজ",
+    "নীলাভ সবুজ",
+    "Ba²⁺ লবণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R10.02",
+   "page": 32,
+   "section": "table",
+   "section_heading": "ধাতব আয়নের বৈশিষ্ট্যপূর্ণ বর্ণের শিখা",
+   "author": null,
+   "raw_text": "২. সাদাটে নীল → পর্যবেক্ষণ (নীল কাচের মধ্যে দিয়ে): —; সিদ্ধান্ত: Pb²⁺ লবণ",
+   "table_columns": [
+    "পর্যবেক্ষণ (খালি চোখে)",
+    "পর্যবেক্ষণ (নীল কাচের মধ্যে দিয়ে)",
+    "সিদ্ধান্ত"
+   ],
+   "table_row": [
+    "২. সাদাটে নীল",
+    "—",
+    "Pb²⁺ লবণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R10.03",
+   "page": 32,
+   "section": "table",
+   "section_heading": "ধাতব আয়নের বৈশিষ্ট্যপূর্ণ বর্ণের শিখা",
+   "author": null,
+   "raw_text": "৩. ক্রিমসন রেড (লাল) → পর্যবেক্ষণ (নীল কাচের মধ্যে দিয়ে): —; সিদ্ধান্ত: Li⁺ লবণ",
+   "table_columns": [
+    "পর্যবেক্ষণ (খালি চোখে)",
+    "পর্যবেক্ষণ (নীল কাচের মধ্যে দিয়ে)",
+    "সিদ্ধান্ত"
+   ],
+   "table_row": [
+    "৩. ক্রিমসন রেড (লাল)",
+    "—",
+    "Li⁺ লবণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R10.04",
+   "page": 32,
+   "section": "table",
+   "section_heading": "ধাতব আয়নের বৈশিষ্ট্যপূর্ণ বর্ণের শিখা",
+   "author": null,
+   "raw_text": "৪. নীল বর্ণ → পর্যবেক্ষণ (নীল কাচের মধ্যে দিয়ে): বেগুনি; সিদ্ধান্ত: As³⁺ লবণ",
+   "table_columns": [
+    "পর্যবেক্ষণ (খালি চোখে)",
+    "পর্যবেক্ষণ (নীল কাচের মধ্যে দিয়ে)",
+    "সিদ্ধান্ত"
+   ],
+   "table_row": [
+    "৪. নীল বর্ণ",
+    "বেগুনি",
+    "As³⁺ লবণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R10.05",
+   "page": 32,
+   "section": "table",
+   "section_heading": "ধাতব আয়নের বৈশিষ্ট্যপূর্ণ বর্ণের শিখা",
+   "author": null,
+   "raw_text": "৫. টকটকে লাল বর্ণ/ সূর্যের মতো লাল → পর্যবেক্ষণ (নীল কাচের মধ্যে দিয়ে): হালকা সবুজ বা বেগুনি লাল; সিদ্ধান্ত: Sr²⁺ লবণ",
+   "table_columns": [
+    "পর্যবেক্ষণ (খালি চোখে)",
+    "পর্যবেক্ষণ (নীল কাচের মধ্যে দিয়ে)",
+    "সিদ্ধান্ত"
+   ],
+   "table_row": [
+    "৫. টকটকে লাল বর্ণ/ সূর্যের মতো লাল",
+    "হালকা সবুজ বা বেগুনি লাল",
+    "Sr²⁺ লবণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R10.06",
+   "page": 32,
+   "section": "table",
+   "section_heading": "ধাতব আয়নের বৈশিষ্ট্যপূর্ণ বর্ণের শিখা",
+   "author": null,
+   "raw_text": "৬. নীল বর্ণ → পর্যবেক্ষণ (নীল কাচের মধ্যে দিয়ে): —; সিদ্ধান্ত: Cs⁺ লবণ",
+   "table_columns": [
+    "পর্যবেক্ষণ (খালি চোখে)",
+    "পর্যবেক্ষণ (নীল কাচের মধ্যে দিয়ে)",
+    "সিদ্ধান্ত"
+   ],
+   "table_row": [
+    "৬. নীল বর্ণ",
+    "—",
+    "Cs⁺ লবণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R10.07",
+   "page": 32,
+   "section": "table",
+   "section_heading": "ধাতব আয়নের বৈশিষ্ট্যপূর্ণ বর্ণের শিখা",
+   "author": null,
+   "raw_text": "৭. টকটকে লাল → পর্যবেক্ষণ (নীল কাচের মধ্যে দিয়ে): —; সিদ্ধান্ত: Ra²⁺ লবণ",
+   "table_columns": [
+    "পর্যবেক্ষণ (খালি চোখে)",
+    "পর্যবেক্ষণ (নীল কাচের মধ্যে দিয়ে)",
+    "সিদ্ধান্ত"
+   ],
+   "table_row": [
+    "৭. টকটকে লাল",
+    "—",
+    "Ra²⁺ লবণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.01",
+   "page": 32,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Al³⁺ → বিকারকের নাম: NH₄OH; অধঃক্ষেপের বর্ণ: সাদা জেলির মতো",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Al³⁺",
+    "NH₄OH",
+    "সাদা জেলির মতো"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.02",
+   "page": 32,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Al³⁺ → বিকারকের নাম: NaOH; অধঃক্ষেপের বর্ণ: সাদা",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Al³⁺",
+    "NaOH",
+    "সাদা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.03",
+   "page": 32,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Zn²⁺ → বিকারকের নাম: পটাশিয়াম ফেরোসায়ানাইড K₄[Fe(CN)₆] → (এটি Zn²⁺ আয়নের নিশ্চিতকরণ পরীক্ষা); অধঃক্ষেপের বর্ণ: সাদা",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Zn²⁺",
+    "পটাশিয়াম ফেরোসায়ানাইড K₄[Fe(CN)₆] → (এটি Zn²⁺ আয়নের নিশ্চিতকরণ পরীক্ষা)",
+    "সাদা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.04",
+   "page": 32,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Zn²⁺ → বিকারকের নাম: NH₄OH; অধঃক্ষেপের বর্ণ: সাদা",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Zn²⁺",
+    "NH₄OH",
+    "সাদা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.05",
+   "page": 32,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Ca²⁺ → বিকারকের নাম: অ্যামোনিয়াম অক্সালেট (NH₄)₂C₂O₄ (এটি Ca²⁺ আয়নের নিশ্চিতকরা পরীক্ষা); অধঃক্ষেপের বর্ণ: সাদা",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Ca²⁺",
+    "অ্যামোনিয়াম অক্সালেট (NH₄)₂C₂O₄ (এটি Ca²⁺ আয়নের নিশ্চিতকরা পরীক্ষা)",
+    "সাদা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.06",
+   "page": 32,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Ca²⁺ → বিকারকের নাম: NH₄OH; অধঃক্ষেপের বর্ণ: সাদা",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Ca²⁺",
+    "NH₄OH",
+    "সাদা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.07",
+   "page": 32,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Na⁺ → বিকারকের নাম: পটাশিয়াম পাইরো অ্যান্টিমোনেট (K₂H₂Sb₂O₇); অধঃক্ষেপের বর্ণ: সাদা",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Na⁺",
+    "পটাশিয়াম পাইরো অ্যান্টিমোনেট (K₂H₂Sb₂O₇)",
+    "সাদা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.08",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Cu²⁺ → বিকারকের নাম: পটাশিয়াম ফেরোসায়ানাইড (K₄[Fe(CN)₆]) → (এটি Cu²⁺ আয়নের নিশ্চিতকরণ পরীক্ষা); অধঃক্ষেপের বর্ণ: লালচে বাদামি",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Cu²⁺",
+    "পটাশিয়াম ফেরোসায়ানাইড (K₄[Fe(CN)₆]) → (এটি Cu²⁺ আয়নের নিশ্চিতকরণ পরীক্ষা)",
+    "লালচে বাদামি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.09",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Cu²⁺ → বিকারকের নাম: NH₄OH; অধঃক্ষেপের বর্ণ: গাঢ় নীল",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Cu²⁺",
+    "NH₄OH",
+    "গাঢ় নীল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.10",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "NH₄⁺ → বিকারকের নাম: নেসলার দ্রবণ (আয়ন নিশ্চিতকরণ) (NaOH / KOH + K₂HgI₄); অধঃক্ষেপের বর্ণ: বাদামি",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "NH₄⁺",
+    "নেসলার দ্রবণ (আয়ন নিশ্চিতকরণ) (NaOH / KOH + K₂HgI₄)",
+    "বাদামি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.11",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Fe²⁺ → বিকারকের নাম: NH₄OH; অধঃক্ষেপের বর্ণ: সবুজ",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Fe²⁺",
+    "NH₄OH",
+    "সবুজ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.12",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Fe²⁺ → বিকারকের নাম: পটাশিয়াম ফেরোসায়ানাইড (K₄[Fe(CN)₆]); অধঃক্ষেপের বর্ণ: হালকা নীল",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Fe²⁺",
+    "পটাশিয়াম ফেরোসায়ানাইড (K₄[Fe(CN)₆])",
+    "হালকা নীল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.13",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Fe²⁺ → বিকারকের নাম: পটাশিয়াম ফেরিসায়ানাইড (K₃[Fe(CN)₆]); অধঃক্ষেপের বর্ণ: গাঢ় নীল",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Fe²⁺",
+    "পটাশিয়াম ফেরিসায়ানাইড (K₃[Fe(CN)₆])",
+    "গাঢ় নীল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.14",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Fe²⁺ → বিকারকের নাম: অ্যামোনিয়াম থায়োসায়ানেট (NH₄SCN); অধঃক্ষেপের বর্ণ: বর্ণহীন দ্রবণ (অধঃক্ষেপ নাই)",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Fe²⁺",
+    "অ্যামোনিয়াম থায়োসায়ানেট (NH₄SCN)",
+    "বর্ণহীন দ্রবণ (অধঃক্ষেপ নাই)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.15",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Fe³⁺ → বিকারকের নাম: NH₄OH; অধঃক্ষেপের বর্ণ: বাদামি",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Fe³⁺",
+    "NH₄OH",
+    "বাদামি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.16",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Fe³⁺ → বিকারকের নাম: পটাশিয়াম ফেরোসায়ানাইড (K₄[Fe(CN)₆]); অধঃক্ষেপের বর্ণ: গাঢ় নীল",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Fe³⁺",
+    "পটাশিয়াম ফেরোসায়ানাইড (K₄[Fe(CN)₆])",
+    "গাঢ় নীল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.17",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Fe³⁺ → বিকারকের নাম: পটাশিয়াম ফেরিসায়ানাইড (K₃[Fe(CN)₆]); অধঃক্ষেপের বর্ণ: বাদামি (দ্রবণ)",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Fe³⁺",
+    "পটাশিয়াম ফেরিসায়ানাইড (K₃[Fe(CN)₆])",
+    "বাদামি (দ্রবণ)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.18",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Fe³⁺ → বিকারকের নাম: অ্যামোনিয়াম থায়োসায়ানেট (NH₄SCN); অধঃক্ষেপের বর্ণ: রক্তলাল",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Fe³⁺",
+    "অ্যামোনিয়াম থায়োসায়ানেট (NH₄SCN)",
+    "রক্তলাল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.19",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "Cl⁻ → বিকারকের নাম: AgNO₃; অধঃক্ষেপের বর্ণ: সাদা",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "Cl⁻",
+    "AgNO₃",
+    "সাদা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.20",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "SO₄²⁻, CO₃²⁻ → বিকারকের নাম: Ba(NO₃)₂; অধঃক্ষেপের বর্ণ: সাদা",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "SO₄²⁻, CO₃²⁻",
+    "Ba(NO₃)₂",
+    "সাদা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.21",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "SO₄²⁻, CO₃²⁻, Cl⁻ → বিকারকের নাম: লেড অ্যাসিটেট; অধঃক্ষেপের বর্ণ: সাদা",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "SO₄²⁻, CO₃²⁻, Cl⁻",
+    "লেড অ্যাসিটেট",
+    "সাদা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R11.22",
+   "page": 33,
+   "section": "table",
+   "section_heading": "দ্রবণে আয়ন শনাক্তকরণ",
+   "author": null,
+   "raw_text": "NO₃⁻ → বিকারকের নাম: সদ্য প্রস্তুত FeSO₄, গাঢ় H₂SO₄; অধঃক্ষেপের বর্ণ: বাদামি বলয় (রিং এর মতো) → বলয় পরীক্ষা",
+   "table_columns": [
+    "নাম",
+    "বিকারকের নাম",
+    "অধঃক্ষেপের বর্ণ"
+   ],
+   "table_row": [
+    "NO₃⁻",
+    "সদ্য প্রস্তুত FeSO₄, গাঢ় H₂SO₄",
+    "বাদামি বলয় (রিং এর মতো) → বলয় পরীক্ষা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R12.01",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব d-ব্লকের আয়নসমূহের বর্ণ",
+   "author": null,
+   "raw_text": "Sc³⁺ → বর্ণহীন",
+   "table_columns": [
+    "ধাতব আয়ন",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Sc³⁺",
+    "বর্ণহীন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R12.02",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব d-ব্লকের আয়নসমূহের বর্ণ",
+   "author": null,
+   "raw_text": "Ti³⁺ → রক্তবর্ণ/বেগুনি",
+   "table_columns": [
+    "ধাতব আয়ন",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Ti³⁺",
+    "রক্তবর্ণ/বেগুনি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R12.03",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব d-ব্লকের আয়নসমূহের বর্ণ",
+   "author": null,
+   "raw_text": "V³⁺ → সবুজ",
+   "table_columns": [
+    "ধাতব আয়ন",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "V³⁺",
+    "সবুজ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R12.04",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব d-ব্লকের আয়নসমূহের বর্ণ",
+   "author": null,
+   "raw_text": "V⁴⁺ → নীল",
+   "table_columns": [
+    "ধাতব আয়ন",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "V⁴⁺",
+    "নীল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R12.05",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব d-ব্লকের আয়নসমূহের বর্ণ",
+   "author": null,
+   "raw_text": "Cr³⁺ → হালকা সবুজ / বেগুনি",
+   "table_columns": [
+    "ধাতব আয়ন",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Cr³⁺",
+    "হালকা সবুজ / বেগুনি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R12.06",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব d-ব্লকের আয়নসমূহের বর্ণ",
+   "author": null,
+   "raw_text": "Mn²⁺ → গোলাপি/ হালকা গোলাপি/বর্ণহীন",
+   "table_columns": [
+    "ধাতব আয়ন",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Mn²⁺",
+    "গোলাপি/ হালকা গোলাপি/বর্ণহীন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R12.07",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব d-ব্লকের আয়নসমূহের বর্ণ",
+   "author": null,
+   "raw_text": "Mn³⁺ → বেগুনি",
+   "table_columns": [
+    "ধাতব আয়ন",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Mn³⁺",
+    "বেগুনি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R12.08",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব d-ব্লকের আয়নসমূহের বর্ণ",
+   "author": null,
+   "raw_text": "Fe²⁺ → সবুজ",
+   "table_columns": [
+    "ধাতব আয়ন",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Fe²⁺",
+    "সবুজ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R12.09",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব d-ব্লকের আয়নসমূহের বর্ণ",
+   "author": null,
+   "raw_text": "Fe³⁺ → হালকা বাদামি /হলুদ",
+   "table_columns": [
+    "ধাতব আয়ন",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Fe³⁺",
+    "হালকা বাদামি /হলুদ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R12.10",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব d-ব্লকের আয়নসমূহের বর্ণ",
+   "author": null,
+   "raw_text": "Co²⁺ → গোলাপি",
+   "table_columns": [
+    "ধাতব আয়ন",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Co²⁺",
+    "গোলাপি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R12.11",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব d-ব্লকের আয়নসমূহের বর্ণ",
+   "author": null,
+   "raw_text": "Ni²⁺ → সবুজ",
+   "table_columns": [
+    "ধাতব আয়ন",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Ni²⁺",
+    "সবুজ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R12.12",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব d-ব্লকের আয়নসমূহের বর্ণ",
+   "author": null,
+   "raw_text": "Cu²⁺ → নীল",
+   "table_columns": [
+    "ধাতব আয়ন",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Cu²⁺",
+    "নীল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R12.13",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব d-ব্লকের আয়নসমূহের বর্ণ",
+   "author": null,
+   "raw_text": "Zn²⁺ → বর্ণহীন",
+   "table_columns": [
+    "ধাতব আয়ন",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Zn²⁺",
+    "বর্ণহীন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R13.01",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব রাসায়নিক যৌগের বর্ণ",
+   "author": null,
+   "raw_text": "HgS ও HgO → লাল",
+   "table_columns": [
+    "যৌগ",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "HgS ও HgO",
+    "লাল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R13.02",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব রাসায়নিক যৌগের বর্ণ",
+   "author": null,
+   "raw_text": "Cu₂O → লালচে বাদামি",
+   "table_columns": [
+    "যৌগ",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Cu₂O",
+    "লালচে বাদামি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R13.03",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব রাসায়নিক যৌগের বর্ণ",
+   "author": null,
+   "raw_text": "Cu₂C₂ → লাল বর্ণ",
+   "table_columns": [
+    "যৌগ",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Cu₂C₂",
+    "লাল বর্ণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R13.04",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব রাসায়নিক যৌগের বর্ণ",
+   "author": null,
+   "raw_text": "Cu₂S → ধূসর বর্ণ",
+   "table_columns": [
+    "যৌগ",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Cu₂S",
+    "ধূসর বর্ণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R13.05",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব রাসায়নিক যৌগের বর্ণ",
+   "author": null,
+   "raw_text": "F₂ → হালকা হলুদ",
+   "table_columns": [
+    "যৌগ",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "F₂",
+    "হালকা হলুদ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R13.06",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব রাসায়নিক যৌগের বর্ণ",
+   "author": null,
+   "raw_text": "Cl₂ → সবুজাভ গ্যাস",
+   "table_columns": [
+    "যৌগ",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "Cl₂",
+    "সবুজাভ গ্যাস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R13.07",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব রাসায়নিক যৌগের বর্ণ",
+   "author": null,
+   "raw_text": "ব্রোমিন → লাল তরল",
+   "table_columns": [
+    "যৌগ",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "ব্রোমিন",
+    "লাল তরল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R13.08",
+   "page": 33,
+   "section": "table",
+   "section_heading": "একত্রে সব রাসায়নিক যৌগের বর্ণ",
+   "author": null,
+   "raw_text": "I₂ → বেগুনি",
+   "table_columns": [
+    "যৌগ",
+    "বর্ণ"
+   ],
+   "table_row": [
+    "I₂",
+    "বেগুনি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R14.01",
+   "page": 33,
+   "section": "table",
+   "section_heading": "বিভিন্ন ফল, সবজি, মাছ ও মাংসের কৌটাজাতকরণ",
+   "author": null,
+   "raw_text": "আম → ক্যানিং তরল: 30-40% চিনি; প্রিজারভেটিভস: 0.25% সায়ট্রিক এসিড",
+   "table_columns": [
+    "ফল/সবজি",
+    "ক্যানিং তরল",
+    "প্রিজারভেটিভস"
+   ],
+   "table_row": [
+    "আম",
+    "30-40% চিনি",
+    "0.25% সায়ট্রিক এসিড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R14.02",
+   "page": 33,
+   "section": "table",
+   "section_heading": "বিভিন্ন ফল, সবজি, মাছ ও মাংসের কৌটাজাতকরণ",
+   "author": null,
+   "raw_text": "আনারস → ক্যানিং তরল: 30-40% চিনি; প্রিজারভেটিভস: 0.25% সায়ট্রিক এসিড",
+   "table_columns": [
+    "ফল/সবজি",
+    "ক্যানিং তরল",
+    "প্রিজারভেটিভস"
+   ],
+   "table_row": [
+    "আনারস",
+    "30-40% চিনি",
+    "0.25% সায়ট্রিক এসিড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R14.03",
+   "page": 33,
+   "section": "table",
+   "section_heading": "বিভিন্ন ফল, সবজি, মাছ ও মাংসের কৌটাজাতকরণ",
+   "author": null,
+   "raw_text": "পেয়ারা → ক্যানিং তরল: 10% চিনি; প্রিজারভেটিভস: 0.06% সায়ট্রিক এসিড + 0.125% অ্যাসকরবিক এসিড বা ভিটামিন C (Anti-oxidant)",
+   "table_columns": [
+    "ফল/সবজি",
+    "ক্যানিং তরল",
+    "প্রিজারভেটিভস"
+   ],
+   "table_row": [
+    "পেয়ারা",
+    "10% চিনি",
+    "0.06% সায়ট্রিক এসিড + 0.125% অ্যাসকরবিক এসিড বা ভিটামিন C (Anti-oxidant)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R14.04",
+   "page": 33,
+   "section": "table",
+   "section_heading": "বিভিন্ন ফল, সবজি, মাছ ও মাংসের কৌটাজাতকরণ",
+   "author": null,
+   "raw_text": "কাঁঠাল → ক্যানিং তরল: 40% চিনি; প্রিজারভেটিভস: 0.25% সায়ট্রিক এসিড",
+   "table_columns": [
+    "ফল/সবজি",
+    "ক্যানিং তরল",
+    "প্রিজারভেটিভস"
+   ],
+   "table_row": [
+    "কাঁঠাল",
+    "40% চিনি",
+    "0.25% সায়ট্রিক এসিড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R14.05",
+   "page": 33,
+   "section": "table",
+   "section_heading": "বিভিন্ন ফল, সবজি, মাছ ও মাংসের কৌটাজাতকরণ",
+   "author": null,
+   "raw_text": "কচি ভুট্টা → ক্যানিং তরল: 2% লবণ + 5% চিনি; প্রিজারভেটিভস: অ্যাসকরবিক এসিড + সোডিয়াম বেনজয়েট + সায়ট্রিক এসিড",
+   "table_columns": [
+    "ফল/সবজি",
+    "ক্যানিং তরল",
+    "প্রিজারভেটিভস"
+   ],
+   "table_row": [
+    "কচি ভুট্টা",
+    "2% লবণ + 5% চিনি",
+    "অ্যাসকরবিক এসিড + সোডিয়াম বেনজয়েট + সায়ট্রিক এসিড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R14.06",
+   "page": 33,
+   "section": "table",
+   "section_heading": "বিভিন্ন ফল, সবজি, মাছ ও মাংসের কৌটাজাতকরণ",
+   "author": null,
+   "raw_text": "সবুজ মটর → ক্যানিং তরল: 2% লবণ + 5% চিনি; প্রিজারভেটিভস: অ্যাসকরবিক এসিড + সোডিয়াম বেনজয়েট + সায়ট্রিক এসিড",
+   "table_columns": [
+    "ফল/সবজি",
+    "ক্যানিং তরল",
+    "প্রিজারভেটিভস"
+   ],
+   "table_row": [
+    "সবুজ মটর",
+    "2% লবণ + 5% চিনি",
+    "অ্যাসকরবিক এসিড + সোডিয়াম বেনজয়েট + সায়ট্রিক এসিড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R14.07",
+   "page": 33,
+   "section": "table",
+   "section_heading": "বিভিন্ন ফল, সবজি, মাছ ও মাংসের কৌটাজাতকরণ",
+   "author": null,
+   "raw_text": "টমেটো → ক্যানিং তরল: 10% লবণ + 5% চিনি; প্রিজারভেটিভস: সোডিয়াম বেনজয়েট + সায়ট্রিক এসিড",
+   "table_columns": [
+    "ফল/সবজি",
+    "ক্যানিং তরল",
+    "প্রিজারভেটিভস"
+   ],
+   "table_row": [
+    "টমেটো",
+    "10% লবণ + 5% চিনি",
+    "সোডিয়াম বেনজয়েট + সায়ট্রিক এসিড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R14.08",
+   "page": 33,
+   "section": "table",
+   "section_heading": "বিভিন্ন ফল, সবজি, মাছ ও মাংসের কৌটাজাতকরণ",
+   "author": null,
+   "raw_text": "মাছ → ক্যানিং তরল: 2% লবণ + 2% চিনি; প্রিজারভেটিভস: —",
+   "table_columns": [
+    "ফল/সবজি",
+    "ক্যানিং তরল",
+    "প্রিজারভেটিভস"
+   ],
+   "table_row": [
+    "মাছ",
+    "2% লবণ + 2% চিনি",
+    "—"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R14.09",
+   "page": 33,
+   "section": "table",
+   "section_heading": "বিভিন্ন ফল, সবজি, মাছ ও মাংসের কৌটাজাতকরণ",
+   "author": null,
+   "raw_text": "মাংস → ক্যানিং তরল: 2% লবণ + 2% চিনি; প্রিজারভেটিভস: —",
+   "table_columns": [
+    "ফল/সবজি",
+    "ক্যানিং তরল",
+    "প্রিজারভেটিভস"
+   ],
+   "table_row": [
+    "মাংস",
+    "2% লবণ + 2% চিনি",
+    "—"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R15.01",
+   "page": 34,
+   "section": "table",
+   "section_heading": "টয়লেট্রিজ ও প্রসাধনী সামগ্রী",
+   "author": null,
+   "raw_text": "হেয়ার অয়েল → নারকেল তেল",
+   "table_columns": [
+    "টয়লেট্রিজ/প্রসাধনী সামগ্রী",
+    "মূল উপাদান"
+   ],
+   "table_row": [
+    "হেয়ার অয়েল",
+    "নারকেল তেল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R15.02",
+   "page": 34,
+   "section": "table",
+   "section_heading": "টয়লেট্রিজ ও প্রসাধনী সামগ্রী",
+   "author": null,
+   "raw_text": "হার্বাল হেয়ার অয়েল → সূর্যমুখী তেল, বাদাম তেল, তিল তেল",
+   "table_columns": [
+    "টয়লেট্রিজ/প্রসাধনী সামগ্রী",
+    "মূল উপাদান"
+   ],
+   "table_row": [
+    "হার্বাল হেয়ার অয়েল",
+    "সূর্যমুখী তেল, বাদাম তেল, তিল তেল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R15.03",
+   "page": 34,
+   "section": "table",
+   "section_heading": "টয়লেট্রিজ ও প্রসাধনী সামগ্রী",
+   "author": null,
+   "raw_text": "টেলকম পাউডার → টেলক",
+   "table_columns": [
+    "টয়লেট্রিজ/প্রসাধনী সামগ্রী",
+    "মূল উপাদান"
+   ],
+   "table_row": [
+    "টেলকম পাউডার",
+    "টেলক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R15.04",
+   "page": 34,
+   "section": "table",
+   "section_heading": "টয়লেট্রিজ ও প্রসাধনী সামগ্রী",
+   "author": null,
+   "raw_text": "স্নো বা ভ্যানিশিং ক্রিম → স্টিয়ারিক এসিড",
+   "table_columns": [
+    "টয়লেট্রিজ/প্রসাধনী সামগ্রী",
+    "মূল উপাদান"
+   ],
+   "table_row": [
+    "স্নো বা ভ্যানিশিং ক্রিম",
+    "স্টিয়ারিক এসিড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R15.05",
+   "page": 34,
+   "section": "table",
+   "section_heading": "টয়লেট্রিজ ও প্রসাধনী সামগ্রী",
+   "author": null,
+   "raw_text": "কোল্ড ক্রিম → তেল, মোম, বোরাক্স ও পানি",
+   "table_columns": [
+    "টয়লেট্রিজ/প্রসাধনী সামগ্রী",
+    "মূল উপাদান"
+   ],
+   "table_row": [
+    "কোল্ড ক্রিম",
+    "তেল, মোম, বোরাক্স ও পানি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R15.06",
+   "page": 34,
+   "section": "table",
+   "section_heading": "টয়লেট্রিজ ও প্রসাধনী সামগ্রী",
+   "author": null,
+   "raw_text": "টয়লেট ক্লিনার → কস্টিক সোডা (NaOH)",
+   "table_columns": [
+    "টয়লেট্রিজ/প্রসাধনী সামগ্রী",
+    "মূল উপাদান"
+   ],
+   "table_row": [
+    "টয়লেট ক্লিনার",
+    "কস্টিক সোডা (NaOH)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R15.07",
+   "page": 34,
+   "section": "table",
+   "section_heading": "টয়লেট্রিজ ও প্রসাধনী সামগ্রী",
+   "author": null,
+   "raw_text": "গ্লাস ক্লিনার → 28% অ্যামোনিয়া দ্রবণ",
+   "table_columns": [
+    "টয়লেট্রিজ/প্রসাধনী সামগ্রী",
+    "মূল উপাদান"
+   ],
+   "table_row": [
+    "গ্লাস ক্লিনার",
+    "28% অ্যামোনিয়া দ্রবণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R15.08",
+   "page": 34,
+   "section": "table",
+   "section_heading": "টয়লেট্রিজ ও প্রসাধনী সামগ্রী",
+   "author": null,
+   "raw_text": "লিপস্টিক → মোম ও তৈল",
+   "table_columns": [
+    "টয়লেট্রিজ/প্রসাধনী সামগ্রী",
+    "মূল উপাদান"
+   ],
+   "table_row": [
+    "লিপস্টিক",
+    "মোম ও তৈল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R15.09",
+   "page": 34,
+   "section": "table",
+   "section_heading": "টয়লেট্রিজ ও প্রসাধনী সামগ্রী",
+   "author": null,
+   "raw_text": "মেহেদী → লাসোন",
+   "table_columns": [
+    "টয়লেট্রিজ/প্রসাধনী সামগ্রী",
+    "মূল উপাদান"
+   ],
+   "table_row": [
+    "মেহেদী",
+    "লাসোন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R15.10",
+   "page": 34,
+   "section": "table",
+   "section_heading": "টয়লেট্রিজ ও প্রসাধনী সামগ্রী",
+   "author": null,
+   "raw_text": "আফটার শেভ → অ্যান্টিসেপটিক, ময়শ্চারাইজার, সুগন্ধ বস্তু",
+   "table_columns": [
+    "টয়লেট্রিজ/প্রসাধনী সামগ্রী",
+    "মূল উপাদান"
+   ],
+   "table_row": [
+    "আফটার শেভ",
+    "অ্যান্টিসেপটিক, ময়শ্চারাইজার, সুগন্ধ বস্তু"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.01",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "রাইডার ধ্রুবক = (রাইডারের ভর)/(বিম স্কেলের ভাগসংখ্যা) → [যখন মাঝখানে শূন্য দাগ থাকে]",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "রাইডার ধ্রুবক = (রাইডারের ভর)/(বিম স্কেলের ভাগসংখ্যা)",
+    "[যখন মাঝখানে শূন্য দাগ থাকে]"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.02",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "রাইডার ধ্রুবক = (২ × রাইডারের ভর)/(বিম স্কেলের ভাগসংখ্যা) → [যখন সর্ববামে শূন্য দাগ থাকে]",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "রাইডার ধ্রুবক = (২ × রাইডারের ভর)/(বিম স্কেলের ভাগসংখ্যা)",
+    "[যখন সর্ববামে শূন্য দাগ থাকে]"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.03",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "S = (m × 1000)/(M × V); আয়তন L এককে হলে, S = m/(M × V) → এখানে, S = মোলারিটি; m = দ্রবের পরিমাণ; M = গ্রাম আণবিক ভর; V = দ্রবণের আয়তন",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "S = (m × 1000)/(M × V); আয়তন L এককে হলে, S = m/(M × V)",
+    "এখানে, S = মোলারিটি; m = দ্রবের পরিমাণ; M = গ্রাম আণবিক ভর; V = দ্রবণের আয়তন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.04",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "V₁ × S₁ = V₂ × S₂ → এখানে, V₁ = ১ম আয়তন; S₁ = ১ম ঘনমাত্রা; V₂ = পরিবর্তিত আয়তন; S₂ = পরিবর্তিত ঘনমাত্রা",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "V₁ × S₁ = V₂ × S₂",
+    "এখানে, V₁ = ১ম আয়তন; S₁ = ১ম ঘনমাত্রা; V₂ = পরিবর্তিত আয়তন; S₂ = পরিবর্তিত ঘনমাত্রা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.05",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "i. c = ν × λ; ii. λ = 1/ν̄ → এখানে, c = তরঙ্গ বেগ; ν = কম্পাঙ্ক; λ = তরঙ্গ দৈর্ঘ্য; ν̄ = তরঙ্গ সংখ্যা",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "i. c = ν × λ; ii. λ = 1/ν̄",
+    "এখানে, c = তরঙ্গ বেগ; ν = কম্পাঙ্ক; λ = তরঙ্গ দৈর্ঘ্য; ν̄ = তরঙ্গ সংখ্যা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.06",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "ΔE = E₂ – E₁ = hν → শোষিত বা বিকিরিত শক্তি; এখানে, ΔE = কোয়ান্টাম শক্তি/ফোটনের শক্তি; h = প্লাঙ্কের ধ্রুবক = 6.626 × 10⁻³⁴ Js; ν = বিকিরিত রশ্মির কম্পাঙ্ক",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "ΔE = E₂ – E₁ = hν",
+    "শোষিত বা বিকিরিত শক্তি; এখানে, ΔE = কোয়ান্টাম শক্তি/ফোটনের শক্তি; h = প্লাঙ্কের ধ্রুবক = 6.626 × 10⁻³⁴ Js; ν = বিকিরিত রশ্মির কম্পাঙ্ক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.07",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "i. S = (দ্রবের ভর গ্রাম এককে)/(লিটারে সম্পৃক্ত দ্রবণের আয়তন); ii. S = (দ্রবের ভর মোল এককে)/(লিটারে সম্পৃক্ত দ্রবণের আয়তন) → i. যৌগের দ্রাব্যতা (g/L), ii. যৌগের দ্রাব্যতা (mol/L) (নতুন নিয়মে)",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "i. S = (দ্রবের ভর গ্রাম এককে)/(লিটারে সম্পৃক্ত দ্রবণের আয়তন); ii. S = (দ্রবের ভর মোল এককে)/(লিটারে সম্পৃক্ত দ্রবণের আয়তন)",
+    "i. যৌগের দ্রাব্যতা (g/L), ii. যৌগের দ্রাব্যতা (mol/L) (নতুন নিয়মে)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.08",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "iii. S = m/(M–m) → দ্রাব্যতা; [m = দ্রবের ভর; M = দ্রবণের ভর] (পুরাতন নিয়মে)",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "iii. S = m/(M–m)",
+    "দ্রাব্যতা; [m = দ্রবের ভর; M = দ্রবণের ভর] (পুরাতন নিয়মে)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.09",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "K_sp = xˣ. yʸ. sˣ⁺ʸ → A_xB_y যৌগের দ্রাব্যতা S হলে, দ্রাব্যতা গুণফল",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "K_sp = xˣ. yʸ. sˣ⁺ʸ",
+    "A_xB_y যৌগের দ্রাব্যতা S হলে, দ্রাব্যতা গুণফল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.10",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "r_n = 0.5292 × 10⁻¹⁰ × (n²/Z) → n তম কক্ষপথের ব্যাসার্ধ",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "r_n = 0.5292 × 10⁻¹⁰ × (n²/Z)",
+    "n তম কক্ষপথের ব্যাসার্ধ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.11",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "E_n = –2.18 × 10⁻¹⁸ Joule × (Z²/n²) → n তম কক্ষের শক্তি নির্ণয়",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "E_n = –2.18 × 10⁻¹⁸ Joule × (Z²/n²)",
+    "n তম কক্ষের শক্তি নির্ণয়"
+   ],
+   "resolution": "fixed missing minus sign in exponent (was: 10¹⁸)",
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.12",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "V_n = (2.18 × 10⁶ × Z/n) → n তম কক্ষে ইলেকট্রন এর বেগ",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "V_n = (2.18 × 10⁶ × Z/n)",
+    "n তম কক্ষে ইলেকট্রন এর বেগ"
+   ],
+   "resolution": "fixed Bohr electron velocity constant (was: 1.091 × 10⁶, which is v₂ = v₁/2; v₁ = 2.18 × 10⁶ m/s)",
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.13",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "বিক্রিয়ার হার = (ঘনমাত্রার পরিবর্তন)/(সময়ের পরিবর্তন) = dx/dt → বিক্রিয়ার হার",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "বিক্রিয়ার হার = (ঘনমাত্রার পরিবর্তন)/(সময়ের পরিবর্তন) = dx/dt",
+    "বিক্রিয়ার হার"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.14",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "t₁/₂ = 0.693/k → ১ম ক্রম বিক্রিয়ার অর্ধায়ু; k = হার ধ্রুবক",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "t₁/₂ = 0.693/k",
+    "১ম ক্রম বিক্রিয়ার অর্ধায়ু; k = হার ধ্রুবক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.15",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "pH = –log [H⁺]; pOH = –log [OH⁻] = 14 – pH → pH ও pOH",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "pH = –log [H⁺]; pOH = –log [OH⁻] = 14 – pH",
+    "pH ও pOH"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.16",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "pH = pK_a + log([লবণ]/[এসিড]) → pH ও pK_a",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "pH = pK_a + log([লবণ]/[এসিড])",
+    "pH ও pK_a"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "R16.17",
+   "page": 34,
+   "section": "table",
+   "section_heading": "একত্রে সব গুরুত্বপূর্ণ সমীকরণ",
+   "author": null,
+   "raw_text": "K_p = K_c (RT)^(Δn) → K_c ও K_p এর মধ্যে সম্পর্ক",
+   "table_columns": [
+    "সমীকরণ",
+    "পরিচয়/ব্যাখ্যা"
+   ],
+   "table_row": [
+    "K_p = K_c (RT)^(Δn)",
+    "K_c ও K_p এর মধ্যে সম্পর্ক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null
+  }
+ ]
+}

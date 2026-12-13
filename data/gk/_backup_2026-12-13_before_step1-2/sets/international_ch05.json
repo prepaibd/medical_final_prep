@@ -1,0 +1,1961 @@
+{
+  "chapter_id": "international_ch05",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "আন্তর্জাতিক বিষয়াবলি",
+  "chapter_no": 5,
+  "chapter_title": "জাতিসংঘ, জাতিসংঘের অঙ্গ সংগঠন ও সহযোগী সংস্থা",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_international_ch05_01",
+      "type": "single",
+      "question": "প্রেসিডেন্ট উড্রো উইলসনের কত নম্বর পয়েন্টে জাতিপুঞ্জ সৃষ্টির কথা উল্লেখ করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৪",
+        "b": "১০",
+        "c": "১২",
+        "d": "১৩"
+      },
+      "answer": "a",
+      "explanation": "প্রেসিডেন্ট উড্রো উইলসনের ১৪ নম্বর পয়েন্টে জাতিপুঞ্জ সৃষ্টির কথা উল্লেখ করা হয়েছে।",
+      "exam_tags": [
+        "BCS: 36th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "০১",
+        "raw_fact": "প্রেসিডেন্ট উড্রো উইলসনের যত নম্বর point এ জাতিপুঞ্জের সৃষ্টি কথা উল্লেখ করা হয়েছে → ১৪। [BCS: 36th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_02",
+      "type": "single",
+      "question": "জাতিপুঞ্জ (League of Nations) প্রতিষ্ঠিত হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯১৯",
+        "b": "১৯২০",
+        "c": "১৯১৮",
+        "d": "১৯৪১"
+      },
+      "answer": "b",
+      "explanation": "জাতিপুঞ্জ (League of Nations) প্রতিষ্ঠিত হয় ১৯২০ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "০২",
+        "raw_fact": "জাতিপুঞ্জ (League of Nations) প্রতিষ্ঠিত হয় → ১৯২০ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_03",
+      "type": "single",
+      "question": "জাতিসংঘের প্রথম নারী ন্যায়পাল কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আইরিন জুবাইদা খান",
+        "b": "বিজয়লক্ষ্মী পণ্ডিত",
+        "c": "প্যাট্রিসিয়া ডুরাই",
+        "d": "মারিয়া ফার্নান্দা এসপিনোসা"
+      },
+      "answer": "c",
+      "explanation": "জাতিসংঘের প্রথম নারী ন্যায়পাল প্যাট্রিসিয়া ডুরাই।",
+      "exam_tags": [
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "০৩",
+        "raw_fact": "জাতিসংঘের প্রথম নারী ন্যায়পাল → প্যাট্রিসিয়া ডুরাই। [DAT: 10-11]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_04",
+      "type": "single",
+      "question": "জাতিসংঘ প্রতিষ্ঠিত হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯২০",
+        "b": "১৯৪১",
+        "c": "১৯৪৬",
+        "d": "১৯৪৫"
+      },
+      "answer": "d",
+      "explanation": "জাতিসংঘ প্রতিষ্ঠিত হয় ১৯৪৫ সালে।",
+      "exam_tags": [
+        "MAT: 04-05",
+        "BCS: 36th",
+        "BCS: 21st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "০৪",
+        "raw_fact": "জাতিসংঘ প্রতিষ্ঠিত হয় → ১৯৪৫ সালে। [MAT: 04-05; BCS: 36th, 21st]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_05",
+      "type": "single",
+      "question": "নিচের কোনটি জাতিসংঘের সদস্য দেশ বা অঞ্চল নয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ওয়েস্টার্ন সাহারা",
+        "b": "দক্ষিণ সুদান",
+        "c": "পূর্ব তিমুর",
+        "d": "মন্টেনিগ্রো"
+      },
+      "answer": "a",
+      "explanation": "ওয়েস্টার্ন সাহারা জাতিসংঘের সদস্য দেশ বা অঞ্চল নয়।",
+      "exam_tags": [
+        "BCS: 49th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "০৫",
+        "raw_fact": "জাতিসংঘের সদস্য দেশ বা অঞ্চল নয় → ওয়েস্টার্ন সাহারা। [BCS: 49th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_06",
+      "type": "single",
+      "question": "বর্তমানে জাতিসংঘের সদস্য রাষ্ট্র কতটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৫",
+        "b": "১৯৩",
+        "c": "১৯২",
+        "d": "১৯৪"
+      },
+      "answer": "b",
+      "explanation": "বর্তমানে জাতিসংঘের সদস্য রাষ্ট্র ১৯৩টি; সর্বশেষ সদস্য দক্ষিণ সুদান।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "০৬",
+        "raw_fact": "বর্তমানে জাতিসংঘের সদস্য → ১৯৩ (সর্বশেষ দক্ষিণ সুদান)। (সর্বশেষ দক্ষিণ সুদান) [BCS: 48th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_07",
+      "type": "single",
+      "question": "জাতিসংঘ আনুষ্ঠানিকভাবে আত্মপ্রকাশ করে কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৬ জুন, ১৯৪৫",
+        "b": "২৪ অক্টোবর, ১৯৪৬",
+        "c": "২৪ অক্টোবর, ১৯৪৫",
+        "d": "১২ জুন, ১৯৪১"
+      },
+      "answer": "c",
+      "explanation": "জাতিসংঘ আনুষ্ঠানিকভাবে আত্মপ্রকাশ করে ২৪ অক্টোবর, ১৯৪৫ সালে।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "০৭",
+        "raw_fact": "জাতিসংঘ আনুষ্ঠানিকভাবে আত্মপ্রকাশ করে → ২৪ অক্টোবর, ১৯৪৫। [BCS: 48th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_08",
+      "type": "single",
+      "question": "রোম সংবিধি (Rome Statute)-এর ফলে প্রতিষ্ঠিত সংস্থা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "International Court of Justice (ICJ)",
+        "b": "Permanent Court of Arbitration (PCA)",
+        "c": "Food and Agriculture Organization (FAO)",
+        "d": "International Criminal Court (ICC)"
+      },
+      "answer": "d",
+      "explanation": "রোম সংবিধি (Rome Statute)-এর ফলে International Criminal Court (ICC) প্রতিষ্ঠিত হয়।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "০৮",
+        "raw_fact": "রোম সংবিধি (Rome Statute) এর ফলে প্রতিষ্ঠিত সংস্থা → International Criminal Court (ICC)। [BCS: 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_09",
+      "type": "single",
+      "question": "আন্তর্জাতিক সংস্থা 'জাতিসংঘ'-এর নামকরণ করেছিলেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রুজভেল্ট",
+        "b": "চার্চিল",
+        "c": "উড্রো উইলসন",
+        "d": "ট্রিগভেলি"
+      },
+      "answer": "a",
+      "explanation": "জাতিসংঘের নামকরণ করেছিলেন রুজভেল্ট।",
+      "exam_tags": [
+        "BCS: 41st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "০৯",
+        "raw_fact": "আন্তর্জাতিক সংস্থা জাতিসংঘ এর নামকরণ করেছিলেন → রুজভেল্ট। [BCS: 41st]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_10",
+      "type": "single",
+      "question": "জাতিসংঘ বিষয়ক আলোচনায় পি-৫ (P5) বলতে কী বোঝায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিরাপত্তা পরিষদের পাঁচটি অস্থায়ী সদস্য রাষ্ট্র",
+        "b": "নিরাপত্তা পরিষদের পাঁচটি স্থায়ী সদস্য রাষ্ট্র",
+        "c": "নিরাপত্তা পরিষদে স্থায়ী আসনের দাবিদার রাষ্ট্রসমূহ",
+        "d": "শিল্পোন্নত দেশগুলোর অর্থনৈতিক জোট"
+      },
+      "answer": "b",
+      "explanation": "পি-৫ (P5) বলতে জাতিসংঘ নিরাপত্তা পরিষদের পাঁচটি স্থায়ী সদস্য রাষ্ট্রকে বোঝায়।",
+      "exam_tags": [
+        "BCS: 40th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "১০",
+        "raw_fact": "জাতিসংঘ বিষয়ক আলোচনায় পি-৫ (P5) বলতে বুঝায় → নিরাপত্তা পরিষদের পাঁচটি স্থায়ী সদস্য রাষ্ট্র। [BCS: 40th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_11",
+      "type": "single",
+      "question": "১৯৪৫ সালে প্রতিষ্ঠাকালীন সময়ে জাতিসংঘের মোট সদস্য রাষ্ট্র কতটি ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫০",
+        "b": "৫৪",
+        "c": "৫১",
+        "d": "৪৯"
+      },
+      "answer": "c",
+      "explanation": "প্রতিষ্ঠাকালীন সময়ে (১৯৪৫) জাতিসংঘের মোট সদস্য রাষ্ট্র ছিল ৫১টি।",
+      "exam_tags": [
+        "BCS: 39th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "১১",
+        "raw_fact": "১৯৪৫ সালে প্রতিষ্ঠাকালীন সময়ে জাতিসংঘের মোট সদস্য রাষ্ট্র ছিল → ৫১। [BCS: 39th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_12",
+      "type": "multiple_completion",
+      "question": "জাতিসংঘ নিরাপত্তা পরিষদের স্থায়ী সদস্য—",
+      "statements": [
+        "i. ফ্রান্স",
+        "ii. জার্মানি",
+        "iii. চীন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "জাতিসংঘের স্থায়ী সদস্য ফ্রান্স, রাশিয়া, যুক্তরাষ্ট্র, ব্রিটেন ও চীন।",
+      "exam_tags": [
+        "BCS: 37th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "১২",
+        "raw_fact": "জাতিসংঘের স্থায়ী সদস্য → ফ্রান্স, রাশিয়া, যুক্তরাষ্ট্র, ব্রিটেন, চীন। [BCS: 37th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_13",
+      "type": "single",
+      "question": "জাতিসংঘের সদর দপ্তর কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জেনেভা",
+        "b": "প্যারিস",
+        "c": "দি হেগ",
+        "d": "নিউইয়র্ক"
+      },
+      "answer": "d",
+      "explanation": "জাতিসংঘের সদর দপ্তর নিউইয়র্কে অবস্থিত।",
+      "exam_tags": [
+        "BCS: 29th",
+        "BCS: 19th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "১৩",
+        "raw_fact": "জাতিসংঘের সদর দপ্তর অবস্থিত → নিউইয়র্কে। [BCS: 29th, 19th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_14",
+      "type": "single",
+      "question": "জাতিসংঘের প্রথম মহাসচিব কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রিগভেলি",
+        "b": "উথান্ট",
+        "c": "কুর্ট ওয়াল্ডহেইম",
+        "d": "দ্যাগ হ্যামারশোল্ড"
+      },
+      "answer": "a",
+      "explanation": "জাতিসংঘের প্রথম মহাসচিব ছিলেন ট্রিগভেলি।",
+      "exam_tags": [
+        "BCS: 26th",
+        "BCS: 10th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "১৪",
+        "raw_fact": "জাতিসংঘের প্রথম মহাসচিব ছিলেন → ট্রিগভেলি। [BCS: 26th, 10th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_15",
+      "type": "single",
+      "question": "জাতিসংঘ দিবস পালিত হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৬ জুন",
+        "b": "২৪ অক্টোবর",
+        "c": "১০ ডিসেম্বর",
+        "d": "৫ জুন"
+      },
+      "answer": "b",
+      "explanation": "জাতিসংঘ দিবস পালিত হয় ২৪ অক্টোবর।",
+      "exam_tags": [
+        "BCS: 11th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "১৫",
+        "raw_fact": "জাতিসংঘ দিবস পালিত হয় → ২৪ অক্টোবর। [BCS: 11th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_16",
+      "type": "single",
+      "question": "জাতিসংঘের সনদ কর্তৃক স্বীকৃত দাপ্তরিক ভাষা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪",
+        "b": "৫",
+        "c": "৬",
+        "d": "৭"
+      },
+      "answer": "c",
+      "explanation": "জাতিসংঘের সনদ কর্তৃক স্বীকৃত দাপ্তরিক ভাষার সংখ্যা ৬।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "১৬",
+        "raw_fact": "জাতিসংঘের সনদ কর্তৃক স্বীকৃত দাপ্তরিক ভাষার সংখ্যা → ৬।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_17",
+      "type": "single",
+      "question": "নিচের কোন রাষ্ট্রটি জাতিসংঘের সদস্য নয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুইজারল্যান্ড",
+        "b": "দক্ষিণ সুদান",
+        "c": "মোনাকো",
+        "d": "ভ্যাটিকান সিটি"
+      },
+      "answer": "d",
+      "explanation": "ভ্যাটিকান সিটি জাতিসংঘের সদস্য নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "১৭",
+        "raw_fact": "যে রাষ্ট্রটি জাতিসংঘের সদস্য নয় → ভ্যাটিকান সিটি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_18",
+      "type": "single",
+      "question": "জাতিসংঘ সনদ কোথায় স্বাক্ষরিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সান ফ্রান্সিসকো",
+        "b": "লন্ডন",
+        "c": "নিউইয়র্ক",
+        "d": "ওয়াশিংটন"
+      },
+      "answer": "a",
+      "explanation": "জাতিসংঘ সনদ স্বাক্ষরিত হয় সান ফ্রান্সিসকোতে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "১৮",
+        "raw_fact": "জাতিসংঘ সনদ স্বাক্ষরিত হয় → সান ফ্রান্সিসকোতে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_19",
+      "type": "single",
+      "question": "জাতিসংঘের সর্বশেষ সদস্য কোন দেশ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মন্টেনিগ্রো",
+        "b": "দক্ষিণ সুদান",
+        "c": "পূর্ব তিমুর",
+        "d": "সুইজারল্যান্ড"
+      },
+      "answer": "b",
+      "explanation": "জাতিসংঘের সর্বশেষ সদস্য দক্ষিণ সুদান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "১৯",
+        "raw_fact": "জাতিসংঘের সর্বশেষ সদস্য → দক্ষিণ সুদান।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_20",
+      "type": "single",
+      "question": "জাতিসংঘ প্রতিষ্ঠার প্রথম পদক্ষেপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আটলান্টিক সনদ (১৯৪১)",
+        "b": "মস্কো ঘোষণা (১৯৪৩)",
+        "c": "লন্ডন ঘোষণা (১৯৪১)",
+        "d": "ইয়াল্টা সম্মেলন (১৯৪৫)"
+      },
+      "answer": "c",
+      "explanation": "জাতিসংঘ প্রতিষ্ঠার প্রথম পদক্ষেপ লন্ডন ঘোষণা (১৯৪১)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "২০",
+        "raw_fact": "জাতিসংঘ প্রতিষ্ঠার প্রথম পদক্ষেপ → লন্ডন ঘোষণা (১৯৪১)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_21",
+      "type": "single",
+      "question": "জাতিসংঘ সাধারণ পরিষদের ৮১তম অধিবেশনের সভাপতি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হুমায়ুন রশীদ চৌধুরী",
+        "b": "আইরিন জুবাইদা খান",
+        "c": "বিজয়লক্ষ্মী পণ্ডিত",
+        "d": "ড. খলিলুর রহমান"
+      },
+      "answer": "d",
+      "explanation": "জাতিসংঘ সাধারণ পরিষদের বর্তমান (৮১তম অধিবেশনের) সভাপতি ড. খলিলুর রহমান (বাংলাদেশ)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "২১",
+        "raw_fact": "জাতিসংঘের সাধারণ পরিষদের বর্তমান (৮১তম অধিবেশনের) সভাপতি → ড. খলিলুর রহমান (বাংলাদেশ)",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_22",
+      "type": "single",
+      "question": "আন্তর্জাতিক আদালতের (International Court of Justice) সভাপতির মেয়াদ কত বছর?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩ বছর",
+        "b": "৯ বছর",
+        "c": "২ বছর",
+        "d": "৫ বছর"
+      },
+      "answer": "a",
+      "explanation": "আন্তর্জাতিক আদালতের সভাপতির মেয়াদ ৩ বছর।",
+      "exam_tags": [
+        "BCS: 46th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "২২",
+        "raw_fact": "আন্তর্জাতিক আদালতের (International Court of Justice) সভাপতির মেয়াদ → ৩ বছর। [BCS: 46th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_23",
+      "type": "single",
+      "question": "জাতিসংঘ নিরাপত্তা পরিষদের অস্থায়ী সদস্যপদের মেয়াদ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ বছর",
+        "b": "২ বছর",
+        "c": "৩ বছর",
+        "d": "৫ বছর"
+      },
+      "answer": "b",
+      "explanation": "জাতিসংঘ নিরাপত্তা পরিষদের অস্থায়ী সদস্যপদ থাকে ২ বছর।",
+      "exam_tags": [
+        "BCS: 44th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "২৩",
+        "raw_fact": "জাতিসংঘের নিরাপত্তা পরিষদের অস্থায়ী সদস্যপদ থাকে → ২ বছর। [BCS: 44th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_24",
+      "type": "single",
+      "question": "প্রথাগতভাবে জাতিসংঘ সাধারণ পরিষদের বার্ষিক অধিবেশন শুরু হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেপ্টেম্বর মাসের ২য় মঙ্গলবার",
+        "b": "অক্টোবর মাসের ৩য় মঙ্গলবার",
+        "c": "সেপ্টেম্বর মাসের ৩য় মঙ্গলবার",
+        "d": "সেপ্টেম্বর মাসের ৩য় সোমবার"
+      },
+      "answer": "c",
+      "explanation": "প্রথাগতভাবে সেপ্টেম্বর মাসের ৩য় মঙ্গলবার জাতিসংঘ সাধারণ পরিষদের বার্ষিক অধিবেশন শুরু হয়।",
+      "exam_tags": [
+        "BCS: 44th",
+        "BCS: 10th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "২৪",
+        "raw_fact": "প্রথাগতভাবে বছরের যে দিন জাতিসংঘ সাধারণ পরিষদের বার্ষিক অধিবেশন শুরু হয় → সেপ্টেম্বর মাসের ৩য় মঙ্গলবার। [BCS: 44th, 10th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_25",
+      "type": "single",
+      "question": "আন্তর্জাতিক আদালতের একজন বিচারক কত বছরের জন্য নির্বাচিত হন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তিন বছর",
+        "b": "পাঁচ বছর",
+        "c": "ছয় বছর",
+        "d": "নয় বছর"
+      },
+      "answer": "d",
+      "explanation": "আন্তর্জাতিক আদালতের একজন বিচারক নয় বছরের জন্য নির্বাচিত হন।",
+      "exam_tags": [
+        "BCS: 44th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "২৫",
+        "raw_fact": "আন্তর্জাতিক আদালতের একজন বিচারক যত বছরের জন্য নির্বাচিত হন → নয় বছর। [BCS: 44th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_26",
+      "type": "single",
+      "question": "ইন্টারন্যাশনাল কোর্ট অব জাস্টিস (ICJ)-এর সদর দপ্তর কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দি হেগ",
+        "b": "জেনেভা",
+        "c": "নিউইয়র্ক",
+        "d": "রোম"
+      },
+      "answer": "a",
+      "explanation": "আন্তর্জাতিক আদালতের (ICJ) সদর দপ্তর দি হেগে অবস্থিত।",
+      "exam_tags": [
+        "BCS: 34th",
+        "BCS: 24th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "২৬",
+        "raw_fact": "ইন্টারন্যাশনাল কোর্ট অব জাস্টিস (ICJ) এর সদর দপ্তর অবস্থিত/ আন্তর্জাতিক আদালতের অবস্থান → দি হেগ এ। [BCS: 34th, 24th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_27",
+      "type": "single",
+      "question": "জাতিসংঘ সাধারণ পরিষদের অধিবেশনে প্রতিটি রাষ্ট্র সর্বোচ্চ কতজন প্রতিনিধি পাঠাতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তিনজন",
+        "b": "পাঁচজন",
+        "c": "চারজন",
+        "d": "সাতজন"
+      },
+      "answer": "b",
+      "explanation": "জাতিসংঘ সাধারণ পরিষদের অধিবেশনে প্রতিটি রাষ্ট্র সর্বোচ্চ পাঁচজন প্রতিনিধি পাঠাতে পারে।",
+      "exam_tags": [
+        "BCS: 23rd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "২৭",
+        "raw_fact": "জাতিসংঘের সাধারণ পরিষদের অধিবেশনে প্রতিটি রাষ্ট্র সর্বোচ্চ প্রতিনিধি পাঠাতে পারে → পাঁচজন। [BCS: 23rd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_28",
+      "type": "single",
+      "question": "জাতিসংঘ বিশ্ববিদ্যালয় কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সানজোসে",
+        "b": "জেনেভা",
+        "c": "টোকিও",
+        "d": "নিউইয়র্ক"
+      },
+      "answer": "c",
+      "explanation": "জাতিসংঘ বিশ্ববিদ্যালয় টোকিওতে অবস্থিত।",
+      "exam_tags": [
+        "BCS: 15th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "২৮",
+        "raw_fact": "জাতিসংঘ বিশ্ববিদ্যালয় অবস্থিত → টোকিওতে। [BCS: 15th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_29",
+      "type": "single",
+      "question": "বাংলাদেশ কোন মেয়াদে জাতিসংঘ নিরাপত্তা পরিষদের অস্থায়ী সদস্য নির্বাচিত হয়েছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭৪-৭৫",
+        "b": "১৯৮৬-৮৭",
+        "c": "১৯৮৮-৮৯",
+        "d": "১৯৭৯-৮০"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশ ১৯৭৯-৮০ মেয়াদে জাতিসংঘ নিরাপত্তা পরিষদের অস্থায়ী সদস্য নির্বাচিত হয়েছিল।",
+      "exam_tags": [
+        "BCS: 15th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "২৯",
+        "raw_fact": "বাংলাদেশ যে সময়ের জন্য জাতিসংঘের নিরাপত্তা পরিষদে অস্থায়ী সদস্য নির্বাচিত হয়েছিল → ১৯৭৯-৮০। [BCS: 15th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_30",
+      "type": "single",
+      "question": "জাতিসংঘের কোন অঙ্গ সংস্থার কার্যক্রম অকার্যকর করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অছি পরিষদ",
+        "b": "অর্থনৈতিক ও সামাজিক পরিষদ",
+        "c": "নিরাপত্তা পরিষদ",
+        "d": "আন্তর্জাতিক আদালত"
+      },
+      "answer": "a",
+      "explanation": "জাতিসংঘের অছি পরিষদের কার্যক্রম অকার্যকর করা হয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৩০",
+        "raw_fact": "জাতিসংঘের যে অঙ্গ সংস্থার কার্যক্রম অকার্যকর করা হয়েছে → অছি পরিষদ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_31",
+      "type": "single",
+      "question": "জাতিসংঘের ৯ম মহাসচিব অ্যান্তোনিও গুতেরেসের নাগরিকত্ব কোন দেশের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্প্যানিশ",
+        "b": "পর্তুগিজ",
+        "c": "ব্রাজিলিয়ান",
+        "d": "ইতালীয়"
+      },
+      "answer": "b",
+      "explanation": "জাতিসংঘের ৯ম মহাসচিব অ্যান্তোনিও গুতেরেসের নাগরিকত্ব পর্তুগিজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৩১",
+        "raw_fact": "জাতিসংঘের মহাসচিব অ্যান্তোনিও গুতেরেসের নাগরিকত্ব → পর্তুগিজ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_32",
+      "type": "single",
+      "question": "কোন সনদের ভিত্তিতে আন্তর্জাতিক ফৌজদারি আদালত প্রতিষ্ঠিত হয়েছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৪৫ সালের সান ফ্রান্সিসকো",
+        "b": "১৯৪৯ সালের জেনেভা",
+        "c": "১৯৯৮ সালের রোম",
+        "d": "১৯৯৭ সালের কিয়োটো"
+      },
+      "answer": "c",
+      "explanation": "১৯৯৮ সালের রোম সনদের ভিত্তিতে আন্তর্জাতিক ফৌজদারি আদালত প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৩২",
+        "raw_fact": "যে সনদের ভিত্তিতে আন্তর্জাতিক ফৌজদারি আদালত প্রতিষ্ঠিত হয়েছিল → ১৯৯৮ সালের রোম।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_33",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশ থেকে জাতিসংঘ সাধারণ পরিষদের সভাপতির দায়িত্ব পালন করেছেন—",
+      "statements": [
+        "i. আইরিন জুবাইদা খান",
+        "ii. হুমায়ুন রশীদ চৌধুরী",
+        "iii. ড. খলিলুর রহমান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশ থেকে জাতিসংঘ সাধারণ পরিষদে সভাপতির দায়িত্ব পালন করেছেন হুমায়ুন রশীদ চৌধুরী ও ড. খলিলুর রহমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৩৩",
+        "raw_fact": "বাংলাদেশ থেকে জাতিসংঘের সাধারণ পরিষদে সভাপতির দায়িত্ব পালন করেছেন → হুমায়ুন রশীদ চৌধুরী ও ড. খলিলুর রহমান।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_34",
+      "type": "single",
+      "question": "জাতিসংঘ নিরাপত্তা পরিষদে মোট অস্থায়ী সদস্য সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫",
+        "b": "১৫",
+        "c": "১২",
+        "d": "১০"
+      },
+      "answer": "d",
+      "explanation": "জাতিসংঘ নিরাপত্তা পরিষদে মোট অস্থায়ী সদস্য সংখ্যা ১০।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৩৪",
+        "raw_fact": "জাতিসংঘের নিরাপত্তা পরিষদে মোট অস্থায়ী সদস্য সংখ্যা → ১০।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_35",
+      "type": "single",
+      "question": "আন্তর্জাতিক আদালতে বিচারকের সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৫",
+        "b": "১৮",
+        "c": "১০",
+        "d": "৯"
+      },
+      "answer": "a",
+      "explanation": "আন্তর্জাতিক আদালতে (ICJ) বিচারকের সংখ্যা ১৫।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৩৫",
+        "raw_fact": "আন্তর্জাতিক আদালতে বিচারকের সংখ্যা → ১৫।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_36",
+      "type": "single",
+      "question": "'Veto' শব্দটি কোন ভাষা থেকে এসেছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রিক",
+        "b": "ল্যাটিন",
+        "c": "ফরাসি",
+        "d": "ইংরেজি"
+      },
+      "answer": "b",
+      "explanation": "'Veto' শব্দটি ল্যাটিন ভাষা থেকে এসেছে; এর অর্থ \"আমি মানি না\"।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৩৬",
+        "raw_fact": "'Veto' শব্দটি যে ভাষা থেকে এসেছে → ল্যাটিন (Veto অর্থ \"আমি মানি না\")।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_37",
+      "type": "multiple_completion",
+      "question": "জাতিসংঘ নিরাপত্তা পরিষদ সম্পর্কে—",
+      "statements": [
+        "i. মোট সদস্য সংখ্যা ১৫",
+        "ii. অস্থায়ী সদস্যপদের মেয়াদ ৩ বছর",
+        "iii. স্থায়ী সদস্য ৫টি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "জাতিসংঘ নিরাপত্তা পরিষদের সদস্য সংখ্যা ১৫, যার ৫টি স্থায়ী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৩৭",
+        "raw_fact": "জাতিসংঘের নিরাপত্তা পরিষদের সদস্য সংখ্যা → ১৫ (৫টি স্থায়ী)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_38",
+      "type": "single",
+      "question": "বাংলাদেশের মুক্তিযুদ্ধের সময় জাতিসংঘের মহাসচিব কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কুর্ট ওয়াল্ডহেইম",
+        "b": "ট্রিগভেলি",
+        "c": "উথান্ট",
+        "d": "দ্যাগ হ্যামারশোল্ড"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের মুক্তিযুদ্ধের সময় জাতিসংঘের মহাসচিব ছিলেন উথান্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৩৮",
+        "raw_fact": "বাংলাদেশের মুক্তিযুদ্ধের সময় জাতিসংঘের মহাসচিব ছিলেন → উথান্ট।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_39",
+      "type": "single",
+      "question": "জাতিসংঘ মোট কয়টি অঙ্গ সংগঠন নিয়ে গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫টি",
+        "b": "৭টি",
+        "c": "৪টি",
+        "d": "৬টি"
+      },
+      "answer": "d",
+      "explanation": "জাতিসংঘ মোট ৬টি অঙ্গ সংগঠন নিয়ে গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৩৯",
+        "raw_fact": "জাতিসংঘ মোট যতগুলো অঙ্গ সংগঠন নিয়ে গঠিত → ৬টি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_40",
+      "type": "single",
+      "question": "জাতিসংঘের কতজন মহাসচিব শান্তিতে নোবেল পুরস্কার পেয়েছেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ জন",
+        "b": "১ জন",
+        "c": "৩ জন",
+        "d": "৪ জন"
+      },
+      "answer": "a",
+      "explanation": "জাতিসংঘের ২ জন মহাসচিব শান্তিতে নোবেল পুরস্কার পেয়েছেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৪০",
+        "raw_fact": "জাতিসংঘের যতজন মহাসচিব শান্তিতে নোবেল পুরস্কার পান → ২ জন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_41",
+      "type": "single",
+      "question": "জাতিসংঘের শান্তিরক্ষী বাহিনী কত সালে শান্তিতে নোবেল পুরস্কার পায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৮৬",
+        "b": "১৯৮৮",
+        "c": "১৯৯৮",
+        "d": "২০০১"
+      },
+      "answer": "b",
+      "explanation": "জাতিসংঘের শান্তিরক্ষী বাহিনী ১৯৮৮ সালে শান্তিতে নোবেল পুরস্কার পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৪১",
+        "raw_fact": "জাতিসংঘের শান্তিরক্ষী বাহিনী শান্তিতে নোবেল পায় → ১৯৮৮ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_42",
+      "type": "single",
+      "question": "Food and Agricultural Organization (FAO)-এর সদর দপ্তর কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জেনেভা",
+        "b": "প্যারিস",
+        "c": "রোম",
+        "d": "মাদ্রিদ"
+      },
+      "answer": "c",
+      "explanation": "FAO-এর সদর দপ্তর রোমে অবস্থিত।",
+      "exam_tags": [
+        "MAT: 06-07",
+        "BCS: 29th",
+        "BCS: 23rd",
+        "BCS: 19th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৪২",
+        "raw_fact": "Food and Agricultural Organization-এর সদর দপ্তর অবস্থিত → রোমে। [MAT: 06-07; BCS: 29th, 23rd, 19th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_43",
+      "type": "single",
+      "question": "UNOPS-এর পূর্ণরূপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "United Nations Organization for Project Support",
+        "b": "United Nations Office for Peace Support",
+        "c": "United Nations Operations for Project Service",
+        "d": "United Nations Office for Project Service"
+      },
+      "answer": "d",
+      "explanation": "UNOPS-এর পূর্ণরূপ United Nations Office for Project Service।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৪৩",
+        "raw_fact": "UNOPS এর পূর্ণরূপ → United Nations Office for Project Service. [BCS: 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_44",
+      "type": "single",
+      "question": "জাতিসংঘ পর্যটন (পূর্বতন UNWTO)-এর সদর দপ্তর কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাদ্রিদ, স্পেন",
+        "b": "রোম, ইতালি",
+        "c": "জেনেভা, সুইজারল্যান্ড",
+        "d": "প্যারিস, ফ্রান্স"
+      },
+      "answer": "a",
+      "explanation": "জাতিসংঘের বিশ্ব পর্যটন সংস্থা বা জাতিসংঘ পর্যটন (পূর্বতন UNWTO)-এর সদর দপ্তর মাদ্রিদ, স্পেন।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৪৪",
+        "raw_fact": "জাতিসংঘের বিশ্ব পর্যটন সংস্থা বা জাতিসংঘ পর্যটন (পূর্বতন UNWTO) এর সদর দপ্তর → মাদ্রিদ, স্পেন। [BCS: 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_45",
+      "type": "single",
+      "question": "নিচের কোনটি জাতিসংঘের সংস্থা নয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "UNCTAD",
+        "b": "আসিয়ান আঞ্চলিক ফোরাম (ARF)",
+        "c": "UNFPA",
+        "d": "UNHCR"
+      },
+      "answer": "b",
+      "explanation": "আসিয়ান আঞ্চলিক ফোরাম (ARF) জাতিসংঘের সংস্থা নয়।",
+      "exam_tags": [
+        "BCS: 43rd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৪৫",
+        "raw_fact": "জাতিসংঘের সংস্থা নয় → আসিয়ান আঞ্চলিক ফোরাম (ARF)। [BCS: 43rd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_46",
+      "type": "single",
+      "question": "UNCHE-এর পূর্ণরূপ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউনাইটেড নেশনস কাউন্সিল অন দ্যা হিউম্যান এনভায়রনমেন্ট",
+        "b": "ইউনাইটেড নেশনস কমিশন অন দ্যা হিউম্যান এনভায়রনমেন্ট",
+        "c": "ইউনাইটেড নেশনস কনফারেন্স অন দ্যা হিউম্যান এনভায়রনমেন্ট",
+        "d": "ইউনাইটেড নেশনস কনফারেন্স অন দ্যা হিউম্যান এমপ্লয়মেন্ট"
+      },
+      "answer": "c",
+      "explanation": "UNCHE হচ্ছে ইউনাইটেড নেশনস কনফারেন্স অন দ্যা হিউম্যান এনভায়রনমেন্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৪৬",
+        "raw_fact": "UNCHE হচ্ছে → ইউনাইটেড নেশনস কনফারেন্স অন দ্যা হিউম্যান এনভায়রনমেন্ট।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_47",
+      "type": "single",
+      "question": "জাতিসংঘের মানবাধিকার কাউন্সিলের সদর দপ্তর কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউইয়র্ক",
+        "b": "দি হেগ",
+        "c": "ভিয়েনা",
+        "d": "জেনেভা"
+      },
+      "answer": "d",
+      "explanation": "জাতিসংঘের মানবাধিকার কাউন্সিলের সদর দপ্তর জেনেভায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৪৭",
+        "raw_fact": "জাতিসংঘের মানবাধিকার কাউন্সিলের সদর দপ্তর → জেনেভায়।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_48",
+      "type": "single",
+      "question": "ইউনেস্কোর (UNESCO) সদর দপ্তর কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারিস",
+        "b": "রোম",
+        "c": "জেনেভা",
+        "d": "নিউইয়র্ক"
+      },
+      "answer": "a",
+      "explanation": "ইউনেস্কোর (UNESCO) সদর দপ্তর প্যারিসে অবস্থিত।",
+      "exam_tags": [
+        "DU-D: 05-06",
+        "RU-D: 18-19"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৪৮",
+        "raw_fact": "ইউনেস্কোর (UNESCO) সদর দপ্তর/প্রধান কার্যালয় অবস্থিত → প্যারিসে। [DU-D: 05-06; RU-D: 18-19]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_49",
+      "type": "single",
+      "question": "ভৌগোলিক নির্দেশক (GI) পণ্যের স্বীকৃতি দেয় কোন সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "UNESCO",
+        "b": "WIPO",
+        "c": "UNCTAD",
+        "d": "FAO"
+      },
+      "answer": "b",
+      "explanation": "ভৌগোলিক নির্দেশক (GI) পণ্যের স্বীকৃতি দেয় WIPO।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৪৯",
+        "raw_fact": "ভৌগলিক নির্দেশক (GI) পণ্যের স্বীকৃতি দেয় → WIPO.",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_50",
+      "type": "single",
+      "question": "বিশ্বের প্রথম জাতিসংঘ শান্তিরক্ষী বাহিনী কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "UNMOGIP",
+        "b": "UNEF",
+        "c": "UNTSO",
+        "d": "UNFICYP"
+      },
+      "answer": "c",
+      "explanation": "বিশ্বের প্রথম জাতিসংঘ শান্তিরক্ষী বাহিনী UNTSO।",
+      "exam_tags": [
+        "BCS: 49th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৫০",
+        "raw_fact": "বিশ্বের প্রথম জাতিসংঘ শান্তিরক্ষী বাহিনী → UNTSO. [BCS: 49th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_51",
+      "type": "single",
+      "question": "বাংলাদেশ ও মায়ানমারের মধ্যকার রোহিঙ্গা বিষয়ে মধ্যস্থতা করছে কোন সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউএনডিপি",
+        "b": "ইউনিসেফ",
+        "c": "ইউএনএফপিএ",
+        "d": "ইউএনএইচসিআর"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশ ও মায়ানমারের মধ্যকার রোহিঙ্গা বিষয়ে মধ্যস্থতা করছে ইউএনএইচসিআর।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৫১",
+        "raw_fact": "বাংলাদেশ ও মায়ানমারের মধ্যকার রোহিঙ্গা বিষয়ে মধ্যস্থতা করছে → ইউএনএইচসিআর। [BCS: 48th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_52",
+      "type": "single",
+      "question": "জাতিসংঘের দুর্নীতিবিরোধী কনভেনশনের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "UNCAC",
+        "b": "UNCTAD",
+        "c": "UNCHE",
+        "d": "UNCLOS"
+      },
+      "answer": "a",
+      "explanation": "জাতিসংঘের দুর্নীতিবিরোধী কনভেনশনের নাম UNCAC।",
+      "exam_tags": [
+        "BCS: 44th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৫২",
+        "raw_fact": "জাতিসংঘের দুর্নীতিবিরোধী কনভেনশনের নাম → UNCAC. [BCS: 44th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_53",
+      "type": "single",
+      "question": "জাতিসংঘের কোন সংস্থা বার্ষিক বিশ্ব বিনিয়োগ প্রতিবেদন প্রকাশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "UNDP",
+        "b": "UNCTAD",
+        "c": "WTO",
+        "d": "UNIDO"
+      },
+      "answer": "b",
+      "explanation": "জাতিসংঘের সংস্থা UNCTAD বার্ষিক বিশ্ব বিনিয়োগ প্রতিবেদন প্রকাশ করে।",
+      "exam_tags": [
+        "BCS: 41st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৫৩",
+        "raw_fact": "জাতিসংঘের যে সংস্থা বার্ষিক বিশ্ব বিনিয়োগ প্রতিবেদন প্রকাশ করে → UNCTAD. [BCS: 41st]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_54",
+      "type": "single",
+      "question": "UNHCR-এর সদর দপ্তর কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউইয়র্ক",
+        "b": "ভিয়েনা",
+        "c": "জেনেভা",
+        "d": "রোম"
+      },
+      "answer": "c",
+      "explanation": "UNHCR-এর সদর দপ্তর জেনেভায়।",
+      "exam_tags": [
+        "BCS: 38th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৫৪",
+        "raw_fact": "UNHCR সদর দপ্তর → জেনেভা। [BCS: 38th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_55",
+      "type": "single",
+      "question": "UNDP কত সালে সুশাসনের সংজ্ঞা প্রবর্তন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৯০",
+        "b": "১৯৯৪",
+        "c": "১৯৯৮",
+        "d": "১৯৯৭"
+      },
+      "answer": "d",
+      "explanation": "UNDP ১৯৯৭ সালে সুশাসনের সংজ্ঞা প্রবর্তন করে।",
+      "exam_tags": [
+        "BCS: 38th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৫৫",
+        "raw_fact": "UNDP সুশাসনের সংজ্ঞা প্রবর্তন করেন → ১৯৯৭ সালে। [BCS: 38th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_56",
+      "type": "single",
+      "question": "জাতিসংঘ উন্নয়ন কর্মসূচির (UNDP) শীর্ষ পদের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রশাসক",
+        "b": "মহাপরিচালক",
+        "c": "নির্বাহী পরিচালক",
+        "d": "মহাসচিব"
+      },
+      "answer": "a",
+      "explanation": "জাতিসংঘ উন্নয়ন কর্মসূচির (UNDP) শীর্ষ পদ প্রশাসক।",
+      "exam_tags": [
+        "BCS: 36th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৫৬",
+        "raw_fact": "জাতিসংঘ উন্নয়ন কর্মসূচির (UNDP) শীর্ষ পদ → প্রশাসক। [BCS: 36th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_57",
+      "type": "multiple_completion",
+      "question": "সদর দপ্তর জেনেভায় অবস্থিত—",
+      "statements": [
+        "i. জাতিসংঘের শরণার্থী বিষয়ক হাইকমিশনার (UNHCR)",
+        "ii. জাতিসংঘের মানবাধিকার কাউন্সিল",
+        "iii. UNESCO"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "জাতিসংঘের শরণার্থী বিষয়ক হাইকমিশনার (UNHCR)-এর সদর দপ্তর জেনেভায় অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৫৭",
+        "raw_fact": "জাতিসংঘের শরণার্থী বিষয়ক হাইকমিশনার (UNHCR)-এর সদর দপ্তর অবস্থিত → জেনেভায়।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_58",
+      "type": "single",
+      "question": "জাতিসংঘের কোন অঙ্গসংস্থা জনসংখ্যা সমস্যা নিয়ে কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "UNDP",
+        "b": "UNFPA",
+        "c": "UNHCR",
+        "d": "UNICEF"
+      },
+      "answer": "b",
+      "explanation": "জাতিসংঘের অঙ্গসংস্থা UNFPA জনসংখ্যা সমস্যা নিয়ে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৫৮",
+        "raw_fact": "জাতিসংঘের যে অঙ্গসংস্থাটি জনসংখ্যা সমস্যা নিয়ে কাজ করে → UNFPA.",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_59",
+      "type": "single",
+      "question": "মানব উন্নয়ন সূচক নির্ধারণ করে কোন প্রতিষ্ঠান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "UNFPA",
+        "b": "UNCTAD",
+        "c": "UNDP",
+        "d": "UNESCO"
+      },
+      "answer": "c",
+      "explanation": "মানব উন্নয়ন সূচক নির্ধারক প্রতিষ্ঠান UNDP।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৫৯",
+        "raw_fact": "মানব উন্নয়ন সূচক নির্ধারক প্রতিষ্ঠান → UNDP.",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_60",
+      "type": "single",
+      "question": "কোনটি পূর্বে জাতিসংঘের সদস্য ছিল কিন্তু বর্তমানে সদস্য নয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভ্যাটিকান সিটি",
+        "b": "কসোভো",
+        "c": "ওয়েস্টার্ন সাহারা",
+        "d": "তাইওয়ান"
+      },
+      "answer": "d",
+      "explanation": "তাইওয়ান পূর্বে জাতিসংঘের সদস্য ছিল কিন্তু বর্তমানে সদস্য নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৬০",
+        "raw_fact": "পূর্বে জাতিসংঘের সদস্য ছিল কিন্তু বর্তমান সদস্য নয় → তাইওয়ান।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_61",
+      "type": "single",
+      "question": "জাতিসংঘের অর্থনৈতিক ও সামাজিক পরিষদের (ECOSOC) সদস্য রাষ্ট্র কতটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫৪টি",
+        "b": "৫১টি",
+        "c": "১৫টি",
+        "d": "৪৫টি"
+      },
+      "answer": "a",
+      "explanation": "জাতিসংঘের অর্থনৈতিক ও সামাজিক পরিষদের (ECOSOC) সদস্য রাষ্ট্র ৫৪টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৬১",
+        "raw_fact": "জাতিসংঘের অর্থনৈতিক ও সামাজিক পরিষদ (ECOSOC) এর সদস্য রাষ্ট্র → ৫৪ টি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_62",
+      "type": "single",
+      "question": "বাংলাদেশ সফরকারী প্রথম জাতিসংঘ মহাসচিব কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উথান্ট",
+        "b": "কুর্ট ওয়াল্ডহেইম",
+        "c": "ট্রিগভেলি",
+        "d": "অ্যান্তোনিও গুতেরেস"
+      },
+      "answer": "b",
+      "explanation": "প্রথম বাংলাদেশ সফরকারী জাতিসংঘ মহাসচিব কুর্ট ওয়াল্ডহেইম; সর্বশেষ সফর করেন ৯ম মহাসচিব অ্যান্তোনিও গুতেরেস (২০২৫)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৬২",
+        "raw_fact": "প্রথম বাংলাদেশ সফরকারি জাতিসংঘের মহাসচিব → কুর্ট ওয়াল্ডহেইম (সর্বশেষ- আন্তেনিও গুতেরেস-২০২৫)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_63",
+      "type": "single",
+      "question": "হুমায়ুন রশীদ চৌধুরী কত সালে জাতিসংঘ সাধারণ পরিষদের সভাপতিত্বের দায়িত্ব পালন করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭৯",
+        "b": "১৯৮৪",
+        "c": "১৯৮৬",
+        "d": "১৯৮৮"
+      },
+      "answer": "c",
+      "explanation": "হুমায়ুন রশীদ চৌধুরী ১৯৮৬ সালে (৪১তম অধিবেশনে) সাধারণ পরিষদের সভাপতিত্বের দায়িত্ব পালন করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৬৩",
+        "raw_fact": "হুমায়ুন রশিদ চৌধুরী সাধারণ পরিষদের সভাপতিত্বের দায়িত্ব পালন করেন → ১৯৮৬ সালে (৪১ তম অধিবেশনে)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_64",
+      "type": "single",
+      "question": "জাতিসংঘে বাংলাদেশের বর্তমান স্থায়ী প্রতিনিধি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ড. খলিলুর রহমান",
+        "b": "হুমায়ুন রশীদ চৌধুরী",
+        "c": "রাবাব ফাতিমা",
+        "d": "আইরিন জুবাইদা খান"
+      },
+      "answer": "d",
+      "explanation": "জাতিসংঘে বাংলাদেশের বর্তমান স্থায়ী প্রতিনিধি আইরিন জুবাইদা খান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৬৪",
+        "raw_fact": "জাতিসংঘে বাংলাদেশের বর্তমান স্থায়ী প্রতিনিধি → আইরিন জুবাইদা খান।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_65",
+      "type": "single",
+      "question": "আন্তর্জাতিক অপরাধ আদালত (ICC)-এর বিচারক সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৮ জন",
+        "b": "১৫ জন",
+        "c": "১০ জন",
+        "d": "২১ জন"
+      },
+      "answer": "a",
+      "explanation": "ICC-এর বিচারক সংখ্যা ১৮ জন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৬৫",
+        "raw_fact": "ICC এর বিচারক সংখ্যা → ১৮ জন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_66",
+      "type": "multiple_completion",
+      "question": "সদর দপ্তর হেগ, নেদারল্যান্ডসে অবস্থিত—",
+      "statements": [
+        "i. আন্তর্জাতিক বিচার আদালত (ICJ)",
+        "ii. আন্তর্জাতিক অপরাধ আদালত (ICC)",
+        "iii. স্থায়ী সালিশী আদালত (PCA)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ICJ, ICC ও PCA—তিনটিরই সদর দপ্তর হেগ, নেদারল্যান্ডসে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 47,
+        "fact_no": "৬৬",
+        "raw_fact": "আন্তর্জাতিক বিচার আদালত (ICJ), আন্তর্জাতিক অপরাধ আদালত (ICC) ও স্থায়ী সালিশী আদালত (PCA) এদের সদর দপ্তর → হেগ, নেদারল্যান্ডস।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_T01",
+      "type": "single",
+      "question": "জাতিসংঘের অন্তর্ভুক্ত সর্বাধিক নোবেল বিজয়ী সংস্থা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ICRC (রেডক্রস)",
+        "b": "UNHCR",
+        "c": "UNICEF",
+        "d": "জাতিসংঘ শান্তিরক্ষী বাহিনী"
+      },
+      "answer": "b",
+      "explanation": "জাতিসংঘের অন্তর্ভুক্ত সর্বাধিক নোবেল বিজয়ী সংস্থা UNHCR (২ বার); তবে বিশ্বের সর্বাধিক নোবেল বিজয়ী সংস্থা ICRC বা রেডক্রস (৩ বার)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 48,
+        "fact_no": "T-01",
+        "raw_fact": "বিশ্বের সর্বাধিক নোবেল বিজয়ী সংস্থা ICRC বা রেডক্রস (৩ বার) কিন্তু জাতিসংঘের অন্তর্ভুক্ত সর্বাধিক নোবেল বিজয়ী সংস্থা UNHCR (২ বার)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_T02",
+      "type": "multiple_completion",
+      "question": "জাতিসংঘের অন্তর্ভুক্ত সংস্থা—",
+      "statements": [
+        "i. UNCTAD",
+        "ii. বিশ্ব বাণিজ্য সংস্থা (WTO)",
+        "iii. UNHCR"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "বিশ্ব বাণিজ্য সংস্থা (WTO) জাতিসংঘের অন্তর্ভুক্ত নয়; জাতিসংঘের অন্তর্ভুক্ত বাণিজ্য ও উন্নয়ন সম্মেলন সংস্থা UNCTAD।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 48,
+        "fact_no": "T-02",
+        "raw_fact": "বিশ্ব বাণিজ্য সংস্থা (WTO) জাতিসংঘের অন্তর্ভুক্ত নয়, জাতিসংঘের অন্তর্ভুক্ত বাণিজ্য ও উন্নয়ন সম্মেলন সংস্থার নাম UNCTAD।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_T03",
+      "type": "multiple_completion",
+      "question": "জাতিসংঘের বিশ্ববিদ্যালয় সম্পর্কে—",
+      "statements": [
+        "i. জাতিসংঘ শান্তি বিশ্ববিদ্যালয় টোকিওতে অবস্থিত",
+        "ii. জাতিসংঘ বিশ্ববিদ্যালয় টোকিওতে অবস্থিত",
+        "iii. জাতিসংঘ শান্তি বিশ্ববিদ্যালয় কোস্টারিকার সানজোসেতে অবস্থিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "জাতিসংঘ বিশ্ববিদ্যালয় জাপানের রাজধানী টোকিওতে; অন্যদিকে জাতিসংঘ শান্তি বিশ্ববিদ্যালয় কোস্টারিকার রাজধানী সানজোসেতে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 48,
+        "fact_no": "T-03",
+        "raw_fact": "জাতিসংঘ বিশ্ববিদ্যালয় জাপানের রাজধানী টোকিওতে অবস্থিত; অন্যদিকে জাতিসংঘ শান্তি বিশ্ববিদ্যালয় কোস্টারিকার রাজধানী সানজোসেতে অবস্থিত।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_T04",
+      "type": "multiple_completion",
+      "question": "জাতিসংঘ প্রতিষ্ঠা সম্পর্কে—",
+      "statements": [
+        "i. সান ফ্রান্সিসকো সম্মেলনে মূল সনদে স্বাক্ষরকারী দেশ ৫০টি",
+        "ii. প্রতিষ্ঠাকালীন সদস্য দেশ ৫১টি",
+        "iii. মূল সনদ স্বাক্ষরিত হয় ২৪ অক্টোবর, ১৯৪৫"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "২৬ জুন, ১৯৪৫ সান ফ্রান্সিসকো সম্মেলনে মূল সনদে স্বাক্ষরকারী দেশ ৫০টি; কিন্তু ২৪ অক্টোবর, ১৯৪৫ প্রতিষ্ঠিত জাতিসংঘের প্রতিষ্ঠাকালীন সদস্য ৫১টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 48,
+        "fact_no": "T-04",
+        "raw_fact": "২৬ জুন, ১৯৪৫ সালে সান ফ্রান্সিসকো সম্মেলনে জাতিসংঘের মূল সনদে স্বাক্ষরকারী দেশের সংখ্যা ৫০টি; কিন্তু ২৪ অক্টোবর, ১৯৪৫ সালে প্রতিষ্ঠিত জাতিসংঘের প্রতিষ্ঠাকালীন সদস্য ৫১টি।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_T05",
+      "type": "multiple_completion",
+      "question": "১৯৮৮ সালে—",
+      "statements": [
+        "i. বাংলাদেশ জাতিসংঘের শান্তিরক্ষা মিশনে অংশগ্রহণ করে",
+        "ii. জাতিসংঘ শান্তিরক্ষা মিশন নোবেল শান্তি পুরস্কার লাভ করে",
+        "iii. বাংলাদেশ নিরাপত্তা পরিষদের অস্থায়ী সদস্য নির্বাচিত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশ ১৯৮৮ সালে জাতিসংঘের শান্তিরক্ষা মিশনে অংশগ্রহণ করে এবং একই বছর শান্তিরক্ষা মিশন নোবেল শান্তি পুরস্কার লাভ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 48,
+        "fact_no": "T-05",
+        "raw_fact": "বাংলাদেশ ১৯৮৮ সালে জাতিসংঘের শান্তিরক্ষা মিশনে অংশগ্রহণ করে, একই বছর অর্থাৎ ১৯৮৮ সালে শান্তিরক্ষা মিশন নোবেল শান্তি পুরস্কার লাভ করে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_T06",
+      "type": "single",
+      "question": "জাতিসংঘ নারী উন্নয়ন বিষয়ক তহবিল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "UN WOMEN",
+        "b": "UNFPA",
+        "c": "UNIFEM",
+        "d": "UNICEF"
+      },
+      "answer": "c",
+      "explanation": "জাতিসংঘ নারী উন্নয়ন বিষয়ক তহবিল UNIFEM; অন্যদিকে নারী উন্নয়ন বিষয়ক সংস্থা UN WOMEN।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 48,
+        "fact_no": "T-06",
+        "raw_fact": "জাতিসংঘ নারী উন্নয়ন বিষয়ক সংস্থা UN WOMEN পক্ষান্তরে, জাতিসংঘ নারী উন্নয়ন বিষয়ক তহবিল UNIFEM।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_T07",
+      "type": "single",
+      "question": "জাতিসংঘের কার্যকরী দাপ্তরিক ভাষা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬টি",
+        "b": "৩টি",
+        "c": "৪টি",
+        "d": "২টি"
+      },
+      "answer": "d",
+      "explanation": "জাতিসংঘের ভাষা ৬টি; কিন্তু কার্যকরী দাপ্তরিক ভাষা ২টি (ইংরেজি ও ফরাসি)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 48,
+        "fact_no": "T-07",
+        "raw_fact": "জাতিসংঘের ভাষা ৬টি; কিন্তু কার্যকরী দাপ্তরিক ভাষা ২টি (ইংরেজি ও ফরাসি)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_T08",
+      "type": "multiple_completion",
+      "question": "স্বাধীন দেশ অথচ জাতিসংঘের সদস্য নয়—",
+      "statements": [
+        "i. দক্ষিণ সুদান",
+        "ii. ভ্যাটিকান সিটি",
+        "iii. কসোভো"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বিশ্বে স্বাধীন দেশ ১৯৫টি, জাতিসংঘের সদস্য ১৯৩টি; স্বাধীন অথচ সদস্য নয় এমন দুটি দেশ ভ্যাটিকান সিটি ও কসোভো।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 48,
+        "fact_no": "T-08",
+        "raw_fact": "বিশ্বে স্বাধীন দেশের সংখ্যা ১৯৫ টি। কিন্তু জাতিসংঘের অন্তর্ভুক্ত দেশের সংখ্যা ১৯৩ টি। সুতরাং স্বাধীন দেশ অথচ জাতিসংঘের সদস্য নয় এমন দেশ দুটি হলো- ভ্যাটিকান সিটি ও কসোভো।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_T09",
+      "type": "multiple_completion",
+      "question": "জাতিসংঘ নিরাপত্তা পরিষদে স্থায়ী আসনের দাবিদার G-4 ভুক্ত দেশ—",
+      "statements": [
+        "i. ফ্রান্স",
+        "ii. ভারত",
+        "iii. জাপান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "G-4 হলো নিরাপত্তা পরিষদে স্থায়ী আসনের দাবিদার ৪টি দেশ—ব্রাজিল, জার্মানি, ভারত ও জাপান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 48,
+        "fact_no": "T-09",
+        "raw_fact": "G-7 হলো শিল্পোন্নত ৭টি দেশের অর্থনৈতিক জোট। কিন্তু G-4 সরাসরি কোন জোট নয় বরং জাতিসংঘের নিরাপত্তা পরিষদে স্থায়ী আসনের দাবিদার ৪টি দেশ। দেশগুলো হলো- ব্রাজিল, জার্মানি, ভারত এবং জাপান।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch05_T10",
+      "type": "multiple_completion",
+      "question": "আন্তর্জাতিক আদালত সম্পর্কে—",
+      "statements": [
+        "i. ICJ জাতিসংঘের অন্তর্ভুক্ত",
+        "ii. ICJ-এর বিচারক সংখ্যা ১৫ জন",
+        "iii. ICC-এর বিচারক সংখ্যা ১৮ জন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "জাতিসংঘের অন্তর্ভুক্ত ICJ-এর বিচারক সংখ্যা ১৫ জন; কিন্তু জাতিসংঘ বহির্ভূত ICC-এর বিচারক সংখ্যা ১৮ জন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 48,
+        "fact_no": "T-10",
+        "raw_fact": "জাতিসংঘের অন্তর্ভুক্ত আন্তর্জাতিক বিচারালয় (ICJ)-এর বিচারক সংখ্যা ১৫ জন। কিন্তু জাতিসংঘ বহির্ভূত আন্তর্জাতিক অপরাধ আদালত (ICC)-এর বিচারক সংখ্যা ১৮ জন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    }
+  ]
+}

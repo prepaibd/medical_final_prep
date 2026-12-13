@@ -1,0 +1,835 @@
+{
+ "chapter_id": "bangladesh_ch13",
+ "chapter_title": "বাংলাদেশের শিল্প ,সংস্কৃতি ও সাহিত্য",
+ "paper": "বাংলাদেশ বিষয়াবলি",
+ "facts": [
+  {
+   "fact_id": "০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সর্বপ্রথম জাদুঘর → বরেন্দ্র গবেষণা জাদুঘর রাজশাহী (১৯১০)। [DAT: 22-23; BCS: 24th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "‘আলোকিত মানুষ চাই’ যে প্রতিষ্ঠানের স্লোগান → বিশ্ব সাহিত্য কেন্দ্র (প্রতিষ্ঠাতা- আব্দুল্লাহ আবু সায়ীদ)। [DAT: 18-19; BCS: 32nd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা সেনানিবাসস্থ মুক্তিযুদ্ধ জাদুঘরের নাম → বিজয় কেতন। [MAT: 08-09; DU-D: 15-16, 08-09]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের লোকশিল্প জাদুঘর অবস্থিত → সোনারগাঁ, নারায়ণগঞ্জ। [MAT: 06-07; BCS: 31st, 22nd, 19th, 14th, 10th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মুক্তিযুদ্ধ জাদুঘরটি প্রতিষ্ঠিত হয় → ১৯৯৬ সালে। [BCS: 42nd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গম্ভীরা গান যে অঞ্চলের → চাঁপাইনবাবগঞ্জ (বৃহত্তর রাজশাহী)। [BCS: 31st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলা একাডেমির প্রথম মহাপরিচালক ছিলেন → অধ্যাপক মাযহারুল ইসলাম। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের একমাত্র কিশোরী সংশোধন প্রতিষ্ঠানটি অবস্থিত → কোনাবাড়ি। [BCS: 25th; JnU-D: 16-17]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মুক্তিযুদ্ধ জাদুঘর অবস্থিত ঢাকার → আগারগাঁও এর শেরে বাংলা নগরে অবস্থিত। [BCS: 18th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলা একাডেমির বর্তমান মহাপরিচালক → অধ্যাপক মোহাম্মদ আজম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলা একাডেমি প্রতিষ্ঠিত হয়েছিল → ১৯৫৫ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের একমাত্র জাতিতাত্ত্বিক/নৃতাত্ত্বিক জাদুঘর অবস্থিত → চট্টগ্রাম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ শিশু একাডেমি প্রতিষ্ঠিত হয় → ১৯৭৬ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'গণহত্যা জাদুঘর' অবস্থিত → খুলনার চুকনগরে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউট অবস্থিত → সেগুনবাগিচা, ঢাকা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'ধনধান্যে পুষ্প ভরা আমাদের এই বসুন্ধরা'- চরণের রচয়িতা → দ্বিজেন্দ্রলাল রায়। [MAT: 18-19]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলা কার্টুন সিরিজ 'মীনা' যার সৃষ্টি → মুস্তাফা মনোয়ার। [MAT: 14-15]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জীবন থেকে নেয়া চলচ্চিত্রটির পরিচালক → জহির রায়হান। [BCS: 39th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সময় গেলে সাধন হবে না, আমার ঘরের চাবি পরের হাতে-গানটির রচয়িতা → লালন শাহ্। [BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জীবনঢুলী → একটি চলচ্চিত্রের নাম। [BCS: 35th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিখ্যাত চিত্রকর্ম 'তিন কন্যা'-এর চিত্রকর → কামরুল হাসান। [BCS: 35th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "শিল্পী জয়নুল আবেদীন সংগ্রহশালাটি → ময়মনসিংহে। [BCS: 33rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গম্ভীরা যে অঞ্চলের সংগীত → চাপাইনবাবগঞ্জ (বৃহত্তর রাজশাহী)। [BCS: 31st, 12th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'মনপুরা-৭০' → একটি চিত্রকর্ম (শিল্পী- জয়নুল আবেদীন)। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের যে শিল্পী দুর্ভিক্ষের ছবি এঁকে বিখ্যাত হন → জয়নুল আবেদিন। [BCS: 20th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'নবান্ন' যার চিত্রকর্ম → জয়নুল আবেদিন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নৌকা বাইচে পরিবেশিত গানের নাম → সারি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "চটকা, ভাওয়াইয়া → রংপুর অঞ্চলের গান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জারি গান → ঢাকা ও ময়মনসিংহ অঞ্চলের।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'এই জানোয়ারদের হত্যা করতে হবে' শিরোনামে বিখ্যাত পোস্টারটি এঁকেছিলেন → কামরুল হাসান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'মোদের গরব, মোদের আশা, আ-মরি বাংলা ভাষা' গানের রচয়িতা → অতুল প্রসাদ সেন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কাজী নজরুল ইসলাম যে ছবিতে অভিনয় করেছিলেন → ধ্রুব।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দুর্ভিক্ষের ওপর 'ম্যাডোনা ৪৩' ছবিটি এঁকেছেন → জয়নুল আবেদীন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্ববরেণ্য সঙ্গীতজ্ঞ আলি আকবর খাঁ-র পিতা → আলাউদ্দিন খাঁ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'সংগ্রাম' চিত্রকর্মের শিল্পী → জয়নুল আবেদীন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্যঙ্গচিত্রশিল্পী বা কার্টুনিস্ট হিসেবে অধিক পরিচিত → রফিকুন্নবী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভাটিয়ালি বাংলাদেশের যে অঞ্চলের গান → ময়মনসিংহ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের রণ-সংগীতের রচয়িতা → কাজী নজরুল ইসলাম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "শিল্পী এস. এম সুলতান কর্তৃক স্থাপিত শিশু প্রতিষ্ঠানটির নাম → শিশু স্বর্গ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা-ময়মনসিংহ অঞ্চলের ঐতিহ্যবাহী নৃত্যের নাম → জারি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সবচেয়ে বড় গণমাধ্যম নিয়ন্ত্রক সংস্থা → প্রেস কাউন্সিল। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'ঢাকা প্রকাশ' সাপ্তাহিক পত্রিকাটির প্রথম সম্পাদক → কৃষ্ণচন্দ্র মজুমদার। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে পত্রিকাটির প্রকাশনা উপলক্ষ্যে রবীন্দ্রনাথ ঠাকুর আশীর্বাণী পাঠিয়েছিলেন → ধূমকেতু। [BCS: 44th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'ঢাকা প্রকাশ' সাপ্তাহিক পত্রিকাটির সম্পাদক → কৃষ্ণচন্দ্র মজুমদার। [BCS: 40th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাসস হলো → একটি সংবাদ সংস্থা। [BCS: 11th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভারতবর্ষে প্রকাশিত প্রথম সংবাদপত্র কোনটি → বেঙ্গল গেজেট।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কাজী নজরুল ইসলাম সম্পাদিত পত্রিকা → লাঙ্গল, নবযুগ ধূমকেতু।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ভূখণ্ড থেকে প্রথম প্রকাশিত সংবাদপত্র → রংপুর বার্তাবহ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলা ভাষার প্রথম সাময়িক পত্র → দিগ্‌দর্শন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভানুসিংহ যার ছদ্মনাম → রবীন্দ্রনাথ ঠাকুর। [DAT: 20-21]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কাজী নজরুল ইসলামের উপন্যাস → মৃত্যুক্ষুধা, বাঁধনহারা, কুহেলিকা। [DAT: 17-18]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সোজন বাদিয়ার ঘাট, নকশী কাথার মাঠ, রাখালী → জসীম উদ্দিন। [MAT: 16-17]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিদ্রোহী কবি কাজী নজরুল ইসলাম কর্তৃক রচিত → অগ্নিবীণা। [MAT: 15-16]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কবিগুরু রবীন্দ্রনাথ ঠাকুরের 'কালের যাত্রা' নাটকটি উৎসর্গ করেন → শরৎচন্দ্র চট্টোপাধ্যায়। [MAT: 09-10]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কবি/সাহিত্যিকের সঠিক ছদ্মনাম → শেখ আজিজুর রহমান: শওকত ওসমান। [DAT: 08-09]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কাজী নজরুলের 'ধূমকেতু' প্রথম প্রকাশিত হয় → ১৯২২। [DAT: 05-06]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রথম বাঙ্গালি মুসলিম কবি → শাহ্ মুহম্মদ সগীর। [MAT: 03-04]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দীনবন্ধু মিত্রের 'নীলদর্পণ' নাটকটি ইংরেজিতে অনুবাদ করেন → মাইকেল মধুসূদন। [BCS: 46th, 40th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বীরবল যে লেখকের ছদ্মনাম → প্রমথ চৌধুরী। [BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "রবীন্দ্রনাথ ঠাকুরের 'গীতাঞ্জলি'র ইংরেজি অনুবাদ করেন → রবীন্দ্রনাথ ঠাকুর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "চিলেকোঠার সেপাই ও খোয়াবনামা উপন্যাসের লেখক → আখতারুজ্জামান ইলিয়াস।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে কবিতা রচনার কারণে কাজী নজরুল ইসলামের কারাদণ্ড হয় → আনন্দময়ীর আগমনে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলা ছাপার অক্ষরের জনক → চার্লস উইলকিন্স।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সাহিত্যিক সব্যসাচী লেখক হিসেবে পরিচিত → সৈয়দ শামসুল হক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নাগরিক কবি বলা হয় → শামসুর রাহমান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "রবীন্দ্রনাথ যে নাটকটি কাজী নজরুল ইসলামকে উৎসর্গ করেন → বসন্ত।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'নীললোহিত' যার ছদ্মনাম → সুনীল গঙ্গোপাধ্যায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ধূমকেতু যার ছদ্মনাম ছিল → কাজী নজরুল ইসলাম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কৃষ্ণগহবর নিয়ে যে বাঙালি বিজ্ঞানী গবেষণা করেছেন → জামাল নজরুল ইসলাম। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নভেরা আহমেদ ছিলেন একজন → ভাস্কর। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রথম বাংলাদেশি এভারেস্ট বিজয়ী মুসা ইব্রাহীম মাউন্ট এভারেস্ট শৃঙ্গে আরোহণ করেন → ২০১০ সালে। [BCS: 32nd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ পল্লী উন্নয়ন একাডেমি/ বার্ডের (BARD) প্রতিষ্ঠাতা → আখতার হামিদ খান। [BCS: 22nd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মহিলাদের মধ্যে বাংলাদেশের প্রথম এভারেস্ট বিজয়ী → নিশাত মজুমদার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলা একাডেমির মূল মিলনায়তনটি যার নামে → আব্দুল করিম সাহিত্য বিশারদ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "অভ্র কী-বোর্ড তৈরি করেন → মেহেদী হাসান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সর্বশেষ প্রত্নতাত্ত্বিক নিদর্শন আবিষ্কৃত হয়েছে → সর্বশেষ প্রত্নতাত্ত্বিক নিদর্শন হলো মুন্সীগঞ্জ জেলার টঙ্গীবাড়ী উপজেলার নটেশ্বর বৌদ্ধ মন্দির। আর সম্প্রতি ২০০ বছরের পুরানো মুদ্রা পাওয়া গেছে আখাউড়ার গঙ্গানগরে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'ভোজ বিহার' অবস্থিত → কুমিল্লায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'আনন্দ বিহার' অবস্থিত → ময়নামতিতে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'ওয়ারী-বটেশ্বর' যে জেলায় অবস্থিত → নরসিংদী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'মহামুনির বিহার' অবস্থিত → চট্টগ্রামের রাউজানে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে দু'টি 'War Cemetery'/ কমনওয়েলথ সমাধি রয়েছে। এ দু'টির অবস্থান → চট্টগ্রাম ও কুমিল্লা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'ভাসু বিহার' যে প্রত্নতাত্ত্বিক নিদর্শনের সঙ্গে জড়িত → মহাস্থানগড়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সবচেয়ে প্রাচীন বিহার → সীতাকোট বিহার (দিনাজপুর)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-01",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বাংলাদেশের প্রথম জাদুঘর 'বরেন্দ্র গবেষণা জাদুঘর' যা ১৯১০ সালে স্থাপিত হয়; অপর দিকে জাতীয় জাদুঘর শাহবাগে স্থাপিত হয় ১৯১৩ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-02",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "অবস্থানঃ মুক্তিযুদ্ধ জাদুঘর- আগারগাঁও, ঢাকা; লোকশিল্প জাদুঘর- সোনারগাঁও, নারায়ণগঞ্জ; জাতিতাত্ত্বিক জাদুঘর- আগ্রাবাদ, চট্টগ্রাম; বাংলাদেশ প্রত্নতত্ত্ব জাদুঘর- মহাস্থানগড়, বগুড়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-03",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "সোমপুর বিহার অবস্থিত নওগাঁ জেলায়; শালবন বিহার ও আনন্দ বিহার অবস্থিত কুমিল্লা জেলায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-04",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বড় কাটরা নির্মাণ করেন শাহ সুজা অন্যদিকে ছোট কাটরা নির্মাণ করেন শায়েস্তা খান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-05",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বাংলা ভাষার প্রথম সাময়িকপত্র-দিকদর্শন আবার বাংলা ভাষার প্রথম সাপ্তাহিক সংবাদপত্র সমাচার দর্পণ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-06",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বাংলা সাহিত্যের প্রথম উপন্যাস প্যারীচাঁদ মিত্রের 'আলালের ঘরের দুলাল' অন্যদিকে প্রথম স্বার্থক উপন্যাস বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের দুর্গেশনন্দিনী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-07",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "একুশের প্রথম উপন্যাস 'আরেক ফাল্গুন' আবার একুশের প্রথম নাটক 'কবর'।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-08",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "কাজী নজরুল ইসলাম পরিচালিত চলচ্চিত্র 'ধূপছায়া' অন্যদিকে কাজী নজরুল ইসলাম অভিনীত চলচ্চিত্র 'ধ্রুব'।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-09",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "চটকা ও ভাওয়াইয়া- রংপুর অঞ্চলের গান; ভাটিয়ালী, লেটো- ময়মনসিংহ অঞ্চলের গান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  }
+ ]
+}

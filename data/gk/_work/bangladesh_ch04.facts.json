@@ -1,0 +1,790 @@
+{
+ "chapter_id": "bangladesh_ch04",
+ "chapter_title": "পাকিস্তান আমলে বাংলাদেশ",
+ "paper": "বাংলাদেশ বিষয়াবলি",
+ "facts": [
+  {
+   "fact_id": "০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "\"আমার ভাই এর রক্তে রাঙানো একুশে ফেব্রুয়ারি\" – এ গানের প্রথম সুরকার → আবদুল লতিফ (বর্তমান- আলতাফ মাহমুদ)। [MAT: 22-23]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "একাত্তরপূর্ব পাকিস্তানের মোট জনসংখ্যার মাতৃভাষা বাংলা ছিল → ৫৬%। [DAT: 22-23]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলা একাডেমির মূল ভবনের নাম → বর্ধমান হাউজ। [MAT: 19-20; BCS: 22nd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশের বাহিরে নির্মিত ১ম শহীদ মিনার → লন্ডন, যুক্তরাজ্য (১৯৯৭)। [BCS: 50th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯৫২ সালের ভাষা আন্দোলনে নেতৃস্থানীয় ভূমিকা পালন করে সাংস্কৃতিক সংগঠন → 'তমুদ্দুন মজলিস'। তমুদ্দুন মজলিস এর প্রতিষ্ঠাতা অধ্যাপক আবুল কাশেম ঢাকা বিশ্ববিদ্যালয়ের যে বিভাগের শিক্ষক ছিলেন → পদার্থ বিজ্ঞান। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের ২১শে ফেব্রুয়ারির শহিদ দিবসকে 'আন্তর্জাতিক মাতৃভাষা দিবস' হিসেবে স্বীকৃতি প্রদান করে → ইউনেস্কো। [BCS: 48th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পাকিস্তান সরকার বাংলাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেয় → ১৯৫৬। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভাষা আন্দোলনের আঁতুড়ঘর বলা হয় → তমদ্দুন মজলিশ সংগঠনকে [BCS: 47th]।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সর্বদলীয় কেন্দ্রীয় রাষ্ট্রভাষা সংগ্রাম পরিষদ এর আহ্বায়ক → কাজী গোলাম মাহবুব। [BCS: 45th, 36th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'সর্বদলীয় রাষ্ট্রভাষা সংগ্রাম কমিটি' গঠিত হয় → ৩১ জানুয়ারি, ১৯৫২ সালে। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে দেশ বাংলাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে → সিয়েরা লিয়ন। [BCS: 44th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি' গানটির রচয়িতা → আব্দুল গাফফার চৌধুরী। [BCS: 44th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'তমদ্দুন মজলিশ' প্রতিষ্ঠা করেন → আবুল কাশেম (১ সেপ্টেম্বর, ১৯৪৭)। [BCS: 44th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯৪৮-১৯৫২ সালের ভাষা আন্দোলনের সময় 'ভাষা দিবস' হিসেবে যে দিনটি পালন করা হতো → ১১ই মার্চ। [BCS: 42nd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভাষা আন্দোলনের সময় পাকিস্তানের প্রধানমন্ত্রী ছিলেন → খাজা নাজিম উদ্দীন। [BCS: 41st, 13th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলা ভাষাকে পাকিস্তান গণপরিষদ অন্যতম রাষ্ট্রভাষা হিসাবে স্বীকৃতি দেয় → ৯ মে ১৯৫৪। [BCS: 36th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পাকিস্তানের গণপরিষদে উর্দুর পাশাপাশি বাংলাকে রাষ্ট্রভাষা করার দাবি জানিয়েছিলেন → ধীরেন্দ্রনাথ দত্ত। [BCS: 35th, 24th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২১শে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করে → UNESCO (১৯৯৯ সালে)। [BCS: 34th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভাষা আন্দোলনের স্মৃতি শহিদ মিনারের স্থপতি → শিল্পী হামিদুর রহমান। [BCS: 27th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পাকিস্তানের প্রথম প্রধানমন্ত্রী → লিয়াকত আলী খান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাঙালি জাতীয়তাবাদের মূলভিত্তি হলো → ভাষা ও সংস্কৃতি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলা একাডেমিতে ভাষা আন্দোলনের শহীদদের স্মরণে নির্মিত ভাস্কর্যের নাম → মোদের গরব (ভাস্কর- অখিল পাল)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯৫২ সালের ২১ ফেব্রুয়ারি দিনটি ছিল ফাল্গুন মাসের → ৮ তারিখ (বৃহস্পতিবার)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলা রাষ্ট্রভাষা হিসেবে পাকিস্তানের সাংবিধানিক স্বীকৃতি লাভ করে → ১৯৫৬ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভাষা আন্দোলনের নাটক → কবর (মুনীর চৌধুরী)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জহির রায়হানের 'আরেক ফাল্গুন' উপন্যাসটির পটভূমি হলো → একুশে ফেব্রুয়ারির ভাষা আন্দোলন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভাষা শহিদ আবুল বরকত ঢাকা বিশ্ববিদ্যালয়ের যে বিভাগের ছাত্র ছিলেন → রাষ্ট্রবিজ্ঞান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "\"ওরা আমার মুখের ভাষা কাইড়া নিতে চায়\"– গানটির রচয়িতা → আব্দুল লতিফ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বের প্রথম ভাষা জাদুঘর → ঢাকা, বাংলাদেশ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২১ ফেব্রুয়ারি প্রথম শহিদ দিবস পালিত হয় → ১৯৫৩ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউট অবস্থিত → সেগুনবাগিচা, ঢাকা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভাষা আন্দোলনের মুখপাত্র ছিল → সাপ্তাহিক সৈনিক পত্রিকা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভাষা আন্দোলনে প্রথম শহিদ → রফিকউদ্দিন আহমদ (জগন্নাথ বিশ্ববিদ্যালয়)",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভাষা আন্দোলনে সর্বকনিষ্ঠ শহিদ → অহিউল্লাহ (মাত্র ৮/৯ বছর বয়সে)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রথম শহিদ মিনার নির্মাণ করা হয় → ২৩ ফেব্রুয়ারি ১৯৫২।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রথম শহিদ মিনারের স্থপতি → ডা. বদরুল আলম ও ডা. সাঈদ হায়দার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রথম নির্মাণকৃত শহিদ মিনার উদ্বোধন করা হয় → ২৪ ফেব্রুয়ারি ১৯৫২।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বর্তমান কেন্দ্রীয় শহিদ মিনারটি উদ্বোধন করেন → ২১ ফেব্রুয়ারি ১৯৬৩ সালে (শহিদ বরকতের মা উদ্বোধন করেন)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "\"ভুলব না, ভুলব না, একুশে ফেব্রুয়ারি\"- গানটির গীতিকার → গাজীউল হক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "\"ভুলব না, ভুলব না, একুশে ফেব্রুয়ারি\"- গানটির সুরকার → নিজামুল হক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'কবর' নাটকটি প্রথম মঞ্চস্থ হয় → ২১ ফেব্রুয়ারি ১৯৫৩ (ঢাকা কেন্দ্রীয় কারাগারে)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২১শে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা স্বীকৃতি দেয় → ইউনেস্কো, ১৯৯৯ সালের ১৭ নভেম্বর (৩০ তম অধিবেশনে)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পূর্ব বাংলা ভাষা কমিটির সভাপতি ছিলেন → মাওলানা আকরাম খাঁ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সরকারি উদ্যোগে দেশের বাহিরে প্রথম শহীদ মিনার নির্মিত হয় → টোকিও, জাপান (২০০৫)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "একুশের প্রথম চলচ্চিত্র → জীবন থেকে নেয়া (জহির রায়হান)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "একুশের প্রথম কবিতা → কাঁদতে আসিনি ফাঁসির দাবী নিয়ে এসেছি, রচয়িতা- মাহবুবুল আলম চৌধুরী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে \"গণঅভ্যুত্থান দিবস\" পালিত হয় → ২৪ জানুয়ারি (শহিদ আসাদ দিবস)। [MAT: 23-24]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯৬৯ সালের ১৫ ফেব্রুয়ারি বিচারাধীন থাকা অবস্থায় অত্যন্ত নিষ্ঠুরভাবে জেলখানায় পাকিস্তানিরা হত্যা করে → সার্জেন্ট জহুরুল হককে। [DAT: 10-11]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আসাদুজ্জামান আসাদ পুলিশের গুলিতে শহিদ হন → ২০ জানুয়ারি ১৯৬৯। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯৫৪ সালের যুক্তফ্রন্ট নির্বাচনে যুক্তফ্রন্ট জয়ী হয় → ২২৩ টি আসনে। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কাগমারি সম্মেলন অনুষ্ঠিত হয় → সন্তোষে (১৯৫৭)। [BCS: 41st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আগরতলা ষড়যন্ত্র মামলার আসামি ছিলেন → ৩৫ জন। [BCS: 40th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯৫৪ সালের পূর্ববাংলা প্রাদেশিক পরিষদ নির্বাচনে যুক্ত ছিলেন না → নবাব স্যার সলিমুল্লাহ। [BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২১ দফার ১ নং দফা → বাংলাকে পাকিস্তানের অন্যতম রাষ্ট্রভাষা করা। [BCS: 28th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যুক্তফ্রন্ট গঠিত হয় → ১৯৫৩ সালের ৪ ডিসেম্বর, নির্বাচন হয় ১৯৫৪।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যুক্তফ্রন্টের ২১ দফার খসড়া প্রণয়ন করেন → আবুল মনসুর আহমদ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যুক্তফ্রন্টে রাজনৈতিক দলের সংখ্যা → চার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯৫৪ সালে যুক্তফ্রন্টের নির্বাচনের পর পূর্ব বাংলার মুখ্যমন্ত্রী হয়েছিলেন → এ কে ফজলুল হক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পূর্ব বাংলার নাম যে সালে পূর্ব পাকিস্তান রাখা হয় → ১৯৫৬।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঐতিহাসিক 'কাগমারি সম্মেলন' (১৯৫৭) এর নেতৃত্বে দেন → মওলানা ভাসানী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পাকিস্তানের প্রথম প্রেসিডেন্ট ছিলেন → ইস্কান্দার মীর্জা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পাকিস্তানে প্রথম সামরিক শাসন জারি হয় → ১৯৫৮ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মৌলিক গণতন্ত্র চালু করেন → আইয়ুব খান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আগরতলা ষড়যন্ত্র মামলা দায়ের করা হয় → জানুয়ারি ১৯৬৮।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আগরতলা মামলা প্রত্যাহার করা হয় → ২২ ফেব্রুয়ারি ১৯৬৯।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯৬৯ সালে সর্বদলীয় ছাত্রসংগ্রাম পরিষদের কর্মসূচি ছিল → ১১ দফা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'আসাদের শার্ট' কবিতাটির রচয়িতা → শামসুর রাহমান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আসাদ গেট যে স্মৃতি রক্ষার্থে নির্মিত → ১৯৬৯ সালের গণ-অভ্যুত্থান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "উনসত্তরের গণ-অভ্যুত্থানের পটভূমিতে রচিত উপন্যাস → চিলেকোঠার সেপাই।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ড. শামসুজ্জোহাকে হত্যা করা হয় → ১৮ ফেব্রুয়ারি ১৯৬৯।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মুক্তিযুদ্ধের প্রথম শহীদ বুদ্ধিজীবী → অধ্যাপক ড. শামসুজ্জোহা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পূর্ব পাকিস্তানের নাম বাংলাদেশ হয় → ৫ ডিসেম্বর ১৯৬৯।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে কমিশনের রিপোর্ট প্রকাশের পর শিক্ষা আন্দোলন হয় → ১৯৬২ সালে শরিফ শিক্ষা কমিশন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯৬২ শিক্ষা আন্দোলনে শহিদ → ওয়াহিউল্লাহ, মোস্তাফা ও বাবুল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-01",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "ভাষা আন্দোলনের প্রেক্ষিতে গড়ে উঠা প্রথম সংগঠন তমদ্দুন মজলিস (২ সেপ্টেম্বর, ১৯৪৭)। আর ভাষা আন্দোলনের ফলে সৃষ্ট প্রথম প্রতিষ্ঠান বাংলা একাডেমি (৩ ডিসেম্বর, ১৯৫৫)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-02",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "ইউনেস্কো ২১ ফেব্রুয়ারিকে আর্ন্তজাতিক মাতৃভাষা দিবস হিসেবে স্বীকৃতি দেয় ১৯৯৯ সালের ১৭ নভেম্বর। কিন্তু ২১ ফেব্রুয়ারি আর্ন্তজাতিক মাতৃভাষা দিবস হিসেবে প্রথম উদযাপন করা হয় ২০০০ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-03",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "পাকিস্তান গণপরিষদ বাংলাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেয় ১৯৫৪ সালের ৯ মে। আর পাকিস্তান জাতীয় পরিষদ উর্দুর পাশাপাশি বাংলাকে রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেয় ১৯৫৬ সালের ১৬ ফেব্রুয়ারি, (সাংবিধানিক স্বীকৃতি ১৯৫৬ সালের ২৯ ফেব্রুয়ারি)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-04",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "আর্ন্তজাতিক মাতৃভাষা দিবস ২১ শে ফেব্রুয়ারি। কিন্তু বাঙালির প্রথম ভাষা দিবস ছিল ১১ মার্চ (১৯৪৮ থেকে ১৯৫২ পর্যন্ত সময়কালে)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-05",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "গীতিকার আবদুল গাফফার চৌধুরীর 'আমার ভাইয়ের রক্তের রাঙানো একুশে ফেব্রুয়ারি ...' গানটির প্রথম সুরকার- আব্দুল লতিফ এবং বর্তমান সুরকার আলতাফ মাহমুদ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-06",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "২০ জানুয়ারি- শহীদ আসাদ দিবস; ২৪ জানুয়ারি গণঅভ্যুত্থান দিবস। আর ৫ আগস্ট 'জুলাই গণঅভ্যুত্থান দিবস'।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-07",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "ভাষা আন্দোলনের সময় ঢাবির ভিসি ছিলেন ড. সৈয়দ মোয়াজ্জেম হোসেন। কিন্তু মুক্তিযুদ্ধের সময় ঢাবির ভিসি ছিলেন বিচারপতি আবু সাঈদ চৌধুরী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-08",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "অবিভক্ত বাংলার প্রথম মুখ্যমন্ত্রী ছিলেন শেরে বাংলা এ.কে. ফজলুল হক (১৯৩৭)। আর পূর্ব বাংলায় প্রথম মুখ্যমন্ত্রী ছিলেন খাজা নাজিমুদ্দীন (১৯৪৭)। অন্যদিকে অবিভক্ত বাংলার সর্বশেষ মুখ্যমন্ত্রী হোসেন শহিদ সোহরাওয়ার্দী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-09",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বাংলা একাডেমি প্রাঙ্গনে বইমেলার সূচনা হয় ১৯৭৮ সালে। কিন্তু 'অমর একুশে গ্রন্থমেলা' নামকরণ করা হয় ১৯৮৪ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-10",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "৬ দফা ঘোষণা করা হয় ১৯৬৬ সালের ৫ ফেব্রুয়ারি। কিন্তু আনুষ্ঠানিকভাবে ৬ দফা ঘোষণা করা হয় ১৯৬৬ সালের ২ মার্চ। তবে ৬ দফা দিবস হিসেবে পালিত হয় ৭ জুন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-11",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "৬৯ এর গণঅভ্যুত্থানের প্রথম শহীদ 'শহীদ আসাদ' (২০ জানুয়ারি ১৯৬৯) এবং জুলাই গণঅভ্যুত্থানের প্রথম শহীদ 'শহীদ আবু সাঈদ' (১৬ জুলাই ২০২৪)",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-12",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "যুক্তফ্রন্টের প্রধান রাজনৈতিক দল ছিল আওয়ামী মুসলিমলীগ। কিন্তু মুখ্যমন্ত্রী ছিলেন কৃষক-শ্রমিক পার্টির নেতা শেরে বাংলা এ.কে. ফজলুল হক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-13",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "অবিভক্ত বাংলার শেষ গভর্নর ছিলেন স্যার ফ্রেডরিক বারোজ। আর পূর্ব বাংলার প্রথম গভর্নর ছিলেন ফ্রেডরিক চালমার্স বোর্ন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  }
+ ]
+}

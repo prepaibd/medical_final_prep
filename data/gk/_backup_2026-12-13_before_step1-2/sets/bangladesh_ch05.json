@@ -1,0 +1,4572 @@
+{
+  "chapter_id": "bangladesh_ch05",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "বাংলাদেশ বিষয়াবলি",
+  "chapter_no": 5,
+  "chapter_title": "বাংলাদেশের মহান মুক্তিযুদ্ধ",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_bangladesh_ch05_01",
+      "type": "single",
+      "question": "বাংলাদেশের পতাকা প্রথম উত্তোলন করা হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩ মার্চ ১৯৭১",
+        "b": "২৩ মার্চ ১৯৭১",
+        "c": "২৬ মার্চ ১৯৭১",
+        "d": "২ মার্চ ১৯৭১"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের পতাকা প্রথম উত্তোলন করা হয় ২ মার্চ ১৯৭১।",
+      "exam_tags": [
+        "MAT: 21-22",
+        "BCS: 12th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "০১",
+        "raw_fact": "বাংলাদেশের পতাকা প্রথম উত্তোলন করা হয় → ২ মার্চ ১৯৭১। [MAT: 21-22; BCS: 12th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_02",
+      "type": "single",
+      "question": "জাতীয় সংগীতের সাথে প্রথম জাতীয় পতাকা উত্তোলন করা হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭ মার্চ ১৯৭১",
+        "b": "২ মার্চ ১৯৭১",
+        "c": "২৬ মার্চ ১৯৭১",
+        "d": "৩ মার্চ ১৯৭১"
+      },
+      "answer": "d",
+      "explanation": "জাতীয় সংগীতের সাথে প্রথম জাতীয় পতাকা উত্তোলন করা হয় ৩ মার্চ ১৯৭১।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "০২",
+        "raw_fact": "জাতীয় সংগীতের সাথে প্রথম জাতীয় পতাকা উত্তোলন করা হয় → ৩ মার্চ ১৯৭১।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_03",
+      "type": "single",
+      "question": "গাজীপুরে মুক্তিযুদ্ধের প্রথম সশস্ত্র প্রতিরোধ হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭ মার্চ ১৯৭১",
+        "b": "১৯ মার্চ ১৯৭১",
+        "c": "২৫ মার্চ ১৯৭১",
+        "d": "২ মার্চ ১৯৭১"
+      },
+      "answer": "b",
+      "explanation": "মুক্তিযুদ্ধের প্রথম সশস্ত্র প্রতিরোধ হয় ১৯ মার্চ ১৯৭১, গাজীপুরে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "০৩",
+        "raw_fact": "মুক্তিযুদ্ধের প্রথম সশস্ত্র প্রতিরোধ হয় → ১৯ মার্চ ১৯৭১ (গাজীপুরে)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_04",
+      "type": "single",
+      "question": "১৯৭১ সালের ২৫ মার্চ রাতে পাকিস্তানি সামরিক অভিযানের সংকেত নাম কী ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপারেশন সার্চলাইট",
+        "b": "অপারেশন বিগ বার্ড",
+        "c": "অপারেশন ক্লোজডোর",
+        "d": "অপারেশন জ্যাকপট"
+      },
+      "answer": "a",
+      "explanation": "২৫ মার্চ ১৯৭১ রাতের পাকিস্তানি সামরিক অভিযানের সংকেত নাম অপারেশন সার্চলাইট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "০৪",
+        "raw_fact": "১৯৭১ সালের ২৫ শে মার্চ রাতে পাকিস্তানি সামরিক অভিযানের সংকেত নাম → অপারেশন সার্চলাইট।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_05",
+      "type": "single",
+      "question": "'অপারেশন সার্চলাইট' কী ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুক্তিবাহিনীর প্রথম সশস্ত্র প্রতিরোধ",
+        "b": "বাঙালি হত্যার নীল নকশা",
+        "c": "পাকিস্তানি জাহাজে নৌ-কমান্ডোদের অভিযান",
+        "d": "অবৈধ অস্ত্র জমা নেওয়ার অভিযান"
+      },
+      "answer": "b",
+      "explanation": "অপারেশন সার্চলাইট ছিল বাঙালি হত্যার নীল নকশা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "০৫",
+        "raw_fact": "অপারেশন সার্চলাইট → বাঙালি হত্যার নীল নকশা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_06",
+      "type": "single",
+      "question": "অপারেশন সার্চলাইটের বিরুদ্ধে প্রথম প্রতিরোধ গড়ে তোলে কারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইপিআর ও পুলিশ",
+        "b": "আনসার ও মুজাহিদ",
+        "c": "ছাত্র ও শিক্ষক",
+        "d": "ক্র্যাক প্লাটুন ও নৌ-কমান্ডো"
+      },
+      "answer": "a",
+      "explanation": "অপারেশন সার্চলাইটের বিরুদ্ধে প্রথম প্রতিরোধ গড়ে তোলে ইপিআর ও পুলিশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "০৬",
+        "raw_fact": "অপারেশন সার্চ লাইটের বিরুদ্ধে প্রথম প্রতিরোধ গড়েন → ইপিআর ও পুলিশ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_07",
+      "type": "single",
+      "question": "ঢাকা বিশ্ববিদ্যালয়ের ছাত্র হত্যার প্রতিবাদে পদত্যাগকারী উপাচার্য কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ড. গোবিন্দ চন্দ্র দেব",
+        "b": "অধ্যাপক ইউসুফ আলী",
+        "c": "সৈয়দ নজরুল ইসলাম",
+        "d": "বিচারপতি আবু সাঈদ চৌধুরী"
+      },
+      "answer": "d",
+      "explanation": "ছাত্র হত্যার প্রতিবাদে পদত্যাগকারী উপাচার্য বিচারপতি আবু সাঈদ চৌধুরী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "০৭",
+        "raw_fact": "ঢাকা বিশ্ববিদ্যালয়ের ছাত্র হত্যার প্রতিবাদে পদত্যাগকারী উপাচার্য → বিচারপতি আবু সাঈদ চৌধুরী।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_08",
+      "type": "single",
+      "question": "তৎকালীন মেজর জিয়াউর রহমান কোন বেতার কেন্দ্র থেকে বাংলাদেশের স্বাধীনতা ঘোষণা করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিলেট বেতার কেন্দ্র",
+        "b": "ঢাকা বেতার কেন্দ্র",
+        "c": "খুলনা বেতার কেন্দ্র",
+        "d": "কালুরঘাট বেতার কেন্দ্র"
+      },
+      "answer": "d",
+      "explanation": "মেজর জিয়াউর রহমান কালুরঘাট বেতার কেন্দ্র থেকে স্বাধীনতা ঘোষণা করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "০৮",
+        "raw_fact": "তৎকালীন মেজর জিয়াউর রহমান যে বেতার কেন্দ্র থেকে বাংলাদেশের স্বাধীনতা ঘোষণা করেন → কালুরঘাট বেতার কেন্দ্র।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_09",
+      "type": "multiple_completion",
+      "question": "মুক্তিযুদ্ধের প্রথম শহীদ হিসেবে পরিচিত—",
+      "statements": [
+        "i. শঙ্কু সমজদার",
+        "ii. ল্যান্স নায়েক মুন্সি আব্দুর রউফ",
+        "iii. ফারুক ইকবাল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মুক্তিযুদ্ধের প্রথম শহীদ শঙ্কু সমজদার/ ফারুক ইকবাল; মুন্সি আব্দুর রউফ বীরশ্রেষ্ঠদের মধ্যে প্রথম শহীদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "০৯",
+        "raw_fact": "মুক্তিযুদ্ধের প্রথম শহীদ → শঙ্কু সমজদার/ ফারুক ইকবাল।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_10",
+      "type": "single",
+      "question": "গণপ্রজাতন্ত্রী বাংলাদেশের অস্থায়ী সরকার শপথ গ্রহণ করে কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১১ এপ্রিল, ১৯৭১",
+        "b": "১৭ এপ্রিল, ১৯৭১",
+        "c": "২৬ মার্চ, ১৯৭১",
+        "d": "১০ এপ্রিল, ১৯৭১"
+      },
+      "answer": "b",
+      "explanation": "অস্থায়ী সরকার শপথ গ্রহণ করে ১৭ এপ্রিল, ১৯৭১।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "১০",
+        "raw_fact": "গণপ্রজাতন্ত্রী বাংলাদেশের অস্থায়ী সরকার শপথ গ্রহণ করেন → ১৭ এপ্রিল, ১৯৭১। [DAT: 20-21]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_11",
+      "type": "single",
+      "question": "কোন বিদেশি মিশনে বাংলাদেশের পতাকা প্রথম উত্তোলন করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কলকাতা",
+        "b": "দিল্লি",
+        "c": "আগরতলা",
+        "d": "লন্ডন"
+      },
+      "answer": "a",
+      "explanation": "বিদেশি মিশনে বাংলাদেশের পতাকা প্রথম উত্তোলন করা হয় কলকাতায়।",
+      "exam_tags": [
+        "MAT: 08-09"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "১১",
+        "raw_fact": "যে বিদেশি মিশনে বাংলাদেশের পতাকা প্রথম উত্তোলন করা হয় → কলকাতা। [MAT: 08-09]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_12",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধকালে কলকাতার ৮ নং থিয়েটার রোডে 'বাংলাদেশ বাহিনী' গঠন করা হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৭ এপ্রিল ১৯৭১",
+        "b": "১৮ এপ্রিল ১৯৭১",
+        "c": "১১ এপ্রিল ১৯৭১",
+        "d": "১০ এপ্রিল ১৯৭১"
+      },
+      "answer": "c",
+      "explanation": "৮ নং থিয়েটার রোডে 'বাংলাদেশ বাহিনী' গঠন করা হয় ১১ এপ্রিল ১৯৭১।",
+      "exam_tags": [
+        "BCS: 41st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "১২",
+        "raw_fact": "মুক্তিযুদ্ধকালে কলকাতার ৮ নং থিয়েটার রোডে 'বাংলাদেশ বাহিনী' গঠন করা হয় → ১১ এপ্রিল ১৯৭১। [BCS: 41st]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_13",
+      "type": "single",
+      "question": "আনুষ্ঠানিকভাবে স্বাধীনতার ঘোষণাপত্র জারি হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০ এপ্রিল ১৯৭১",
+        "b": "১১ এপ্রিল ১৯৭১",
+        "c": "২৬ মার্চ ১৯৭১",
+        "d": "১৭ এপ্রিল ১৯৭১"
+      },
+      "answer": "a",
+      "explanation": "স্বাধীনতার ঘোষণাপত্র আনুষ্ঠানিকভাবে জারি হয় ১০ এপ্রিল ১৯৭১।",
+      "exam_tags": [
+        "BCS: 22nd",
+        "BCS: 14th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "১৩",
+        "raw_fact": "আনুষ্ঠানিকভাবে স্বাধীনতার ঘোষণাপত্র জারি হয় → ১০ এপ্রিল ১৯৭১। [BCS: 22nd, 14th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_14",
+      "type": "single",
+      "question": "বাংলাদেশ গণপ্রজাতন্ত্রের ঘোষণা হয়েছিল কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬ ডিসেম্বর ১৯৭১",
+        "b": "১৭ এপ্রিল ১৯৭১",
+        "c": "১১ এপ্রিল ১৯৭১",
+        "d": "২৬ মার্চ ১৯৭১"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশ গণপ্রজাতন্ত্রের ঘোষণা হয়েছিল ১৭ এপ্রিল ১৯৭১।",
+      "exam_tags": [
+        "BCS: 10th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "১৪",
+        "raw_fact": "বাংলাদেশ গণপ্রজাতন্ত্রের ঘোষণা হয়েছিল → ১৭ এপ্রিল ১৯৭১। [BCS: 10th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_15",
+      "type": "single",
+      "question": "বাংলাদেশের স্বাধীনতার ঘোষণাপত্রের শিরোনাম কী ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Instrument of Surrender",
+        "b": "The Liberation of Bangladesh",
+        "c": "The Declaration of Independence",
+        "d": "The Proclamation of Independence"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের স্বাধীনতার ঘোষণাপত্রের শিরোনাম ছিল The Proclamation of Independence।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "১৫",
+        "raw_fact": "বাংলাদেশের স্বাধীনতার ঘোষণাপত্রের শিরোনাম ছিল → The Proclamation of Independence।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_16",
+      "type": "multiple_completion",
+      "question": "যে দুইটি দেশের স্বাধীনতার ঘোষণাপত্র রয়েছে—",
+      "statements": [
+        "i. ভারত",
+        "ii. বাংলাদেশ",
+        "iii. যুক্তরাষ্ট্র"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "স্বাধীনতার ঘোষণাপত্র রয়েছে বাংলাদেশ ও যুক্তরাষ্ট্রের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "১৬",
+        "raw_fact": "যে দুইটি দেশের স্বাধীনতার ঘোষণাপত্র রয়েছে → বাংলাদেশ ও যুক্তরাষ্ট্র।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_17",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধ চলাকালে প্রবাসী বাংলাদেশ সরকারের অস্থায়ী সচিবালয় (সদর দপ্তর) কোথায় ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেলঘর, আগরতলা",
+        "b": "মেহেরপুর",
+        "c": "থিয়েটার রোড, কলকাতা",
+        "d": "তেলিয়াপাড়া, হবিগঞ্জ"
+      },
+      "answer": "c",
+      "explanation": "প্রবাসী সরকারের অস্থায়ী সচিবালয় ছিল কলকাতার থিয়েটার রোডে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "১৭",
+        "raw_fact": "মুক্তিযুদ্ধ চলাকালীন সময়ে প্রবাসী গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের অস্থায়ী সচিবালয় (সদর দপ্তর) ছিল → থিয়েটার রোড, কলকাতা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_18",
+      "type": "multiple_completion",
+      "question": "বিচারপতি আবু সাঈদ চৌধুরী—",
+      "statements": [
+        "i. ছাত্র হত্যার প্রতিবাদে ঢাকা বিশ্ববিদ্যালয়ের উপাচার্য পদ থেকে পদত্যাগ করেন",
+        "ii. বহির্বিশ্বে ও জাতিসংঘে বাংলাদেশ কূটনৈতিক মিশনের প্রধান ছিলেন",
+        "iii. বাংলাদেশের স্বাধীনতার ঘোষণাপত্র প্রথম পাঠ করেন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "বিচারপতি আবু সাঈদ চৌধুরী বহির্বিশ্বে ও জাতিসংঘে কূটনৈতিক মিশনের প্রধান ছিলেন; ঘোষণাপত্র প্রথম পাঠ করেন অধ্যাপক ইউসুফ আলী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "১৮",
+        "raw_fact": "বহির্বিশ্বে ও জাতিসংঘে বাংলাদেশ কূটনৈতিক মিশনের প্রধান ছিলেন → বিচারপতি আবু সাঈদ চৌধুরী।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_19",
+      "type": "single",
+      "question": "বাংলাদেশের স্বাধীনতার ঘোষণাপত্র প্রথম পাঠ করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রুপ ক্যাপ্টেন এ কে খন্দকার",
+        "b": "বিচারপতি আবু সাঈদ চৌধুরী",
+        "c": "এম আর আখতার মুকুল",
+        "d": "অধ্যাপক ইউসুফ আলী"
+      },
+      "answer": "d",
+      "explanation": "স্বাধীনতার ঘোষণাপত্র প্রথম পাঠ করেন অধ্যাপক ইউসুফ আলী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "১৯",
+        "raw_fact": "প্রথম বাংলাদেশের স্বাধীনতার ঘোষণাপত্র পাঠ করেন → অধ্যাপক ইউসুফ আলী।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_20",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম অস্থায়ী সরকার কোথায় গঠিত হয়েছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আগরতলা",
+        "b": "মেহেরপুর",
+        "c": "যশোর",
+        "d": "হবিগঞ্জ"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের প্রথম অস্থায়ী সরকার মেহেরপুরে গঠিত হয়েছিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "২০",
+        "raw_fact": "বাংলাদেশের প্রথম অস্থায়ী সরকার গঠিত হয়েছিল → মেহেরপুর।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_21",
+      "type": "single",
+      "question": "প্রবাসী বাংলাদেশ সরকারের সর্বদলীয় উপদেষ্টা পরিষদের সভাপতি কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাওলানা আব্দুল হামিদ খান ভাসানী",
+        "b": "অধ্যাপক ইউসুফ আলী",
+        "c": "বিচারপতি আবু সাঈদ চৌধুরী",
+        "d": "জেঃ আতাউল গণি ওসমানী"
+      },
+      "answer": "a",
+      "explanation": "সর্বদলীয় উপদেষ্টা পরিষদের সভাপতি ছিলেন মাওলানা আব্দুল হামিদ খান ভাসানী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "২১",
+        "raw_fact": "প্রবাসী বাংলাদেশ সরকারের সর্বদলীয় উপদেষ্টা পরিষদের সভাপতি ছিলেন → মাওলানা আব্দুল হামিদ খান ভাসানী।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_22",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধের সময় নৌ-কমান্ডো গঠিত হয় কোন সেক্টরে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এগারো নম্বর সেক্টর",
+        "b": "এক নম্বর সেক্টর",
+        "c": "দশ নম্বর সেক্টর",
+        "d": "দুই নম্বর সেক্টর"
+      },
+      "answer": "c",
+      "explanation": "মুক্তিযুদ্ধের সময় নৌ-কমান্ডো গঠিত হয় দশ নম্বর সেক্টরে।",
+      "exam_tags": [
+        "DAT: 22-23",
+        "BCS: 39th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "২২",
+        "raw_fact": "মুক্তিযুদ্ধের সময় নৌ-কমান্ডো গঠিত হয় → দশ নম্বর সেক্টর। [DAT: 22-23; BCS: 39th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_23",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধের সময় কোন সেক্টরে নিয়মিত সেক্টর কমান্ডার ছিলেন না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেক্টর ২",
+        "b": "সেক্টর ৯",
+        "c": "সেক্টর ১০",
+        "d": "সেক্টর ১১"
+      },
+      "answer": "c",
+      "explanation": "সেক্টর ১০-এ কোনো নিয়মিত সেক্টর কমান্ডার ছিলেন না।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "২৩",
+        "raw_fact": "আমাদের মুক্তিযুদ্ধের সময় যে সেক্টরে নিয়মিত সেক্টর কমান্ডার ছিলেন না → সেক্টর ১০। [DAT: 21-22]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_24",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধকালে পাকিস্তানি জাহাজের উপর মুক্তিযোদ্ধাদের অভিযানের নাম কী ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপারেশন সার্চলাইট",
+        "b": "অপারেশন জ্যাকপট",
+        "c": "অপারেশন বিগ বার্ড",
+        "d": "অপারেশন ক্লোজডোর"
+      },
+      "answer": "b",
+      "explanation": "পাকিস্তানি জাহাজের উপর মুক্তিযোদ্ধাদের অভিযানের নাম অপারেশন জ্যাকপট।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "২৪",
+        "raw_fact": "মুক্তিযুদ্ধকালে পাকিস্তানি জাহাজের উপর মুক্তিযোদ্ধাদের অভিযানের নাম ছিল → অপারেশন জ্যাকপট। [MAT: 20-21]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_25",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধের সময় ঢাকা কোন সেক্টরের অধীনে ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এগারো নম্বর সেক্টর",
+        "b": "সাত নম্বর সেক্টর",
+        "c": "এক নম্বর সেক্টর",
+        "d": "দুই নম্বর সেক্টর"
+      },
+      "answer": "d",
+      "explanation": "মুক্তিযুদ্ধের সময় ঢাকা দুই নম্বর সেক্টরের অধীনে ছিল।",
+      "exam_tags": [
+        "DAT: 20-21",
+        "BCS: 45th",
+        "BCS: 18th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "fact_no": "২৫",
+        "raw_fact": "মুক্তিযুদ্ধের সময়ে ঢাকা যে সেক্টরের অধীনে ছিলো → দুই নম্বর সেক্টর। [DAT: 20-21; BCS: 45th, 18th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_26",
+      "type": "single",
+      "question": "স্বাধীনতা যুদ্ধের সময় বাংলাদেশকে কয়টি সেক্টরে বিভক্ত করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১১টি সেক্টরে",
+        "b": "১২টি সেক্টরে",
+        "c": "১০টি সেক্টরে",
+        "d": "৬৪টি সেক্টরে"
+      },
+      "answer": "a",
+      "explanation": "স্বাধীনতা যুদ্ধের সময় বাংলাদেশকে ১১টি সেক্টরে বিভক্ত করা হয়।",
+      "exam_tags": [
+        "MAT: 19-20",
+        "MAT: 05-06",
+        "BCS: 29th",
+        "BCS: 23rd",
+        "BCS: 22nd",
+        "BCS: 20th",
+        "BCS: 19th",
+        "BCS: 15th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "২৬",
+        "raw_fact": "স্বাধীনতা যুদ্ধের সময় বাংলাদেশকে বিভক্ত করা হয় → ১১টি সেক্টরে। [MAT: 19-20, 05-06; BCS: 29th, 23rd, 22nd, 20th, 19th, 15th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_27",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধে ক্যাপ্টেন আব্দুল হালিম চৌধুরীর দ্বারা গঠিত আঞ্চলিক বাহিনীর আওতাধীন এলাকা ছিল না কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কালিয়াকৈর",
+        "b": "হরিরামপুর",
+        "c": "সিঙ্গাইর",
+        "d": "সাটুরিয়া"
+      },
+      "answer": "a",
+      "explanation": "ক্যাপ্টেন আব্দুল হালিম চৌধুরীর আঞ্চলিক বাহিনীর আওতাধীন এলাকা ছিল না কালিয়াকৈর।",
+      "exam_tags": [
+        "BCS: 50th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "২৭",
+        "raw_fact": "মুক্তিযুদ্ধে ক্যাপ্টেন আব্দুল হালিম চৌধুরীর দ্বারা গঠিত আঞ্চলিক বাহিনীর আওতাধীন এলাকা ছিল না → কালিয়াকৈর। [BCS: 50th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_28",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম প্রধান সেনাপতি কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লে. কর্নেল এম এ রব",
+        "b": "খালেদ মোশাররফ",
+        "c": "গ্রুপ ক্যাপ্টেন এ কে খন্দকার",
+        "d": "জেঃ আতাউল গণি ওসমানী"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের প্রথম প্রধান সেনাপতি ছিলেন জেঃ আতাউল গণি ওসমানী।",
+      "exam_tags": [
+        "BCS: 33rd",
+        "BCS: 29th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "২৮",
+        "raw_fact": "বাংলাদেশের প্রথম প্রধান সেনাপতি ছিলেন → জেঃ আতাউল গণি ওসমানী। [BCS: 33rd, 29th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_29",
+      "type": "single",
+      "question": "বাংলাদেশের স্বাধীনতা যুদ্ধে চিফ অব স্টাফের দায়িত্ব পালন করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জেঃ আতাউল গণি ওসমানী",
+        "b": "লে. কর্নেল এম এ রব",
+        "c": "গ্রুপ ক্যাপ্টেন এ কে খন্দকার",
+        "d": "জিয়াউর রহমান"
+      },
+      "answer": "b",
+      "explanation": "স্বাধীনতা যুদ্ধে চিফ অব স্টাফের দায়িত্ব পালন করেন লে. কর্নেল এম এ রব।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "২৯",
+        "raw_fact": "বাংলাদেশের স্বাধীনতা যুদ্ধে চিফ অব স্টাফের দায়িত্ব পালন করেন → লে. কর্নেল এম এ রব।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_30",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধে K-ফোর্সের প্রধান কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেজর রফিকুল ইসলাম",
+        "b": "জিয়াউর রহমান",
+        "c": "খালেদ মোশাররফ",
+        "d": "কে এম শফিউল্লাহ"
+      },
+      "answer": "c",
+      "explanation": "মুক্তিযুদ্ধে K-ফোর্সের প্রধান ছিলেন খালেদ মোশাররফ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৩০",
+        "raw_fact": "মুক্তিযুদ্ধে K-ফোর্সের প্রধান ছিলেন → খালেদ মোশাররফ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_31",
+      "type": "multiple_completion",
+      "question": "মুক্তিযুদ্ধে জিয়াউর রহমান—",
+      "statements": [
+        "i. জেড ফোর্স ব্রিগেডের প্রধান ছিলেন",
+        "ii. ১ নং সেক্টরের কমান্ডার ছিলেন",
+        "iii. ১১ নং সেক্টরের কমান্ডার ছিলেন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "জিয়াউর রহমান জেড ফোর্সের প্রধান এবং ১ ও ১১ নং সেক্টরের কমান্ডার ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৩১",
+        "raw_fact": "বাংলাদেশের মুক্তিযুদ্ধের জেড ফোর্স ব্রিগেডের প্রধান ছিলেন → জিয়াউর রহমান (তিনি ১ এবং ১১ নং সেক্টরের কমান্ডার ছিলেন)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_32",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধের একমাত্র নারী কমান্ডার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিতারা বেগম",
+        "b": "কাঁকন বিবি",
+        "c": "তারামন বিবি",
+        "d": "আশালতা বৈদ্য"
+      },
+      "answer": "d",
+      "explanation": "মুক্তিযুদ্ধের একমাত্র নারী কমান্ডার আশালতা বৈদ্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৩২",
+        "raw_fact": "মুক্তিযুদ্ধের একমাত্র নারী কমান্ডারের নাম → আশালতা বৈদ্য।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_33",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধের স্মৃতিবিজড়িত তেলিয়াপাড়া কোন জেলায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রাহ্মণবাড়িয়া",
+        "b": "সিলেট",
+        "c": "হবিগঞ্জ",
+        "d": "মৌলভীবাজার"
+      },
+      "answer": "c",
+      "explanation": "মুক্তিযুদ্ধের স্মৃতিবিজড়িত তেলিয়াপাড়া হবিগঞ্জ জেলায় অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৩৩",
+        "raw_fact": "মুক্তিযুদ্ধের স্মৃতিবিজড়িত তেলিয়াপাড়া যে জেলায় অবস্থিত → হবিগঞ্জ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_34",
+      "type": "multiple_completion",
+      "question": "মুক্তিযুদ্ধের সময় সারাদেশকে ভাগ করা হয়—",
+      "statements": [
+        "i. ১১টি সেক্টরে",
+        "ii. ৬৪টি সাব সেক্টরে",
+        "iii. ৬০টি সাব সেক্টরে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "মুক্তিযুদ্ধের সময় দেশকে ১১টি সেক্টর ও ৬৪টি সাব সেক্টরে ভাগ করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৩৪",
+        "raw_fact": "মুক্তিযুদ্ধের সময় সারাদেশে সাব সেক্টরে ভাগ করা হয় → ৬৪টি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_35",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধে ১ নং সেক্টর কোন এলাকা নিয়ে গঠিত ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চট্টগ্রাম",
+        "b": "ঢাকা",
+        "c": "খুলনা",
+        "d": "রাজশাহী"
+      },
+      "answer": "a",
+      "explanation": "মুক্তিযুদ্ধে ১ নং সেক্টর ছিল চট্টগ্রাম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৩৫",
+        "raw_fact": "কোনটি মুক্তিযুদ্ধে ১ নং সেক্টর ছিল → চট্টগ্রাম।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_36",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধ সবচেয়ে দীর্ঘস্থায়ী হয়েছিল কোন সেক্টরে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ নম্বর সেক্টরে",
+        "b": "২ নম্বর সেক্টরে",
+        "c": "৭ নম্বর সেক্টরে",
+        "d": "১১ নম্বর সেক্টরে"
+      },
+      "answer": "b",
+      "explanation": "মুক্তিযুদ্ধ সবচেয়ে দীর্ঘস্থায়ী হয়েছিল ২ নম্বর সেক্টরে (ঢাকা)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৩৬",
+        "raw_fact": "মুক্তিযুদ্ধ সবচেয়ে দীর্ঘস্থায়ী হয়েছিল → ২ নম্বর সেক্টরে (ঢাকা)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_37",
+      "type": "multiple_completion",
+      "question": "মুক্তিযুদ্ধে সেক্টর ২-এর অধীনে ছিল—",
+      "statements": [
+        "i. গেরিলা দল 'ক্র্যাক প্লাটুন'",
+        "ii. রাজশাহী",
+        "iii. ঢাকা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ক্র্যাক প্লাটুন ও ঢাকা ছিল সেক্টর ২-এর অধীনে; রাজশাহী ছিল সেক্টর ৭-এর অধীনে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৩৭",
+        "raw_fact": "১৯৭১ সালের মুক্তিযুদ্ধে বিখ্যাত গেরিলা দল 'ক্র্যাক প্লাটুন' যে সেক্টরের অধীনে ছিল → সেক্টর ২।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_38",
+      "type": "single",
+      "question": "শহিদ মুক্তিযোদ্ধা শাফি ইমাম রুমী মুক্তিবাহিনীর কোন গেরিলা দলের সদস্য ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুজিব বাহিনী",
+        "b": "জিয়া বাহিনী",
+        "c": "কাদেরিয়া বাহিনী",
+        "d": "ক্র্যাক প্লাটুন"
+      },
+      "answer": "d",
+      "explanation": "শাফি ইমাম রুমী ক্র্যাক প্লাটুনের সদস্য ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৩৮",
+        "raw_fact": "শহিদ মুক্তিযোদ্ধা শাফি ইমাম রুমী মুক্তিবাহিনীর যে গেরিলা দলের সদস্য ছিলেন → ক্র্যাক প্লাটুন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_39",
+      "type": "single",
+      "question": "মেজর সি. আর. দত্ত মুক্তিযুদ্ধের কত নম্বর সেক্টরের কমান্ডার ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬",
+        "b": "৪",
+        "c": "৫",
+        "d": "৩"
+      },
+      "answer": "b",
+      "explanation": "মেজর সি. আর. দত্ত ৪ নম্বর সেক্টরের কমান্ডার ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৩৯",
+        "raw_fact": "মেজর সি. আর. দত্ত মুক্তিযুদ্ধের যে সেক্টরের কমান্ডার ছিলেন → ৪।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_40",
+      "type": "single",
+      "question": "উইং কমান্ডার এম. কে. বাশার মুক্তিযুদ্ধে কোন সেক্টরের কমান্ডার ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেক্টর ৬",
+        "b": "সেক্টর ৮",
+        "c": "সেক্টর ৭",
+        "d": "সেক্টর ৪"
+      },
+      "answer": "a",
+      "explanation": "উইং কমান্ডার এম. কে. বাশার ৬ নং সেক্টরের কমান্ডার ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৪০",
+        "raw_fact": "উইং কমান্ডার এম. কে. বাশার মুক্তিযুদ্ধে যে সেক্টরের কমান্ডার ছিলেন → সেক্টর ৬।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_41",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধের সময় রাজশাহী কোন সেক্টরের অধীনে ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেক্টর-২",
+        "b": "সেক্টর-৮",
+        "c": "সেক্টর-৭",
+        "d": "সেক্টর-৬"
+      },
+      "answer": "c",
+      "explanation": "মুক্তিযুদ্ধের সময় রাজশাহী ৭ নং সেক্টরের অধীনে ছিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৪১",
+        "raw_fact": "মুক্তিযুদ্ধের সময় রাজশাহী যে সেক্টরের অধীনে ছিল → সেক্টর-৭।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_42",
+      "type": "multiple_completion",
+      "question": "মুক্তিযুদ্ধের ১০ নং সেক্টর—",
+      "statements": [
+        "i. মাদার্স প্লাটুন নামে পরিচিত",
+        "ii. মুক্তিযুদ্ধের একমাত্র ব্যতিক্রমী সেক্টর",
+        "iii. এ সেক্টরে নিয়মিত সেক্টর কমান্ডার ছিলেন না"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "১০ নং সেক্টর ছিল একমাত্র ব্যতিক্রমী সেক্টর, যেখানে নিয়মিত কমান্ডার ছিলেন না; মাদার্স প্লাটুন বলা হয় ১১ নং সেক্টরকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৪২",
+        "raw_fact": "মুক্তিযুদ্ধের একমাত্র ব্যতিক্রমী সেক্টর → ১০ নং।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_43",
+      "type": "multiple_completion",
+      "question": "মুক্তিযুদ্ধের ১১ নং সেক্টর—",
+      "statements": [
+        "i. মাদার্স প্লাটুন নামে পরিচিত",
+        "ii. বীর প্রতীক তারামন বিবি এ সেক্টরে যুদ্ধ করেন",
+        "iii. জিয়াউর রহমান এ সেক্টরের কমান্ডার ছিলেন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "১১ নং সেক্টরকে মাদার্স প্লাটুন বলা হয়; তারামন বিবি এ সেক্টরে যুদ্ধ করেন এবং জিয়াউর রহমান এর কমান্ডার ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৪৩",
+        "raw_fact": "মুক্তিযুদ্ধের মাদার্স প্লাটুন বলা হয় → ১১ নং সেক্টর।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_44",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধের সর্বকনিষ্ঠ সেক্টর কমান্ডার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেজর সি. আর. দত্ত",
+        "b": "খালেদ মোশাররফ",
+        "c": "মেজর রফিকুল ইসলাম",
+        "d": "উইং কমান্ডার এম. কে. বাশার"
+      },
+      "answer": "c",
+      "explanation": "সর্বকনিষ্ঠ সেক্টর কমান্ডার ছিলেন মেজর রফিকুল ইসলাম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৪৪",
+        "raw_fact": "সর্বকনিষ্ঠ সেক্টর কমান্ডার → মেজর রফিকুল ইসলাম।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_45",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধে সুন্দরবন এলাকায় সক্রিয় ছিল কোন বাহিনী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাদেরিয়া বাহিনী",
+        "b": "জিয়া বাহিনী",
+        "c": "ক্র্যাক প্লাটুন",
+        "d": "হেমায়েত বাহিনী"
+      },
+      "answer": "b",
+      "explanation": "মুক্তিযুদ্ধে সুন্দরবন এলাকায় সক্রিয় ছিল জিয়া বাহিনী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৪৫",
+        "raw_fact": "মুক্তিযুদ্ধে সুন্দরবন এলাকায় সক্রিয় ছিল → জিয়া বাহিনী।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_46",
+      "type": "multiple_completion",
+      "question": "১৯৭১ সালে বাংলাদেশের নৌ কমান্ডোদের পরিচালিত অভিযান—",
+      "statements": [
+        "i. অপারেশন জ্যাকপট নামে পরিচিত",
+        "ii. পাকিস্তানি জাহাজের উপর পরিচালিত হয়",
+        "iii. মুক্তিযুদ্ধের পর অবৈধ অস্ত্র জমা নেওয়ার অভিযান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "নৌ কমান্ডোদের পাকিস্তানি জাহাজের উপর পরিচালিত অভিযান অপারেশন জ্যাকপট নামে পরিচিত; অবৈধ অস্ত্র জমার অভিযান অপারেশন ক্লোজডোর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৪৬",
+        "raw_fact": "১৯৭১ সালে মুক্তিযুদ্ধের সময় বাংলাদেশের নৌ কমান্ডোদের পরিচালিত অভিযান পরিচিত → অপারেশন জ্যাকপট।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_47",
+      "type": "single",
+      "question": "পাকিস্তানী সেনাবাহিনীর হাতে শহিদদের মধ্যে দার্শনিক ছিলেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জ্যোতির্ময় গুহঠাকুরতা",
+        "b": "শহীদুল্লাহ কায়সার",
+        "c": "মুনীর চৌধুরী",
+        "d": "ড. গোবিন্দ চন্দ্র দেব"
+      },
+      "answer": "d",
+      "explanation": "পাকিস্তানী বাহিনীর হাতে শহিদ দার্শনিক ছিলেন ড. গোবিন্দ চন্দ্র দেব।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৪৭",
+        "raw_fact": "পাকিস্তানী সেনাবাহিনীর হাতে শহিদদের মধ্যে দার্শনিক ছিলেন → ড. গোবিন্দ চন্দ্র দেব। [MAT: 22-23]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_48",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধকালে বাংলাদেশে সর্ববৃহৎ গণহত্যাটি কোথায় হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চুকনগর, খুলনা",
+        "b": "জিঞ্জিরা, ঢাকা",
+        "c": "রায়ের বাজার, ঢাকা",
+        "d": "রাজারবাগ, ঢাকা"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশে সর্ববৃহৎ গণহত্যাটি হয় খুলনার চুকনগরে।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৪৮",
+        "raw_fact": "বাংলাদেশে সর্ববৃহৎ গণহত্যাটি হয় → চুকনগর, খুলনা। [MAT: 21-22]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_49",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধকালীন বুদ্ধিজীবীদের ওপর ব্যাপক হত্যাকাণ্ড সংঘটিত হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬ ডিসেম্বর, ১৯৭১",
+        "b": "৬ ডিসেম্বর, ১৯৭১",
+        "c": "১৫ ডিসেম্বর, ১৯৭১",
+        "d": "১৪ ডিসেম্বর, ১৯৭১"
+      },
+      "answer": "d",
+      "explanation": "বুদ্ধিজীবীদের ওপর ব্যাপক হত্যাকাণ্ড সংঘটিত হয় ১৪ ডিসেম্বর, ১৯৭১।",
+      "exam_tags": [
+        "BCS: 36th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৪৯",
+        "raw_fact": "মুক্তিযুদ্ধকালীন বুদ্ধিজীবীদের ওপর ব্যাপক হত্যাকাণ্ড সংঘটিত হয় → ১৪ ডিসেম্বর, ১৯৭১। [BCS: 36th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_50",
+      "type": "single",
+      "question": "শহিদ বুদ্ধিজীবী দিবস কবে পালন করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৪ ডিসেম্বর",
+        "b": "১৬ ডিসেম্বর",
+        "c": "১ ডিসেম্বর",
+        "d": "২৫ মার্চ"
+      },
+      "answer": "a",
+      "explanation": "শহিদ বুদ্ধিজীবী দিবস পালন করা হয় ১৪ ডিসেম্বর।",
+      "exam_tags": [
+        "BCS: 13rd",
+        "BCS: 11th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৫০",
+        "raw_fact": "শহিদ বুদ্ধিজীবী দিবস কবে পালন করা হয় → ১৪ ডিসেম্বর। [BCS: 13rd, 11th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_51",
+      "type": "single",
+      "question": "শহিদ সেলিনা পারভীন পেশায় কী ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভাস্কর",
+        "b": "সাংবাদিক",
+        "c": "দার্শনিক",
+        "d": "চিকিৎসক"
+      },
+      "answer": "b",
+      "explanation": "শহিদ সেলিনা পারভীন ছিলেন সাংবাদিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৫১",
+        "raw_fact": "শহিদ সেলিনা পারভীন ছিলেন → সাংবাদিক।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_52",
+      "type": "single",
+      "question": "'৭১-এর ঘাতক দালাল নির্মূল কমিটি'র প্রধান নেতৃত্বদানকারী কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুফিয়া কামাল",
+        "b": "এম আর আখতার মুকুল",
+        "c": "জাহানারা ইমাম",
+        "d": "আশালতা বৈদ্য"
+      },
+      "answer": "c",
+      "explanation": "৭১-এর ঘাতক দালাল নির্মূল কমিটির প্রধান নেতৃত্বদানকারী ছিলেন জাহানারা ইমাম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৫২",
+        "raw_fact": "৭১-এর ঘাতক দালাল নির্মূল কমিটির প্রধান নেতৃত্বদানকারী ছিলেন → জাহানারা ইমাম।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_53",
+      "type": "single",
+      "question": "১৯৭১ সালের ১৬ ডিসেম্বর পাক বাহিনীর আত্মসমর্পণের সময় মুক্তি বাহিনীর প্রতিনিধিত্ব করেছিলেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লে. কর্নেল এম এ রব",
+        "b": "গ্রুপ ক্যাপ্টেন এ কে খন্দকার",
+        "c": "খালেদ মোশাররফ",
+        "d": "জেঃ আতাউল গণি ওসমানী"
+      },
+      "answer": "b",
+      "explanation": "আত্মসমর্পণের সময় মুক্তি বাহিনীর প্রতিনিধিত্ব করেন গ্রুপ ক্যাপ্টেন এ কে খন্দকার।",
+      "exam_tags": [
+        "BCS: 22nd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৫৩",
+        "raw_fact": "১৯৭১ সালের ১৬ ডিসেম্বর পাক বাহিনীর আত্মসমর্পণের সময় মুক্তি বাহিনীর প্রতিনিধিত্ব করেছিলেন → গ্রুপ ক্যাপ্টেন এ কে খন্দকার। [BCS: 22nd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_54",
+      "type": "single",
+      "question": "১৯৭১ সালের ১৬ ডিসেম্বর পাকিস্তানি বাহিনী কোথায় আত্মসমর্পণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঢাকা বিশ্ববিদ্যালয় প্রাঙ্গণ",
+        "b": "পল্টন ময়দান",
+        "c": "তৎকালীন রেসকোর্স ময়দান",
+        "d": "ঢাকা সেনানিবাস"
+      },
+      "answer": "c",
+      "explanation": "পাকিস্তানি বাহিনী আত্মসমর্পণ করে তৎকালীন রেসকোর্স ময়দানে (বর্তমান সোহরাওয়ার্দী উদ্যান)।",
+      "exam_tags": [
+        "BCS: 20th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৫৪",
+        "raw_fact": "১৯৭১ সালের ১৬ ডিসেম্বর পাকিস্তানি বাহিনী আত্মসমর্পণ করে → তৎকালীন রেসকোর্স ময়দানে (বর্তমান সোহরাওয়ার্দী উদ্যান)। [BCS: 20th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_55",
+      "type": "multiple_completion",
+      "question": "১৬ ডিসেম্বর ১৯৭১ আত্মসমর্পণ দলিলে স্বাক্ষর করেন—",
+      "statements": [
+        "i. লে. জেনারেল আমির আব্দুল্লাহ খান নিয়াজী",
+        "ii. লে. জেনারেল জগজিৎ সিং অরোরা",
+        "iii. গ্রুপ ক্যাপ্টেন এ কে খন্দকার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "আত্মসমর্পণ দলিলে স্বাক্ষর করেন নিয়াজী (পাকিস্তান) ও জগজিৎ সিং অরোরা (মিত্রবাহিনী); এ কে খন্দকার বাংলাদেশের পক্ষে প্রতিনিধিত্ব করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৫৫",
+        "raw_fact": "আত্মসমর্পণ দলিলে স্বাক্ষর করেন → পাকিস্তানের পক্ষে লে. জেনারেল আমির আব্দুল্লাহ খান নিয়াজী এবং মিত্রবাহিনীর পক্ষে লে.জেনারেল জগজিৎ সিং অরোরা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_56",
+      "type": "single",
+      "question": "পাকিস্তানি বাহিনীর আত্মসমর্পণ দলিলের শিরোনাম কী ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Instrument of Surrender",
+        "b": "Instrument of Accession",
+        "c": "The Proclamation of Independence",
+        "d": "Simla Agreement"
+      },
+      "answer": "a",
+      "explanation": "আত্মসমর্পণ দলিলের শিরোনাম ছিল Instrument of Surrender।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৫৬",
+        "raw_fact": "আত্মসমর্পণ দলিলের শিরোনাম ছিলো → Instrument of Surrender.",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_57",
+      "type": "single",
+      "question": "১৬ ডিসেম্বর, ১৯৭১ দিনটি কী বার ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বুধবার",
+        "b": "সোমবার",
+        "c": "শুক্রবার",
+        "d": "বৃহস্পতিবার"
+      },
+      "answer": "d",
+      "explanation": "১৬ ডিসেম্বর, ১৯৭১ দিনটি ছিল বৃহস্পতিবার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৫৭",
+        "raw_fact": "১৬ ডিসেম্বর, ১৯৭১ দিনটি যে বার ছিল → বৃহস্পতিবার।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_58",
+      "type": "single",
+      "question": "বাংলাদেশের মুক্তিযুদ্ধের সময় ভারত-বাংলাদেশ যৌথ বাহিনীর অধিনায়ক কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জেনারেল স্যাম মানেকশ",
+        "b": "জেঃ আতাউল গণি ওসমানী",
+        "c": "গ্রুপ ক্যাপ্টেন এ কে খন্দকার",
+        "d": "লে. জেনারেল জগজিৎ সিং অরোরা"
+      },
+      "answer": "d",
+      "explanation": "ভারত-বাংলাদেশ যৌথ বাহিনীর অধিনায়ক ছিলেন লে. জেনারেল জগজিৎ সিং অরোরা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৫৮",
+        "raw_fact": "বাংলাদেশের মুক্তিযুদ্ধের সময় ভারত-বাংলাদেশ যৌথ বাহিনীর অধিনায়ক ছিলেন → লে. জেনারেল জগজিৎ সিং অরোরা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_59",
+      "type": "single",
+      "question": "বাংলাদেশের মুক্তিযুদ্ধে প্রথম শত্রুমুক্ত জেলা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যশোর",
+        "b": "ঢাকা",
+        "c": "কুমিল্লা",
+        "d": "খুলনা"
+      },
+      "answer": "a",
+      "explanation": "মুক্তিযুদ্ধে প্রথম শত্রুমুক্ত জেলা যশোর (৬ ডিসেম্বর)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৫৯",
+        "raw_fact": "বাংলাদেশের মুক্তিযুদ্ধে যে জেলা প্রথম পাকিস্তানি শত্রু মুক্ত হয় → যশোর (৬ ডিসেম্বর)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_60",
+      "type": "single",
+      "question": "স্বাধীনতা যুদ্ধে সর্বশেষ শত্রুমুক্ত জেলা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খুলনা",
+        "b": "ঢাকা",
+        "c": "যশোর",
+        "d": "চট্টগ্রাম"
+      },
+      "answer": "b",
+      "explanation": "সর্বশেষ শত্রুমুক্ত জেলা ঢাকা (৩১ জানুয়ারি ১৯৭২)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৬০",
+        "raw_fact": "স্বাধীনতা যুদ্ধে সর্বশেষ শত্রুমুক্ত জেলা → ঢাকা (৩১ জানুয়ারি ১৯৭২)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_61",
+      "type": "single",
+      "question": "১৯৭১ সালে মুক্তিযুদ্ধের পর অবৈধ অস্ত্র জমা নেওয়ার অভিযানের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপারেশন জ্যাকপট",
+        "b": "অপারেশন বিগ বার্ড",
+        "c": "অপারেশন ক্লোজডোর",
+        "d": "অপারেশন সার্চলাইট"
+      },
+      "answer": "c",
+      "explanation": "মুক্তিযুদ্ধের পর অবৈধ অস্ত্র জমা নেওয়ার অভিযানের নাম অপারেশন ক্লোজডোর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৬১",
+        "raw_fact": "১৯৭১ সালে মুক্তিযুদ্ধের পর অবৈধ অস্ত্র জমা নেওয়ার অভিযানের নাম → অপারেশন ক্লোজডোর।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_62",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধকালে বাংলাদেশে ফিল্ড হাসপাতালের সূচনা করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেজর রফিকুল ইসলাম",
+        "b": "লে. কর্নেল এম এ রব",
+        "c": "ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর",
+        "d": "ক্যাপ্টেন আক্তার আহমেদ"
+      },
+      "answer": "d",
+      "explanation": "মুক্তিযুদ্ধকালে ফিল্ড হাসপাতালের সূচনা করেন ক্যাপ্টেন আক্তার আহমেদ।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৬২",
+        "raw_fact": "মুক্তিযুদ্ধকালে বাংলাদেশে ফিল্ড হাসপাতাল সূচনা করেন → ক্যাপ্টেন আক্তার আহমেদ। [MAT: 24-25]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_63",
+      "type": "single",
+      "question": "স্বাধীনতার পর প্রথম ডাকটিকিটে কীসের ছবি ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাগ্রত চৌরঙ্গী",
+        "b": "কেন্দ্রিয় শহীদ মিনার",
+        "c": "জাতীয় স্মৃতিসৌধ",
+        "d": "স্বাধীনতা স্তম্ভ"
+      },
+      "answer": "b",
+      "explanation": "স্বাধীনতার পর প্রথম ডাকটিকিটে কেন্দ্রিয় শহীদ মিনারের ছবি ছিল।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৬৩",
+        "raw_fact": "স্বাধীনতার পর প্রথম ডাকটিকিটে যে ছবি ছিল → কেন্দ্রিয় শহীদ মিনার। [MAT: 22-23]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_64",
+      "type": "single",
+      "question": "নিউইয়র্কের ম্যাডিসন স্কয়ারে বাংলাদেশের জন্য গান গেয়েছেন কোন শিল্পী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বব ডিলন",
+        "b": "জোয়ান বায়েজ",
+        "c": "জন লেনন",
+        "d": "এলভিস প্রিসলি"
+      },
+      "answer": "a",
+      "explanation": "নিউইয়র্কের ম্যাডিসন স্কয়ারে বাংলাদেশের জন্য গান গেয়েছেন বব ডিলন।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৬৪",
+        "raw_fact": "নিউইয়র্কের ম্যাডিসন স্কয়ারে বাংলাদেশের জন্য গান গেয়েছেন → বব ডিলন। [DAT: 21-22]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_65",
+      "type": "single",
+      "question": "কোন বিখ্যাত গায়ক মুক্তিযুদ্ধ চলাকালে বাংলাদেশের জন্য নিউইয়র্কে কনসার্ট করে অর্থ সংগ্রহ করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এলভিস প্রিসলি",
+        "b": "জন লেনন",
+        "c": "জর্জ হ্যারিসন",
+        "d": "পল ম্যাককার্টনি"
+      },
+      "answer": "c",
+      "explanation": "জর্জ হ্যারিসন বাংলাদেশের জন্য নিউইয়র্কে কনসার্ট করে অর্থ সংগ্রহ করেন।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৬৫",
+        "raw_fact": "যে বিখ্যাত গায়ক মুক্তিযুদ্ধ চলাকালীন সময়ে বাংলাদেশের জন্য নিউইয়র্কে কনসার্ট করে অর্থ সংগ্রহ করেন → জর্জ হ্যারিসন। [MAT: 19-20]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_66",
+      "type": "single",
+      "question": "১৯৭১ সালে ব্রিটিশ সাংবাদিক সাইমন ড্রিং-এর গণহত্যার প্রতিবেদন সর্বপ্রথম প্রকাশ করে কোন পত্রিকা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডেইলি টেলিগ্রাফ",
+        "b": "সানডে টাইমস",
+        "c": "নিউইয়র্ক টাইমস",
+        "d": "দ্য গার্ডিয়ান"
+      },
+      "answer": "a",
+      "explanation": "সাইমন ড্রিং-এর প্রতিবেদন প্রকাশ করে ডেইলি টেলিগ্রাফ পত্রিকা।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৬৬",
+        "raw_fact": "১৯৭১ সালে সর্বপ্রথম পাকিস্তানী বাহিনীর গণহত্যার উপর ব্রিটিশ সাংবাদিক সাইমন ড্রিং এর প্রতিবেদন প্রকাশ করে → ডেইলি টেলিগ্রাফ পত্রিকা। [BCS: 48th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_67",
+      "type": "single",
+      "question": "স্বাধীন বাংলা বেতার কেন্দ্রের জনপ্রিয় অনুষ্ঠান 'জল্লাদের দরবার'-এর রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এম আর আখতার মুকুল",
+        "b": "গাজী মাজহারুল আনোয়ার",
+        "c": "গোবিন্দ হালদার",
+        "d": "কল্যাণ মিত্র"
+      },
+      "answer": "d",
+      "explanation": "'জল্লাদের দরবার'-এর রচয়িতা কল্যাণ মিত্র।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৬৭",
+        "raw_fact": "স্বাধীন বাংলা বেতার কেন্দ্রের জনপ্রিয় অনুষ্ঠান 'জল্লাদের দরবার' এর রচয়িতা → কল্যাণ মিত্র। [BCS: 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_68",
+      "type": "multiple_completion",
+      "question": "'দি কনসার্ট ফর বাংলাদেশ'—",
+      "statements": [
+        "i. নিউইয়র্কে অনুষ্ঠিত হয়",
+        "ii. ১ আগস্ট, ১৯৭১ তারিখে অনুষ্ঠিত হয়",
+        "iii. ম্যাডিসন স্কয়ারে অনুষ্ঠিত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "'দি কনসার্ট ফর বাংলাদেশ' ১ আগস্ট, ১৯৭১ নিউইয়র্কের ম্যাডিসন স্কয়ারে অনুষ্ঠিত হয়।",
+      "exam_tags": [
+        "BCS: 42nd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৬৮",
+        "raw_fact": "'দি কনসার্ট ফর বাংলাদেশ' অনুষ্ঠিত হয়েছিল → নিউইয়র্ক (১ আগস্ট, ১৯৭১)। [BCS: 42nd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_69",
+      "type": "single",
+      "question": "১৯৭১ সালে মুক্তিযুদ্ধের সময় জাতিসংঘে কোন দেশ বাংলাদেশের পক্ষে 'ভেটো' প্রদান করেছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউনাইটেড কিংডম",
+        "b": "ইউনিয়ন অব সোভিয়েত সোশ্যালিস্ট রিপাবলিকস",
+        "c": "ইউনাইটেড স্টেটস অব আমেরিকা",
+        "d": "পিপলস রিপাবলিক অব চায়না"
+      },
+      "answer": "b",
+      "explanation": "মুক্তিযুদ্ধের সময় জাতিসংঘে বাংলাদেশের পক্ষে ভেটো দেয় সোভিয়েত ইউনিয়ন (USSR)।",
+      "exam_tags": [
+        "BCS: 40th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৬৯",
+        "raw_fact": "১৯৭১ সালে মুক্তিযুদ্ধের সময় জাতিসংঘের যে দেশ বাংলাদেশের পক্ষে 'ভেটো' প্রদান করেছিল → ইউনিয়ন অব সোভিয়েত সোশ্যালিস্ট রিপাবলিকস। [BCS: 40th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_70",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধকালে বাংলাদেশের ফিল্ড হাসপাতাল কোথায় প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কলকাতার থিয়েটার রোডে",
+        "b": "মেহেরপুরের বৈদ্যনাথতলায়",
+        "c": "আগরতলার মেলঘরে",
+        "d": "হবিগঞ্জের তেলিয়াপাড়ায়"
+      },
+      "answer": "c",
+      "explanation": "ফিল্ড হাসপাতাল প্রতিষ্ঠিত হয় আগরতলার মেলঘরে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৭০",
+        "raw_fact": "বাংলাদেশে ফিল্ড হাসপাতাল প্রতিষ্ঠিত হয় → আগরতলার মেলঘরে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_71",
+      "type": "single",
+      "question": "'Tanks Crush Revolt in Pakistan' শিরোনামে গণহত্যার সংবাদ প্রকাশ করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যান্থনি মাসকারেনহাস",
+        "b": "লরেন্স লিফশুলৎজ",
+        "c": "আর্চার কে ব্লাড",
+        "d": "সাইমন ড্রিং"
+      },
+      "answer": "d",
+      "explanation": "'Tanks Crush Revolt in Pakistan' শিরোনামে সংবাদ প্রকাশ করেন সাইমন ড্রিং।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৭১",
+        "raw_fact": "'Tanks Crush Revolt in Pakistan' শিরোনামে গণহত্যার সংবাদ প্রকাশ করেন → সাইমন ড্রিং।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_72",
+      "type": "single",
+      "question": "১৯৭১ সালে 'দ্যা কনসার্ট ফর বাংলাদেশ' নিউইয়র্কের কোন স্থানে অনুষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেন্ট্রাল পার্ক",
+        "b": "ম্যাডিসন স্কয়ার",
+        "c": "টাইমস স্কয়ার",
+        "d": "ওয়েম্বলি স্টেডিয়াম"
+      },
+      "answer": "b",
+      "explanation": "'দ্যা কনসার্ট ফর বাংলাদেশ' অনুষ্ঠিত হয় ম্যাডিসন স্কয়ারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৭২",
+        "raw_fact": "১৯৭১ সালে মুক্তিযুদ্ধ চলাকালীন সময়ে 'দ্যা কনসার্ট ফর বাংলাদেশ' অনুষ্ঠিত হয় → ম্যাডিসন স্কয়ার।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_73",
+      "type": "multiple_completion",
+      "question": "'কনসার্ট ফর বাংলাদেশ'-এর উদ্যোক্তা ছিলেন—",
+      "statements": [
+        "i. বব ডিলন",
+        "ii. জর্জ হ্যারিসন",
+        "iii. পণ্ডিত রবিশঙ্কর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "'কনসার্ট ফর বাংলাদেশ'-এর উদ্যোক্তা জর্জ হ্যারিসন ও পণ্ডিত রবিশঙ্কর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৭৩",
+        "raw_fact": "'কনসার্ট ফর বাংলাদেশ'- এর উদ্যোক্তা → জর্জ হ্যারিসন ও পণ্ডিত রবিশঙ্কর।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_74",
+      "type": "single",
+      "question": "'কনসার্ট ফর বাংলাদেশ'-এর প্রধান শিল্পী জর্জ হ্যারিসন কোন ব্যান্ডের সদস্য ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিটলস",
+        "b": "রোলিং স্টোনস",
+        "c": "পিংক ফ্লয়েড",
+        "d": "কুইন"
+      },
+      "answer": "a",
+      "explanation": "'কনসার্ট ফর বাংলাদেশ'-এর প্রধান শিল্পী জর্জ হ্যারিসন ছিলেন বিটলস ব্যান্ডের সদস্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৭৪",
+        "raw_fact": "১৯৭১ সালে অনুষ্ঠিত 'কনসার্ট ফর বাংলাদেশ' এর প্রধান শিল্পী → জর্জ হ্যারিসন (বিটলস ব্যান্ড)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_75",
+      "type": "single",
+      "question": "'কনসার্ট ফর বাংলাদেশ'-এ রবিশঙ্কর ও অন্য ভারতীয় শিল্পীদের পরিবেশিত সংগীতের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাংলা দেশ",
+        "b": "রাগ দরবারি",
+        "c": "বাংলা ধুন",
+        "d": "মুক্তির গান"
+      },
+      "answer": "c",
+      "explanation": "রবিশঙ্কর ও অন্য ভারতীয় শিল্পীদের পরিবেশিত সংগীতের নাম বাংলা ধুন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৭৫",
+        "raw_fact": "১৯৭১ সালে অনুষ্ঠিত 'কনসার্ট ফর বাংলাদেশ'- এ রবিশঙ্কর ও অন্য ভারতীয় শিল্পীদের পরিবেশিত সংগীতের নাম → বাংলা ধুন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_76",
+      "type": "single",
+      "question": "বাংলাদেশের মুক্তিযুদ্ধের সময় আমেরিকার প্রেসিডেন্ট কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জন এফ কেনেডি",
+        "b": "লিন্ডন বি জনসন",
+        "c": "জেরাল্ড ফোর্ড",
+        "d": "রিচার্ড নিক্সন"
+      },
+      "answer": "d",
+      "explanation": "মুক্তিযুদ্ধের সময় আমেরিকার প্রেসিডেন্ট ছিলেন রিচার্ড নিক্সন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৭৬",
+        "raw_fact": "বাংলাদেশের মুক্তিযুদ্ধের সময় আমেরিকার প্রেসিডেন্ট ছিলেন → রিচার্ড নিক্সন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_77",
+      "type": "single",
+      "question": "বাংলাদেশের মুক্তিযুদ্ধের সময় ভারতের প্রধানমন্ত্রী কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জওহরলাল নেহরু",
+        "b": "ইন্দিরা গান্ধী",
+        "c": "মোরারজি দেসাই",
+        "d": "লাল বাহাদুর শাস্ত্রী"
+      },
+      "answer": "b",
+      "explanation": "মুক্তিযুদ্ধের সময় ভারতের প্রধানমন্ত্রী ছিলেন ইন্দিরা গান্ধী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৭৭",
+        "raw_fact": "বাংলাদেশের মুক্তিযুদ্ধের সময় ভারতের প্রধানমন্ত্রী ছিলেন → ইন্দিরা গান্ধী।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_78",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের মুক্তিযুদ্ধকালে সোভিয়েত ইউনিয়নের—",
+      "statements": [
+        "i. প্রধানমন্ত্রী ছিলেন নিকোলাই পদগর্নি",
+        "ii. প্রেসিডেন্ট ছিলেন নিকোলাই পদগর্নি",
+        "iii. প্রধানমন্ত্রী ছিলেন আলেক্সেই কোসিগিন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মুক্তিযুদ্ধকালে সোভিয়েত ইউনিয়নের প্রেসিডেন্ট ছিলেন নিকোলাই পদগর্নি ও প্রধানমন্ত্রী আলেক্সেই কোসিগিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৭৮",
+        "raw_fact": "বাংলাদেশের মুক্তিযুদ্ধকালীন সোভিয়েত ইউনিয়নের প্রেসিডেন্ট ও প্রধানমন্ত্রী ছিলেন → নিকোলাই পদগর্নি (প্রেসিডেন্ট) ও আলেক্সেই কোসিগিন (প্রধানমন্ত্রী)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_79",
+      "type": "single",
+      "question": "বাংলাদেশের মুক্তিযুদ্ধে নিহত ফাদার মারিও ভেরেনজি কোন দেশের নাগরিক ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যুক্তরাষ্ট্রের",
+        "b": "অস্ট্রেলিয়ার",
+        "c": "ইতালির",
+        "d": "নেদারল্যান্ডের"
+      },
+      "answer": "c",
+      "explanation": "ফাদার মারিও ভেরেনজি ছিলেন ইতালির নাগরিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৭৯",
+        "raw_fact": "বাংলাদেশের মুক্তিযুদ্ধে নিহত ফাদার মারিও ভেরেনজি ছিলেন → ইতালির নাগরিক।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_80",
+      "type": "multiple_completion",
+      "question": "স্বাধীন বাংলা বেতার কেন্দ্রের জনপ্রিয় অনুষ্ঠান—",
+      "statements": [
+        "i. চরমপত্র",
+        "ii. মুক্তির গান",
+        "iii. জল্লাদের দরবার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "চরমপত্র ও জল্লাদের দরবার স্বাধীন বাংলা বেতার কেন্দ্রের জনপ্রিয় অনুষ্ঠান; 'মুক্তির গান' তারেক মাসুদের চলচ্চিত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৮০",
+        "raw_fact": "স্বাধীন বাংলা বেতার কেন্দ্রের জনপ্রিয় অনুষ্ঠান → চরমপত্র।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_81",
+      "type": "single",
+      "question": "স্বাধীন বাংলা বেতার কেন্দ্র থেকে 'চরমপত্র' পাঠ করতেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এম আর আখতার মুকুল",
+        "b": "কল্যাণ মিত্র",
+        "c": "আব্দুল জব্বার",
+        "d": "অধ্যাপক ইউসুফ আলী"
+      },
+      "answer": "a",
+      "explanation": "স্বাধীন বাংলা বেতার কেন্দ্র থেকে চরমপত্র পাঠ করতেন এম আর আখতার মুকুল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৮১",
+        "raw_fact": "স্বাধীন বাংলা বেতার কেন্দ্র থেকে চরমপত্র পাঠ করতেন → এম আর আখতার মুকুল।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_82",
+      "type": "single",
+      "question": "স্বাধীন বাংলাদেশকে স্বীকৃতি দেওয়া প্রথম মুসলিম প্রধান রাষ্ট্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মালয়েশিয়া",
+        "b": "সেনেগাল",
+        "c": "ইরাক",
+        "d": "পাকিস্তান"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশকে স্বীকৃতি দেওয়া প্রথম মুসলিম প্রধান রাষ্ট্র সেনেগাল।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 12,
+        "fact_no": "৮২",
+        "raw_fact": "স্বাধীন বাংলাদেশকে স্বীকৃতি দেওয়া প্রথম মুসলিম প্রধান রাষ্ট্র → সেনেগাল। [MAT: 24-25]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_83",
+      "type": "single",
+      "question": "বাংলাদেশকে স্বীকৃতি প্রদানকারী প্রথম ইউরোপীয় দেশ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পূর্ব জার্মানী",
+        "b": "পশ্চিম জার্মানী",
+        "c": "সোভিয়েত ইউনিয়ন",
+        "d": "যুক্তরাজ্য"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশকে স্বীকৃতি প্রদানকারী প্রথম ইউরোপীয় দেশ পূর্ব জার্মানী।",
+      "exam_tags": [
+        "MAT: 22-23",
+        "BCS: 36th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৮৩",
+        "raw_fact": "বাংলাদেশকে স্বীকৃতি প্রদানকারী প্রথম ইউরোপীয় দেশ → পূর্ব জার্মানী। [MAT: 22-23; BCS: 36th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_84",
+      "type": "single",
+      "question": "বীরশ্রেষ্ঠ ল্যান্স নায়েক নুর মোহাম্মদ শেখ কোন সেক্টরে মুক্তিযুদ্ধে অংশগ্রহণ করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৯ নং সেক্টর",
+        "b": "৭ নং সেক্টর",
+        "c": "২ নং সেক্টর",
+        "d": "৮ নং সেক্টর"
+      },
+      "answer": "d",
+      "explanation": "বীরশ্রেষ্ঠ নুর মোহাম্মদ শেখ ৮ নং সেক্টরে যুদ্ধ করেন।",
+      "exam_tags": [
+        "MAT: 22-23",
+        "BCS: 43rd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৮৪",
+        "raw_fact": "বীরশ্রেষ্ঠ ল্যান্স নায়েক নুর মোহাম্মদ শেখ যে সেক্টরে মুক্তিযুদ্ধে অংশগ্রহণ করেন → ৮ নং সেক্টর। [MAT: 22-23, BCS:43rd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_85",
+      "type": "single",
+      "question": "আরব দেশসমূহের মধ্যে কোন দেশ প্রথম বাংলাদেশকে স্বীকৃতি দেয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিশর",
+        "b": "সৌদি আরব",
+        "c": "ইরাক",
+        "d": "ওমান"
+      },
+      "answer": "c",
+      "explanation": "আরব দেশগুলোর মধ্যে প্রথম বাংলাদেশকে স্বীকৃতি দেয় ইরাক।",
+      "exam_tags": [
+        "DAT: 22-23",
+        "BCS: 22nd",
+        "BCS: 10th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৮৫",
+        "raw_fact": "আরব দেশসমূহের মধ্য কোন দেশ প্রথম বাংলাদেশকে স্বীকৃতি দেয় → ইরাক। [DAT: 22-23, BCS:22nd, 10th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_86",
+      "type": "single",
+      "question": "একমাত্র বিদেশি হিসেবে মুক্তিযোদ্ধাদের সাহায্য করার জন্য বীরপ্রতীক উপাধি পেয়েছেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফাদার মারিও ভেরেনজি",
+        "b": "সাইমন ড্রিং",
+        "c": "উইলিয়াম ওডারল্যান্ড",
+        "d": "অ্যালেন গিন্সবার্গ"
+      },
+      "answer": "c",
+      "explanation": "একমাত্র বিদেশি বীরপ্রতীক উইলিয়াম ওডারল্যান্ড (অস্ট্রেলিয়ার নাগরিক)।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৮৬",
+        "raw_fact": "একমাত্র বিদেশি যিনি মুক্তিযোদ্ধাদের সাহায্য করার জন্য বীরপ্রতীক উপাধি পেয়েছেন → উইলিয়াম ওডারল্যান্ড (অস্ট্রেলিয়ার নাগরিক)। [MAT: 20-21]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_87",
+      "type": "single",
+      "question": "স্বাধীন দেশ হিসেবে বাংলাদেশকে প্রথম স্বীকৃতি দেয় কোন দেশ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেনেগাল",
+        "b": "নেপাল",
+        "c": "পূর্ব জার্মানী",
+        "d": "ভুটান"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশকে প্রথম স্বীকৃতি দেয় ভুটান।",
+      "exam_tags": [
+        "MAT: 20-21",
+        "DAT: 16-17",
+        "BCS: 17th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৮৭",
+        "raw_fact": "স্বাধীন দেশ হিসেবে বাংলাদেশকে প্রথম স্বীকৃতি দেয় যে দেশ → ভুটান। [MAT: 20-21, DAT: 16-17, BCS: 17th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_88",
+      "type": "single",
+      "question": "বাংলাদেশের সর্বোচ্চ বীরত্ব খেতাব কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বীর শ্রেষ্ঠ",
+        "b": "বীর উত্তম",
+        "c": "বীর বিক্রম",
+        "d": "বীর প্রতীক"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের সর্বোচ্চ বীরত্ব খেতাব বীর শ্রেষ্ঠ (৭ জন)।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৮৮",
+        "raw_fact": "বাংলাদেশের সর্বোচ্চ বীরত্ব খেতাব → বীর শ্রেষ্ঠ (৭ জন)। [DAT: 19-20]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_89",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের স্বাধীনতা যুদ্ধে 'বীরপ্রতীক' খেতাবপ্রাপ্ত নারী—",
+      "statements": [
+        "i. আশালতা বৈদ্য",
+        "ii. সেতারা বেগম",
+        "iii. তারামন বিবি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "'বীরপ্রতীক' খেতাবপ্রাপ্ত নারীদ্বয় সেতারা বেগম ও তারামন বিবি।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৮৯",
+        "raw_fact": "বাংলাদেশের স্বাধীনতা যুদ্ধে 'বীরপ্রতীক' খেতাবপ্রাপ্ত নারীদ্বয়ের নাম → সেতারা বেগম ও তারামন বিবি। [MAT: 17-18]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_90",
+      "type": "single",
+      "question": "মুক্তিযোদ্ধাদের বীরত্বসূচক খেতাব দেওয়া হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৪ ডিসেম্বর ১৯৭৩",
+        "b": "১৫ ডিসেম্বর ১৯৭৩",
+        "c": "২৬ মার্চ ১৯৭২",
+        "d": "১৬ ডিসেম্বর ১৯৭২"
+      },
+      "answer": "b",
+      "explanation": "মুক্তিযোদ্ধাদের বীরত্বসূচক খেতাব দেওয়া হয় ১৫ ডিসেম্বর ১৯৭৩।",
+      "exam_tags": [
+        "MAT: 10-11"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৯০",
+        "raw_fact": "মুক্তিযুদ্ধে অসাধারণ বীরত্ব প্রদর্শন ও আত্মত্যাগের স্বীকৃতিস্বরূপ মুক্তিযোদ্ধাদের বীরত্বসূচক খেতাব দেওয়া হয় → ১৫ ডিসেম্বর ১৯৭৩। [MAT: 10-11]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_91",
+      "type": "single",
+      "question": "শহীদ বীরশ্রেষ্ঠ সিপাহী মোস্তফা কামাল কবে মৃত্যুবরণ করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৮ এপ্রিল, ১৯৭১",
+        "b": "১১ এপ্রিল, ১৯৭১",
+        "c": "১৭ এপ্রিল, ১৯৭১",
+        "d": "১০ এপ্রিল, ১৯৭১"
+      },
+      "answer": "a",
+      "explanation": "বীরশ্রেষ্ঠ সিপাহী মোস্তফা কামাল ১৮ এপ্রিল, ১৯৭১ মৃত্যুবরণ করেন।",
+      "exam_tags": [
+        "DAT: 08-09"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৯১",
+        "raw_fact": "শহীদ বীরশ্রেষ্ঠ সিপাহী মোস্তফা কামাল মৃত্যুবরণ করেন → ১৮ এপ্রিল, ১৯৭১। [DAT: 08-09]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_92",
+      "type": "single",
+      "question": "পাকিস্তান বাংলাদেশকে একটি সার্বভৌম রাষ্ট্র হিসেবে স্বীকৃতি দেয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২২ ফেব্রুয়ারি ১৯৭২",
+        "b": "২২ ফেব্রুয়ারি ১৯৭৪",
+        "c": "১৫ ডিসেম্বর ১৯৭৩",
+        "d": "৪ এপ্রিল ১৯৭২"
+      },
+      "answer": "b",
+      "explanation": "পাকিস্তান বাংলাদেশকে স্বীকৃতি দেয় ২২ ফেব্রুয়ারি ১৯৭৪।",
+      "exam_tags": [
+        "BCS: 41st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৯২",
+        "raw_fact": "পাকিস্তান বাংলাদেশকে একটি সার্বভৌম রাষ্ট্র হিসেবে স্বীকৃতি দেয় → ২২ ফেব্রুয়ারি ১৯৭৪। [BCS: 41st]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_93",
+      "type": "single",
+      "question": "কোন বীরশ্রেষ্ঠের দেহাবশেষ বাংলাদেশে এনে বীরশ্রেষ্ঠ মতিউর রহমানের কবরের পাশে সমাহিত করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মোহাম্মদ রুহুল আমিন",
+        "b": "ল্যান্স নায়েক মুন্সি আব্দুর রউফ",
+        "c": "সিপাহী হামিদুর রহমান",
+        "d": "সিপাহী মোস্তফা কামাল"
+      },
+      "answer": "c",
+      "explanation": "সিপাহী হামিদুর রহমানের দেহাবশেষ এনে মতিউর রহমানের কবরের পাশে সমাহিত করা হয়।",
+      "exam_tags": [
+        "BCS: 41st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৯৩",
+        "raw_fact": "যে বীরশ্রেষ্ঠের দেহাবশেষ বাংলাদেশে এনে বীরশ্রেষ্ঠ মতিউর রহমানের কবরের পাশে সমাহিত করা হয় → সিপাহী হামিদুর রহমান। [BCS: 41st]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_94",
+      "type": "single",
+      "question": "বাংলাদেশে মর্যাদা অনুসারে ৩য় বীরত্বসূচক খেতাব কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বীর প্রতীক",
+        "b": "বীর শ্রেষ্ঠ",
+        "c": "বীর উত্তম",
+        "d": "বীর বিক্রম"
+      },
+      "answer": "d",
+      "explanation": "মর্যাদা অনুসারে ৩য় বীরত্বসূচক খেতাব বীর বিক্রম।",
+      "exam_tags": [
+        "BCS: 37th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৯৪",
+        "raw_fact": "বাংলাদেশে মর্যাদা অনুসারে ৩য় বীরত্বসূচক খেতাব [BCS: 37th] → বীর বিক্রম।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_95",
+      "type": "multiple_completion",
+      "question": "সেনেগাল—",
+      "statements": [
+        "i. বাংলাদেশকে স্বীকৃতিদানকারী প্রথম অনারব মুসলিম দেশ",
+        "ii. বাংলাদেশকে স্বীকৃতিদানকারী প্রথম আরব দেশ",
+        "iii. বাংলাদেশকে স্বীকৃতি দেওয়া প্রথম মুসলিম প্রধান রাষ্ট্র"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সেনেগাল বাংলাদেশকে স্বীকৃতিদানকারী প্রথম অনারব মুসলিম দেশ ও প্রথম মুসলিম প্রধান রাষ্ট্র; প্রথম আরব দেশ ইরাক।",
+      "exam_tags": [
+        "BCS: 37th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৯৫",
+        "raw_fact": "বাংলাদেশকে স্বীকৃতিদানকারী প্রথম অনারব মুসলিম দেশ → সেনেগাল [BCS: 37th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_96",
+      "type": "single",
+      "question": "বীরশ্রেষ্ঠ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর-এর কবর কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রাহ্মণবাড়িয়ার আখাউড়ায়",
+        "b": "পাকিস্তানের করাচিতে",
+        "c": "ঢাকার মিরপুর বুদ্ধিজীবী কবরস্থানে",
+        "d": "চাঁপাইনবাবগঞ্জের সোনা মসজিদ প্রাঙ্গণে"
+      },
+      "answer": "d",
+      "explanation": "বীরশ্রেষ্ঠ মহিউদ্দিন জাহাঙ্গীরের কবর চাঁপাইনবাবগঞ্জ জেলার সোনা মসজিদ প্রাঙ্গণে।",
+      "exam_tags": [
+        "BCS: 24th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৯৬",
+        "raw_fact": "বীরশ্রেষ্ঠ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর-এর কবর → চাঁপাইনবাবগঞ্জ জেলার সোনা মসজিদ প্রাঙ্গনে। [BCS: 24th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_97",
+      "type": "single",
+      "question": "মার্কিন যুক্তরাষ্ট্র স্বাধীন বাংলাদেশকে স্বীকৃতি দান করে কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬ ডিসেম্বর, ১৯৭২",
+        "b": "৪ এপ্রিল, ১৯৭২",
+        "c": "৪ এপ্রিল, ১৯৭৩",
+        "d": "২২ ফেব্রুয়ারি, ১৯৭৪"
+      },
+      "answer": "b",
+      "explanation": "মার্কিন যুক্তরাষ্ট্র বাংলাদেশকে স্বীকৃতি দেয় ৪ এপ্রিল, ১৯৭২।",
+      "exam_tags": [
+        "BCS: 16th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৯৭",
+        "raw_fact": "স্বাধীন বাংলাদেশকে মার্কিন যুক্তরাষ্ট্র স্বীকৃতি দান করে → ৪ এপ্রিল, ১৯৭২। [BCS: 16th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_98",
+      "type": "single",
+      "question": "বীরশ্রেষ্ঠ হামিদুর রহমানের পদবী কী ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিপাহী",
+        "b": "ফ্লাইট লেফটেন্যান্ট",
+        "c": "ক্যাপ্টেন",
+        "d": "ল্যান্স নায়েক"
+      },
+      "answer": "a",
+      "explanation": "বীরশ্রেষ্ঠ হামিদুর রহমানের পদবী ছিল সিপাহী।",
+      "exam_tags": [
+        "BCS: 14th",
+        "BCS: 13th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৯৮",
+        "raw_fact": "বীরশ্রেষ্ঠ হামিদুর রহমানের পদবী ছিল → সিপাহী। [BCS: 14th, 13th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_99",
+      "type": "single",
+      "question": "পাকিস্তান কোন সালে বাংলাদেশকে স্বীকৃতি দেয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭২ সালে",
+        "b": "১৯৭৫ সালে",
+        "c": "১৯৭৪ সালে",
+        "d": "১৯৭৩ সালে"
+      },
+      "answer": "c",
+      "explanation": "পাকিস্তান বাংলাদেশকে স্বীকৃতি দেয় ২২ ফেব্রুয়ারি ১৯৭৪ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "৯৯",
+        "raw_fact": "পাকিস্তান বাংলাদেশকে স্বীকৃতি দেয় → ২২ ফেব্রুয়ারি ১৯৭৪ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_100",
+      "type": "single",
+      "question": "বীরশ্রেষ্ঠদের মধ্যে প্রথম শহীদ হন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ল্যান্স নায়েক নুর মোহাম্মদ শেখ",
+        "b": "ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর",
+        "c": "ল্যান্স নায়েক মুন্সি আব্দুর রউফ",
+        "d": "সিপাহী মোস্তফা কামাল"
+      },
+      "answer": "c",
+      "explanation": "বীরশ্রেষ্ঠদের মধ্যে প্রথম শহীদ ল্যান্স নায়েক মুন্সি আব্দুর রউফ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১০০",
+        "raw_fact": "বীরশ্রেষ্ঠদের মধ্যে প্রথম শহীদ হন → ল্যান্স নায়েক মুন্সি আব্দুর রউফ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_101",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধে সর্বশেষ শহীদ হন কোন বীরশ্রেষ্ঠ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ল্যান্স নায়েক মুন্সি আব্দুর রউফ",
+        "b": "মোহাম্মদ রুহুল আমিন",
+        "c": "সিপাহী হামিদুর রহমান",
+        "d": "ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর"
+      },
+      "answer": "d",
+      "explanation": "বীরশ্রেষ্ঠদের মধ্যে সর্বশেষ শহীদ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১০১",
+        "raw_fact": "মুক্তিযুদ্ধে সর্বশেষ শহীদ হন যে বীরশ্রেষ্ঠ → ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_102",
+      "type": "single",
+      "question": "বীরশ্রেষ্ঠদের মধ্যে কে নৌবাহিনীর সদস্য ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মোহাম্মদ রুহুল আমিন",
+        "b": "মতিউর রহমান",
+        "c": "সিপাহী হামিদুর রহমান",
+        "d": "ল্যান্স নায়েক নুর মোহাম্মদ শেখ"
+      },
+      "answer": "a",
+      "explanation": "বীরশ্রেষ্ঠদের মধ্যে নৌবাহিনীর সদস্য ছিলেন মোহাম্মদ রুহুল আমিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১০২",
+        "raw_fact": "বীরশ্রেষ্ঠদের মধ্যে যে নৌবাহিনীর সদস্য ছিলেন → মোহাম্মদ রুহুল আমিন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_103",
+      "type": "single",
+      "question": "বীরশ্রেষ্ঠদের মধ্যে কতজন সেনাবাহিনীর সদস্য ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুই জন",
+        "b": "তিন জন",
+        "c": "পাঁচ জন",
+        "d": "চার জন"
+      },
+      "answer": "b",
+      "explanation": "বীরশ্রেষ্ঠদের মধ্যে সেনাবাহিনীর সদস্য ছিলেন তিন জন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১০৩",
+        "raw_fact": "বীরশ্রেষ্ঠদের মধ্যে সেনাবাহিনীর সদস্য ছিলেন → তিন জন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_104",
+      "type": "single",
+      "question": "সিপাহী মোস্তফা কামাল কোন সেক্টরের যোদ্ধা ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩ নং সেক্টরের",
+        "b": "৪ নং সেক্টরের",
+        "c": "২ নং সেক্টরের",
+        "d": "১ নং সেক্টরের"
+      },
+      "answer": "c",
+      "explanation": "সিপাহী মোস্তফা কামাল ২ নং সেক্টরের যোদ্ধা ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১০৪",
+        "raw_fact": "সিপাহী মোস্তফা কামাল যোদ্ধা ছিলেন → ২ নং সেক্টরের।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_105",
+      "type": "multiple_completion",
+      "question": "মুক্তিযুদ্ধের ৪ নং সেক্টরের সাথে সম্পর্কিত—",
+      "statements": [
+        "i. সিপাহী হামিদুর রহমান",
+        "ii. মেজর সি. আর. দত্ত",
+        "iii. সিপাহী মোস্তফা কামাল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সিপাহী হামিদুর রহমান ৪ নং সেক্টরের যোদ্ধা ছিলেন, যার কমান্ডার ছিলেন মেজর সি. আর. দত্ত; মোস্তফা কামাল ছিলেন ২ নং সেক্টরের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১০৫",
+        "raw_fact": "সিপাহী হামিদুর রহমান যোদ্ধা ছিলেন → ৪ নং সেক্টরের।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_106",
+      "type": "single",
+      "question": "বীরশ্রেষ্ঠ মহিউদ্দিন জাহাঙ্গীর কোন বাহিনীতে কর্মরত ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নৌবাহিনী",
+        "b": "সেনাবাহিনী",
+        "c": "ইপিআর",
+        "d": "বিমানবাহিনী"
+      },
+      "answer": "b",
+      "explanation": "বীরশ্রেষ্ঠ মহিউদ্দিন জাহাঙ্গীর সেনাবাহিনীতে কর্মরত ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১০৬",
+        "raw_fact": "বীরশ্রেষ্ঠ মহিউদ্দিন জাহাঙ্গীর যে বাহিনীতে কর্মরত ছিলেন → সেনাবাহিনী।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_107",
+      "type": "single",
+      "question": "বীরশ্রেষ্ঠ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর কোন সেক্টরে শহিদ হন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮ নং সেক্টরে",
+        "b": "২ নং সেক্টরে",
+        "c": "৬ নং সেক্টরে",
+        "d": "৭ নং সেক্টরে"
+      },
+      "answer": "d",
+      "explanation": "ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর ৭ নং সেক্টরে শহিদ হন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১০৭",
+        "raw_fact": "বীরশ্রেষ্ঠ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর শহিদ হন → ৭ নং সেক্টরে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_108",
+      "type": "single",
+      "question": "বীরশ্রেষ্ঠ মোস্তফা কামালকে কোথায় সমাধিস্থ করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আখাউড়া, ব্রাহ্মণবাড়িয়া",
+        "b": "সোনা মসজিদ, চাঁপাইনবাবগঞ্জ",
+        "c": "মিরপুর, ঢাকা",
+        "d": "তেলিয়াপাড়া, হবিগঞ্জ"
+      },
+      "answer": "a",
+      "explanation": "বীরশ্রেষ্ঠ মোস্তফা কামালকে ব্রাহ্মণবাড়িয়ার আখাউড়ায় সমাধিস্থ করা হয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১০৮",
+        "raw_fact": "বীরশ্রেষ্ঠ মোস্তফা কামালকে সমাধিস্থ করা হয়েছে → আখাউড়া, ব্রাহ্মণবাড়িয়া।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_109",
+      "type": "multiple_completion",
+      "question": "বীরশ্রেষ্ঠ মতিউর রহমান—",
+      "statements": [
+        "i. নৌবাহিনীর সদস্য ছিলেন",
+        "ii. প্রথমে পাকিস্তানের করাচিতে সমাহিত হন",
+        "iii. ২০০৬ সালে তার মরদেহ মিরপুর বুদ্ধিজীবী কবরস্থানে দাফন করা হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মতিউর রহমানকে প্রথমে করাচিতে সমাহিত করা হয়, ২০০৬ সালে মিরপুর বুদ্ধিজীবী কবরস্থানে দাফন করা হয়; নৌবাহিনীর বীরশ্রেষ্ঠ ছিলেন রুহুল আমিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১০৯",
+        "raw_fact": "বীরশ্রেষ্ঠ মতিউর রহমানকে প্রথম সমাহিত করা হয় → করাচি, পাকিস্তান (২০০৬ সালে তার মরদেহ ঢাকায় মিরপুর বুদ্ধিজীবী কবরস্থানে দাফন করা হয়।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_110",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধে খেতাব বর্জনকারী একমাত্র ব্যক্তি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউ কে চিং মারমা",
+        "b": "দেওয়ান মাহবুবুর রব সাদী",
+        "c": "উইলিয়াম ওডারল্যান্ড",
+        "d": "শহীদুল ইসলাম লালু"
+      },
+      "answer": "b",
+      "explanation": "খেতাব বর্জনকারী একমাত্র ব্যক্তি দেওয়ান মাহবুবুর রব সাদী (বীর প্রতীক)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১১০",
+        "raw_fact": "মুক্তিযুদ্ধে খেতাব বর্জনকারী একমাত্র ব্যক্তি → দেওয়ান মাহবুবুর রব সাদী (বীর প্রতীক)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_111",
+      "type": "single",
+      "question": "বর্তমানে বাংলাদেশে মোট রাষ্ট্রীয় খেতাবপ্রাপ্ত মুক্তিযোদ্ধার সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬৭৬",
+        "b": "৬৬৫",
+        "c": "৬৭২",
+        "d": "৬৮২"
+      },
+      "answer": "c",
+      "explanation": "রাষ্ট্রীয় খেতাবপ্রাপ্ত মুক্তিযোদ্ধার মোট সংখ্যা ৬৭২।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১১১",
+        "raw_fact": "বর্তমানে বাংলাদেশে মোট রাষ্ট্রীয় খেতাবপ্রাপ্ত মুক্তিযোদ্ধাদের সংখ্যা → ৬৭২।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_112",
+      "type": "multiple_completion",
+      "question": "মুক্তিযুদ্ধে খেতাবপ্রাপ্তদের সংখ্যা—",
+      "statements": [
+        "i. বীরউত্তম ৬৭ জন",
+        "ii. বীরবিক্রম ১৭৪ জন",
+        "iii. বীরপ্রতীক ৪২৪ জন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মুক্তিযুদ্ধে বীরউত্তম ৬৭, বীরবিক্রম ১৭৪ ও বীরপ্রতীক ৪২৪ জন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১১২",
+        "raw_fact": "মুক্তিযুদ্ধে বীরউত্তম, বীরবিক্রম ও বীরপ্রতীক → ৬৭, ১৭৪, ৪২৪ জন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_113",
+      "type": "single",
+      "question": "ক্ষুদ্র-নৃগোষ্ঠী থেকে মুক্তিযুদ্ধে একমাত্র 'বীর বিক্রম' খেতাবধারী মুক্তিযোদ্ধা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দেওয়ান মাহবুবুর রব সাদী",
+        "b": "শহীদুল ইসলাম লালু",
+        "c": "কাঁকন বিবি",
+        "d": "ইউ কে চিং মারমা"
+      },
+      "answer": "d",
+      "explanation": "ক্ষুদ্র-নৃগোষ্ঠী থেকে একমাত্র বীর বিক্রম ইউ কে চিং মারমা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১১৩",
+        "raw_fact": "ক্ষুদ্র-নৃগোষ্ঠী থেকে বাংলাদেশের মুক্তিযুদ্ধে একমাত্র 'বীর বিক্রম' খেতাবধারী মুক্তিযোদ্ধা ছিলেন → ইউ কে চিং মারমা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_114",
+      "type": "single",
+      "question": "সর্বপ্রথম বীরপ্রতীক খেতাব পাওয়া নারী মুক্তিযোদ্ধা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যাপ্টেন সিতারা বেগম",
+        "b": "তারামন বিবি",
+        "c": "কাঁকন বিবি",
+        "d": "আশালতা বৈদ্য"
+      },
+      "answer": "a",
+      "explanation": "সর্বপ্রথম বীরপ্রতীক খেতাব পান ক্যাপ্টেন সিতারা বেগম (২নং সেক্টর)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১১৪",
+        "raw_fact": "যে নারী মুক্তিযোদ্ধা সর্বপ্রথম বীরপ্রতীক খেতাব পান → ক্যাপ্টেন সিতারা বেগম (২নং সেক্টর)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_115",
+      "type": "single",
+      "question": "'বীরপ্রতীক' খেতাবপ্রাপ্ত সর্বকনিষ্ঠ মুক্তিযোদ্ধা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দেওয়ান মাহবুবুর রব সাদী",
+        "b": "শাফি ইমাম রুমী",
+        "c": "ইউ কে চিং মারমা",
+        "d": "শহীদুল ইসলাম লালু"
+      },
+      "answer": "d",
+      "explanation": "সর্বকনিষ্ঠ বীরপ্রতীক শহীদুল ইসলাম লালু (বয়স ১২ বছর)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১১৫",
+        "raw_fact": "'বীরপ্রতীক' খেতাবপ্রাপ্ত সর্বকনিষ্ঠ মুক্তিযোদ্ধার নাম → শহীদুল ইসলাম লালু (বীরপ্রতীক, বয়স- ১২ বছর)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_116",
+      "type": "single",
+      "question": "বীর প্রতীক তারামন বিবি কত নম্বর সেক্টরে যুদ্ধ করেছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ নম্বর",
+        "b": "১১ নম্বর",
+        "c": "৮ নম্বর",
+        "d": "১০ নম্বর"
+      },
+      "answer": "b",
+      "explanation": "তারামন বিবি ১১ নম্বর সেক্টরে যুদ্ধ করেছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১১৬",
+        "raw_fact": "বীর প্রতীক তারামন বিবি যে সেক্টরে যুদ্ধ করেছিলেন → ১১ নম্বর।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_117",
+      "type": "single",
+      "question": "বীর মুক্তিযোদ্ধা কাঁকন বিবি কোন সম্প্রদায়ের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গারো",
+        "b": "মারমা",
+        "c": "খাসিয়া",
+        "d": "চাকমা"
+      },
+      "answer": "c",
+      "explanation": "বীর মুক্তিযোদ্ধা কাঁকন বিবি খাসিয়া সম্প্রদায়ের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১১৭",
+        "raw_fact": "বীর মুক্তিযোদ্ধা কাঁকন বিবি যে সম্প্রদায়ের → খাসিয়া।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_118",
+      "type": "single",
+      "question": "'মুক্তিবেটি' নামে পরিচিত কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাঁকন বিবি",
+        "b": "তারামন বিবি",
+        "c": "আশালতা বৈদ্য",
+        "d": "সিতারা বেগম"
+      },
+      "answer": "a",
+      "explanation": "'মুক্তিবেটি' নামে পরিচিত কাঁকন বিবি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১১৮",
+        "raw_fact": "মুক্তিবেটি নামে পরিচিত → কাঁকন বিবি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_119",
+      "type": "single",
+      "question": "দেশের প্রথম যুদ্ধশিশু হিসেবে স্বীকৃতি পান কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রুচি বেগম",
+        "b": "কাঁকন বিবি",
+        "c": "তারামন বিবি",
+        "d": "মেরিনা খাতুন"
+      },
+      "answer": "d",
+      "explanation": "প্রথম যুদ্ধশিশুর স্বীকৃতি পান বীরাঙ্গনা রুচি বেগমের কন্যা মেরিনা খাতুন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১১৯",
+        "raw_fact": "দেশের প্রথম যুদ্ধশিশু হিসেবে স্বীকৃতি পায় → বীরাঙ্গনা মুক্তিযোদ্ধা প্রয়াত রুচি বেগমের কন্যা মেরিনা খাতুন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_120",
+      "type": "single",
+      "question": "বাংলাদেশ সরকার বীরাঙ্গনাদের মুক্তিযোদ্ধা হিসেবে স্বীকৃতি প্রদান করে কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০১৫ সালে",
+        "b": "২০১১ সালে",
+        "c": "২০১৬ সালে",
+        "d": "২০১৪ সালে"
+      },
+      "answer": "a",
+      "explanation": "বীরাঙ্গনাদের মুক্তিযোদ্ধা হিসেবে স্বীকৃতি দেওয়া হয় ২০১৫ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১২০",
+        "raw_fact": "বাংলাদেশ সরকার বীরাঙ্গনাদের মুক্তিযোদ্ধা হিসেবে স্বীকৃতি প্রদান করে → ২০১৫ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_121",
+      "type": "single",
+      "question": "“সেপ্টেম্বর অন যশোর রোড” কবিতাটির রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইমন ড্রিং",
+        "b": "বব ডিলন",
+        "c": "অ্যালেন গিন্সবার্গ",
+        "d": "জোয়ান বায়েজ"
+      },
+      "answer": "c",
+      "explanation": "“সেপ্টেম্বর অন যশোর রোড” কবিতার রচয়িতা অ্যালেন গিন্সবার্গ।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১২১",
+        "raw_fact": "“সেপ্টেম্বর অন যশোর রোড” কবিতাটির রচয়িতা → অ্যালেন গিন্সবার্গ। [MAT: 23-24]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_122",
+      "type": "single",
+      "question": "কোন শিল্পী মুক্তিযুদ্ধে প্ল্যাটুন কমান্ডার হিসেবে অংশগ্রহণ করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কামরুল হাসান",
+        "b": "শাহাবুদ্দিন আহমদ",
+        "c": "এস এম সুলতান",
+        "d": "জয়নুল আবেদিন"
+      },
+      "answer": "b",
+      "explanation": "শিল্পী শাহাবুদ্দিন আহমদ মুক্তিযুদ্ধে প্ল্যাটুন কমান্ডার ছিলেন।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১২২",
+        "raw_fact": "যে শিল্পী মুক্তিযুদ্ধে প্ল্যাটুন কমান্ডার হিসেবে অংশগ্রহণ করেন → শাহাবুদ্দিন আহমদ। [MAT: 23-24]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_123",
+      "type": "single",
+      "question": "নিচের কোনটি মুক্তিযুদ্ধভিত্তিক উপন্যাস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাজার বছর ধরে",
+        "b": "লালসালু",
+        "c": "পদ্মা নদীর মাঝি",
+        "d": "মা"
+      },
+      "answer": "d",
+      "explanation": "'মা' মুক্তিযুদ্ধভিত্তিক উপন্যাস।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১২৩",
+        "raw_fact": "মুক্তিযুদ্ধ ভিত্তিক উপন্যাস → মা। [MAT: 22-23]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_124",
+      "type": "single",
+      "question": "রাজশাহী বিশ্ববিদ্যালয়ের ভাস্কর্য 'সাবাশ বাংলাদেশ'-এর ভাস্কর কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিতুন কুণ্ডু",
+        "b": "শ্যামল চৌধুরী",
+        "c": "হামিদুজ্জামান",
+        "d": "মৃণাল হক"
+      },
+      "answer": "a",
+      "explanation": "'সাবাশ বাংলাদেশ'-এর ভাস্কর নিতুন কুণ্ডু।",
+      "exam_tags": [
+        "MAT: 20-21",
+        "MAT: 06-07",
+        "BCS: 42nd",
+        "BCS: 26th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১২৪",
+        "raw_fact": "রাজশাহী বিশ্ববিদ্যালয়ের ভাস্কর্য 'সাবাশ বাংলাদেশ' এর ভাস্কর → নিতুন কুণ্ডু। [MAT: 20-21, 06-07, BCS: 42nd, 26th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_125",
+      "type": "multiple_completion",
+      "question": "'জাগ্রত চৌরঙ্গী' ভাস্কর্য—",
+      "statements": [
+        "i. স্বাধীনতার পর মুক্তিযুদ্ধের প্রথম স্থাপত্য ভাস্কর্য",
+        "ii. গাজীপুরে অবস্থিত",
+        "iii. এর ভাস্কর আব্দুর রাজ্জাক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "স্বাধীনতার পর মুক্তিযুদ্ধের প্রথম স্থাপত্য ভাস্কর্য জাগ্রত চৌরঙ্গী, গাজীপুর; ভাস্কর আব্দুর রাজ্জাক।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১২৫",
+        "raw_fact": "স্বাধীনতার পর মুক্তিযুদ্ধের প্রথম স্থাপত্য ভাস্কর্য → জাগ্রত চৌরঙ্গী, গাজীপুর (ভাস্কর- আব্দুর রাজ্জাক)। [MAT: 20-21]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_126",
+      "type": "single",
+      "question": "'জয় বাংলা বাংলার জয়' গানটির গীতিকার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গোবিন্দ হালদার",
+        "b": "গাজী মাজহারুল আনোয়ার",
+        "c": "নজরুল ইসলাম বাবু",
+        "d": "আব্দুল লতিফ"
+      },
+      "answer": "b",
+      "explanation": "'জয় বাংলা বাংলার জয়' গানের গীতিকার গাজী মাজহারুল আনোয়ার।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১২৬",
+        "raw_fact": "'জয় বাংলা বাংলার জয়' গানটির গীতিকার → গাজী মাজহারুল আনোয়ার। [DAT: 20-21]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_127",
+      "type": "single",
+      "question": "'স্বাধীনতা স্তম্ভ' কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজেন্দ্রপুর সেনানিবাস",
+        "b": "ঢাকা বিশ্ববিদ্যালয়",
+        "c": "সোহরাওয়ার্দী উদ্যান",
+        "d": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়"
+      },
+      "answer": "c",
+      "explanation": "'স্বাধীনতা স্তম্ভ' সোহরাওয়ার্দী উদ্যানে অবস্থিত।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১২৭",
+        "raw_fact": "'স্বাধীনতা স্তম্ভ' অবস্থিত → সোহরাওয়ার্দী উদ্যান। [MAT: 19-20]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_128",
+      "type": "single",
+      "question": "'সালাম সালাম হাজার সালাম সকল শহীদ স্মরণে' গানের কণ্ঠশিল্পী কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আপেল মাহমুদ",
+        "b": "আব্দুল জব্বার",
+        "c": "রথীন্দ্রনাথ রায়",
+        "d": "সাবিনা ইয়াসমিন"
+      },
+      "answer": "b",
+      "explanation": "'সালাম সালাম হাজার সালাম' গানের কণ্ঠশিল্পী আব্দুল জব্বার।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১২৮",
+        "raw_fact": "'সালাম সালাম হাজার সালাম সকল শহীদ স্মরণে' গানের কণ্ঠশিল্পী → আব্দুল জব্বার। [MAT: 17-18]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_129",
+      "type": "multiple_completion",
+      "question": "ভাস্কর্য শিল্পী—",
+      "statements": [
+        "i. মৃণাল হক",
+        "ii. গোবিন্দ হালদার",
+        "iii. নিতুন কুন্ডু"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মৃণাল হক, নিতুন কুন্ডু ও হামিদুজ্জামান ভাস্কর্য শিল্পী; গোবিন্দ হালদার গীতিকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১২৯",
+        "raw_fact": "কয়েকজন ভাস্কর্য শিল্পী → মৃণাল হক, নিতুন কুন্ডু, হামিদুজ্জামান।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_130",
+      "type": "single",
+      "question": "'মোরা একটি ফুলকে বাঁচাবো বলে যুদ্ধ করি' গানটির গীতিকার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গোবিন্দ হালদার",
+        "b": "গাজী মাজহারুল আনোয়ার",
+        "c": "আব্দুল লতিফ",
+        "d": "নজরুল ইসলাম বাবু"
+      },
+      "answer": "a",
+      "explanation": "'মোরা একটি ফুলকে বাঁচাবো বলে' গানের গীতিকার গোবিন্দ হালদার।",
+      "exam_tags": [
+        "MAT: 05-06"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১৩০",
+        "raw_fact": "মোরা একটি ফুলকে বাঁচাবো বলে যুদ্ধ করি-গানটির গীতিকার → গোবিন্দ হালদার। [MAT: 05-06]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_131",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধভিত্তিক চলচ্চিত্র “Stop Genocide”, “Let there be Light”, “A State is Born” নির্মাণ করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলমগীর কবির",
+        "b": "চাষী নজরুল ইসলাম",
+        "c": "তারেক মাসুদ",
+        "d": "জহির রায়হান"
+      },
+      "answer": "d",
+      "explanation": "এই চলচ্চিত্রগুলো নির্মাণ করেন জহির রায়হান।",
+      "exam_tags": [
+        "BCS: 40nd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১৩১",
+        "raw_fact": "মুক্তিযুদ্ধভিত্তিক চলচ্চিত্র “Stop Genocide Let there be Light, A state is born” নির্মাণ করেন → জহির রায়হান। [BCS: 40nd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_132",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধের পটভূমিতে নির্মিত 'ধীরে বহে মেঘনা' চলচ্চিত্রের নির্মাতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তানভীর মোকাম্মেল",
+        "b": "চাষী নজরুল ইসলাম",
+        "c": "আলমগীর কবির",
+        "d": "জহির রায়হান"
+      },
+      "answer": "c",
+      "explanation": "'ধীরে বহে মেঘনা'-র নির্মাতা আলমগীর কবির।",
+      "exam_tags": [
+        "BCS: 44th",
+        "BCS: 37th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১৩২",
+        "raw_fact": "বাংলাদেশের মুক্তিযুদ্ধের পটভূমিকায় নির্মিত 'ধীরে বহে মেঘনা' চলচ্চিত্রের নির্মাতা → আলমগীর কবির। [BCS: 44th, 37th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_133",
+      "type": "single",
+      "question": "নিচের কোনটি মুক্তিযুদ্ধভিত্তিক স্বল্পদৈর্ঘ্য চলচ্চিত্র?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ওরা ১১ জন",
+        "b": "অরুণোদয়ের অগ্নিসাক্ষী",
+        "c": "হুলিয়া",
+        "d": "আগুনের পরশমণি"
+      },
+      "answer": "c",
+      "explanation": "'হুলিয়া' মুক্তিযুদ্ধভিত্তিক স্বল্পদৈর্ঘ্য চলচ্চিত্র।",
+      "exam_tags": [
+        "BCS: 42nd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১৩৩",
+        "raw_fact": "মুক্তিযুদ্ধভিত্তিক স্বল্পদৈর্ঘ্য চলচ্চিত্র → হুলিয়া। [BCS: 42nd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_134",
+      "type": "single",
+      "question": "তারাশঙ্কর বন্দ্যোপাধ্যায়ের মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাঁসুলী বাঁকের উপকথা",
+        "b": "গণদেবতা",
+        "c": "কবি",
+        "d": "একটি কালো মেয়ের কথা"
+      },
+      "answer": "d",
+      "explanation": "'একটি কালো মেয়ের কথা' তারাশঙ্কর বন্দ্যোপাধ্যায়ের মুক্তিযুদ্ধভিত্তিক উপন্যাস।",
+      "exam_tags": [
+        "BCS: 40th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১৩৪",
+        "raw_fact": "মুক্তিযুদ্ধভিত্তিক উপন্যাস → একটি কালো মেয়ের কথা (তারাশঙ্কর বন্দোপাধ্যায়)। [BCS: 40th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_135",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধভিত্তিক উপন্যাস 'আগুনের পরশমণি' রচনা করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আনোয়ার পাশা",
+        "b": "হুমায়ুন আহমেদ",
+        "c": "জহির রায়হান",
+        "d": "সৈয়দ শামসুল হক"
+      },
+      "answer": "b",
+      "explanation": "'আগুনের পরশমণি' রচনা করেন হুমায়ুন আহমেদ।",
+      "exam_tags": [
+        "BCS: 39th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১৩৫",
+        "raw_fact": "মুক্তিযুদ্ধভিত্তিক উপন্যাস 'আগুনের পরশমনি' রচনা করেন → হুমায়ুন আহমেদ। [BCS: 39th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_136",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধের পটভূমিতে রচিত কাব্যগ্রন্থ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বন্দী শিবির থেকে",
+        "b": "অগ্নিবীণা",
+        "c": "ঝরা পালক",
+        "d": "সোনার তরী"
+      },
+      "answer": "a",
+      "explanation": "'বন্দী শিবির থেকে' মুক্তিযুদ্ধের পটভূমিতে রচিত কাব্যগ্রন্থ।",
+      "exam_tags": [
+        "BCS: 38th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১৩৬",
+        "raw_fact": "মুক্তিযুদ্ধের পটভূমিতে রচিত কাব্যগ্রন্থ → বন্দী শিবির থেকে। [BCS: 38th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_137",
+      "type": "single",
+      "question": "'মাটির ময়না' চলচ্চিত্রটির পরিচালক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তানভীর মোকাম্মেল",
+        "b": "চাষী নজরুল ইসলাম",
+        "c": "তারেক মাসুদ",
+        "d": "আলমগীর কবির"
+      },
+      "answer": "c",
+      "explanation": "'মাটির ময়না' চলচ্চিত্রের পরিচালক তারেক মাসুদ।",
+      "exam_tags": [
+        "BCS: 35th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১৩৭",
+        "raw_fact": "'মাটির ময়না' চলচ্চিত্রটির পরিচালক → তারেক মাসুদ। [BCS: 35th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_138",
+      "type": "single",
+      "question": "রাজারবাগ পুলিশ লাইনে 'দুর্জয়' ভাস্কর্যটির শিল্পী কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হামিদুজ্জামান",
+        "b": "শ্যামল চৌধুরী",
+        "c": "নিতুন কুণ্ডু",
+        "d": "মৃণাল হক"
+      },
+      "answer": "d",
+      "explanation": "'দুর্জয়' ভাস্কর্যের শিল্পী মৃণাল হক।",
+      "exam_tags": [
+        "BCS: 27th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১৩৮",
+        "raw_fact": "রাজারবাগ পুলিশ লাইনে 'দুর্জয়' ভাস্কর্যটির শিল্পী → মৃণাল হক। [BCS: 27th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_139",
+      "type": "single",
+      "question": "রাজেন্দ্রপুর সেনানিবাসে অবস্থিত মুক্তিযুদ্ধের স্মৃতিস্তম্ভের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রক্ত সোপান",
+        "b": "জাগ্রত চৌরঙ্গী",
+        "c": "স্ফুলিঙ্গ",
+        "d": "দুর্জয়"
+      },
+      "answer": "a",
+      "explanation": "রাজেন্দ্রপুর সেনানিবাসের স্মৃতিস্তম্ভের নাম রক্ত সোপান।",
+      "exam_tags": [
+        "BCS: 27th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১৩৯",
+        "raw_fact": "রাজেন্দ্রপুর সেনানিবাসে অবস্থিত মুক্তিযুদ্ধের স্মৃতিস্তম্ভের নাম → রক্ত সোপান। [BCS: 27th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_140",
+      "type": "single",
+      "question": "'সব কটা জানালা খুলে দাও না' গানের গীতিকার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গাজী মাজহারুল আনোয়ার",
+        "b": "নজরুল ইসলাম বাবু",
+        "c": "আব্দুল লতিফ",
+        "d": "গোবিন্দ হালদার"
+      },
+      "answer": "b",
+      "explanation": "'সব কটা জানালা খুলে দাও না' গানের গীতিকার নজরুল ইসলাম বাবু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 13,
+        "fact_no": "১৪০",
+        "raw_fact": "'সব কটা জানালা খুলে দাও না'-এর গীতিকার → নজরুল ইসলাম বাবু।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_141",
+      "type": "single",
+      "question": "'দাম দিয়ে কিনেছি বাংলা' গানটির গীতিকার ও সুরকার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গাজী মাজহারুল আনোয়ার",
+        "b": "গোবিন্দ হালদার",
+        "c": "আব্দুল জব্বার",
+        "d": "আব্দুল লতিফ"
+      },
+      "answer": "d",
+      "explanation": "'দাম দিয়ে কিনেছি বাংলা' গানের গীতিকার ও সুরকার আব্দুল লতিফ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৪১",
+        "raw_fact": "'দাম দিয়ে কিনেছি বাংলা' গানটির গীতিকার ও সুরকার → আব্দুল লতিফ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_142",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধভিত্তিক চলচ্চিত্র 'চিত্রা নদীর পারে' পরিচালনা করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চাষী নজরুল ইসলাম",
+        "b": "তানভীর মোকাম্মেল",
+        "c": "তারেক মাসুদ",
+        "d": "আলমগীর কবির"
+      },
+      "answer": "b",
+      "explanation": "'চিত্রা নদীর পারে' পরিচালনা করেন তানভীর মোকাম্মেল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৪২",
+        "raw_fact": "মুক্তিযুদ্ধ ভিত্তিক চলচ্চিত্র 'চিত্রা নদীর পারে' পরিচালনা করেন → তানভীর মোকাম্মেল।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_143",
+      "type": "single",
+      "question": "'হাঙর নদী গ্রেনেড' চলচ্চিত্রটির পরিচালক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তানভীর মোকাম্মেল",
+        "b": "জহির রায়হান",
+        "c": "চাষী নজরুল ইসলাম",
+        "d": "তারেক মাসুদ"
+      },
+      "answer": "c",
+      "explanation": "'হাঙর নদী গ্রেনেড'-এর পরিচালক চাষী নজরুল ইসলাম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৪৩",
+        "raw_fact": "'হাঙর নদী গ্রেনেড' চলচ্চিত্রটির পরিচালকের নাম → চাষী নজরুল ইসলাম।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_144",
+      "type": "multiple_completion",
+      "question": "তারেক মাসুদ নির্মিত চলচ্চিত্র—",
+      "statements": [
+        "i. চিত্রা নদীর পারে",
+        "ii. মুক্তির গান",
+        "iii. মাটির ময়না"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "'মুক্তির গান' ও 'মাটির ময়না' তারেক মাসুদের; 'চিত্রা নদীর পারে' তানভীর মোকাম্মেলের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৪৪",
+        "raw_fact": "মুক্তির গান চলচ্চিত্রের নির্মাতা → তারেক মাসুদ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_145",
+      "type": "multiple_completion",
+      "question": "চাষী নজরুল ইসলামের চলচ্চিত্র—",
+      "statements": [
+        "i. অরুণোদয়ের অগ্নিসাক্ষী",
+        "ii. ধীরে বহে মেঘনা",
+        "iii. সংগ্রাম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ওরা ১১ জন, অরুণোদয়ের অগ্নিসাক্ষী ও সংগ্রাম চাষী নজরুল ইসলামের চলচ্চিত্র; 'ধীরে বহে মেঘনা' আলমগীর কবিরের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৪৫",
+        "raw_fact": "ওরা ১১ জন, অরুণোদয়ের অগ্নিসাক্ষী, সংগ্রাম চলচ্চিত্রগুলো → চাষী নজরুল ইসলামের।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_146",
+      "type": "single",
+      "question": "বীরশ্রেষ্ঠ মতিউর রহমানের উপর ভিত্তি করে নির্মিত ছায়াছবির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অস্তিত্বে আমার দেশ",
+        "b": "মুক্তির গান",
+        "c": "ওরা ১১ জন",
+        "d": "আগুনের পরশমণি"
+      },
+      "answer": "a",
+      "explanation": "মতিউর রহমানকে নিয়ে নির্মিত ছায়াছবি 'অস্তিত্বে আমার দেশ'।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৪৬",
+        "raw_fact": "বীরশ্রেষ্ঠ মতিউর রহমানের উপর ভিত্তি করে যে ছায়াছবি নির্মিত হয়েছে তার নাম → অস্তিত্বে আমার দেশ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_147",
+      "type": "multiple_completion",
+      "question": "সোহরাওয়ার্দী উদ্যানে অবস্থিত—",
+      "statements": [
+        "i. অমর একুশে",
+        "ii. শিখা চিরন্তন",
+        "iii. স্বাধীনতা স্তম্ভ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "শিখা চিরন্তন ও স্বাধীনতা স্তম্ভ সোহরাওয়ার্দী উদ্যানে; 'অমর একুশে' জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৪৭",
+        "raw_fact": "মুক্তিযুদ্ধের স্মারক 'শিখা চিরন্তন' অবস্থিত → সোহরাওয়ার্দী উদ্যান।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_148",
+      "type": "single",
+      "question": "'স্বাধীনতা সংগ্রাম' ভাস্কর্যটি কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজশাহী বিশ্ববিদ্যালয়",
+        "b": "সোহরাওয়ার্দী উদ্যান",
+        "c": "ঢাকা বিশ্ববিদ্যালয়",
+        "d": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়"
+      },
+      "answer": "c",
+      "explanation": "'স্বাধীনতা সংগ্রাম' ভাস্কর্যটি ঢাকা বিশ্ববিদ্যালয়ে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৪৮",
+        "raw_fact": "স্বাধীনতা সংগ্রাম ভাস্কর্যটি অবস্থিত → ঢাকা বিশ্ববিদ্যালয়।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_149",
+      "type": "single",
+      "question": "রাজু ভাস্কর্য-এর স্থপতি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মৃণাল হক",
+        "b": "শ্যামল চৌধুরী",
+        "c": "নিতুন কুণ্ডু",
+        "d": "হামিদুজ্জামান"
+      },
+      "answer": "b",
+      "explanation": "রাজু ভাস্কর্যের স্থপতি শ্যামল চৌধুরী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৪৯",
+        "raw_fact": "রাজু ভাস্কর্য-র স্থপতি → শ্যামল চৌধুরী।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_150",
+      "type": "multiple_completion",
+      "question": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে অবস্থিত ভাস্কর্য—",
+      "statements": [
+        "i. অমর একুশে",
+        "ii. সংশপ্তক",
+        "iii. স্ফুলিঙ্গ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "'অমর একুশে' ও 'সংশপ্তক' জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে; 'স্ফুলিঙ্গ' রাজশাহী বিশ্ববিদ্যালয়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৫০",
+        "raw_fact": "'অমর একুশে' ভাস্কর্যটি অবস্থিত → জাহাঙ্গীরনগর বিশ্ববিদ্যালয়।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_151",
+      "type": "single",
+      "question": "'সংশপ্তক' ভাস্কর্যটি কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঢাকা বিশ্ববিদ্যালয়",
+        "b": "রাজশাহী বিশ্ববিদ্যালয়",
+        "c": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+        "d": "কারমাইকেল কলেজ"
+      },
+      "answer": "c",
+      "explanation": "'সংশপ্তক' ভাস্কর্যটি জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৫১",
+        "raw_fact": "'সংশপ্তক' ভাস্কর্যটি → জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_152",
+      "type": "single",
+      "question": "মুজিবনগর স্মৃতিসৌধের স্থপতি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তানভীর কবির",
+        "b": "শ্যামল চৌধুরী",
+        "c": "মোস্তফা হারুন কুদ্দুস হিলি",
+        "d": "সৈয়দ মাইনুল হোসেন"
+      },
+      "answer": "a",
+      "explanation": "মুজিবনগর স্মৃতিসৌধের স্থপতি তানভীর কবির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৫২",
+        "raw_fact": "মুজিব নগর স্মৃতি সৌধের স্থপতির নাম → তানভীর কবির।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_153",
+      "type": "single",
+      "question": "'স্ফুলিঙ্গ' ভাস্কর্যটি কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঢাকা বিশ্ববিদ্যালয়",
+        "b": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+        "c": "চট্টগ্রাম বিশ্ববিদ্যালয়",
+        "d": "রাজশাহী বিশ্ববিদ্যালয়"
+      },
+      "answer": "d",
+      "explanation": "'স্ফুলিঙ্গ' ভাস্কর্যটি রাজশাহী বিশ্ববিদ্যালয়ে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৫৩",
+        "raw_fact": "'স্ফুলিঙ্গ' ভাস্কর্যটি → রাজশাহী বিশ্ববিদ্যালয়।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_154",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধের স্মারক ভাস্কর্য 'প্রজন্ম' কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজশাহী বিশ্ববিদ্যালয়",
+        "b": "কারমাইকেল কলেজ",
+        "c": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+        "d": "ঢাকা বিশ্ববিদ্যালয়"
+      },
+      "answer": "b",
+      "explanation": "মুক্তিযুদ্ধের স্মারক ভাস্কর্য 'প্রজন্ম' কারমাইকেল কলেজে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৫৪",
+        "raw_fact": "মুক্তিযুদ্ধের স্মারক ভাস্কর্য 'প্রজন্ম' অবস্থিত → কারমাইকেল কলেজ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_155",
+      "type": "single",
+      "question": "'বিজয় ৭১' স্থাপত্যের স্থপতি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মৃণাল হক",
+        "b": "নিতুন কুণ্ডু",
+        "c": "শ্যামল চৌধুরী",
+        "d": "হামিদুজ্জামান"
+      },
+      "answer": "c",
+      "explanation": "'বিজয় ৭১' স্থাপত্যের স্থপতি শ্যামল চৌধুরী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৫৫",
+        "raw_fact": "'বিজয় ৭১' স্থাপত্যের স্থপতি → শ্যামল চৌধুরী।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_156",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধভিত্তিক প্রথম জাদুঘর 'শহীদ স্মৃতি সংগ্রহশালা' কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজশাহী বিশ্ববিদ্যালয়",
+        "b": "ঢাকা বিশ্ববিদ্যালয়",
+        "c": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+        "d": "চট্টগ্রাম বিশ্ববিদ্যালয়"
+      },
+      "answer": "a",
+      "explanation": "মুক্তিযুদ্ধভিত্তিক প্রথম জাদুঘর 'শহীদ স্মৃতি সংগ্রহশালা' রাজশাহী বিশ্ববিদ্যালয়ে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৫৬",
+        "raw_fact": "মুক্তিযুদ্ধভিত্তিক প্রথম যাদুঘর 'শহীদ স্মৃতি সংগ্রহশালা' অবস্থিত → রাজশাহী বিশ্ববিদ্যালয়",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_157",
+      "type": "single",
+      "question": "শহীদ বুদ্ধিজীবী স্মৃতিসৌধ কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাভারে",
+        "b": "ঢাকার মিরপুরে",
+        "c": "সোহরাওয়ার্দী উদ্যানে",
+        "d": "মুজিবনগরে"
+      },
+      "answer": "b",
+      "explanation": "শহীদ বুদ্ধিজীবী স্মৃতিসৌধ ঢাকার মিরপুরে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৫৭",
+        "raw_fact": "শহীদ বুদ্ধিজীবী স্মৃতিসৌধ অবস্থিত → ঢাকার মিরপুরে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_158",
+      "type": "single",
+      "question": "ঢাকার রায়ের বাজারে নির্মিত 'বুদ্ধিজীবী স্মৃতিসৌধ'-এর স্থপতি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মোস্তফা আলী কুদ্দুস",
+        "b": "তানভীর কবির",
+        "c": "সৈয়দ মাইনুল হোসেন",
+        "d": "মোস্তফা হারুন কুদ্দুস হিলি"
+      },
+      "answer": "d",
+      "explanation": "রায়ের বাজারের 'বুদ্ধিজীবী স্মৃতিসৌধ'-এর স্থপতি মোস্তফা হারুন কুদ্দুস হিলি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৫৮",
+        "raw_fact": "ঢাকার রায়ের বাজারে নির্মিত 'বুদ্ধিজীবী স্মৃতিসৌধ' এর স্থপতি → মোস্তফা হারুন কুদ্দুস হিলি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_159",
+      "type": "single",
+      "question": "আরব বিশ্বের কোন দেশে বাংলাদেশের শহীদদের স্মরণে মিনার নির্মিত হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইরাক",
+        "b": "সৌদি আরব",
+        "c": "ওমান",
+        "d": "সংযুক্ত আরব আমিরাত"
+      },
+      "answer": "c",
+      "explanation": "আরব বিশ্বের ওমানে বাংলাদেশের শহীদদের স্মরণে মিনার নির্মিত হয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৫৯",
+        "raw_fact": "আরব বিশ্বের যে দেশে বাংলাদেশের শহীদদের স্মরণে মিনার নির্মিত হয়েছে → ওমান।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_160",
+      "type": "single",
+      "question": "'The Liberation of Bangladesh' গ্রন্থের রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আর্চার কে ব্লাড",
+        "b": "সুখওয়ান্ত সিং",
+        "c": "লরেন্স লিফশুলৎজ",
+        "d": "অ্যান্থনি মাসকারেনহাস"
+      },
+      "answer": "b",
+      "explanation": "'The Liberation of Bangladesh' গ্রন্থের রচয়িতা সুখওয়ান্ত সিং।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৬০",
+        "raw_fact": "'The Liberation of Bangladesh' গ্রন্থের রচয়িতা → সুখওয়ান্ত সিং।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_161",
+      "type": "single",
+      "question": "'Bangladesh: A Legacy of Blood' গ্রন্থের লেখক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Anthony Mascarenhas",
+        "b": "Archer K. Blood",
+        "c": "Lawrence Lifschultz",
+        "d": "Simon Dring"
+      },
+      "answer": "a",
+      "explanation": "'Bangladesh: A Legacy of Blood'-এর লেখক Anthony Mascarenhas।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৬১",
+        "raw_fact": "'Bangladesh: A Legacy of Blood'-এর লেখক → Anthony Mascarenhas।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_162",
+      "type": "single",
+      "question": "'দ্য ক্রুয়েল বার্থ অব বাংলাদেশ' গ্রন্থের রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইমন ড্রিং",
+        "b": "লরেন্স লিফশুলৎজ",
+        "c": "সুখওয়ান্ত সিং",
+        "d": "আর্চার কে ব্লাড"
+      },
+      "answer": "d",
+      "explanation": "'দ্য ক্রুয়েল বার্থ অব বাংলাদেশ' গ্রন্থের রচয়িতা আর্চার কে ব্লাড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৬২",
+        "raw_fact": "'দ্য ক্রুয়েল বার্থ অব বাংলাদেশ' গ্রন্থের রচয়িতা → আর্চার কে ব্লাড।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_163",
+      "type": "single",
+      "question": "'মূলধারা ৭১' গ্রন্থটির রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এম আর আখতার মুকুল",
+        "b": "আনোয়ার পাশা",
+        "c": "মঈদুল হাসান",
+        "d": "জাহানারা ইমাম"
+      },
+      "answer": "c",
+      "explanation": "'মূলধারা ৭১' গ্রন্থটি রচনা করেন মঈদুল হাসান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৬৩",
+        "raw_fact": "'মূলধারা ৭১' গ্রন্থটি রচনা করেন → মঈদুল হাসান।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_164",
+      "type": "single",
+      "question": "'আমি বীরাঙ্গনা বলছি' উপন্যাসটি কোন প্রেক্ষাপটে লেখা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৫২ সালের ভাষা আন্দোলন",
+        "b": "১৯৭১ সালের মুক্তিযুদ্ধ",
+        "c": "১৯৬৯ সালের গণঅভ্যুত্থান",
+        "d": "১৯৬৬ সালের ছয় দফা আন্দোলন"
+      },
+      "answer": "b",
+      "explanation": "'আমি বীরাঙ্গনা বলছি' উপন্যাসটি ১৯৭১ সালের মুক্তিযুদ্ধের প্রেক্ষাপটে লেখা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৬৪",
+        "raw_fact": "'আমি বীরাঙ্গনা বলছি' উপন্যাসটি যে প্রেক্ষাপটে লেখা → ১৯৭১ সালের মুক্তিযুদ্ধ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_165",
+      "type": "multiple_completion",
+      "question": "মুক্তিযুদ্ধভিত্তিক উপন্যাস হলো—",
+      "statements": [
+        "i. নেকড়ে অরণ্য",
+        "ii. জলাঙ্গী",
+        "iii. দুই সৈনিক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "নেকড়ে অরণ্য, জলাঙ্গী ও দুই সৈনিক—তিনটিই মুক্তিযুদ্ধভিত্তিক উপন্যাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৬৫",
+        "raw_fact": "মুক্তিযুদ্ধভিত্তিক উপন্যাস → নেকড়ে অরণ্য, জলাঙ্গী, দুই সৈনিক।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_166",
+      "type": "single",
+      "question": "'পায়ের আওয়াজ পাওয়া যায়' নাটকটির রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সৈয়দ শামসুল হক",
+        "b": "মুনীর চৌধুরী",
+        "c": "আনোয়ার পাশা",
+        "d": "হুমায়ুন আহমেদ"
+      },
+      "answer": "a",
+      "explanation": "'পায়ের আওয়াজ পাওয়া যায়' নাটকটি সৈয়দ শামসুল হকের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৬৬",
+        "raw_fact": "'পায়ের আওয়াজ পাওয়া যায়' নাটকটি → সৈয়দ শামসুল হকের।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_167",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধের উপর লিখিত প্রথম উপন্যাস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আগুনের পরশমনি",
+        "b": "একটি কালো মেয়ের কথা",
+        "c": "নেকড়ে অরণ্য",
+        "d": "রাইফেল রোটি আওরাত"
+      },
+      "answer": "d",
+      "explanation": "মুক্তিযুদ্ধের উপর লিখিত প্রথম উপন্যাস আনোয়ার পাশার 'রাইফেল রোটি আওরাত'।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৬৭",
+        "raw_fact": "মুক্তিযুদ্ধের উপর লিখিত ১ম উপন্যাস → রাইফেল রোটি আওরাত (আনোয়ার পাশা)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_168",
+      "type": "single",
+      "question": "'বাংলাদেশ: দি আনফিনিশড রেভ্যুলেশন' গ্রন্থটির রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যান্থনি মাসকারেনহাস",
+        "b": "লরেন্স লিফশুলৎজ",
+        "c": "আর্চার কে ব্লাড",
+        "d": "সুখওয়ান্ত সিং"
+      },
+      "answer": "b",
+      "explanation": "'বাংলাদেশ: দি আনফিনিশড রেভ্যুলেশন' গ্রন্থটির রচয়িতা লরেন্স লিফশুলৎজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৬৮",
+        "raw_fact": "'বাংলাদেশ: দি আনফিনিশড রেভ্যুলেশন' গ্রন্থটির রচয়িতা হলেন → লরেন্স লিফশুলৎজ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_169",
+      "type": "single",
+      "question": "স্বাধীন বাংলাদেশের প্রথম মুদ্রার ডিজাইনার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শিবনারায়ণ দাশ",
+        "b": "কামরুল হাসান",
+        "c": "কে জি মোস্তফা",
+        "d": "হাশেম খান"
+      },
+      "answer": "c",
+      "explanation": "স্বাধীন বাংলাদেশের প্রথম মুদ্রার ডিজাইনার কে জি মোস্তফা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৬৯",
+        "raw_fact": "স্বাধীন বাংলাদেশের প্রথম মুদ্রার ডিজাইনার → কে জি মোস্তফা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_170",
+      "type": "single",
+      "question": "'একাত্তরের চিঠি' কী জাতীয় রচনা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুক্তিযুদ্ধভিত্তিক উপন্যাস",
+        "b": "মুক্তিযুদ্ধভিত্তিক কাব্যগ্রন্থ",
+        "c": "মুক্তিযুদ্ধভিত্তিক নাটক",
+        "d": "মুক্তিযুদ্ধের পত্রসংকলন"
+      },
+      "answer": "d",
+      "explanation": "'একাত্তরের চিঠি' মুক্তিযুদ্ধের পত্রসংকলন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৭০",
+        "raw_fact": "'একাত্তরের চিঠি' যে জাতীয় রচনা → মুক্তিযুদ্ধের পত্রসংকলন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_171",
+      "type": "single",
+      "question": "বাংলাদেশে কোন দিনটি মুক্তিযোদ্ধা দিবস হিসেবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ ডিসেম্বর",
+        "b": "১৪ ডিসেম্বর",
+        "c": "১৬ ডিসেম্বর",
+        "d": "১৭ এপ্রিল"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশে ১ ডিসেম্বর মুক্তিযোদ্ধা দিবস হিসেবে পালিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "১৭১",
+        "raw_fact": "বাংলাদেশের যে দিনটি মুক্তিযোদ্ধা দিবস হিসেবে পালিত হয় → ১ ডিসেম্বর।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_T01",
+      "type": "multiple_completion",
+      "question": "মুজিবনগর সরকার সম্পর্কে—",
+      "statements": [
+        "i. ১৯৭১ সালের ১০ এপ্রিল মুজিবনগর সরকার গঠিত হয়",
+        "ii. ১৯৭১ সালের ১৭ এপ্রিল মুজিবনগর সরকার শপথ গ্রহণ করে",
+        "iii. ১৯৭১ সালের ১৭ এপ্রিল স্বাধীনতার ঘোষণাপত্র জারি হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "মুজিবনগর সরকার গঠিত হয় ও স্বাধীনতার ঘোষণাপত্র জারি হয় ১০ এপ্রিল ১৯৭১; আর সরকার শপথ গ্রহণ করে ও ঘোষণাপত্র পাঠ করা হয় ১৭ এপ্রিল ১৯৭১।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "T-01",
+        "raw_fact": "মুজিবনগর সরকার গঠিত হয় বাংলাদেশের স্বাধীনতার ঘোষণাপত্র জারি হয়- ১৯৭১ সালের ১০ এপ্রিল। অন্যদিকে মুজিবনগর সরকার শপথ গ্রহণ করে স্বাধীনতার ঘোষণাপত্র পাঠ করা হয়- ১৯৭১ সালের ১৭ এপ্রিল।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_T02",
+      "type": "single",
+      "question": "১৯৭১ সালের ১৬ ডিসেম্বর আত্মসমর্পণ অনুষ্ঠানে বাংলাদেশের পক্ষে প্রতিনিধিত্ব করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লে. জেনারেল জগজিৎ সিং অরোরা",
+        "b": "এ. কে. খন্দকার",
+        "c": "জেনারেল আতাউল গণি ওসমানী",
+        "d": "লে. কর্নেল এম এ রব"
+      },
+      "answer": "b",
+      "explanation": "আত্মসমর্পণ দলিলে পাকিস্তানের পক্ষে নিয়াজী ও মিত্রবাহিনীর পক্ষে জগজিৎ সিং অরোরা স্বাক্ষর করেন, কিন্তু বাংলাদেশের পক্ষে প্রতিনিধিত্ব করেন এ. কে. খন্দকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "T-02",
+        "raw_fact": "আত্মসমর্পণ দলিলে পাকিস্তানের পক্ষে স্বাক্ষর করেন জেনালে আবদুল্লাহ খান নিয়াজী এবং মিত্রবাহীর পক্ষে লে. জেনারেল জগজিৎ সিং আরোরা। কিন্তু বাংলাদেশের পক্ষে প্রতিনিধিত্ব করেন- এ. কে. খন্দকার।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_T03",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধের সময় মেজর জিয়াউর রহমান কোন সেক্টরের কমান্ডার ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ নং",
+        "b": "৮ নং",
+        "c": "১১ নং",
+        "d": "৩ নং"
+      },
+      "answer": "c",
+      "explanation": "মেজর জিয়াউর রহমান ১ নং সেক্টরের কমান্ডার ছিলেন; জুন-আগস্টে তিনি ১১ নং সেক্টরের কমান্ডার ছিলেন, তাই অপশনে ১ নং না থাকলে উত্তর ১১ নং।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "T-03",
+        "raw_fact": "মুক্তিযুদ্ধের সময় মেজর জিয়াউর রহমান ছিলেন ১ নং সেক্টরের কমান্ডার। তবে অপশনে ১ নং না থাকলে উত্তর হবে ১১ নং সেক্টর। কেননা জুন-আগস্টে তিনি ১১ নং সেক্টরের কমান্ডার ছিলেন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_T04",
+      "type": "single",
+      "question": "বাংলাদেশের মুক্তিযুদ্ধে অংশগ্রহণকারী বিদেশি নাগরিক ডব্লিউ এ. এস. ওডারল্যান্ড কোন দেশে জন্মগ্রহণ করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অস্ট্রেলিয়া",
+        "b": "ইতালি",
+        "c": "যুক্তরাজ্য",
+        "d": "নেদারল্যান্ড (হল্যান্ড)"
+      },
+      "answer": "d",
+      "explanation": "ওডারল্যান্ড জন্মগ্রহণ করেন নেদারল্যান্ডে (হল্যান্ড), কিন্তু তাঁর নাগরিকত্ব অস্ট্রেলিয়ায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "T-04",
+        "raw_fact": "বাংলাদেশের মুক্তিযুদ্ধে অংশগ্রহণকারী বিদেশি নাগরিক ডব্লিউ এ.এস. ওডারল্যান্ড জন্মগ্রহণ করেন নেদারল্যান্ডে (হল্যান্ড) কিন্তু তার নাগরিকত্ব অস্ট্রেলিয়ায়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_T05",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের মুক্তিযুদ্ধের সময়—",
+      "statements": [
+        "i. সোভিয়েত ইউনিয়নের প্রেসিডেন্ট ছিলেন নিকোলাই পদগর্নি",
+        "ii. সোভিয়েত ইউনিয়নের প্রেসিডেন্ট ছিলেন আলেক্সেই কোসিগিন",
+        "iii. যুক্তরাষ্ট্রের প্রেসিডেন্ট ছিলেন রিচার্ড নিক্সন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মুক্তিযুদ্ধের সময় সোভিয়েত ইউনিয়নের প্রেসিডেন্ট ছিলেন নিকোলাই পদগর্নি এবং যুক্তরাষ্ট্রের প্রেসিডেন্ট ছিলেন রিচার্ড নিক্সন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "T-05",
+        "raw_fact": "মুক্তিযুদ্ধের সময় সোভিয়েত ইউনিয়নের প্রেসিডেন্ট ছিলেন নিকোলাই পদগর্নি অন্যদিকে যুক্তরাষ্ট্রের প্রেসিডেন্ট ছিলেন রিচার্ড নিক্সন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_T06",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশকে স্বীকৃতি দেওয়া দেশ সম্পর্কে—",
+      "statements": [
+        "i. প্রথম আরব দেশ সেনেগাল",
+        "ii. প্রথম আফ্রিকান দেশ সেনেগাল",
+        "iii. এশিয়ার মুসলিম দেশ ইন্দোনেশিয়া ও মালয়েশিয়া"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশকে স্বীকৃতি দেওয়া প্রথম আরব দেশ ইরাক; প্রথম মুসলিম/আফ্রিকান দেশ সেনেগাল; এশিয়ার মুসলিম দেশ ইন্দোনেশিয়া ও মালয়েশিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "T-06",
+        "raw_fact": "বাংলাদেশকে স্বীকৃতি দেওয়া ১ম আরব দেশ- ইরাক; ১ম মুসলিম দেশ/আফ্রিকান দেশ- সেনেগাল; এশিয়ার মুসলিম দেশ- ইন্দোনেশিয়া ও মালয়েশিয়া।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_T07",
+      "type": "single",
+      "question": "বীরশ্রেষ্ঠদের মধ্যে সর্বশেষ শহিদ হন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর",
+        "b": "ল্যান্স নায়েক মুন্সী আবদুর রউফ",
+        "c": "ফ্লাইট লেফটেন্যান্ট মতিউর রহমান",
+        "d": "ল্যান্স নায়েক নূর মোহাম্মদ শেখ"
+      },
+      "answer": "a",
+      "explanation": "বীরশ্রেষ্ঠদের মধ্যে প্রথম শহিদ মুন্সী আবদুর রউফ, আর সর্বশেষ শহিদ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "T-07",
+        "raw_fact": "বীরশ্রেষ্ঠদের মধ্যে প্রথম শহিদ মুন্সী আবদুর রউফ, অন্যদিকে সর্বশেষ শহিদ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch05_T08",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধভিত্তিক গ্রন্থ 'একাত্তরের ডায়েরি'-এর লেখক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাহানারা ইমাম",
+        "b": "সুফিয়া কামাল",
+        "c": "নীলিমা ইব্রাহিম",
+        "d": "সেলিনা হোসেন"
+      },
+      "answer": "b",
+      "explanation": "'একাত্তরের দিনগুলি'-এর লেখক জাহানারা ইমাম, আর 'একাত্তরের ডায়েরি'-এর লেখক সুফিয়া কামাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 14,
+        "fact_no": "T-08",
+        "raw_fact": "মুক্তিযুদ্ধভিত্তিক গ্রন্থ: একাত্তরের দিনগুলি- লেখক জাহানারা ইমাম; একাত্তরের ডায়েরি- লেখক সুফিয়া কামাল।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,1793 @@
+{
+  "chapter_id": "bangladesh_rapid_review_7",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "বাংলাদেশ বিষয়াবলি",
+  "chapter_no": 97,
+  "chapter_title": "প্রথম ও বৃহত্তম",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_bangladesh_rapid_review_R59_01",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম রাষ্ট্রপতি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তাজউদ্দীন আহমদ",
+        "b": "শেখ মুজিবুর রহমান",
+        "c": "আবু সাদাত মোহাম্মদ সায়েম",
+        "d": "শাহ আব্দুল হামিদ"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের প্রথম রাষ্ট্রপতি শেখ মুজিবুর রহমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.01",
+        "raw_fact": "রাষ্ট্রপতি → শেখ মুজিবুর রহমান",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_02",
+      "type": "single",
+      "question": "বাংলাদেশ গণপরিষদের প্রথম স্পিকার কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মোহাম্মদ উল্লাহ",
+        "b": "খন্দকার মোশতাক আহমেদ",
+        "c": "শাহ আব্দুল হামিদ",
+        "d": "এ এইচ এম কামারুজ্জামান"
+      },
+      "answer": "c",
+      "explanation": "গণপরিষদের প্রথম স্পিকার শাহ আব্দুল হামিদ; জাতীয় সংসদের প্রথম স্পিকার মোহাম্মদ উল্লাহ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.02",
+        "raw_fact": "গণপরিষদের স্পিকার → শাহ আব্দুল হামিদ",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_03",
+      "type": "multiple_completion",
+      "question": "প্রথম স্পিকার সম্পর্কে—",
+      "statements": [
+        "i. গণপরিষদের প্রথম স্পিকার শাহ আব্দুল হামিদ",
+        "ii. জাতীয় সংসদের প্রথম স্পিকার মোহাম্মদ উল্লাহ",
+        "iii. জাতীয় সংসদের প্রথম স্পিকার শাহ আব্দুল হামিদ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "জাতীয় সংসদের প্রথম স্পিকার মোহাম্মদ উল্লাহ; গণপরিষদের প্রথম স্পিকার শাহ আব্দুল হামিদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.03",
+        "raw_fact": "জাতীয় সংসদের স্পিকার → মোহাম্মদ উল্লাহ",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_04",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম প্রধানমন্ত্রী কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যাপ্টেন এম মনসুর আলী",
+        "b": "এ এইচ এম কামারুজ্জামান",
+        "c": "খন্দকার মোশতাক আহমেদ",
+        "d": "তাজউদ্দীন আহমদ"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের প্রথম প্রধানমন্ত্রী তাজউদ্দীন আহমদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.04",
+        "raw_fact": "প্রধানমন্ত্রী → তাজউদ্দীন আহমদ",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_05",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম পররাষ্ট্রমন্ত্রী কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খন্দকার মোশতাক আহমেদ",
+        "b": "তাজউদ্দীন আহমদ",
+        "c": "এ এইচ এম কামারুজ্জামান",
+        "d": "ক্যাপ্টেন এম মনসুর আলী"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের প্রথম পররাষ্ট্রমন্ত্রী খন্দকার মোশতাক আহমেদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.05",
+        "raw_fact": "পররাষ্ট্রমন্ত্রী → খন্দকার মোশতাক আহমেদ",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_06",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম স্বরাষ্ট্রমন্ত্রী কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যাপ্টেন এম মনসুর আলী",
+        "b": "এ এইচ এম কামারুজ্জামান",
+        "c": "খন্দকার মোশতাক আহমেদ",
+        "d": "তাজউদ্দীন আহমদ"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের প্রথম স্বরাষ্ট্রমন্ত্রী এ এইচ এম কামারুজ্জামান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.06",
+        "raw_fact": "স্বরাষ্ট্রমন্ত্রী → এ এইচ এম কামারুজ্জামান",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_07",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের প্রথম মন্ত্রীদের সম্পর্কে—",
+      "statements": [
+        "i. প্রথম অর্থমন্ত্রী ক্যাপ্টেন এম মনসুর আলী",
+        "ii. প্রথম স্বরাষ্ট্রমন্ত্রী ক্যাপ্টেন এম মনসুর আলী",
+        "iii. প্রথম পররাষ্ট্রমন্ত্রী খন্দকার মোশতাক আহমেদ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "প্রথম অর্থমন্ত্রী ক্যাপ্টেন এম মনসুর আলী; প্রথম স্বরাষ্ট্রমন্ত্রী ছিলেন এ এইচ এম কামারুজ্জামান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.07",
+        "raw_fact": "অর্থমন্ত্রী → ক্যাপ্টেন এম মনসুর আলী",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_08",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম নির্বাচন কমিশনার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আবু সাদাত মোহাম্মদ সায়েম",
+        "b": "বিচারপতি আবু সাঈদ চৌধুরী",
+        "c": "বিচারপতি মোহাম্মদ ইদ্রিস",
+        "d": "মোহাম্মদ উল্লাহ"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের প্রথম নির্বাচন কমিশনার বিচারপতি মোহাম্মদ ইদ্রিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.08",
+        "raw_fact": "নির্বাচন কমিশনার → বিচারপতি মোহাম্মদ ইদ্রিস",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_09",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম প্রধান বিচারপতি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিচারপতি মোহাম্মদ ইদ্রিস",
+        "b": "বিচারপতি আবু সাঈদ চৌধুরী",
+        "c": "শাহ আব্দুল হামিদ",
+        "d": "আবু সাদাত মোহাম্মদ সায়েম"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের প্রথম প্রধান বিচারপতি আবু সাদাত মোহাম্মদ সায়েম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.09",
+        "raw_fact": "প্রধান বিচারপতি → আবু সাদাত মোহাম্মদ সায়েম",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_10",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম সেনাপ্রধান কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জেনারেল আতাউল গণি ওসমানী",
+        "b": "এ কে খন্দকার",
+        "c": "মেজর জিয়াউর রহমান",
+        "d": "খালেদ মোশাররফ"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের প্রথম সেনাপ্রধান জেনারেল আতাউল গণি ওসমানী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.10",
+        "raw_fact": "সেনাপ্রধান → জেনারেল আতাউল গণি ওসমানী",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_11",
+      "type": "single",
+      "question": "বাংলার মানচিত্র প্রথম অঙ্কন করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জেমস অগাস্টাস হিকি",
+        "b": "মেজর জেমস্ রেনেল",
+        "c": "জন ক্লার্ক মার্শম্যান",
+        "d": "উইলিয়াম কেরি"
+      },
+      "answer": "b",
+      "explanation": "মেজর জেমস্ রেনেল প্রথম বাংলার মানচিত্র অঙ্কন করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.11",
+        "raw_fact": "বাংলার মানচিত্র প্রথম অঙ্কন → মেজর জেমস্ রেনেল",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_12",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের প্রথম বাহিনী প্রধানদের সম্পর্কে—",
+      "statements": [
+        "i. প্রথম বিমানবাহিনী প্রধান জেনারেল আতাউল গণি ওসমানী",
+        "ii. প্রথম বিমানবাহিনী প্রধান এ কে খন্দকার",
+        "iii. প্রথম সেনাপ্রধান জেনারেল আতাউল গণি ওসমানী"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "প্রথম বিমানবাহিনী প্রধান এ কে খন্দকার এবং প্রথম সেনাপ্রধান জেনারেল আতাউল গণি ওসমানী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.12",
+        "raw_fact": "বিমানবাহিনী প্রধান → এ কে খন্দকার",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_13",
+      "type": "single",
+      "question": "বাংলাদেশ ব্যাংকের প্রথম গভর্নর কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এ কে এন আহমেদ",
+        "b": "ড. মোহাম্মদ ফরাসউদ্দিন",
+        "c": "এ এন হামিদুল্লাহ",
+        "d": "ড. আতিউর রহমান"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশ ব্যাংকের প্রথম গভর্নর এ এন হামিদুল্লাহ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.13",
+        "raw_fact": "বাংলাদেশ ব্যাংকের গভর্নর → এ এন হামিদুল্লাহ",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_14",
+      "type": "single",
+      "question": "বাংলাদেশ জাতীয় ফুটবল দলের প্রথম অধিনায়ক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাজী সালাউদ্দিন",
+        "b": "মোনেম মুন্না",
+        "c": "আশরাফউদ্দিন আহমেদ চুন্নু",
+        "d": "জাকারিয়া পিন্টু"
+      },
+      "answer": "d",
+      "explanation": "জাতীয় ফুটবল দলের প্রথম অধিনায়ক জাকারিয়া পিন্টু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.14",
+        "raw_fact": "জাতীয় ফুটবল দলের অধিনায়ক → জাকারিয়া পিন্টু",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_15",
+      "type": "single",
+      "question": "প্রথম বাংলাদেশি এভারেস্ট জয়ী কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুসা ইব্রাহীম",
+        "b": "এম এ মুহিত",
+        "c": "নিশাত মজুমদার",
+        "d": "ওয়াসফিয়া নাজরীন"
+      },
+      "answer": "a",
+      "explanation": "প্রথম বাংলাদেশি এভারেস্ট জয়ী মুসা ইব্রাহীম (লালমনিরহাট)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.15",
+        "raw_fact": "এভারেস্ট জয়ী → মুসা ইব্রাহীম (লালমনিরহাট)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_16",
+      "type": "single",
+      "question": "বাংলাদেশের পতাকা প্রথম উত্তোলন করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শাজাহান সিরাজ",
+        "b": "আ. স. ম. আবদুর রব",
+        "c": "নূরে আলম সিদ্দিকী",
+        "d": "আবদুল কুদ্দুস মাখন"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের পতাকা প্রথম উত্তোলন করেন আ. স. ম. আবদুর রব।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.16",
+        "raw_fact": "পতাকা উত্তোলনকারী → আ. স. ম. আবদুর রব",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_17",
+      "type": "single",
+      "question": "ঢাকা প্রথম বাংলার রাজধানী হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬০৮ সালে",
+        "b": "১৬৬০ সালে",
+        "c": "১৬১০ সালে",
+        "d": "১৭০৪ সালে"
+      },
+      "answer": "c",
+      "explanation": "১৬১০ সালে ঢাকা প্রথম বাংলার রাজধানী হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.17",
+        "raw_fact": "ঢাকা বাংলার রাজধানী → ১৬১০ সালে",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_18",
+      "type": "single",
+      "question": "ঢাকার আহসান মঞ্জিলে প্রথম বৈদ্যুতিক বাতি জ্বালানো হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৮৯৭ সালে",
+        "b": "১৯০৫ সালে",
+        "c": "১৯১১ সালে",
+        "d": "১৯০১ সালে"
+      },
+      "answer": "d",
+      "explanation": "১৯০১ সালে আহসান মঞ্জিলে প্রথম বৈদ্যুতিক বাতি জ্বালানো হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.18",
+        "raw_fact": "বৈদ্যুতিক বাতি জ্বালানো → ১৯০১ সালে (আহসান মঞ্জিলে)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_19",
+      "type": "single",
+      "question": "বাংলাদেশের পতাকা প্রথম উত্তোলন করা হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ মার্চ ১৯৭১",
+        "b": "৩ মার্চ ১৯৭১",
+        "c": "৭ মার্চ ১৯৭১",
+        "d": "২৬ মার্চ ১৯৭১"
+      },
+      "answer": "a",
+      "explanation": "২ মার্চ ১৯৭১ বাংলাদেশের পতাকা প্রথম উত্তোলন করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.19",
+        "raw_fact": "পতাকা উত্তোলন → ২ মার্চ ১৯৭১",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_20",
+      "type": "single",
+      "question": "বাংলাদেশে প্রথম মুদ্রা চালু হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪ মার্চ ১৯৭৩",
+        "b": "৪ মার্চ ১৯৭২",
+        "c": "৭ মার্চ ১৯৭২",
+        "d": "২ মার্চ ১৯৭২"
+      },
+      "answer": "b",
+      "explanation": "৪ মার্চ ১৯৭২ বাংলাদেশে প্রথম মুদ্রা চালু হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.20",
+        "raw_fact": "মুদ্রা চালু → ৪ মার্চ ১৯৭২",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_21",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের প্রথম ঘটনাবলি সম্পর্কে—",
+      "statements": [
+        "i. প্রথম সংসদ নির্বাচন ৭ মার্চ ১৯৭৩",
+        "ii. প্রথম মুদ্রা চালু ৪ মার্চ ১৯৭২",
+        "iii. প্রথম আদমশুমারি ১৯৭৪ সালে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "প্রথম সংসদ নির্বাচন ৭ মার্চ ১৯৭৩; প্রথম মুদ্রা চালু ৪ মার্চ ১৯৭২ ও প্রথম আদমশুমারি ১৯৭৪ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.21",
+        "raw_fact": "সংসদ নির্বাচন → ৭ মার্চ ১৯৭৩",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R59_22",
+      "type": "single",
+      "question": "স্বাধীন বাংলাদেশে প্রথম আদমশুমারি হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭২ সালে",
+        "b": "১৯৭৩ সালে",
+        "c": "১৯৭৪ সালে",
+        "d": "১৯৮১ সালে"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশে প্রথম আদমশুমারি হয় ১৯৭৪ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R59.22",
+        "raw_fact": "আদমশুমারি → ১৯৭৪ সালে",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_01",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম ভূ-উপগ্রহ কেন্দ্র কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তালিবাবাদ, গাজীপুর",
+        "b": "মহাখালী, ঢাকা",
+        "c": "কাপ্তাই, রাঙামাটি",
+        "d": "বেতবুনিয়া, রাঙামাটি"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের প্রথম ভূ-উপগ্রহ কেন্দ্র বেতবুনিয়া, রাঙামাটি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.01",
+        "raw_fact": "ভূ-উপগ্রহ কেন্দ্র → বেতবুনিয়া, রাঙামাটি",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_02",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম বাংলা ছায়াছবি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুখ ও মুখোশ",
+        "b": "জীবন থেকে নেয়া",
+        "c": "ধীরে বহে মেঘনা",
+        "d": "আলোর মিছিল"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের প্রথম বাংলা ছায়াছবি মুখ ও মুখোশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.02",
+        "raw_fact": "বাংলা ছায়াছবি → মুখ ও মুখোশ",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_03",
+      "type": "single",
+      "question": "ঢাকার প্রথম মসজিদ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তারা মসজিদ",
+        "b": "বিনত বিবির মসজিদ",
+        "c": "সাত গম্বুজ মসজিদ",
+        "d": "বায়তুল মোকাররম"
+      },
+      "answer": "b",
+      "explanation": "ঢাকার প্রথম মসজিদ বিনত বিবির মসজিদ (নারিন্দা)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.03",
+        "raw_fact": "ঢাকার মসজিদ → বিনত বিবির মসজিদ (নারিন্দা)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_04",
+      "type": "single",
+      "question": "বাংলাদেশে তৈরি প্রথম যুদ্ধ জাহাজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বানৌজা বঙ্গবন্ধু",
+        "b": "বানৌজা ওসমান",
+        "c": "বানৌজা পদ্মা",
+        "d": "বানৌজা ওমর ফারুক"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশে তৈরি প্রথম যুদ্ধ জাহাজ বানৌজা পদ্মা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.04",
+        "raw_fact": "বাংলাদেশে তৈরি যুদ্ধ জাহাজ → বানৌজা পদ্মা",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_05",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম জাদুঘর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাতীয় জাদুঘর (ঢাকা)",
+        "b": "লালন জাদুঘর (কুষ্টিয়া)",
+        "c": "জাতিতাত্ত্বিক জাদুঘর (চট্টগ্রাম)",
+        "d": "বরেন্দ্র জাদুঘর (রাজশাহী)"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের প্রথম জাদুঘর বরেন্দ্র জাদুঘর (রাজশাহী)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.05",
+        "raw_fact": "জাদুঘর → বরেন্দ্র জাদুঘর (রাজশাহী)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_06",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম সাফারি পার্ক (বঙ্গবন্ধু শেখ মুজিব সাফারি পার্ক) কোন জেলায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কক্সবাজার",
+        "b": "গাজীপুর",
+        "c": "মৌলভীবাজার",
+        "d": "বান্দরবান"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের প্রথম সাফারি পার্ক বঙ্গবন্ধু শেখ মুজিব সাফারি পার্ক কক্সবাজারে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.06",
+        "raw_fact": "সাফারি পার্ক → বঙ্গবন্ধু শেখ মুজিব সাফারি পার্ক (কক্সবাজার)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_07",
+      "type": "single",
+      "question": "বাংলাদেশে তৈরি প্রথম ল্যাপটপের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ওয়ালটন",
+        "b": "দোয়েল",
+        "c": "সিম্ফনি",
+        "d": "প্রিলিউড"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশে তৈরি প্রথম ল্যাপটপ দোয়েল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.07",
+        "raw_fact": "বাংলাদেশে তৈরি ল্যাপটপ → দোয়েল",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_08",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম কমিউনিটি রেডিও কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেডিও মহানন্দা",
+        "b": "রেডিও টুডে",
+        "c": "রেডিও পদ্মা",
+        "d": "রেডিও ফুর্তি"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের প্রথম কমিউনিটি রেডিও রেডিও পদ্মা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.08",
+        "raw_fact": "কমিউনিটি রেডিও → রেডিও পদ্মা",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_09",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম স্যাটেলাইট চ্যানেল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চ্যানেল আই",
+        "b": "একুশে টেলিভিশন",
+        "c": "এনটিভি",
+        "d": "এটিএন বাংলা"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের প্রথম স্যাটেলাইট চ্যানেল এটিএন বাংলা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.09",
+        "raw_fact": "স্যাটেলাইট চ্যানেল → এটিএন বাংলা",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_10",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের গণমাধ্যমে প্রথম—",
+      "statements": [
+        "i. প্রথম ইন্টারনেটভিত্তিক সংবাদসংস্থা বিডি নিউজ",
+        "ii. প্রথম স্যাটেলাইট চ্যানেল এটিএন বাংলা",
+        "iii. প্রথম কমিউনিটি রেডিও রেডিও টুডে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "প্রথম ইন্টারনেটভিত্তিক সংবাদসংস্থা বিডি নিউজ ও প্রথম স্যাটেলাইট চ্যানেল এটিএন বাংলা; প্রথম কমিউনিটি রেডিও রেডিও পদ্মা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.10",
+        "raw_fact": "ইন্টারনেটভিত্তিক সংবাদসংস্থা → বিডি নিউজ",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_11",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম পরমাণু বিদ্যুৎ প্রকল্প কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রূপপুর (পাবনা)",
+        "b": "রামপাল (বাগেরহাট)",
+        "c": "পায়রা (পটুয়াখালী)",
+        "d": "মাতারবাড়ী (কক্সবাজার)"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের প্রথম পরমাণু বিদ্যুৎ প্রকল্প রূপপুর (পাবনা)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.11",
+        "raw_fact": "পরমাণু বিদ্যুৎ প্রকল্প → রূপপুর (পাবনা)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_12",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম সার কারখানা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঘোড়াশাল পলাশ ইউরিয়া সার কারখানা (নরসিংদী)",
+        "b": "ন্যাচারাল গ্যাস ফার্টিলাইজার ফ্যাক্টরি লিমিটেড (ফেঞ্চুগঞ্জ, সিলেট)",
+        "c": "যমুনা সার কারখানা (জামালপুর)",
+        "d": "চিটাগাং ইউরিয়া ফার্টিলাইজার লিমিটেড (চট্টগ্রাম)"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের প্রথম সার কারখানা ন্যাচারাল গ্যাস ফার্টিলাইজার ফ্যাক্টরি লিমিটেড (ফেঞ্চুগঞ্জ, সিলেট)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.12",
+        "raw_fact": "সার কারখানা → ন্যাচারাল গ্যাস ফার্টিলাইজার ফ্যাক্টরি লিমিটেড (ফেঞ্চুগঞ্জ, সিলেট)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_13",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম বেসরকারি ব্যাংক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ন্যাশনাল ব্যাংক লিমিটেড",
+        "b": "ইসলামী ব্যাংক বাংলাদেশ লিমিটেড",
+        "c": "এবি ব্যাংক লিমিটেড",
+        "d": "ইউনাইটেড কমার্শিয়াল ব্যাংক লিমিটেড"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের প্রথম বেসরকারি ব্যাংক এবি ব্যাংক লিমিটেড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.13",
+        "raw_fact": "বেসরকারি ব্যাংক → এবি ব্যাংক লিমিটেড",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_14",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম বাণিজ্য জাহাজের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাংলার জ্যোতি",
+        "b": "বাংলার সৌরভ",
+        "c": "বাংলার সমৃদ্ধি",
+        "d": "বাংলার দূত"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের প্রথম বাণিজ্য জাহাজ বাংলার দূত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.14",
+        "raw_fact": "বাণিজ্য জাহাজ → বাংলার দূত",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_15",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম ক্যাডেট কলেজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফৌজদারহাট ক্যাডেট কলেজ",
+        "b": "ঝিনাইদহ ক্যাডেট কলেজ",
+        "c": "মির্জাপুর ক্যাডেট কলেজ",
+        "d": "রাজশাহী ক্যাডেট কলেজ"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের প্রথম ক্যাডেট কলেজ ফৌজদারহাট ক্যাডেট কলেজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.15",
+        "raw_fact": "ক্যাডেট কলেজ → ফৌজদারহাট ক্যাডেট কলেজ",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_16",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম বিশ্ববিদ্যালয় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজশাহী বিশ্ববিদ্যালয়",
+        "b": "ঢাকা বিশ্ববিদ্যালয়",
+        "c": "চট্টগ্রাম বিশ্ববিদ্যালয়",
+        "d": "বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয়"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের প্রথম বিশ্ববিদ্যালয় ঢাকা বিশ্ববিদ্যালয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.16",
+        "raw_fact": "বিশ্ববিদ্যালয় → ঢাকা বিশ্ববিদ্যালয়",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_17",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম কৃষি বিশ্ববিদ্যালয় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শেরেবাংলা কৃষি বিশ্ববিদ্যালয় (ঢাকা)",
+        "b": "বঙ্গবন্ধু শেখ মুজিবুর রহমান কৃষি বিশ্ববিদ্যালয় (গাজীপুর)",
+        "c": "বাংলাদেশ কৃষি বিশ্ববিদ্যালয় (ময়মনসিংহ)",
+        "d": "সিলেট কৃষি বিশ্ববিদ্যালয় (সিলেট)"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের প্রথম কৃষি বিশ্ববিদ্যালয় বাংলাদেশ কৃষি বিশ্ববিদ্যালয় (ময়মনসিংহ)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.17",
+        "raw_fact": "কৃষি বিশ্ববিদ্যালয় → বাংলাদেশ কৃষি বিশ্ববিদ্যালয় (ময়মনসিংহ)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_18",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাওলানা ভাসানী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (টাঙ্গাইল)",
+        "b": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (দিনাজপুর)",
+        "c": "যশোর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (যশোর)",
+        "d": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (সিলেট)"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের প্রথম বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (সিলেট)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.18",
+        "raw_fact": "বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় → শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (সিলেট)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_19",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের প্রথম বিশ্ববিদ্যালয় সম্পর্কে—",
+      "statements": [
+        "i. প্রথম বেসরকারি বিশ্ববিদ্যালয় নর্থ-সাউথ ইউনিভার্সিটি",
+        "ii. প্রথম বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় মাওলানা ভাসানী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+        "iii. প্রথম কৃষি বিশ্ববিদ্যালয় বাংলাদেশ কৃষি বিশ্ববিদ্যালয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "প্রথম বেসরকারি বিশ্ববিদ্যালয় নর্থ-সাউথ ইউনিভার্সিটি (ঢাকা); প্রথম বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.19",
+        "raw_fact": "বেসরকারি বিশ্ববিদ্যালয় → নর্থ-সাউথ ইউনিভার্সিটি (ঢাকা)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_20",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম পানি শোধনাগার কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চাঁদনীঘাট, ঢাকা",
+        "b": "সায়েদাবাদ, ঢাকা",
+        "c": "মোহরা, চট্টগ্রাম",
+        "d": "যশলদিয়া, মুন্সিগঞ্জ"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের প্রথম পানি শোধনাগার চাঁদনীঘাট, ঢাকা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.20",
+        "raw_fact": "পানি শোধনাগার → চাঁদনীঘাট, ঢাকা",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R60_21",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম ঔষধ পার্ক কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাভার, ঢাকা",
+        "b": "গজারিয়া, মুন্সিগঞ্জ",
+        "c": "শ্রীপুর, গাজীপুর",
+        "d": "মিরসরাই, চট্টগ্রাম"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের প্রথম ঔষধ পার্ক গজারিয়া, মুন্সিগঞ্জ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R60.21",
+        "raw_fact": "ঔষধ পার্ক → গজারিয়া, মুন্সিগঞ্জ",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘প্রথম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R61_01",
+      "type": "single",
+      "question": "বাংলাদেশের বৃহত্তম বিল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আড়িয়াল বিল",
+        "b": "বিল ডাকাতিয়া",
+        "c": "চলন বিল",
+        "d": "গাজনার বিল"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের বৃহত্তম বিল চলন বিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R61.01",
+        "raw_fact": "বিল → চলন বিল",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R61_02",
+      "type": "single",
+      "question": "বাংলাদেশের বৃহত্তম শহর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চট্টগ্রাম",
+        "b": "খুলনা",
+        "c": "রাজশাহী",
+        "d": "ঢাকা"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের বৃহত্তম শহর ঢাকা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R61.02",
+        "raw_fact": "শহর → ঢাকা",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R61_03",
+      "type": "single",
+      "question": "বাংলাদেশের বৃহত্তম সমুদ্রবন্দর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চট্টগ্রাম",
+        "b": "মোংলা",
+        "c": "পায়রা",
+        "d": "মাতারবাড়ী"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের বৃহত্তম সমুদ্রবন্দর চট্টগ্রাম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R61.03",
+        "raw_fact": "সমুদ্রবন্দর → চট্টগ্রাম",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R61_04",
+      "type": "single",
+      "question": "বাংলাদেশের বৃহত্তম বিমানবন্দর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শাহ আমানত আন্তর্জাতিক বিমানবন্দর",
+        "b": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর",
+        "c": "ওসমানী আন্তর্জাতিক বিমানবন্দর",
+        "d": "কক্সবাজার বিমানবন্দর"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের বৃহত্তম বিমানবন্দর হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R61.04",
+        "raw_fact": "বিমানবন্দর → হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R61_05",
+      "type": "single",
+      "question": "বাংলাদেশের বৃহত্তম রেলস্টেশন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চট্টগ্রাম রেল স্টেশন",
+        "b": "ঈশ্বরদী জংশন",
+        "c": "কমলাপুর রেল স্টেশন",
+        "d": "বিমানবন্দর রেল স্টেশন"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের বৃহত্তম রেলস্টেশন কমলাপুর রেল স্টেশন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R61.05",
+        "raw_fact": "রেলস্টেশন → কমলাপুর রেল স্টেশন",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R61_06",
+      "type": "single",
+      "question": "বাংলাদেশের বৃহত্তম চিনির কল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জয়পুরহাট চিনিকল, জয়পুরহাট",
+        "b": "নর্থ বেঙ্গল সুগার মিলস, নাটোর",
+        "c": "ঠাকুরগাঁও চিনিকল, ঠাকুরগাঁও",
+        "d": "কেরু অ্যান্ড কোম্পানি, চুয়াডাঙ্গা"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের বৃহত্তম চিনির কল কেরু অ্যান্ড কোম্পানি, চুয়াডাঙ্গা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R61.06",
+        "raw_fact": "চিনির কল → কেরু অ্যান্ড কোম্পানি, চুয়াডাঙ্গা",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R61_07",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের বৃহত্তম গ্যাস ক্ষেত্র হিসেবে উল্লেখ করা হয়—",
+      "statements": [
+        "i. তিতাস গ্যাস ক্ষেত্র, ব্রাহ্মণবাড়িয়া",
+        "ii. বিবিয়ানা গ্যাস ক্ষেত্র, হবিগঞ্জ",
+        "iii. হরিপুর গ্যাস ক্ষেত্র, সিলেট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের বৃহত্তম গ্যাস ক্ষেত্র তিতাস গ্যাস, ব্রাহ্মণবাড়িয়া/ বিবিয়ানা, হবিগঞ্জ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R61.07",
+        "raw_fact": "গ্যাস ক্ষেত্র → তিতাস গ্যাস, ব্রাহ্মণবাড়িয়া/ বিবিয়ানা, হবিগঞ্জ",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R61_08",
+      "type": "single",
+      "question": "বাংলাদেশের বৃহত্তম পার্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রমনা পার্ক",
+        "b": "সোহরাওয়ার্দী উদ্যান",
+        "c": "বাহাদুর শাহ পার্ক",
+        "d": "বলধা গার্ডেন"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের বৃহত্তম পার্ক রমনা পার্ক; বৃহত্তম উদ্যান সোহরাওয়ার্দী উদ্যান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R61.08",
+        "raw_fact": "পার্ক → রমনা পার্ক",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R61_09",
+      "type": "single",
+      "question": "বাংলাদেশের বৃহত্তম হাওর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টাঙ্গুয়ার হাওর",
+        "b": "হাকালুকি হাওর",
+        "c": "হাইল হাওর",
+        "d": "শনির হাওর"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের বৃহত্তম হাওর হাকালুকি হাওর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R61.09",
+        "raw_fact": "হাওর → হাকালুকি হাওর",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R61_10",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের বৃহত্তম পার্ক ও উদ্যান সম্পর্কে—",
+      "statements": [
+        "i. বৃহত্তম উদ্যান রমনা পার্ক",
+        "ii. বৃহত্তম উদ্যান সোহরাওয়ার্দী উদ্যান",
+        "iii. বৃহত্তম পার্ক রমনা পার্ক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের বৃহত্তম উদ্যান সোহরাওয়ার্দী উদ্যান এবং বৃহত্তম পার্ক রমনা পার্ক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R61.10",
+        "raw_fact": "উদ্যান → সোহরাওয়ার্দী উদ্যান",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R61_11",
+      "type": "single",
+      "question": "বাংলাদেশের বৃহত্তম জলপ্রপাত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হামহাম জলপ্রপাত",
+        "b": "নাফাখুম জলপ্রপাত",
+        "c": "মাধবকুণ্ড জলপ্রপাত",
+        "d": "শুভলং ঝরনা"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের বৃহত্তম জলপ্রপাত মাধবকুণ্ড জলপ্রপাত (বড়লেখা, মৌলভীবাজার)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R61.11",
+        "raw_fact": "জলপ্রপাত → মাধবকুণ্ড জলপ্রপাত (বড়লেখা, মৌলভীবাজার)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R62_01",
+      "type": "single",
+      "question": "বাংলাদেশের বৃহত্তম হাসপাতাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চট্টগ্রাম মেডিকেল কলেজ হাসপাতাল",
+        "b": "স্যার সলিমুল্লাহ মেডিকেল কলেজ হাসপাতাল",
+        "c": "রাজশাহী মেডিকেল কলেজ হাসপাতাল",
+        "d": "ঢাকা মেডিকেল কলেজ হাসপাতাল"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের বৃহত্তম হাসপাতাল ঢাকা মেডিকেল কলেজ হাসপাতাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R62.01",
+        "raw_fact": "হাসপাতাল → ঢাকা মেডিকেল কলেজ হাসপাতাল",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R62_02",
+      "type": "single",
+      "question": "বাংলাদেশের বৃহত্তম জাদুঘর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাতীয় জাদুঘর, শাহবাগ",
+        "b": "বরেন্দ্র গবেষণা জাদুঘর, রাজশাহী",
+        "c": "মুক্তিযুদ্ধ জাদুঘর, আগারগাঁও",
+        "d": "বাংলাদেশ লোকশিল্প জাদুঘর, সোনারগাঁও"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের বৃহত্তম জাদুঘর জাতীয় জাদুঘর, শাহবাগ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R62.02",
+        "raw_fact": "জাদুঘর → জাতীয় জাদুঘর, শাহবাগ",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R62_03",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের সার কারখানা সম্পর্কে—",
+      "statements": [
+        "i. বৃহত্তম সার কারখানা ঘোড়াশাল পলাশ ইউরিয়া সার কারখানা",
+        "ii. প্রথম সার কারখানা ন্যাচারাল গ্যাস ফার্টিলাইজার ফ্যাক্টরি লিমিটেড",
+        "iii. ঘোড়াশাল পলাশ ইউরিয়া সার কারখানা নরসিংদী জেলায় অবস্থিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "বৃহত্তম সার কারখানা ঘোড়াশাল পলাশ ইউরিয়া সার কারখানা, নরসিংদী; প্রথম সার কারখানা ন্যাচারাল গ্যাস ফার্টিলাইজার ফ্যাক্টরি লিমিটেড (ফেঞ্চুগঞ্জ)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R62.03",
+        "raw_fact": "সার কারখানা → ঘোড়াশাল পলাশ ইউরিয়া সার কারখানা, নরসিংদী",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R62_04",
+      "type": "single",
+      "question": "আয়তনে বাংলাদেশের বৃহত্তম বিভাগ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজশাহী",
+        "b": "চট্টগ্রাম",
+        "c": "খুলনা",
+        "d": "ময়মনসিংহ"
+      },
+      "answer": "b",
+      "explanation": "আয়তনে বাংলাদেশের বৃহত্তম বিভাগ চট্টগ্রাম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R62.04",
+        "raw_fact": "বিভাগ → চট্টগ্রাম",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R62_05",
+      "type": "single",
+      "question": "এশিয়ার বৃহত্তম গ্রাম বানিয়াচং কোন জেলায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মৌলভীবাজার",
+        "b": "সুনামগঞ্জ",
+        "c": "হবিগঞ্জ",
+        "d": "সিলেট"
+      },
+      "answer": "c",
+      "explanation": "এশিয়ার বৃহত্তম গ্রাম বানিয়াচং হবিগঞ্জ জেলায় অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R62.05",
+        "raw_fact": "গ্রাম → বানিয়াচং, হবিগঞ্জ (এশিয়ার বৃহত্তম)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R62_06",
+      "type": "single",
+      "question": "আয়তনে বাংলাদেশের বৃহত্তম জেলা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বান্দরবান",
+        "b": "খাগড়াছড়ি",
+        "c": "ঢাকা",
+        "d": "রাঙ্গামাটি"
+      },
+      "answer": "d",
+      "explanation": "আয়তনে বাংলাদেশের বৃহত্তম জেলা রাঙ্গামাটি; জনসংখ্যায় বৃহত্তম ঢাকা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R62.06",
+        "raw_fact": "জেলা → রাঙ্গামাটি (আয়তনে)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R62_07",
+      "type": "single",
+      "question": "জনসংখ্যায় বাংলাদেশের বৃহত্তম জেলা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঢাকা",
+        "b": "চট্টগ্রাম",
+        "c": "কুমিল্লা",
+        "d": "রাঙ্গামাটি"
+      },
+      "answer": "a",
+      "explanation": "জনসংখ্যায় বাংলাদেশের বৃহত্তম জেলা ঢাকা; আয়তনে বৃহত্তম রাঙ্গামাটি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R62.07",
+        "raw_fact": "জেলা → ঢাকা (জনসংখ্যা)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R62_08",
+      "type": "single",
+      "question": "জনসংখ্যায় বাংলাদেশের বৃহত্তম বিভাগ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চট্টগ্রাম",
+        "b": "ঢাকা",
+        "c": "রাজশাহী",
+        "d": "বরিশাল"
+      },
+      "answer": "b",
+      "explanation": "জনসংখ্যায় বাংলাদেশের বৃহত্তম বিভাগ ঢাকা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R62.08",
+        "raw_fact": "বিভাগ → ঢাকা (জনসংখ্যা)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R62_09",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের বৃহত্তম প্রশাসনিক একক সম্পর্কে—",
+      "statements": [
+        "i. জনসংখ্যায় বৃহত্তম বিভাগ ঢাকা",
+        "ii. আয়তনে বৃহত্তম জেলা ঢাকা",
+        "iii. আয়তনে বৃহত্তম বিভাগ চট্টগ্রাম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "আয়তনে বৃহত্তম বিভাগ চট্টগ্রাম এবং জনসংখ্যায় বৃহত্তম বিভাগ ঢাকা; আয়তনে বৃহত্তম জেলা রাঙ্গামাটি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R62.09",
+        "raw_fact": "বিভাগ → চট্টগ্রাম (আয়তনে)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R62_10",
+      "type": "single",
+      "question": "বাংলাদেশের বৃহত্তম দ্বীপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মহেশখালী",
+        "b": "হাতিয়া",
+        "c": "ভোলা",
+        "d": "সন্দ্বীপ"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের বৃহত্তম দ্বীপ ভোলা, যা একমাত্র দ্বীপ জেলা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R62.10",
+        "raw_fact": "দ্বীপ → ভোলা (একমাত্র দ্বীপ জেলা)",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R62_11",
+      "type": "single",
+      "question": "আয়তনে বাংলাদেশের বৃহত্তম উপজেলা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শায়েস্তাগঞ্জ, হবিগঞ্জ",
+        "b": "সাভার, ঢাকা",
+        "c": "থানচি, বান্দরবান",
+        "d": "শ্যামনগর, সাতক্ষীরা"
+      },
+      "answer": "d",
+      "explanation": "আয়তনে বাংলাদেশের বৃহত্তম উপজেলা শ্যামনগর, সাতক্ষীরা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R62.11",
+        "raw_fact": "উপজেলা → শ্যামনগর, সাতক্ষীরা",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R62_12",
+      "type": "single",
+      "question": "বাংলাদেশের বৃহত্তম মসজিদ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিনত বিবির মসজিদ",
+        "b": "তারা মসজিদ",
+        "c": "বায়তুল মোকাররম",
+        "d": "সাত গম্বুজ মসজিদ"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের বৃহত্তম মসজিদ বায়তুল মোকাররম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R62.12",
+        "raw_fact": "মসজিদ → বায়তুল মোকাররম",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R62_13",
+      "type": "single",
+      "question": "বাংলাদেশের বৃহত্তম জলবিদ্যুৎ কেন্দ্র কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঘোড়াশাল",
+        "b": "রূপপুর",
+        "c": "কাপ্তাই",
+        "d": "ভেড়ামারা"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের বৃহত্তম জলবিদ্যুৎ কেন্দ্র কাপ্তাই জলবিদ্যুৎ কেন্দ্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 38,
+        "book_page": 342,
+        "fact_no": "R62.13",
+        "raw_fact": "জলবিদ্যুৎ কেন্দ্র → কাপ্তাই জলবিদ্যুৎ কেন্দ্র",
+        "section": "প্রথম ও বৃহত্তম — একনজরে যত ‘বৃহত্তম’",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

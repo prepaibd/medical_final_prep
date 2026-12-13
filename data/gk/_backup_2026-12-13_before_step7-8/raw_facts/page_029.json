@@ -1,0 +1,332 @@
+{
+  "subject": "gk",
+  "pdf": "medi- general knowledge .pdf",
+  "page": 29,
+  "book_page": "৩৩৩",
+  "page_type": "content",
+  "paper": "বাংলাদেশ বিষয়াবলি",
+  "blocks": [
+    {
+      "kind": "set_banner",
+      "heading": null,
+      "author": null,
+      "chapter_no": null,
+      "chapter_title": "সাম্প্রতিক তথ্যাবলি",
+      "facts": [],
+      "columns": [],
+      "rows": []
+    },
+    {
+      "kind": "other_section",
+      "heading": null,
+      "author": null,
+      "chapter_no": null,
+      "chapter_title": null,
+      "columns": [],
+      "rows": [],
+      "facts": [
+        {
+          "fact_no": "০১",
+          "raw_text": "ত্রয়োদশ জাতীয় সংসদ নির্বাচন ও চতুর্থ গণভোট অনুষ্ঠিত হয় → ১২ ফেব্রুয়ারি ২০২৬।",
+          "low_confidence_note": "line badly blurred in scan; 'চতুর্থ গণভোট' and date '১২ ফেব্রুয়ারি ২০২৬' are best readings",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "০২",
+          "raw_text": "ত্রয়োদশ জাতীয় সংসদ নির্বাচনে নারী প্রার্থী জয়লাভ করেন → ৭ জন।"
+        },
+        {
+          "fact_no": "০৩",
+          "raw_text": "ত্রয়োদশ জাতীয় সংসদের প্রথম অধিবেশন বসে → ১২ মার্চ ২০২৬।"
+        },
+        {
+          "fact_no": "০৪",
+          "raw_text": "প্রধানমন্ত্রী তারেক রহমানের প্রথম সরকারি বিদেশ সফর → মালয়েশিয়া।"
+        },
+        {
+          "fact_no": "০৫",
+          "raw_text": "চীন আনুষ্ঠানিকভাবে ত্রিপক্ষীয় অর্থনৈতিক করিডোরের প্রস্তাব দেয় → চীন- মিয়ানমার-বাংলাদেশ।"
+        },
+        {
+          "fact_no": "০৬",
+          "raw_text": "চীন প্রস্তাবিত ত্রিপক্ষীয় অর্থনৈতিক করিডোরের সংযোগ রুট → কুনমিং (ইউনান প্রদেশ) চীন- (কিয়াকিফিউ), মিয়ানমার- বাংলাদেশ।"
+        },
+        {
+          "fact_no": "০৭",
+          "raw_text": "৩য় বাংলাদেশি নারী ও ৮ম বাংলাদেশি হিসেবে পৃথিবীর সর্বোচ্চ পর্বতশৃঙ্গ মাউন্ট এভারেস্ট জয় করেন → পর্বতারোহী নুরুন্নাহার নিম্নি।"
+        },
+        {
+          "fact_no": "০৮",
+          "raw_text": "নুরুন্নাহার নিম্নি সর্বোচ্চ পর্বতশৃঙ্গ মাউন্ট এভারেস্ট জয় করেন → ২৭ মে ২০২৬ সালে।"
+        },
+        {
+          "fact_no": "০৯",
+          "raw_text": "জনপ্রিয় অনুষ্ঠান নতুন কুঁড়ি'র রূপকার ছিলেন → মুস্তাফা মনোয়ার।"
+        },
+        {
+          "fact_no": "১০",
+          "raw_text": "মুস্তাফা মনোয়ার বাংলাদেশ টেলিভিশনে অনুষ্ঠান পরিচালনা করতেন → শিশুতোষ জনপ্রিয় 'মনের কথা' এবং 'মিনা'।"
+        },
+        {
+          "fact_no": "১১",
+          "raw_text": "২০২৬ সালের বর্ষপণ্য → পেপার অ্যান্ড প্যাকেজিং পণ্য।"
+        },
+        {
+          "fact_no": "১২",
+          "raw_text": "পদ্মা ব্যারাজ প্রকল্পটি কোথায় নির্মিত হবে → রাজবাড়ীর পাংশা উপজেলায়।"
+        },
+        {
+          "fact_no": "১৩",
+          "raw_text": "প্রস্তাবিত পদ্মা ব্যারাজ এর মোট দৈর্ঘ্য → ২.১ কিলোমিটার।"
+        },
+        {
+          "fact_no": "১৪",
+          "raw_text": "রাষ্ট্রের অর্থনৈতিক সংস্কারে বর্তমান সরকারের উদ্যোগের নাম → 3R কৌশল (Recovery, Restoration and Reconstruction)."
+        },
+        {
+          "fact_no": "১৫",
+          "raw_text": "বাংলাদেশে বর্তমান সরকারি বিশ্ববিদ্যালয়ের সংখ্যা → ৬১ টি (৬১ তম- শরীয়তপুর কৃষি বিশ্ববিদ্যালয়)।"
+        },
+        {
+          "fact_no": "১৬",
+          "raw_text": "বাংলাদেশে সবচেয়ে বেশি LNG আমদানি করে → কাতার থেকে।"
+        },
+        {
+          "fact_no": "১৭",
+          "raw_text": "'খালেদা জিয়া স্ট্রিট' অবস্থিত → মিশিগান, যুক্তরাষ্ট্র।"
+        },
+        {
+          "fact_no": "১৮",
+          "raw_text": "বাংলাদেশে সংরক্ষিত পুরাকীর্তি ৫৪৫ টি। সবচেয়ে বেশি সংরক্ষিত পুরাকীর্তি রয়েছে → বগুড়া জেলায় (৪৮টি)।"
+        },
+        {
+          "fact_no": "১৯",
+          "raw_text": "কল্যাণভোগ → আমের জাত।"
+        },
+        {
+          "fact_no": "২০",
+          "raw_text": "বাংলাদেশে বিরল মৃত্তিকা মৌলের উপস্থিতি রয়েছে → ব্রহ্মপুত্র নদে।"
+        },
+        {
+          "fact_no": "২১",
+          "raw_text": "বাংলাদেশে SDG ভিলেজ → তিনটি। নাফানগর (দিনাজপুর), পানখালী (খুলনা) এবং মিতিঙ্গাছড়ি (রাঙ্গামাটি)।"
+        },
+        {
+          "fact_no": "২২",
+          "raw_text": "বাংলাদেশে প্রস্তাবিত নতুন অর্থবছর → ১ এপ্রিল – ৩১ মার্চ (কার্যকর হবে ২০২৮ সাল থেকে)।"
+        },
+        {
+          "fact_no": "২৩",
+          "raw_text": "২০২৬ সালে ১৪ তম বাংলাদেশি হিসেবে 'র‍্যামন ম্যাগসেসে' পুরস্কার লাভ করেন → রুনা খান।"
+        },
+        {
+          "fact_no": "২৪",
+          "raw_text": "বাংলাদেশ ব্যাংকের ডিজিটাল পেমেন্ট সিস্টেম → Bangla QR."
+        },
+        {
+          "fact_no": "২৫",
+          "raw_text": "চীনা ইন্ডাস্ট্রিয়াল পার্ক স্থাপিত হবে → মোংলা, বাগেরহাট।"
+        },
+        {
+          "fact_no": "২৬",
+          "raw_text": "প্রস্তাবিত নজরুল সিটি → ত্রিশাল, ময়মনসিংহ।"
+        },
+        {
+          "fact_no": "২৭",
+          "raw_text": "ভারত-বাংলাদেশ স্বাক্ষরিত গঙ্গা নদীর পানি বণ্টন চুক্তির মেয়াদ শেষ হবে → ১২ ডিসেম্বর ২০২৬।"
+        },
+        {
+          "fact_no": "২৮",
+          "raw_text": "দেশজুড়ে খাল খনন কর্মসূচি উদ্বোধন করা হয় → ১৬ মার্চ, ২০২৬।",
+          "low_confidence_note": "faded print; day '১৬' is best reading",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "২৯",
+          "raw_text": "'খাল খনন কর্মসূচি ২০২৬' আনুষ্ঠানিকভাবে উদ্বোধন করা হয় যে উপজেলায় → দিনাজপুর।",
+          "low_confidence_note": "second reader: faded: 'দিনাজপুর' uncertain",
+          "resolution": "two independent readings agree",
+          "user_note": "user (2026-12-13, expert review B19): দিনাজপুর জেলা, উপজেলা নয়।",
+          "correction": "দিনাজপুর একটি জেলা, উপজেলা নয়; কর্মসূচিটি দিনাজপুর জেলায় উদ্বোধন করা হয়।"
+        },
+        {
+          "fact_no": "৩০",
+          "raw_text": "দেশের প্রথম ব্লাস্ট রোগ প্রতিরোধী উচ্চফলনশীল আমন ধানের জাত → বিনা ধান -২৭।",
+          "low_confidence_note": "faded print; number '২৭' is best reading",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "৩১",
+          "raw_text": "প্রথম ও একমাত্র ব্যক্তি হিসেবে দুইবার স্বাধীনতা পুরস্কার লাভ করেন → ডা. মো. জাফরুল্লাহ চৌধুরী।",
+          "low_confidence_note": "second reader: faded: name 'জাফরুল্লাহ' uncertain",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "৩২",
+          "raw_text": "বর্তমানে দেশে তফসিলি ব্যাংকের সংখ্যা → ৬৩টি (পরিবর্তনশীল)।",
+          "low_confidence_note": "faded print; number '৬৩' is best reading",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "৩৩",
+          "raw_text": "সম্প্রতি দেশে 'প্রত্নতাত্ত্বিক জাদুঘর' উদ্বোধন হয়েছে → আগারগাঁও, ঢাকা।",
+          "low_confidence_note": "second reader: faded: answer 'আগারগাঁও, ঢাকা' barely legible",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "৩৪",
+          "raw_text": "২০২৬-২৭ অর্থ বছরে সামাজিক নিরাপত্তা খাতে মোট বরাদ্দ প্রস্তাব করা হয়েছে → ১ লাখ ৪৫ হাজার কোটি টাকা।",
+          "low_confidence_note": "second reader: faded: '১ লাখ ৪৫ হাজার কোটি' uncertain",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "৩৫",
+          "raw_text": "আগামী অর্থবছরে জিডিপি প্রবৃদ্ধির লক্ষ্যমাত্রা → ৬.৫%।",
+          "low_confidence_note": "faded print; '৬.৫%' is best reading",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "৩৬",
+          "raw_text": "২০২৫-২৬ অর্থ বছরে জিডিপি প্রবৃদ্ধি হয় → ৪.১৪ শতাংশ। (তথ্য সূত্র: BBS)",
+          "low_confidence_note": "faded print; '৪.১৪' is best reading",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "৩৭",
+          "raw_text": "বাংলাদেশে বাধ্যতামূলকভাবে 'বাংলা কিউআর' চালু হয় → ১ জুলাই, ২০২৬।",
+          "low_confidence_note": "faded print; date '১ জুলাই, ২০২৬' is best reading",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "৩৮",
+          "raw_text": "বাংলাদেশের বর্তমান রাষ্ট্রপতি → মির্জা ফখরুল ইসলাম আলমগীর (২৩ তম)।",
+          "low_confidence_note": "faded print; ordinal '২৩ তম' is best reading",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "৩৯",
+          "raw_text": "বর্তমানে দেশে ইউনিয়ন পরিষদ → ৪,৫৮৫। (পরিবর্তনশীল)",
+          "low_confidence_note": "faded print; number '৪,৫৮৫' is best reading",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "৪০",
+          "raw_text": "আয়তনে বর্তমানে দেশের ক্ষুদ্রতম ইউনিয়ন পরিষদ → নাঙ্গলমোড়া (হাটহাজারী, চট্টগ্রাম)।",
+          "low_confidence_note": "faded print; name 'নাঙ্গলমোড়া' is best reading",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "৪১",
+          "raw_text": "কলেরা সংক্রমণ প্রতিরোধে যে টিকা মুখে খাওয়ানো শুরু হয় → Euvichol-Plus।",
+          "low_confidence_note": "second reader: faded: 'Euvichol-Plus' uncertain",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "৪২",
+          "raw_text": "মন্ত্রিসভায় মোট সদস্য সংখ্যা → ৫১টি। (পরিবর্তনশীল)"
+        },
+        {
+          "fact_no": "৪৩",
+          "raw_text": "ইনভেস্ট বাংলাদেশ কর্তৃপক্ষ প্রতিষ্ঠা করা হয় → ২০ আগস্ট ২০২৬।"
+        },
+        {
+          "fact_no": "৪৪",
+          "raw_text": "২০২৫-২৬ অর্থবছরে বাংলাদেশ যে দেশের কাছ থেকে সর্বাধিক রেমিট্যান্স পেয়েছে → সৌদি আরব।"
+        },
+        {
+          "fact_no": "৪৫",
+          "raw_text": "র‍্যাব বিলুপ্ত করে গঠিত নতুন বাহিনীর নাম → স্পেশাল রেসপন্স ব্যাটালিয়ন (SRB)।",
+          "low_confidence_note": "second reader: faded: 'স্পেশাল রেসপন্স' uncertain",
+          "resolution": "two independent readings agree"
+        },
+        {
+          "fact_no": "৪৬",
+          "raw_text": "বর্তমানে কতটি দেশে বাংলাদেশের দূতাবাস হাইকমিশন বা কনস্যুলার রয়েছে → ৮২টি।"
+        },
+        {
+          "fact_no": "৪৭",
+          "raw_text": "সম্প্রতি ঢাকার রাস্তায় পিংক কালারের মহিলা বাস সার্ভিস চালু হয় → ১৮ আগস্ট ২০২৬।"
+        },
+        {
+          "fact_no": "৪৮",
+          "raw_text": "মোবাইল অপারেটর 'এয়ারটেল'-এর নতুন নাম → সার্কেল।"
+        },
+        {
+          "fact_no": "৪৯",
+          "raw_text": "'অত্যাবশ্যকীয় ওষুধের তালিকা ২০২৬' অনুসারে দেশে অত্যাবশ্যকীয় ওষুধের সংখ্যা → ১১৭টি। (পরিবর্তনশীল)"
+        },
+        {
+          "fact_no": "৫০",
+          "raw_text": "দেশে সর্বশেষ যে তিনটি উপজেলা সরকার কর্তৃক অনুমোদন পেয়েছে → চট্টগ্রামের 'ফটিকছড়ি উত্তর', কুমিল্লার 'বাঙ্গরা' ও ময়মনসিংহের 'দক্ষিণ গফরগাঁও'।"
+        },
+        {
+          "fact_no": "৫১",
+          "raw_text": "বাংলাদেশ নৌবাহিনীর নবনিযুক্ত প্রধান → ভাইস অ্যাডমিরাল খোন্দকার মিসবাহ উল আজীম।"
+        },
+        {
+          "fact_no": "৫২",
+          "raw_text": "বাংলাদেশে প্রথম আনুষ্ঠানিক রোবোটিক সার্জারি হয় → ইউনাইটেড হেলথকেয়ারে।",
+          "low_confidence_note": "second reader: faded: 'ইউনাইটেড হেলথকেয়ারে' uncertain",
+          "resolution": "two independent readings agree"
+        }
+      ]
+    },
+    {
+      "kind": "rapid_review_banner",
+      "heading": null,
+      "author": null,
+      "chapter_no": null,
+      "chapter_title": null,
+      "facts": [],
+      "columns": [],
+      "rows": []
+    },
+    {
+      "kind": "table",
+      "heading": "সীমান্তবর্তী জেলা",
+      "author": null,
+      "chapter_no": null,
+      "chapter_title": null,
+      "facts": [],
+      "columns": [
+        "বিষয়",
+        "সংখ্যা"
+      ],
+      "rows": [
+        [
+          "মোট সীমান্তবর্তী জেলা",
+          "৩২টি"
+        ],
+        [
+          "ভারতের সাথে সীমান্তবর্তী জেলা",
+          "৩০টি"
+        ],
+        [
+          "মিয়ানমারের সাথে সীমান্তবর্তী জেলা",
+          "৩টি"
+        ]
+      ]
+    },
+    {
+      "kind": "other_section",
+      "heading": "সীমান্তবর্তী জেলা",
+      "author": null,
+      "chapter_no": null,
+      "chapter_title": null,
+      "columns": [],
+      "rows": [],
+      "facts": [
+        {
+          "fact_no": null,
+          "raw_text": "ভারত ও মিয়ানমার উভয়ের সাথে সীমান্ত সংযোগ রয়েছে রাঙ্গামাটি জেলার।",
+          "pen_note": "second reader: handwritten below box, roughly 'বান্দরবান' (illegible)"
+        },
+        {
+          "fact_no": null,
+          "raw_text": "ঢাকা ও বরিশাল বিভাগের জেলাগুলোর সাথে কোনো দেশের সীমান্ত সংযোগ নেই।",
+          "pen_note": "বা প্রবাহগার (illegible handwriting under the box; reading uncertain)"
+        }
+      ]
+    }
+  ]
+}

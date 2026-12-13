@@ -1,0 +1,748 @@
+[
+ {
+  "fact_id": "০১",
+  "type": "multiple_completion",
+  "question": "মানব জিনোম প্রকল্প সম্পর্কে—",
+  "statements": [
+   "i. প্রকল্পটি শুরু হয় ১৯৯০ সালে",
+   "ii. প্রকল্পটি সমাপ্ত ঘোষণা করা হয় ২০০৩ সালে",
+   "iii. প্রকল্পটির তত্ত্বাবধান করেন Frederick Sanger"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "মানব জিনোম প্রকল্প ১৯৯০ সালে শুরু হয়ে ২০০৩ সালে সমাপ্ত ঘোষণা করা হয়।"
+ },
+ {
+  "fact_id": "০২",
+  "type": "single",
+  "question": "মানব জিনোম প্রকল্পের তত্ত্বাবধান করেন কে?",
+  "statements": [],
+  "options": {
+   "a": "Frederick Sanger",
+   "b": "James Watson",
+   "c": "Alec Jeffreys",
+   "d": "Francis Crick"
+  },
+  "answer": "b",
+  "explanation": "মানব জিনোম প্রকল্পের তত্ত্বাবধান করেন James Watson।"
+ },
+ {
+  "fact_id": "০৩",
+  "type": "single",
+  "question": "জিনোম সিকোয়েন্সিং-এর প্রবর্তক কে?",
+  "statements": [],
+  "options": {
+   "a": "Frederick Sanger",
+   "b": "James Watson",
+   "c": "Alec Jeffreys",
+   "d": "Francis Crick"
+  },
+  "answer": "a",
+  "explanation": "জিনোম সিকোয়েন্সিং-এর প্রবর্তক Frederick Sanger।"
+ },
+ {
+  "fact_id": "০৪",
+  "type": "single",
+  "question": "টেস্টটিউব বেবির ক্ষেত্রে প্রথম সফলতা লাভ করে কোন দেশ?",
+  "statements": [],
+  "options": {
+   "a": "যুক্তরাষ্ট্র",
+   "b": "ভারত",
+   "c": "অস্ট্রেলিয়া",
+   "d": "ইংল্যান্ড"
+  },
+  "answer": "d",
+  "explanation": "টেস্টটিউব বেবির ক্ষেত্রে প্রথম সফলতা লাভ করে ইংল্যান্ড।"
+ },
+ {
+  "fact_id": "০৫",
+  "type": "single",
+  "question": "জাতিসংঘের কোন সংস্থা করোনা ভাইরাসকে 'Pandemic' ঘোষণা করেছে?",
+  "statements": [],
+  "options": {
+   "a": "UNICEF",
+   "b": "WHO",
+   "c": "UNESCO",
+   "d": "UNFPA"
+  },
+  "answer": "b",
+  "explanation": "জাতিসংঘের সংস্থা WHO (World Health Organization) করোনা ভাইরাসকে 'Pandemic' ঘোষণা করে।"
+ },
+ {
+  "fact_id": "০৬",
+  "type": "single",
+  "question": "WHO প্রতিষ্ঠিত হয় কবে?",
+  "statements": [],
+  "options": {
+   "a": "৭ এপ্রিল ১৯৪৬",
+   "b": "১১ ডিসেম্বর ১৯৪৬",
+   "c": "২৪ অক্টোবর ১৯৪৫",
+   "d": "৭ এপ্রিল ১৯৪৮"
+  },
+  "answer": "d",
+  "explanation": "WHO প্রতিষ্ঠিত হয় ৭ এপ্রিল ১৯৪৮।"
+ },
+ {
+  "fact_id": "০৭",
+  "type": "single",
+  "question": "বিশ্ব স্বাস্থ্য দিবস পালিত হয় কবে?",
+  "statements": [],
+  "options": {
+   "a": "৩১ মে",
+   "b": "৭ এপ্রিল",
+   "c": "১৪ নভেম্বর",
+   "d": "১ ডিসেম্বর"
+  },
+  "answer": "b",
+  "explanation": "বিশ্ব স্বাস্থ্য দিবস পালিত হয় ৭ এপ্রিল।"
+ },
+ {
+  "fact_id": "০৮",
+  "type": "single",
+  "question": "WHO-এর বর্তমান প্রধান কে? (২০২৬ সালের তথ্য অনুযায়ী)",
+  "statements": [],
+  "options": {
+   "a": "ক্যাথরিন রাসেল",
+   "b": "টেড্রোস আধানম ঘেব্রেইসাস",
+   "c": "মার্গারেট চ্যান",
+   "d": "আন্তোনিও গুতেরেস"
+  },
+  "answer": "b",
+  "explanation": "WHO-এর বর্তমান প্রধান ইথিওপিয়ার টেড্রোস আধানম ঘেব্রেইসাস।"
+ },
+ {
+  "fact_id": "০৯",
+  "type": "single",
+  "question": "WHO জাতিসংঘের কোন অঙ্গ সংস্থা দ্বারা পরিচালিত হয়?",
+  "statements": [],
+  "options": {
+   "a": "সাধারণ পরিষদ",
+   "b": "ECOSOC",
+   "c": "নিরাপত্তা পরিষদ",
+   "d": "অছি পরিষদ"
+  },
+  "answer": "b",
+  "explanation": "WHO জাতিসংঘের অঙ্গ সংস্থা ECOSOC দ্বারা পরিচালিত হয়।"
+ },
+ {
+  "fact_id": "১০",
+  "type": "single",
+  "question": "WHO-এর বর্তমান সদস্য সংখ্যা কত? (২০২৬ সালের তথ্য অনুযায়ী)",
+  "statements": [],
+  "options": {
+   "a": "১৯০",
+   "b": "১৯৪",
+   "c": "১৯৩",
+   "d": "১৯৫"
+  },
+  "answer": "b",
+  "explanation": "WHO-এর বর্তমান সদস্য সংখ্যা ১৯৪।"
+ },
+ {
+  "fact_id": "১১",
+  "type": "single",
+  "question": "WHO-এর সর্বশেষ সদস্য দেশ কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "পূর্ব তিমুর",
+   "b": "মন্টিনিগ্রো",
+   "c": "সুদান",
+   "d": "দক্ষিণ সুদান"
+  },
+  "answer": "d",
+  "explanation": "WHO-এর সর্বশেষ সদস্য দক্ষিণ সুদান।"
+ },
+ {
+  "fact_id": "১২",
+  "type": "single",
+  "question": "রেডক্রসের প্রতিষ্ঠাতা কে?",
+  "statements": [],
+  "options": {
+   "a": "ফ্লোরেন্স নাইটিংগেল",
+   "b": "লুই পাস্তর",
+   "c": "Edward Jenner",
+   "d": "হেনরি ডুনান্ট"
+  },
+  "answer": "d",
+  "explanation": "রেডক্রসের প্রতিষ্ঠাতা সুইজারল্যান্ডের হেনরি ডুনান্ট।"
+ },
+ {
+  "fact_id": "১৩",
+  "type": "multiple_completion",
+  "question": "ICRC নোবেল পুরস্কার পেয়েছে—",
+  "statements": [
+   "i. ১৯১৭ সালে",
+   "ii. ১৯৪৪ সালে",
+   "iii. ১৯৬৫ সালে"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "ICRC তিনবার নোবেল পুরস্কার পায়— ১৯১৭, ১৯৪৪ ও ১৯৬৩ সালে।"
+ },
+ {
+  "fact_id": "১৪",
+  "type": "single",
+  "question": "বিশ্ব স্বাস্থ্য সংস্থার সদস্য রাষ্ট্র কয়টি?",
+  "statements": [],
+  "options": {
+   "a": "১৯৩টি",
+   "b": "১৯০টি",
+   "c": "১৯২টি",
+   "d": "১৯৪টি"
+  },
+  "answer": "d",
+  "explanation": "WHO-এর সদস্য ১৯৪টি।"
+ },
+ {
+  "fact_id": "১৫",
+  "type": "single",
+  "question": "Orbis International-এর সদর দপ্তর কোথায়?",
+  "statements": [],
+  "options": {
+   "a": "নিউইয়র্ক, যুক্তরাষ্ট্র",
+   "b": "জেনেভা, সুইজারল্যান্ড",
+   "c": "ওয়াশিংটন ডিসি, যুক্তরাষ্ট্র",
+   "d": "লন্ডন, যুক্তরাজ্য"
+  },
+  "answer": "a",
+  "explanation": "Orbis International-এর সদর দপ্তর নিউইয়র্ক, যুক্তরাষ্ট্র।"
+ },
+ {
+  "fact_id": "১৬",
+  "type": "single",
+  "question": "টেকসই উন্নয়ন লক্ষ্যমাত্রা অর্জনের নির্ধারিত সাল কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "২০৩০",
+   "b": "২০১৫",
+   "c": "২০২৫",
+   "d": "২০৪১"
+  },
+  "answer": "a",
+  "explanation": "টেকসই উন্নয়ন লক্ষ্যমাত্রা অর্জনের নির্ধারিত সাল ২০৩০।"
+ },
+ {
+  "fact_id": "১৭",
+  "type": "single",
+  "question": "বিশ্ব স্বাস্থ্য সংস্থা বাংলাদেশকে পোলিও মুক্ত ঘোষণা করে কত সালে?",
+  "statements": [],
+  "options": {
+   "a": "২০১১",
+   "b": "২০১৫",
+   "c": "২০০৬",
+   "d": "২০১৪"
+  },
+  "answer": "d",
+  "explanation": "বিশ্ব স্বাস্থ্য সংস্থা ২০১৪ সালে বাংলাদেশকে পোলিও মুক্ত ঘোষণা করে।"
+ },
+ {
+  "fact_id": "১৮",
+  "type": "single",
+  "question": "টেকসই উন্নয়ন লক্ষ্যমাত্রার (SDG) চতুর্থ লক্ষ্য কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "সুস্বাস্থ্য ও কল্যাণ",
+   "b": "নারী-পুরুষের সমতা",
+   "c": "মানসম্মত শিক্ষা",
+   "d": "নিরাপদ পানি ও স্যানিটেশন"
+  },
+  "answer": "c",
+  "explanation": "SDG-এর চতুর্থ লক্ষ্যমাত্রা মানসম্মত শিক্ষা।"
+ },
+ {
+  "fact_id": "১৯",
+  "type": "single",
+  "question": "টেকসই উন্নয়ন সংক্রান্ত ২০৩০ এজেন্ডায় লক্ষ্য (goal) কয়টি?",
+  "statements": [],
+  "options": {
+   "a": "৮টি",
+   "b": "১৭টি",
+   "c": "১৬টি",
+   "d": "১৮টি"
+  },
+  "answer": "b",
+  "explanation": "SDG বা টেকসই উন্নয়ন সংক্রান্ত ২০৩০ এজেন্ডায় লক্ষ্য রয়েছে ১৭টি।"
+ },
+ {
+  "fact_id": "২০",
+  "type": "single",
+  "question": "২০৩০ সালের মধ্যে টেকসই উন্নয়ন লক্ষ্যমাত্রা অর্জনে ইফাদ (IFAD) SDG-এর কোন দুটি লক্ষ্যমাত্রা নিয়ে কাজ করে?",
+  "statements": [],
+  "options": {
+   "a": "২ ও ৩",
+   "b": "১ ও ৩",
+   "c": "১ ও ২",
+   "d": "৩ ও ৪"
+  },
+  "answer": "c",
+  "explanation": "IFAD SDG-এর ১ ও ২ নং লক্ষ্যমাত্রা নিয়ে কাজ করে।"
+ },
+ {
+  "fact_id": "২১",
+  "type": "single",
+  "question": "SDG-এর পূর্ণরূপ কী?",
+  "statements": [],
+  "options": {
+   "a": "Social Development Goals",
+   "b": "Sustainable Development Goals",
+   "c": "Sustainable Development Growth",
+   "d": "Sustained Development Goals"
+  },
+  "answer": "b",
+  "explanation": "SDG-এর পূর্ণরূপ Sustainable Development Goals।"
+ },
+ {
+  "fact_id": "২২",
+  "type": "single",
+  "question": "টেকসই উন্নয়ন লক্ষ্যের (SDG) প্রথম প্রস্তাবনা কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "ক্ষুধা মুক্তি",
+   "b": "মানসম্মত শিক্ষা",
+   "c": "দারিদ্র্য দূরীকরণ",
+   "d": "সুস্বাস্থ্য ও কল্যাণ"
+  },
+  "answer": "c",
+  "explanation": "টেকসই উন্নয়ন লক্ষ্যের প্রথম প্রস্তাবনা দারিদ্র্য দূরীকরণ।"
+ },
+ {
+  "fact_id": "২৩",
+  "type": "single",
+  "question": "SDG-এর মোট Goal এবং Target কতটি?",
+  "statements": [],
+  "options": {
+   "a": "৮টি এবং ১৮টি",
+   "b": "১৭টি এবং ১৮টি",
+   "c": "৮টি এবং ১৬৯টি",
+   "d": "১৭টি এবং ১৬৯টি"
+  },
+  "answer": "d",
+  "explanation": "SDG-এর মোট Goal ১৭টি এবং Target ১৬৯টি।"
+ },
+ {
+  "fact_id": "২৪",
+  "type": "single",
+  "question": "এসডিজির মেয়াদকাল কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "২০১৫ থেকে ২০৩০",
+   "b": "২০১৬ থেকে ২০৩০",
+   "c": "২০০০ থেকে ২০১৫",
+   "d": "২০১৬ থেকে ২০৪১"
+  },
+  "answer": "b",
+  "explanation": "এসডিজির মেয়াদকাল ২০১৬ থেকে ২০৩০।"
+ },
+ {
+  "fact_id": "২৫",
+  "type": "single",
+  "question": "এসডিজির দ্বিতীয় লক্ষ্য কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "ক্ষুধা মুক্তি",
+   "b": "দারিদ্র্য দূরীকরণ",
+   "c": "সুস্বাস্থ্য ও কল্যাণ",
+   "d": "মানসম্মত শিক্ষা"
+  },
+  "answer": "a",
+  "explanation": "এসডিজির দ্বিতীয় লক্ষ্য ক্ষুধা মুক্তি।"
+ },
+ {
+  "fact_id": "২৬",
+  "type": "single",
+  "question": "'সুস্বাস্থ্য ও কল্যাণ' এসডিজির কততম লক্ষ্য?",
+  "statements": [],
+  "options": {
+   "a": "দ্বিতীয়",
+   "b": "চতুর্থ",
+   "c": "তৃতীয়",
+   "d": "পঞ্চম"
+  },
+  "answer": "c",
+  "explanation": "সুস্বাস্থ্য ও কল্যাণ এসডিজির তৃতীয় লক্ষ্য।"
+ },
+ {
+  "fact_id": "২৭",
+  "type": "single",
+  "question": "নারী-পুরুষের সমতা এসডিজির কততম লক্ষ্যে বলা আছে?",
+  "statements": [],
+  "options": {
+   "a": "তৃতীয়",
+   "b": "পঞ্চম",
+   "c": "চতুর্থ",
+   "d": "ষষ্ঠ"
+  },
+  "answer": "b",
+  "explanation": "নারী-পুরুষের সমতা এসডিজির পঞ্চম লক্ষ্যে বলা আছে।"
+ },
+ {
+  "fact_id": "২৮",
+  "type": "single",
+  "question": "নিরাপদ পানি ও স্যানিটেশন এসডিজির কত নং লক্ষ্য?",
+  "statements": [],
+  "options": {
+   "a": "৫ নং",
+   "b": "৪ নং",
+   "c": "৬ নং",
+   "d": "১৩ নং"
+  },
+  "answer": "c",
+  "explanation": "নিরাপদ পানি ও স্যানিটেশন এসডিজির ৬ নং লক্ষ্য।"
+ },
+ {
+  "fact_id": "২৯",
+  "type": "single",
+  "question": "এসডিজির কততম লক্ষ্যে জলবায়ু সম্পর্কে সচেতন করা হয়েছে?",
+  "statements": [],
+  "options": {
+   "a": "১৩তম",
+   "b": "১২তম",
+   "c": "১৪তম",
+   "d": "১৫তম"
+  },
+  "answer": "a",
+  "explanation": "এসডিজির ১৩তম লক্ষ্যে জলবায়ু সম্পর্কে সচেতন করা হয়েছে।"
+ },
+ {
+  "fact_id": "৩০",
+  "type": "single",
+  "question": "২০৩০ সালের মধ্যে শিশু মৃত্যুর হার প্রতি হাজারে কততে নামিয়ে আনার লক্ষ্য রয়েছে?",
+  "statements": [],
+  "options": {
+   "a": "২৫ এর নিচে",
+   "b": "৩০ এর নিচে",
+   "c": "১২ এর নিচে",
+   "d": "৭০ এর নিচে"
+  },
+  "answer": "c",
+  "explanation": "২০৩০ সালের মধ্যে শিশু মৃত্যুর হার প্রতি হাজারে ১২ এর নিচে নামিয়ে আনার লক্ষ্য রয়েছে।"
+ },
+ {
+  "fact_id": "৩১",
+  "type": "single",
+  "question": "'কমপ্রিহেনসিভ ক্যাটারাক্ট সার্ভিসেস ইন বাংলাদেশ' কোন সংস্থার ছানি অপারেশন প্রকল্প?",
+  "statements": [],
+  "options": {
+   "a": "ইউনিসেফ",
+   "b": "WHO",
+   "c": "অরবিস",
+   "d": "ICRC"
+  },
+  "answer": "c",
+  "explanation": "অরবিসের ছানি অপারেশনের প্রকল্পের নাম কমপ্রিহেনসিভ ক্যাটারাক্ট সার্ভিসেস ইন বাংলাদেশ।"
+ },
+ {
+  "fact_id": "৩২",
+  "type": "single",
+  "question": "UNICEF-এর বর্তমান পূর্ণরূপ কী?",
+  "statements": [],
+  "options": {
+   "a": "United Nations International Children's Emergency Fund",
+   "b": "United Nations International Children's Fund",
+   "c": "United Nations Children's Emergency Fund",
+   "d": "United Nations Children's Fund"
+  },
+  "answer": "d",
+  "explanation": "UNICEF-এর পূর্ণরূপ United Nations Children's Fund।"
+ },
+ {
+  "fact_id": "৩৩",
+  "type": "single",
+  "question": "ইউনিসেফ প্রতিষ্ঠিত হয় কত সালে?",
+  "statements": [],
+  "options": {
+   "a": "১৯৪৮",
+   "b": "১৯৫৩",
+   "c": "১৯৪৫",
+   "d": "১৯৪৬"
+  },
+  "answer": "d",
+  "explanation": "ইউনিসেফ প্রতিষ্ঠিত হয় ১৯৪৬ সালে।"
+ },
+ {
+  "fact_id": "৩৪",
+  "type": "single",
+  "question": "ইউনিসেফ জাতিসংঘের অন্তর্ভুক্ত হয় কত সালে?",
+  "statements": [],
+  "options": {
+   "a": "১৯৫৩",
+   "b": "১৯৪৬",
+   "c": "১৯৬৫",
+   "d": "১৯৪৮"
+  },
+  "answer": "a",
+  "explanation": "ইউনিসেফ ১৯৫৩ সালে জাতিসংঘের অন্তর্ভুক্ত হয়।"
+ },
+ {
+  "fact_id": "৩৫",
+  "type": "single",
+  "question": "ইউনিসেফের বর্তমান সদস্য সংখ্যা কত? (২০২৬ সালের তথ্য অনুযায়ী)",
+  "statements": [],
+  "options": {
+   "a": "১৯৪টি",
+   "b": "১৯০টি",
+   "c": "১৯৩টি",
+   "d": "১৯২টি"
+  },
+  "answer": "b",
+  "explanation": "ইউনিসেফের বর্তমান সদস্য সংখ্যা ১৯০টি।"
+ },
+ {
+  "fact_id": "৩৬",
+  "type": "single",
+  "question": "ইউনিসেফের সদর দপ্তর কোথায়?",
+  "statements": [],
+  "options": {
+   "a": "জেনেভা",
+   "b": "প্যারিস",
+   "c": "রোম",
+   "d": "নিউ ইয়র্ক"
+  },
+  "answer": "d",
+  "explanation": "ইউনিসেফের সদর দপ্তর নিউ ইয়র্কে।"
+ },
+ {
+  "fact_id": "৩৭",
+  "type": "single",
+  "question": "ইউনিসেফ শান্তিতে নোবেল পুরস্কার পায় কত সালে?",
+  "statements": [],
+  "options": {
+   "a": "১৯৫৩",
+   "b": "১৯৬৩",
+   "c": "১৯৪৬",
+   "d": "১৯৬৫"
+  },
+  "answer": "d",
+  "explanation": "ইউনিসেফ ১৯৬৫ সালে শান্তিতে নোবেল পুরস্কার পায়।"
+ },
+ {
+  "fact_id": "৩৮",
+  "type": "single",
+  "question": "ইউনিসেফের বর্তমান প্রধান কে? (২০২৬ সালের তথ্য অনুযায়ী)",
+  "statements": [],
+  "options": {
+   "a": "টেড্রোস আধানম ঘেব্রেইসাস",
+   "b": "হেনরিয়েটা ফোর",
+   "c": "ক্যাথরিন রাসেল",
+   "d": "আন্তোনিও গুতেরেস"
+  },
+  "answer": "c",
+  "explanation": "ইউনিসেফের বর্তমান প্রধান ক্যাথরিন রাসেল।"
+ },
+ {
+  "fact_id": "৩৯",
+  "type": "single",
+  "question": "DNA ফিঙ্গার প্রিন্টিং পদ্ধতি আবিষ্কার করেন কে?",
+  "statements": [],
+  "options": {
+   "a": "Alec Jeffreys",
+   "b": "Frederick Sanger",
+   "c": "James Watson",
+   "d": "Edward Jenner"
+  },
+  "answer": "a",
+  "explanation": "DNA ফিঙ্গার প্রিন্টিং পদ্ধতি আবিষ্কার করেন Alec Jeffreys (১৯৮৫)।"
+ },
+ {
+  "fact_id": "৪০",
+  "type": "single",
+  "question": "যক্ষ্মা রোগ হয়ে থাকে কোন অঙ্গে?",
+  "statements": [],
+  "options": {
+   "a": "যকৃতে",
+   "b": "বৃক্কে",
+   "c": "হৃৎপিণ্ডে",
+   "d": "ফুসফুসে"
+  },
+  "answer": "d",
+  "explanation": "যক্ষ্মা হয়ে থাকে ফুসফুসে।"
+ },
+ {
+  "fact_id": "৪১",
+  "type": "single",
+  "question": "গুটি বসন্তের ভ্যাকসিন আবিষ্কার করেন কে?",
+  "statements": [],
+  "options": {
+   "a": "Edward Jenner",
+   "b": "Louis Pasteur",
+   "c": "Alec Jeffreys",
+   "d": "Alexander Fleming"
+  },
+  "answer": "a",
+  "explanation": "গুটি বসন্তের ভ্যাকসিন আবিষ্কার করেন Edward Jenner।"
+ },
+ {
+  "fact_id": "৪২",
+  "type": "single",
+  "question": "বিশ্ব তামাকমুক্ত দিবস কবে?",
+  "statements": [],
+  "options": {
+   "a": "৩১ মে",
+   "b": "৭ এপ্রিল",
+   "c": "১৪ নভেম্বর",
+   "d": "৫ জুন"
+  },
+  "answer": "a",
+  "explanation": "বিশ্ব তামাকমুক্ত দিবস ৩১ মে।"
+ },
+ {
+  "fact_id": "৪৩",
+  "type": "single",
+  "question": "মায়ের হেপাটাইটিস থাকলে নবজাতকের জন্মের পর কত সময়ের মধ্যে ভ্যাকসিন ও HBIG ইনজেকশন দিতে হয়?",
+  "statements": [],
+  "options": {
+   "a": "২৪ ঘণ্টার মধ্যে",
+   "b": "৪৮ ঘণ্টার মধ্যে",
+   "c": "১২ ঘণ্টার মধ্যে",
+   "d": "৭২ ঘণ্টার মধ্যে"
+  },
+  "answer": "c",
+  "explanation": "মায়ের হেপাটাইটিস থাকলে নবজাতকের জন্মের পর ১২ ঘণ্টার মধ্যে ভ্যাকসিন ও HBIG ইনজেকশন দিতে হয়।"
+ },
+ {
+  "fact_id": "৪৪",
+  "type": "single",
+  "question": "বিশ্ব ডায়াবেটিস দিবস কবে?",
+  "statements": [],
+  "options": {
+   "a": "১৪ নভেম্বর",
+   "b": "৭ এপ্রিল",
+   "c": "৩১ মে",
+   "d": "১ ডিসেম্বর"
+  },
+  "answer": "a",
+  "explanation": "বিশ্ব ডায়াবেটিস দিবস ১৪ নভেম্বর।"
+ },
+ {
+  "fact_id": "T-01",
+  "type": "multiple_completion",
+  "question": "সোয়াইন ফ্লু ও বার্ড ফ্লু সম্পর্কে—",
+  "statements": [
+   "i. H1N1 হলো সোয়াইন ফ্লু, যা মূলত শূকর থেকে মানুষে ছড়ায়",
+   "ii. H5N1 হলো বার্ড ফ্লু, যা মূলত পাখি থেকে মানুষে ছড়ায়",
+   "iii. মানবদেহে সংক্রমণ বিরল হলেও অত্যন্ত প্রাণঘাতী হলো সোয়াইন ফ্লু (H1N1)"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "H1N1 (সোয়াইন ফ্লু) শূকর থেকে ও H5N1 (বার্ড ফ্লু) পাখি থেকে মানুষে ছড়ায়; বার্ড ফ্লুর সংক্রমণ বিরল হলেও অত্যন্ত প্রাণঘাতী।"
+ },
+ {
+  "fact_id": "T-02",
+  "type": "multiple_completion",
+  "question": "MDGs ও SDGs সম্পর্কে—",
+  "statements": [
+   "i. MDGs-এর লক্ষ্যমাত্রা ৮টি",
+   "ii. MDGs-এর সুনির্দিষ্ট উদ্দেশ্য ১৮টি",
+   "iii. SDGs-এর সুনির্দিষ্ট উদ্দেশ্য ১৬৯টি"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "d",
+  "explanation": "MDGs-এর লক্ষ্যমাত্রা ৮টি ও সুনির্দিষ্ট উদ্দেশ্য ১৮টি; SDGs-এর লক্ষ্যমাত্রা ১৭টি ও সুনির্দিষ্ট উদ্দেশ্য ১৬৯টি।"
+ },
+ {
+  "fact_id": "T-03",
+  "type": "multiple_completion",
+  "question": "অগ্ন্যাশয়ের হরমোন সম্পর্কে—",
+  "statements": [
+   "i. গ্লুকাগন রক্তে গ্লুকোজের মাত্রা কমায়",
+   "ii. ইনসুলিন রক্তে গ্লুকোজের মাত্রা কমায়",
+   "iii. ইনসুলিন আইলেটস অব ল্যাঙ্গারহ্যান্স থেকে নিঃসৃত হয়"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "আইলেটস অব ল্যাঙ্গারহ্যান্স থেকে নিঃসৃত ইনসুলিন রক্তে গ্লুকোজের মাত্রা কমায়, আর গ্লুকাগন তা বাড়ায়।"
+ },
+ {
+  "fact_id": "T-04",
+  "type": "multiple_completion",
+  "question": "অণুজীব বিজ্ঞান সম্পর্কে—",
+  "statements": [
+   "i. অণুজীব বিজ্ঞানের জনক লুই পাস্তর",
+   "ii. অণুজীব বিজ্ঞানের জনক অ্যান্টনি ভন লিউয়েনহুক",
+   "iii. আধুনিক অণুজীব বিজ্ঞানের জনক লুই পাস্তর"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "অণুজীব বিজ্ঞানের জনক অ্যান্টনি ভন লিউয়েনহুক, কিন্তু আধুনিক অণুজীব বিজ্ঞানের জনক লুই পাস্তর।"
+ },
+ {
+  "fact_id": "T-05",
+  "type": "single",
+  "question": "১৯৫৩ সালের পূর্বে UNICEF-এর পূর্ণরূপ কী ছিল?",
+  "statements": [],
+  "options": {
+   "a": "United Nations Children's Fund",
+   "b": "United Nations International Children's Emergency Fund",
+   "c": "United Nations International Children's Fund",
+   "d": "United Nations Children's Emergency Fund"
+  },
+  "answer": "b",
+  "explanation": "১৯৫৩ সালের পূর্বে UNICEF-এর পূর্ণরূপ ছিল United Nations International Children's Emergency Fund, বর্তমানে United Nations Children's Fund।"
+ },
+ {
+  "fact_id": "T-06",
+  "type": "multiple_completion",
+  "question": "ICRC সম্পর্কে—",
+  "statements": [
+   "i. মুসলিম বিশ্বে এটি 'রেডক্রস' নামে পরিচিত",
+   "ii. ইসরাইলে এটি 'রেড ক্রিস্টাল' নামে পরিচিত",
+   "iii. মুসলিম বিশ্বে এটি 'রেডক্রিসেন্ট' নামে পরিচিত"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "ICRC মুসলিম বিশ্বে 'রেডক্রিসেন্ট', ইসরাইলে 'রেড ক্রিস্টাল' এবং বাকি বিশ্বে 'রেডক্রস' নামে পরিচিত।"
+ },
+ {
+  "fact_id": "T-07",
+  "type": "multiple_completion",
+  "question": "মশাবাহিত রোগ সম্পর্কে—",
+  "statements": [
+   "i. এডিস মশার কামড়ে ডেঙ্গু হয়",
+   "ii. অ্যানোফিলিস মশার কামড়ে ফাইলেরিয়া হয়",
+   "iii. কিউলেক্স মশার কামড়ে ফাইলেরিয়া হয়"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "এডিস মশার কামড়ে ডেঙ্গু, অ্যানোফিলিস মশার কামড়ে ম্যালেরিয়া এবং কিউলেক্স মশার কামড়ে ফাইলেরিয়া হয়।"
+ }
+]

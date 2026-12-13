@@ -1,0 +1,799 @@
+{
+  "chapter_id": "international_rapid_review_4",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "আন্তর্জাতিক বিষয়াবলি",
+  "chapter_no": 94,
+  "chapter_title": "পর্বত, সীমারেখা ও চিকিৎসাবিজ্ঞানে প্রথম",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_international_rapid_review_R23_01",
+      "type": "single",
+      "question": "এশিয়ার সর্বোচ্চ পর্বতশৃঙ্গ মাউন্ট এভারেস্টের উচ্চতা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮,৬১১ মিটার",
+        "b": "৮,৫১৬ মিটার",
+        "c": "৮,৮৪৮.৮৬ মিটার",
+        "d": "৮,৫৮৬ মিটার"
+      },
+      "answer": "c",
+      "explanation": "এশিয়ার উচ্চতম শৃঙ্গ মাউন্ট এভারেস্টের উচ্চতা ৮,৮৪৮.৮৬ মিটার বা ২৯,০৩২ ফুট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R23.01",
+        "raw_fact": "এশিয়া → উচ্চতম শৃঙ্গ (উচ্চতা): মাউন্ট এভারেস্ট (৮,৮৪৮.৮৬ মিটার বা ২৯, ০৩২ ফুট); দীর্ঘতম পর্বতমালা: হিমালয়",
+        "section": "মহাদেশ ভিত্তিক সর্বোচ্চ পর্বতশৃঙ্গ ও দীর্ঘতম পর্বতমালা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R23_02",
+      "type": "single",
+      "question": "ইউরোপের সর্বোচ্চ পর্বতশৃঙ্গ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভিনসন ম্যাসিফ",
+        "b": "মাউন্ট এলব্রুস",
+        "c": "মাউন্ট কিলিমাঞ্জারো",
+        "d": "একাঙ্কাগুয়া"
+      },
+      "answer": "b",
+      "explanation": "ইউরোপের উচ্চতম শৃঙ্গ মাউন্ট এলব্রুস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R23.02",
+        "raw_fact": "ইউরোপ → উচ্চতম শৃঙ্গ (উচ্চতা): মাউন্ট এলব্রুস; দীর্ঘতম পর্বতমালা: আল্পস",
+        "section": "মহাদেশ ভিত্তিক সর্বোচ্চ পর্বতশৃঙ্গ ও দীর্ঘতম পর্বতমালা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R23_03",
+      "type": "single",
+      "question": "আফ্রিকার সর্বোচ্চ পর্বতশৃঙ্গ মাউন্ট কিলিমাঞ্জারো কোন দেশে অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেনিয়া",
+        "b": "উগান্ডা",
+        "c": "তানজানিয়া",
+        "d": "ইথিওপিয়া"
+      },
+      "answer": "c",
+      "explanation": "আফ্রিকার উচ্চতম শৃঙ্গ মাউন্ট কিলিমাঞ্জারো তানজানিয়াতে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R23.03",
+        "raw_fact": "আফ্রিকা → উচ্চতম শৃঙ্গ (উচ্চতা): মাউন্ট কিলিমাঞ্জারো) (তানজানিয়াতে); দীর্ঘতম পর্বতমালা: ",
+        "section": "মহাদেশ ভিত্তিক সর্বোচ্চ পর্বতশৃঙ্গ ও দীর্ঘতম পর্বতমালা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R23_04",
+      "type": "single",
+      "question": "উত্তর আমেরিকার সর্বোচ্চ পর্বতশৃঙ্গ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডেনালি",
+        "b": "মাউন্ট উইলহেম",
+        "c": "একাঙ্কাগুয়া",
+        "d": "মাউন্ট এলব্রুস"
+      },
+      "answer": "a",
+      "explanation": "উত্তর আমেরিকার উচ্চতম শৃঙ্গ ডেনালি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R23.04",
+        "raw_fact": "উত্তর আমেরিকা → উচ্চতম শৃঙ্গ (উচ্চতা): ডেনালি; দীর্ঘতম পর্বতমালা: আলাস্কা",
+        "section": "মহাদেশ ভিত্তিক সর্বোচ্চ পর্বতশৃঙ্গ ও দীর্ঘতম পর্বতমালা",
+        "author": null,
+        "correction": "উত্তর আমেরিকার দীর্ঘতম পর্বতমালা রকি পর্বতমালা (প্রায় ৪,৮০০ কিমি), আলাস্কা রেঞ্জ নয়। উচ্চতম শৃঙ্গ ডেনালি আলাস্কা রেঞ্জে অবস্থিত।"
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R23_05",
+      "type": "multiple_completion",
+      "question": "দক্ষিণ আমেরিকা মহাদেশের—",
+      "statements": [
+        "i. উচ্চতম শৃঙ্গ একাঙ্কাগুয়া",
+        "ii. উচ্চতম শৃঙ্গ ডেনালি",
+        "iii. দীর্ঘতম পর্বতমালা আন্দিজ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "দক্ষিণ আমেরিকার উচ্চতম শৃঙ্গ একাঙ্কাগুয়া ও দীর্ঘতম পর্বতমালা আন্দিজ; ডেনালি উত্তর আমেরিকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R23.05",
+        "raw_fact": "দক্ষিণ আমেরিকা → উচ্চতম শৃঙ্গ (উচ্চতা): একাঙ্কাগুয়া; দীর্ঘতম পর্বতমালা: আন্দিজ",
+        "section": "মহাদেশ ভিত্তিক সর্বোচ্চ পর্বতশৃঙ্গ ও দীর্ঘতম পর্বতমালা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R23_06",
+      "type": "single",
+      "question": "ওশেনিয়ার সর্বোচ্চ পর্বতশৃঙ্গ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডেনালি",
+        "b": "মাউন্ট উইলহেম",
+        "c": "মাউন্ট এলব্রুস",
+        "d": "ভিনসন ম্যাসিফ"
+      },
+      "answer": "b",
+      "explanation": "ওশেনিয়ার উচ্চতম শৃঙ্গ মাউন্ট উইলহেম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R23.06",
+        "raw_fact": "ওশেনিয়া → উচ্চতম শৃঙ্গ (উচ্চতা): মাউন্ট উইলহেম; দীর্ঘতম পর্বতমালা: গ্রেট ডিভাইডিং রেঞ্জ",
+        "section": "মহাদেশ ভিত্তিক সর্বোচ্চ পর্বতশৃঙ্গ ও দীর্ঘতম পর্বতমালা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R23_07",
+      "type": "single",
+      "question": "অ্যান্টার্কটিকার দীর্ঘতম পর্বতমালা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেন্টিনেল",
+        "b": "গ্রেট ডিভাইডিং রেঞ্জ",
+        "c": "ট্রান্সঅ্যান্টার্কটিক পর্বতমালা",
+        "d": "আন্দিজ"
+      },
+      "answer": "c",
+      "explanation": "অ্যান্টার্কটিকার দীর্ঘতম পর্বতমালা ট্রান্সঅ্যান্টার্কটিক পর্বতমালা (প্রায় ৩,৫০০ কিমি)। সেন্টিনেল রেঞ্জে মহাদেশের উচ্চতম শৃঙ্গ ভিনসন ম্যাসিফ অবস্থিত (বইয়ে সেন্টিনেলকে দীর্ঘতম বলা হয়েছে)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R23.07",
+        "raw_fact": "অ্যান্টার্কটিকা → উচ্চতম শৃঙ্গ (উচ্চতা): ভিনসন ম্যাসিফ; দীর্ঘতম পর্বতমালা: সেন্টিনেল",
+        "section": "মহাদেশ ভিত্তিক সর্বোচ্চ পর্বতশৃঙ্গ ও দীর্ঘতম পর্বতমালা",
+        "author": null,
+        "correction": "অ্যান্টার্কটিকার দীর্ঘতম পর্বতমালা ট্রান্সঅ্যান্টার্কটিক পর্বতমালা (প্রায় ৩,৫০০ কিমি)। সেন্টিনেল রেঞ্জ ছোট (প্রায় ১৮৫ কিমি); এতে সর্বোচ্চ শৃঙ্গ ভিনসন ম্যাসিফ অবস্থিত।"
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R24_01",
+      "type": "single",
+      "question": "কোন সীমারেখা বাংলাদেশ-ভারত-পাকিস্তানকে বিভাজন করেছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাইন অব কন্ট্রোল",
+        "b": "ম্যাকমোহন লাইন",
+        "c": "র‍্যাডক্লিফ লাইন",
+        "d": "ডুরান্ড লাইন"
+      },
+      "answer": "c",
+      "explanation": "র‍্যাডক্লিফ লাইন বাংলাদেশ-ভারত-পাকিস্তানকে বিভাজন করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R24.01",
+        "raw_fact": "র‍্যাডক্লিফ লাইন → বাংলাদেশ-ভারত-পাকিস্তান",
+        "section": "সীমারেখা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R24_03",
+      "type": "single",
+      "question": "ম্যাকমোহন লাইন কোন দুই দেশের মধ্যকার সীমারেখা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উত্তর-দক্ষিণ কোরিয়া",
+        "b": "ভারত-চীন",
+        "c": "ভারত-পাকিস্তান",
+        "d": "পাকিস্তান-আফগানিস্তান"
+      },
+      "answer": "b",
+      "explanation": "ম্যাকমোহন লাইন ভারত ও চীনকে বিভাজন করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R24.03",
+        "raw_fact": "ম্যাকমোহন লাইন → ভারত-চীন",
+        "section": "সীমারেখা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R24_04",
+      "type": "single",
+      "question": "'লাইন অব কন্ট্রোল' কোন দুই দেশকে বিভাজন করেছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভারত-পাকিস্তান",
+        "b": "লেবানন-ইসরায়েল",
+        "c": "ভারত-চীন",
+        "d": "পাকিস্তান-আফগানিস্তান"
+      },
+      "answer": "a",
+      "explanation": "লাইন অব কন্ট্রোল ভারত ও পাকিস্তানকে বিভাজন করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R24.04",
+        "raw_fact": "লাইন অব কন্ট্রোল → ভারত-পাকিস্তান",
+        "section": "সীমারেখা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R24_05",
+      "type": "multiple_completion",
+      "question": "ভারত ও চীনকে বিভাজন করেছে—",
+      "statements": [
+        "i. লাইন অব কন্ট্রোল",
+        "ii. লাইন অফ অ্যাকচুয়াল কন্ট্রোল",
+        "iii. ম্যাকমোহন লাইন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "লাইন অফ অ্যাকচুয়াল কন্ট্রোল ও ম্যাকমোহন লাইন ভারত-চীনকে বিভাজন করেছে; লাইন অব কন্ট্রোল ভারত-পাকিস্তানের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R24.05",
+        "raw_fact": "লাইন অফ অ্যাকচুয়াল কন্ট্রোল → ভারত-চীন",
+        "section": "সীমারেখা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R24_06",
+      "type": "single",
+      "question": "মেক্সিকো ও যুক্তরাষ্ট্রকে বিভাজনকারী সীমারেখা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্লু লাইন",
+        "b": "৪৯° উত্তর অক্ষরেখা",
+        "c": "ডুরান্ড লাইন",
+        "d": "সনোরা লাইন"
+      },
+      "answer": "d",
+      "explanation": "সনোরা লাইন মেক্সিকো ও যুক্তরাষ্ট্রকে বিভাজন করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R24.06",
+        "raw_fact": "সনোরা লাইন → মেক্সিকো- যুক্তরাষ্ট্র",
+        "section": "সীমারেখা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R24_07",
+      "type": "single",
+      "question": "পাকিস্তান ও আফগানিস্তানকে বিভাজনকারী সীমারেখা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডুরান্ড লাইন",
+        "b": "র‍্যাডক্লিফ লাইন",
+        "c": "ম্যাকমোহন লাইন",
+        "d": "লাইন অব কন্ট্রোল"
+      },
+      "answer": "a",
+      "explanation": "ডুরান্ড লাইন পাকিস্তান ও আফগানিস্তানকে বিভাজন করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R24.07",
+        "raw_fact": "ডুরান্ড লাইন → পাকিস্তান-আফগানিস্তান",
+        "section": "সীমারেখা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R25_01",
+      "type": "single",
+      "question": "লেবানন ও ইসরায়েলকে বিভাজনকারী সীমারেখা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডুরান্ড লাইন",
+        "b": "পার্পল লাইন",
+        "c": "ব্লু লাইন",
+        "d": "গ্রিন লাইন"
+      },
+      "answer": "c",
+      "explanation": "ব্লু লাইন লেবানন ও ইসরায়েলকে বিভাজন করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R25.01",
+        "raw_fact": "ব্লু লাইন → লেবানন-ইসরায়েল",
+        "section": "সীমারেখা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R25_02",
+      "type": "single",
+      "question": "'পার্পল লাইন' কোন দুই দেশকে বিভাজন করেছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লেবানন-ইসরায়েল",
+        "b": "মেক্সিকো-যুক্তরাষ্ট্র",
+        "c": "ভারত-পাকিস্তান",
+        "d": "ইসরায়েল-সিরিয়া"
+      },
+      "answer": "d",
+      "explanation": "পার্পল লাইন ইসরায়েল ও সিরিয়াকে বিভাজন করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R25.02",
+        "raw_fact": "পার্পল লাইন → ইসরায়েল-সিরিয়া",
+        "section": "সীমারেখা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R25_03",
+      "type": "single",
+      "question": "'গ্রিন লাইন' কাদের মধ্যকার সীমারেখা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উত্তর-দক্ষিণ কোরিয়া",
+        "b": "ইসরায়েল-আরব প্রতিবেশীসমূহ",
+        "c": "ভারত-পাকিস্তান",
+        "d": "লেবানন-ইসরায়েল"
+      },
+      "answer": "b",
+      "explanation": "গ্রিন লাইন ইসরায়েল ও তার আরব প্রতিবেশীসমূহকে বিভাজন করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R25.03",
+        "raw_fact": "গ্রিন লাইন → ইসরায়েল-আরব প্রতিবেশীসমূহ",
+        "section": "সীমারেখা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R25_04",
+      "type": "single",
+      "question": "উত্তর ও দক্ষিণ কোরিয়াকে বিভাজন করেছে কোন অক্ষরেখা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৩.৫° উত্তর অক্ষরেখা",
+        "b": "৩৮° উত্তর অক্ষরেখা",
+        "c": "৪৯° উত্তর অক্ষরেখা",
+        "d": "১৭° উত্তর অক্ষরেখা"
+      },
+      "answer": "b",
+      "explanation": "৩৮° উত্তর অক্ষরেখা উত্তর ও দক্ষিণ কোরিয়াকে বিভাজন করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R25.04",
+        "raw_fact": "৩৮° উত্তর অক্ষরেখা → উত্তর-দক্ষিণ কোরিয়া",
+        "section": "সীমারেখা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R25_05",
+      "type": "single",
+      "question": "১৭° উত্তর অক্ষরেখা কাদের বিভাজন করেছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেক্সিকো-যুক্তরাষ্ট্র",
+        "b": "উত্তর-দক্ষিণ ভিয়েতনাম",
+        "c": "কানাডা-যুক্তরাষ্ট্র",
+        "d": "উত্তর-দক্ষিণ কোরিয়া"
+      },
+      "answer": "b",
+      "explanation": "১৭° উত্তর অক্ষরেখা উত্তর ও দক্ষিণ ভিয়েতনামকে বিভাজন করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R25.05",
+        "raw_fact": "১৭° উত্তর অক্ষরেখা → উত্তর-দক্ষিণ ভিয়েতনাম",
+        "section": "সীমারেখা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R25_06",
+      "type": "single",
+      "question": "কানাডা ও যুক্তরাষ্ট্রকে বিভাজনকারী 'মেডিসিন লাইন' কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩৮° উত্তর অক্ষরেখা",
+        "b": "১৭° উত্তর অক্ষরেখা",
+        "c": "সনোরা লাইন",
+        "d": "৪৯° উত্তর অক্ষরেখা"
+      },
+      "answer": "d",
+      "explanation": "৪৯° উত্তর অক্ষরেখা (মেডিসিন লাইন) কানাডা ও যুক্তরাষ্ট্রকে বিভাজন করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R25.06",
+        "raw_fact": "৪৯° উত্তর অক্ষরেখা (মেডিসিন লাইন) → কানাডা-যুক্তরাষ্ট্র",
+        "section": "সীমারেখা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R26_01",
+      "type": "single",
+      "question": "হাইপোথার্মিয়া পদ্ধতিতে প্রথম ওপেন হার্ট সার্জারি করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডা. অ্যানড্রেস গ্রয়েনজিগ",
+        "b": "উইলফ্রেড জি. বিগেলো",
+        "c": "Joseph Murray",
+        "d": "Christiaan Barnard"
+      },
+      "answer": "b",
+      "explanation": "প্রথম ওপেন হার্ট সার্জারি করেন উইলফ্রেড জি. বিগেলো (হাইপোথার্মিয়া পদ্ধতি)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R26.01",
+        "raw_fact": "ওপেন হার্ট সার্জারি → উইলফ্রেড জি. বিগেলো (হাইপোথার্মিয়া পদ্ধতি)",
+        "section": "চিকিৎসাবিজ্ঞানে যা কিছু প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R26_02",
+      "type": "single",
+      "question": "প্রথম হার্ট ট্রান্সপ্লান্ট করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উইলফ্রেড জি. বিগেলো",
+        "b": "Thomas Starzl",
+        "c": "Christiaan Barnard",
+        "d": "Joseph Murray"
+      },
+      "answer": "c",
+      "explanation": "প্রথম হার্ট ট্রান্সপ্লান্ট করেন Christiaan Barnard।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R26.02",
+        "raw_fact": "হার্ট ট্রান্সপ্লান্ট → Christiaan Barnard",
+        "section": "চিকিৎসাবিজ্ঞানে যা কিছু প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R26_03",
+      "type": "single",
+      "question": "১৯৬৭ সালে যুক্তরাষ্ট্রে প্রথম লিভার ট্রান্সপ্লান্ট করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Thomas Starzl",
+        "b": "ডা. অ্যানড্রেস গ্রয়েনজিগ",
+        "c": "Joseph Murray",
+        "d": "Christiaan Barnard"
+      },
+      "answer": "a",
+      "explanation": "প্রথম লিভার ট্রান্সপ্লান্ট করেন Thomas Starzl (১৯৬৭ সালে যুক্তরাষ্ট্রে)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R26.03",
+        "raw_fact": "লিভার ট্রান্সপ্লান্ট → Thomas Starzl (১৯৬৭ সালে যুক্তরাষ্ট্রে)",
+        "section": "চিকিৎসাবিজ্ঞানে যা কিছু প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R26_04",
+      "type": "single",
+      "question": "প্রথম এনজিওপ্লাস্টি করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Christiaan Barnard",
+        "b": "Thomas Starzl",
+        "c": "উইলফ্রেড জি. বিগেলো",
+        "d": "ডা. অ্যানড্রেস গ্রয়েনজিগ"
+      },
+      "answer": "d",
+      "explanation": "প্রথম এনজিওপ্লাস্টি করেন ডা. অ্যানড্রেস গ্রয়েনজিগ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R26.04",
+        "raw_fact": "এনজিওপ্লাস্টি → ডা. অ্যানড্রেস গ্রয়েনজিগ",
+        "section": "চিকিৎসাবিজ্ঞানে যা কিছু প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R26_05",
+      "type": "single",
+      "question": "১৯৫৪ সালে যুক্তরাষ্ট্রে প্রথম কিডনি ট্রান্সপ্লান্ট করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Christiaan Barnard",
+        "b": "Thomas Starzl",
+        "c": "উইলফ্রেড জি. বিগেলো",
+        "d": "Joseph Murray"
+      },
+      "answer": "d",
+      "explanation": "প্রথম কিডনি ট্রান্সপ্লান্ট করেন Joseph Murray (১৯৫৪ সালে যুক্তরাষ্ট্রে)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R26.05",
+        "raw_fact": "কিডনি ট্রান্সপ্লান্ট → Joseph Murray (১৯৫৪ সালে যুক্তরাষ্ট্রে)",
+        "section": "চিকিৎসাবিজ্ঞানে যা কিছু প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R26_06",
+      "type": "single",
+      "question": "বিশ্বের প্রথম টেস্টটিউব বেবি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এলিজাবেথ কার",
+        "b": "ডলি",
+        "c": "লুইস ব্রাউন",
+        "d": "কানুপ্রিয়া আগরওয়াল"
+      },
+      "answer": "c",
+      "explanation": "বিশ্বের প্রথম টেস্টটিউব বেবি লুইস ব্রাউন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R26.06",
+        "raw_fact": "টেস্টটিউব বেবি → লুইস ব্রাউন",
+        "section": "চিকিৎসাবিজ্ঞানে যা কিছু প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R27_01",
+      "type": "single",
+      "question": "প্রথম ভ্যাক্সিন কোন রোগের বিরুদ্ধে আবিষ্কৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গুটিবসন্ত",
+        "b": "যক্ষ্মা",
+        "c": "পোলিও",
+        "d": "জলাতঙ্ক"
+      },
+      "answer": "a",
+      "explanation": "প্রথম ভ্যাক্সিন গুটিবসন্তের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R27.01",
+        "raw_fact": "ভ্যাক্সিন → গুটিবসন্ত",
+        "section": "চিকিৎসাবিজ্ঞানে যা কিছু প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R27_02",
+      "type": "single",
+      "question": "প্রথম অ্যান্টিবায়োটিক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেনিসিলিন",
+        "b": "স্ট্রেপ্টোমাইসিন",
+        "c": "ক্লোরামফেনিকল",
+        "d": "টেট্রাসাইক্লিন"
+      },
+      "answer": "a",
+      "explanation": "প্রথম অ্যান্টিবায়োটিক পেনিসিলিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R27.02",
+        "raw_fact": "প্রথম অ্যান্টিবায়োটিক → পেনিসিলিন",
+        "section": "চিকিৎসাবিজ্ঞানে যা কিছু প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R27_03",
+      "type": "single",
+      "question": "প্রথম ক্লোন করা প্রাণী কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গরু",
+        "b": "বানর",
+        "c": "ভেড়া",
+        "d": "ছাগল"
+      },
+      "answer": "c",
+      "explanation": "প্রথম ক্লোন প্রাণী ভেড়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R27.03",
+        "raw_fact": "ক্লোন প্রাণী → ভেড়া",
+        "section": "চিকিৎসাবিজ্ঞানে যা কিছু প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R27_04",
+      "type": "single",
+      "question": "প্রথম কৃত্রিম জিন সংশ্লেষণ করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Marshall Nirenberg",
+        "b": "James Watson",
+        "c": "Har Gobinda Khorana",
+        "d": "Francis Crick"
+      },
+      "answer": "c",
+      "explanation": "কৃত্রিম জিন সংশ্লেষণ করেন Har Gobinda Khorana।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R27.04",
+        "raw_fact": "কৃত্রিম জিন সংশ্লেষণ → Har Gobinda Khorana",
+        "section": "চিকিৎসাবিজ্ঞানে যা কিছু প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R27_05",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম GM ফসল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Bt ভুট্টা",
+        "b": "Bt তুলা",
+        "c": "গোল্ডেন রাইস",
+        "d": "Bt বেগুন"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের প্রথম GM ফসল Bt বেগুন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R27.05",
+        "raw_fact": "বাংলাদেশের প্রথম GM ফসল → Bt বেগুন",
+        "section": "চিকিৎসাবিজ্ঞানে যা কিছু প্রথম",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

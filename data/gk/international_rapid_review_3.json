@@ -1,0 +1,1745 @@
+{
+  "chapter_id": "international_rapid_review_3",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "আন্তর্জাতিক বিষয়াবলি",
+  "chapter_no": 93,
+  "chapter_title": "পূর্বনাম, দ্বীপ, সমুদ্রবন্দর ও প্রণালি",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_international_rapid_review_R14_01",
+      "type": "single",
+      "question": "আবিসিনিয়ার বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঘানা",
+        "b": "ইথিওপিয়া",
+        "c": "লিবিয়া",
+        "d": "জিম্বাবুয়ে"
+      },
+      "answer": "b",
+      "explanation": "আবিসিনিয়ার বর্তমান নাম ইথিওপিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.01",
+        "raw_fact": "আবিসিনিয়া → ইথিওপিয়া",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_02",
+      "type": "single",
+      "question": "লেনিনগ্রাদের বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভলগোগ্রাদ",
+        "b": "ইস্তাম্বুল",
+        "c": "সেন্ট পিটার্সবার্গ",
+        "d": "আস্তানা"
+      },
+      "answer": "c",
+      "explanation": "লেনিনগ্রাদের বর্তমান নাম সেন্ট পিটার্সবার্গ; স্ট্যালিনগ্রাদের বর্তমান নাম ভলগোগ্রাদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.02",
+        "raw_fact": "লেনিনগ্রাদ → সেন্ট পিটার্সবার্গ",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_03",
+      "type": "single",
+      "question": "পারস্যের বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইরাক",
+        "b": "তুর্কিয়ে",
+        "c": "সিরিয়া",
+        "d": "ইরান"
+      },
+      "answer": "d",
+      "explanation": "পারস্যের বর্তমান নাম ইরান; মেসোপটেমিয়ার বর্তমান নাম ইরাক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.03",
+        "raw_fact": "পারস্য → ইরান",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_04",
+      "type": "single",
+      "question": "হল্যান্ডের বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নেদারল্যান্ড",
+        "b": "বেলজিয়াম",
+        "c": "জার্মানি",
+        "d": "ডেনমার্ক"
+      },
+      "answer": "a",
+      "explanation": "হল্যান্ডের বর্তমান নাম নেদারল্যান্ড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.04",
+        "raw_fact": "হল্যান্ড → নেদারল্যান্ড",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_05",
+      "type": "single",
+      "question": "নিপ্পন কোন দেশের পূর্বনাম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চীন",
+        "b": "জাপান",
+        "c": "থাইল্যান্ড",
+        "d": "কোরিয়া"
+      },
+      "answer": "b",
+      "explanation": "নিপ্পনের বর্তমান নাম জাপান; ক্যাথের বর্তমান নাম চীন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.05",
+        "raw_fact": "নিপ্পন → জাপান",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_06",
+      "type": "single",
+      "question": "থাইল্যান্ডের পূর্বনাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যাথে",
+        "b": "নিপ্পন",
+        "c": "শ্যামদেশ",
+        "d": "সিংহল"
+      },
+      "answer": "c",
+      "explanation": "শ্যামদেশের বর্তমান নাম থাইল্যান্ড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.06",
+        "raw_fact": "শ্যামদেশ → থাইল্যান্ড",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_07",
+      "type": "single",
+      "question": "মেসোপটেমিয়ার বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইরান",
+        "b": "সিরিয়া",
+        "c": "মিশর",
+        "d": "ইরাক"
+      },
+      "answer": "d",
+      "explanation": "মেসোপটেমিয়ার বর্তমান নাম ইরাক; পারস্যের বর্তমান নাম ইরান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.07",
+        "raw_fact": "মেসোপটেমিয়া → ইরাক",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_08",
+      "type": "single",
+      "question": "মায়ানমারের পূর্বনাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বার্মা",
+        "b": "শ্যামদেশ",
+        "c": "সিংহল",
+        "d": "মালয়"
+      },
+      "answer": "a",
+      "explanation": "বার্মার বর্তমান নাম মায়ানমার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.08",
+        "raw_fact": "বার্মা → মায়ানমার",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_09",
+      "type": "single",
+      "question": "গল কোন দেশের পূর্বনাম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জার্মানি",
+        "b": "ফ্রান্স",
+        "c": "সুইজারল্যান্ড",
+        "d": "ইতালি"
+      },
+      "answer": "b",
+      "explanation": "গলের বর্তমান নাম ফ্রান্স।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.09",
+        "raw_fact": "গল → ফ্রান্স",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_10",
+      "type": "single",
+      "question": "পূর্ব তিমুরের বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইন্দোনেশিয়া",
+        "b": "তাইওয়ান",
+        "c": "তিমুর লেসতে",
+        "d": "মালয়েশিয়া"
+      },
+      "answer": "c",
+      "explanation": "পূর্ব তিমুরের বর্তমান নাম তিমুর লেসতে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.10",
+        "raw_fact": "পূর্ব তিমুর → তিমুর লেসতে",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_11",
+      "type": "single",
+      "question": "গোল্ড কোস্টের বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জিম্বাবুয়ে",
+        "b": "অ্যাঙ্গোলা",
+        "c": "লিবিয়া",
+        "d": "ঘানা"
+      },
+      "answer": "d",
+      "explanation": "গোল্ড কোস্টের বর্তমান নাম ঘানা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.11",
+        "raw_fact": "গোল্ড কোস্ট → ঘানা",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_12",
+      "type": "single",
+      "question": "ত্রিপলি কোন দেশের পূর্বনাম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লিবিয়া",
+        "b": "ঘানা",
+        "c": "ইথিওপিয়া",
+        "d": "মিশর"
+      },
+      "answer": "a",
+      "explanation": "ত্রিপলির বর্তমান নাম লিবিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.12",
+        "raw_fact": "ত্রিপলি → লিবিয়া",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_13",
+      "type": "single",
+      "question": "ক্যাথে কোন দেশের পূর্বনাম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাপান",
+        "b": "চীন",
+        "c": "তাইওয়ান",
+        "d": "থাইল্যান্ড"
+      },
+      "answer": "b",
+      "explanation": "ক্যাথের বর্তমান নাম চীন; নিপ্পনের বর্তমান নাম জাপান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.13",
+        "raw_fact": "ক্যাথে → চীন",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_14",
+      "type": "single",
+      "question": "হারারের পূর্বনাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দক্ষিণ রোডেশিয়া",
+        "b": "গোল্ড কোস্ট",
+        "c": "সলসবেরি",
+        "d": "ত্রিপলি"
+      },
+      "answer": "c",
+      "explanation": "সলসবেরির বর্তমান নাম হারারে; দক্ষিণ রোডেশিয়ার বর্তমান নাম জিম্বাবুয়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.14",
+        "raw_fact": "সলসবেরি → হারারে",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_15",
+      "type": "single",
+      "question": "স্ট্যালিনগ্রাদের বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেন্ট পিটার্সবার্গ",
+        "b": "আস্তানা",
+        "c": "ইস্তাম্বুল",
+        "d": "ভলগোগ্রাদ"
+      },
+      "answer": "d",
+      "explanation": "স্ট্যালিনগ্রাদের বর্তমান নাম ভলগোগ্রাদ; লেনিনগ্রাদের বর্তমান নাম সেন্ট পিটার্সবার্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.15",
+        "raw_fact": "স্ট্যালিন গ্রাদ → ভলগোগ্রাদ",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R14_16",
+      "type": "single",
+      "question": "হেলভেটিয়া কোন দেশের পূর্বনাম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুইজারল্যান্ড",
+        "b": "ফ্রান্স",
+        "c": "নেদারল্যান্ড",
+        "d": "জার্মানি"
+      },
+      "answer": "a",
+      "explanation": "হেলভেটিয়ার বর্তমান নাম সুইজারল্যান্ড; গলের বর্তমান নাম ফ্রান্স।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R14.16",
+        "raw_fact": "হেলভেটিয়া → সুইজারল্যান্ড",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_01",
+      "type": "single",
+      "question": "দক্ষিণ রোডেশিয়ার বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাম্বিয়া",
+        "b": "জিম্বাবুয়ে",
+        "c": "অ্যাঙ্গোলা",
+        "d": "ঘানা"
+      },
+      "answer": "b",
+      "explanation": "দক্ষিণ রোডেশিয়ার বর্তমান নাম জিম্বাবুয়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.01",
+        "raw_fact": "দক্ষিণ রোডেশিয়া → জিম্বাবুয়ে",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_02",
+      "type": "single",
+      "question": "ফরমোজার বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চীন",
+        "b": "জাপান",
+        "c": "তাইওয়ান",
+        "d": "ফিলিপাইন"
+      },
+      "answer": "c",
+      "explanation": "ফরমোজার বর্তমান নাম তাইওয়ান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.02",
+        "raw_fact": "ফরমোজা → তাইওয়ান",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_03",
+      "type": "single",
+      "question": "শ্রীলঙ্কার পূর্বনাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মালয়",
+        "b": "শ্যামদেশ",
+        "c": "ফরমোজা",
+        "d": "সিংহল"
+      },
+      "answer": "d",
+      "explanation": "সিংহলের বর্তমান নাম শ্রীলঙ্কা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.03",
+        "raw_fact": "সিংহল → শ্রীলঙ্কা",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_04",
+      "type": "single",
+      "question": "কনস্ট্যান্টিনোপলের বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইস্তাম্বুল",
+        "b": "ভলগোগ্রাদ",
+        "c": "সেন্ট পিটার্সবার্গ",
+        "d": "আঙ্কারা"
+      },
+      "answer": "a",
+      "explanation": "কনস্ট্যান্টিনোপলের বর্তমান নাম ইস্তাম্বুল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.04",
+        "raw_fact": "কনস্ট্যান্টিনোপল → ইস্তাম্বুল",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_05",
+      "type": "single",
+      "question": "মালাগাসির বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মালয়েশিয়া",
+        "b": "মাদাগাস্কার",
+        "c": "মালদ্বীপ",
+        "d": "মরিশাস"
+      },
+      "answer": "b",
+      "explanation": "মালাগাসির বর্তমান নাম মাদাগাস্কার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.05",
+        "raw_fact": "মালাগাসি → মাদাগাস্কার",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_06",
+      "type": "single",
+      "question": "স্যান্ডউইচ দ্বীপপুঞ্জের বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সলোমান দ্বীপপুঞ্জ",
+        "b": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ",
+        "c": "হাওয়াই দ্বীপপুঞ্জ",
+        "d": "কুড়িল দ্বীপপুঞ্জ"
+      },
+      "answer": "c",
+      "explanation": "স্যান্ডউইচ দ্বীপপুঞ্জের বর্তমান নাম হাওয়াই দ্বীপপুঞ্জ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.06",
+        "raw_fact": "স্যান্ডউইচ দ্বীপপুঞ্জ → হাওয়াই দ্বীপপুঞ্জ",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_07",
+      "type": "single",
+      "question": "'পর্তুগিজ পশ্চিম আফ্রিকা' কোন দেশের পূর্বনাম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মোজাম্বিক",
+        "b": "গিনি-বিসাউ",
+        "c": "জিম্বাবুয়ে",
+        "d": "অ্যাঙ্গোলা"
+      },
+      "answer": "d",
+      "explanation": "অ্যাঙ্গোলার ঔপনিবেশিক নাম ছিল 'পর্তুগিজ পশ্চিম আফ্রিকা'। মোজাম্বিক ছিল 'পর্তুগিজ পূর্ব আফ্রিকা', গিনি-বিসাউ 'পর্তুগিজ গিনি' এবং জিম্বাবুয়ে 'রোডেশিয়া'। (বইয়ে শুধু 'পশ্চিম আফ্রিকা' লেখা আছে।)",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.07",
+        "raw_fact": "পশ্চিম আফ্রিকা → অ্যাঙ্গোলা",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": "অ্যাঙ্গোলার ঔপনিবেশিক নাম 'পর্তুগিজ পশ্চিম আফ্রিকা'। 'পশ্চিম আফ্রিকা' একটি অঞ্চলের নাম; অ্যাঙ্গোলা দক্ষিণ আফ্রিকা অঞ্চলে অবস্থিত।"
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_08",
+      "type": "single",
+      "question": "ডায়েচল্যান্ড কোন দেশের পূর্বনাম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জার্মানি",
+        "b": "নেদারল্যান্ড",
+        "c": "ডেনমার্ক",
+        "d": "সুইজারল্যান্ড"
+      },
+      "answer": "a",
+      "explanation": "ডায়েচল্যান্ডের বর্তমান নাম জার্মানি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.08",
+        "raw_fact": "ডায়েচল্যান্ড → জার্মানি",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_09",
+      "type": "single",
+      "question": "নূর সুলতানের বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভলগোগ্রাদ",
+        "b": "আস্তানা",
+        "c": "ইস্তাম্বুল",
+        "d": "হারারে"
+      },
+      "answer": "b",
+      "explanation": "নূর সুলতানের বর্তমান নাম আস্তানা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.09",
+        "raw_fact": "নূর সুলতান → আস্তানা",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_10",
+      "type": "single",
+      "question": "ডাচ ইস্ট ইন্ডিজের বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মালয়েশিয়া",
+        "b": "সুরিনাম",
+        "c": "ইন্দোনেশিয়া",
+        "d": "ফিলিপাইন"
+      },
+      "answer": "c",
+      "explanation": "ডাচ ইস্ট ইন্ডিজের বর্তমান নাম ইন্দোনেশিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.10",
+        "raw_fact": "ডাচ ইস্ট ইন্ডিজ → ইন্দোনেশিয়া",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_11",
+      "type": "single",
+      "question": "ডাচ গায়ানার বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গায়ানা",
+        "b": "ইন্দোনেশিয়া",
+        "c": "অ্যাঙ্গোলা",
+        "d": "সুরিনাম"
+      },
+      "answer": "d",
+      "explanation": "ডাচ গায়ানার বর্তমান নাম সুরিনাম; ব্রিটিশ গায়ানার বর্তমান নাম গায়ানা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.11",
+        "raw_fact": "ডাচ গায়ানা → সুরিনাম",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_12",
+      "type": "single",
+      "question": "ব্রিটিশ গায়ানার বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গায়ানা",
+        "b": "সুরিনাম",
+        "c": "ঘানা",
+        "d": "জিম্বাবুয়ে"
+      },
+      "answer": "a",
+      "explanation": "ব্রিটিশ গায়ানার বর্তমান নাম গায়ানা; ডাচ গায়ানার বর্তমান নাম সুরিনাম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.12",
+        "raw_fact": "ব্রিটিশ গায়ানা → গায়ানা",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_13",
+      "type": "single",
+      "question": "মালয়ের বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাদাগাস্কার",
+        "b": "মালয়েশিয়া",
+        "c": "ইন্দোনেশিয়া",
+        "d": "মালদ্বীপ"
+      },
+      "answer": "b",
+      "explanation": "মালয়ের বর্তমান নাম মালয়েশিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.13",
+        "raw_fact": "মালয় → মালয়েশিয়া",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_14",
+      "type": "single",
+      "question": "ব্রিটিশ নর্থ আমেরিকা কোন দেশের পূর্বনাম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গায়ানা",
+        "b": "উইন্ডিজ",
+        "c": "কানাডা",
+        "d": "সুরিনাম"
+      },
+      "answer": "c",
+      "explanation": "ব্রিটিশ নর্থ আমেরিকার বর্তমান নাম কানাডা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.14",
+        "raw_fact": "ব্রিটিশ নর্থ আমেরিকা → কানাডা",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_15",
+      "type": "single",
+      "question": "ওয়েস্ট ইন্ডিজের বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুরিনাম",
+        "b": "গায়ানা",
+        "c": "হাওয়াই দ্বীপপুঞ্জ",
+        "d": "উইন্ডিজ"
+      },
+      "answer": "d",
+      "explanation": "ওয়েস্ট ইন্ডিজের বর্তমান নাম উইন্ডিজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.15",
+        "raw_fact": "ওয়েস্ট ইন্ডিজ → উইন্ডিজ",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R15_16",
+      "type": "single",
+      "question": "মেসিডোনিয়ার বর্তমান নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উত্তর মেসিডোনিয়া",
+        "b": "সার্বিয়া",
+        "c": "বুলগেরিয়া",
+        "d": "আলবেনিয়া"
+      },
+      "answer": "a",
+      "explanation": "মেসিডোনিয়ার বর্তমান নাম উত্তর মেসিডোনিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R15.16",
+        "raw_fact": "মেসিডোনিয়া → উ. মেসিডোনিয়া",
+        "section": "পূর্বনাম ও বর্তমান নাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R16_01",
+      "type": "multiple_completion",
+      "question": "গ্রিনল্যান্ড সম্পর্কে—",
+      "statements": [
+        "i. এটি পৃথিবীর বৃহত্তম দ্বীপ",
+        "ii. এটি ইউরোপ মহাদেশে অবস্থিত",
+        "iii. এটি ডেনমার্কের মালিকানাধীন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "পৃথিবীর বৃহত্তম দ্বীপ গ্রিনল্যান্ড উত্তর আমেরিকা মহাদেশে অবস্থিত হলেও ইউরোপীয় দেশ ডেনমার্কের মালিকানাধীন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R16.01",
+        "raw_fact": "গ্রিনল্যান্ড → পৃথিবীর বৃহত্তম দ্বীপ। এই দ্বীপটি উত্তর আটলান্টিক মহাসাগর ও আর্কটিক মহাসাগরের মাঝে অবস্থিত।; দ্বীপটি উত্তর আমেরিকা মহাদেশে অবস্থিত হলেও ইউরোপীয় দেশ ডেনমার্কের মালিকানাধীন।",
+        "section": "দ্বীপ, দ্বীপপুঞ্জ ও উপদ্বীপ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R16_02",
+      "type": "multiple_completion",
+      "question": "সেন্ট হেলেনা দ্বীপ সম্পর্কে—",
+      "statements": [
+        "i. এটি ভারত মহাসাগরে অবস্থিত",
+        "ii. এটি ব্রিটিশ কলোনিভুক্ত একটি দ্বীপ",
+        "iii. ১৮২১ সালে নেপোলিয়ন এই দ্বীপে মৃত্যুবরণ করেন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সেন্ট হেলেনা আটলান্টিক মহাসাগরে অবস্থিত ব্রিটিশ কলোনিভুক্ত দ্বীপ; ১৮২১ সালে নেপোলিয়ন এখানে মৃত্যুবরণ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R16.02",
+        "raw_fact": "সেন্ট হেলেনা দ্বীপ → আটলান্টিক মহাসাগরে অবস্থিত সেন্ট হেলেনা ব্রিটিশ কলোনিভুক্ত একটি দ্বীপ।; ১৮১৫ সালে ওয়াটার লু যুদ্ধে পরাজিত হওয়ার পর আবার নেপোলিয়নকে এই দ্বীপে নির্বাসনে পাঠানো হয়।; ১৮২১ সালে নেপোলিয়ন এই দ্বীপে মৃত্যুবরণ করেন।",
+        "section": "দ্বীপ, দ্বীপপুঞ্জ ও উপদ্বীপ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R16_03",
+      "type": "single",
+      "question": "দক্ষিণ আফ্রিকার বর্ণবাদবিরোধী নেতা নেলসন মেন্ডেলা কারাজীবনের ১৮ বছর কোন দ্বীপে বন্দি ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেন্ট হেলেনা দ্বীপ",
+        "b": "রোবেন দ্বীপ",
+        "c": "গুয়ানতানামো বে",
+        "d": "জাঞ্জিবার"
+      },
+      "answer": "b",
+      "explanation": "নেলসন মেন্ডেলা কারাজীবনের ২৭ বছরের মধ্যে ১৮ বছরই রোবেন দ্বীপে বন্দি ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R16.03",
+        "raw_fact": "রোবেন দ্বীপ → কারাজীবনের ২৭ বছরের মধ্যে ১৮ বছরই এই দ্বীপে কারাবন্দি ছিলেন দক্ষিণ আফ্রিকার বর্ণবাদ বিরোধী নেতা নেলসন মেন্ডেলা। দ্বীপটি ইউনেস্কো কর্তৃক বিশ্ব ঐতিহ্যবাহী স্থান হিসেবে স্বীকৃত।",
+        "section": "দ্বীপ, দ্বীপপুঞ্জ ও উপদ্বীপ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R16_04",
+      "type": "multiple_completion",
+      "question": "জাভা দ্বীপ সম্পর্কে—",
+      "statements": [
+        "i. জনসংখ্যার দিক থেকে এটি এশিয়ার বৃহত্তম দ্বীপ",
+        "ii. আয়তনে এটি এশিয়ার বৃহত্তম দ্বীপ",
+        "iii. ইন্দোনেশিয়ার রাজধানী জাকার্তা এই দ্বীপে অবস্থিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "জাভা জনসংখ্যায় এশিয়ার বৃহত্তম দ্বীপ এবং এখানে জাকার্তা অবস্থিত; আয়তনে এশিয়ার বৃহত্তম দ্বীপ বোর্নিও।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R16.04",
+        "raw_fact": "জাভা দ্বীপ → ভারত মহাসাগরে অবস্থিত ইন্দোনেশিয়ার একটি দ্বীপ।; জনসংখ্যার দিক থেকে এটি এশিয়ার বৃহত্তম দ্বীপ; তবে আয়তনে এশিয়ার বৃহত্তম দ্বীপ- বোর্নিও (Borneo)।; ইন্দোনেশিয়ার রাজধানী জাকার্তা এই দ্বীপে অবস্থিত।; ইন্দোনেশিয়ার প্রস্তাবিত রাজধানী বোর্নিও দ্বীপে অবস্থিত।",
+        "section": "দ্বীপ, দ্বীপপুঞ্জ ও উপদ্বীপ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R16_05",
+      "type": "single",
+      "question": "জাপানের চারটি প্রধান দ্বীপের মধ্যে আয়তনে বৃহত্তম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হোক্কাইডো",
+        "b": "কিউসু",
+        "c": "হনসু",
+        "d": "শিকোকু"
+      },
+      "answer": "c",
+      "explanation": "জাপানের চারটি প্রধান দ্বীপের মধ্যে হনসু আয়তনে বৃহত্তম; রাজধানী টোকিও এখানেই অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R16.05",
+        "raw_fact": "শিকোকু, কিউসু, হনসু, হোক্কাইডো → জাপান সাগরে অবস্থিত। এই চারটি প্রধান দ্বীপ নিয়ে গঠিত রাষ্ট্র জাপান।; হনসু আয়তনে বৃহত্তম দ্বীপ। জাপানের রাজধানী টোকিও হনসু দ্বীপে অবস্থিত।",
+        "section": "দ্বীপ, দ্বীপপুঞ্জ ও উপদ্বীপ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R16_06",
+      "type": "single",
+      "question": "বঙ্গোপসাগরে অবস্থিত আন্দামান ও নিকোবর দ্বীপপুঞ্জ কোন দেশের কেন্দ্রশাসিত অঞ্চল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিয়ানমার",
+        "b": "শ্রীলঙ্কা",
+        "c": "ইন্দোনেশিয়া",
+        "d": "ভারত"
+      },
+      "answer": "d",
+      "explanation": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ ভারতের একটি কেন্দ্রশাসিত অঞ্চল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R16.06",
+        "raw_fact": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ → বঙ্গোপসাগরে অবস্থিত দ্বীপপুঞ্জ।; ভারতের কেন্দ্রশাসিত একটি অঞ্চল।",
+        "section": "দ্বীপ, দ্বীপপুঞ্জ ও উপদ্বীপ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R16_07",
+      "type": "single",
+      "question": "ফিলিপাইনের অধীন মুসলিম অধ্যুষিত দ্বীপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিন্দানাও",
+        "b": "মান্না দ্বীপ",
+        "c": "জাভা দ্বীপ",
+        "d": "জাঞ্জিবার"
+      },
+      "answer": "a",
+      "explanation": "পশ্চিম প্রশান্ত মহাসাগরে অবস্থিত মিন্দানাও ফিলিপাইনের মুসলিম অধ্যুষিত অঞ্চল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R16.07",
+        "raw_fact": "মিন্দানাও → পশ্চিম প্রশান্ত মহাসাগরে অবস্থিত দ্বীপটি ফিলিপাইনের অধীন মুসলিম অধ্যুষিত একটি অঞ্চল।",
+        "section": "দ্বীপ, দ্বীপপুঞ্জ ও উপদ্বীপ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R16_08",
+      "type": "single",
+      "question": "মুসলিম অধ্যুষিত মান্না দ্বীপ কোন দেশের অন্তর্ভুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফিলিপাইন",
+        "b": "শ্রীলঙ্কা",
+        "c": "ভারত",
+        "d": "মালদ্বীপ"
+      },
+      "answer": "b",
+      "explanation": "ভারত মহাসাগরে অবস্থিত মান্না দ্বীপ শ্রীলঙ্কার মুসলিম অধ্যুষিত অঞ্চল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R16.08",
+        "raw_fact": "মান্না দ্বীপ → ভারত মহাসাগরে অবস্থিত দ্বীপটি শ্রীলঙ্কার মুসলিম অধ্যুষিত অঞ্চল।",
+        "section": "দ্বীপ, দ্বীপপুঞ্জ ও উপদ্বীপ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R16_09",
+      "type": "multiple_completion",
+      "question": "হাওয়াই দ্বীপপুঞ্জ সম্পর্কে—",
+      "statements": [
+        "i. এটি প্রশান্ত মহাসাগরে অবস্থিত",
+        "ii. এটি যুক্তরাষ্ট্রের ৫০তম প্রদেশ",
+        "iii. এর রাজধানী হনলুলু"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "প্রশান্ত মহাসাগরে অবস্থিত হাওয়াই যুক্তরাষ্ট্রের ৫০তম প্রদেশ; রাজধানী হনলুলু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R16.09",
+        "raw_fact": "হাওয়াই দ্বীপপুঞ্জ → দ্বীপটি প্রশান্ত মহাসাগরে অবস্থিত। দ্বীপটি যুক্তরাষ্ট্রের ৫০ তম প্রদেশ এবং এর রাজধানী হনলুলু।; ‘পার্ল হারবার’ নামক মার্কিন যুক্তরাষ্ট্রের নৌ ও বিমান ঘাঁটিটি হাওয়াই দ্বীপপুঞ্জে অবস্থিত।; ২য় বিশ্বযুদ্ধের সময় ৭ ডিসেম্বর, ১৯৪১ সালে জাপান ‘পার্ল হারবার’ নৌঘাঁটি আক্রমণ করে।",
+        "section": "দ্বীপ, দ্বীপপুঞ্জ ও উপদ্বীপ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R16_10",
+      "type": "single",
+      "question": "সলোমান দ্বীপপুঞ্জ কোন মহাসাগরে অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আটলান্টিক মহাসাগর",
+        "b": "ভারত মহাসাগর",
+        "c": "প্রশান্ত মহাসাগর",
+        "d": "আর্কটিক মহাসাগর"
+      },
+      "answer": "c",
+      "explanation": "সলোমান দ্বীপপুঞ্জ প্রশান্ত মহাসাগরে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R16.10",
+        "raw_fact": "সলোমান- দ্বীপপুঞ্জ → প্রশান্ত মহাসাগরে অবস্থিত একটি দ্বীপপুঞ্জ।",
+        "section": "দ্বীপ, দ্বীপপুঞ্জ ও উপদ্বীপ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R16_11",
+      "type": "single",
+      "question": "স্প্রাটলি দ্বীপপুঞ্জ কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দক্ষিণ চীন সাগর",
+        "b": "জাপান সাগর",
+        "c": "জাভা সাগর",
+        "d": "পূর্ব চীন সাগর"
+      },
+      "answer": "a",
+      "explanation": "স্প্রাটলি দ্বীপপুঞ্জ দক্ষিণ চীন সাগরে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R16.11",
+        "raw_fact": "স্প্রাটলি দ্বীপপুঞ্জ → দক্ষিণ চীন সাগর অবস্থিত একটি দ্বীপপুঞ্জ।",
+        "section": "দ্বীপ, দ্বীপপুঞ্জ ও উপদ্বীপ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R16_12",
+      "type": "single",
+      "question": "মার্কিন নৌঘাঁটি ও কারাগারের জন্য পরিচিত গুয়ানতানামো বে কোন দেশের মালিকানাধীন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেক্সিকো",
+        "b": "যুক্তরাষ্ট্র",
+        "c": "কিউবা",
+        "d": "জ্যামাইকা"
+      },
+      "answer": "c",
+      "explanation": "গুয়ানতানামো বে কিউবার দক্ষিণ-পূর্বে ক্যারিবিয়ান সাগরের একটি উপসাগর। এটি কিউবার মালিকানাধীন, তবে ১৯০৩ সাল থেকে যুক্তরাষ্ট্র ইজারা নিয়ে এখানে নৌঘাঁটি ও কারাগার পরিচালনা করে। (বইয়ে এটিকে আটলান্টিকের দ্বীপ বলা হয়েছে।)",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R16.12",
+        "raw_fact": "গুয়ানতানামো বে → আটলান্টিক মহাসাগরে অবস্থিত কিউবার মালিকানাধীন এই দ্বীপে মার্কিন নৌঘাঁটি ও ‘গুয়ানতানামো বে কারাগার’ নামে পরিচিত এক কারাগার রয়েছে।",
+        "section": "দ্বীপ, দ্বীপপুঞ্জ ও উপদ্বীপ",
+        "author": null,
+        "correction": "গুয়ানতানামো বে কোনো দ্বীপ নয়; এটি কিউবার দক্ষিণ-পূর্বে ক্যারিবিয়ান সাগরের একটি উপসাগর। ১৯০৩ সাল থেকে এখানে যুক্তরাষ্ট্রের ইজারাকৃত নৌঘাঁটি রয়েছে।"
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R16_13",
+      "type": "multiple_completion",
+      "question": "ফকল্যান্ড দ্বীপপুঞ্জ সম্পর্কে—",
+      "statements": [
+        "i. দ্বীপপুঞ্জটি ব্রিটেনের নিয়ন্ত্রণে রয়েছে",
+        "ii. আর্জেন্টিনা দ্বীপপুঞ্জটিকে নিজেদের অংশ হিসেবে দাবি করে",
+        "iii. দ্বীপপুঞ্জটি প্রশান্ত মহাসাগরে অবস্থিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "আটলান্টিক মহাসাগরের দক্ষিণে অবস্থিত ফকল্যান্ড দ্বীপপুঞ্জ ব্রিটেনের নিয়ন্ত্রণে, তবে আর্জেন্টিনা একে নিজেদের অংশ দাবি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R16.13",
+        "raw_fact": "ফকল্যান্ড দ্বীপপুঞ্জ → আটলান্টিক মহাসাগরের দক্ষিণে অবস্থিত এই দ্বীপপুঞ্জটি ব্রিটেনের নিয়ন্ত্রণে রয়েছে।; আর্জেন্টিনা উপকূলের কাছাকাছি অবস্থিত হওয়ায় আর্জেন্টিনা দ্বীপটিকে নিজেদের অংশ হিসেবে দাবি করে।; ১৯৮২ সালে আর্জেন্টিনার ফকল্যান্ড দখলকে কেন্দ্র করে আর্জেন্টিনা-যুক্তরাজ্যের মধ্যে যুদ্ধ সংঘটিত হয়।",
+        "section": "দ্বীপ, দ্বীপপুঞ্জ ও উপদ্বীপ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R16_14",
+      "type": "single",
+      "question": "প্রশান্ত মহাসাগরের কুড়িল দ্বীপপুঞ্জ কোন দুই দেশের মধ্যকার বিরোধপূর্ণ এলাকা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাপান ও দক্ষিণ কোরিয়া",
+        "b": "চীন ও রাশিয়া",
+        "c": "জাপান ও রাশিয়া",
+        "d": "জাপান ও চীন"
+      },
+      "answer": "c",
+      "explanation": "কুড়িল দ্বীপপুঞ্জ প্রশান্ত মহাসাগরে জাপান ও রাশিয়ার মধ্যকার বিরোধপূর্ণ দ্বীপপুঞ্জ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 61,
+        "book_page": 364,
+        "fact_no": "R16.14",
+        "raw_fact": "কুড়িল দ্বীপপুঞ্জ → প্রশান্ত মহাসাগরে জাপান ও রাশিয়ার মধ্যকার বিরোধপূর্ণ দ্বীপপুঞ্জ।",
+        "section": "দ্বীপ, দ্বীপপুঞ্জ ও উপদ্বীপ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R17_01",
+      "type": "multiple_completion",
+      "question": "ভারতের সমুদ্রবন্দর—",
+      "statements": [
+        "i. মুম্বাই",
+        "ii. হাম্বানটোটা",
+        "iii. গোয়া"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কলকাতা, মুম্বাই, মাদ্রাজ ও গোয়া ভারতের সমুদ্রবন্দর; হাম্বানটোটা শ্রীলঙ্কার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R17.01",
+        "raw_fact": "ভারত → কলকাতা, মুম্বাই, মাদ্রাজ, গোয়া",
+        "section": "সমুদ্রবন্দর",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R17_02",
+      "type": "single",
+      "question": "ক্যাসাব্লাংকা কোন দেশের সমুদ্রবন্দর?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মরক্কো",
+        "b": "ইয়েমেন",
+        "c": "ইরান",
+        "d": "জর্ডান"
+      },
+      "answer": "a",
+      "explanation": "ক্যাসাব্লাংকা মরক্কোর সমুদ্রবন্দর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R17.02",
+        "raw_fact": "মরক্কো → ক্যাসাব্লাংকা",
+        "section": "সমুদ্রবন্দর",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R17_03",
+      "type": "single",
+      "question": "সিত্তে সমুদ্রবন্দর কোন দেশে অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভারত",
+        "b": "মিয়ানমার",
+        "c": "পাকিস্তান",
+        "d": "শ্রীলঙ্কা"
+      },
+      "answer": "b",
+      "explanation": "সিত্তে ও রেঙ্গুন মিয়ানমারের সমুদ্রবন্দর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R17.03",
+        "raw_fact": "মিয়ানমার → সিত্তে, রেঙ্গুন",
+        "section": "সমুদ্রবন্দর",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R18_01",
+      "type": "multiple_completion",
+      "question": "শ্রীলঙ্কার সমুদ্রবন্দর—",
+      "statements": [
+        "i. কলম্বো",
+        "ii. হাম্বানটোটা",
+        "iii. সিত্তে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "কলম্বো ও হাম্বানটোটা শ্রীলঙ্কার সমুদ্রবন্দর; সিত্তে মিয়ানমারের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R18.01",
+        "raw_fact": "শ্রীলঙ্কা → কলম্বো, হাম্বানটোটা",
+        "section": "সমুদ্রবন্দর",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R18_02",
+      "type": "single",
+      "question": "ইরানের সমুদ্রবন্দর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "করাচি",
+        "b": "আকাবা",
+        "c": "এডেন",
+        "d": "বন্দর আব্বাস"
+      },
+      "answer": "d",
+      "explanation": "বন্দর আব্বাস ইরানের সমুদ্রবন্দর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R18.02",
+        "raw_fact": "ইরান → বন্দর আব্বাস",
+        "section": "সমুদ্রবন্দর",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R18_03",
+      "type": "single",
+      "question": "আকাবা সমুদ্রবন্দর কোন দেশের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইরান",
+        "b": "জর্ডান",
+        "c": "মরক্কো",
+        "d": "ইয়েমেন"
+      },
+      "answer": "b",
+      "explanation": "আকাবা জর্ডানের সমুদ্রবন্দর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R18.03",
+        "raw_fact": "জর্ডান → আকাবা",
+        "section": "সমুদ্রবন্দর",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R19_01",
+      "type": "single",
+      "question": "এডেন কোন দেশের সমুদ্রবন্দর?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইয়েমেন",
+        "b": "জর্ডান",
+        "c": "ইরান",
+        "d": "পাকিস্তান"
+      },
+      "answer": "a",
+      "explanation": "এডেন ইয়েমেনের সমুদ্রবন্দর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R19.01",
+        "raw_fact": "ইয়েমেন → এডেন",
+        "section": "সমুদ্রবন্দর",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R19_02",
+      "type": "single",
+      "question": "পাকিস্তানের সমুদ্রবন্দর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুম্বাই",
+        "b": "বন্দর আব্বাস",
+        "c": "কলম্বো",
+        "d": "করাচি"
+      },
+      "answer": "d",
+      "explanation": "করাচি পাকিস্তানের সমুদ্রবন্দর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R19.02",
+        "raw_fact": "পাকিস্তান → করাচি",
+        "section": "সমুদ্রবন্দর",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R19_03",
+      "type": "single",
+      "question": "চীনের সমুদ্রবন্দর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিত্তে",
+        "b": "কলম্বো",
+        "c": "করাচি",
+        "d": "সাংহাই"
+      },
+      "answer": "d",
+      "explanation": "সাংহাই চীনের সমুদ্রবন্দর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R19.03",
+        "raw_fact": "চীন → সাংহাই",
+        "section": "সমুদ্রবন্দর",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R20_01",
+      "type": "single",
+      "question": "কোন প্রণালির ওপর দিয়ে আন্তর্জাতিক তারিখ রেখা গেছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেরিং প্রণালি",
+        "b": "মালাক্কা প্রণালি",
+        "c": "জিব্রাল্টার প্রণালি",
+        "d": "বসফরাস প্রণালি"
+      },
+      "answer": "a",
+      "explanation": "রাশিয়া ও আলাস্কার মাঝে অবস্থিত বেরিং প্রণালির ওপর দিয়ে আন্তর্জাতিক তারিখ রেখা গেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R20.01",
+        "raw_fact": "বেরিং প্রণালি → সংযুক্ত করেছে: বেরিং সাগর ও উত্তর সাগর; বিভক্ত করেছে: এশিয়া ও আমেরিকা মহাদেশ; গুরুত্বপূর্ণ তথ্য: রাশিয়া ও আলাস্কার মাঝে অবস্থিত; এর ওপর দিয়ে আন্তর্জাতিক তারিখ রেখা গেছে।",
+        "section": "প্রণালি — মহাদেশ বিভক্তকারী প্রণালি",
+        "author": null,
+        "correction": "বেরিং প্রণালি বেরিং সাগর ও চুকচি সাগরকে (উত্তর মহাসাগর) যুক্ত করেছে। উত্তর সাগর ইউরোপে অবস্থিত।"
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R20_02",
+      "type": "multiple_completion",
+      "question": "বসফরাস প্রণালি সম্পর্কে—",
+      "statements": [
+        "i. এটি ইজিয়ান সাগর ও মর্মর সাগরকে সংযুক্ত করেছে",
+        "ii. এটি কৃষ্ণ সাগর ও মর্মর সাগরকে সংযুক্ত করেছে",
+        "iii. তুরস্কের ইস্তাম্বুল শহর এই প্রণালির দুই তীরে অবস্থিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বসফরাস প্রণালি কৃষ্ণ সাগর ও মর্মর সাগরকে যুক্ত করেছে এবং ইস্তাম্বুল এর দুই তীরে অবস্থিত; ইজিয়ান ও মর্মর সাগরকে যুক্ত করেছে দার্দানেলিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R20.02",
+        "raw_fact": "বসফরাস প্রণালি → সংযুক্ত করেছে: কৃষ্ণ সাগর ও মর্মর সাগর; বিভক্ত করেছে: এশিয়া ও ইউরোপ; গুরুত্বপূর্ণ তথ্য: তুরস্কের ইস্তাম্বুল শহর এই প্রণালির দুই তীরে অবস্থিত (পশ্চিমাংশ ইউরোপ, পূর্বাংশ এশিয়া)।",
+        "section": "প্রণালি — মহাদেশ বিভক্তকারী প্রণালি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R20_03",
+      "type": "multiple_completion",
+      "question": "বাব-এল-মান্দেব প্রণালি—",
+      "statements": [
+        "i. লোহিত সাগর ও এডেন উপসাগরকে সংযুক্ত করেছে",
+        "ii. এশিয়া ও আফ্রিকাকে বিভক্ত করেছে",
+        "iii. ইরিত্রিয়া, জিবুতি ও ইয়েমেনের মধ্য দিয়ে প্রবাহিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "বাব-এল-মান্দেব লোহিত সাগর ও এডেন উপসাগরকে যুক্ত করে, এশিয়া ও আফ্রিকাকে বিভক্ত করে এবং ইরিত্রিয়া, জিবুতি ও ইয়েমেনের মধ্য দিয়ে প্রবাহিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R20.03",
+        "raw_fact": "বাব-এল-মান্দেব → সংযুক্ত করেছে: লোহিত সাগর ও এডেন উপসাগর; বিভক্ত করেছে: এশিয়া ও আফ্রিকা; গুরুত্বপূর্ণ তথ্য: ইরিত্রিয়া, জিবুতি ও ইয়েমেনের মধ্য দিয়ে প্রবাহিত।",
+        "section": "প্রণালি — মহাদেশ বিভক্তকারী প্রণালি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R20_04",
+      "type": "single",
+      "question": "আটলান্টিক মহাসাগর ও ভূমধ্যসাগরকে সংযুক্ত করেছে কোন প্রণালি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জিব্রাল্টার প্রণালি",
+        "b": "বসফরাস প্রণালি",
+        "c": "বাব-এল-মান্দেব",
+        "d": "দার্দানেলিস প্রণালি"
+      },
+      "answer": "a",
+      "explanation": "স্পেন ও মরক্কোর মাঝে অবস্থিত জিব্রাল্টার প্রণালি আটলান্টিক মহাসাগর ও ভূমধ্যসাগরকে সংযুক্ত করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R20.04",
+        "raw_fact": "জিব্রাল্টার প্রণালি → সংযুক্ত করেছে: আটলান্টিক মহাসাগর ও ভূমধ্যসাগর; বিভক্ত করেছে: আফ্রিকা ও ইউরোপ; গুরুত্বপূর্ণ তথ্য: স্পেন ও মরক্কোর মাঝে অবস্থিত; একে \"ইউরোপের প্রবেশদ্বার\" বলা হয়।",
+        "section": "প্রণালি — মহাদেশ বিভক্তকারী প্রণালি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R20_05",
+      "type": "multiple_completion",
+      "question": "হরমুজ প্রণালি—",
+      "statements": [
+        "i. পারস্য উপসাগর ও ওমান উপসাগরকে সংযুক্ত করেছে",
+        "ii. ইরান এবং ওমান ও সংযুক্ত আরব আমিরাতকে পৃথক করেছে",
+        "iii. বৈশ্বিক তেল ও গ্যাস বাণিজ্যের জন্য অত্যন্ত গুরুত্বপূর্ণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "হরমুজ প্রণালি পারস্য উপসাগর ও ওমান উপসাগরকে যুক্ত করে, ইরান এবং ওমান ও সংযুক্ত আরব আমিরাতকে পৃথক করে এবং তেল-গ্যাস বাণিজ্যে অত্যন্ত গুরুত্বপূর্ণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R20.05",
+        "raw_fact": "হরমুজ প্রণালি → সংযুক্ত করেছে: পারস্য উপসাগর ও ওমান উপসাগর; বিভক্ত করেছে: ইরান ও ওমান, সংযুক্ত আরব আমিরাত; গুরুত্বপূর্ণ তথ্য: এটি দুটি মহাদেশ পৃথক করেনি; বৈশ্বিক তেল ও গ্যাস বাণিজ্যের জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+        "section": "প্রণালি — মহাদেশ বিভক্তকারী প্রণালি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R21_01",
+      "type": "single",
+      "question": "ভারত ও শ্রীলঙ্কাকে পৃথক করেছে কোন প্রণালি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডোভার প্রণালি",
+        "b": "মালাক্কা প্রণালি",
+        "c": "হরমুজ প্রণালি",
+        "d": "পক প্রণালি"
+      },
+      "answer": "d",
+      "explanation": "পক প্রণালি ভারত ও শ্রীলঙ্কাকে পৃথক করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R21.01",
+        "raw_fact": "পক প্রণালি → সংযুক্ত করেছে: ভারত মহাসাগর ও আরব মহাসাগর; পৃথক করেছে: ভারত-শ্রীলঙ্কা",
+        "section": "প্রণালি — অন্যান্য গুরুত্বপূর্ণ প্রণালি",
+        "author": null,
+        "correction": "পক প্রণালি বঙ্গোপসাগরকে পক উপসাগর ও মান্নার উপসাগরের সঙ্গে যুক্ত করেছে। 'আরব মহাসাগর' নামে কোনো মহাসাগর নেই (আরব সাগর আছে)।"
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R21_02",
+      "type": "single",
+      "question": "ইজিয়ান সাগর ও মর্মর সাগরকে সংযুক্ত করেছে কোন প্রণালি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দার্দানেলিস প্রণালি",
+        "b": "বসফরাস প্রণালি",
+        "c": "ডোভার প্রণালি",
+        "d": "জিব্রাল্টার প্রণালি"
+      },
+      "answer": "a",
+      "explanation": "দার্দানেলিস প্রণালি ইজিয়ান সাগর ও মর্মর সাগরকে সংযুক্ত করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R21.02",
+        "raw_fact": "দার্দানেলিস প্রণালি → সংযুক্ত করেছে: ইজিয়ান সাগর ও মর্মর সাগর; পৃথক করেছে: এশিয়া-ইউরোপ",
+        "section": "প্রণালি — অন্যান্য গুরুত্বপূর্ণ প্রণালি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R21_03",
+      "type": "single",
+      "question": "ফ্রান্স ও ব্রিটেনকে পৃথক করেছে কোন প্রণালি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দার্দানেলিস প্রণালি",
+        "b": "জিব্রাল্টার প্রণালি",
+        "c": "কোরিয়া প্রণালি",
+        "d": "ডোভার প্রণালি"
+      },
+      "answer": "d",
+      "explanation": "ইংলিশ চ্যানেল ও উত্তর সাগরকে যুক্তকারী ডোভার প্রণালি ফ্রান্স ও ব্রিটেনকে পৃথক করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R21.03",
+        "raw_fact": "ডোভার প্রণালি → সংযুক্ত করেছে: ইংলিশ চ্যানেল ও উত্তর সাগর; পৃথক করেছে: ফ্রান্স-ব্রিটেন",
+        "section": "প্রণালি — অন্যান্য গুরুত্বপূর্ণ প্রণালি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R22_01",
+      "type": "single",
+      "question": "কোরিয়া প্রণালি কোন দুটি সাগরকে সংযুক্ত করেছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইংলিশ চ্যানেল ও উত্তর সাগর",
+        "b": "পূর্ব চীন সাগর ও জাপান সাগর",
+        "c": "দক্ষিণ চীন সাগর ও জাপান সাগর",
+        "d": "বঙ্গোপসাগর ও জাভা সাগর"
+      },
+      "answer": "b",
+      "explanation": "কোরিয়া প্রণালি পূর্ব চীন সাগর ও জাপান সাগরকে সংযুক্ত করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R22.01",
+        "raw_fact": "কোরিয়া প্রণালি → সংযুক্ত করেছে: পূর্ব চীন সাগর ও জাপান সাগর; পৃথক করেছে: কোরিয়া-জাপান",
+        "section": "প্রণালি — অন্যান্য গুরুত্বপূর্ণ প্রণালি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R22_02",
+      "type": "multiple_completion",
+      "question": "মালাক্কা প্রণালি সম্পর্কে—",
+      "statements": [
+        "i. এটি সুমাত্রা ও মালয়েশিয়াকে পৃথক করেছে",
+        "ii. এটি পূর্ব চীন সাগর ও জাপান সাগরকে সংযুক্ত করেছে",
+        "iii. এটি দীর্ঘতম প্রণালি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "দীর্ঘতম প্রণালি মালাক্কা বঙ্গোপসাগর ও জাভা সাগরকে যুক্ত করেছে এবং সুমাত্রা ও মালয়েশিয়াকে পৃথক করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 62,
+        "book_page": 365,
+        "fact_no": "R22.02",
+        "raw_fact": "মালাক্কা প্রণালি (দীর্ঘতম প্রণালি) → সংযুক্ত করেছে: বঙ্গোপসাগর ও জাভা সাগর; পৃথক করেছে: সুমাত্রা-মালয়েশিয়া",
+        "section": "প্রণালি — অন্যান্য গুরুত্বপূর্ণ প্রণালি",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "subject": "gk",
+  "pdf": "medi- general knowledge .pdf",
+  "note": "Built from low-res contact sheets. Chapter titles are filled in from the extraction; book page = pdf page + 304.",
+  "parts": [
+    {"paper": "বাংলাদেশ বিষয়াবলি", "slug": "bangladesh", "divider_page": 1, "pages": [2, 38],
+     "numbered_pages": [2, 29], "rapid_review_pages": [29, 38]},
+    {"paper": "আন্তর্জাতিক বিষয়াবলি", "slug": "international", "divider_page": 39, "pages": [40, 64],
+     "numbered_pages": [40, 57], "rapid_review_pages": [58, 64]}
+  ],
+  "chapter_starts": {
+    "bangladesh": {"1": 2, "2": 6, "3": 8, "4": 9, "5": 11, "6": 14, "7": 15, "8": 18, "9": 19, "10": 21, "11": 23, "12": 25, "13": 25, "14": 27},
+    "international": {"1": 40, "2": 42, "3": 44, "4": 46, "5": 47, "6": 48, "7": 49, "8": 51, "9": 52, "10": 54}
+  },
+  "special_sections": {
+    "samprotik_tottho": [29, 57],
+    "information_twist_pages": [5, 7, 9, 11, 14, 15, 17, 19, 21, 22, 24, 25, 27, 28, 41, 44, 45, 46, 48, 49, 51, 52, 53, 57]
+  },
+  "batches_phase1": [
+    {"agent": 1, "pages": [2, 8]},
+    {"agent": 2, "pages": [9, 15]},
+    {"agent": 3, "pages": [16, 22]},
+    {"agent": 4, "pages": [23, 29]},
+    {"agent": 5, "pages": [30, 38]},
+    {"agent": 6, "pages": [40, 46]},
+    {"agent": 7, "pages": [47, 53]},
+    {"agent": 8, "pages": [54, 58]},
+    {"agent": 9, "pages": [59, 64]}
+  ]
+}

@@ -1,0 +1,1291 @@
+{
+  "chapter_id": "bangladesh_recent",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "বাংলাদেশ বিষয়াবলি",
+  "chapter_no": 90,
+  "chapter_title": "সাম্প্রতিক তথ্যাবলি",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_bangladesh_recent_01",
+      "type": "multiple_completion",
+      "question": "১২ ফেব্রুয়ারি ২০২৬ তারিখে অনুষ্ঠিত হয়—",
+      "statements": [
+        "i. ত্রয়োদশ জাতীয় সংসদ নির্বাচন",
+        "ii. চতুর্থ গণভোট",
+        "iii. ত্রয়োদশ জাতীয় সংসদের প্রথম অধিবেশন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ত্রয়োদশ জাতীয় সংসদ নির্বাচন ও চতুর্থ গণভোট অনুষ্ঠিত হয় ১২ ফেব্রুয়ারি ২০২৬; সংসদের প্রথম অধিবেশন বসে ১২ মার্চ ২০২৬।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "০১",
+        "raw_fact": "ত্রয়োদশ জাতীয় সংসদ নির্বাচন ও চতুর্থ গণভোট অনুষ্ঠিত হয় → ১২ ফেব্রুয়ারি ২০২৬।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_02",
+      "type": "single",
+      "question": "ত্রয়োদশ জাতীয় সংসদ নির্বাচনে কতজন নারী প্রার্থী জয়লাভ করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭ জন",
+        "b": "৫ জন",
+        "c": "৯ জন",
+        "d": "১১ জন"
+      },
+      "answer": "a",
+      "explanation": "ত্রয়োদশ জাতীয় সংসদ নির্বাচনে ৭ জন নারী প্রার্থী জয়লাভ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "০২",
+        "raw_fact": "ত্রয়োদশ জাতীয় সংসদ নির্বাচনে নারী প্রার্থী জয়লাভ করেন → ৭ জন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_03",
+      "type": "single",
+      "question": "ত্রয়োদশ জাতীয় সংসদের প্রথম অধিবেশন বসে কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১২ ফেব্রুয়ারি ২০২৬",
+        "b": "১৬ মার্চ ২০২৬",
+        "c": "২৬ মার্চ ২০২৬",
+        "d": "১২ মার্চ ২০২৬"
+      },
+      "answer": "d",
+      "explanation": "ত্রয়োদশ জাতীয় সংসদের প্রথম অধিবেশন বসে ১২ মার্চ ২০২৬।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "০৩",
+        "raw_fact": "ত্রয়োদশ জাতীয় সংসদের প্রথম অধিবেশন বসে → ১২ মার্চ ২০২৬।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_04",
+      "type": "single",
+      "question": "প্রধানমন্ত্রী তারেক রহমানের প্রথম সরকারি বিদেশ সফর কোন দেশে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সৌদি আরব",
+        "b": "চীন",
+        "c": "জাপান",
+        "d": "মালয়েশিয়া"
+      },
+      "answer": "d",
+      "explanation": "প্রধানমন্ত্রী তারেক রহমানের প্রথম সরকারি বিদেশ সফর ছিল মালয়েশিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "০৪",
+        "raw_fact": "প্রধানমন্ত্রী তারেক রহমানের প্রথম সরকারি বিদেশ সফর → মালয়েশিয়া।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_05",
+      "type": "single",
+      "question": "চীন আনুষ্ঠানিকভাবে কোন ত্রিপক্ষীয় অর্থনৈতিক করিডোরের প্রস্তাব দেয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চীন-মিয়ানমার-বাংলাদেশ",
+        "b": "চীন-ভারত-বাংলাদেশ",
+        "c": "চীন-নেপাল-বাংলাদেশ",
+        "d": "চীন-ভুটান-বাংলাদেশ"
+      },
+      "answer": "a",
+      "explanation": "চীন আনুষ্ঠানিকভাবে চীন-মিয়ানমার-বাংলাদেশ ত্রিপক্ষীয় অর্থনৈতিক করিডোরের প্রস্তাব দেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "০৫",
+        "raw_fact": "চীন আনুষ্ঠানিকভাবে ত্রিপক্ষীয় অর্থনৈতিক করিডোরের প্রস্তাব দেয় → চীন- মিয়ানমার-বাংলাদেশ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_06",
+      "type": "single",
+      "question": "চীন প্রস্তাবিত ত্রিপক্ষীয় অর্থনৈতিক করিডোরের সংযোগ রুটে চীনের কোন শহর রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চেংদু",
+        "b": "গুয়াংঝু",
+        "c": "কুনমিং",
+        "d": "সাংহাই"
+      },
+      "answer": "c",
+      "explanation": "চীন প্রস্তাবিত ত্রিপক্ষীয় অর্থনৈতিক করিডোরের সংযোগ রুট হলো কুনমিং (ইউনান প্রদেশ, চীন) – কিয়াকফিউ (মিয়ানমার) – বাংলাদেশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "০৬",
+        "raw_fact": "চীন প্রস্তাবিত ত্রিপক্ষীয় অর্থনৈতিক করিডোরের সংযোগ রুট → কুনমিং (ইউনান প্রদেশ) চীন- (কিয়াকিফিউ), মিয়ানমার- বাংলাদেশ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_07",
+      "type": "multiple_completion",
+      "question": "পর্বতারোহী নুরুন্নাহার নিম্নি মাউন্ট এভারেস্ট জয় করেন—",
+      "statements": [
+        "i. ৩য় বাংলাদেশি নারী হিসেবে",
+        "ii. ৮ম বাংলাদেশি হিসেবে",
+        "iii. প্রথম বাংলাদেশি নারী হিসেবে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "নুরুন্নাহার নিম্নি ৩য় বাংলাদেশি নারী ও ৮ম বাংলাদেশি হিসেবে মাউন্ট এভারেস্ট জয় করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "০৭",
+        "raw_fact": "৩য় বাংলাদেশি নারী ও ৮ম বাংলাদেশি হিসেবে পৃথিবীর সর্বোচ্চ পর্বতশৃঙ্গ মাউন্ট এভারেস্ট জয় করেন → পর্বতারোহী নুরুন্নাহার নিম্নি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_08",
+      "type": "single",
+      "question": "নুরুন্নাহার নিম্নি কবে মাউন্ট এভারেস্ট জয় করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯ মে ২০২৬",
+        "b": "২৭ মে ২০২৬",
+        "c": "২৯ মে ২০২৬",
+        "d": "২৭ মে ২০২৫"
+      },
+      "answer": "b",
+      "explanation": "নুরুন্নাহার নিম্নি ২৭ মে ২০২৬ সালে মাউন্ট এভারেস্ট জয় করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "০৮",
+        "raw_fact": "নুরুন্নাহার নিম্নি সর্বোচ্চ পর্বতশৃঙ্গ মাউন্ট এভারেস্ট জয় করেন → ২৭ মে ২০২৬ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_09",
+      "type": "single",
+      "question": "জনপ্রিয় অনুষ্ঠান 'নতুন কুঁড়ি'র রূপকার কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুস্তাফা মনোয়ার",
+        "b": "আবদুল্লাহ আবু সায়ীদ",
+        "c": "হুমায়ূন আহমেদ",
+        "d": "ফেরদৌসী মজুমদার"
+      },
+      "answer": "a",
+      "explanation": "জনপ্রিয় অনুষ্ঠান 'নতুন কুঁড়ি'র রূপকার ছিলেন মুস্তাফা মনোয়ার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "০৯",
+        "raw_fact": "জনপ্রিয় অনুষ্ঠান নতুন কুঁড়ি'র রূপকার ছিলেন → মুস্তাফা মনোয়ার।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_10",
+      "type": "multiple_completion",
+      "question": "মুস্তাফা মনোয়ার বাংলাদেশ টেলিভিশনে যে শিশুতোষ অনুষ্ঠান পরিচালনা করতেন—",
+      "statements": [
+        "i. মনের কথা",
+        "ii. ইত্যাদি",
+        "iii. মিনা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মুস্তাফা মনোয়ার বাংলাদেশ টেলিভিশনে শিশুতোষ জনপ্রিয় 'মনের কথা' এবং 'মিনা' অনুষ্ঠান পরিচালনা করতেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "১০",
+        "raw_fact": "মুস্তাফা মনোয়ার বাংলাদেশ টেলিভিশনে অনুষ্ঠান পরিচালনা করতেন → শিশুতোষ জনপ্রিয় 'মনের কথা' এবং 'মিনা'।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_11",
+      "type": "single",
+      "question": "২০২৬ সালের বর্ষপণ্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাট ও পাটজাত পণ্য",
+        "b": "চামড়া ও চামড়াজাত পণ্য",
+        "c": "তথ্যপ্রযুক্তি পণ্য",
+        "d": "পেপার অ্যান্ড প্যাকেজিং পণ্য"
+      },
+      "answer": "d",
+      "explanation": "২০২৬ সালের বর্ষপণ্য পেপার অ্যান্ড প্যাকেজিং পণ্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "১১",
+        "raw_fact": "২০২৬ সালের বর্ষপণ্য → পেপার অ্যান্ড প্যাকেজিং পণ্য।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_12",
+      "type": "single",
+      "question": "পদ্মা ব্যারাজ প্রকল্পটি কোথায় নির্মিত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজবাড়ীর গোয়ালন্দ উপজেলায়",
+        "b": "কুষ্টিয়ার ভেড়ামারা উপজেলায়",
+        "c": "রাজবাড়ীর পাংশা উপজেলায়",
+        "d": "পাবনার ঈশ্বরদী উপজেলায়"
+      },
+      "answer": "c",
+      "explanation": "পদ্মা ব্যারাজ প্রকল্পটি রাজবাড়ীর পাংশা উপজেলায় নির্মিত হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "১২",
+        "raw_fact": "পদ্মা ব্যারাজ প্রকল্পটি কোথায় নির্মিত হবে → রাজবাড়ীর পাংশা উপজেলায়।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_13",
+      "type": "single",
+      "question": "প্রস্তাবিত পদ্মা ব্যারাজের মোট দৈর্ঘ্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১.৮ কিলোমিটার",
+        "b": "২.১ কিলোমিটার",
+        "c": "২.৫ কিলোমিটার",
+        "d": "৩.১ কিলোমিটার"
+      },
+      "answer": "b",
+      "explanation": "প্রস্তাবিত পদ্মা ব্যারাজের মোট দৈর্ঘ্য ২.১ কিলোমিটার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "১৩",
+        "raw_fact": "প্রস্তাবিত পদ্মা ব্যারাজ এর মোট দৈর্ঘ্য → ২.১ কিলোমিটার।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_14",
+      "type": "multiple_completion",
+      "question": "রাষ্ট্রের অর্থনৈতিক সংস্কারে বর্তমান সরকারের উদ্যোগ '3R কৌশল'-এর অন্তর্ভুক্ত—",
+      "statements": [
+        "i. Reform",
+        "ii. Restoration",
+        "iii. Reconstruction"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "রাষ্ট্রের অর্থনৈতিক সংস্কারে বর্তমান সরকারের উদ্যোগ 3R কৌশল (Recovery, Restoration and Reconstruction)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "১৪",
+        "raw_fact": "রাষ্ট্রের অর্থনৈতিক সংস্কারে বর্তমান সরকারের উদ্যোগের নাম → 3R কৌশল (Recovery, Restoration and Reconstruction).",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_15",
+      "type": "single",
+      "question": "বাংলাদেশে বর্তমানে সরকারি বিশ্ববিদ্যালয়ের সংখ্যা কতটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫৫টি",
+        "b": "৫৮টি",
+        "c": "৬১টি",
+        "d": "৬৩টি"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশে বর্তমানে সরকারি বিশ্ববিদ্যালয়ের সংখ্যা ৬১টি; ৬১তম শরীয়তপুর কৃষি বিশ্ববিদ্যালয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "১৫",
+        "raw_fact": "বাংলাদেশে বর্তমান সরকারি বিশ্ববিদ্যালয়ের সংখ্যা → ৬১ টি (৬১ তম- শরীয়তপুর কৃষি বিশ্ববিদ্যালয়)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_16",
+      "type": "single",
+      "question": "বাংলাদেশ সবচেয়ে বেশি LNG আমদানি করে কোন দেশ থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ওমান",
+        "b": "সংযুক্ত আরব আমিরাত",
+        "c": "যুক্তরাষ্ট্র",
+        "d": "কাতার"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশ সবচেয়ে বেশি LNG আমদানি করে কাতার থেকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "১৬",
+        "raw_fact": "বাংলাদেশে সবচেয়ে বেশি LNG আমদানি করে → কাতার থেকে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_17",
+      "type": "single",
+      "question": "'খালেদা জিয়া স্ট্রিট' কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউইয়র্ক, যুক্তরাষ্ট্র",
+        "b": "মিশিগান, যুক্তরাষ্ট্র",
+        "c": "টরন্টো, কানাডা",
+        "d": "লন্ডন, যুক্তরাজ্য"
+      },
+      "answer": "b",
+      "explanation": "'খালেদা জিয়া স্ট্রিট' মিশিগান, যুক্তরাষ্ট্রে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "১৭",
+        "raw_fact": "'খালেদা জিয়া স্ট্রিট' অবস্থিত → মিশিগান, যুক্তরাষ্ট্র।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_18",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের সংরক্ষিত পুরাকীর্তি সম্পর্কে—",
+      "statements": [
+        "i. মোট সংরক্ষিত পুরাকীর্তি ৫৪৫টি",
+        "ii. সবচেয়ে বেশি সংরক্ষিত পুরাকীর্তি রয়েছে বগুড়া জেলায়",
+        "iii. বগুড়া জেলায় সংরক্ষিত পুরাকীর্তি ৪৮টি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশে সংরক্ষিত পুরাকীর্তি ৫৪৫টি; সবচেয়ে বেশি রয়েছে বগুড়া জেলায় (৪৮টি)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "১৮",
+        "raw_fact": "বাংলাদেশে সংরক্ষিত পুরাকীর্তি ৫৪৫ টি। সবচেয়ে বেশি সংরক্ষিত পুরাকীর্তি রয়েছে → বগুড়া জেলায় (৪৮টি)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_19",
+      "type": "single",
+      "question": "'কল্যাণভোগ' কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আমের জাত",
+        "b": "ধানের জাত",
+        "c": "লিচুর জাত",
+        "d": "কাঁঠালের জাত"
+      },
+      "answer": "a",
+      "explanation": "কল্যাণভোগ একটি আমের জাত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "১৯",
+        "raw_fact": "কল্যাণভোগ → আমের জাত।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_20",
+      "type": "single",
+      "question": "বাংলাদেশে বিরল মৃত্তিকা মৌলের উপস্থিতি রয়েছে কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তিস্তা নদীতে",
+        "b": "মেঘনা নদীতে",
+        "c": "কর্ণফুলী নদীতে",
+        "d": "ব্রহ্মপুত্র নদে"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশে ব্রহ্মপুত্র নদে বিরল মৃত্তিকা মৌলের উপস্থিতি রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "২০",
+        "raw_fact": "বাংলাদেশে বিরল মৃত্তিকা মৌলের উপস্থিতি রয়েছে → ব্রহ্মপুত্র নদে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_21",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের SDG ভিলেজ ও তার জেলার সঠিক মিল—",
+      "statements": [
+        "i. নাফানগর — ঠাকুরগাঁও",
+        "ii. পানখালী — খুলনা",
+        "iii. মিতিঙ্গাছড়ি — রাঙ্গামাটি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশে SDG ভিলেজ তিনটি: নাফানগর (দিনাজপুর), পানখালী (খুলনা) এবং মিতিঙ্গাছড়ি (রাঙ্গামাটি)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "২১",
+        "raw_fact": "বাংলাদেশে SDG ভিলেজ → তিনটি। নাফানগর (দিনাজপুর), পানখালী (খুলনা) এবং মিতিঙ্গাছড়ি (রাঙ্গামাটি)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_22",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশে প্রস্তাবিত নতুন অর্থবছর—",
+      "statements": [
+        "i. শুরু হবে ১ এপ্রিল",
+        "ii. শেষ হবে ৩০ জুন",
+        "iii. কার্যকর হবে ২০২৮ সাল থেকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশে প্রস্তাবিত নতুন অর্থবছর ১ এপ্রিল – ৩১ মার্চ, যা ২০২৮ সাল থেকে কার্যকর হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "২২",
+        "raw_fact": "বাংলাদেশে প্রস্তাবিত নতুন অর্থবছর → ১ এপ্রিল – ৩১ মার্চ (কার্যকর হবে ২০২৮ সাল থেকে)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_23",
+      "type": "single",
+      "question": "২০২৬ সালে ১৪তম বাংলাদেশি হিসেবে 'র‍্যামন ম্যাগসেসে' পুরস্কার লাভ করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্যার ফজলে হাসান আবেদ",
+        "b": "ড. মুহাম্মদ ইউনূস",
+        "c": "অ্যাঞ্জেলা গোমেজ",
+        "d": "রুনা খান"
+      },
+      "answer": "d",
+      "explanation": "২০২৬ সালে ১৪তম বাংলাদেশি হিসেবে 'র‍্যামন ম্যাগসেসে' পুরস্কার লাভ করেন রুনা খান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "২৩",
+        "raw_fact": "২০২৬ সালে ১৪ তম বাংলাদেশি হিসেবে 'র‍্যামন ম্যাগসেসে' পুরস্কার লাভ করেন → রুনা খান।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_24",
+      "type": "single",
+      "question": "বাংলাদেশ ব্যাংকের ডিজিটাল পেমেন্ট সিস্টেম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "UPI",
+        "b": "Bangla QR",
+        "c": "PayPal",
+        "d": "bKash"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশ ব্যাংকের ডিজিটাল পেমেন্ট সিস্টেম Bangla QR।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "২৪",
+        "raw_fact": "বাংলাদেশ ব্যাংকের ডিজিটাল পেমেন্ট সিস্টেম → Bangla QR.",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_25",
+      "type": "single",
+      "question": "চীনা ইন্ডাস্ট্রিয়াল পার্ক কোথায় স্থাপিত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পায়রা, পটুয়াখালী",
+        "b": "ভেড়ামারা, কুষ্টিয়া",
+        "c": "শ্রীহট্ট, মৌলভীবাজার",
+        "d": "মোংলা, বাগেরহাট"
+      },
+      "answer": "d",
+      "explanation": "চীনা ইন্ডাস্ট্রিয়াল পার্ক স্থাপিত হবে মোংলা, বাগেরহাটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "২৫",
+        "raw_fact": "চীনা ইন্ডাস্ট্রিয়াল পার্ক স্থাপিত হবে → মোংলা, বাগেরহাট।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_26",
+      "type": "single",
+      "question": "প্রস্তাবিত নজরুল সিটি কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গফরগাঁও, ময়মনসিংহ",
+        "b": "ভালুকা, ময়মনসিংহ",
+        "c": "মুরাদনগর, কুমিল্লা",
+        "d": "ত্রিশাল, ময়মনসিংহ"
+      },
+      "answer": "d",
+      "explanation": "প্রস্তাবিত নজরুল সিটি ত্রিশাল, ময়মনসিংহে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "২৬",
+        "raw_fact": "প্রস্তাবিত নজরুল সিটি → ত্রিশাল, ময়মনসিংহ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_27",
+      "type": "single",
+      "question": "ভারত-বাংলাদেশ স্বাক্ষরিত গঙ্গা নদীর পানি বণ্টন চুক্তির মেয়াদ শেষ হবে কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১২ ডিসেম্বর ১৯৯৬",
+        "b": "১২ ডিসেম্বর ২০২৫",
+        "c": "১২ ডিসেম্বর ২০২৬",
+        "d": "৩১ ডিসেম্বর ২০২৬"
+      },
+      "answer": "c",
+      "explanation": "ভারত-বাংলাদেশ স্বাক্ষরিত গঙ্গা নদীর পানি বণ্টন চুক্তির মেয়াদ শেষ হবে ১২ ডিসেম্বর ২০২৬।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "২৭",
+        "raw_fact": "ভারত-বাংলাদেশ স্বাক্ষরিত গঙ্গা নদীর পানি বণ্টন চুক্তির মেয়াদ শেষ হবে → ১২ ডিসেম্বর ২০২৬।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_28",
+      "type": "single",
+      "question": "দেশজুড়ে খাল খনন কর্মসূচি উদ্বোধন করা হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১২ মার্চ, ২০২৬",
+        "b": "২৬ মার্চ, ২০২৬",
+        "c": "১৬ মার্চ, ২০২৬",
+        "d": "১৬ মার্চ, ২০২৫"
+      },
+      "answer": "c",
+      "explanation": "দেশজুড়ে খাল খনন কর্মসূচি উদ্বোধন করা হয় ১৬ মার্চ, ২০২৬।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "২৮",
+        "raw_fact": "দেশজুড়ে খাল খনন কর্মসূচি উদ্বোধন করা হয় → ১৬ মার্চ, ২০২৬।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_29",
+      "type": "single",
+      "question": "'খাল খনন কর্মসূচি ২০২৬' আনুষ্ঠানিকভাবে কোথায় উদ্বোধন করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দিনাজপুর",
+        "b": "যশোর",
+        "c": "রংপুর",
+        "d": "নওগাঁ"
+      },
+      "answer": "a",
+      "explanation": "'খাল খনন কর্মসূচি ২০২৬' আনুষ্ঠানিকভাবে দিনাজপুরে উদ্বোধন করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "২৯",
+        "raw_fact": "'খাল খনন কর্মসূচি ২০২৬' আনুষ্ঠানিকভাবে উদ্বোধন করা হয় যে উপজেলায় → দিনাজপুর।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_30",
+      "type": "single",
+      "question": "দেশের প্রথম ব্লাস্ট রোগ প্রতিরোধী উচ্চফলনশীল আমন ধানের জাত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিনা ধান-১৭",
+        "b": "ব্রি ধান-২৮",
+        "c": "বিনা ধান-২৭",
+        "d": "ব্রি ধান-২৯"
+      },
+      "answer": "c",
+      "explanation": "দেশের প্রথম ব্লাস্ট রোগ প্রতিরোধী উচ্চফলনশীল আমন ধানের জাত বিনা ধান-২৭।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৩০",
+        "raw_fact": "দেশের প্রথম ব্লাস্ট রোগ প্রতিরোধী উচ্চফলনশীল আমন ধানের জাত → বিনা ধান -২৭।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_31",
+      "type": "single",
+      "question": "প্রথম ও একমাত্র ব্যক্তি হিসেবে দুইবার স্বাধীনতা পুরস্কার লাভ করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাতীয় অধ্যাপক ডা. নূরুল ইসলাম",
+        "b": "ডা. মো. জাফরুল্লাহ চৌধুরী",
+        "c": "স্যার ফজলে হাসান আবেদ",
+        "d": "ড. মুহাম্মদ ইউনূস"
+      },
+      "answer": "b",
+      "explanation": "প্রথম ও একমাত্র ব্যক্তি হিসেবে দুইবার স্বাধীনতা পুরস্কার লাভ করেন ডা. মো. জাফরুল্লাহ চৌধুরী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৩১",
+        "raw_fact": "প্রথম ও একমাত্র ব্যক্তি হিসেবে দুইবার স্বাধীনতা পুরস্কার লাভ করেন → ডা. মো. জাফরুল্লাহ চৌধুরী।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_32",
+      "type": "single",
+      "question": "বর্তমানে দেশে তফসিলি ব্যাংকের সংখ্যা কতটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬৩টি",
+        "b": "৫৯টি",
+        "c": "৬১টি",
+        "d": "৬৬টি"
+      },
+      "answer": "a",
+      "explanation": "বর্তমানে দেশে তফসিলি ব্যাংকের সংখ্যা ৬৩টি (পরিবর্তনশীল)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৩২",
+        "raw_fact": "বর্তমানে দেশে তফসিলি ব্যাংকের সংখ্যা → ৬৩টি (পরিবর্তনশীল)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_33",
+      "type": "single",
+      "question": "সম্প্রতি দেশে 'প্রত্নতাত্ত্বিক জাদুঘর' উদ্বোধন হয়েছে কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আগারগাঁও, ঢাকা",
+        "b": "শাহবাগ, ঢাকা",
+        "c": "লালবাগ, ঢাকা",
+        "d": "মিরপুর, ঢাকা"
+      },
+      "answer": "a",
+      "explanation": "সম্প্রতি আগারগাঁও, ঢাকায় 'প্রত্নতাত্ত্বিক জাদুঘর' উদ্বোধন হয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৩৩",
+        "raw_fact": "সম্প্রতি দেশে 'প্রত্নতাত্ত্বিক জাদুঘর' উদ্বোধন হয়েছে → আগারগাঁও, ঢাকা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_34",
+      "type": "single",
+      "question": "২০২৬-২৭ অর্থবছরে সামাজিক নিরাপত্তা খাতে মোট কত বরাদ্দ প্রস্তাব করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ লাখ ২৬ হাজার কোটি টাকা",
+        "b": "১ লাখ ৩৬ হাজার কোটি টাকা",
+        "c": "১ লাখ ৫৪ হাজার কোটি টাকা",
+        "d": "১ লাখ ৪৫ হাজার কোটি টাকা"
+      },
+      "answer": "d",
+      "explanation": "২০২৬-২৭ অর্থবছরে সামাজিক নিরাপত্তা খাতে মোট ১ লাখ ৪৫ হাজার কোটি টাকা বরাদ্দ প্রস্তাব করা হয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৩৪",
+        "raw_fact": "২০২৬-২৭ অর্থ বছরে সামাজিক নিরাপত্তা খাতে মোট বরাদ্দ প্রস্তাব করা হয়েছে → ১ লাখ ৪৫ হাজার কোটি টাকা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_35",
+      "type": "single",
+      "question": "আগামী অর্থবছরে জিডিপি প্রবৃদ্ধির লক্ষ্যমাত্রা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪.১৪%",
+        "b": "৬.৫%",
+        "c": "৫.৫%",
+        "d": "৭.৫%"
+      },
+      "answer": "b",
+      "explanation": "আগামী অর্থবছরে জিডিপি প্রবৃদ্ধির লক্ষ্যমাত্রা ৬.৫%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৩৫",
+        "raw_fact": "আগামী অর্থবছরে জিডিপি প্রবৃদ্ধির লক্ষ্যমাত্রা → ৬.৫%।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_36",
+      "type": "single",
+      "question": "BBS-এর তথ্য অনুযায়ী ২০২৫-২৬ অর্থবছরে বাংলাদেশের জিডিপি প্রবৃদ্ধি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬.৫ শতাংশ",
+        "b": "৩.৯৭ শতাংশ",
+        "c": "৪.১৪ শতাংশ",
+        "d": "৫.৮২ শতাংশ"
+      },
+      "answer": "c",
+      "explanation": "BBS-এর তথ্য অনুযায়ী ২০২৫-২৬ অর্থবছরে জিডিপি প্রবৃদ্ধি হয় ৪.১৪ শতাংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৩৬",
+        "raw_fact": "২০২৫-২৬ অর্থ বছরে জিডিপি প্রবৃদ্ধি হয় → ৪.১৪ শতাংশ। (তথ্য সূত্র: BBS)",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_37",
+      "type": "single",
+      "question": "বাংলাদেশে বাধ্যতামূলকভাবে 'বাংলা কিউআর' চালু হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ জানুয়ারি, ২০২৬",
+        "b": "১ এপ্রিল, ২০২৬",
+        "c": "১ জুলাই, ২০২৫",
+        "d": "১ জুলাই, ২০২৬"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশে বাধ্যতামূলকভাবে 'বাংলা কিউআর' চালু হয় ১ জুলাই, ২০২৬।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৩৭",
+        "raw_fact": "বাংলাদেশে বাধ্যতামূলকভাবে 'বাংলা কিউআর' চালু হয় → ১ জুলাই, ২০২৬।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_38",
+      "type": "single",
+      "question": "বাংলাদেশের ২৩তম রাষ্ট্রপতি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মোহাম্মদ সাহাবুদ্দিন",
+        "b": "মির্জা ফখরুল ইসলাম আলমগীর",
+        "c": "মো. আবদুল হামিদ",
+        "d": "ইয়াজউদ্দিন আহম্মেদ"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের বর্তমান (২৩তম) রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৩৮",
+        "raw_fact": "বাংলাদেশের বর্তমান রাষ্ট্রপতি → মির্জা ফখরুল ইসলাম আলমগীর (২৩ তম)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_39",
+      "type": "single",
+      "question": "বর্তমানে দেশে ইউনিয়ন পরিষদের সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪,৫৫৪",
+        "b": "৪,৫৮৫",
+        "c": "৪,৫৭৮",
+        "d": "৪,৬০২"
+      },
+      "answer": "b",
+      "explanation": "বর্তমানে দেশে ইউনিয়ন পরিষদ ৪,৫৮৫টি (পরিবর্তনশীল)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৩৯",
+        "raw_fact": "বর্তমানে দেশে ইউনিয়ন পরিষদ → ৪,৫৮৫। (পরিবর্তনশীল)",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_40",
+      "type": "single",
+      "question": "আয়তনে বর্তমানে দেশের ক্ষুদ্রতম ইউনিয়ন পরিষদ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেন্টমার্টিন",
+        "b": "দহগ্রাম",
+        "c": "নাঙ্গলমোড়া",
+        "d": "রেমাক্রী"
+      },
+      "answer": "c",
+      "explanation": "আয়তনে বর্তমানে দেশের ক্ষুদ্রতম ইউনিয়ন পরিষদ নাঙ্গলমোড়া (হাটহাজারী, চট্টগ্রাম)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৪০",
+        "raw_fact": "আয়তনে বর্তমানে দেশের ক্ষুদ্রতম ইউনিয়ন পরিষদ → নাঙ্গলমোড়া (হাটহাজারী, চট্টগ্রাম)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_41",
+      "type": "single",
+      "question": "কলেরা সংক্রমণ প্রতিরোধে কোন টিকা মুখে খাওয়ানো শুরু হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Dukoral",
+        "b": "Euvichol-Plus",
+        "c": "Rotarix",
+        "d": "Typbar-TCV"
+      },
+      "answer": "b",
+      "explanation": "কলেরা সংক্রমণ প্রতিরোধে Euvichol-Plus টিকা মুখে খাওয়ানো শুরু হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৪১",
+        "raw_fact": "কলেরা সংক্রমণ প্রতিরোধে যে টিকা মুখে খাওয়ানো শুরু হয় → Euvichol-Plus।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_42",
+      "type": "single",
+      "question": "বর্তমানে মন্ত্রিসভায় মোট সদস্য সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪৩টি",
+        "b": "৪৯টি",
+        "c": "৫১টি",
+        "d": "৫৫টি"
+      },
+      "answer": "c",
+      "explanation": "মন্ত্রিসভায় মোট সদস্য সংখ্যা ৫১টি (পরিবর্তনশীল)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৪২",
+        "raw_fact": "মন্ত্রিসভায় মোট সদস্য সংখ্যা → ৫১টি। (পরিবর্তনশীল)",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_43",
+      "type": "single",
+      "question": "ইনভেস্ট বাংলাদেশ কর্তৃপক্ষ প্রতিষ্ঠা করা হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০ আগস্ট ২০২৬",
+        "b": "১৮ আগস্ট ২০২৬",
+        "c": "২০ জুলাই ২০২৬",
+        "d": "২০ আগস্ট ২০২৫"
+      },
+      "answer": "a",
+      "explanation": "ইনভেস্ট বাংলাদেশ কর্তৃপক্ষ প্রতিষ্ঠা করা হয় ২০ আগস্ট ২০২৬।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৪৩",
+        "raw_fact": "ইনভেস্ট বাংলাদেশ কর্তৃপক্ষ প্রতিষ্ঠা করা হয় → ২০ আগস্ট ২০২৬।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_44",
+      "type": "single",
+      "question": "২০২৫-২৬ অর্থবছরে বাংলাদেশ কোন দেশ থেকে সর্বাধিক রেমিট্যান্স পেয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সৌদি আরব",
+        "b": "সংযুক্ত আরব আমিরাত",
+        "c": "যুক্তরাষ্ট্র",
+        "d": "মালয়েশিয়া"
+      },
+      "answer": "a",
+      "explanation": "২০২৫-২৬ অর্থবছরে বাংলাদেশ সৌদি আরব থেকে সর্বাধিক রেমিট্যান্স পেয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৪৪",
+        "raw_fact": "২০২৫-২৬ অর্থবছরে বাংলাদেশ যে দেশের কাছ থেকে সর্বাধিক রেমিট্যান্স পেয়েছে → সৌদি আরব।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_45",
+      "type": "single",
+      "question": "র‍্যাব বিলুপ্ত করে গঠিত নতুন বাহিনীর নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আর্মড পুলিশ ব্যাটালিয়ন (APBn)",
+        "b": "স্পেশাল রেসপন্স ব্যাটালিয়ন (SRB)",
+        "c": "স্পেশাল সিকিউরিটি ফোর্স (SSF)",
+        "d": "কাউন্টার টেররিজম অ্যান্ড ট্রান্সন্যাশনাল ক্রাইম (CTTC)"
+      },
+      "answer": "b",
+      "explanation": "র‍্যাব বিলুপ্ত করে গঠিত নতুন বাহিনীর নাম স্পেশাল রেসপন্স ব্যাটালিয়ন (SRB)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৪৫",
+        "raw_fact": "র‍্যাব বিলুপ্ত করে গঠিত নতুন বাহিনীর নাম → স্পেশাল রেসপন্স ব্যাটালিয়ন (SRB)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_46",
+      "type": "single",
+      "question": "বর্তমানে কতটি দেশে বাংলাদেশের দূতাবাস, হাইকমিশন বা কনস্যুলার রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮২টি",
+        "b": "৫৮টি",
+        "c": "৭২টি",
+        "d": "৯২টি"
+      },
+      "answer": "a",
+      "explanation": "বর্তমানে ৮২টি দেশে বাংলাদেশের দূতাবাস, হাইকমিশন বা কনস্যুলার রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৪৬",
+        "raw_fact": "বর্তমানে কতটি দেশে বাংলাদেশের দূতাবাস হাইকমিশন বা কনস্যুলার রয়েছে → ৮২টি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_47",
+      "type": "single",
+      "question": "সম্প্রতি ঢাকার রাস্তায় পিংক কালারের মহিলা বাস সার্ভিস চালু হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০ আগস্ট ২০২৬",
+        "b": "১৮ আগস্ট ২০২৬",
+        "c": "১৮ জুলাই ২০২৬",
+        "d": "১৮ আগস্ট ২০২৫"
+      },
+      "answer": "b",
+      "explanation": "ঢাকার রাস্তায় পিংক কালারের মহিলা বাস সার্ভিস চালু হয় ১৮ আগস্ট ২০২৬।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৪৭",
+        "raw_fact": "সম্প্রতি ঢাকার রাস্তায় পিংক কালারের মহিলা বাস সার্ভিস চালু হয় → ১৮ আগস্ট ২০২৬।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_48",
+      "type": "single",
+      "question": "মোবাইল অপারেটর 'এয়ারটেল'-এর নতুন নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রবি",
+        "b": "টেলিটক",
+        "c": "সার্কেল",
+        "d": "বাংলালিংক"
+      },
+      "answer": "c",
+      "explanation": "মোবাইল অপারেটর 'এয়ারটেল'-এর নতুন নাম সার্কেল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৪৮",
+        "raw_fact": "মোবাইল অপারেটর 'এয়ারটেল'-এর নতুন নাম → সার্কেল।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_49",
+      "type": "single",
+      "question": "'অত্যাবশ্যকীয় ওষুধের তালিকা ২০২৬' অনুসারে দেশে অত্যাবশ্যকীয় ওষুধের সংখ্যা কতটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০৭টি",
+        "b": "২১৯টি",
+        "c": "২৮৫টি",
+        "d": "১১৭টি"
+      },
+      "answer": "d",
+      "explanation": "'অত্যাবশ্যকীয় ওষুধের তালিকা ২০২৬' অনুসারে দেশে অত্যাবশ্যকীয় ওষুধের সংখ্যা ১১৭টি (পরিবর্তনশীল)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৪৯",
+        "raw_fact": "'অত্যাবশ্যকীয় ওষুধের তালিকা ২০২৬' অনুসারে দেশে অত্যাবশ্যকীয় ওষুধের সংখ্যা → ১১৭টি। (পরিবর্তনশীল)",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_50",
+      "type": "multiple_completion",
+      "question": "দেশে সর্বশেষ সরকার কর্তৃক অনুমোদিত উপজেলা ও তার জেলার সঠিক মিল—",
+      "statements": [
+        "i. ফটিকছড়ি উত্তর — চট্টগ্রাম",
+        "ii. বাঙ্গরা — কুমিল্লা",
+        "iii. দক্ষিণ গফরগাঁও — ময়মনসিংহ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "দেশে সর্বশেষ অনুমোদিত তিনটি উপজেলা চট্টগ্রামের 'ফটিকছড়ি উত্তর', কুমিল্লার 'বাঙ্গরা' ও ময়মনসিংহের 'দক্ষিণ গফরগাঁও'।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৫০",
+        "raw_fact": "দেশে সর্বশেষ যে তিনটি উপজেলা সরকার কর্তৃক অনুমোদন পেয়েছে → চট্টগ্রামের 'ফটিকছড়ি উত্তর', কুমিল্লার 'বাঙ্গরা' ও ময়মনসিংহের 'দক্ষিণ গফরগাঁও'।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_51",
+      "type": "single",
+      "question": "বাংলাদেশ নৌবাহিনীর নবনিযুক্ত প্রধান কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এম নাজমুল হাসান",
+        "b": "এম শাহীন ইকবাল",
+        "c": "খোন্দকার মিসবাহ উল আজীম",
+        "d": "নিজামউদ্দিন আহমেদ"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশ নৌবাহিনীর নবনিযুক্ত প্রধান ভাইস অ্যাডমিরাল খোন্দকার মিসবাহ উল আজীম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৫১",
+        "raw_fact": "বাংলাদেশ নৌবাহিনীর নবনিযুক্ত প্রধান → ভাইস অ্যাডমিরাল খোন্দকার মিসবাহ উল আজীম।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_recent_52",
+      "type": "single",
+      "question": "বাংলাদেশে প্রথম আনুষ্ঠানিক রোবোটিক সার্জারি হয় কোন হাসপাতালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউনাইটেড হেলথকেয়ার",
+        "b": "এভারকেয়ার হাসপাতাল",
+        "c": "স্কয়ার হাসপাতাল",
+        "d": "ল্যাবএইড হাসপাতাল"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশে প্রথম আনুষ্ঠানিক রোবোটিক সার্জারি হয় ইউনাইটেড হেলথকেয়ারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 29,
+        "fact_no": "৫২",
+        "raw_fact": "বাংলাদেশে প্রথম আনুষ্ঠানিক রোবোটিক সার্জারি হয় → ইউনাইটেড হেলথকেয়ারে।",
+        "section": null,
+        "author": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,3892 @@
+{
+  "chapter_id": "bangladesh_ch07",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "বাংলাদেশ বিষয়াবলি",
+  "chapter_no": 7,
+  "chapter_title": "বাংলাদেশের সংবিধান ও রাজনৈতিক কাঠামো",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_bangladesh_ch07_01",
+      "type": "single",
+      "question": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানের মূলনীতি কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪টি",
+        "b": "৭টি",
+        "c": "১১টি",
+        "d": "৫টি"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের সংবিধানের মূলনীতি ৪টি।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "০১",
+        "raw_fact": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানের মূলনীতি → ৪ টি। [MAT: 21-22]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_02",
+      "type": "single",
+      "question": "স্বাধীন বাংলাদেশের সাংবিধানিক ঘোষণা কবে হয়েছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬ ডিসেম্বর ১৯৭১",
+        "b": "১৬ ডিসেম্বর ১৯৭২",
+        "c": "৪ নভেম্বর ১৯৭২",
+        "d": "২৬ মার্চ ১৯৭১"
+      },
+      "answer": "d",
+      "explanation": "স্বাধীন বাংলাদেশের সাংবিধানিক ঘোষণা হয়েছিল ২৬ মার্চ ১৯৭১।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "০২",
+        "raw_fact": "স্বাধীন বাংলাদেশের সাংবিধানিক ঘোষণা হয়েছিল → ২৬ মার্চ ১৯৭১। [DAT: 19-20]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_03",
+      "type": "single",
+      "question": "বাংলাদেশের রাষ্ট্রপতি হতে হলে ন্যূনতম বয়স কত হতে হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৫ বছর",
+        "b": "৩০ বছর",
+        "c": "৩৫ বছর",
+        "d": "৪০ বছর"
+      },
+      "answer": "c",
+      "explanation": "রাষ্ট্রপতি হতে কমপক্ষে ৩৫ বছর বয়স হতে হয়।",
+      "exam_tags": [
+        "DAT: 02-03",
+        "BCS: 38th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "০৩",
+        "raw_fact": "রাষ্ট্রপতি হতে কমপক্ষে বয়স হতে হয় → ৩৫ বছর। [DAT: 02-03, BCS: 38th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_04",
+      "type": "single",
+      "question": "বাংলাদেশের সংবিধান কবে কার্যকর হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪ নভেম্বর ১৯৭২",
+        "b": "১৬ ডিসেম্বর ১৯৭২",
+        "c": "১২ অক্টোবর ১৯৭২",
+        "d": "১০ এপ্রিল ১৯৭২"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের সংবিধান ১৬ ডিসেম্বর ১৯৭২ কার্যকর হয়।",
+      "exam_tags": [
+        "BCS: 50th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "০৪",
+        "raw_fact": "বাংলাদেশের সংবিধান কার্যকর হয় → ১৬ ডিসেম্বর ১৯৭২। [BCS: 50th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_05",
+      "type": "single",
+      "question": "কোন আদালতের রায়ের বিরুদ্ধে আপিল করা যায় না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইকোর্ট বিভাগ",
+        "b": "সামরিক আদালত",
+        "c": "জেলা জজ আদালত",
+        "d": "পারিবারিক আদালত"
+      },
+      "answer": "b",
+      "explanation": "সামরিক আদালতের বিরুদ্ধে আপিল করা যায় না।",
+      "exam_tags": [
+        "BCS: 50th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "০৫",
+        "raw_fact": "যে আদালতের বিরুদ্ধে আপিল করা যায় না → সামরিক। [BCS: 50th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_06",
+      "type": "single",
+      "question": "বাংলাদেশের ওয়ারেন্ট অফ প্রেসিডেন্স অনুযায়ী সর্বপ্রথম অবস্থানে কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাষ্ট্রপতি",
+        "b": "প্রধানমন্ত্রী",
+        "c": "স্পিকার",
+        "d": "প্রধান বিচারপতি"
+      },
+      "answer": "a",
+      "explanation": "ওয়ারেন্ট অফ প্রেসিডেন্স অনুযায়ী সর্বপ্রথম অবস্থান রাষ্ট্রপতির।",
+      "exam_tags": [
+        "BCS: 49th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "০৬",
+        "raw_fact": "বাংলাদেশের ওয়ারেন্ট অফ প্রেসিডেন্স অনুযায়ী সর্ব প্রথম অবস্থান করেন → রাষ্ট্রপতি। [BCS: 49th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_07",
+      "type": "single",
+      "question": "বাংলাদেশের সংবিধানের আলোকে কোন অধিকারটি মৌলিক অধিকারের অন্তর্ভুক্ত নয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধর্মীয় স্বাধীনতা",
+        "b": "চলাফেরার স্বাধীনতা",
+        "c": "চিন্তা, বিবেক ও বাকস্বাধীনতা",
+        "d": "শিক্ষার অধিকার"
+      },
+      "answer": "d",
+      "explanation": "শিক্ষার অধিকার সংবিধানে মৌলিক অধিকারের অন্তর্ভুক্ত নয়।",
+      "exam_tags": [
+        "BCS: 49th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "০৭",
+        "raw_fact": "বাংলাদেশের সংবিধানের আলোকে যে অধিকারটি মৌলিক অধিকারের অন্তর্ভুক্ত নয় → শিক্ষার অধিকার। [BCS: 49th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_08",
+      "type": "single",
+      "question": "বাংলাদেশের সংবিধানের কত নং অনুচ্ছেদে চিন্তা, বিবেক ও বাকস্বাধীনতা নাগরিকের মৌলিক অধিকার হিসেবে স্বীকৃত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩৬ নং",
+        "b": "৪১ নং",
+        "c": "৩৯ নং",
+        "d": "২৮ নং"
+      },
+      "answer": "c",
+      "explanation": "সংবিধানের ৩৯ নং অনুচ্ছেদে চিন্তা, বিবেক ও বাকস্বাধীনতা মৌলিক অধিকার হিসেবে স্বীকৃত।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "০৮",
+        "raw_fact": "বাংলাদেশের সংবিধানের কত নং অনুচ্ছেদে চিন্তা, বিবেক ও বাকস্বাধীনতা নাগরিকের মৌলিক অধিকার হিসেবে স্বীকৃত → ৩৯ নং। [BCS: 48th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_09",
+      "type": "single",
+      "question": "বাংলাদেশের সংবিধানের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাংলাদেশ গণপ্রজাতন্ত্রের সংবিধান",
+        "b": "প্রজাতন্ত্রী বাংলাদেশের সংবিধান",
+        "c": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান",
+        "d": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের সংবিধান"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের সংবিধানের নাম 'গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান'।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "০৯",
+        "raw_fact": "বাংলাদেশের সংবিধানের নাম → গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান। [BCS: 48th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_10",
+      "type": "single",
+      "question": "বাংলাদেশের সংসদীয় সরকার ব্যবস্থায় নিয়মতান্ত্রিক প্রধান কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রধানমন্ত্রী",
+        "b": "রাষ্ট্রপতি",
+        "c": "স্পিকার",
+        "d": "প্রধান বিচারপতি"
+      },
+      "answer": "b",
+      "explanation": "সংসদীয় সরকার ব্যবস্থায় রাষ্ট্রপতি নিয়মতান্ত্রিক প্রধান।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "১০",
+        "raw_fact": "বাংলাদেশের সংসদীয় সরকার ব্যবস্থায় নিয়মতান্ত্রিক প্রধান → রাষ্ট্রপতি। [BCS: 48th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_11",
+      "type": "single",
+      "question": "জনস্বাস্থ্য ও নৈতিকতা নিশ্চিতকরণে রাষ্ট্র কার্যকর ব্যবস্থা গ্রহণ করবে—এ বিষয়টি সংবিধানের কোন অনুচ্ছেদে উল্লেখ রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনুচ্ছেদ-১৮",
+        "b": "অনুচ্ছেদ-১২",
+        "c": "অনুচ্ছেদ-২৩",
+        "d": "অনুচ্ছেদ-১৫"
+      },
+      "answer": "a",
+      "explanation": "জনস্বাস্থ্য ও নৈতিকতা বিষয়ে সংবিধানের ১৮ অনুচ্ছেদে উল্লেখ রয়েছে।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "১১",
+        "raw_fact": "জনস্বাস্থ্য ও নৈতিকতা নিশ্চিতকরণে রাষ্ট্র কার্যকর ব্যবস্থা গ্রহণ করবে- এ বিষয়ে সংবিধানের উল্লেখ রয়েছে → অনুচ্ছেদ-১৮। [BCS: 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_12",
+      "type": "multiple_completion",
+      "question": "সংবিধান অনুযায়ী মৌলিক অধিকার—",
+      "statements": [
+        "i. সরকারি নিয়োগ-লাভে সুযোগের সমতা",
+        "ii. শিক্ষার অধিকার",
+        "iii. ধর্মীয় স্বাধীনতা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সংবিধান মতে 'সরকারি নিয়োগ-লাভে সুযোগের সমতা' একটি মৌলিক অধিকার।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "১২",
+        "raw_fact": "'সরকারি নিয়োগ-লাভে সুযোগের সমতা' বিষয়টি সংবিধান মতে → মৌলিক অধিকার। [BCS: 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_13",
+      "type": "single",
+      "question": "কোন অনুচ্ছেদ বলে বাংলাদেশের সংবিধানের মৌলিক বিধানাবলি পরিবর্তনযোগ্য নয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনুচ্ছেদ ৭(ক)",
+        "b": "অনুচ্ছেদ ১৪১(ক)",
+        "c": "অনুচ্ছেদ ২৩(ক)",
+        "d": "অনুচ্ছেদ ৭(খ)"
+      },
+      "answer": "d",
+      "explanation": "অনুচ্ছেদ ৭(খ) বলে সংবিধানের মৌলিক বিধানাবলি পরিবর্তনযোগ্য নয়।",
+      "exam_tags": [
+        "BCS: 47th",
+        "BCS: 41st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "১৩",
+        "raw_fact": "যে অনুচ্ছেদ বলে বাংলাদেশের সংবিধানের মৌলিক বিধানাবলি পরিবর্তনযোগ্য নয় → অনুচ্ছেদ ৭(খ)। [BCS: 47th, 41st]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_14",
+      "type": "single",
+      "question": "তত্ত্বাবধায়ক সরকার ব্যবস্থা পুনঃপ্রবর্তনের জন্য সংবিধানের কোন সংশোধনী বাতিল করতে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ত্রয়োদশ",
+        "b": "দ্বাদশ",
+        "c": "চতুর্দশ",
+        "d": "পঞ্চদশ"
+      },
+      "answer": "d",
+      "explanation": "তত্ত্বাবধায়ক সরকার ব্যবস্থা পুনঃপ্রবর্তনের জন্য পঞ্চদশ সংশোধনী বাতিল করতে হবে।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "১৪",
+        "raw_fact": "তত্ত্বাবধায়ক সরকার ব্যবস্থা পুনঃপ্রবর্তনের জন্য সংবিধানের সংশোধন বাতিল করতে হবে → পঞ্চদশ। [BCS: 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_15",
+      "type": "single",
+      "question": "বাংলাদেশের পররাষ্ট্র নীতি সংক্রান্ত নির্দেশনা সংবিধানের কোন অনুচ্ছেদে উল্লেখ করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৮ নং অনুচ্ছেদে",
+        "b": "২২ নং অনুচ্ছেদে",
+        "c": "২৫ নং অনুচ্ছেদে",
+        "d": "২৮ নং অনুচ্ছেদে"
+      },
+      "answer": "c",
+      "explanation": "পররাষ্ট্র নীতি সংক্রান্ত নির্দেশনা সংবিধানের ২৫ নং অনুচ্ছেদে উল্লেখ আছে।",
+      "exam_tags": [
+        "BCS: 46th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "১৫",
+        "raw_fact": "বাংলাদেশের পররাষ্ট্র নীতি সংক্রান্ত নির্দেশনা সংবিধানের উল্লেখ করা হয়েছে → ২৫ নং অনুচ্ছেদে। [BCS: 46th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_16",
+      "type": "single",
+      "question": "বাংলাদেশ সংবিধান রচনা কমিটির একমাত্র মহিলা সদস্য কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নাজমুন আরা সুলতানা",
+        "b": "বেগম রাজিয়া বানু",
+        "c": "মতিয়া চৌধুরী",
+        "d": "বেগম সুফিয়া কামাল"
+      },
+      "answer": "b",
+      "explanation": "সংবিধান রচনা কমিটির একমাত্র মহিলা সদস্য ছিলেন বেগম রাজিয়া বানু।",
+      "exam_tags": [
+        "BCS: 46th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "১৬",
+        "raw_fact": "বাংলাদেশ সংবিধান রচনা কমিটির একমাত্র মহিলা সদস্য ছিলেন → বেগম রাজিয়া বানু। [BCS: 46th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_17",
+      "type": "single",
+      "question": "বাংলাদেশ সংবিধানের কত নং অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি প্রধান বিচারপতি নিয়োগ দেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৯৫ নং",
+        "b": "৭৭ নং",
+        "c": "৯৩ নং",
+        "d": "৮৭ নং"
+      },
+      "answer": "a",
+      "explanation": "সংবিধানের ৯৫ নং অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি প্রধান বিচারপতি নিয়োগ দেন।",
+      "exam_tags": [
+        "BCS: 46th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "১৭",
+        "raw_fact": "বাংলাদেশ সংবিধানের অনুযায়ী রাষ্ট্রপতি প্রধান বিচারপতি নিয়োগ দেন → ৯৫ নং অনুচ্ছেদ অনুযায়ী। [BCS: 46th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_18",
+      "type": "single",
+      "question": "অ্যাটর্নি জেনারেল কোন বিভাগের কর্মকর্তা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নির্বাহী বিভাগ",
+        "b": "বিচার বিভাগ",
+        "c": "আইন বিভাগ",
+        "d": "সংসদ সচিবালয়"
+      },
+      "answer": "a",
+      "explanation": "অ্যাটর্নি জেনারেল নির্বাহী বিভাগের কর্মকর্তা।",
+      "exam_tags": [
+        "BCS: 46th",
+        "BCS: 43rd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "১৮",
+        "raw_fact": "অ্যাটর্নি জেনারেল যে বিভাগের কর্মকর্তা → নির্বাহী। [BCS: 46th, 43rd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_19",
+      "type": "single",
+      "question": "'প্রজাতন্ত্রের রাষ্ট্রভাষা বাংলা'—বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে উল্লেখ করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনুচ্ছেদ-১২",
+        "b": "অনুচ্ছেদ-৬",
+        "c": "অনুচ্ছেদ-২৩",
+        "d": "অনুচ্ছেদ-৩"
+      },
+      "answer": "d",
+      "explanation": "'প্রজাতন্ত্রের রাষ্ট্রভাষা বাংলা' সংবিধানের ৩ অনুচ্ছেদে উল্লেখ আছে।",
+      "exam_tags": [
+        "BCS: 45th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "১৯",
+        "raw_fact": "'প্রজাতন্ত্রের রাষ্ট্র ভাষা বাংলা'-বাংলাদেশের সংবিধানে উল্লেখ করা হয়েছে → অনুচ্ছেদ-৩। [BCS: 45th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_20",
+      "type": "single",
+      "question": "বাংলাদেশের সংবিধানের রক্ষক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাতীয় সংসদ",
+        "b": "রাষ্ট্রপতি",
+        "c": "সুপ্রিম কোর্ট",
+        "d": "আইন মন্ত্রণালয়"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের সংবিধানের রক্ষক সুপ্রিম কোর্ট।",
+      "exam_tags": [
+        "BCS: 44th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "২০",
+        "raw_fact": "বাংলাদেশের সংবিধানের রক্ষক → সুপ্রিম কোর্ট। [BCS: 44th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_21",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশ সংবিধানের অনুচ্ছেদ ও বিষয়—",
+      "statements": [
+        "i. ৩৯: চিন্তা, বিবেক ও বাকস্বাধীনতা",
+        "ii. ৪১: ধর্মীয় স্বাধীনতা",
+        "iii. ৩৬: চলাফেরার স্বাধীনতা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "'ধর্মীয় স্বাধীনতা' বাংলাদেশ সংবিধানের ৪১ অনুচ্ছেদের অন্তর্ভুক্ত।",
+      "exam_tags": [
+        "BCS: 44th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "২১",
+        "raw_fact": "'ধর্মীয় স্বাধীনতা' বাংলাদেশ সংবিধানের অন্তর্ভুক্ত → অনুচ্ছেদ ৪১। [BCS: 44th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_22",
+      "type": "single",
+      "question": "বাংলাদেশ সংবিধানের কোন অনুচ্ছেদে নারী-পুরুষের সমতা নিশ্চিত করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৭ নং অনুচ্ছেদে",
+        "b": "২৮(২) নং অনুচ্ছেদে",
+        "c": "৩৬ নং অনুচ্ছেদে",
+        "d": "৪১ নং অনুচ্ছেদে"
+      },
+      "answer": "b",
+      "explanation": "সংবিধানের ২৮(২) নং অনুচ্ছেদে নারী-পুরুষের সমতা নিশ্চিত করা হয়েছে।",
+      "exam_tags": [
+        "BCS: 43rd",
+        "BCS: 27th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 15,
+        "fact_no": "২২",
+        "raw_fact": "বাংলাদেশ সংবিধানের নারী-পুরুষের সমতা নিশ্চিত করা হয়েছে → ২৮(২) নং অনুচ্ছেদে। [BCS: 43rd, 27th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_23",
+      "type": "single",
+      "question": "বাংলাদেশ সংবিধানের কোন অনুচ্ছেদে 'বার্ষিক আর্থিক বিবৃতি' (বাজেট)-এর কথা উল্লেখ করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৯৩ নং অনুচ্ছেদে",
+        "b": "৮৭ নং অনুচ্ছেদে",
+        "c": "৯৫ নং অনুচ্ছেদে",
+        "d": "৭৭ নং অনুচ্ছেদে"
+      },
+      "answer": "b",
+      "explanation": "বার্ষিক আর্থিক বিবৃতি (বাজেট)-এর কথা সংবিধানের ৮৭ নং অনুচ্ছেদে উল্লেখ আছে।",
+      "exam_tags": [
+        "BCS: 43rd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "২৩",
+        "raw_fact": "বাংলাদেশ সংবিধানে 'বার্ষিক আর্থিক বিবৃতি' (বাজেট) এর কথা উল্লেখ করা হয়েছে → ৮৭ নং অনুচ্ছেদে। [BCS: 43rd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_24",
+      "type": "single",
+      "question": "নিচের কোনটি সাংবিধানিক পদ নয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চেয়ারম্যান, মানবাধিকার কমিশন",
+        "b": "প্রধান নির্বাচন কমিশনার",
+        "c": "মহা হিসাব-নিরীক্ষক ও নিয়ন্ত্রক",
+        "d": "অ্যাটর্নি জেনারেল"
+      },
+      "answer": "a",
+      "explanation": "মানবাধিকার কমিশনের চেয়ারম্যান সাংবিধানিক পদ নয়।",
+      "exam_tags": [
+        "BCS: 43rd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "২৪",
+        "raw_fact": "সাংবিধানিক পদ নয় → চেয়ারম্যান, মানবাধিকার কমিশন। [BCS: 43rd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_25",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম সংবিধানের লিপিকার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ড. কামাল হোসেন",
+        "b": "হাশেম খান",
+        "c": "শিল্পাচার্য জয়নুল আবেদিন",
+        "d": "এ.কে.এম. আব্দুর রউফ"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের প্রথম সংবিধানের লিপিকার এ.কে.এম. আব্দুর রউফ।",
+      "exam_tags": [
+        "BCS: 43rd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "২৫",
+        "raw_fact": "বাংলাদেশের প্রথম সংবিধানের লিপিকার → এ.কে.এম. আব্দুর রউফ। [BCS: 43rd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_26",
+      "type": "single",
+      "question": "বাংলাদেশে ভোটার হওয়ার সর্বনিম্ন বয়স কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২১ বছর",
+        "b": "২৫ বছর",
+        "c": "১৮ বছর",
+        "d": "১৬ বছর"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশে ভোটার হওয়ার সর্বনিম্ন বয়স ১৮ বছর।",
+      "exam_tags": [
+        "BCS: 43rd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "২৬",
+        "raw_fact": "বাংলাদেশে ভোটার হওয়ার সর্বনিম্ন বয়স → ১৮ বছর। [BCS: 43rd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_27",
+      "type": "single",
+      "question": "বিরোধী দলকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তত্ত্বাবধায়ক সরকার",
+        "b": "অন্তর্বর্তীকালীন সরকার",
+        "c": "বিকল্প সরকার",
+        "d": "স্থানীয় সরকার"
+      },
+      "answer": "c",
+      "explanation": "বিরোধী দলকে বিকল্প সরকার বলা হয়।",
+      "exam_tags": [
+        "BCS: 43rd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "২৭",
+        "raw_fact": "বিরোধী দলকে বলা হয় → বিকল্প সরকার। [BCS: 43rd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_28",
+      "type": "single",
+      "question": "সংবিধানের কোন অনুচ্ছেদে সরকারি কর্ম কমিশন গঠনের উল্লেখ আছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১১৭ নং অনুচ্ছেদে",
+        "b": "১৩৭ নং অনুচ্ছেদে",
+        "c": "১২৭ নং অনুচ্ছেদে",
+        "d": "৭৭ নং অনুচ্ছেদে"
+      },
+      "answer": "b",
+      "explanation": "সরকারি কর্ম কমিশন গঠনের উল্লেখ আছে সংবিধানের ১৩৭ নং অনুচ্ছেদে।",
+      "exam_tags": [
+        "BCS: 42nd",
+        "BCS: 40th",
+        "BCS: 37th",
+        "BCS: 31st",
+        "BCS: 22nd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "২৮",
+        "raw_fact": "সংবিধানে সরকারি কর্ম কমিশন গঠনের উল্লেখ আছে → ১৩৭ নং অনুচ্ছেদে। [BCS: 42nd, 40th, 37th, 31st, 22nd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_29",
+      "type": "single",
+      "question": "বাংলাদেশের প্রধানমন্ত্রী হতে হলে ন্যূনতম বয়স কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৫ বছর",
+        "b": "৩৫ বছর",
+        "c": "৩০ বছর",
+        "d": "১৮ বছর"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের প্রধানমন্ত্রী হতে ন্যূনতম বয়স ২৫ বছর।",
+      "exam_tags": [
+        "BCS: 39th",
+        "BCS: 18th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "২৯",
+        "raw_fact": "বাংলাদেশের প্রধানমন্ত্রী হতে হলে ন্যূনতম বয়স → ২৫ বছর। [BCS: 39th, 18th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_30",
+      "type": "single",
+      "question": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে নির্বাহী বিভাগ থেকে বিচার বিভাগের পৃথকীকরণের কথা বলা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৫",
+        "b": "১৮",
+        "c": "২৮",
+        "d": "২২"
+      },
+      "answer": "d",
+      "explanation": "সংবিধানের ২২ অনুচ্ছেদে নির্বাহী বিভাগ থেকে বিচার বিভাগের পৃথকীকরণের কথা বলা হয়েছে।",
+      "exam_tags": [
+        "BCS: 39th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৩০",
+        "raw_fact": "বাংলাদেশের সংবিধানের যে অনুচ্ছেদে নির্বাহী বিভাগ থেকে বিচার বিভাগের পৃথকীকরণের কথা বলা হয়েছে → ২২। [BCS: 39th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_31",
+      "type": "multiple_completion",
+      "question": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান অনুযায়ী জাতীয় সংসদ—",
+      "statements": [
+        "i. আইন প্রণয়ন ক্ষমতার অধিকারী",
+        "ii. এক কক্ষবিশিষ্ট",
+        "iii. রাষ্ট্রপতির কাছে দায়বদ্ধ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সংবিধান অনুযায়ী আইন প্রণয়ন ক্ষমতা জাতীয় সংসদের হাতে।",
+      "exam_tags": [
+        "BCS: 38th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৩১",
+        "raw_fact": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান অনুযায়ী আইন প্রণয়ন ক্ষমতা যার হাতে রয়েছে → জাতীয় সংসদ। [BCS: 38th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_32",
+      "type": "single",
+      "question": "তত্ত্বাবধায়ক সরকার ব্যবস্থা সংবিধানের কততম সংশোধনীর মাধ্যমে রদ করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৩ তম",
+        "b": "১২ তম",
+        "c": "১৪ তম",
+        "d": "১৫ তম"
+      },
+      "answer": "d",
+      "explanation": "তত্ত্বাবধায়ক সরকার ব্যবস্থা ১৫তম সংশোধনীর মাধ্যমে রদ করা হয়েছে।",
+      "exam_tags": [
+        "BCS: 36th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৩২",
+        "raw_fact": "তত্ত্বাবধায়ক সরকার ব্যবস্থা সংবিধানের যততম সংশোধনীর মাধ্যমে রদ করা হয়েছে → ১৫ তম। [BCS: 36th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_33",
+      "type": "single",
+      "question": "বাংলাদেশের সংবিধানে প্রশাসনিক ট্রাইব্যুনাল বিষয়টি কোন অনুচ্ছেদে সন্নিবেশিত হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৩৭ নং অনুচ্ছেদে",
+        "b": "৯৫ নং অনুচ্ছেদে",
+        "c": "১১৭ নং অনুচ্ছেদে",
+        "d": "১০২ নং অনুচ্ছেদে"
+      },
+      "answer": "c",
+      "explanation": "প্রশাসনিক ট্রাইব্যুনাল বিষয়টি সংবিধানের ১১৭ নং অনুচ্ছেদে সন্নিবেশিত।",
+      "exam_tags": [
+        "BCS: 35th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৩৩",
+        "raw_fact": "বাংলাদেশের সংবিধানে প্রশাসনিক ট্রাইব্যুনাল বিষয়টি সন্নিবেশিত হয়েছে → ১১৭ নং অনুচ্ছেদে। [BCS: 35th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_34",
+      "type": "single",
+      "question": "এ পর্যন্ত বাংলাদেশের সংবিধান কতবার সংশোধিত হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬ বার",
+        "b": "১৭ বার",
+        "c": "১৫ বার",
+        "d": "১৩ বার"
+      },
+      "answer": "b",
+      "explanation": "এ পর্যন্ত বাংলাদেশের সংবিধান ১৭ বার সংশোধিত হয়েছে।",
+      "exam_tags": [
+        "BCS: 33rd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৩৪",
+        "raw_fact": "এ পর্যন্ত বাংলাদেশের সংবিধান সংশোধিত হয়েছে → ১৭ বার। [BCS: 33rd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_35",
+      "type": "single",
+      "question": "বাংলাদেশের নাগরিকগণ 'বাংলাদেশি' বলে পরিচিত হবেন—সংবিধানের কোন অনুচ্ছেদে বলা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬ (২) নং অনুচ্ছেদে",
+        "b": "৩ নং অনুচ্ছেদে",
+        "c": "২৮(২) নং অনুচ্ছেদে",
+        "d": "৭(খ) নং অনুচ্ছেদে"
+      },
+      "answer": "a",
+      "explanation": "নাগরিকগণ বাংলাদেশি বলে পরিচিত হবেন—সংবিধানের ৬(২) নং অনুচ্ছেদে বলা হয়েছে।",
+      "exam_tags": [
+        "BCS: 26th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৩৫",
+        "raw_fact": "বাংলাদেশের নাগরিকগণ বাংলাদেশি বলে পরিচিত হবেন → ৬ (২) নং অনুচ্ছেদে। [BCS: 26th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_36",
+      "type": "single",
+      "question": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদ বলে রাষ্ট্র নারী, শিশু বা অনগ্রসর নাগরিকদের অগ্রগতির জন্য বিশেষ বিধান তৈরির ক্ষমতা পায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৮ নং",
+        "b": "২৭ নং",
+        "c": "২৯ নং",
+        "d": "২২ নং"
+      },
+      "answer": "a",
+      "explanation": "সংবিধানের ২৮ নং অনুচ্ছেদ বলে রাষ্ট্র নারী, শিশু বা অনগ্রসর নাগরিকদের জন্য বিশেষ বিধান তৈরি করতে পারে।",
+      "exam_tags": [
+        "BCS: 26th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৩৬",
+        "raw_fact": "বাংলাদেশের সংবিধানে যে অনুচ্ছেদ বলে রাষ্ট্র নারী, শিশু বা অনগ্রসর নাগরিকদের অগ্রগতির জন্য বিশেষ বিধান তৈরির ক্ষমতা পায় → ২৮ নং। [BCS: 26th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_37",
+      "type": "single",
+      "question": "তত্ত্বাবধায়ক সরকার কার কাছে দায়বদ্ধ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রধানমন্ত্রী",
+        "b": "জাতীয় সংসদ",
+        "c": "প্রধান বিচারপতি",
+        "d": "রাষ্ট্রপতি"
+      },
+      "answer": "d",
+      "explanation": "তত্ত্বাবধায়ক সরকার রাষ্ট্রপতির কাছে দায়বদ্ধ।",
+      "exam_tags": [
+        "BCS: 24th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৩৭",
+        "raw_fact": "তত্ত্বাবধায়ক সরকার যার কাছে দায়বদ্ধ → রাষ্ট্রপতি। [BCS: 24th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_38",
+      "type": "single",
+      "question": "বাংলাদেশের সংবিধানের প্রথম সংশোধনীর উদ্দেশ্য কী ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাকশাল প্রবর্তন",
+        "b": "সংসদীয় শাসনব্যবস্থা প্রবর্তন",
+        "c": "৯৩ হাজার যুদ্ধবন্দীর বিচার অনুষ্ঠান",
+        "d": "ইসলামকে রাষ্ট্রধর্ম ঘোষণা"
+      },
+      "answer": "c",
+      "explanation": "সংবিধানের প্রথম সংশোধনীর উদ্দেশ্য ছিল ৯৩ হাজার যুদ্ধবন্দীর বিচার অনুষ্ঠান।",
+      "exam_tags": [
+        "BCS: 21st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৩৮",
+        "raw_fact": "বাংলাদেশের সংবিধানের প্রথম সংশোধনীর উদ্দেশ্য ছিল→ ৯৩ হাজার যুদ্ধবন্দীর বিচার অনুষ্ঠান। [BCS: 21st]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_39",
+      "type": "single",
+      "question": "সংবিধানের কোন সংশোধনীর মাধ্যমে বাংলাদেশে রাষ্ট্রপতি শাসিত সরকারের পরিবর্তে সংসদীয় শাসনব্যবস্থা চালু হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চতুর্থ সংশোধনী",
+        "b": "দ্বাদশ সংশোধনী",
+        "c": "ত্রয়োদশ সংশোধনী",
+        "d": "পঞ্চম সংশোধনী"
+      },
+      "answer": "b",
+      "explanation": "দ্বাদশ সংশোধনীর মাধ্যমে বাংলাদেশে সংসদীয় শাসনব্যবস্থা চালু হয়।",
+      "exam_tags": [
+        "BCS: 20th",
+        "BCS: 17th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৩৯",
+        "raw_fact": "বাংলাদেশের রাষ্ট্রপতি শাসিত সরকারের পরিবর্তে সংসদীয় শাসনব্যবস্থা চালু হয় সংবিধানের → দ্বাদশ সংশোধনীর মাধ্যমে। [BCS: 20th, 17th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_40",
+      "type": "multiple_completion",
+      "question": "অলিখিত সংবিধানের দেশ—",
+      "statements": [
+        "i. ভারত",
+        "ii. নিউজিল্যান্ড",
+        "iii. ইসরায়েল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ব্রিটেন, নিউজিল্যান্ড, সৌদি আরব ও ইসরায়েলের সংবিধান অলিখিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৪০",
+        "raw_fact": "অলিখিত সংবিধান → ব্রিটেন, নিউজিল্যান্ড, সৌদি আরব ও ইসরায়েল।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_41",
+      "type": "single",
+      "question": "রাষ্ট্রের সর্বোচ্চ আইন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অধ্যাদেশ",
+        "b": "সাংবিধানিক আইন",
+        "c": "প্রশাসনিক আইন",
+        "d": "আন্তর্জাতিক আইন"
+      },
+      "answer": "b",
+      "explanation": "রাষ্ট্রের সর্বোচ্চ আইন হলো সাংবিধানিক আইন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৪১",
+        "raw_fact": "রাষ্ট্রের সর্বোচ্চ আইন হলো → সাংবিধানিক আইন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_42",
+      "type": "single",
+      "question": "গণপরিষদের প্রথম অধিবেশনের সভাপতি কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাওলানা আব্দুর রশীদ তর্কবাগীশ",
+        "b": "ড. কামাল হোসেন",
+        "c": "সৈয়দ নজরুল ইসলাম",
+        "d": "তাজউদ্দীন আহমদ"
+      },
+      "answer": "a",
+      "explanation": "গণপরিষদের প্রথম অধিবেশনের সভাপতি ছিলেন মাওলানা আব্দুর রশীদ তর্কবাগীশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৪২",
+        "raw_fact": "গণপরিষদের প্রথম অধিবেশনের সভাপতি → মাওলানা আব্দুর রশীদ তর্কবাগীশ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_43",
+      "type": "single",
+      "question": "বাংলাদেশের সংবিধান রচনা কমিটির সদস্য সংখ্যা কত ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩৩ জন",
+        "b": "৩৫ জন",
+        "c": "২১ জন",
+        "d": "৩৪ জন"
+      },
+      "answer": "d",
+      "explanation": "সংবিধান রচনা কমিটির সদস্য সংখ্যা ছিল ৩৪ জন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৪৩",
+        "raw_fact": "বাংলাদেশের সংবিধান রচনা কমিটির সদস্য সংখ্যা → ৩৪ জন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_44",
+      "type": "single",
+      "question": "বাংলাদেশ সংবিধানে মোট কয়টি ভাগ আছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭টি",
+        "b": "১৩টি",
+        "c": "১১টি",
+        "d": "১৭টি"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশ সংবিধানে মোট ১১টি ভাগ আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৪৪",
+        "raw_fact": "বাংলাদেশ সংবিধানে মোট ভাগ আছে → ১১টি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_45",
+      "type": "single",
+      "question": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৫২টি",
+        "b": "১৪৭টি",
+        "c": "১৫৩টি",
+        "d": "১৩৭টি"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের সংবিধানে ১৫৩টি অনুচ্ছেদ আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৪৫",
+        "raw_fact": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানে অনুচ্ছেদ আছে → ১৫৩ টি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_46",
+      "type": "multiple_completion",
+      "question": "সংবিধানের অনুচ্ছেদ ও বিষয়—",
+      "statements": [
+        "i. অনুচ্ছেদ ১২: ধর্মনিরপেক্ষতা",
+        "ii. অনুচ্ছেদ ৩: রাষ্ট্রভাষা",
+        "iii. অনুচ্ছেদ ১৮: পররাষ্ট্র নীতি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সংবিধানের ১২ অনুচ্ছেদে 'ধর্মনিরপেক্ষতা' নিয়ে আলোচনা করা হয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৪৬",
+        "raw_fact": "সংবিধানে 'ধর্মনিরপেক্ষতা' নিয়ে আলোচনা করা হয়েছে → অনুচ্ছেদ-১২।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_47",
+      "type": "single",
+      "question": "সংবিধানের কোন অনুচ্ছেদে উপজাতি সম্পর্কে বলা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনুচ্ছেদ-২৮",
+        "b": "অনুচ্ছেদ-২৩ (ক)",
+        "c": "অনুচ্ছেদ-৭ (খ)",
+        "d": "অনুচ্ছেদ-১৮"
+      },
+      "answer": "b",
+      "explanation": "সংবিধানের ২৩(ক) অনুচ্ছেদে উপজাতি সম্পর্কে বলা হয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৪৭",
+        "raw_fact": "সংবিধানের যে অনুচ্ছেদে উপজাতি সম্পর্কে বলা হয়েছে → অনুচ্ছেদ-২৩ (ক)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_48",
+      "type": "single",
+      "question": "সংবিধানের কোন অনুচ্ছেদে চলাফেরার স্বাধীনতার কথা বলা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩৬",
+        "b": "৩৯",
+        "c": "৪১",
+        "d": "২২"
+      },
+      "answer": "a",
+      "explanation": "সংবিধানের ৩৬ অনুচ্ছেদে চলাফেরার স্বাধীনতার কথা বলা হয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৪৮",
+        "raw_fact": "সংবিধানের যে অনুচ্ছেদে চলাফেরার স্বাধীনতার কথা বলা হয়েছে → ৩৬।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_49",
+      "type": "single",
+      "question": "সংবিধানের কোন অনুচ্ছেদে ন্যায়পাল নিয়োগের বিধান আছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৯৫ নং অনুচ্ছেদে",
+        "b": "১১৭ নং অনুচ্ছেদে",
+        "c": "১৩৭ নং অনুচ্ছেদে",
+        "d": "৭৭ নং অনুচ্ছেদে"
+      },
+      "answer": "d",
+      "explanation": "সংবিধানের ৭৭ নং অনুচ্ছেদে ন্যায়পাল নিয়োগের বিধান আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৪৯",
+        "raw_fact": "সংবিধানের ন্যায়পাল নিয়োগের বিধান আছে → ৭৭ নং অনুচ্ছেদে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_50",
+      "type": "single",
+      "question": "ন্যায়পাল প্রতিষ্ঠানটির উদ্ভব হয় কোন দেশে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নরওয়ে",
+        "b": "ডেনমার্ক",
+        "c": "ফিনল্যান্ড",
+        "d": "সুইডেন"
+      },
+      "answer": "d",
+      "explanation": "ন্যায়পাল প্রতিষ্ঠানটির উদ্ভব হয় সুইডেনে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৫০",
+        "raw_fact": "ন্যায়পাল প্রতিষ্ঠানটির উদ্ভব হয় → সুইডেন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_51",
+      "type": "single",
+      "question": "সংবিধানের ১৪১(ক) অনুচ্ছেদের বিষয়বস্তু কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ন্যায়পাল নিয়োগ",
+        "b": "প্রশাসনিক ট্রাইব্যুনাল",
+        "c": "জরুরি অবস্থা ঘোষণা",
+        "d": "সরকারি কর্ম কমিশন গঠন"
+      },
+      "answer": "c",
+      "explanation": "সংবিধানের ১৪১(ক) অনুচ্ছেদের বিষয়বস্তু জরুরি অবস্থা ঘোষণা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৫১",
+        "raw_fact": "সংবিধানের ১৪১(ক) অনুচ্ছেদের বিষয়বস্তু → জরুরি অবস্থা ঘোষণা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_52",
+      "type": "single",
+      "question": "রাষ্ট্রের মুখপাত্র কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রধানমন্ত্রী",
+        "b": "রাষ্ট্রপতি",
+        "c": "স্পিকার",
+        "d": "পররাষ্ট্রমন্ত্রী"
+      },
+      "answer": "b",
+      "explanation": "রাষ্ট্রের মুখপাত্র রাষ্ট্রপতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৫২",
+        "raw_fact": "রাষ্ট্রের মুখপাত্র → রাষ্ট্রপতি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_53",
+      "type": "multiple_completion",
+      "question": "সংসদীয় পদ্ধতিতে বাংলাদেশের রাষ্ট্রপতি—",
+      "statements": [
+        "i. সর্বোচ্চ পদমর্যাদার অধিকারী",
+        "ii. সরকারের নির্বাহী প্রধান",
+        "iii. রাষ্ট্রের মুখপাত্র"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সংসদীয় পদ্ধতিতে সর্বোচ্চ পদমর্যাদার অধিকারী রাষ্ট্রপতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৫৩",
+        "raw_fact": "সংসদীয় পদ্ধতিতে সর্বোচ্চ পদমর্যাদার অধিকারী → রাষ্ট্রপতি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_54",
+      "type": "single",
+      "question": "বাংলাদেশের রাষ্ট্রপতিকে শপথবাক্য পাঠ করান কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পিকার",
+        "b": "প্রধান বিচারপতি",
+        "c": "প্রধানমন্ত্রী",
+        "d": "প্রধান নির্বাচন কমিশনার"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের রাষ্ট্রপতিকে শপথবাক্য পাঠ করান স্পিকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৫৪",
+        "raw_fact": "বাংলাদেশের রাষ্ট্রপতিকে শপথ বাক্য পাঠ করান → স্পিকার।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_55",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের রাষ্ট্রপতি শপথবাক্য পাঠ করান—",
+      "statements": [
+        "i. সিটি কর্পোরেশনের মেয়রদের",
+        "ii. প্রধান বিচারপতিকে",
+        "iii. প্রধানমন্ত্রীকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের প্রধান বিচারপতিকে শপথবাক্য পাঠ করান রাষ্ট্রপতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৫৫",
+        "raw_fact": "বাংলাদেশের প্রধান বিচারপতিকে শপথ বাক্য পাঠ করান → রাষ্ট্রপতি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_56",
+      "type": "single",
+      "question": "কার কর্তৃত্বের উপর আদালতের কোনো এখতিয়ার নেই?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাষ্ট্রপতি",
+        "b": "প্রধানমন্ত্রী",
+        "c": "স্পিকার",
+        "d": "প্রধান বিচারপতি"
+      },
+      "answer": "a",
+      "explanation": "রাষ্ট্রপতির কর্তৃত্বের উপর আদালতের কোনো এখতিয়ার নেই।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৫৬",
+        "raw_fact": "যার কর্তৃত্বের উপর আদালতের কোন এখতিয়ার নেই → রাষ্ট্রপতি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_57",
+      "type": "single",
+      "question": "প্রধানমন্ত্রীর শপথ অনুষ্ঠান পরিচালনা করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পিকার",
+        "b": "প্রধান বিচারপতি",
+        "c": "প্রধান নির্বাচন কমিশনার",
+        "d": "রাষ্ট্রপতি"
+      },
+      "answer": "d",
+      "explanation": "প্রধানমন্ত্রীর শপথ অনুষ্ঠান পরিচালনা করেন রাষ্ট্রপতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৫৭",
+        "raw_fact": "প্রধানমন্ত্রীর শপথ অনুষ্ঠান পরিচালনা করেন → রাষ্ট্রপতি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_58",
+      "type": "single",
+      "question": "রাষ্ট্রপতি জারিকৃত আইনকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিল",
+        "b": "প্রজ্ঞাপন",
+        "c": "অধ্যাদেশ",
+        "d": "উপ-আইন"
+      },
+      "answer": "c",
+      "explanation": "রাষ্ট্রপতি জারিকৃত আইনকে অধ্যাদেশ বলে (অনুচ্ছেদ ৯৩)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৫৮",
+        "raw_fact": "রাষ্ট্রপতি জারিকৃত আইনকে বলে → অধ্যাদেশ (অনুচ্ছেদ ৯৩)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_59",
+      "type": "single",
+      "question": "বাংলাদেশের রাষ্ট্রপতির সরকারি বাসভবনের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গণভবন",
+        "b": "বঙ্গভবন",
+        "c": "সুগন্ধা",
+        "d": "যমুনা"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের রাষ্ট্রপতির সরকারি বাসভবনের নাম বঙ্গভবন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৫৯",
+        "raw_fact": "বাংলাদেশের রাষ্ট্রপতির সরকারি বাসভবনের নাম → বঙ্গভবন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_60",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের সংবিধান অনুযায়ী রাষ্ট্রপতি—",
+      "statements": [
+        "i. জাতীয় সংসদের সম্মতিক্রমে যুদ্ধ ঘোষণা করতে পারেন",
+        "ii. সশস্ত্র বাহিনীর সর্বাধিনায়ক",
+        "iii. সরকারের নির্বাহী প্রধান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "অনুচ্ছেদ ৬৩ অনুযায়ী রাষ্ট্রপতি জাতীয় সংসদের সম্মতিক্রমে যুদ্ধ ঘোষণা করতে পারেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৬০",
+        "raw_fact": "বাংলাদেশের সংবিধান অনুযায়ী যুদ্ধ ঘোষণা করতে পারেন → রাষ্ট্রপতি (জাতীয় সংসদের সম্মতিক্রমে) (অনুচ্ছেদ ৬৩)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_61",
+      "type": "single",
+      "question": "বাংলাদেশ সশস্ত্র বাহিনীর সর্বাধিনায়ক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রধানমন্ত্রী",
+        "b": "রাষ্ট্রপতি",
+        "c": "সেনাবাহিনী প্রধান",
+        "d": "প্রতিরক্ষা মন্ত্রী"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশ সশস্ত্র বাহিনীর সর্বাধিনায়ক রাষ্ট্রপতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৬১",
+        "raw_fact": "বাংলাদেশ সশস্ত্র বাহিনীর সর্বাধিনায়ক → রাষ্ট্রপতি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_62",
+      "type": "single",
+      "question": "বাংলাদেশের রাষ্ট্রপতি অনধিক কত দিনের জন্য জরুরি অবস্থা ঘোষণা করতে পারেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১২০ দিন",
+        "b": "৯০ দিন",
+        "c": "৬০ দিন",
+        "d": "১৮০ দিন"
+      },
+      "answer": "a",
+      "explanation": "রাষ্ট্রপতি অনধিক ১২০ দিনের জন্য জরুরি অবস্থা ঘোষণা করতে পারেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৬২",
+        "raw_fact": "বাংলাদেশের রাষ্ট্রপতি অনধিক যত দিনের জন্য জরুরি অবস্থা ঘোষণা করতে পারেন → ১২০।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_63",
+      "type": "single",
+      "question": "বাংলাদেশ সরকারের নির্বাহী প্রধান কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাষ্ট্রপতি",
+        "b": "স্পিকার",
+        "c": "মন্ত্রিপরিষদ সচিব",
+        "d": "প্রধানমন্ত্রী"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশ সরকারের নির্বাহী প্রধান প্রধানমন্ত্রী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৬৩",
+        "raw_fact": "বাংলাদেশ সরকারের নির্বাহী প্রধান → প্রধানমন্ত্রী।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_64",
+      "type": "multiple_completion",
+      "question": "প্রধানমন্ত্রী শপথবাক্য পাঠ করান—",
+      "statements": [
+        "i. প্রধান বিচারপতিকে",
+        "ii. সিটি কর্পোরেশনের মেয়রদের",
+        "iii. জেলা পরিষদের চেয়ারম্যানদের"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সিটি কর্পোরেশনের মেয়র ও জেলা পরিষদের চেয়ারম্যানদের শপথবাক্য পাঠ করান প্রধানমন্ত্রী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৬৪",
+        "raw_fact": "সিটি কর্পোরেশনের মেয়র ও জেলা পরিষদের চেয়ারম্যানদের শপথবাক্য পাঠ করান → প্রধানমন্ত্রী।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_65",
+      "type": "single",
+      "question": "মন্ত্রিপরিষদ শাসন ব্যবস্থায় প্রধানমন্ত্রী কার কাছে জবাবদিহি করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাষ্ট্রপতি",
+        "b": "সুপ্রিম কোর্ট",
+        "c": "আইন সভা",
+        "d": "নির্বাচন কমিশন"
+      },
+      "answer": "c",
+      "explanation": "মন্ত্রিপরিষদ শাসন ব্যবস্থায় প্রধানমন্ত্রী আইন সভার কাছে জবাবদিহি করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৬৫",
+        "raw_fact": "মন্ত্রিপরিষদ শাসন ব্যবস্থায় প্রধানমন্ত্রী যার কাছে জবাবদিহি করেন → আইন সভা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_66",
+      "type": "single",
+      "question": "প্রশাসনের 'স্নায়ুকেন্দ্র' বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মন্ত্রিপরিষদ",
+        "b": "জেলা প্রশাসন",
+        "c": "সচিবালয়",
+        "d": "জাতীয় সংসদ"
+      },
+      "answer": "c",
+      "explanation": "প্রশাসনের 'স্নায়ুকেন্দ্র' বলা হয় সচিবালয়কে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৬৬",
+        "raw_fact": "প্রশাসনের 'স্নায়ুকেন্দ্র' বলা হয় → সচিবালয়।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_67",
+      "type": "single",
+      "question": "মন্ত্রণালয়ের প্রশাসনিক প্রধান কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মন্ত্রী",
+        "b": "সচিব",
+        "c": "যুগ্মসচিব",
+        "d": "মন্ত্রিপরিষদ সচিব"
+      },
+      "answer": "b",
+      "explanation": "মন্ত্রণালয়ের প্রশাসনিক প্রধান সচিব।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৬৭",
+        "raw_fact": "মন্ত্রণালয়ের প্রশাসনিক প্রধান → সচিব, নির্বাহী প্রধানমন্ত্রী।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_68",
+      "type": "single",
+      "question": "বাংলাদেশ কোস্ট গার্ড কোন মন্ত্রণালয়ের অধীন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বরাষ্ট্র মন্ত্রণালয়",
+        "b": "প্রতিরক্ষা মন্ত্রণালয়",
+        "c": "নৌপরিবহন মন্ত্রণালয়",
+        "d": "পররাষ্ট্র মন্ত্রণালয়"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশ কোস্ট গার্ড স্বরাষ্ট্র মন্ত্রণালয়ের অধীন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৬৮",
+        "raw_fact": "বাংলাদেশ কোস্ট গার্ড যে মন্ত্রণালয়ের অধীন → স্বরাষ্ট্র মন্ত্রণালয়।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_69",
+      "type": "single",
+      "question": "বাংলাদেশের রাষ্ট্রপতিকে অভিশংসন করে কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুপ্রিম কোর্ট",
+        "b": "প্রধানমন্ত্রী",
+        "c": "নির্বাচন কমিশন",
+        "d": "জাতীয় সংসদ"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের রাষ্ট্রপতিকে অভিশংসন করে জাতীয় সংসদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৬৯",
+        "raw_fact": "বাংলাদেশের রাষ্ট্রপতি অভিশংসন করেন → জাতীয় সংসদ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_70",
+      "type": "single",
+      "question": "বাংলাদেশে সর্বশেষ গণভোট কবে অনুষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৯১ সালে",
+        "b": "১৯৮৫ সালে",
+        "c": "১৯৭৭ সালে",
+        "d": "২০২৬ সালে"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশে সর্বশেষ গণভোট অনুষ্ঠিত হয় ২০২৬ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৭০",
+        "raw_fact": "বাংলাদেশে সর্বশেষ গণভোট অনুষ্ঠিত হয় → ২০২৬ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_71",
+      "type": "single",
+      "question": "বাংলাদেশ সরকারি কর্ম কমিশন কবে গঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০ এপ্রিল ১৯৭২",
+        "b": "১৬ ডিসেম্বর ১৯৭২",
+        "c": "৮ এপ্রিল ১৯৭২",
+        "d": "৭ মার্চ ১৯৭৩"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশ সরকারি কর্ম কমিশন গঠিত হয় ৮ এপ্রিল ১৯৭২।",
+      "exam_tags": [
+        "BCS: 45th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৭১",
+        "raw_fact": "বাংলাদেশ সরকারী কর্ম কমিশন গঠিত হয় → ৮ এপ্রিল ১৯৭২। [BCS: 45th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_72",
+      "type": "single",
+      "question": "'আইন ও সালিশ কেন্দ্র' কী ধরনের প্রতিষ্ঠান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সরকারি আইনগত সহায়তা সংস্থা",
+        "b": "মানবাধিকার সংস্থা",
+        "c": "সাংবিধানিক প্রতিষ্ঠান",
+        "d": "প্রশাসনিক ট্রাইব্যুনাল"
+      },
+      "answer": "b",
+      "explanation": "আইন ও সালিশ কেন্দ্র একটি মানবাধিকার সংস্থা।",
+      "exam_tags": [
+        "BCS: 40th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৭২",
+        "raw_fact": "আইন ও সালিশ কেন্দ্র → মানবাধিকার সংস্থা। [BCS: 40th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_73",
+      "type": "single",
+      "question": "সংবিধান মতে প্রধান নির্বাচন কমিশনারের নিয়োগের মেয়াদকাল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫ বছর",
+        "b": "৪ বছর",
+        "c": "৬ বছর",
+        "d": "৩ বছর"
+      },
+      "answer": "a",
+      "explanation": "সংবিধান মতে প্রধান নির্বাচন কমিশনারের মেয়াদকাল ৫ বছর।",
+      "exam_tags": [
+        "BCS: 38th",
+        "BCS: 25th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৭৩",
+        "raw_fact": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান মতে প্রধান নির্বাচন কমিশনারের নিয়োগের মেয়াদকাল → ৫ বছর। [BCS: 38th, 25th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_74",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম প্রধান নির্বাচন কমিশনার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এম ইদ্রিস",
+        "b": "এ.এস.এম সায়েম",
+        "c": "বিচারপতি সাহাবুদ্দীন আহমদ",
+        "d": "ড. কামাল হোসেন"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের প্রথম প্রধান নির্বাচন কমিশনার এম ইদ্রিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৭৪",
+        "raw_fact": "বাংলাদেশের প্রথম প্রধান নির্বাচন কমিশনার → এম ইদ্রিস।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_75",
+      "type": "single",
+      "question": "জাতীয় মানবাধিকার কমিশন কবে গঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০০৯",
+        "b": "২০১২",
+        "c": "২০০০",
+        "d": "২০০৮"
+      },
+      "answer": "d",
+      "explanation": "জাতীয় মানবাধিকার কমিশন গঠিত হয় ২০০৮ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৭৫",
+        "raw_fact": "জাতীয় মানবাধিকার কমিশন গঠিত হয় → ২০০৮।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_76",
+      "type": "single",
+      "question": "বাংলাদেশ সংবিধানের কোন সংশোধনীর মাধ্যমে বাকশাল প্রবর্তন করা হয়েছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫ম",
+        "b": "৮ম",
+        "c": "৪র্থ",
+        "d": "১ম"
+      },
+      "answer": "c",
+      "explanation": "সংবিধানের ৪র্থ সংশোধনীর মাধ্যমে বাকশাল প্রবর্তন করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৭৬",
+        "raw_fact": "বাংলাদেশ সংবিধানের যে সংশোধনীর মাধ্যমে বাকশাল প্রবর্তন করা হয়েছিলো → ৪র্থ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_77",
+      "type": "single",
+      "question": "সংবিধানে 'বিসমিল্লাহির রাহমানির রাহিম' কোন সংশোধনীর মাধ্যমে সংযুক্ত করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮ম সংশোধনী",
+        "b": "৫ম সংশোধনী",
+        "c": "৪র্থ সংশোধনী",
+        "d": "১৫তম সংশোধনী"
+      },
+      "answer": "b",
+      "explanation": "৫ম সংশোধনীর মাধ্যমে সংবিধানে 'বিসমিল্লাহির রাহমানির রাহিম' সংযুক্ত করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৭৭",
+        "raw_fact": "সংবিধানে 'বিসমিল্লাহির রাহমানির রাহিম' সংযুক্ত করা হয় → ৫ম সংশোধনীর মাধ্যমে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_78",
+      "type": "multiple_completion",
+      "question": "সংবিধানের ৫ম সংশোধনীর মাধ্যমে—",
+      "statements": [
+        "i. ইসলামকে রাষ্ট্রধর্ম ঘোষণা করা হয়",
+        "ii. 'বিসমিল্লাহির রাহমানির রাহিম' সংযুক্ত করা হয়",
+        "iii. বাঙালি জাতীয়তাবাদের পরিবর্তে বাংলাদেশি জাতীয়তাবাদ প্রবর্তন করা হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বাঙালি জাতীয়তাবাদের পরিবর্তে বাংলাদেশি জাতীয়তাবাদ প্রবর্তন করা হয় ৫ম সংশোধনীর মাধ্যমে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৭৮",
+        "raw_fact": "বাঙালি জাতীয়তাবাদের পরিবর্তে বাংলাদেশি জাতীয়তাবাদ প্রবর্তন করা হয় সংবিধানের → ৫ম সংশোধনীর মাধ্যমে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_79",
+      "type": "single",
+      "question": "বাংলাদেশের সংবিধানের কোন সংশোধনীর মাধ্যমে ইসলামকে রাষ্ট্রধর্ম হিসেবে ঘোষণা করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পঞ্চম",
+        "b": "অষ্টম",
+        "c": "চতুর্থ",
+        "d": "দ্বাদশ"
+      },
+      "answer": "b",
+      "explanation": "অষ্টম সংশোধনীর মাধ্যমে ইসলামকে রাষ্ট্রধর্ম ঘোষণা করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৭৯",
+        "raw_fact": "বাংলাদেশের সংবিধানের যে সংশোধনীর মাধ্যমে ইসলামকে রাষ্ট্র ধর্ম হিসেবে ঘোষণা করা হয় → অষ্টম।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_80",
+      "type": "multiple_completion",
+      "question": "তত্ত্বাবধায়ক সরকার ব্যবস্থা—",
+      "statements": [
+        "i. দ্বাদশ সংশোধনীর মাধ্যমে চালু করা হয়",
+        "ii. ত্রয়োদশ সংশোধনীর মাধ্যমে চালু করা হয়",
+        "iii. ১৫তম সংশোধনীর মাধ্যমে রদ করা হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "তত্ত্বাবধায়ক সরকার ব্যবস্থা চালু করা হয় ত্রয়োদশ সংশোধনীর মাধ্যমে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৮০",
+        "raw_fact": "তত্ত্বাবধায়ক সরকার ব্যবস্থা চালু করা হয় → ত্রয়োদশ সংশোধনীর মাধ্যমে",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_81",
+      "type": "single",
+      "question": "প্রথম তত্ত্বাবধায়ক সরকারের প্রধান কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিচারপতি সাহাবুদ্দীন আহমদ",
+        "b": "এ.এস.এম সায়েম",
+        "c": "এম ইদ্রিস",
+        "d": "ড. কামাল হোসেন"
+      },
+      "answer": "a",
+      "explanation": "প্রথম তত্ত্বাবধায়ক সরকারের প্রধান ছিলেন বিচারপতি সাহাবুদ্দীন আহমদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৮১",
+        "raw_fact": "প্রথম তত্ত্বাবধায়ক সরকারের প্রধান ছিলেন → বিচারপতি সাহাবুদ্দীন আহমদ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_82",
+      "type": "single",
+      "question": "সংবিধান সংস্কার কমিশনের সুপারিশে সংবিধানের কোন অনুচ্ছেদ বিলুপ্ত করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৪১ক, ১৪১খ",
+        "b": "১২, ২৫",
+        "c": "৯৩, ১১৭",
+        "d": "৭ক, ৭খ"
+      },
+      "answer": "d",
+      "explanation": "সংবিধান সংস্কার কমিশনের সুপারিশে ৭ক ও ৭খ বিলুপ্ত করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৮২",
+        "raw_fact": "সংবিধান সংস্কার কমিশনের সুপারিশে যে ধারাকে বিলুপ্ত করা হয় → ৭ক ,৭খ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_83",
+      "type": "single",
+      "question": "আয়তন অনুযায়ী বাংলাদেশের বৃহত্তম ও ক্ষুদ্রতম জেলা যথাক্রমে কোনগুলো?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঢাকা ও বান্দরবান",
+        "b": "রাঙ্গামাটি ও বান্দরবান",
+        "c": "রাঙ্গামাটি ও নারায়ণগঞ্জ",
+        "d": "চট্টগ্রাম ও নারায়ণগঞ্জ"
+      },
+      "answer": "c",
+      "explanation": "আয়তনে বৃহত্তম জেলা রাঙ্গামাটি ও ক্ষুদ্রতম জেলা নারায়ণগঞ্জ।",
+      "exam_tags": [
+        "MAT: 21-22",
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৮৩",
+        "raw_fact": "আয়তন অনুযায়ী বাংলাদেশের বৃহত্তম ও ক্ষুদ্রতম জেলা → রাঙ্গামাটি ও নারায়ণগঞ্জ। [MAT: 21-22, 18-19]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_84",
+      "type": "single",
+      "question": "বাংলাদেশের প্রশাসনিক কাঠামো কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিকেন্দ্রীভূত",
+        "b": "যুক্তরাষ্ট্রীয়",
+        "c": "কেন্দ্রীভূত",
+        "d": "আধা-যুক্তরাষ্ট্রীয়"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের প্রশাসনিক কাঠামো কেন্দ্রীভূত।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৮৪",
+        "raw_fact": "বাংলাদেশের প্রশাসনিক কাঠামো → কেন্দ্রীভূত। [BCS: 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_85",
+      "type": "single",
+      "question": "নিচের কোন জেলায় মাত্র ১টি সংসদীয় আসন রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নারায়ণগঞ্জ",
+        "b": "রাঙ্গামাটি",
+        "c": "পঞ্চগড়",
+        "d": "মেহেরপুর"
+      },
+      "answer": "b",
+      "explanation": "রাঙ্গামাটি জেলায় মাত্র ১টি সংসদীয় আসন রয়েছে।",
+      "exam_tags": [
+        "BCS: 38th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৮৫",
+        "raw_fact": "মাত্র ১টি সংসদীয় আসন → রাঙ্গামাটি জেলায়। [BCS: 38th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_86",
+      "type": "single",
+      "question": "গ্রাম সরকার কতজন নিয়ে গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৫ জন",
+        "b": "১৩ জন",
+        "c": "২১ জন",
+        "d": "১১ জন"
+      },
+      "answer": "a",
+      "explanation": "গ্রাম সরকার ১৫ জন নিয়ে গঠিত।",
+      "exam_tags": [
+        "BCS: 26th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৮৬",
+        "raw_fact": "গ্রাম সরকার গঠিত → ১৫ জন নিয়ে। [BCS: 26th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_87",
+      "type": "single",
+      "question": "জেলা পরিষদ কতজন নিয়ে গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৫ জন",
+        "b": "১৩ জন",
+        "c": "১৯ জন",
+        "d": "২১ জন"
+      },
+      "answer": "d",
+      "explanation": "জেলা পরিষদ ২১ জন নিয়ে গঠিত।",
+      "exam_tags": [
+        "BCS: 26th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৮৭",
+        "raw_fact": "জেলা পরিষদ গঠিত → ২১ জন নিয়ে। [BCS: 26th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_88",
+      "type": "single",
+      "question": "বাংলাদেশে বর্তমানে স্থানীয় সরকার ব্যবস্থা কয় স্তরবিশিষ্ট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ স্তরবিশিষ্ট",
+        "b": "৪ স্তরবিশিষ্ট",
+        "c": "৫ স্তরবিশিষ্ট",
+        "d": "৩ স্তরবিশিষ্ট"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশে বর্তমানে ৩ স্তরবিশিষ্ট স্থানীয় সরকার ব্যবস্থা চালু আছে।",
+      "exam_tags": [
+        "BCS: 25th",
+        "BCS: 18th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৮৮",
+        "raw_fact": "বাংলাদেশে বর্তমানে স্থানীয় সরকার ব্যবস্থা চালু আছে → ৩ স্তরবিশিষ্ট। [BCS: 25th, 18th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_89",
+      "type": "single",
+      "question": "বাংলাদেশের ১৩তম (সর্বশেষ) সিটি কর্পোরেশন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ময়মনসিংহ",
+        "b": "গাজীপুর",
+        "c": "বগুড়া",
+        "d": "রংপুর"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের ১৩তম ও সর্বশেষ সিটি কর্পোরেশন বগুড়া।",
+      "exam_tags": [
+        "BCS: 50th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৮৯",
+        "raw_fact": "বাংলাদেশের ১৩তম সিটি কর্পোরেশন → বগুড়া (সর্বশেষ)। [BCS: 50th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_90",
+      "type": "single",
+      "question": "আয়তনে বাংলাদেশের সবচেয়ে বড় বিভাগ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজশাহী",
+        "b": "চট্টগ্রাম",
+        "c": "ঢাকা",
+        "d": "খুলনা"
+      },
+      "answer": "b",
+      "explanation": "আয়তনে সবচেয়ে বড় বিভাগ চট্টগ্রাম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৯০",
+        "raw_fact": "আয়তনে বড় বিভাগ → চট্টগ্রাম ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_91",
+      "type": "single",
+      "question": "বাংলাদেশের নারীরা ইউনিয়ন পরিষদের সংরক্ষিত আসনে প্রথম সরাসরি ভোটে নির্বাচিত হন কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৯৭ সালে",
+        "b": "১৯৯১ সালে",
+        "c": "১৯৮২ সালে",
+        "d": "২০০০ সালে"
+      },
+      "answer": "a",
+      "explanation": "নারীরা ইউনিয়ন পরিষদের সংরক্ষিত আসনে প্রথম সরাসরি ভোটে নির্বাচিত হন ১৯৯৭ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৯১",
+        "raw_fact": "বাংলাদেশের নারীরা ইউনিয়ন পরিষদের সংরক্ষিত আসনে প্রথম সরাসরি ভোটে নির্বাচিত হন → ১৯৯৭ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_92",
+      "type": "single",
+      "question": "বাংলাদেশের স্থানীয় সরকার কাঠামোর সর্বনিম্ন স্তর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউনিয়ন পরিষদ",
+        "b": "উপজেলা পরিষদ",
+        "c": "জেলা পরিষদ",
+        "d": "পৌরসভা"
+      },
+      "answer": "a",
+      "explanation": "স্থানীয় সরকার কাঠামোর সর্বনিম্ন স্তর ইউনিয়ন পরিষদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৯২",
+        "raw_fact": "বাংলাদেশের স্থানীয় সরকার কাঠামোর সর্বনিম্ন স্তর → ইউনিয়ন পরিষদ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_93",
+      "type": "single",
+      "question": "ইউনিয়ন পরিষদ কতজন প্রতিনিধি নিয়ে গঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৫ জন",
+        "b": "২১ জন",
+        "c": "১২ জন",
+        "d": "১৩ জন"
+      },
+      "answer": "d",
+      "explanation": "ইউনিয়ন পরিষদ ১৩ জন প্রতিনিধি নিয়ে গঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 16,
+        "fact_no": "৯৩",
+        "raw_fact": "ইউনিয়ন পরিষদ গঠিত হয় → ১৩ জন প্রতিনিধি নিয়ে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_94",
+      "type": "single",
+      "question": "বাংলাদেশে উপজেলা ব্যবস্থা প্রথম কবে প্রবর্তিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৮৫ সালে",
+        "b": "১৯৯৭ সালে",
+        "c": "১৯৮২ সালে",
+        "d": "১৯৭৬ সালে"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশে উপজেলা ব্যবস্থা প্রথম প্রবর্তিত হয় ১৯৮২ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "৯৪",
+        "raw_fact": "বাংলাদেশে উপজেলা ব্যবস্থা প্রথম প্রবর্তিত হয় → ১৯৮২ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_95",
+      "type": "single",
+      "question": "বাংলাদেশে বর্তমানে বিভাগীয় শহর কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭টি",
+        "b": "৮টি",
+        "c": "৬টি",
+        "d": "৯টি"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশে বর্তমানে বিভাগীয় শহর ৮টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "৯৫",
+        "raw_fact": "বাংলাদেশে বর্তমানে বিভাগীয় শহর আছে → ৮ টি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_96",
+      "type": "single",
+      "question": "মুক্তিযুদ্ধের সময় বাংলাদেশে জেলা ছিল কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৭টি",
+        "b": "১৯টি",
+        "c": "২০টি",
+        "d": "২১টি"
+      },
+      "answer": "b",
+      "explanation": "মুক্তিযুদ্ধের সময় বাংলাদেশে ১৯টি (বৃহত্তর) জেলা ছিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "৯৬",
+        "raw_fact": "মুক্তিযুদ্ধের সময় বাংলাদেশে জেলা ছিল → ১৯টি (বৃহত্তর জেলা)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_97",
+      "type": "single",
+      "question": "বাংলাদেশের সবচেয়ে কম বসতিপূর্ণ জেলা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বান্দরবান",
+        "b": "রাঙ্গামাটি",
+        "c": "খাগড়াছড়ি",
+        "d": "নারায়ণগঞ্জ"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের সবচেয়ে কম বসতিপূর্ণ জেলা বান্দরবান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "৯৭",
+        "raw_fact": "বাংলাদেশের সবচেয়ে কম বসতিপূর্ণ জেলা → বান্দরবান।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_98",
+      "type": "single",
+      "question": "বর্তমানে দেশে উপজেলা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪৯৫টি",
+        "b": "৫০০টি",
+        "c": "৪৯২টি",
+        "d": "৫০৩টি"
+      },
+      "answer": "d",
+      "explanation": "বর্তমানে দেশে উপজেলা ৫০৩টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "৯৮",
+        "raw_fact": "বর্তমানে দেশে উপজেলা → ৫০৩ টি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_99",
+      "type": "multiple_completion",
+      "question": "দেশের সর্বশেষ ৩টি উপজেলা ও সংশ্লিষ্ট জেলা—",
+      "statements": [
+        "i. ফটিকছড়ি উত্তর — চট্টগ্রাম",
+        "ii. দক্ষিণ গফরগাঁও — ময়মনসিংহ",
+        "iii. বাঙ্গারা — সিলেট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "দেশের সর্বশেষ ৩টি উপজেলা হলো ফটিকছড়ি উত্তর (চট্টগ্রাম), দক্ষিণ গফরগাঁও (ময়মনসিংহ) ও বাঙ্গারা (কুমিল্লা)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "৯৯",
+        "raw_fact": "দেশের সর্বশেষ উপজেলা ৩ টি হল → ফটিকছড়ি উত্তর (চট্টগ্রাম), দক্ষিণ গফরগাঁও (ময়মনসিংহ), বাঙ্গারা (কুমিল্লা)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_100",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের জাতীয় সংসদ—",
+      "statements": [
+        "i. এক কক্ষবিশিষ্ট",
+        "ii. এর ইংরেজি নাম হাউস অব দ্য নেশন",
+        "iii. এর প্রতীক শাপলা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের আইনসভা বা জাতীয় সংসদ এক কক্ষবিশিষ্ট।",
+      "exam_tags": [
+        "MAT: 21-22",
+        "BCS: 36th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১০০",
+        "raw_fact": "বাংলাদেশের আইনসভা/বাংলাদেশের জাতীয় সংসদ → এক কক্ষ বিশিষ্ট। [MAT: 21-22, BCS: 36th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_101",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন কবে অনুষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭ এপ্রিল ১৯৭৩",
+        "b": "১৬ ডিসেম্বর ১৯৭২",
+        "c": "৭ মার্চ ১৯৭৩",
+        "d": "৮ এপ্রিল ১৯৭২"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয় ৭ মার্চ ১৯৭৩।",
+      "exam_tags": [
+        "MAT: 20-21",
+        "BCS: 34th",
+        "BCS: 28th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১০১",
+        "raw_fact": "বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয় → ৭ মার্চ ১৯৭৩। [MAT: 20-21, BCS: 34th, 28th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_102",
+      "type": "single",
+      "question": "বাংলাদেশের জাতীয় সংসদ ভবনের স্থপতি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাজহারুল ইসলাম",
+        "b": "এফ আর খান",
+        "c": "লুই আই কান",
+        "d": "রবার্ট বুই"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের জাতীয় সংসদ ভবনের স্থপতি লুই আই কান।",
+      "exam_tags": [
+        "MAT: 19-20",
+        "DAT: 03-04",
+        "BCS: 21st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১০২",
+        "raw_fact": "বাংলাদেশের সংসদ ভবনের স্থপতি → লুই আই কান। [MAT: 19-20, DAT: 03-04; BCS: 21st]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_103",
+      "type": "single",
+      "question": "বাংলাদেশের জাতীয় সংসদের অধিবেশন আহ্বান করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রধানমন্ত্রী",
+        "b": "মহামান্য রাষ্ট্রপতি",
+        "c": "স্পিকার",
+        "d": "প্রধান বিচারপতি"
+      },
+      "answer": "b",
+      "explanation": "জাতীয় সংসদের অধিবেশন আহ্বান করেন মহামান্য রাষ্ট্রপতি।",
+      "exam_tags": [
+        "MAT: 17-18",
+        "BCS: 45th",
+        "BCS: 24th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১০৩",
+        "raw_fact": "বাংলাদেশের জাতীয় সংসদের অধিবেশন আহবান করেন → মহামান্য রাষ্ট্রপতি। [MAT: 17-18, BCS: 45th, 24th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_104",
+      "type": "single",
+      "question": "বাংলাদেশের পার্বত্য চট্টগ্রামে জেলা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩টি",
+        "b": "২টি",
+        "c": "৪টি",
+        "d": "৫টি"
+      },
+      "answer": "a",
+      "explanation": "পার্বত্য চট্টগ্রামে জেলা ৩টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১০৪",
+        "raw_fact": "বাংলাদেশের পার্বত্য চট্টগ্রামে জেলা আছে → ৩টি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_105",
+      "type": "single",
+      "question": "বর্তমানে বাংলাদেশের জাতীয় সংসদে মহিলাদের জন্য সংরক্ষিত আসন কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪৫টি",
+        "b": "৩০টি",
+        "c": "৬০টি",
+        "d": "৫০টি"
+      },
+      "answer": "d",
+      "explanation": "বর্তমানে জাতীয় সংসদে মহিলাদের জন্য সংরক্ষিত আসন ৫০টি।",
+      "exam_tags": [
+        "MAT: 12-13",
+        "BCS: 20th",
+        "BCS: 15th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১০৫",
+        "raw_fact": "বর্তমানে বাংলাদেশের জাতীয় সংসদে মহিলাদের জন্য আসন সংরক্ষিত→ ৫০টি। [MAT: 12-13; BCS: 20th, 15th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_106",
+      "type": "single",
+      "question": "চব্বিশের গণঅভ্যুত্থানের পর জাতীয় সংসদের সংস্কার বিষয়ে ঐক্যমতের অন্যতম প্রস্তাব কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাষ্ট্রপতি শাসিত সরকার",
+        "b": "তত্ত্বাবধায়ক সরকার বিলোপ",
+        "c": "সংরক্ষিত নারী আসন বিলোপ",
+        "d": "দ্বি-স্তর বিশিষ্ট সংসদ"
+      },
+      "answer": "d",
+      "explanation": "চব্বিশের গণঅভ্যুত্থানের পর সংসদ সংস্কারে ঐক্যমতের অন্যতম প্রস্তাব দ্বি-স্তর বিশিষ্ট সংসদ।",
+      "exam_tags": [
+        "BCS: 49th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১০৬",
+        "raw_fact": "চব্বিশের গণঅভ্যুত্থান এর পর বাংলাদেশের জাতীয় সংসদের সংস্কার বিষয়ে ঐক্যমতের অন্যতম প্রস্তাব → দ্বি-স্তর বিশিষ্ট সংসদ। [BCS: 49th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_107",
+      "type": "single",
+      "question": "সংবিধান অনুযায়ী আইন প্রণয়নের ক্ষমতা কার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাষ্ট্রপতির",
+        "b": "মন্ত্রিপরিষদের",
+        "c": "জাতীয় সংসদের",
+        "d": "সুপ্রিম কোর্টের"
+      },
+      "answer": "c",
+      "explanation": "আইন প্রণয়নের ক্ষমতা জাতীয় সংসদের।",
+      "exam_tags": [
+        "BCS: 38th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১০৭",
+        "raw_fact": "আইন প্রণয়নের ক্ষমতা- [BCS: 38th] → জাতীয় সংসদের।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_108",
+      "type": "single",
+      "question": "জাতীয় সংসদে কাস্টিং (Casting) ভোট কার ভোটকে বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রধানমন্ত্রীর ভোট",
+        "b": "স্পিকারের ভোট",
+        "c": "রাষ্ট্রপতির ভোট",
+        "d": "বিরোধীদলীয় নেতার ভোট"
+      },
+      "answer": "b",
+      "explanation": "সংসদে কাস্টিং ভোট হলো স্পিকারের ভোট।",
+      "exam_tags": [
+        "BCS: 37th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১০৮",
+        "raw_fact": "সংসদ কাস্টিং (Casting) ভোট → স্পিকারের ভোট। [BCS: 37th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_109",
+      "type": "single",
+      "question": "বাংলাদেশের কোন জাতীয় সংসদে প্রধানমন্ত্রীর প্রশ্নোত্তর পর্ব চালু হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সপ্তম",
+        "b": "অষ্টম",
+        "c": "পঞ্চম",
+        "d": "নবম"
+      },
+      "answer": "a",
+      "explanation": "সপ্তম জাতীয় সংসদে প্রধানমন্ত্রীর প্রশ্নোত্তর পর্ব চালু হয়।",
+      "exam_tags": [
+        "BCS: 37th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১০৯",
+        "raw_fact": "বাংলাদেশের যে জাতীয় সংসদে প্রধানমন্ত্রীর প্রশ্নোত্তর পর্ব চালু হয় → সপ্তম। [BCS: 37th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_110",
+      "type": "single",
+      "question": "কোরামের জন্য জাতীয় সংসদে কতজন সদস্যের উপস্থিতি প্রয়োজন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬০ জন",
+        "b": "৫০ জন",
+        "c": "১০০ জন",
+        "d": "৭০ জন"
+      },
+      "answer": "a",
+      "explanation": "জাতীয় সংসদে কোরামের জন্য ৬০ জন সদস্যের উপস্থিতি প্রয়োজন।",
+      "exam_tags": [
+        "BCS: 25th",
+        "BCS: 21st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১১০",
+        "raw_fact": "কোরামের জন্য জাতীয় সংসদে সদস্যের উপস্থিতি প্রয়োজন → ৬০ জন। [BCS: 25th, 21st]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_111",
+      "type": "single",
+      "question": "তত্ত্বাবধায়ক সরকারের আইনটি জাতীয় সংসদে কবে পাস হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৬ মার্চ ১৯৯৬",
+        "b": "২৭ মার্চ ১৯৯১",
+        "c": "৬ আগস্ট ১৯৯১",
+        "d": "২৭ মার্চ ১৯৯৬"
+      },
+      "answer": "d",
+      "explanation": "তত্ত্বাবধায়ক সরকারের আইনটি জাতীয় সংসদে পাস হয় ২৭ মার্চ ১৯৯৬।",
+      "exam_tags": [
+        "BCS: 21st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১১১",
+        "raw_fact": "তত্ত্বাবধায়ক সরকারের আইনটি জাতীয় সংসদে পাস হয় → ২৭ মার্চ ১৯৯৬। [BCS: 21st]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_112",
+      "type": "single",
+      "question": "বাংলাদেশের জাতীয় সংসদের ইংরেজি নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাউস অব দ্য পিপল",
+        "b": "হাউস অব কমন্স",
+        "c": "হাউস অব দ্য নেশন",
+        "d": "ন্যাশনাল অ্যাসেম্বলি"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের জাতীয় সংসদের ইংরেজি নাম হাউস অব দ্য নেশন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১১২",
+        "raw_fact": "বাংলাদেশের জাতীয় সংসদের ইংরেজি নাম → হাউস অব দ্য নেশন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_113",
+      "type": "single",
+      "question": "জাতীয় সংসদের প্রতীক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দোয়েল",
+        "b": "শাপলা",
+        "c": "জাতীয় স্মৃতিসৌধ",
+        "d": "শহীদ মিনার"
+      },
+      "answer": "b",
+      "explanation": "জাতীয় সংসদের প্রতীক শাপলা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১১৩",
+        "raw_fact": "জাতীয় সংসদের প্রতীক → শাপলা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_114",
+      "type": "multiple_completion",
+      "question": "জাতীয় সংসদ ভবন সম্পর্কে—",
+      "statements": [
+        "i. এর স্থপতি লুই আই কান",
+        "ii. ক্রিসেন্ট লেক এর এলাকায় অবস্থিত",
+        "iii. এটি ঢাকায় অবস্থিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ক্রিসেন্ট লেক জাতীয় সংসদ ভবন, ঢাকায় অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১১৪",
+        "raw_fact": "ক্রিসেন্ট লেকের অবস্থান → জাতীয় সংসদ ভবন, ঢাকা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_115",
+      "type": "single",
+      "question": "বাংলাদেশ জাতীয় সংসদের সভাপতি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রধানমন্ত্রী",
+        "b": "মাননীয় স্পিকার",
+        "c": "রাষ্ট্রপতি",
+        "d": "ডেপুটি স্পিকার"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশ জাতীয় সংসদের সভাপতি মাননীয় স্পিকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১১৫",
+        "raw_fact": "বাংলাদেশ জাতীয় সংসদের সভাপতি → মাননীয় স্পিকার।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_116",
+      "type": "single",
+      "question": "জাতীয় সংসদের বর্তমান স্পিকার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাফিজ উদ্দিন আহমেদ (বীর বিক্রম)",
+        "b": "ড. শিরীন শারমিন চৌধুরী",
+        "c": "আবদুল হামিদ",
+        "d": "মোহাম্মদ উল্লাহ"
+      },
+      "answer": "a",
+      "explanation": "জাতীয় সংসদের বর্তমান স্পিকার হাফিজ উদ্দিন আহমেদ (বীর বিক্রম)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১১৬",
+        "raw_fact": "জাতীয় সংসদের বর্তমান স্পিকার → হাফিজ উদ্দিন আহমেদ (বীর বিক্রম)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_117",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের জাতীয় সংসদ—",
+      "statements": [
+        "i. রাষ্ট্রপতির অভিশংসন করে",
+        "ii. প্রধান বিচারপতি নিয়োগ দেয়",
+        "iii. আইন প্রণয়ন করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের রাষ্ট্রপতির অভিশংসন করে জাতীয় সংসদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১১৭",
+        "raw_fact": "বাংলাদেশের রাষ্ট্রপতির অভিশংসন করেন → জাতীয় সংসদ।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_118",
+      "type": "single",
+      "question": "বাংলাদেশ জাতীয় সংসদের সদস্য পদপ্রার্থীর ন্যূনতম বয়স কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩৫ বছর",
+        "b": "১৮ বছর",
+        "c": "৩০ বছর",
+        "d": "২৫ বছর"
+      },
+      "answer": "d",
+      "explanation": "জাতীয় সংসদের সদস্য পদপ্রার্থীর ন্যূনতম বয়স ২৫ বছর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১১৮",
+        "raw_fact": "বাংলাদেশ জাতীয় সংসদের সদস্য পদপ্রার্থীর ন্যূনতম বয়স → ২৫ বছর।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_119",
+      "type": "single",
+      "question": "জাতীয় সংসদে নির্বাচিত কোনো সদস্য একটানা কত দিন অনুপস্থিত থাকলে তার সদস্যপদ বাতিলের বিধান সংবিধানে রাখা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬০ দিন",
+        "b": "১২০ দিন",
+        "c": "৯০ দিন",
+        "d": "১৮০ দিন"
+      },
+      "answer": "c",
+      "explanation": "একটানা ৯০ দিন অনুপস্থিত থাকলে সংসদ সদস্যপদ বাতিলের বিধান সংবিধানে রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১১৯",
+        "raw_fact": "জাতীয় সংসদে নির্বাচিত কোন সদস্য একটানা অনুপস্থিত থাকলে তার সদস্যপদ বাতিল করার বিধান সংবিধানে রাখা হয়েছে → ৯০ দিন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_120",
+      "type": "single",
+      "question": "জাতীয় সংসদের ১নং আসনটি কোন জেলায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঠাকুরগাঁও জেলায়",
+        "b": "বান্দরবান জেলায়",
+        "c": "পঞ্চগড় জেলায়",
+        "d": "কুড়িগ্রাম জেলায়"
+      },
+      "answer": "c",
+      "explanation": "জাতীয় সংসদের ১নং আসনটি পঞ্চগড় জেলায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১২০",
+        "raw_fact": "জাতীয় সংসদের ১নং আসনটি বাংলাদেশের → পঞ্চগড় জেলায়।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_121",
+      "type": "single",
+      "question": "বাংলাদেশের জাতীয় সংসদের ৩০০তম আসন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পঞ্চগড়",
+        "b": "বান্দরবান",
+        "c": "রাঙ্গামাটি",
+        "d": "খাগড়াছড়ি"
+      },
+      "answer": "b",
+      "explanation": "জাতীয় সংসদের ৩০০তম আসন বান্দরবান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১২১",
+        "raw_fact": "বাংলাদেশের জাতীয় সংসদের ৩০০ তম আসন → বান্দরবান।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_122",
+      "type": "single",
+      "question": "ঢাকা বিশ্ববিদ্যালয়ের কোন হলে একসময় সংসদের (পূর্ব বাংলার আইনসভার) কার্যক্রম চলত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জগন্নাথ হল",
+        "b": "সলিমুল্লাহ মুসলিম হল",
+        "c": "কার্জন হল",
+        "d": "শহীদুল্লাহ হল"
+      },
+      "answer": "a",
+      "explanation": "ঢাকা বিশ্ববিদ্যালয়ের জগন্নাথ হলে একসময় পূর্ব বাংলার আইনসভার কার্যক্রম চলত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১২২",
+        "raw_fact": "ঢাকা বিশ্ববিদ্যালয়ের যে হলে একসময় সংসদের কার্যক্রম চলতো → জগন্নাথ হল (পূর্ব বাংলার আইনসভা)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_123",
+      "type": "single",
+      "question": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল (বাংলাদেশ)-এর বিচারালয় কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাতীয় সংসদ ভবন",
+        "b": "পুরাতন সংসদ ভবন",
+        "c": "ঢাকা জেলা জজ আদালত ভবন",
+        "d": "হাইকোর্ট ভবন"
+      },
+      "answer": "d",
+      "explanation": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের বিচারালয় হাইকোর্ট ভবনে অবস্থিত।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১২৩",
+        "raw_fact": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল (বাংলাদেশ) এর বিচারালয় অবস্থিত → হাইকোর্ট ভবন। [DAT: 21-22]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_124",
+      "type": "single",
+      "question": "সুপ্রিম কোর্টের আপিল বিভাগের ফুল বেঞ্চ কতজন বিচারপতি নিয়ে গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭ জন",
+        "b": "৯ জন",
+        "c": "১৩ জন",
+        "d": "১১ জন"
+      },
+      "answer": "d",
+      "explanation": "আপিল বিভাগের ফুল বেঞ্চ ১১ জন বিচারপতি নিয়ে গঠিত।",
+      "exam_tags": [
+        "MAT: 04-05",
+        "BCS: 33rd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১২৪",
+        "raw_fact": "সুপ্রিম কোর্টের আপিল বিভাগের ফুল বেঞ্চ গঠিত → ১১ জন বিচারপতি নিয়ে। [MAT: 04-05, BCS: 33rd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_125",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের সংবিধানের রক্ষাকর্তা হিসেবে বিবেচিত—",
+      "statements": [
+        "i. বাংলাদেশ সুপ্রীম কোর্ট",
+        "ii. প্রধান বিচারপতি",
+        "iii. জাতীয় সংসদ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের সংবিধানের রক্ষাকর্তা বাংলাদেশ সুপ্রীম কোর্ট/প্রধান বিচারপতি।",
+      "exam_tags": [
+        "BCS: 50th",
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১২৫",
+        "raw_fact": "বাংলাদেশের সংবিধানের রক্ষাকর্তা→ বাংলাদেশ সুপ্রীম কোর্ট/ প্রধান বিচারপতি। [BCS: 50th, 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_126",
+      "type": "single",
+      "question": "জাতীয় শুদ্ধাচার কৌশল নীতিমালা কবে পাস হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০০৯ সালে",
+        "b": "২০০৮ সালে",
+        "c": "২০১২ সালে",
+        "d": "২০১৫ সালে"
+      },
+      "answer": "c",
+      "explanation": "জাতীয় শুদ্ধাচার কৌশল নীতিমালা পাস হয় ২০১২ সালে।",
+      "exam_tags": [
+        "BCS: 46th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১২৬",
+        "raw_fact": "জাতীয় শুদ্ধাচার কৌশল নীতিমালা পাশ হয় → ২০১২ সালে। [BCS: 46th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_127",
+      "type": "single",
+      "question": "পারিবারিক আদালত অধ্যাদেশ কবে জারি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৮২ সালে",
+        "b": "১৯৮৫ সালে",
+        "c": "১৯৮৭ সালে",
+        "d": "১৯৯৭ সালে"
+      },
+      "answer": "b",
+      "explanation": "পারিবারিক আদালত অধ্যাদেশ জারি হয় ১৯৮৫ সালে।",
+      "exam_tags": [
+        "BCS: 45th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১২৭",
+        "raw_fact": "পারিবারিক আদালত অধ্যাদেশ জারি হয় → ১৯৮৫ সালে। [BCS: 45th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_128",
+      "type": "single",
+      "question": "বাংলাদেশের সংবিধান অনুযায়ী 'কোর্ট অব রেকর্ড' হিসেবে গণ্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুপ্রিম কোর্ট",
+        "b": "সামরিক আদালত",
+        "c": "জেলা জজ আদালত",
+        "d": "প্রশাসনিক ট্রাইব্যুনাল"
+      },
+      "answer": "a",
+      "explanation": "সংবিধান অনুযায়ী সুপ্রিম কোর্ট 'কোর্ট অব রেকর্ড' হিসেবে গণ্য।",
+      "exam_tags": [
+        "BCS: 45th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১২৮",
+        "raw_fact": "বাংলাদেশের সংবিধান অনুযায়ী “কোর্ট অব রেকর্ড” হিসাবে গণ্য → সুপ্রিম কোর্টকে। [BCS: 45th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_129",
+      "type": "multiple_completion",
+      "question": "অ্যাটর্নি জেনারেল—",
+      "statements": [
+        "i. বাংলাদেশ সরকারের প্রধান আইন কর্মকর্তা",
+        "ii. বিচার বিভাগের কর্মকর্তা",
+        "iii. নির্বাহী বিভাগের কর্মকর্তা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশ সরকারের প্রধান আইন কর্মকর্তা অ্যাটর্নি জেনারেল, যিনি নির্বাহী বিভাগের কর্মকর্তা।",
+      "exam_tags": [
+        "BCS: 43rd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১২৯",
+        "raw_fact": "বাংলাদেশ সরকারের প্রধান আইন কর্মকর্তা হলো → অ্যাটর্নি জেনারেল (নির্বাহী বিভাগ)। [BCS: 43rd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_130",
+      "type": "single",
+      "question": "তথ্য অধিকার আইন কবে চালু হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০০৯ সালে",
+        "b": "২০০৮ সালে",
+        "c": "২০১২ সালে",
+        "d": "২০০০ সালে"
+      },
+      "answer": "a",
+      "explanation": "তথ্য অধিকার আইন চালু হয় ২০০৯ সালে।",
+      "exam_tags": [
+        "BCS: 43rd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৩০",
+        "raw_fact": "তথ্য অধিকার আইন চালু হয় → ২০০৯ সালে। [BCS: 43rd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_131",
+      "type": "single",
+      "question": "বাংলাদেশের প্রধান বিচারপতিকে নিয়োগ দেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রধানমন্ত্রী",
+        "b": "স্পিকার",
+        "c": "আইনমন্ত্রী",
+        "d": "রাষ্ট্রপতি"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের প্রধান বিচারপতিকে নিয়োগ দেন রাষ্ট্রপতি।",
+      "exam_tags": [
+        "BCS: 39th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৩১",
+        "raw_fact": "বাংলাদেশের প্রধান বিচারপতি নিয়োগ দেন → রাষ্ট্রপতি। [BCS: 39th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_132",
+      "type": "single",
+      "question": "বাংলাদেশের নির্বাহী বিভাগ হতে বিচার বিভাগ কবে পৃথক করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ নভেম্বর ২০০৮",
+        "b": "১ জানুয়ারি ২০০৭",
+        "c": "১ নভেম্বর ২০০৭",
+        "d": "১১ জানুয়ারি ২০০৭"
+      },
+      "answer": "c",
+      "explanation": "নির্বাহী বিভাগ হতে বিচার বিভাগ পৃথক করা হয় ১ নভেম্বর ২০০৭।",
+      "exam_tags": [
+        "BCS: 30th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৩২",
+        "raw_fact": "বাংলাদেশের নির্বাহী বিভাগ হতে বিচার বিভাগ পৃথক করা হয় → ১ নভেম্বর ২০০৭। [BCS: 30th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_133",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের সুপ্রিমকোর্ট—",
+      "statements": [
+        "i. সংবিধানের অভিভাবক",
+        "ii. সংবিধানের ব্যাখ্যা প্রদানকারী প্রতিষ্ঠান",
+        "iii. 'কোর্ট অব রেকর্ড' হিসেবে গণ্য"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের সংবিধানের অভিভাবক ও ব্যাখ্যা প্রদানকারী প্রতিষ্ঠান সুপ্রিমকোর্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৩৩",
+        "raw_fact": "বাংলাদেশের সংবিধানের অভিভাবক ও ব্যাখ্যা প্রদানকারী প্রতিষ্ঠান → সুপ্রিমকোর্ট।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_134",
+      "type": "single",
+      "question": "বাংলাদেশের প্রথম প্রধান বিচারপতি কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিচারপতি সাহাবুদ্দীন আহমদ",
+        "b": "এ.এস.এম সায়েম",
+        "c": "এম ইদ্রিস",
+        "d": "ড. কামাল হোসেন"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের প্রথম প্রধান বিচারপতি ছিলেন এ.এস.এম সায়েম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৩৪",
+        "raw_fact": "বাংলাদেশের প্রথম প্রধান বিচারপতি ছিলেন → এ.এস.এম সায়েম।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_135",
+      "type": "single",
+      "question": "বাংলাদেশ হাইকোর্টের প্রথম মহিলা বিচারপতি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেগম রাজিয়া বানু",
+        "b": "নাজমুন আরা সুলতানা",
+        "c": "ড. শিরীন শারমিন চৌধুরী",
+        "d": "মতিয়া চৌধুরী"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশ হাইকোর্টের প্রথম মহিলা বিচারপতি নাজমুন আরা সুলতানা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৩৫",
+        "raw_fact": "বাংলাদেশ হাইকোর্টের প্রথম মহিলা বিচারপতি → নাজমুন আরা সুলতানা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_136",
+      "type": "single",
+      "question": "মাদক নিয়ন্ত্রণ অধিদপ্তর কোন মন্ত্রণালয়ের অধীন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বরাষ্ট্র মন্ত্রণালয়",
+        "b": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়",
+        "c": "সমাজকল্যাণ মন্ত্রণালয়",
+        "d": "আইন, বিচার ও সংসদ বিষয়ক মন্ত্রণালয়"
+      },
+      "answer": "a",
+      "explanation": "মাদক নিয়ন্ত্রণ অধিদপ্তর স্বরাষ্ট্র মন্ত্রণালয়ের অধীন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৩৬",
+        "raw_fact": "মাদক নিয়ন্ত্রণ অধিদপ্তর যে মন্ত্রণালয়ের অধীন → স্বরাষ্ট্র মন্ত্রণালয়।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_137",
+      "type": "single",
+      "question": "সর্বস্তরে বাংলা ভাষা চালু করার লক্ষ্যে 'বাংলা ভাষা প্রচলন আইন' কবে জারি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৮৫ সালে",
+        "b": "১৯৮২ সালে",
+        "c": "১৯৯৭ সালে",
+        "d": "১৯৮৭ সালে"
+      },
+      "answer": "d",
+      "explanation": "'বাংলা ভাষা প্রচলন আইন' জারি হয় ১৯৮৭ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৩৭",
+        "raw_fact": "সর্বস্তরে বাংলা ভাষা চালু করার লক্ষ্যে ‘বাংলা ভাষা প্রচলন আইন’ জারি হয় → ১৯৮৭ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_138",
+      "type": "single",
+      "question": "বাংলাদেশে নারী ও শিশু নির্যাতন দমন আইন কবে চালু হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০০৯ সালে",
+        "b": "২০০৮ সালে",
+        "c": "২০০০ সালে",
+        "d": "১৯৯৭ সালে"
+      },
+      "answer": "c",
+      "explanation": "নারী ও শিশু নির্যাতন দমন আইন চালু হয় ২০০০ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৩৮",
+        "raw_fact": "বাংলাদেশে নারী ও শিশু নির্যাতন দমন আইন চালু হয় → ২০০০ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_139",
+      "type": "single",
+      "question": "FIR-এর পূর্ণরূপ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "First Investigation Report",
+        "b": "Final Information Report",
+        "c": "First Information Report",
+        "d": "First Inquiry Report"
+      },
+      "answer": "c",
+      "explanation": "FIR-এর পূর্ণরূপ First Information Report।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৩৯",
+        "raw_fact": "FIR এর পূর্ণ অভিব্যক্তি → First Information Report।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_140",
+      "type": "single",
+      "question": "মানুষের চলাচল, আচরণ ও কর্মকাণ্ডের উপর বিধি-নিষেধ বা নিয়ন্ত্রণ আরোপের জন্য কোন ধারা জারি করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫৪ ধারা",
+        "b": "১৪৪ ধারা",
+        "c": "১০৭ ধারা",
+        "d": "৩০২ ধারা"
+      },
+      "answer": "b",
+      "explanation": "চলাচল ও কর্মকাণ্ডের উপর বিধি-নিষেধ আরোপের জন্য ১৪৪ ধারা জারি করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৪০",
+        "raw_fact": "মানুষের চলাচল, আচরণ ও কর্মকাণ্ডের উপর বিধি-নিষেধ বা নিয়ন্ত্রণ আরোপের জন্য জারী করা হয় → ১৪৪ ধারা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_141",
+      "type": "single",
+      "question": "বাংলাদেশ জামায়াতে ইসলাম কবে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৪১ সালে",
+        "b": "১৯৪৯ সালে",
+        "c": "১৯৭৮ সালে",
+        "d": "১৯৪৭ সালে"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশ জামায়াতে ইসলাম প্রতিষ্ঠিত হয় ১৯৪১ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৪১",
+        "raw_fact": "বাংলাদেশ জামায়াতে ইসলাম প্রতিষ্ঠিত হয় → ১৯৪১ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_142",
+      "type": "single",
+      "question": "জাতীয় নাগরিক পার্টি (NCP) কবে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৮ ফেব্রুয়ারি ২০২৪",
+        "b": "২১ ফেব্রুয়ারি ২০২৫",
+        "c": "৫ আগস্ট ২০২৪",
+        "d": "২৮ ফেব্রুয়ারি ২০২৫"
+      },
+      "answer": "d",
+      "explanation": "জাতীয় নাগরিক পার্টি (NCP) প্রতিষ্ঠিত হয় ২৮ ফেব্রুয়ারি ২০২৫।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৪২",
+        "raw_fact": "জাতীয় নাগরিক পার্টি (NCP) কবে প্রতিষ্ঠিত হয় → ২৮ ফেব্রুয়ারি ২০২৫।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_143",
+      "type": "single",
+      "question": "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) কবে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ সেপ্টেম্বর ১৯৭৬",
+        "b": "১ জানুয়ারি ১৯৮৬",
+        "c": "২৩ জুন ১৯৪৯",
+        "d": "১ সেপ্টেম্বর ১৯৭৮"
+      },
+      "answer": "d",
+      "explanation": "বিএনপি প্রতিষ্ঠিত হয় ১ সেপ্টেম্বর ১৯৭৮।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৪৩",
+        "raw_fact": "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) প্রতিষ্ঠিত হয় → ১ সেপ্টেম্বর ১৯৭৮।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_144",
+      "type": "single",
+      "question": "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) কোন দফার মাধ্যমে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২১ দফা",
+        "b": "৬ দফা",
+        "c": "১৯ দফা",
+        "d": "১১ দফা"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশ জাতীয়তাবাদী দল ১৯ দফার মাধ্যমে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৪৪",
+        "raw_fact": "বাংলাদেশ জাতীয়তাবাদী দল প্রতিষ্ঠিত হয় → ১৯ দফার মাধ্যমে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_145",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি)—",
+      "statements": [
+        "i. এর প্রতিষ্ঠাতা জিয়াউর রহমান",
+        "ii. প্রতিষ্ঠিত হয় ১ সেপ্টেম্বর ১৯৭৮",
+        "iii. প্রতিষ্ঠিত হয় ১৯ দফার মাধ্যমে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশ জাতীয়তাবাদী দলের প্রতিষ্ঠাতা জিয়াউর রহমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "১৪৫",
+        "raw_fact": "বাংলাদেশ জাতীয়তাবাদী দলের প্রতিষ্ঠাতা → জিয়াউর রহমান।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_T01",
+      "type": "multiple_completion",
+      "question": "১৯৭২ সালের সংবিধান রচনার প্রেক্ষাপটে—",
+      "statements": [
+        "i. ১০ এপ্রিল গণপরিষদের প্রথম অধিবেশন বসে",
+        "ii. ১১ এপ্রিল সংবিধান রচনা কমিটি গঠিত হয়",
+        "iii. ১২ অক্টোবর খসড়া সংবিধান গণপরিষদে গৃহীত ও পাস হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "১০ এপ্রিল গণপরিষদের প্রথম অধিবেশন ও ১১ এপ্রিল সংবিধান রচনা কমিটি গঠিত হয়; ১২ অক্টোবর খসড়া উত্থাপিত এবং ৪ নভেম্বর গৃহীত ও পাস হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "T-01",
+        "raw_fact": "এক নজরে ১৯৭২ সালের সংবিধান রচনার প্রেক্ষাপট: ১০ এপ্রিল- গণপরিষদের প্রথম অধিবেশন; ১১ এপ্রিল- সংবিধান রচনা কমিটির গঠন; ১৭ এপ্রিল- সংবিধান রচনা কমিটির প্রথম অধিবেশন; ১২ অক্টোবর- খসড়া সংবিধান গণপরিষদে উত্থাপন; ৪ নভেম্বর- খসড়া সংবিধান গণপরিষদে গৃহীত ও পাস; ১৬ ডিসেম্বর- বাংলাদেশের সংবিধান কার্যকর হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_T02",
+      "type": "single",
+      "question": "জাতীয় সংসদের প্রথম স্পিকার কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শাহ আবদুল হামিদ",
+        "b": "মোহাম্মদ উল্লাহ",
+        "c": "মাওলানা আবদুর রশীদ তর্কবাগীশ",
+        "d": "ড. কামাল হোসেন"
+      },
+      "answer": "b",
+      "explanation": "গণপরিষদের প্রথম স্পিকার শাহ আবদুল হামিদ; ডেপুটি স্পিকার মোহাম্মদ উল্লাহ, যিনি জাতীয় সংসদের প্রথম স্পিকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "T-02",
+        "raw_fact": "গণপরিষদের প্রথম স্পিকার শাহ আবদুল হামিদ; ডেপুটি স্পিকার মোহাম্মদ উল্লাহ (তিনিই আবার জাতীয় সংসদের প্রথম স্পিকার।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_T03",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশ সংবিধানে—",
+      "statements": [
+        "i. তফসিল ৭টি",
+        "ii. পরিচ্ছেদ ১১টি",
+        "iii. অনুচ্ছেদ ১৫৩টি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশ সংবিধানে মূলনীতি ৪টি, তফসিল ৭টি, অধ্যায় ১১টি, পরিচ্ছেদ ১৩টি, সংশোধনী ১৭টি ও অনুচ্ছেদ ১৫৩টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "T-03",
+        "raw_fact": "বাংলাদেশ সংবিধানের মূলনীতি ৪টি; তফসিল ৭টি; অধ্যায় ১১টি; পরিচ্ছেদ ১৩টি; সংশোধনী ১৭টি; অনুচ্ছেদ ১৫৩টি।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_T04",
+      "type": "multiple_completion",
+      "question": "ন্যূনতম বয়স সম্পর্কে—",
+      "statements": [
+        "i. রাষ্ট্রপতি হতে ন্যূনতম বয়স ২৫ বছর",
+        "ii. উপমন্ত্রী হতে ন্যূনতম বয়স ২৫ বছর",
+        "iii. রাষ্ট্রপতি হতে ন্যূনতম বয়স ৩৫ বছর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "প্রধানমন্ত্রী, মন্ত্রী, প্রতিমন্ত্রী ও উপমন্ত্রী হওয়ার ন্যূনতম বয়স ২৫ বছর কিন্তু রাষ্ট্রপতি হওয়ার ন্যূনতম বয়স ৩৫ বছর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "T-04",
+        "raw_fact": "প্রধানমন্ত্রী, মন্ত্রী, প্রতিমন্ত্রী ও উপমন্ত্রী হওয়ার ন্যূনতম বয়স ২৫ বছর কিন্তু রাষ্ট্রপতি হওয়ার ন্যূনতম বয়স ৩৫ বছর।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_T05",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের জেলা সম্পর্কে—",
+      "statements": [
+        "i. আয়তনে বৃহত্তম জেলা রাঙামাটি",
+        "ii. জনসংখ্যায় ক্ষুদ্রতম জেলা নারায়ণগঞ্জ",
+        "iii. জনসংখ্যায় বৃহত্তম জেলা ঢাকা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "আয়তনে বৃহত্তম রাঙামাটি ও জনসংখ্যায় ঢাকা; আয়তনে ক্ষুদ্রতম নারায়ণগঞ্জ ও জনসংখ্যায় বান্দরবান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "T-05",
+        "raw_fact": "আয়তনে বাংলাদেশের বৃহত্তম জেলা রাঙামাটি, জনসংখ্যায় ঢাকা অন্যদিকে আয়তনে ক্ষুদ্রতম জেলা নারায়ণগঞ্জ এবং জনসংখ্যায় বান্দরবান।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch07_T06",
+      "type": "single",
+      "question": "খসড়া সংবিধান প্রণয়ন কমিটির সভাপতি কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ড. কামাল হোসেন",
+        "b": "মাওলানা আবদুর রশীদ তর্কবাগীশ",
+        "c": "সৈয়দ নজরুল ইসলাম",
+        "d": "তাজউদ্দীন আহমদ"
+      },
+      "answer": "a",
+      "explanation": "গণপরিষদের প্রথম সভাপতি ছিলেন মাওলানা আবদুর রশীদ তর্কবাগীশ, কিন্তু খসড়া সংবিধান প্রণয়ন কমিটির সভাপতি ছিলেন ড. কামাল হোসেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 17,
+        "fact_no": "T-06",
+        "raw_fact": "গণ পরিষদের প্রথম সভাপতি ছিলেন মাওলানা আবদুর রশীদ তর্কবাগীশ। কিন্তু খসড়া সংবিধান প্রণয়ন কমিটির সভাপতি ছিলেন ড. কামাল হোসেন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    }
+  ]
+}

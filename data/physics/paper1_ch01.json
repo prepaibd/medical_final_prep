@@ -1,0 +1,199 @@
+{
+  "chapter_id": "paper1_ch01",
+  "subject_id": "physics",
+  "subject_name": "পদার্থবিজ্ঞান",
+  "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+  "chapter_no": 1,
+  "chapter_title": "ভৌত জগত ও পরিমাপ",
+  "reference_book": "ইসহাক স্যার",
+  "questions": [
+    {
+      "id": "phy_1_01_001",
+      "type": "single",
+      "question": "রক্তচাপ মাপার যন্ত্রের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইগ্রোমিটার",
+        "b": "স্ফিগমোম্যানোমিটার",
+        "c": "ব্যারোমিটার",
+        "d": "স্টেথোস্কোপ"
+      },
+      "answer": "b",
+      "explanation": "রক্তচাপ পরিমাপের জন্য স্ফিগমোম্যানোমিটার ব্যবহৃত হয়; জলীয় বাষ্প মাপতে হাইগ্রোমিটার ব্যবহৃত হয়।",
+      "exam_tags": ["MAT: 25-26"],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "fact_no": "০১",
+        "raw_fact": "রক্তচাপ মাপার যন্ত্রের নাম → স্ফিগমোম্যানোমিটার। [MAT: 25-26]"
+      }
+    },
+    {
+      "id": "phy_1_01_002",
+      "type": "single",
+      "question": "কাজ বা শক্তির মাত্রা সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "MLT⁻²",
+        "b": "ML²T⁻³",
+        "c": "ML²T⁻²",
+        "d": "MLT⁻¹"
+      },
+      "answer": "c",
+      "explanation": "কাজ বা শক্তির মাত্রা হলো [ML²T⁻²]। (ক্ষমতার মাত্রা [ML²T⁻³] এবং বলের ঘাত/রৈখিক ভরবেগের মাত্রা [MLT⁻¹]।)",
+      "exam_tags": ["MAT: 10-11"],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "fact_no": "০৪",
+        "raw_fact": "কাজ/শক্তির মাত্রা → ML²T⁻² [MAT: 10-11]"
+      }
+    },
+    {
+      "id": "phy_1_01_003",
+      "type": "multiple_completion",
+      "question": "ভৌত জগতের মৌলিক উপাদান হলো—",
+      "statements": [
+        "i. ভর ও শক্তি",
+        "ii. স্থান ও কাল",
+        "iii. ত্বরণ ও বল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ভৌত জগতের উপাদান চারটি— ভর, স্থান, কাল ও শক্তি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "fact_no": "০৫",
+        "raw_fact": "ভৌত জগতের উপাদান চারটি → ভর, স্থান, কাল ও শক্তি।"
+      }
+    },
+    {
+      "id": "phy_1_01_004",
+      "type": "single",
+      "question": "এক আলোকবর্ষ সমান কত মিটার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "9.4 × 10¹² m",
+        "b": "9.4 × 10¹⁵ m",
+        "c": "3.26 × 10¹⁵ m",
+        "d": "9.4 × 10¹⁸ m"
+      },
+      "answer": "b",
+      "explanation": "এক আলোকবর্ষ = 9.4 × 10¹⁵ m বা 9.4 × 10¹² km।",
+      "exam_tags": ["MAT: 24-25", "DAT: 20-21"],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "fact_no": "১৮",
+        "raw_fact": "এক আলোকবর্ষ সমান → 9.4 × 10¹⁵ m বা 9.4 × 10¹² km। [MAT: 24-25; DAT: 20-21]"
+      }
+    },
+    {
+      "id": "phy_1_01_005",
+      "type": "multiple_completion",
+      "question": "নিউটনীয় বা চিরায়ত বলবিদ্যায় অপরিবর্তনীয় ধরা হয়—",
+      "statements": [
+        "i. স্থান",
+        "ii. কাল",
+        "iii. ভর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "নিউটনীয় বা চিরায়ত বলবিদ্যায় স্থান, কাল ও ভর তিনটিকেই অপরিবর্তনীয় হিসেবে ধরা হয়।",
+      "exam_tags": ["MAT: 22-23"],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "fact_no": "২০",
+        "raw_fact": "নিউটনীয় বা চিরায়ত বলবিদ্যায় অপরিবর্তনীয় → স্থান, কাল, ভর। [MAT: 22-23]"
+      }
+    },
+    {
+      "id": "phy_1_01_006",
+      "type": "single",
+      "question": "চাপের SI একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Nm⁻¹",
+        "b": "Nm⁻²",
+        "c": "Nm",
+        "d": "kgms⁻²"
+      },
+      "answer": "b",
+      "explanation": "চাপের SI একক হলো Pascal বা Nm⁻²। (স্প্রিং ধ্রুবকের একক Nm⁻¹ এবং কাজের একক Nm।)",
+      "exam_tags": ["MAT: 19-20"],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "fact_no": "২২",
+        "raw_fact": "চাপের SI একক → Pascal বা Nm⁻²। [MAT: 19-20]"
+      }
+    },
+    {
+      "id": "phy_1_01_007",
+      "type": "single",
+      "question": "দূরত্ব পরিমাপের সবচেয়ে বড় একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলোকবর্ষ",
+        "b": "মেগামিটার",
+        "c": "পারসেক",
+        "d": "অ্যাংস্ট্রম"
+      },
+      "answer": "c",
+      "explanation": "দূরত্বের সবচেয়ে বড় একক পারসেক (১ পারসেক = ৩.২৬ আলোকবর্ষ)। ক্রম: পারসেক > আলোকবর্ষ > মেগামিটার > অ্যাংস্ট্রম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "fact_no": "৩৩",
+        "raw_fact": "দূরত্বের সবচেয়ে বড় একক → পারসেক।"
+      }
+    },
+    {
+      "id": "phy_1_01_008",
+      "type": "multiple_completion",
+      "question": "নিচের কোন রাশিগুলো মাত্রাহীন?",
+      "statements": [
+        "i. কোণ ও ঘনকোণ",
+        "ii. বিকৃতি ও পয়সনের অনুপাত",
+        "iii. রৈখিক ভরবেগ ও বলের ঘাত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "কোণ, ঘনকোণ, বিকৃতি ও পয়সনের অনুপাত মাত্রাহীন রাশি। বলের ঘাত ও রৈখিক ভরবেগের মাত্রা [MLT⁻¹]।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "fact_no": "৫১",
+        "raw_fact": "মাত্রাহীন রাশি → কোণ, ঘনকোণ, বিকৃতি, পয়সনের অনুপাত।"
+      }
+    }
+  ]
+}

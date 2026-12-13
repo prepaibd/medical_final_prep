@@ -1,0 +1,358 @@
+{
+ "chapter_id": "bangladesh_ch06",
+ "chapter_title": "মুক্তযুদ্ধ পরবর্তী রাজনৈতিক পট পরিবর্তন",
+ "paper": "বাংলাদেশ বিষয়াবলি",
+ "facts": [
+  {
+   "fact_id": "০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "চট্টগ্রামে শাহাদাত বরণকারী জুলাই শহীদ → ওয়াসিম আকরাম। [MAT: 25-26]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বৈষম্য বিরোধী আন্দোলন চলাকালে আবু সাঈদ শহীদ হন → ১৬ জুলাই ২০২৪। [MAT: 24-25]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নব্বই এর গণঅভ্যুত্থানের নায়ক ডাঃ শামসুল আলম খান মিলন শহীদ হন → ২৭ নভেম্বর ১৯৯০। [DAT: 24-25]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নৃশংস ঐতিহাসিক জেলহত্যার ঘটনা ঘটে → ১৯৭৫ সালের ৩ নভেম্বর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৪ এর গণঅভ্যুত্থানে শহীদ 'মুগ্ধ' এর পূর্ণ নাম → মীর মাহফুজুর রহমান। [DAT: 24-25]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জুলাই বিপ্লবের শহীদ আবু সাঈদ যে বিশ্ববিদ্যালয়ের ছাত্র ছিলেন → বেগম রোকেয়া বিশ্ববিদ্যালয় [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিগত অন্তর্বর্তীকালীন সরকার গঠিত হয় → ৮ আগস্ট ২০২৪। [BCS: 48th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জুলাই শহিদ দিবস → ১৬ জুলাই। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিগত অন্তর্বর্তী সরকারের প্রধান উপদেষ্টা শপথ গ্রহণ করেন → ২০২৪ সালের ৮ আগস্ট। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে মোট জরুরি অবস্থা জারি করা হয়েছে → ৫ বার। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯৭৫ সালে একদলীয় শাসন ব্যবস্থায় নিষিদ্ধ ছিল → দৈনিক গণকণ্ঠ। (দৈনিক বাংলা, দৈনিক ইত্তেফাক, বাংলাদেশ টাইমস ও বাংলাদশ অবজার্ভার চালু ছিলো)। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে প্রথম গণভোট হয় → ৩০ মে, ১৯৭৭ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জিয়াউর রহমান আনুষ্ঠানিকভাবে রাষ্ট্রপতি পদে আসীন হন → ১৯৭৭ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯৭৭ সালে দেশে পুনরায় বহুদলীয় গণতন্ত্র চালু করেন → জিয়াউর রহমান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জিয়াউর রহমান স্বাধীনতা পুরস্কার পান → ২০০৩ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জিয়াউর রহমান শহীদ হন → ১৯৮১ সালের ৩০ মে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "৯০-এর গণঅভুত্থানে এরশাদের পতন হয় → ৬ ডিসেম্বর ১৯৯০।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "৯০-এর গণঅভ্যুত্থানের শহিদ → নূর হোসেন (১০ নভেম্বর ১৯৮৭)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম নারী প্রধানমন্ত্রী → বেগম খালেদা জিয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মুসলিম বিশ্বের ২য় নারী প্রধানমন্ত্রী → বেগম খালেদা জিয়া (১ম-বেনজীর ভুট্টো)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "খালেদা জিয়া মৃত্যুবরণ করেন → ৩০ ডিসেম্বর ২০২৫ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ক্ষুদ্র-নৃগোষ্ঠীদের জন্য কোটা বরাদ্দ দেয়া হয় → ১৯৮৫ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মুক্তিযোদ্ধাদের সন্তানদের জন্য কোটা বরাদ্দ দেয়া হয়েছিল → ১৯৯৭।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মুক্তিযোদ্ধাদের নাতি-নাতনিদের জন্য কোটা বরাদ্দ দেয়া হয় → ২০১১ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রতিবন্ধীদের জন্য কোটা বরাদ্দ দেয়া হয় → ২০১২ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সংবিধানের যে অনুচ্ছেদে পিছিয়ে পড়া জনগোষ্ঠীকে মূলধারায় যুক্ত করতে বিশেষ সুবিধা প্রদানের কথা বলা হয়েছে → ২৯ (৩) (ক)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "শহীদ আবু সাঈদ যে বিভাগের ছাত্র ছিলেন → ইংরেজি (বেগম রোকেয়া বিশ্ববিদ্যালয়)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জুলাই গণঅভ্যুত্থানে শহীদ আবু সাঈদকে নিয়ে অঙ্কিত শিল্পকর্মের নাম → উদ্যত মর্মাশির (শিল্পী- শহীদ কবির)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মীর মুগ্ধ যে বিশ্ববিদ্যালয়ের শিক্ষার্থী ছিলেন → খুলনা বিশ্ববিদ্যালয়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনাল (বিইউপি) এর ছাত্র মীর মাহফুজুর রহমান মুগ্ধ শহিদ হন → ১৮ জুলাই ২০২৪।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জুলাই আন্দোলনের সর্বকনিষ্ঠ শহীদ → আবদুল আহাদ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'জুলাই শহীদ স্মৃতি ফাউন্ডেশন' গঠিত হয় → ১০ সেপ্টেম্বর ২০২৪।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাবির কেন্দ্রীয় গ্রন্থাগারের সামনে 'বৈষম্যবিরোধী ছাত্র আন্দোলন' নামে সংগঠন সৃষ্টি হয় → ১ জুলাই ২০২৪।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সরকারের পদত্যাগের এক দফা দাবি ঘোষণা দেওয়া হয়েছিলো → ৩ আগস্ট।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জুলাই গণঅভ্যুত্থানের গ্রাফিতি ও দেয়াল চিত্রের সংকলনের নাম → দ্য আর্ট অব ট্রায়াম্ফ (The Art of Triumph)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জুলাই গণঅভ্যুত্থান স্মৃতি জাদুঘর অবস্থিত → গণভবন (শেরে বাংলা নগর)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জুলাই শহীদ স্মৃতি স্তম্ভ অবস্থিত → ঢাকা বিশ্ববিদ্যালয়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-01",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "ক্ষুদ্র-নৃ-গোষ্ঠীদের জন্য কোটা বরাদ্দ হয় ১৯৮৫ সালে; মুক্তিযোদ্ধার সন্তানদের জন্য কোটা বরাদ্দ হয় ১৯৯৭ সালে; প্রতিবন্ধীদের জন্য কোটা বরাদ্দ হয় ২০১২ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-02",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "জুলাই শহিদ দিবস- ১৬ জুলাই অন্যদিকে জুলাই গণঅভ্যুত্থান দিবস- ৫ আগস্ট।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  }
+ ]
+}

@@ -1,0 +1,2452 @@
+{
+  "chapter_id": "bangladesh_ch03",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "বাংলাদেশ বিষয়াবলি",
+  "chapter_no": 3,
+  "chapter_title": "ইউরোপীয়দের আগমন ও ব্রিটিশ শাসন",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_bangladesh_ch03_01",
+      "type": "single",
+      "question": "পলাশির যুদ্ধ কবে সংঘটিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৩ জুন ১৭৫৭",
+        "b": "২৩ জুন ১৭৬৫",
+        "c": "২৩ জুলাই ১৭৫৭",
+        "d": "২৩ জুন ১৭৬৪"
+      },
+      "answer": "a",
+      "explanation": "পলাশির যুদ্ধ হয় ২৩ জুন ১৭৫৭ সালে।",
+      "exam_tags": [
+        "MAT: 25-26",
+        "BCS: 39th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "০১",
+        "raw_fact": "পলাশির যুদ্ধ হয় → ২৩ জুন ১৭৫৭ সালে। [MAT: 25-26; BCS: 39th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_02",
+      "type": "single",
+      "question": "ইউরোপীয় বণিকদের মধ্যে প্রথম বাংলায় এসেছিল কারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডাচ",
+        "b": "ইংরেজ",
+        "c": "ফরাসি",
+        "d": "পর্তুগিজ"
+      },
+      "answer": "d",
+      "explanation": "ইউরোপীয় বণিকদের মধ্যে প্রথম বাংলায় এসেছিল পর্তুগিজরা।",
+      "exam_tags": [
+        "MAT: 22-23",
+        "BCS: 40th",
+        "BCS: 16th",
+        "BCS: 10th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "০২",
+        "raw_fact": "ইউরোপীয় বণিকদের মধ্যে প্রথম বাংলায় এসেছিলেন → পর্তুগিজ। [MAT: 22-23; BCS: 40th, 16th, 10th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_03",
+      "type": "single",
+      "question": "লর্ড কর্নওয়ালিস ব্রিটিশ ভারতের গভর্নর জেনারেল হওয়ার পূর্বে কী ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পলাশির যুদ্ধে ইংরেজ বাহিনীর প্রধান",
+        "b": "ওয়াটারলু যুদ্ধে ব্রিটিশ বাহিনীর প্রধান",
+        "c": "যুক্তরাষ্ট্রের স্বাধীনতা যুদ্ধে ব্রিটিশ বাহিনীর প্রধান",
+        "d": "ক্রিমিয়ার যুদ্ধে ব্রিটিশ বাহিনীর প্রধান"
+      },
+      "answer": "c",
+      "explanation": "গভর্নর জেনারেল হওয়ার পূর্বে লর্ড কর্নওয়ালিস যুক্তরাষ্ট্রের স্বাধীনতা যুদ্ধে ব্রিটিশ বাহিনীর প্রধান ছিলেন।",
+      "exam_tags": [
+        "BCS: 49th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "০৩",
+        "raw_fact": "লর্ড কর্নওয়ালিস ব্রিটিশ ভারতের গভর্নর জেনারেল হওয়ার পূর্বে → যুক্তরাষ্ট্রের স্বাধীনতা যুদ্ধে ব্রিটিশ বাহিনীর প্রধান। [BCS: 49th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_04",
+      "type": "single",
+      "question": "আশিস নন্দী, শশী থারুর প্রমুখ লেখকের মতে দ্বি-জাতি তত্ত্বের প্রথম প্রবক্তা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইন্ডিয়ান ন্যাশনাল কংগ্রেস",
+        "b": "ব্রাহ্ম সমাজ",
+        "c": "মোহামেডান লিটারেরি সোসাইটি",
+        "d": "মুসলিম লীগ"
+      },
+      "answer": "d",
+      "explanation": "আশিস নন্দী, শশী থারুর প্রমুখ লেখকের মতে দ্বি-জাতি তত্ত্বের প্রথম প্রবক্তা মুসলিম লীগ।",
+      "exam_tags": [
+        "BCS: 49th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "০৪",
+        "raw_fact": "আশিস নন্দী, শশী থারুর প্রমুখ লেখকের মতে দ্বি জাতি তত্ত্বের প্রথম প্রবক্তা → মুসলিম লীগ। [BCS: 49th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_05",
+      "type": "single",
+      "question": "ভারতে আসার জলপথ আবিষ্কার করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভাস্কো-ডা-গামা",
+        "b": "ক্রিস্টোফার কলম্বাস",
+        "c": "ফার্দিনান্দ ম্যাগেলান",
+        "d": "বার্থোলোমিউ দিয়াজ"
+      },
+      "answer": "a",
+      "explanation": "ভারতে আসার জলপথ আবিষ্কার করেন ভাস্কো-ডা-গামা।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "০৫",
+        "raw_fact": "ভারতে আসার জলপথ আবিষ্কার করেন → ভাস্কো-ডা-গামা। [BCS: 48th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_06",
+      "type": "single",
+      "question": "ব্রিটিশ ভারতের রাজধানী কলকাতা থেকে দিল্লিতে স্থানান্তরিত হয় কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯১১ সালে",
+        "b": "১৯১২ সালে",
+        "c": "১৯০৫ সালে",
+        "d": "১৯০৬ সালে"
+      },
+      "answer": "b",
+      "explanation": "ব্রিটিশ ভারতের রাজধানী কলকাতা থেকে দিল্লিতে স্থানান্তরিত হয় ১৯১২ সালে।",
+      "exam_tags": [
+        "BCS: 41st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "০৬",
+        "raw_fact": "ব্রিটিশ ভারতের রাজধানী কলকাতা থেকে দিল্লিতে স্থানান্তরিত হয় → ১৯১২ সালে। [BCS: 41st]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_07",
+      "type": "multiple_completion",
+      "question": "লর্ড ক্যানিং ভারত উপমহাদেশে প্রথম চালু করেন—",
+      "statements": [
+        "i. পুলিশ ব্যবস্থা",
+        "ii. কাগজের নোট",
+        "iii. আদমশুমারি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "লর্ড ক্যানিং উপমহাদেশে প্রথম পুলিশ ব্যবস্থা ও কাগজের নোট চালু করেন।",
+      "exam_tags": [
+        "BCS: 35th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "০৭",
+        "raw_fact": "লর্ড ক্যানিং ভারত উপমহাদেশে প্রথম চালু করেন → পুলিশ ব্যবস্থা, কাগজের নোট। [BCS: 35th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_08",
+      "type": "multiple_completion",
+      "question": "চিরস্থায়ী বন্দোবস্ত সম্পর্কে—",
+      "statements": [
+        "i. এটি ১৭৯৩ খ্রিস্টাব্দে প্রবর্তিত হয়",
+        "ii. এর প্রবর্তক লর্ড কর্নওয়ালিস",
+        "iii. এর প্রবর্তক লর্ড ওয়ারেন হেস্টিংস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "চিরস্থায়ী বন্দোবস্ত ১৭৯৩ খ্রিস্টাব্দে লর্ড কর্নওয়ালিস প্রবর্তন করেন।",
+      "exam_tags": [
+        "BCS: 34th",
+        "BCS: 10th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "০৮",
+        "raw_fact": "চিরস্থায়ী বন্দোবস্ত প্রবর্তন করা হয় → ১৭৯৩ খ্রি. (প্রবর্তক লর্ড কর্নওয়ালিস)। [BCS: 34th, 10th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_09",
+      "type": "single",
+      "question": "ব্রিটিশ ভারতের শেষ ভাইসরয় কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লর্ড ওয়াভেল",
+        "b": "লর্ড ক্যানিং",
+        "c": "লর্ড মাউন্টব্যাটেন",
+        "d": "লর্ড কার্জন"
+      },
+      "answer": "c",
+      "explanation": "ব্রিটিশ ভারতের শেষ ভাইসরয় ছিলেন লর্ড মাউন্টব্যাটেন।",
+      "exam_tags": [
+        "BCS: 29th",
+        "BCS: 16th",
+        "BCS: 10th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "০৯",
+        "raw_fact": "ব্রিটিশ ভারতের শেষ ভাইসরয় ছিলেন → লর্ড মাউন্টব্যাটেন। [BCS: 29th, 16th, 10th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_10",
+      "type": "single",
+      "question": "ইংরেজ ইস্ট-ইন্ডিয়া কোম্পানি বাংলা, বিহার ও উড়িষ্যার দেওয়ানী লাভ করে কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৭৫৭ সালে",
+        "b": "১৭৭২ সালে",
+        "c": "১৭৯৩ সালে",
+        "d": "১৭৬৫ সালে"
+      },
+      "answer": "d",
+      "explanation": "ইস্ট-ইন্ডিয়া কোম্পানি ১৭৬৫ সালে বাংলা, বিহার ও উড়িষ্যার দেওয়ানী লাভ করে।",
+      "exam_tags": [
+        "BCS: 24th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "১০",
+        "raw_fact": "ইংরেজ ইস্ট-ইন্ডিয়া কোম্পানি বাংলা, বিহার ও উড়িষ্যার দেওয়ানী লাভ করেন → ১৭৬৫ সালে। [BCS: 24th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_11",
+      "type": "single",
+      "question": "১৯০৫ সালে নবগঠিত প্রদেশের প্রথম লেফটেন্যান্ট গভর্নর কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যামফিল্ড ফুলার",
+        "b": "স্যার এফ বারোজ",
+        "c": "স্যার ল্যান্সলট হেয়ার",
+        "d": "লর্ড কার্জন"
+      },
+      "answer": "a",
+      "explanation": "১৯০৫ সালে নবগঠিত প্রদেশের প্রথম লেফটেন্যান্ট গভর্নর ছিলেন ব্যামফিল্ড ফুলার।",
+      "exam_tags": [
+        "BCS: 15th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "১১",
+        "raw_fact": "১৯০৫ সালে নবগঠিত প্রদেশের প্রথম লেফটেন্যান্ট গভর্নর ছিলেন → ব্যামফিল্ড ফুলার। [BCS: 15th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_12",
+      "type": "single",
+      "question": "ভারতে 'বর্গী' নামে পরিচিত ছিল কারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পর্তুগিজরা",
+        "b": "মারাঠারা",
+        "c": "ওলন্দাজরা",
+        "d": "শিখরা"
+      },
+      "answer": "b",
+      "explanation": "ভারতে মারাঠারা 'বর্গী' নামে পরিচিত ছিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "১২",
+        "raw_fact": "ভারতে 'বর্গী' নামে পরিচিত ছিল → মারাঠারা।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_13",
+      "type": "single",
+      "question": "'ফিরিঙ্গি' বলা হয় কাদের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ওলন্দাজদের",
+        "b": "দিনেমারদের",
+        "c": "পর্তুগিজদের",
+        "d": "মারাঠাদের"
+      },
+      "answer": "c",
+      "explanation": "পর্তুগিজদের ফিরিঙ্গি বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "১৩",
+        "raw_fact": "ফিরিঙ্গি বলা হয় → পর্তুগিজদের।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_14",
+      "type": "single",
+      "question": "পর্তুগিজ জলদস্যুদের কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বর্গী",
+        "b": "ফিরিঙ্গি",
+        "c": "দিনেমার",
+        "d": "হার্মাদ"
+      },
+      "answer": "d",
+      "explanation": "পর্তুগিজ জলদস্যুদের হার্মাদ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "১৪",
+        "raw_fact": "পর্তুগিজ জলদস্যুদের বলা হয় → হার্মাদ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_15",
+      "type": "single",
+      "question": "'ডাচ' নামে পরিচিত কোন দেশের অধিবাসীরা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নেদারল্যান্ডস",
+        "b": "ডেনমার্ক",
+        "c": "পর্তুগাল",
+        "d": "ফ্রান্স"
+      },
+      "answer": "a",
+      "explanation": "নেদারল্যান্ডসের অধিবাসীরা ডাচ নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "১৫",
+        "raw_fact": "ডাচ নামে পরিচিত → নেদারল্যান্ডস।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_16",
+      "type": "single",
+      "question": "'দিনেমার' বলা হয় কোন দেশের অধিবাসীদের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নেদারল্যান্ডস",
+        "b": "ডেনমার্ক",
+        "c": "পর্তুগাল",
+        "d": "ফ্রান্স"
+      },
+      "answer": "b",
+      "explanation": "ডেনমার্কের অধিবাসীদের দিনেমার বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "১৬",
+        "raw_fact": "দিনেমার বলা হয় → ডেনমার্ক।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_17",
+      "type": "single",
+      "question": "কলকাতা নগরী প্রতিষ্ঠা করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লর্ড ক্লাইভ",
+        "b": "ওয়ারেন হেস্টিংস",
+        "c": "জব চার্নক",
+        "d": "লর্ড কর্নওয়ালিস"
+      },
+      "answer": "c",
+      "explanation": "কলকাতা নগরী প্রতিষ্ঠা করেন জব চার্নক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "১৭",
+        "raw_fact": "কলকাতা নগরী প্রতিষ্ঠা করেন → জব চার্নক।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_18",
+      "type": "single",
+      "question": "ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানি কোন মুঘল সম্রাটের কাছ থেকে বাংলার দিওয়ানি লাভ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাহাদুর শাহ জাফর",
+        "b": "ফররুখশিয়ার",
+        "c": "আওরঙ্গজেব",
+        "d": "দ্বিতীয় শাহ আলম"
+      },
+      "answer": "d",
+      "explanation": "ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানি মুঘল সম্রাট দ্বিতীয় শাহ আলমের কাছ থেকে বাংলার দিওয়ানি লাভ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "১৮",
+        "raw_fact": "ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানি যে মুঘল সম্রাটের কাছ থেকে বাংলার দিওয়ানি লাভ করে → দ্বিতীয় শাহ আলম।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_19",
+      "type": "single",
+      "question": "ইংল্যান্ডে ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানি গঠিত হয় কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬০০ সালে",
+        "b": "১৬০২ সালে",
+        "c": "১৬৬৪ সালে",
+        "d": "১৬৫১ সালে"
+      },
+      "answer": "a",
+      "explanation": "ইংল্যান্ডে ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানি গঠিত হয় ১৬০০ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "১৯",
+        "raw_fact": "ইংল্যান্ডে ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানি গঠিত হয় → ১৬০০ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_20",
+      "type": "single",
+      "question": "ভারতবর্ষে 'ইস্ট ইন্ডিয়া কোম্পানি'র শাসন প্রাতিষ্ঠানিকভাবে শেষ হয় কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৮৫৭ সালে",
+        "b": "১৮৫৮ সালে",
+        "c": "১৮৬০ সালে",
+        "d": "১৭৮৪ সালে"
+      },
+      "answer": "b",
+      "explanation": "ভারতবর্ষে ইস্ট ইন্ডিয়া কোম্পানির শাসন প্রাতিষ্ঠানিকভাবে শেষ হয় ১৮৫৮ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "২০",
+        "raw_fact": "ভারতবর্ষে 'ইস্ট ইন্ডিয়া কোম্পানি'র শাসন প্রাতিষ্ঠানিকভাবে শেষ হয় → ১৮৫৮ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_21",
+      "type": "multiple_completion",
+      "question": "উপমহাদেশে প্রথম আদমশুমারি সম্পর্কে—",
+      "statements": [
+        "i. এটি প্রচলন করেন লর্ড ক্যানিং",
+        "ii. এটি প্রচলিত হয় ১৮৭২ সালে",
+        "iii. এটি প্রচলন করেন লর্ড মেয়ো"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "উপমহাদেশে প্রথম আদমশুমারি প্রচলন করেন লর্ড মেয়ো (১৮৭২)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "২১",
+        "raw_fact": "উপমহাদেশে প্রথম আদমশুমারি প্রচলন করেন → লর্ড মেয়ো (১৮৭২)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_22",
+      "type": "single",
+      "question": "সতীদাহ প্রথা বিলোপ করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লর্ড ডালহৌসি",
+        "b": "লর্ড কর্নওয়ালিস",
+        "c": "লর্ড উইলিয়াম বেন্টিঙ্ক",
+        "d": "লর্ড ক্যানিং"
+      },
+      "answer": "c",
+      "explanation": "লর্ড উইলিয়াম বেন্টিঙ্ক ১৮২৯ সালে সতীদাহ প্রথা বিলোপ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "২২",
+        "raw_fact": "সতীদাহ প্রথা বিলোপ করেন → লর্ড উইলিয়াম বেন্টিঙ্ক (১৮২৯)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_23",
+      "type": "single",
+      "question": "তিতুমীরের বাঁশের কেল্লা ধ্বংস হয় কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৮২৯ সালে",
+        "b": "১৮৫৭ সালে",
+        "c": "১৮৬০ সালে",
+        "d": "১৮৩১ সালে"
+      },
+      "answer": "d",
+      "explanation": "তিতুমীরের বাঁশের কেল্লা ধ্বংস হয় ১৮৩১ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "২৩",
+        "raw_fact": "তিতুমীরের বাঁশের কেল্লা ধ্বংস হয় → ১৮৩১ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_24",
+      "type": "single",
+      "question": "ফোর্ট উইলিয়াম কলেজ প্রতিষ্ঠিত হয় কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৮০০ সালে",
+        "b": "১৭৮৪ সালে",
+        "c": "১৭৯৩ সালে",
+        "d": "১৮২৯ সালে"
+      },
+      "answer": "a",
+      "explanation": "ফোর্ট উইলিয়াম কলেজ প্রতিষ্ঠিত হয় ১৮০০ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "২৪",
+        "raw_fact": "ফোর্ট উইলিয়াম কলেজ প্রতিষ্ঠিত হয় → ১৮০০ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_25",
+      "type": "single",
+      "question": "স্বাধীন ভারতের প্রথম গভর্নর জেনারেল কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চক্রবর্তী রাজাগোপালাচারী",
+        "b": "লর্ড মাউন্টব্যাটেন",
+        "c": "মোহাম্মদ আলী জিন্নাহ",
+        "d": "লর্ড ওয়াভেল"
+      },
+      "answer": "b",
+      "explanation": "স্বাধীন ভারতের প্রথম গভর্নর জেনারেল ছিলেন লর্ড মাউন্টব্যাটেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "২৫",
+        "raw_fact": "স্বাধীন ভারতের প্রথম গভর্নর জেনারেল ছিলেন → লর্ড মাউন্টব্যাটেন।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_26",
+      "type": "single",
+      "question": "ব্রিটিশ পার্লামেন্টে 'ভারত শাসন আইন' পাশ হয় কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৭৭৩ সালে",
+        "b": "১৭৯৩ সালে",
+        "c": "১৭৮৪ সালে",
+        "d": "১৭৬৫ সালে"
+      },
+      "answer": "c",
+      "explanation": "ব্রিটিশ পার্লামেন্টে ভারত শাসন আইন পাশ হয় ১৭৮৪ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "২৬",
+        "raw_fact": "ব্রিটিশ পার্লামেন্টে 'ভারত শাসন আইন' পাশ হয় → ১৭৮৪ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_27",
+      "type": "single",
+      "question": "ভারতবর্ষে প্রথম ভাইসরয় নিযুক্ত হয়েছিলেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লর্ড ডালহৌসি",
+        "b": "লর্ড মেয়ো",
+        "c": "লর্ড মাউন্টব্যাটেন",
+        "d": "লর্ড ক্যানিং"
+      },
+      "answer": "d",
+      "explanation": "ভারতবর্ষে প্রথম ভাইসরয় নিযুক্ত হয়েছিলেন লর্ড ক্যানিং।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "২৭",
+        "raw_fact": "ভারতবর্ষে প্রথম ভাইসরয় নিযুক্ত হয়েছিলেন → লর্ড ক্যানিং।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_28",
+      "type": "single",
+      "question": "পর্তুগিজ নাবিক ভাস্কো-দা-গামা ভারতে পৌঁছেন কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৪৯৮ সালে",
+        "b": "১৪৯২ সালে",
+        "c": "১৪৮৮ সালে",
+        "d": "১৫০২ সালে"
+      },
+      "answer": "a",
+      "explanation": "পর্তুগিজ নাবিক ভাস্কো-দা-গামা ১৪৯৮ সালে ভারতে পৌঁছেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "২৮",
+        "raw_fact": "পর্তুগিজ নাবিক ভাস্কো-দা-গামা ভারত পৌঁছেন → ১৪৯৮ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_29",
+      "type": "single",
+      "question": "'স্বত্ব-বিলোপ নীতি' কোন গভর্নর জেনারেলের আমলে প্রণীত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লর্ড ক্যানিং",
+        "b": "লর্ড ডালহৌসি",
+        "c": "লর্ড উইলিয়াম বেন্টিঙ্ক",
+        "d": "লর্ড কর্নওয়ালিস"
+      },
+      "answer": "b",
+      "explanation": "স্বত্ব-বিলোপ নীতি লর্ড ডালহৌসির আমলে প্রণীত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "২৯",
+        "raw_fact": "'স্বত্ব-বিলোপ নীতি' যে গভর্নর জেনারেলের আমলে প্রণীত হয় → লর্ড ডালহৌসি।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_30",
+      "type": "single",
+      "question": "ইউরোপীয়দের মধ্যে সর্বশেষে ভারতে এসেছিল কারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পর্তুগিজরা",
+        "b": "ওলন্দাজরা",
+        "c": "ফরাসিরা",
+        "d": "দিনেমাররা"
+      },
+      "answer": "c",
+      "explanation": "ইউরোপীয়দের মধ্যে সর্বশেষে ভারতে এসেছিল ফরাসিরা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৩০",
+        "raw_fact": "ইউরোপীয়দের মধ্যে সর্বশেষে ভারতে এসেছিল → ফরাসিরা।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_31",
+      "type": "single",
+      "question": "ফরায়েজী আন্দোলনের নেতা কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাজী মুহাম্মদ মহসীন",
+        "b": "তিতুমীর",
+        "c": "ফকির মজনু শাহ",
+        "d": "হাজী শরীয়তউল্লাহ"
+      },
+      "answer": "d",
+      "explanation": "ফরায়েজী আন্দোলনের নেতা ছিলেন হাজী শরীয়তউল্লাহ।",
+      "exam_tags": [
+        "BCS: 24th",
+        "BCS: 21st",
+        "BCS: 20th",
+        "BCS: 15th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৩১",
+        "raw_fact": "ফরায়েজী আন্দোলনের নেতা ছিলেন → হাজী শরীয়তউল্লাহ। [BCS: 24th, 21st, 20th, 15th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_32",
+      "type": "single",
+      "question": "'জমি থেকে খাজনা আদায় আল্লাহর আইনের পরিপন্থী'—এ ঘোষণা দিয়েছিলেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুদু মিয়া",
+        "b": "হাজী শরীয়তউল্লাহ",
+        "c": "তিতুমীর",
+        "d": "ফকির মজনু শাহ"
+      },
+      "answer": "a",
+      "explanation": "'জমি থেকে খাজনা আদায় আল্লাহর আইনের পরিপন্থী'—এ ঘোষণা দিয়েছিলেন দুদু মিয়া।",
+      "exam_tags": [
+        "BCS: 14th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৩২",
+        "raw_fact": "'জমি থেকে খাজনা আদায় আল্লাহর আইনের পরিপন্থী'- ঘোষণা দিয়েছিলেন → দুদু মিয়া। [BCS: 14th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_33",
+      "type": "single",
+      "question": "বাংলায় ব্রিটিশ-বিরোধী প্রথম সশস্ত্র প্রতিরোধ আন্দোলন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফরায়েজী আন্দোলন",
+        "b": "ফকির সন্ন্যাসী বিদ্রোহ",
+        "c": "নীল বিদ্রোহ",
+        "d": "তেভাগা আন্দোলন"
+      },
+      "answer": "b",
+      "explanation": "বাংলায় ব্রিটিশ-বিরোধী প্রথম সশস্ত্র প্রতিরোধ আন্দোলন ফকির সন্ন্যাসী বিদ্রোহ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৩৩",
+        "raw_fact": "বাংলায় ব্রিটিশ-বিরোধী প্রথম সশস্ত্র প্রতিরোধ আন্দোলন → ফকির সন্ন্যাসী বিদ্রোহ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_34",
+      "type": "single",
+      "question": "ঢাকায় ১৮৫৭ সালের সিপাহী বিদ্রোহের স্মৃতিজড়িত স্থান কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোহরাওয়ার্দী উদ্যান",
+        "b": "রমনা পার্ক",
+        "c": "বাহাদুরশাহ পার্ক",
+        "d": "লালবাগ কেল্লা"
+      },
+      "answer": "c",
+      "explanation": "ঢাকায় ১৮৫৭ সালের সিপাহী বিদ্রোহের স্মৃতিজড়িত স্থান বাহাদুরশাহ পার্ক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৩৪",
+        "raw_fact": "ঢাকায় ১৮৫৭ সালের সিপাহী বিদ্রোহের স্মৃতিজড়িত স্থান → বাহাদুরশাহ পার্ক।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_35",
+      "type": "single",
+      "question": "তেভাগা আন্দোলনের নেত্রী কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রীতিলতা ওয়াদ্দেদার",
+        "b": "কল্পনা দত্ত",
+        "c": "বেগম রোকেয়া",
+        "d": "ইলা মিত্র"
+      },
+      "answer": "d",
+      "explanation": "তেভাগা আন্দোলনের নেত্রী ছিলেন ইলা মিত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৩৫",
+        "raw_fact": "তেভাগা আন্দোলনের নেত্রী → ইলা মিত্র।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_36",
+      "type": "single",
+      "question": "মজনুশাহ কোন আন্দোলনের নেতা ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফকির সন্ন্যাসী আন্দোলন",
+        "b": "ফরায়েজী আন্দোলন",
+        "c": "নীল বিদ্রোহ",
+        "d": "তেভাগা আন্দোলন"
+      },
+      "answer": "a",
+      "explanation": "মজনুশাহ ছিলেন ফকির সন্ন্যাসী আন্দোলনের নেতা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৩৬",
+        "raw_fact": "মজনুশাহ ছিলেন → ফকির সন্ন্যাসী আন্দোলনের নেতা।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_37",
+      "type": "single",
+      "question": "১৮৫৭ খ্রিস্টাব্দের প্রথম স্বাধীনতা সংগ্রামে নেতৃত্ব দেন কোন মুঘল সম্রাট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্বিতীয় শাহ আলম",
+        "b": "বাহাদুর শাহ জাফর",
+        "c": "দ্বিতীয় আকবর শাহ",
+        "d": "আওরঙ্গজেব"
+      },
+      "answer": "b",
+      "explanation": "১৮৫৭ খ্রিস্টাব্দের প্রথম স্বাধীনতা সংগ্রামে নেতৃত্ব দেন মুঘল সম্রাট বাহাদুর শাহ জাফর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৩৭",
+        "raw_fact": "১৮৫৭ খ্রি. প্রথম স্বাধীনতা সংগ্রামে নেতৃত্ব দেন মুঘল সম্রাট → বাহাদুর শাহ জাফর।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_38",
+      "type": "single",
+      "question": "নীল বিদ্রোহ কী ধরনের আন্দোলন ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শ্রমিক আন্দোলন",
+        "b": "সিপাহী আন্দোলন",
+        "c": "কৃষক আন্দোলন",
+        "d": "ধর্মীয় সংস্কার আন্দোলন"
+      },
+      "answer": "c",
+      "explanation": "নীল বিদ্রোহ ছিল একটি কৃষক আন্দোলন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৩৮",
+        "raw_fact": "নীল বিদ্রোহ ছিল → কৃষক আন্দোলন।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_39",
+      "type": "single",
+      "question": "১৮৫৭ খ্রিস্টাব্দের মহাবিদ্রোহের পর বাংলায় মুসলমান জাগরণে নেতৃত্ব দেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্যার সৈয়দ আহমদ খান",
+        "b": "হাজী মুহাম্মদ মহসীন",
+        "c": "নওয়াব স্যার সলিমুল্লাহ",
+        "d": "নবাব আবদুল লতিফ"
+      },
+      "answer": "d",
+      "explanation": "১৮৫৭ সালের মহাবিদ্রোহের পর বাংলায় মুসলমান জাগরণে নেতৃত্ব দেন নবাব আবদুল লতিফ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৩৯",
+        "raw_fact": "১৮৫৭ খ্রি. মহাবিদ্রোহের পর বাংলায় মুসলমান জাগরণে নেতৃত্ব দেন → নবাব আবদুল লতিফ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_40",
+      "type": "single",
+      "question": "১৮৫৭ সালের মহাবিদ্রোহের সময় কাকে কারাগারে বন্দি রাখা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুদু মিয়াকে",
+        "b": "তিতুমীরকে",
+        "c": "হাজী শরীয়তউল্লাহকে",
+        "d": "ফকির মজনু শাহকে"
+      },
+      "answer": "a",
+      "explanation": "১৮৫৭ সালের মহাবিদ্রোহের সময় দুদু মিয়াকে কারাগারে বন্দি রাখা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৪০",
+        "raw_fact": "১৮৫৭ মহাবিদ্রোহের সময় কারাগারে বন্দি রাখা হয় → দুদু মিয়াকে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_41",
+      "type": "single",
+      "question": "ঢাকায় সিপাহী বিদ্রোহের নেতৃত্ব দেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মঙ্গল পান্ডে",
+        "b": "সিপাহী রজব আলী",
+        "c": "দুদু মিয়া",
+        "d": "তিতুমীর"
+      },
+      "answer": "b",
+      "explanation": "ঢাকায় সিপাহী বিদ্রোহের নেতৃত্ব দেন সিপাহী রজব আলী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৪১",
+        "raw_fact": "ঢাকায় সিপাহী বিদ্রোহের নেতৃত্ব দেন → সিপাহী রজব আলী।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_42",
+      "type": "single",
+      "question": "সিপাহী বিদ্রোহের সময় ভারতের গভর্নর জেনারেল কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লর্ড ডালহৌসি",
+        "b": "লর্ড মেয়ো",
+        "c": "লর্ড ক্যানিং",
+        "d": "লর্ড উইলিয়াম বেন্টিঙ্ক"
+      },
+      "answer": "c",
+      "explanation": "সিপাহী বিদ্রোহের সময় ভারতের গভর্নর জেনারেল ছিলেন লর্ড ক্যানিং।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৪২",
+        "raw_fact": "সিপাহী বিদ্রোহের সময় ভারতের গভর্নর জেনারেল → লর্ড ক্যানিং।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_43",
+      "type": "single",
+      "question": "'আলীগড় আন্দোলন' পরিচালনা করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সৈয়দ আমীর আলী",
+        "b": "নওয়াব আবদুল লতিফ",
+        "c": "আল্লামা ইকবাল",
+        "d": "স্যার সৈয়দ আহমদ খান"
+      },
+      "answer": "d",
+      "explanation": "আলীগড় আন্দোলন পরিচালনা করেন স্যার সৈয়দ আহমদ খান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৪৩",
+        "raw_fact": "'আলীগড় আন্দোলন' পরিচালনা করেন → স্যার সৈয়দ আহমদ খান।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_44",
+      "type": "single",
+      "question": "'The Spirit of Islam' গ্রন্থটির লেখক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সৈয়দ আমীর আলী",
+        "b": "স্যার সৈয়দ আহমদ খান",
+        "c": "আল্লামা ইকবাল",
+        "d": "নওয়াব আবদুল লতিফ"
+      },
+      "answer": "a",
+      "explanation": "'The Spirit of Islam' গ্রন্থটির লেখক সৈয়দ আমীর আলী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৪৪",
+        "raw_fact": "'The Spirit of Islam' গ্রন্থটি লেখক → সৈয়দ আমীর আলী।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_45",
+      "type": "single",
+      "question": "সৈয়দ মীর নিসার আলী বাংলায় কোন নামে পরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুদু মিয়া",
+        "b": "তিতুমীর",
+        "c": "মজনু শাহ",
+        "d": "রজব আলী"
+      },
+      "answer": "b",
+      "explanation": "সৈয়দ মীর নিসার আলী বাংলায় তিতুমীর নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৪৫",
+        "raw_fact": "সৈয়দ মীর নিসার আলী বাংলায় যে নামে পরিচিত → তিতুমীর।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_46",
+      "type": "single",
+      "question": "সিপাহি বিদ্রোহের নেতা কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্ষুদিরাম",
+        "b": "তিতুমীর",
+        "c": "মঙ্গল পান্ডে",
+        "d": "ফকির মজনু শাহ"
+      },
+      "answer": "c",
+      "explanation": "সিপাহি বিদ্রোহের নেতা ছিলেন মঙ্গল পান্ডে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৪৬",
+        "raw_fact": "সিপাহি বিদ্রোহের নেতা ছিলেন → মঙ্গল পান্ডে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_47",
+      "type": "single",
+      "question": "নীল কমিশন গঠন করা হয় কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৮৫৮ সালে",
+        "b": "১৮৫৭ সালে",
+        "c": "১৮৭২ সালে",
+        "d": "১৮৬০ সালে"
+      },
+      "answer": "d",
+      "explanation": "নীল কমিশন গঠন করা হয় ১৮৬০ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৪৭",
+        "raw_fact": "নীল কমিশন গঠন করা হয় → ১৮৬০ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_48",
+      "type": "multiple_completion",
+      "question": "মাস্টারদা সূর্যসেন সম্পর্কে—",
+      "statements": [
+        "i. ১৯৩৪ সালে তাঁকে ফাঁসি দেয়া হয়",
+        "ii. তিনি স্বদেশী আন্দোলনে যুক্ত ছিলেন",
+        "iii. তিনি ১৯৩০ সালে চট্টগ্রাম অস্ত্রাগার লুণ্ঠন করেন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "স্বদেশী আন্দোলনে যুক্ত সূর্যসেন ১৯৩০ সালে চট্টগ্রাম অস্ত্রাগার লুণ্ঠন করেন এবং ১৯৩৪ সালে তাঁকে ফাঁসি দেয়া হয়।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৪৮",
+        "raw_fact": "মাস্টারদা সূর্যসেনকে ফাঁসি দেয়া হয় → ১৯৩৪ সালে (স্বদেশী আন্দোলনে যুক্ত ছিলেন)। [DAT: 23-24]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_49",
+      "type": "single",
+      "question": "'টঙ্ক (Tonk) আন্দোলন' কী ধরনের আন্দোলন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কৃষক আন্দোলন",
+        "b": "শ্রমিক আন্দোলন",
+        "c": "ভাষা আন্দোলন",
+        "d": "ধর্মীয় সংস্কার আন্দোলন"
+      },
+      "answer": "a",
+      "explanation": "টঙ্ক (Tonk) আন্দোলন একটি কৃষক আন্দোলন।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৪৯",
+        "raw_fact": "'টঙ্ক (Tonk) আন্দোলন' → কৃষক আন্দোলন। [BCS: 48th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_50",
+      "type": "single",
+      "question": "কোন মুসলিম চিন্তাবিদ প্রথম 'দ্বি-জাতি তত্ত্ব' সম্পর্কে স্পষ্ট ধারণা দেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সৈয়দ আমীর আলী",
+        "b": "আল্লামা ইকবাল",
+        "c": "নওয়াব আবদুল লতিফ",
+        "d": "নওয়াব স্যার সলিমুল্লাহ"
+      },
+      "answer": "b",
+      "explanation": "মুসলিম চিন্তাবিদ আল্লামা ইকবাল প্রথম দ্বি-জাতি তত্ত্ব সম্পর্কে স্পষ্ট ধারণা দেন।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৫০",
+        "raw_fact": "মুসলিম চিন্তাবিদ প্রথম 'দ্বি-জাতি তত্ত্ব' সম্পর্কে স্পষ্ট ধারণা দেন → আল্লামা ইকবাল। [BCS: 47th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_51",
+      "type": "single",
+      "question": "'ভারত ছাড়' আন্দোলন শুরু হয় কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯২০ সালে",
+        "b": "১৯৪০ সালে",
+        "c": "১৯৪২ সালে",
+        "d": "১৯৪৬ সালে"
+      },
+      "answer": "c",
+      "explanation": "ভারত ছাড় আন্দোলন শুরু হয় ১৯৪২ সালে।",
+      "exam_tags": [
+        "BCS: 45th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৫১",
+        "raw_fact": "'ভারত ছাড়' আন্দোলন শুরু হয় → ১৯৪২ সালে। [BCS: 45th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_52",
+      "type": "single",
+      "question": "বঙ্গভঙ্গের কারণে সৃষ্ট নতুন প্রদেশের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পূর্ব পাকিস্তান",
+        "b": "পূর্ববঙ্গ ও ত্রিপুরা",
+        "c": "পূর্ববঙ্গ ও বিহার",
+        "d": "পূর্ববঙ্গ ও আসাম"
+      },
+      "answer": "d",
+      "explanation": "১৯০৫ সালের বঙ্গভঙ্গের ফলে 'পূর্ববঙ্গ ও আসাম' প্রদেশ গঠিত হয়; ১৯১১ সালে বঙ্গভঙ্গ রদ হলে প্রদেশটি বিলুপ্ত হয়।",
+      "exam_tags": [
+        "BCS: 44th",
+        "BCS: 42nd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৫২",
+        "raw_fact": "বঙ্গভঙ্গের কারণে সৃষ্ট নতুন প্রদেশ → পূর্ববঙ্গ ও আসাম। (১৯১১ সালে) [BCS: 44th, 42nd]",
+        "section": null,
+        "author": null,
+        "correction": "পূর্ববঙ্গ ও আসাম প্রদেশ গঠিত হয় ১৯০৫ সালে; ১৯১১ সালে বঙ্গভঙ্গ রদ হলে প্রদেশটি বিলুপ্ত হয়।"
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_53",
+      "type": "single",
+      "question": "বঙ্গভঙ্গ রদ ঘোষণা করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজা পঞ্চম জর্জ",
+        "b": "লর্ড কার্জন",
+        "c": "রাজা সপ্তম এডওয়ার্ড",
+        "d": "রানী ভিক্টোরিয়া"
+      },
+      "answer": "a",
+      "explanation": "১৯১১ সালে রাজা পঞ্চম জর্জ বঙ্গভঙ্গ রদ ঘোষণা করেন।",
+      "exam_tags": [
+        "BCS: 41st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৫৩",
+        "raw_fact": "বঙ্গভঙ্গ রদ ঘোষণা করেন → রাজা পঞ্চম জর্জ (১৯১১)। [BCS: 41st]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_54",
+      "type": "single",
+      "question": "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠায় অগ্রণী ভূমিকা পালন করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নওয়াব আবদুল লতিফ",
+        "b": "নওয়াব স্যার সলিমুল্লাহ",
+        "c": "হাজী মুহাম্মদ মহসীন",
+        "d": "স্যার সৈয়দ আহমদ খান"
+      },
+      "answer": "b",
+      "explanation": "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠায় অগ্রণী ভূমিকা পালন করেন নওয়াব স্যার সলিমুল্লাহ।",
+      "exam_tags": [
+        "BCS: 41st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৫৪",
+        "raw_fact": "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠায় অগ্রণী ভূমিকা পালন করেন → নওয়াব স্যার সলিমুল্লাহ। [BCS: 41st]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_55",
+      "type": "single",
+      "question": "'কালো বরফ' উপন্যাসটির বিষয় কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুক্তিযুদ্ধ",
+        "b": "ভাষা আন্দোলন",
+        "c": "দেশভাগ",
+        "d": "পঞ্চাশের মন্বন্তর"
+      },
+      "answer": "c",
+      "explanation": "'কালো বরফ' উপন্যাসটির বিষয় দেশভাগ।",
+      "exam_tags": [
+        "BCS: 40th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৫৫",
+        "raw_fact": "'কালো বরফ' উপন্যাসটির বিষয় → দেশভাগ। [BCS: 40th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_56",
+      "type": "single",
+      "question": "১৯০৫ সালে বঙ্গভঙ্গের সময় ভারতের গভর্নর জেনারেল কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লর্ড হার্ডিঞ্জ",
+        "b": "লর্ড ক্যানিং",
+        "c": "লর্ড মেয়ো",
+        "d": "লর্ড কার্জন"
+      },
+      "answer": "d",
+      "explanation": "১৯০৫ সালে বঙ্গভঙ্গের সময় ভারতের গভর্নর জেনারেল ছিলেন লর্ড কার্জন।",
+      "exam_tags": [
+        "BCS: 40th",
+        "BCS: 29th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৫৬",
+        "raw_fact": "১৯০৫ সালে বঙ্গভঙ্গের সময় ভারতের গভর্নর জেনারেল ছিলেন → লর্ড কার্জন। [BCS: 40th, 29th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_57",
+      "type": "single",
+      "question": "ভারতের সবচেয়ে প্রাচীন রাজনৈতিক দল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইন্ডিয়ান ন্যাশনাল কংগ্রেস",
+        "b": "নিখিল ভারত মুসলিম লীগ",
+        "c": "কমিউনিস্ট পার্টি অব ইন্ডিয়া",
+        "d": "ভারতীয় জনতা পার্টি"
+      },
+      "answer": "a",
+      "explanation": "ভারতের সবচেয়ে প্রাচীন রাজনৈতিক দল ইন্ডিয়ান ন্যাশনাল কংগ্রেস (১৮৮৫)।",
+      "exam_tags": [
+        "BCS: 38th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৫৭",
+        "raw_fact": "ভারতের সবচেয়ে প্রাচীন রাজনৈতিক দল → ইন্ডিয়ান ন্যাশনাল কংগ্রেস (১৮৮৫)। [BCS: 38th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_58",
+      "type": "single",
+      "question": "বাংলায় মুসলমানদের মধ্যে আধুনিক শিক্ষা প্রচলনে অগ্রণী ভূমিকা পালন করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্যার সৈয়দ আহমদ খান",
+        "b": "নওয়াব আব্দুল লতিফ",
+        "c": "নওয়াব স্যার সলিমুল্লাহ",
+        "d": "হাজী শরীয়তউল্লাহ"
+      },
+      "answer": "b",
+      "explanation": "বাংলায় মুসলমানদের মধ্যে আধুনিক শিক্ষা প্রচলনে অগ্রণী ভূমিকা পালন করেন নওয়াব আব্দুল লতিফ।",
+      "exam_tags": [
+        "BCS: 24th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৫৮",
+        "raw_fact": "বাংলায় মুসলমানদের মধ্যে আধুনিক শিক্ষা প্রচলনে অগ্রণী ভূমিকা পালন করেন → নওয়াব আব্দুল লতিফ। [BCS: 24th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_59",
+      "type": "single",
+      "question": "কার প্রচেষ্টায় বিধবা বিবাহ আইন প্রবর্তিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজা রামমোহন রায়",
+        "b": "দেশবন্ধু চিত্তরঞ্জন দাশ",
+        "c": "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+        "d": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়"
+      },
+      "answer": "c",
+      "explanation": "ঈশ্বরচন্দ্র বিদ্যাসাগরের প্রচেষ্টায় বিধবা বিবাহ আইন প্রবর্তিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৫৯",
+        "raw_fact": "যার প্রচেষ্টায় বিধবা বিবাহ আইন প্রবর্তিত হয় → ঈশ্বরচন্দ্র বিদ্যাসাগর।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_60",
+      "type": "single",
+      "question": "'মোহামেডান লিটারেরি সোসাইটি'-এর প্রতিষ্ঠাতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সৈয়দ আমীর আলী",
+        "b": "স্যার সৈয়দ আহমদ খান",
+        "c": "নওয়াব স্যার সলিমুল্লাহ",
+        "d": "নওয়াব আবদুল লতিফ"
+      },
+      "answer": "d",
+      "explanation": "মোহামেডান লিটারেরি সোসাইটির প্রতিষ্ঠাতা নওয়াব আবদুল লতিফ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৬০",
+        "raw_fact": "'মোহামেডান লিটারেরি সোসাইটি' এর প্রতিষ্ঠাতা → নওয়াব আবদুল লতিফ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_61",
+      "type": "single",
+      "question": "বাংলায় 'ঋণ সালিশি আইন' কার আমলে প্রণীত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এ.কে.ফজলুল হক",
+        "b": "হোসেন শহীদ সোহরাওয়ার্দী",
+        "c": "খাজা নাজিমুদ্দীন",
+        "d": "দেশবন্ধু চিত্তরঞ্জন দাশ"
+      },
+      "answer": "a",
+      "explanation": "বাংলায় ঋণ সালিশি আইন এ.কে.ফজলুল হকের আমলে প্রণীত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৬১",
+        "raw_fact": "বাংলায় 'ঋণ সালিশি আইন' যার আমলে প্রণীত হয় → এ.কে.ফজলুল হক।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_62",
+      "type": "multiple_completion",
+      "question": "বঙ্গভঙ্গ সম্পর্কে—",
+      "statements": [
+        "i. লর্ড কার্জন বঙ্গভঙ্গ কার্যকর করেন",
+        "ii. বঙ্গভঙ্গ কার্যকর হয় ১৬ অক্টোবর, ১৯০৫ সালে",
+        "iii. ১৯০৫ সালে ঢাকাকে প্রাদেশিক রাজধানী করা হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "লর্ড কার্জন ১৬ অক্টোবর, ১৯০৫ সালে বঙ্গভঙ্গ কার্যকর করেন; ১৯০৫ সালে ঢাকাকে প্রাদেশিক রাজধানী করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৬২",
+        "raw_fact": "বঙ্গভঙ্গ কার্যকর করেন → লর্ড কার্জন (১৬ অক্টোবর, ১৯০৫ সালে)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_63",
+      "type": "single",
+      "question": "ব্রিটিশ শাসনামলে ঢাকাকে প্রাদেশিক রাজধানী করা হয় কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯১১ সালে",
+        "b": "১৯০৫ সালে",
+        "c": "১৯০৬ সালে",
+        "d": "১৯১২ সালে"
+      },
+      "answer": "b",
+      "explanation": "ব্রিটিশ শাসনামলে ঢাকাকে প্রাদেশিক রাজধানী করা হয় ১৯০৫ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৬৩",
+        "raw_fact": "ব্রিটিশ শাসনামলে ঢাকাকে প্রাদেশিক রাজধানী করা হয় → ১৯০৫ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_64",
+      "type": "multiple_completion",
+      "question": "নিখিল ভারত মুসলিম লীগ সম্পর্কে—",
+      "statements": [
+        "i. এটি ১৯০৫ সালে প্রতিষ্ঠিত হয়",
+        "ii. এটি ঢাকায় প্রতিষ্ঠিত হয়",
+        "iii. এর প্রতিষ্ঠাতা নবাব সলিমুল্লাহ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "নিখিল ভারত মুসলিম লীগ ১৯০৬ সালে ঢাকায় প্রতিষ্ঠিত হয়; প্রতিষ্ঠাতা নবাব সলিমুল্লাহ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 8,
+        "fact_no": "৬৪",
+        "raw_fact": "নিখিল ভারত মুসলিম লীগ প্রতিষ্ঠিত হয় → ১৯০৬ সালে ঢাকায় (প্রতিষ্ঠাতা-নবাব সলিমুল্লাহ)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_65",
+      "type": "single",
+      "question": "ব্রাহ্ম সমাজের প্রতিষ্ঠাতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+        "b": "স্বামী বিবেকানন্দ",
+        "c": "রাজা রামমোহন রায়",
+        "d": "দয়ানন্দ সরস্বতী"
+      },
+      "answer": "c",
+      "explanation": "ব্রাহ্ম সমাজের প্রতিষ্ঠাতা রাজা রামমোহন রায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৬৫",
+        "raw_fact": "ব্রাহ্ম সমাজের প্রতিষ্ঠাতা → রাজা রামমোহন রায়।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_66",
+      "type": "single",
+      "question": "অবিভক্ত বাংলার কোন প্রধানমন্ত্রী একই সময় শিক্ষামন্ত্রীর দায়িত্বে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হোসেন শহীদ সোহরাওয়ার্দী",
+        "b": "খাজা নাজিমুদ্দীন",
+        "c": "মাওলানা আবদুল হামিদ খান ভাসানী",
+        "d": "শের-ই-বাংলা এ কে ফজলুল হক"
+      },
+      "answer": "d",
+      "explanation": "অবিভক্ত বাংলার দুইবারের প্রধানমন্ত্রী শের-ই-বাংলা এ কে ফজলুল হক একই সময় শিক্ষামন্ত্রীর দায়িত্বে ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৬৬",
+        "raw_fact": "অবিভক্ত বাংলার দুইবারের প্রধানমন্ত্রী একই সময় শিক্ষা মন্ত্রীর দায়িত্বে ছিলেন → শের-ই-বাংলা এ কে ফজলুল হক।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_67",
+      "type": "single",
+      "question": "জমিদারি প্রথা বিলোপে প্রধান ভূমিকা রাখেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এ. কে. ফজলুল হক",
+        "b": "হোসেন শহীদ সোহরাওয়ার্দী",
+        "c": "খাজা নাজিমুদ্দীন",
+        "d": "মাওলানা আবদুল হামিদ খান ভাসানী"
+      },
+      "answer": "a",
+      "explanation": "জমিদারি প্রথা বিলোপে (১৯৫০) প্রধান ভূমিকা রাখেন এ. কে. ফজলুল হক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৬৭",
+        "raw_fact": "জমিদারি প্রথা রদে/ বিলোপে প্রধান ভূমিকা রাখেন → এ. কে. ফজলুল হক (১৯৫০)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_68",
+      "type": "single",
+      "question": "প্রীতিলতা ওয়াদ্দেদার কোন আন্দোলনে জড়িত ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভাষা আন্দোলনে",
+        "b": "ব্রিটিশ বিরোধী আন্দোলনে",
+        "c": "তেভাগা আন্দোলনে",
+        "d": "ফরায়েজী আন্দোলনে"
+      },
+      "answer": "b",
+      "explanation": "প্রীতিলতা ওয়াদ্দেদার ব্রিটিশ বিরোধী আন্দোলনে জড়িত ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৬৮",
+        "raw_fact": "প্রীতিলতা ওয়াদ্দেদার জড়িত ছিলেন → ব্রিটিশ বিরোধী আন্দোলনে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_69",
+      "type": "single",
+      "question": "ব্রিটিশ সরকার রাজদ্রোহিতার অপরাধে কাজী নজরুল ইসলামকে কোন সালে কারাবন্দী করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯২০ সালে",
+        "b": "১৯১৯ সালে",
+        "c": "১৯২২ সালে",
+        "d": "১৯৩০ সালে"
+      },
+      "answer": "c",
+      "explanation": "ব্রিটিশ সরকার ১৯২২ সালে রাজদ্রোহিতার অপরাধে কাজী নজরুল ইসলামকে কারাবন্দী করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৬৯",
+        "raw_fact": "জাতীয় কবি কাজী নজরুল ইসলামকে, ব্রিটিশ সরকার রাজদ্রোহিতার অপরাধে কারাবন্দী করে → ১৯২২ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_70",
+      "type": "single",
+      "question": "'দেশবন্ধু' উপাধি কার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুভাষচন্দ্র বসু",
+        "b": "এ. কে. ফজলুল হক",
+        "c": "মোহনদাস করমচাঁদ গান্ধী",
+        "d": "চিত্তরঞ্জন দাস"
+      },
+      "answer": "d",
+      "explanation": "'দেশবন্ধু' উপাধি চিত্তরঞ্জন দাসের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৭০",
+        "raw_fact": "দেশবন্ধু উপাধি → চিত্তরঞ্জন দাস।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_71",
+      "type": "single",
+      "question": "'মিরাতুল আখবার' সংবাদপত্রের সম্পাদক কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজা রামমোহন রায়",
+        "b": "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+        "c": "দেশবন্ধু চিত্তরঞ্জন দাশ",
+        "d": "স্যার সৈয়দ আহমদ খান"
+      },
+      "answer": "a",
+      "explanation": "'মিরাতুল আখবার' সংবাদপত্রের সম্পাদক ছিলেন রাজা রামমোহন রায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৭১",
+        "raw_fact": "'মিরাতুল আখবার' সংবাদপত্রের সম্পাদক ছিলেন → রাজা রামমোহন রায়।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_72",
+      "type": "single",
+      "question": "মাস্টারদা সূর্যসেন চট্টগ্রাম অস্ত্রাগার লুণ্ঠন করেন কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৩৪ সালে",
+        "b": "১৯৩০ সালে",
+        "c": "১৯২০ সালে",
+        "d": "১৯৩২ সালে"
+      },
+      "answer": "b",
+      "explanation": "মাস্টারদা সূর্যসেন ১৯৩০ সালে চট্টগ্রাম অস্ত্রাগার লুণ্ঠন করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৭২",
+        "raw_fact": "মাস্টার দা সূর্যসেন চট্টগ্রাম অস্ত্রাগার লুণ্ঠন করেন → ১৯৩০ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_73",
+      "type": "single",
+      "question": "কোন ঘটনার প্রতিবাদে রবীন্দ্রনাথ ঠাকুর 'নাইট' উপাধি প্রত্যাখ্যান করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বঙ্গভঙ্গ",
+        "b": "ক্ষুদিরামের ফাঁসি",
+        "c": "জালিয়ানওয়ালাবাগ হত্যাকাণ্ড",
+        "d": "সূর্যসেনের ফাঁসি"
+      },
+      "answer": "c",
+      "explanation": "জালিয়ানওয়ালাবাগ হত্যাকাণ্ডের (১৯১৯) প্রতিবাদে রবীন্দ্রনাথ ঠাকুর 'নাইট' উপাধি প্রত্যাখ্যান করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৭৩",
+        "raw_fact": "যে ঘটনার প্রতিবাদে রবীন্দ্রনাথ ঠাকুর 'নাইট' উপাধি প্রত্যাখ্যান করেন → জালিয়ানওয়ালাবাগ হত্যাকাণ্ড (১৯১৯)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_74",
+      "type": "single",
+      "question": "ব্রিটিশ বিরোধী আন্দোলনের প্রথম নারী শহিদ কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইলা মিত্র",
+        "b": "কল্পনা দত্ত",
+        "c": "বেগম রোকেয়া",
+        "d": "প্রীতিলতা ওয়াদ্দেদার"
+      },
+      "answer": "d",
+      "explanation": "ব্রিটিশ বিরোধী আন্দোলনের প্রথম নারী শহিদ প্রীতিলতা ওয়াদ্দেদার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৭৪",
+        "raw_fact": "ব্রিটিশ বিরোধী আন্দোলনের প্রথম নারী শহিদ → প্রীতিলতা ওয়াদ্দেদার।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_75",
+      "type": "single",
+      "question": "মহাত্মা গান্ধী অসহযোগ আন্দোলন শুরু করেন কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯২০ সালে",
+        "b": "১৯৪২ সালে",
+        "c": "১৯১৯ সালে",
+        "d": "১৯২২ সালে"
+      },
+      "answer": "a",
+      "explanation": "মহাত্মা গান্ধী ১৯২০ সালে অসহযোগ আন্দোলন শুরু করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৭৫",
+        "raw_fact": "মহাত্মা গান্ধী অসহযোগ আন্দোলন শুরু করেন → ১৯২০ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_76",
+      "type": "single",
+      "question": "বেঙ্গল প্যাক্টের রূপকার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এ. কে. ফজলুল হক",
+        "b": "দেশবন্ধু চিত্তরঞ্জন দাশ",
+        "c": "হোসেন শহীদ সোহরাওয়ার্দী",
+        "d": "মোহাম্মদ আলী জিন্নাহ"
+      },
+      "answer": "b",
+      "explanation": "বেঙ্গল প্যাক্টের রূপকার দেশবন্ধু চিত্তরঞ্জন দাশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৭৬",
+        "raw_fact": "বেঙ্গল প্যাক্টের রূপকার → দেশবন্ধু চিত্তরঞ্জন দাশ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_77",
+      "type": "single",
+      "question": "অবিভক্ত বাংলায় প্রথম প্রাদেশিক নির্বাচন হয় কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৪৬ সালে",
+        "b": "১৯৩৫ সালে",
+        "c": "১৯৩৭ সালে",
+        "d": "১৯৪০ সালে"
+      },
+      "answer": "c",
+      "explanation": "অবিভক্ত বাংলায় প্রথম প্রাদেশিক নির্বাচন হয় ১৯৩৭ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৭৭",
+        "raw_fact": "অবিভক্ত বাংলায় প্রথম প্রাদেশিক নির্বাচন হয় → ১৯৩৭ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_78",
+      "type": "single",
+      "question": "অবিভক্ত বাংলার শেষ মুখ্যমন্ত্রী কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এ. কে. ফজলুল হক",
+        "b": "খাজা নাজিমুদ্দীন",
+        "c": "স্যার এফ বারোজ",
+        "d": "হোসেন শহীদ সোহরাওয়ার্দী"
+      },
+      "answer": "d",
+      "explanation": "অবিভক্ত বাংলার শেষ মুখ্যমন্ত্রী ছিলেন হোসেন শহীদ সোহরাওয়ার্দী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৭৮",
+        "raw_fact": "অবিভক্ত বাংলার শেষ মুখ্যমন্ত্রী ছিলেন → হোসেন শহীদ সোহরাওয়ার্দী।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_79",
+      "type": "single",
+      "question": "অবিভক্ত বাংলার প্রথম মুখ্যমন্ত্রী কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এ. কে. ফজলুল হক",
+        "b": "হোসেন শহীদ সোহরাওয়ার্দী",
+        "c": "খাজা নাজিমুদ্দীন",
+        "d": "দেশবন্ধু চিত্তরঞ্জন দাশ"
+      },
+      "answer": "a",
+      "explanation": "অবিভক্ত বাংলার প্রথম মুখ্যমন্ত্রী ছিলেন এ. কে. ফজলুল হক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৭৯",
+        "raw_fact": "অবিভক্ত বাংলার প্রথম মুখ্যমন্ত্রী ছিলেন → এ. কে. ফজলুল হক।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_80",
+      "type": "single",
+      "question": "অবিভক্ত বাংলার সর্বশেষ গভর্নর কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রিচার্ড কেসি",
+        "b": "স্যার এফ বারোজ",
+        "c": "ব্যামফিল্ড ফুলার",
+        "d": "লর্ড মাউন্টব্যাটেন"
+      },
+      "answer": "b",
+      "explanation": "অবিভক্ত বাংলার সর্বশেষ গভর্নর ছিলেন স্যার এফ বারোজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৮০",
+        "raw_fact": "অবিভক্ত বাংলার সর্বশেষ গভর্নর ছিলেন → স্যার এফ বারোজ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_81",
+      "type": "single",
+      "question": "দ্বিজাতি তত্ত্বের প্রবক্তা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এ. কে. ফজলুল হক",
+        "b": "হোসেন শহীদ সোহরাওয়ার্দী",
+        "c": "মোহাম্মদ আলী জিন্নাহ",
+        "d": "নওয়াব স্যার সলিমুল্লাহ"
+      },
+      "answer": "c",
+      "explanation": "দ্বিজাতি তত্ত্বের প্রবক্তা মোহাম্মদ আলী জিন্নাহ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৮১",
+        "raw_fact": "দ্বিজাতি তত্ত্বের প্রবক্তা → মোহাম্মদ আলী জিন্নাহ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_82",
+      "type": "multiple_completion",
+      "question": "লাহোর প্রস্তাব সম্পর্কে—",
+      "statements": [
+        "i. এর উত্থাপক এ. কে. ফজলুল হক",
+        "ii. এটি ১৯৪২ সালে উত্থাপিত হয়",
+        "iii. এর মূল বিষয় ছিল ব্রিটিশ ভারতের মুসলমান সংখ্যাগরিষ্ঠদের নিয়ে একটি দেশ গঠন করা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "১৯৪০ সালে এ. কে. ফজলুল হক লাহোর প্রস্তাব উত্থাপন করেন; এর মূল বিষয় ছিল মুসলমান সংখ্যাগরিষ্ঠদের নিয়ে একটি দেশ গঠন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৮২",
+        "raw_fact": "লাহোর প্রস্তাবের উত্থাপক → এ. কে. ফজলুল হক (১৯৪০)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_83",
+      "type": "single",
+      "question": "১৯৪০ সালের লাহোর প্রস্তাবের মূল বিষয় কী ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বঙ্গভঙ্গ রদ করে অবিভক্ত বাংলা পুনঃপ্রতিষ্ঠা করা",
+        "b": "ব্রিটিশ ভারতকে একটি ডোমিনিয়ন হিসেবে স্বায়ত্তশাসন দেওয়া",
+        "c": "ব্রিটিশ ভারতে হিন্দু-মুসলিম যৌথ নির্বাচন চালু করা",
+        "d": "ব্রিটিশ ভারতের মুসলমান সংখ্যাগরিষ্ঠদের নিয়ে একটি দেশ গঠন করা"
+      },
+      "answer": "d",
+      "explanation": "লাহোর প্রস্তাবের মূল বিষয় ছিল ব্রিটিশ ভারতের মুসলমান সংখ্যাগরিষ্ঠদের নিয়ে একটি দেশ গঠন করা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৮৩",
+        "raw_fact": "লাহোর প্রস্তাব ১৯৪০-এর মূল বিষয় ছিল → ব্রিটিশ ভারতের মুসলমান সংখ্যাগরিষ্ঠদের নিয়ে একটি দেশ গঠন করা।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_84",
+      "type": "single",
+      "question": "ভারত স্বাধীনতা আইন পাস হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৮ জুলাই, ১৯৪৭",
+        "b": "১৪ আগস্ট, ১৯৪৭",
+        "c": "১৫ আগস্ট, ১৯৪৭",
+        "d": "৩ জুন, ১৯৪৭"
+      },
+      "answer": "a",
+      "explanation": "ভারত স্বাধীনতা আইন পাস হয় ১৮ জুলাই, ১৯৪৭।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৮৪",
+        "raw_fact": "ভারত স্বাধীনতা আইন পাস হয় → ১৮ জুলাই, ১৯৪৭।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_85",
+      "type": "single",
+      "question": "১৯৪৭ সালের সীমানা কমিশন কোন নামে পরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইমন কমিশন",
+        "b": "র‍্যাডক্লিফ কমিশন",
+        "c": "নাথান কমিশন",
+        "d": "স্যাডলার কমিশন"
+      },
+      "answer": "b",
+      "explanation": "১৯৪৭ সালের সীমানা কমিশন র‍্যাডক্লিফ কমিশন নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "৮৫",
+        "raw_fact": "১৯৪৭ সালের সীমানা কমিশন যে নামে পরিচিত → র‍্যাডক্লিফ কমিশন।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_T01",
+      "type": "multiple_completion",
+      "question": "সতীদাহ প্রথা ও বিধবা বিবাহ আইন সম্পর্কে—",
+      "statements": [
+        "i. রাজা রামমোহনের প্রচেষ্টায় ১৮২৯ সালে সতীদাহ প্রথা বিলুপ্ত হয়",
+        "ii. বিধবা বিবাহ আইন পাশ করেন লর্ড বেন্টিঙ্ক",
+        "iii. বিধবা বিবাহ আইন পাশ হয় ১৮৫৬ সালে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "রামমোহনের প্রচেষ্টায় লর্ড বেন্টিঙ্ক ১৮২৯ সালে সতীদাহ প্রথা বিলুপ্ত করেন। বিদ্যাসাগরের প্রচেষ্টায় ১৮৫৬ সালে বিধবা বিবাহ আইন পাশ হয়, লর্ড ক্যানিংয়ের আমলে (বইয়ে লর্ড ডালহৌসির নাম লেখা আছে)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "T-01",
+        "raw_fact": "রাজা রামমোহনের প্রচেষ্টায় লর্ড বেন্টিং ১৮২৯ সালে সতীদাহ প্রথা বিলুপ্ত করেন। অন্যদিকে ঈশ্বরচন্দ্র বিদ্যাসাগরের প্রচেষ্টায় ১৮৫৬ সালে লর্ড ডালহৌসি বিধবা বিবাহ আইন পাশ করে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": "বিধবা বিবাহ আইন পাশ হয় জুলাই ১৮৫৬ সালে লর্ড ক্যানিংয়ের আমলে, লর্ড ডালহৌসির নয় (ডালহৌসি ফেব্রুয়ারি ১৮৫৬-তে বিদায় নেন)।"
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_T02",
+      "type": "single",
+      "question": "ক্ষুদিরামকে ফাঁসি দেয়া হয় কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৩৪ সালে",
+        "b": "১৯০৫ সালে",
+        "c": "১৯০৮ সালে",
+        "d": "১৯১১ সালে"
+      },
+      "answer": "c",
+      "explanation": "ক্ষুদিরামকে ফাঁসি দেয়া হয় ১৯০৮ সালে, আর সূর্যসেনকে ১৯৩৪ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "T-02",
+        "raw_fact": "ক্ষুদিরামকে ফাঁসি দেয়া ১৯০৮ সালে আর সূর্যসেনকে ১৯৩৪ সালে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_T03",
+      "type": "multiple_completion",
+      "question": "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠায় গঠিত কমিশন সম্পর্কে—",
+      "statements": [
+        "i. প্রথম কমিশন স্যাডলার কমিশন",
+        "ii. নাথান কমিশন গঠিত হয় ১৯১২ সালে",
+        "iii. স্যাডলার কমিশন গঠিত হয় ১৯১৭ সালে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠায় প্রথম কমিশন নাথান কমিশন (১৯১২) এবং দ্বিতীয় কমিশন স্যাডলার কমিশন (১৯১৭)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "T-03",
+        "raw_fact": "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠায় গঠিত প্রথম কমিশন নাথান কমিশন (১৯১২)। ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠায় গঠিত দ্বিতীয় কমিশন স্যাডলার কমিশন (১৯১৭)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_T04",
+      "type": "multiple_completion",
+      "question": "বাংলায় দ্বৈতশাসন সম্পর্কে—",
+      "statements": [
+        "i. ১৭৬৫ সালে দ্বৈতশাসন প্রবর্তিত হয়",
+        "ii. দ্বৈতশাসন প্রবর্তন করেন লর্ড ওয়ারেন হেস্টিংস",
+        "iii. ১৭৭২ সালে দ্বৈতশাসনের অবসান ঘটে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "১৭৬৫ সালে লর্ড ক্লাইভ দ্বৈতশাসন প্রবর্তন করেন এবং ১৭৭২ সালে লর্ড ওয়ারেন হেস্টিংস এর অবসান ঘটান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "T-04",
+        "raw_fact": "১৭৬৫ সালে বাংলায় দ্বৈতশাসন প্রবর্তন করেন লর্ড ক্লাইভ। আর ১৭৭২ সালে দ্বৈতশাসনের অবসান ঘটান লর্ড ওয়ারেন হেস্টিংস।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_T05",
+      "type": "multiple_completion",
+      "question": "নওয়াব আব্দুল লতিফ ও হাজি মুহাম্মদ মহসীন সম্পর্কে—",
+      "statements": [
+        "i. হাজি মুহাম্মদ মহসীন বাংলার হাতেম তাঈ নামে খ্যাত",
+        "ii. নওয়াব আব্দুল লতিফ বাংলার সৈয়দ আহমেদ নামে খ্যাত",
+        "iii. নওয়াব আব্দুল লতিফ মোহামেডান লিটারেরি সোসাইটির প্রতিষ্ঠাতা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "হাজি মুহাম্মদ মহসীন বাংলার হাতেম তাঈ এবং নওয়াব আব্দুল লতিফ বাংলার সৈয়দ আহমেদ নামে খ্যাত; লতিফ মোহামেডান লিটারেরি সোসাইটির প্রতিষ্ঠাতা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "T-05",
+        "raw_fact": "বাংলার হাতেম তাঈ খ্যাত হাজি মুহাম্মদ মহসীন। অন্যদিকে, বাংলার সৈয়দ আহমেদ নামে খ্যাত নওয়াব আব্দুল লতিফ।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_T06",
+      "type": "multiple_completion",
+      "question": "বঙ্গভঙ্গ সম্পর্কে—",
+      "statements": [
+        "i. বঙ্গভঙ্গ করা হয় ১৯০৫ সালে",
+        "ii. বঙ্গভঙ্গ রদ করা হয় ১৯০৬ সালে",
+        "iii. বঙ্গভঙ্গ রদ করা হয় ১৯১১ সালে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "বঙ্গভঙ্গ করা হয় ১৯০৫ সালে এবং রদ করা হয় ১৯১১ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "T-06",
+        "raw_fact": "বঙ্গভঙ্গ করা হয় ১৯০৫ সালে এবং রদ করা হয় ১৯১১ সালে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_T07",
+      "type": "multiple_completion",
+      "question": "ভারতের রাজনৈতিক দল সম্পর্কে—",
+      "statements": [
+        "i. কংগ্রেস গঠিত হয় ১৯০৬ সালে",
+        "ii. মুসলিম লীগ গঠিত হয় ১৯০৬ সালে",
+        "iii. কংগ্রেস ভারতের প্রথম রাজনৈতিক দল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ভারতের প্রথম রাজনৈতিক দল কংগ্রেস গঠিত হয় ১৮৮৫ সালে; মুসলিমদের প্রথম রাজনৈতিক দল মুসলিম লীগ গঠিত হয় ১৯০৬ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "T-07",
+        "raw_fact": "ভারতের প্রথম রাজনৈতিক দল কংগ্রেস গঠিত হয় ১৮৮৫ সালে। পক্ষান্তরে, ভারতের মুসলিমাদের প্রথম রাজনৈতিক দল মুসলিম লীগ গঠিত ১৯০৬ সালে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch03_T08",
+      "type": "multiple_completion",
+      "question": "আন্দোলন ও নেতৃত্ব সম্পর্কে—",
+      "statements": [
+        "i. ফকির সন্ন্যাসী আন্দোলনের নেতৃত্বে ছিলেন ফকির মজনু শাহ",
+        "ii. ফরায়েজী আন্দোলনের নেতৃত্বে ছিলেন হাজী শরিয়তউল্লাহ",
+        "iii. ফরায়েজী আন্দোলনের নেতৃত্বে ছিলেন তিতুমীর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ফকির সন্ন্যাসী আন্দোলনের নেতৃত্বে ছিলেন ফকির মজনু শাহ এবং ফরায়েজী আন্দোলনের নেতৃত্বে ছিলেন হাজী শরিয়তউল্লাহ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "fact_no": "T-08",
+        "raw_fact": "ফকির সন্ন্যাসী আন্দোলনের নেতৃত্বের ছিলেন ফকির মজনু শাহ। অন্যদিকে ফরায়েজী আন্দোলনের নেতৃত্বে ছিলেন হাজী শরিয়তউল্লাহ।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

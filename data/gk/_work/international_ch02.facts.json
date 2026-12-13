@@ -1,0 +1,1411 @@
+{
+ "chapter_id": "international_ch02",
+ "chapter_title": "বিশ্ব পরিচিতি",
+ "paper": "আন্তর্জাতিক বিষয়াবলি",
+ "facts": [
+  {
+   "fact_id": "০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতিসংঘের সদস্য দেশ নয় → ওয়েস্টার্ন সাহারা অঞ্চল। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "হালিমা ইয়াকুব ছিলেন → সিঙ্গাপুরের রাষ্ট্রপতি। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রাচীন কালে সিভিল সার্ভিসের ধারনা প্রথম উদ্ভূত হয় → চীনে। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "চীনের 'ওয়ান বেল্ট ওয়ান রোড' প্রকল্প দেশসমূহের মধ্যে সংযোগ বৃদ্ধি করবে → এশিয়া, ইউরোপ, আফ্রিকা। [BCS: 48th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইরানের ফার্দো (Fordow) পারমাণবিক সমৃদ্ধকরণ কেন্দ্রটি অবস্থিত → কোম (Qom) প্রদেশে। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'বেল্ট অ্যান্ড রোড' কার্যক্রম শুরু হয় → ২০১৩ সালে (উদ্যোক্তা-চীন)। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নাথু লা পাস যে দুটি দেশকে সংযুক্ত করেছে → ভারত-চীন। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বান্দা আচেহ্ অবস্থিত → ইন্দোনেশিয়ায়। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "Sunshine Policy- এর সাথে যে দুটি দেশ জড়িত → উত্তর কোরিয়া, দক্ষিণ কোরিয়া। [BCS: 40th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ন্যাশনাল লীগ ফর ডেমোক্রেসি যে দেশের রাজনৈতিক দল→ মিয়ানমার। [BCS: 39th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দামেস্ক, পালমিরা ও আলেপ্পো শহর অবস্থিত → সিরিয়ায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সর্বাধিক রাষ্ট্রের সাথে সীমানাযুক্ত দেশ → চীন/রাশিয়া (১৪টি দেশ)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বর্তমান বিশ্বে নিউ সিল্ক রুট এর প্রবক্তা দেশ → চীন। [BCS: 35th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'গ্রেট হল' অবস্থিত → চীন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আফগানিস্তানের শেষ বাদশাহ ছিলেন → জহির শাহ। [BCS: 31st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "স্বাধীন ফিলিস্তিন রাষ্ট্রকে সর্বপ্রথম স্বীকৃতি দান করে → আলজেরিয়া (১৯৮৮)। [BCS: 31st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বান্দুং শহরটি যে দেশে অবস্থিত → ইন্দোনেশিয়া। [BCS: 25th, 23rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে দেশটি কখনও উপনিবেশ ছিল না-/ যে দেশটি অতীতে কখনও অন্য কোন দেশের উপনিবেশে পরিণত হয়নি → থাইল্যান্ড। [BCS: 20th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯৯৭ সালে এশিয়ার যে রাষ্ট্রে 'এক দেশ, দুই পদ্ধতি' নীতি চালু করে → গণচীন। [BCS: 14th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মুসলিম বিশ্বের প্রথম নারী প্রধানমন্ত্রী ছিলেন → বেনজির ভুট্টো (পাকিস্তান)। দ্বিতীয়- বেগম খালেদা জিয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "এডাম'স পিক অবস্থিত → শ্রীলঙ্কায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "লিকুদ পার্টি যে দেশের রাজনৈতিক দল → ইসরায়েল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মধ্য এশিয়ার রাষ্ট্র → কাজাখস্তান, উজবেকিস্তান, তাজিকিস্তান, কিরগিজিস্তান এবং তুর্কমেনিস্তান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আয়তনে পৃথিবীর সবচেয়ে বড় মুসলিম দেশ → কাজাখস্তান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে দেশ প্রথম জনসমক্ষে ধূমপান নিষিদ্ধ করে → ভুটান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আয়তনের দিক থেকে বিশ্বের সর্ববৃহৎ দেশ → রাশিয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মালদ্বীপের প্রধান ভাষা → দিভেহী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে দেশে Gross National Product (GNP) এর পরিবর্তে Gross National Happiness (GNH) ব্যবহার করা হয় → ভুটান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভারতীয় কাশ্মীরের যে অংশে বৌদ্ধরা সংখ্যাগরিষ্ঠ → লাদাখ ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ম্যাকাও উপনিবেশ ছিল → পর্তুগালের।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নেপালের বর্তমান প্রধানমন্ত্রী → বালেন্দ্র শাহ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বের সর্বকনিষ্ঠ গণতান্ত্রিক রাষ্ট্র → নেপাল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তিব্বতের ধর্মীয় নেতাকে বলা হয় → দালাইলামা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "এশিয়ার ক্ষুদ্রতম দেশ → মালদ্বীপ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পৃথিবীর যে নগর দুই মহাদেশে বিস্তৃত → ইস্তাম্বুল (তুর্কিয়ে)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বের প্রথম মহিলা প্রধানমন্ত্রী ছিলেন → শ্রীমাভো বন্দরনায়েকে (শ্রীলঙ্কা)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আফগানিস্তান এর সর্বোচ্চ নেতা → হিবাতুল্লাহ আখুন্দজাদা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইসরায়েলের বর্তমান প্রধানমন্ত্রীর নাম → বেনিয়ামিন নেতানিয়াহু।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভারতের বর্তমান রাষ্ট্রপতির নাম → দ্রৌপদী মুর্মু (সাঁওতাল)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পি.এল.ও এর সদর দপ্তর → ওরিয়েন্ট হাউজ, রামাল্লা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বের সর্বাধিক দ্বীপরাষ্ট্র → ইন্দোনেশিয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বৌদ্ধ সভ্যতার জন্য বিখ্যাত 'তক্ষশীলা' যে দেশে অবস্থিত → পাকিস্তান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জনসংখ্যার দিক দিয়ে বিশ্বের বৃহত্তম দেশ → ভারত।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'ডটার অব দি ইস্ট' বলা হয় → বেনজির ভুট্টোকে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সার্কভুক্ত দেশগুলোর মধ্যে মাথাপিছু আয় (Per Capita Income) যে দেশের সর্বাপেক্ষা অধিক → মালদ্বীপ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইরানের ইসলামি বিপ্লবের স্থপতি → ইমাম আয়াতুল্লাহ খোমেনি (১৯৭৯)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "হিমালয়ের কন্যা বলা হয় → নেপালকে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দুই কোরিয়ার মধ্যবর্তী শান্তিপূর্ণ গ্রাম → পানমুনজম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বর্তমানে যুক্তরাজ্যের প্রধানমন্ত্রী → অ্যান্ডি বার্নহ্যাম। [DAT: 16-17, DU-B: 16-17]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে দেশের সংবিধানে লেখা আছে 'The king can do no wrong' → যুক্তরাজ্য। [MAT: 07-08]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের রাজনীতি সম্পর্কে একজন আমেরিকান ঐতিহাসিক মন্তব্য করেছেন; \"বাংলাদেশের রাজনীতি ব্যক্তিত্বকে কেন্দ্র করে আবর্তিত হয়, ধারণা বা প্রতিষ্ঠানকে কেন্দ্র করে নয়\" এই ঐতিহাসিকের নাম → লরেঞ্চ জিরিং। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আফগানিস্তানের তালেবান সরকারকে বৈধ কর্তৃপক্ষ হিসেবে স্বীকৃতি প্রদানকারী প্রথম রাষ্ট্র → রাশিয়া। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "রাশিয়া ক্রিমিয়া দখল করে → ২০১৪ সালে। [BCS: 44th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইউরোপের রুটির ঝুড়ি বলা হয় → ইউক্রেনকে। [BCS: 44th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পৃথিবীর ক্ষুদ্রতম স্বাধীন রাষ্ট্র → ভ্যাটিকান সিটি। [BCS: 34th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "স্ক্যান্ডিনেভিয়ান রাষ্ট্র → নরওয়ে, সুইডেন, ডেনমার্ক, ফিনল্যান্ড, আইসল্যান্ড। [BCS: 27th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রিটিশ প্রধানমন্ত্রী হিসেবে সাহিত্য নোবেল পুরস্কার পান → উইনস্টন চার্চিল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বার্লিন দেয়াল তৈরি হয় ও ভেঙে ফেলা হয় → ১৯৬১-১৯৮৯ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "রাশিয়ার রাষ্ট্রপতি ভ্লাদিমির পুতিন যে রাজনৈতিক দলের নেতা → ইউনাইটেড রাশিয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ফ্রাঙ্কফুর্ট শহরটি বিখ্যাত → বইমেলার জন্য (জার্মানি)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বস্ত্রশিল্পের জন্য বিখ্যাত → ম্যানচেস্টার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "লন্ডনের ১১নং ডাউনিং স্ট্রিটে বাস করেন → ব্রিটিশ চ্যান্সেলর অব দ্যা এক্সচেকার (অর্থমন্ত্রী)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যুক্তরাজ্য চীনের নিকট হংকং নগরী হস্তান্তর করে → ১৯৯৭ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রিটিশ রাজপরিবারের বাসভবনের নাম → বাকিংহাম প্যালেস।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রিটেনের সরকার পদ্ধতি → শাসনতান্ত্রিক রাজতন্ত্র।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সংসদীয় গণতন্ত্রের উৎপত্তি → যুক্তরাজ্য।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সবচেয়ে বেশি মাথাপিছু আয়ের দেশ → লুক্সেমবার্গ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বে সর্বপ্রথম যে দেশে জাতীয় পতাকার প্রচলন শুরু হয় → ডেনমার্কে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'ইউনিয়ন জ্যাক' বলা হয় যে দেশের পতাকাকে → ব্রিটেন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "EU থেকে পদত্যাগকারী একমাত্র দেশ → যুক্তরাজ্য।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ছিদ্রায়িত রাষ্ট্র → ইতালি ও দক্ষিণ আফ্রিকা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রিটিশ প্রধানমন্ত্রী থাকেন → ১০ নং ডাউনিং স্ট্রিট।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কেপ ভারদ (Cape Verde) দ্বীপ রাষ্ট্রটি অবস্থিত → পশ্চিম আফ্রিকায়। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে দেশে বাংলা দ্বিতীয় জাতীয় ভাষা বা রাষ্ট্রভাষা/ যে দেশে 'বাংলা' একটি দাপ্তরিক ভাষা → সিয়েরা লিয়ন। [BCS: 41st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নেলসন ম্যান্ডেলার রাজনৈতিক দলের নাম → আফ্রিকান ন্যাশনাল কংগ্রেস। [BCS: 21st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'বর্ণবাদী নীতি' প্রচলিত ছিল → দক্ষিণ আফ্রিকায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নীল নদের উৎপত্তিস্থল → ভিক্টোরিয়া হ্রদ, ভূ-মধ্যসাগরে পতিত হয়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আফ্রিকা মহাদেশের সবচেয়ে বড় দেশ → আলজেরিয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'Long Walk to Freedom' আত্মজীবনীমূলক গ্রন্থটি → নেলসন ম্যান্ডেলার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'মাদিবা' বিশ্বনেতার ডাকনাম → নেলসন ম্যান্ডেলা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে নদীর তীরে কায়রো অবস্থিত → নীলনদ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আমেরিকা স্বাধীনতা লাভ করে → ৪ জুলাই ১৭৭৬ (ব্রিটেন থেকে)। [DAT: 04-05]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মার্কিন যুক্তরাষ্ট্রের আইনসভার নাম → কংগ্রেস। [BCS: 48th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'The One Big Beautifull Bill Act' এ USA হতে remittance প্রেরণ করতে কর ধার্য করা হয়েছে → ১%। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যুক্তরাষ্ট্রের সিনেটের মোট আসন সংখ্যা → ১০০টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যুক্তরাষ্ট্রের যে স্টেটটি ফ্রান্সের নিকট থেকে ক্রয় করা হয়েছিল → লুইসিয়ানা। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যুক্তরাষ্ট্রের যে স্টেট এ নির্বাচক মণ্ডলীর ভোটের (Electoral Vote) সংখ্যা বেশি → ক্যালিফোর্নিয়া (৫৫টি)। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যুক্তরাষ্ট্রের প্রেসিডেন্ট নির্বাচিত হতে হলে যতগুলো ন্যূনতম ইলেক্টোরাল ভোটের প্রয়োজন → ২৭০। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বের যে দেশ অস্ত্র রপ্তানিতে শীর্ষে → মার্কিন যুক্তরাষ্ট্র।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যুক্তরাষ্ট্রে নির্বাচনী কলেজের ভোট সংখ্যা → ৫৩৮।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মার্কিন যুক্তরাষ্ট্রে সর্বমোট অঙ্গরাজ্য বা স্টেট রয়েছে → ৫০।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যুক্তরাষ্ট্রের যে স্টেট রাশিয়া থেকে ক্রয় করা হয় → আলাস্কা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'হার্ভার্ড' বিশ্ববিদ্যালয় অবস্থিত → যুক্তরাষ্ট্রে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে দেশের সংবিধান সবচেয়ে ছোট → যুক্তরাষ্ট্র।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "Treasury Secretary বলা হয় → USA এর অর্থমন্ত্রীকে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মহান বিপ্লবী নেতা ফিডেল ক্যাস্ট্রো ছিলেন → কিউবার নাগরিক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রাজিল যে দেশের উপনিবেশ ছিল → পর্তুগাল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে রাষ্ট্রের সংবিধানের খসড়ায় 'Nature has rights'-এর কথা বলা হয়েছে → চিলি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আমাজন বনের মোট আয়তনের ৬০ শতাংশ অবস্থিত → ব্রাজিলে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বের প্রথম মহিলা প্রেসিডেন্ট → ইসাবেল পেরন (আর্জেন্টিনা)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'ভিক্টোরিয়া ডেজার্ট' অবস্থিত → অস্ট্রেলিয়ায়। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পৃথিবীর মোট বরফের যত ভাগ এন্টার্কটিকাতে আছে → 90। [MAT: 08-09]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "অস্ট্রেলিয়ার জাতীয় প্রতীক → ক্যাঙ্গারু। [MAT: 04-05]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "স্বাধীনতার পূর্বে পাপুয়া নিউগিনি ছিল → অস্ট্রেলিয়ার অধীনে। [MAT: 04-05, BCS: 17th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সলোমন-দ্বীপপুঞ্জ যে মহাসাগরে অবস্থিত → প্রশান্ত মহাসাগর। [BCS: 37th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রথম নারীদের ভোটাধিকার প্রদান করে → নিউজিল্যান্ড।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মিনাংকাবাউ জনগোষ্ঠী বসবাস করে → ইন্দোনেশিয়ায়। [DAT: 09-10]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নিউজিল্যান্ডের আদিবাসীদের বলা হয় → মাউরি। [BCS: 24th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'পশতু' হলো → আফগানিস্তানের ভাষা। [BCS: 24th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ক্যাটালান যে দেশের ভাষা → স্পেন। [BCS: 14th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মান্দারিন যে দেশের ভাষা → চীন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাপানের আইনসভার নাম → ডায়েট। [DAT: 03-04, BCS: 26th, 11th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দ্বি-কক্ষ বিশিষ্ট আইনসভা → যুক্তরাষ্ট্র, যুক্তরাজ্য, ভারতের। [BCS: 48th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ফোকেটিং (Folketing) যে দেশের আইন সভা → ডেনমার্ক। [BCS: 39th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "শ্যামদেশ যে দেশের পুরাতন নাম → থাইল্যান্ড। [BCS: 34th, 31st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "হাজার-হ্রদের দেশ হচ্ছে → ফিনল্যান্ড। [BCS: 31st, 30th, 12th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইউরোপের ককপিট বলা হয় যে দেশকে → বেলজিয়াম। [BCS: 28th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইউরো মুদ্রা চালু হয় → ১৯৯৯ সালের ১লা জানুয়ারি। [BCS: 26th, 20th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'নিষিদ্ধ শহর' নামে পরিচিত → লাসা, তিব্বত। [BCS: 15th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পবিত্র ভূমি বলা হয় → জেরুজালেম। [BCS: 11th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাপানের পুরাতন নামটি হচ্ছে → নিপ্পন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে শহরটি 'বিগ অ্যাপেল' নামে পরিচিত → নিউইয়র্ক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রিটিশ পার্লামেন্টের আরেক নাম → ওয়েস্ট মিনিস্টার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মায়ানমারের রাজধানীর নাম → নাইপিদো।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "রাশিয়ার মুদ্রার নাম → রুবল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "চীনের মুদ্রার নাম → ইউয়ান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জিম্বাবুয়ের পূর্বতন নাম ছিল → দক্ষিণ রোডেশিয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "উজবেকিস্তানের রাজধানীর নাম → তাসখন্দ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইসরাইলের পার্লামেন্টের নাম → Knesset.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "Egypt কে বলা হয় → Gift of the Nile.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইউক্রেনের রাজধানী → কিয়েভ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইউরো মুদ্রা ব্যবহার করছে না ইউরোপীয় ইউনিয়নভুক্ত যে দেশ → ডেনমার্ক, সুইডেন, পোল্যান্ড।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'সম্মেলনের শহর' বলে খ্যাত → জেনেভা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'সিটি অব কালচার' বলা হয় → প্যারিসকে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মদিনার পূর্ব নাম → ইয়াসরিব।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "রাশিয়ার প্রেসিডেন্টের সরকারি বাসভবনের নাম → ক্রেমলিন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আজারবাইজানের রাজধানীর নাম → বাকু।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'House of Lords' and 'House of Commons' যে দেশের পার্লামেন্ট → যুক্তরাজ্য।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে দেশকে মুক্তার দেশ বলা হয় → কিউবা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'পার্ল অব আফ্রিকা' বলা হয় → উগান্ডাকে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ডিজিটাল মুদ্রার উদাহরণ → বিটকয়েন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দক্ষিণ আমেরিকা মহাদেশের উচ্চতম পর্বতশৃঙ্গ → অ্যাকনকাগুয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দক্ষিণ আমেরিকা মহাদেশের যে দুইটি দেশ স্থলবেষ্টিত → প্যারাগুয়ে, বলিভিয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "অছি পরিষদের আওতায় যে দেশটি সর্বশেষ স্বাধীনতা লাভ করে → পালাউ (১৯৯৪ সালে)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "এশিয়া মহাদেশের সর্বশেষ স্বাধীন দেশ → তিমুর লিস্তে (২০০২)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইউরোপ মহাদেশের সর্বশেষ স্বাধীন দেশ → কসোভো (২০০৮)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সোমালিয়া, ইরিত্রিয়া, ইথিওপিয়া ও জিবুতিকে একসাথে বলা হয় → আফ্রিকার শিং (Horn of Africa)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বের দ্বিতীয় জনবহুল শহর → ঢাকা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-01",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "আয়তনে এশিয়ার সবচেয়ে বড় দেশ চীন কিন্তু জনসংখ্যায় সবচেয়ে বড় দেশ ভারত।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-02",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বাংলাদেশের সাথে ভারতের সীমান্ত রাজ্য ৫টি। ভারতের সেভেন সিস্টার্সের অন্তর্ভুক্ত রাজ্য ৭টি। রাজ্যগুলো হলোঃ অরুণাচল, আসাম, মণিপুর, মেঘালয়, মিজোরাম, নাগাল্যান্ড ও ত্রিপুরা। এর মধ্যে বাংলাদেশের সাথে সীমান্ত আছে ৪টি রাজ্যের। সেগুলো: ত্রিপুরা, মেঘালয়, আসাম ও মিজোরাম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-03",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "সেভেন সিস্টার্সের অন্তর্ভুক্ত নয় কিন্তু বাংলাদেশের সাথে সীমান্ত রয়েছে পশ্চিমবঙ্গ রাজ্যের সাথে। এই রাজ্যের সাথে বাংলাদেশের দীর্ঘতম সীমান্ত।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-04",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "পর্তুগাল চীনের কাছে ম্যাকাওকে হস্তান্তর করে ১৯৯৯ সালে। অন্যদিকে ব্রিটেন চীনের কাছে হংকংকে হস্তান্তর করে ১৯৯৭ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-05",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "হোয়াইট হল যুক্তরাজ্যের প্রশাসনিক ভবন। অন্যদিকে গ্রেট হল বেইজিংয়ে চীনের পার্লামেন্ট ভবন। আবার হোয়াইট হাউজ মার্কিন প্রেসিডেন্টের সরকারি বাসভবন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-06",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "যুক্তরাষ্ট্র ফ্রান্সের নিকট থেকে ক্রয় করে লুইসিয়ানা অঙ্গরাজ্য ১৮০৩ সালে। আবার রাশিয়া থেকে ক্রয় করে আলাস্কা অঙ্গরাজ্য (১৮৬৭ সালে)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-07",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "ডেনমার্ক ও নরওয়ের মুদ্রা ক্রোন। কিন্তু সুইডেনের মুদ্রা ক্রোনা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-08",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "উত্তর ও দক্ষিণ কোরিয়ার মুদ্রার নাম উয়ন কিন্তু চীনের মুদ্রার নাম ইউয়ান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  }
+ ]
+}

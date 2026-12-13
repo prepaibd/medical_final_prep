@@ -1,0 +1,2491 @@
+{
+ "chapter_id": "bangladesh_ch01",
+ "chapter_title": "বাংলাদেশ পরিচিতি",
+ "paper": "বাংলাদেশ বিষয়াবলি",
+ "facts": [
+  {
+   "fact_id": "০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ও ভারতের মোট ছিটমহল সংখ্যা → ১৬২ টি। [DAT: 19-20]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের স্থানীয় সময় যখন সোমবার রাত ১২.০০, তখন গ্রিনিচমান সময় → সোমবার সন্ধ্যা ৬.০০। [DAT: 18-19]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গ্রিনিচমান সময় অপেক্ষা বাংলাদেশের সময় পার্থক্য → ৬ ঘণ্টা আগে। [DAT: 17-18; BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের পার্বত্য চট্টগ্রামে জেলা আছে → ৩ টি। [MAT: 15-16; BCS: 29th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দহগ্রাম ছিটমহল → লালমনিরহাট জেলায়। [MAT: 14-15; BCS: 22nd, 14th, 13th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে ভারতীয় রাজ্যের সাথে/ সেভেন সিস্টারসের মধ্যে যার সাথে বাংলাদেশের কোনো ভূমি সীমানা নেই → নাগাল্যান্ড, মনিপুর এবং অরুণাচল। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ভারত স্থল সীমান্ত সম্পর্কিত প্রটোকলটি স্বাক্ষরিত হয় → ২০১১ সালে। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা থেকে পূর্বদিকে অবস্থিত একটি স্থানের সাথে দ্রাঘিমার পার্থক্য ৪৫°। ঢাকার সময় মধ্যাহ্ন ১২:০০ টা হলে ঐ স্থানটির স্থানীয় সময় হবে → বিকাল ০৩:০০ টা। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সীমান্তবর্তী ভারতের রাজ্য → ৫টি। [BCS: 41st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সর্বদক্ষিণে অবস্থিত → সেন্টমার্টিন। [BCS: 41st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মায়ানমারের সাথে বাংলাদেশের সীমান্ত রয়েছে → ৩ টি জেলা। [BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভারতের মোট 'ছিটমহল' বাংলাদেশের ভৌগোলিক সীমায় অন্তর্ভুক্ত হয়েছে → ১১১ টি। [BCS: 36th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের ভৌগোলিক অবস্থান → ৮৮° ০১´ থেকে ৯২° ৪১´ পূর্ব দ্রাঘিমাংশে। [BCS: 36th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মংডু যে দু'টি দেশের সীমান্ত এলাকা → বাংলাদেশ-মায়ানমার। [BCS: 35th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ও বার্মার সীমান্তবর্তী নদী → নাফ। [BCS: 34th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সীমান্তবর্তী যে জেলার সাথে ভারতের কোনো সংযোগ নেই → বান্দরবান ও কক্সবাজার। [BCS: 32nd, 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তামাবিল সীমান্তের সাথে ভারতের যে শহরটি অবস্থিত → ডাউকি। [BCS: 32nd, 26th, 14th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভারতের সাথে বাংলাদেশের সীমান্ত জেলা → ৩০টি। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সবচেয়ে দক্ষিণের জেলা → কক্সবাজার। [BCS: 24th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সবচেয়ে উত্তরের জেলা → পঞ্চগড়। [BCS: 22nd, 20th, 14th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সবচেয়ে উত্তরে অবস্থিত স্থানের নাম → বাংলাবান্ধা। [BCS: 17th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের উত্তরে অবস্থান → পশ্চিমবঙ্গ, মেঘালয় ও আসাম। [BCS: 17th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের মধ্য দিয়ে গিয়েছে/ যেটির ওপর বাংলাদেশ অবস্থিত → কর্কটক্রান্তি রেখা বা ট্রপিক অব ক্যান্সার (২৩.৫° উত্তর)। [BCS: 20th, 16th, 12th, 10th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাবান্ধা জেলায় অবস্থিত → তেঁতুলিয়া, পঞ্চগড়। [BCS: 15th, 13th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকার প্রতিপাদ স্থান অবস্থিত → চিলির নিকট প্রশান্ত মহাসাগরে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "1° দ্রাঘিমার জন্য সময়ের পার্থক্য হয় → ৪ মিনিট।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের যে বিভাগের সাথে ভারতের কোন সীমান্ত সংযোগ নেই → বরিশাল ও ঢাকা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ-ভারত ছিটমহল বিনিময় চুক্তি কত সালে কার্যকর হয় → ২০১৫।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের যে জেলার সাথে ভারত এবং মায়ানমারের সীমান্ত রয়েছে → রাঙামাটি (বিভাগ-চট্টগ্রাম)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের উপকূলীয় জেলার সংখ্যা → ১৯টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সাথে যে দুটি দেশের সীমানা রয়েছে → ভারত ও মিয়ানমার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তিন বিঘা করিডোর → লালমনিরহাট জেলায় (তিস্তা নদীর তীরে)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের মোট সীমান্ত দৈর্ঘ্য → ৫,১৩৮ কি.মি.।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'বিলোনিয়া' সীমান্ত বাংলাদেশের যে জেলায় অবস্থিত → ফেনী",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দাশিয়ারছড়া ছিটমহল যে জেলায় অবস্থিত → কুড়িগ্রাম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের মোট সীমান্তবর্তী জেলা → ৩২ টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভারতের সাথে বাংলাদেশের সীমান্ত → ৪,১৫৬ কি.মি.।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "রামু উপজেলা যে জেলায় অবস্থিত → কক্সবাজার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সাথে সবচেয়ে দীর্ঘ স্থল সীমান্ত রয়েছে → ভারতের (রাজ্য হিসেবে পশ্চিমবঙ্গ)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের মানচিত্র প্রথম আঁকেন → জেমস রেনেল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'ঘুমধুম' সীমান্ত অবস্থিত → বান্দরবানে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'জাতীয় স্মৃতিসৌধ' এর প্রথম ফলকটি যে স্মৃতি বহন করে → ভাষা আন্দোলন। [DAT: 21-22]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সাভার জাতীয় স্মৃতিসৌধ-এর স্থপতি → সৈয়দ মাইনুল হোসেন। [MAT: 20-21; BCS: 14th, 13th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় পাখি → দোয়েল। [DAT: 19-20; BCS: 19th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় পতাকার দৈর্ঘ্য ও প্রস্থের অনুপাত → ১০ : ৬। [DAT: 18-19, 07-08; BCS: 32nd, 11th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের রাষ্ট্রীয় মনোগ্রামে তারকা চিহ্ন আছে → ৪টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'আমার সোনার বাংলা' গানের যে ক'টি লাইন বাংলাদেশের জাতীয় সঙ্গীত হিসেবে নেয়া হয়েছে → প্রথম দশটি। [MAT: 05-06]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "রাষ্ট্রীয় অনুষ্ঠানে জাতীয় সংগীতের যে কয়টি চরণ বাজানো হয় → প্রথম ৪টি। [BCS: 36th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় পতাকা সরকারিভাবে গৃহীত হয় → ১৭ জানুয়ারি, ১৯৭২। [BCS: 36th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় ফল → কাঁঠাল। [BCS: 30th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় স্মৃতিসৌধের উচ্চতা → ৪৫.৭২ মিটার/ ১৫০ ফুট।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় পতাকার মূল রূপকার → কামরুল হাসান। [BCS: 24th, 16th, 14th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় পশু → রয়েল বেঙ্গল টাইগার। [BCS: 19th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় সঙ্গীতে যে বিষয়টি প্রধানভাবে আছে → বাংলার প্রকৃতির কথা। [BCS: 16th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় সংগীত যে চলচ্চিত্রে প্রথম গাওয়া হয় → জীবন থেকে নেওয়া (১৯৭০)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের রণসংগীত 'চল চল চল' অন্তর্ভুক্ত → সন্ধ্যা কাব্যগ্রন্থের।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় স্মৃতিসৌধের ফলক সংখ্যা → ৭ টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় প্রতীকে যেগুলো রয়েছে → ধান, পাট, শাপলা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় প্রতীকে যে তারকাগুলো রয়েছে তা দিয়ে বুঝানো হয় → বাহাত্তরের সংবিধানের মূলনীতিসমূহ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় সংগীতের ইংরেজি অনুবাদক → সৈয়দ আলী আহসান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের রাষ্ট্রীয় মনোগ্রামের ডিজাইনার → নিত্যানন্দ সাহা (এ.এন.এ. সাহা)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় সংগীত গানটি বিশ্বকবি রবীন্দ্রনাথের যে কাব্য থেকে নেয়া → গীতবিতান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আমাদের জাতীয় সংগীত প্রথম যে পত্রিকায় প্রকাশিত হয় → বঙ্গদর্শন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় প্রতীকে থাকা 'ভাসমান শাপলা'-এর ডিজাইনার → মোহাম্মদ ইদ্রিস।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় পতাকার মাঝের বৃত্তটির ব্যাসার্ধ হবে পতাকার দৈর্ঘ্যের → ৫ ভাগের ১ ভাগ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় দিবস কবে → ২৬ মার্চ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "এভারেস্ট শৃঙ্গ বিজয়ী প্রথম বাংলাদেশি চিকিৎসকের নাম → বাবর আলী। [DAT: 24-25]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভূতাত্ত্বিক গঠন অনুসারে বাংলাদেশের সবচেয়ে পুরাতন শিলা পাওয়া যায় → দিনাজপুরে। [BCS: 47th, 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আলুটিলা প্রাকৃতিক গুহা অবস্থিত → খাগড়াছড়ি জেলায়। [BCS: 41st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভূতাত্ত্বিকভাবে বাংলাদেশের সবচেয়ে পুরাতন ভূমিরূপ গঠিত হয় → টারশিয়ারি যুগে। [BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জলবায়ু → ক্রান্তীয় মৌসুমি জলবায়ু। [BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "অবস্থান অনুসারে বাংলাদেশের টারশিয়ারি পাহাড়কে ভাগ করা হয় → ২ ভাগে। [BCS: 37th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের উষ্ণতম স্থানের নাম → লালপুর, নাটোর। [BCS: 36th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'হালদা ভ্যালি' অবস্থিত → খাগড়াছড়ি। [BCS: 24th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কাপ্তাই বাঁধের কারণে প্লাবিত পার্বত্য চট্টগ্রামের উপত্যকা এলাকার নাম → ভেঙ্গী ভ্যালি। [BCS: 17th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের পাহাড় শ্রেণির ভূ-তাত্ত্বিক যুগের ভূমিরূপ হচ্ছে → টারশিয়ারি যুগের। [BCS: 17th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সর্বোচ্চ চূড়া → তাজিং ডং/বিজয় (বান্দরবান)। [BCS: 13th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সবচেয়ে উঁচু পাহাড় চূড়ার নাম → গারো (ময়মনসিংহ)। [BCS: 13th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কেওক্রাডং এর উচ্চতা প্রায় → ১২৩০ মিটার (বান্দরবান)। [BCS: 12th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সবচেয়ে বৃষ্টিবহুল এলাকা → লালাখাল, সিলেট।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের গড় তাপমাত্রা → 26.01°সেলসিয়াস।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের শীতলতম স্থানের নাম → শ্রীমঙ্গল, মৌলভীবাজার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের ভূ-আকৃতি যে গ্রীক বর্ণের মতো মনে হয় → ডেল্টা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সিলেট অঞ্চলের পাহাড়গুলো যে আমলে সৃষ্টি → টারশিয়ারি যুগে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সমুদ্র সমতল হতে দিনাজপুরের গড় উচ্চতা → ৩৭.৫ মি.।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের ভূ-খণ্ড সৃষ্টির পূর্বে এখানে ছিল → বঙ্গ বেসিন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের যে পাহাড়কে পাহাড়ের রাণী বলা হয় → চিম্বুক পাহাড়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের স্বতন্ত্র ঋতু বলা হয় → বর্ষা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'চর কুকড়ি মুকড়ি' অবস্থিত → ভোলা। [DAT: 08-09]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'প্রান্তিক হ্রদ' অবস্থিত → বান্দরবান জেলায়। [BCS: 41st, 35th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'শুভলং' ঝরনা অবস্থিত → রাঙামাটি জেলায়। [BCS: 36th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'ভবদহ বিল' অবস্থিত → যশোর জেলায়। [BCS: 35th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'মহুরীর চর' অবস্থিত → ফেনী। [BCS: 34th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'চলন বিল' অবস্থিত → পাবনা, সিরাজগঞ্জ ও নাটোর জেলায়। [BCS: 13th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের বৃহত্তম হাওড় → হাকালুকি। [BCS: 12th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মাধবকুণ্ড প্রাকৃতিক জলপ্রপাত অবস্থিত → মৌলভীবাজার জেলায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সাজেক উপত্যকা অবস্থিত → রাঙ্গামাটি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দুবলার চর → সুন্দরবন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভাসানচর অবস্থিত → চট্টগ্রাম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নির্মল চর অবস্থিত → রাজশাহী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'আড়িয়াল বিল' অবস্থিত → মুন্সীগঞ্জ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'বগা লেক' অবস্থিত → বান্দরবান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় সংসদের পাশে অবস্থিত → ক্রিসেন্ট লেক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের বৃহত্তম কৃত্রিম হ্রদ → কাপ্তাই হ্রদ (রাঙ্গামাটি)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'রেমাক্রি জলপ্রপাত' অবস্থিত → বান্দরবান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঐতিহ্যবাহী 'হাকালুকি হাওড়' অবস্থিত → সিলেট ও মৌলভীবাজার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের গরম পানির ঝরনা রয়েছে → সীতাকুণ্ড।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের একমাত্র শীতল পানির ঝরনা নাম → হিমছড়ি ঝরনা (কক্সবাজার)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'রামসাগর দীঘি' অবস্থিত → দিনাজপুর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'রাতারগুল' অবস্থিত → সিলেট।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পরিবেশগত সংকটাপন্ন এলাকা → টাঙ্গুয়ার হাওর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'নয় কুড়ি কান্দা ছয় কুড়ি বিল' নামে পরিচিত → টাঙ্গুয়ার হাওর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'সাগর কন্যা' যে এলাকার ভৌগোলিক নাম → কুয়াকাটা (পটুয়াখালী)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "৩৬০ আউলিয়ার দেশ বলা হয় → সিলেট (১২ আউলিয়ার দেশ-চট্টগ্রাম)। [BCS: 35th, 15th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রাচীন চন্দ্রদ্বীপের বর্তমান নাম → বরিশাল। [BCS: 30th, 11th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সোনালি আঁশের দেশ → বাংলাদেশ। [BCS: 22nd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'গন্ডোয়ানাল্যান্ড' যে স্থানের পূর্ব নাম → দিনাজপুর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ময়নামতির পূর্ব নাম → রোহিতগিরি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কুমিল্লার পূর্ব নাম → ত্রিপুরা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নোয়াখালীর পূর্বনাম → সুধারাম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মহাস্থানগড়ের পুরাতন নাম → পুন্ড্রবর্ধন/ পুণ্ড্রনগর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "চট্টগ্রামের পূর্ব নাম → ইসলামাবাদ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ময়মনসিংহের পূর্ব নাম → নাসিরাবাদ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা মহানগরী মোঘল আমলে পরিচিত ছিল → জাহাঙ্গীরনগর নামে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম ডিজিটাল জেলা → যশোর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের পর্যটন রাজধানী → কক্সবাজার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইলিশের বাড়ি বলা হয় → চাঁদপুর জেলাকে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের রুটির ঝুড়ি বলা হয় → ঠাকুরগাঁও জেলাকে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কর্কটক্রান্তি রেখা ও ৯০° পূর্ব দ্রাঘিমা রেখার মিলনস্থল → ফরিদপুরের ভাঙ্গায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রবেশদ্বার → চট্টগ্রাম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় স্মৃতিসৌধের অপর নাম → সম্মিলিত প্রয়াস।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কবি কাজী নজরুল ইসলামকে নাগরিকত্ব প্রদান করা হয় → ১৯৭৬ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কুয়াকাটা সমুদ্র সৈকত অবস্থিত → পটুয়াখালী। [DAT: 19-20; MAT: 15-16]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের একমাত্র প্রবাল দ্বীপ → সেন্টমার্টিন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দক্ষিণ তালপট্টি → সাতক্ষীরা। [MAT: 15-16; BCS: 24th; DU-D: 02-03]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সর্বদক্ষিণের দ্বীপ → ছেঁড়াদ্বীপ। [DAT: 09-10; BCS: 41st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'Marine Protected Area' (MPA) ঘোষণা করা হয়েছে → সেন্টমার্টিন এবং এর আশেপাশের এলাকা। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ এবং মায়ানমারের মধ্যে সমুদ্র সীমা বিরোধ যে সংস্থার মাধ্যমে নিষ্পত্তি হয় → International Tribunal for the Law of the Sea (২০১২ সালে)। [BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'অলিভ টারটাল' পাওয়া যায় → সেন্টমার্টিন [BCS: 35th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'সোয়াচ অব নো গ্রাউন্ড' অবস্থিত → বঙ্গোপসাগরে। [BCS: 35th, 17th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পূর্বাশা দ্বীপের অপর নাম → দক্ষিণ তালপট্টি। [BCS: 33rd, 24th, 10th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'সেন্টমার্টিন দ্বীপ' অবস্থিত → কক্সবাজার জেলায়। [BCS: 33rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দক্ষিণ তালপট্টি দ্বীপ যে নদীর মোহনায় অবস্থিত→হাড়িয়াভাঙ্গা। [BCS: 29th, 26th, 14th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সেন্টমার্টিন দ্বীপের আয়তন → ৮ বর্গ কি:মি:। [BCS: 27th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের একমাত্র পাহাড়ি দ্বীপ → মহেশখালী। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সেন্টমার্টিন দ্বীপের স্থানীয় নাম → নারিকেল জিঞ্জিরা। [BCS: 15th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "উপকূল হতে বাংলাদেশের সমুদ্রসীমা/অর্থনৈতিক সমুদ্রসীমা → ২০০ নটিক্যাল মাইল। [BCS: 11th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'বাংলাদেশ বদ্বীপ পরিকল্পনা ২১০০' যার সাথে যুক্ত → জলবায়ু পরিবর্তনের (সহায়তায়- নেদারল্যান্ড)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের বৃহত্তম দ্বীপ → ভোলা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পর্তুগিজরা বাস করত → মনপুরা দ্বীপে, ভোলা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ছেড়াদিয়া বা সিরাদিয়া অবস্থিত → সেন্ট মার্টিন দ্বীপের দক্ষিণে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ও ভারতের সমুদ্রসীমা বিরোধ নিষ্পত্তির মামলা হয় → স্থায়ী সালিশি আদালত (২০১৪ সালে)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'Ninety East Ridge' বাংলাদেশের যে অংশের সাথে সম্পর্কিত → বঙ্গোপসাগর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বঙ্গোপসাগরে যে বিরোধপূর্ণ দ্বীপটি তলিয়ে গেছে→ দক্ষিণ তালপট্টি দ্বীপ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের রাজনৈতিক সমুদ্রসীমা → ১২ নটিক্যাল মাইল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের যে দ্বীপে বাতিঘর আছে → কুতুবদিয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পায়রা সমুদ্র বন্দর অবস্থিত → পটুয়াখালীতে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় সমুদ্র গবেষণা ইনস্টিটিউট অবস্থিত → কক্সবাজার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পৃথিবীর সর্ববৃহৎ সমুদ্র সৈকত → কক্সবাজার (১২০ কি.মি.)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পৃথিবীর বৃহত্তম ব-দ্বীপ → বাংলাদেশ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে দ্বীপকে সামুদ্রিক সংরক্ষিত এলাকা হিসেবে ঘোষণা করা হয়েছে → নিঝুম দ্বীপ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নিঝুম দ্বীপ অবস্থিত → নোয়াখালী জেলায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মনপুরা দ্বীপ যে জেলার অন্তর্গত → ভোলা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পতেঙ্গা সমুদ্র সৈকত অবস্থিত → চট্টগ্রাম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পদ্মার উপনদী নয় → ধরলা। [MAT: 13-14]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জলসীমায় উৎপত্তি ও সমাপ্ত নদী → হালদা ও মাতামুহুরী [MAT: 07-08]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "চীন, ভারত ও বাংলাদেশের প্রবাহিত ব্রহ্মপুত্র নদী চীন বা তিব্বতে পরিচিত → ইয়ারলাং সাংপো নামে। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের কর্ণফুলি নদীর উৎপত্তিস্থল → লুসাই পাহাড়, মিজোরাম। [BCS: 48th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের নবীনতম নদী → যমুনা। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে কার্পজাতীয় মাছের রেণুর প্রধান উৎস → হালদা নদী। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ও ভারতের মধ্যে সম্পাদিত গঙ্গার পানি বণ্টন চুক্তি শেষ হবে → ২০২৬ সালে [BCS: 44th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যমুনার উপনদী → তিস্তা, ধরলা, করতোয়া ও আত্রাই। [BCS: 42nd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের দীর্ঘতম নদী → পদ্মা। [BCS: 50th, 37th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ও মিয়ানমারের সীমানায় অবস্থিত → নাফ নদী। [BCS: 34th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের নদী গবেষণা ইনস্টিটিউট → ফরিদপুর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "টেকনাফ যে নদীর তীরে অবস্থিত → নাফ। [BCS: 29th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সুরমা ও কুশিয়ার নদী মিলিত হয়ে মেঘনা নাম ধারণ করেছে যে স্থানে → ভৈরব। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাঙালী ও যমুনা নদীর সংযোগ → বগুড়া। [BCS: 25th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পুনর্ভবা, নাগর ও টাঙ্গন যে নদীর উপনদী → মহানন্দা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের নদীগুলোর মধ্যে সবচেয়ে দীর্ঘপথ অতিক্রম করছে → ব্রহ্মপুত্র। [BCS: 24th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সিলেট যে নদীর তীরে অবস্থিত → সুরমা। [BCS: 22nd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পদ্মা ও যমুনা নদীর মিলনস্থল → গোয়ালন্দ দৌলতদিয়া ঘাটে। [BCS: 21st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ধলেশ্বরী নদীর শাখা নদী → বুড়িগঙ্গা। [BCS: 18th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে ঢোকার পর গঙ্গা নদী, ব্রহ্মপুত্র-যমুনার সাথে নিম্নোক্ত যে জায়গায় মেশে → গোয়ালন্দ। [BCS: 17th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের বৃহত্তম নদী → মেঘনা। [BCS: 11th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মহাস্থানগড় যে নদীর তীরে অবস্থিত → করতোয়া। [BCS: 10th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তিস্তা, মহানন্দা ও জাদুকাটা নদীগুলো→ আন্তঃসীমান্ত নদী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ও ভারতের মধ্যে অভিন্ন নদীর সংখ্যা → ৫৪ টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রাকৃতিক মৎস্য প্রজনন কেন্দ্র হিসেবে পরিচিত → হালদা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ধানসিঁড়ি নদী অবস্থিত → ঝালকাঠি জেলায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "উৎপত্তিস্থলে মেঘনার নাম → বরাক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সিকিমের পর্বত থেকে বাংলাদেশের যে নদীর উৎপত্তি হয়েছে → করতোয়া ও তিস্তা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের যে নদীর উজানে ভারত ফারাক্কা বাঁধ নির্মাণ করেছে → পদ্মা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে উৎপত্তি হয়ে বঙ্গোপসাগরে পতিত হয়েছে → হালদা নদী, খাগড়াছড়ি জেলা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তেঁতুলিয়া যে নদীর তীরে অবস্থিত → মহানন্দা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কুমিল্লা শহর যে নদীর তীরবর্তী → গোমতী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের যে নদী থেকে বাণিজ্যিক ভিত্তিতে সর্বাধিক পরিমাণ মাছের রেণু সংগ্রহ করা হয় → হালদা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রহ্মপুত্র নদের উৎপত্তিস্থল → মানস সরোবর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পদ্মা নদীর উৎপত্তি স্থল → গঙ্গোত্রী হিমবাহ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের খরস্রোতা নদী → কর্ণফুলী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বুড়িগঙ্গা নদীর প্রাচীন নাম → দোলাই।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পায়রা সমুদ্র বন্দর যে নদীর মোহনায় → রামনাবাদ চ্যানেল (আন্ধারমানিক নদী)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পদ্মা, মেঘনা ও ডাকাতিয়া নদী একত্রে মিলিত হয় → চাঁদপুর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দূষণ ও দখলের হাত থেকে রক্ষা করতে আদালত সম্প্রতি যে নদীটিকে 'জীবন্ত সত্তা' ঘোষণা করে রায় দিয়েছে → তুরাগ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নদী শাসন → নদীর গতিপথ নিয়ন্ত্রণ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে নদী বাংলাদেশ হতে ভারতে প্রবেশ করেছে → কুলিখ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে নদীর অপর নাম কীর্তিনাশা → পদ্মা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জোয়ার ভাঁটা হয় না যে নদীতে → গোমতী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বরিশাল যে নদীর তীরে অবস্থিত → কীর্তনখোলা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সর্ববৃহৎ সেচ প্রকল্প → তিস্তা সেচ প্রকল্প। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সীমান্ত হতে ফারাক্কা বাঁধের দূরত্ব → ১৬.৫ কিলোমিটার। [BCS: 13th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাকল্যান্ড বাঁধ যে নদীর তীরে অবস্থিত → বুড়িগঙ্গা। [BCS: 13th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "টিপাইমুখ বাঁধ নির্মাণের পরিকল্পনা যে নদীতে → বরাক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তিস্তা নদীর উপরে অবস্থিত → গজলডোবা বাঁধ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তিস্তা বাঁধ বাংলাদেশের যে জেলায় অবস্থিত → লালমনিরহাট।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের বৃহত্তম পানি শোধনাগার → সায়েদাবাদ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভূমিকম্পের প্রধান কারণ → টেকটনিক প্লেটের সরণ। [MAT: 25-26]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে বায়ুর আর্দ্রতা সবচেয়ে বেশি হয় → আগস্টে, চট্টগ্রামে। [MAT: 25-26]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে সিডর সংঘটিত হয় → ১৫ নভেম্বর, ২০০৭। [BCS: 50th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে আইলা সংঘটিত হয় → ২৫ মে, ২০০৯। [BCS: 50th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের 'দুর্যোগ ব্যবস্থাপনা আইন' প্রণীত হয় → ২০১২ সালে। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের উপকূলীয় জেলাগুলোতে দেখা দেয় → জোয়ারভাটা জনিত / জলোচ্ছ্বাসজনিত বন্যা। [BCS: 40th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের উপকূলীয় সমভূমিতে বসবাসকারী জনগোষ্ঠী যে ধরনের বন্যা কবলিত হয় তার নাম → জলোচ্ছ্বাসজনিত বন্যা। [BCS: 40th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে সংঘটিত বন্যার রেকর্ড অনুযায়ী (১৯৭১-২০০৭) যে সালের বন্যায় সবচেয়ে বেশি এলাকা প্লাবিত হয় → ১৯৯৮। [BCS: 40th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'ছিয়াত্তর মন্বন্তর' নামক ভয়াবহ দুর্ভিক্ষ হয় → বাংলা ১১৭৬ সালে (১৭৭০ খ্রিস্টাব্দ)। [BCS: 36th, 14th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলার 'ছিয়াত্তরের মন্বন্তর' এর সময়কাল → ১৭৭০ খ্রিস্টাব্দ। [BCS: 36th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "SPARRSO প্রতিষ্ঠানটি যে মন্ত্রণালয়ের অধীনে → প্রতিরক্ষা মন্ত্রণালয় (আগারগাঁও, ঢাকা)। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভূমিকম্প সৃষ্ট সমুদ্র-ঢেউ হিসেবে পরিচিত → সুনামি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঘূর্ণিঝড় ও দুর্যোগের ক্ষেত্রে বাংলাদেশের একমাত্র পূর্বাভাস কেন্দ্র → স্পারসো।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইংরেজি যে সালে দুর্ভিক্ষ পঞ্চাশের মন্বন্তর নামে পরিচিত → ১৯৪৩ সনের।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আবহাওয়া অধিদপ্তর যে মন্ত্রণালয়ের অধীন → প্রতিরক্ষা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে সর্বশেষ আঘাত হানা ঘূর্ণিঝড়টির নাম → রেমাল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সিসমোগ্রাফ → ভূমিকম্প মাপার যন্ত্র।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভূমিকম্প বিবেচনায় বেশি ঝুঁকিপূর্ণ → সিলেট।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভূমিকম্পের তীব্রতা বা মাত্রার গাণিতিক পরিমাপক → রিখটার স্কেল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে সবচেয়ে শক্তিশালী ভূমিকম্প হয় → ২২ নভেম্বর, ১৯৯৭ সালে চট্টগ্রামে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের মধ্যে সবচেয়ে বেশি ঘূর্ণিঝড় আঘাত হানে → ভোলায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের অন্যতম দুর্যোগ → বন্যা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পাহাড়ি এলাকায় যে ধরনের বন্যা হয় → আকস্মিক বন্যা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নদীতে ভেঙ্গে যাওয়া জমি পুনরায় চরজমি হিসেবে জেগে উঠাকে বলে → নদী পয়স্তি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সেন্ট মার্টিনের অপর নাম → প্রবাল দ্বীপ, নারিকেল জিঞ্জিরা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মায়ানমার থেকে বাংলাদেশে আসা অভিন্ন নদী → তিনটি (নাফ, মাতামুহুরি, সাঙ্গু)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মহানন্দা, পুনর্ভবা যে নদীর উপনদী → পদ্মা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পদ্মা নদীর শাখানদী → গড়াই, মধুমতি, আড়িয়াল খাঁ, বড়াল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মেঘনা নদীর উপনদী → কুশিয়ারা, কংস, সোমেশ্বরী, সুরমা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মেঘনা নদীর শাখানদী → তিতাস, ডাকাতিয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ধরলা ও তিস্তা যে নদীর উপনদী → ব্রহ্মপুত্রের।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মনু, গোমতী ও বাউলাই যে নদীর উপনদী → মেঘনা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যমুনার শাখানদী → ধলেশ্বরী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "হালদা, বোয়ালখালী, কাসালং, মাইনী, চেঙ্গী যে নদীর উপনদী → কর্ণফুলী নদীর উপনদী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পদ্মা নদীর উৎপত্তি স্থল → হিমালয় পর্বতের গঙ্গোত্রী হিমবাহ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পদ্মা নদী বাংলাদেশে প্রবেশ করেছে → চাঁপাইনবাবগঞ্জ জেলা দিয়ে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মেঘনা নদীর উৎপত্তি স্থল → আসামের নাগা মণিপুর পাহাড়ের দক্ষিণে লুসাই পাহাড়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মেঘনা নদী বাংলাদেশে প্রবেশ করেছে → সিলেট জেলা দিয়ে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রহ্মপুত্র নদী বাংলাদেশে প্রবেশ করেছে → কুড়িগ্রাম জেলা দিয়ে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তিস্তা নদী বাংলাদেশে প্রবেশ করেছে → নীলফামারী জেলা দিয়ে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কর্ণফুলী নদী বাংলাদেশে প্রবেশ করেছে → রাঙ্গামাটি জেলা দিয়ে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পদ্মা ও যমুনার মিলিত প্রবাহের নাম → পদ্মা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পদ্মা ও মেঘনা নদী মিলিত হয়েছে → চাঁদপুর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পদ্মা ও মেঘনার মিলিত প্রবাহের নাম → মেঘনা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কুশিয়ারা ও সুরমা নদী মিলিত হয়েছে → আজমিরীগঞ্জ, হবিগঞ্জ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কুশিয়ারা ও সুরমার মিলিত প্রবাহের নাম → কালনী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পুরাতন ব্রহ্মপুত্র ও মেঘনা নদীর মিলনস্থল → ভৈরব বাজার (কিশোরগঞ্জ)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পুরাতন ব্রহ্মপুত্র ও মেঘনার মিলিত প্রবাহের নাম → মেঘনা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তিস্তা ও ব্রহ্মপুত্র (যমুনা) নদী মিলিত হয়েছে → চিলমারী, কুড়িগ্রাম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলার সুয়েজ খাল নামে পরিচিত → গাবখান চ্যানেল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গঙ্গা পানি বণ্টন চুক্তি স্বাক্ষর হয় → ১২ ডিসেম্বর, ১৯৯৬ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দক্ষিণ এশিয়ার প্রথম পানি জাদুঘর অবস্থিত → পটুয়াখালী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে বর্তমানে মোট নদীবন্দর → ৫৬ টি (পরিবর্তনশীল)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-01",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বাংলাদেশের সীমান্তবর্তী ভারতের রাজ্য ৫টি (পশ্চিমবঙ্গ, আসাম, মেঘালয়, ত্রিপুরা ও মিজোরাম), সেভেন সিস্টার্সভুক্ত ভারতের রাজ্য ৭টি (অরুণাচল, নাগাল্যান্ড, মণিপুর, মেঘালয়, আসাম, ত্রিপুরা, মিজোরাম)। এদের মধ্যে বাংলাদেশ এর সীমান্তবর্তী ৪টি (মেঘালয়, আসাম, ত্রিপুরা, মিজোরাম), সীমান্ত নেই বাকি তিনটির সাথে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-02",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বাংলাদেশের সীমান্তবর্তী জেলা ৩২টি, ভারতের সাথে সীমান্ত জেলা ৩০টি, মায়ানমারের সাথে ৩টি। তাহলে অতিরিক্ত ১টি কোথা হতে আসল? অতিরিক্ত একটি (১টি) হলো উভয় দেশের সাথে সীমান্তবর্তী জেলা রাঙামাটি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-03",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "জাতীয় পতাকার ডিজাইনার পটুয়া কামরুল হাসান। কিন্তু মানচিত্র খচিত পতাকার ডিজাইনার ছিল- শিবনারায়ণ দাশ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-04",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "অবস্থান: মুহুরীর চর- ফেনী; ভাসানচর- চট্টগ্রাম; নির্মল চর- রাজশাহী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-05",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "১২ আউলিয়ার দেশ- চট্টগ্রাম; আবার ৩৬০ আউলিয়ার দেশ- সিলেট।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-06",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বাংলাদেশের দীর্ঘতম নদী- পদ্মা; কিন্তু বৃহত্তম নদী- মেঘনা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-07",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "ভূমিকম্পের তীব্রতা পরিমাপক স্কেল- রিখটার স্কেল; ভূমিকম্প মাপার যন্ত্র- সিসমোগ্রাফ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  }
+ ]
+}

@@ -1,0 +1,2464 @@
+{
+  "chapter_id": "international_ch01",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "আন্তর্জাতিক বিষয়াবলি",
+  "chapter_no": 1,
+  "chapter_title": "বৈশ্বিক ইতিহাস",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_international_ch01_01",
+      "type": "single",
+      "question": "বর্ণমালা আবিষ্কারের কৃতিত্ব কোন সভ্যতার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুমেরীয় সভ্যতা",
+        "b": "ফিনিশীয় সভ্যতা",
+        "c": "মিশরীয় সভ্যতা",
+        "d": "ক্যালডীয় সভ্যতা"
+      },
+      "answer": "b",
+      "explanation": "বর্ণমালা আবিষ্কারের কৃতিত্ব ফিনিশীয় সভ্যতার।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "০১",
+        "raw_fact": "বর্ণমালা আবিষ্কারের কৃতিত্ব → ফিনিশীয় সভ্যতার। [MAT: 13-14]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_02",
+      "type": "single",
+      "question": "কোন সভ্যতায় প্রতিদিনকে ১২ জোড়া ঘণ্টায় বিভক্ত করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যালডীয় সভ্যতা",
+        "b": "মিশরীয় সভ্যতা",
+        "c": "সুমেরীয় সভ্যতা",
+        "d": "ফিনিশীয় সভ্যতা"
+      },
+      "answer": "a",
+      "explanation": "ক্যালডীয় সভ্যতায় প্রতিদিনকে ১২ জোড়া ঘণ্টায় বিভক্ত করা হয়।",
+      "exam_tags": [
+        "MAT: 10-11"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "০২",
+        "raw_fact": "যে সভ্যতায় প্রতিদিনকে ১২ জোড়া ঘণ্টায় বিভক্ত করা হয় → ক্যালডীয় সভ্যতায়। [MAT: 10-11]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_03",
+      "type": "single",
+      "question": "ইরানের ফার্দো (Fordow) পারমাণবিক সমৃদ্ধকরণ কেন্দ্রটি কোন প্রদেশে অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইস্পাহান",
+        "b": "তেহরান",
+        "c": "কোম",
+        "d": "বুশেহর"
+      },
+      "answer": "c",
+      "explanation": "ইরানের ফার্দো পারমাণবিক সমৃদ্ধকরণ কেন্দ্রটি 'কোম' প্রদেশে অবস্থিত।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "০৩",
+        "raw_fact": "ইরানের ফার্দো (Fordow) পারমাণবিক সমৃদ্ধকরণ কেন্দ্রটি অবস্থিত → 'কোম' প্রদেশে। [BCS: 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_04",
+      "type": "single",
+      "question": "সম্প্রতি পেরুতে খুঁজে পাওয়া ৩৫০০ বছরের পুরোনো শহরের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাচুপিচু",
+        "b": "পেনিকো",
+        "c": "কারাল",
+        "d": "কুসকো"
+      },
+      "answer": "b",
+      "explanation": "সম্প্রতি পেরুতে খুঁজে পাওয়া ৩৫০০ বছরের পুরোনো শহরের নাম পেনিকো।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "০৪",
+        "raw_fact": "সম্প্রতি পেরুতে খুঁজে পাওয়া ৩৫০০ বছরের পুরোনো শহরের নাম → পেনিকো। [BCS: 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_05",
+      "type": "single",
+      "question": "ওজন পরিমাপ ও দৈর্ঘ্য মাপার পদ্ধতি কোন সভ্যতার সময়কালে আবিষ্কার হয়েছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেসোপটেমীয় সভ্যতা",
+        "b": "গ্রিক সভ্যতা",
+        "c": "সিন্ধু সভ্যতা",
+        "d": "ক্যালডীয় সভ্যতা"
+      },
+      "answer": "c",
+      "explanation": "ওজন পরিমাপ ও দৈর্ঘ্য মাপার পদ্ধতি সিন্ধু সভ্যতার সময়কালে আবিষ্কার হয়েছিল।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "০৫",
+        "raw_fact": "ওজন পরিমাপ ও দৈর্ঘ্য মাপার পদ্ধতি আবিষ্কার হয়েছিল → সিন্ধু সভ্যতা সময়কালে। [BCS: 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_06",
+      "type": "single",
+      "question": "'বারো বিধি' (The Twelve Tables) কিসের ভিত্তি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রোমান আইনের",
+        "b": "গ্রিক আইনের",
+        "c": "ব্যাবিলনীয় আইনের",
+        "d": "মিশরীয় আইনের"
+      },
+      "answer": "a",
+      "explanation": "'বারো বিধি' (The Twelve Tables) হলো রোমান আইনের ভিত্তি।",
+      "exam_tags": [
+        "BCS: 46th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "০৬",
+        "raw_fact": "'বারো বিধি' (The Twelve Tables) হলো → রোমান আইনের ভিত্তি। [BCS: 46th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_07",
+      "type": "single",
+      "question": "মায়া সভ্যতা কোথায় আবিষ্কৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দক্ষিণ আমেরিকার পেরুতে",
+        "b": "মধ্য আমেরিকার মেক্সিকোতে",
+        "c": "দক্ষিণ আমেরিকার বলিভিয়ায়",
+        "d": "দক্ষিণ আমেরিকার ইকুয়েডরে"
+      },
+      "answer": "b",
+      "explanation": "মায়া সভ্যতাটি মধ্য আমেরিকার মেক্সিকোতে আবিষ্কৃত হয়।",
+      "exam_tags": [
+        "BCS: 43rd",
+        "BCS: 39th",
+        "CU-D: 18-19"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "০৭",
+        "raw_fact": "মায়া সভ্যতাটি আবিষ্কৃত হয় → মধ্য আমেরিকার মেক্সিকোতে। [BCS: 43rd, 39th, CU-D: 18-19]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_08",
+      "type": "single",
+      "question": "ইনকা সভ্যতার ধ্বংসাবশেষ মাচুপিচু কোন দেশে অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেক্সিকো",
+        "b": "পেরু",
+        "c": "বলিভিয়া",
+        "d": "চিলি"
+      },
+      "answer": "b",
+      "explanation": "ইনকা সভ্যতার ধ্বংসাবশেষ পাওয়া গেছে পেরুর মাচুপিচুতে।",
+      "exam_tags": [
+        "BCS: 41st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "০৮",
+        "raw_fact": "ইনকা সভ্যতার ধ্বংসাবশেষ পাওয়া গেছে → পেরুর মাচুপিচুতে। [BCS: 41st]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_09",
+      "type": "single",
+      "question": "'ইনকা সভ্যতা' কোথায় গড়ে উঠেছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দক্ষিণ আমেরিকার আমাজন অববাহিকায়",
+        "b": "উত্তর আমেরিকার রকি পর্বতমালায়",
+        "c": "মধ্য আমেরিকার ইউকাটান উপদ্বীপে",
+        "d": "দক্ষিণ আমেরিকার আন্দিজ পর্বতমালায়"
+      },
+      "answer": "d",
+      "explanation": "'ইনকা সভ্যতা' গড়ে উঠেছিল দক্ষিণ আমেরিকার আন্দিজ পর্বতমালায়।",
+      "exam_tags": [
+        "BCS: 41st",
+        "RU-A: 15-16",
+        "JNU-D: 17-18"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "০৯",
+        "raw_fact": "'ইনকা সভ্যতা' গড়ে উঠেছিল → দক্ষিণ আমেরিকার আন্দিজ পর্বতমালায়। [BCS: 41st, RU-A: 15-16, JnU-D: 17-18]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_10",
+      "type": "multiple_completion",
+      "question": "মেসোপটেমীয় সভ্যতা যে নদীর তীরে গড়ে উঠেছিল—",
+      "statements": [
+        "i. নীলনদ",
+        "ii. টাইগ্রিস",
+        "iii. ইউফ্রেটিস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মেসোপটেমীয় সভ্যতা গড়ে উঠেছিল টাইগ্রিস ও ইউফ্রেটিস নদীর তীরে।",
+      "exam_tags": [
+        "BCS: 39th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "১০",
+        "raw_fact": "মেসোপটেমীয় সভ্যতা গড়ে উঠেছিল → টাইগ্রিস ও ইউফ্রেটিস নদীর তীরে। [BCS: 39th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_11",
+      "type": "single",
+      "question": "বিশ্বের সবচেয়ে প্রাচীন সভ্যতা কোথায় গড়ে উঠেছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিশরে",
+        "b": "সিন্ধু অববাহিকায়",
+        "c": "মেসোপটেমিয়ায় (ইরাক)",
+        "d": "চীনে"
+      },
+      "answer": "c",
+      "explanation": "বিশ্বের সবচেয়ে প্রাচীন সভ্যতা গড়ে উঠেছিল মেসোপটেমিয়ায় (ইরাক)।",
+      "exam_tags": [
+        "BCS: 24th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "১১",
+        "raw_fact": "বিশ্বের সবচেয়ে প্রাচীন সভ্যতা গড়ে উঠেছিল → মেসোপটেমিয়ায় (ইরাক)। [BCS: 24th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_12",
+      "type": "single",
+      "question": "হায়ারোগ্লিফিক (চিত্রভিত্তিক) কোন প্রাচীন সভ্যতার লিখন পদ্ধতি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুমেরীয়",
+        "b": "মিশরীয়",
+        "c": "ফিনিশীয়",
+        "d": "সিন্ধু"
+      },
+      "answer": "b",
+      "explanation": "হায়ারোগ্লিফিক (চিত্রভিত্তিক) হলো মিশরীয় সভ্যতার লিখন পদ্ধতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "১২",
+        "raw_fact": "হায়ারোগ্লিফিক (চিত্রভিত্তিক) যে প্রাচীন সভ্যতার লিখন পদ্ধতি → মিশরীয়।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_13",
+      "type": "single",
+      "question": "প্রাচীন আজটেক সভ্যতা কোন দেশকে কেন্দ্র করে গড়ে উঠেছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেক্সিকো",
+        "b": "পেরু",
+        "c": "কলম্বিয়া",
+        "d": "ইকুয়েডর"
+      },
+      "answer": "a",
+      "explanation": "আজটেক হলো মেক্সিকোকে কেন্দ্র করে গড়ে ওঠা একটি প্রাচীন সভ্যতা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "১৩",
+        "raw_fact": "মেক্সিকোকে কেন্দ্র করে গড়ে ওঠা একটি প্রাচীন সভ্যতার নাম → আজটেক।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_14",
+      "type": "multiple_completion",
+      "question": "প্রাচীন মেসোপটেমিয়া সভ্যতার অংশ ছিল আধুনিক যে রাষ্ট্র—",
+      "statements": [
+        "i. তুরস্ক",
+        "ii. পাকিস্তান",
+        "iii. সিরিয়া"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "আধুনিক তুরস্ক, সিরিয়া, ইরান, ইরাক ও কুয়েত প্রাচীন মেসোপটেমিয়া সভ্যতার অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "১৪",
+        "raw_fact": "আধুনিক তুরস্ক, সিরিয়া, ইরান, ইরাক ও কুয়েত- এই রাষ্ট্রগুলো প্রাচীন যে সভ্যতার অংশ→ মেসোপটেমিয়া সভ্যতা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_15",
+      "type": "multiple_completion",
+      "question": "সিন্ধু সভ্যতা যে আধুনিক দেশে বিকাশ লাভ করেছিল—",
+      "statements": [
+        "i. ভারত",
+        "ii. পাকিস্তান",
+        "iii. ইরাক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সিন্ধু সভ্যতা আধুনিক ভারত ও পাকিস্তানে বিকাশ লাভ করেছিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "১৫",
+        "raw_fact": "সিন্ধু সভ্যতা যে আধুনিক দেশে বিকাশ লাভ করেছিল → ভারত ও পাকিস্তান।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_16",
+      "type": "single",
+      "question": "সিন্ধু সভ্যতা আবিষ্কার করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রমেশচন্দ্র মজুমদার",
+        "b": "রাখালদাস বন্দ্যোপাধ্যায়",
+        "c": "যদুনাথ সরকার",
+        "d": "হরপ্রসাদ শাস্ত্রী"
+      },
+      "answer": "b",
+      "explanation": "সিন্ধু সভ্যতা আবিষ্কার করেন রাখালদাস বন্দ্যোপাধ্যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "১৬",
+        "raw_fact": "সিন্ধু সভ্যতার আবিষ্কার করেন → রাখালদাস বন্দ্যোপাধ্যায়।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_17",
+      "type": "single",
+      "question": "ইতিহাসের শ্রেষ্ঠ নির্মাতা বলা হয় কাদের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রিকদের",
+        "b": "মিশরীয়দের",
+        "c": "রোমানদের",
+        "d": "ক্যালডীয়দের"
+      },
+      "answer": "b",
+      "explanation": "ইতিহাসের শ্রেষ্ঠ নির্মাতা বলা হয় মিশরীয়দের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "১৭",
+        "raw_fact": "ইতিহাসের শ্রেষ্ঠ নির্মাতা বলা হয় → মিশরীয়দের।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_18",
+      "type": "single",
+      "question": "পৃথিবীর মানচিত্র প্রথম অঙ্কন করেন কারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিশরীয়রা",
+        "b": "রোমানরা",
+        "c": "গ্রিকরা",
+        "d": "ফিনিশীয়রা"
+      },
+      "answer": "c",
+      "explanation": "পৃথিবীর মানচিত্র প্রথম অঙ্কন করেন গ্রিকরা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "১৮",
+        "raw_fact": "পৃথিবীর মানচিত্র প্রথম অঙ্কন করেন → গ্রিকরা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_19",
+      "type": "single",
+      "question": "প্রথম 'গ্লোবাল ভিলেজ' ধারণাটি কে উপস্থাপন করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলভিন টফলার",
+        "b": "নোম চমস্কি",
+        "c": "ফ্রান্সিস ফুকুয়ামা",
+        "d": "হার্বার্ট মার্শাল ম্যাকলুহান"
+      },
+      "answer": "d",
+      "explanation": "প্রথম 'গ্লোবাল ভিলেজ' ধারণাটি উপস্থাপন করেন হার্বার্ট মার্শাল ম্যাকলুহান।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "১৯",
+        "raw_fact": "প্রথম 'গ্লোবাল ভিলেজ' ধারণাটি উপস্থাপন করেন → হার্বার্ট মার্শাল ম্যাকলুহান। [BCS: 48th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_20",
+      "type": "single",
+      "question": "যুক্তরাষ্ট্রে 'গ্র্যান্ড ওল্ড পার্টি' নামে পরিচিত দল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডেমোক্রেটিক পার্টি",
+        "b": "রিপাবলিকান পার্টি",
+        "c": "লিবারটেরিয়ান পার্টি",
+        "d": "গ্রিন পার্টি"
+      },
+      "answer": "b",
+      "explanation": "যুক্তরাষ্ট্রে 'গ্র্যান্ড ওল্ড পার্টি' নামে পরিচিত দল রিপাবলিকান পার্টি।",
+      "exam_tags": [
+        "DU-B: 24-25"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "২০",
+        "raw_fact": "যুক্তরাষ্ট্রে 'গ্র্যান্ড ওল্ড পার্টি' নামে পরিচিত দল → রিপাবলিকান পার্টি। [DU-B: 24-25]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_21",
+      "type": "single",
+      "question": "ইতিহাসের জনক বলা হয় কাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থুসিডিডিস",
+        "b": "অ্যারিস্টটল",
+        "c": "হোমার",
+        "d": "হেরোডোটাস"
+      },
+      "answer": "d",
+      "explanation": "ইতিহাসের জনক বলা হয় হেরোডোটাসকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "২১",
+        "raw_fact": "ইতিহাসের জনক বলা হয় → হেরোডোটাসকে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_22",
+      "type": "single",
+      "question": "ক্রিমিয়া যুদ্ধের মাধ্যমে 'The lady with the Lamp' নামে পরিচিত কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাদার তেরেসা",
+        "b": "ক্লারা বার্টন",
+        "c": "ফ্লোরেন্স নাইটিঙ্গেল",
+        "d": "এলিজাবেথ ব্ল্যাকওয়েল"
+      },
+      "answer": "c",
+      "explanation": "ক্রিমিয়া যুদ্ধের মাধ্যমে 'The lady with the Lamp' নামে পরিচিত ফ্লোরেন্স নাইটিঙ্গেল।",
+      "exam_tags": [
+        "BCS: 43rd",
+        "BCS: 34th",
+        "RU-A: 13-14"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "২২",
+        "raw_fact": "ক্রিমিয়া যুদ্ধের মাধ্যমে 'The lady with the Lamp' নামে পরিচিত → ফ্লোরেন্স নাইটিঙ্গেল। [BCS: 43rd, 34th; RU-A: 13-14]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_23",
+      "type": "single",
+      "question": "কোন চুক্তির মাধ্যমে ইউরোপের \"Thirty years' war\" এর সমাপ্তি ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ওয়েস্টফেলিয়া শান্তি চুক্তি, ১৬৪৮",
+        "b": "ভার্সাই চুক্তি, ১৯১৯",
+        "c": "ভার্সাই চুক্তি, ১৭৮৩",
+        "d": "ইউট্রেক্ট চুক্তি, ১৭১৩"
+      },
+      "answer": "a",
+      "explanation": "ওয়েস্টফেলিয়া শান্তি চুক্তির (১৬৪৮) মাধ্যমে ইউরোপের \"Thirty years' war\" এর সমাপ্তি ঘটে।",
+      "exam_tags": [
+        "BCS: 42nd",
+        "CU-D: 20-21"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "২৩",
+        "raw_fact": "যে চুক্তির মাধ্যমে ইউরোপের \"Thirty years' war\" এর সমাপ্তি ঘটে → ওয়েস্টফেলিয়া শান্তি চুক্তি, ১৬৪৮। [BCS: 42nd, CU-D: 20-21]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_24",
+      "type": "single",
+      "question": "ফ্রান্সের সম্রাট নেপোলিয়নের জীবনাবসান হয় কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেন্ট হেলেনা দ্বীপে",
+        "b": "এলবা দ্বীপে",
+        "c": "কর্সিকা দ্বীপে",
+        "d": "সার্ডিনিয়া দ্বীপে"
+      },
+      "answer": "a",
+      "explanation": "ফ্রান্সের সম্রাট নেপোলিয়নের জীবনাবসান হয় সেন্ট হেলেনা দ্বীপে (১৮২১ সালে)।",
+      "exam_tags": [
+        "BCS: 26th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "২৪",
+        "raw_fact": "ফ্রান্সের মহান সম্রাট নেপোলিয়নের জীবনাবসান হয় → সেন্ট হেলেনা দ্বীপে (১৮২১ সালে)। [BCS: 26th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_25",
+      "type": "multiple_completion",
+      "question": "'৪র্থ শিল্প বিপ্লব'-এর সাথে সম্পর্কিত—",
+      "statements": [
+        "i. বাষ্পীয় ইঞ্জিন",
+        "ii. আর্টিফিসিয়াল ইন্টেলিজেন্স",
+        "iii. ইন্টারনেট অব থিংস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "'৪র্থ শিল্প বিপ্লব'-এর সাথে সম্পর্কিত আর্টিফিসিয়াল ইন্টেলিজেন্স, ইন্টারনেট অব থিংস ও রোবটিক্স।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "২৫",
+        "raw_fact": "'৪র্থ শিল্প বিপ্লব' -এর সাথে সম্পর্কিত → আর্টিফিসিয়াল ইন্টেলিজেন্স, ইন্টারনেট অব থিংস, রোবটিক্স।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_26",
+      "type": "single",
+      "question": "১৮১৫ সালে ওয়াটার লু যুদ্ধে কে পরাজিত হয়েছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডিউক অব ওয়েলিংটন",
+        "b": "ষোড়শ লুই",
+        "c": "জার প্রথম আলেকজান্ডার",
+        "d": "নেপোলিয়ন"
+      },
+      "answer": "d",
+      "explanation": "১৮১৫ সালে ওয়াটার লু যুদ্ধে নেপোলিয়ন পরাজিত হয়েছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "২৬",
+        "raw_fact": "ওয়াটার লু যুদ্ধে পরাজিত হয়েছিলেন → নেপোলিয়ন (১৮১৫ সালে)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_27",
+      "type": "multiple_completion",
+      "question": "ফরাসি বিপ্লবের স্লোগান ছিল—",
+      "statements": [
+        "i. স্বাধীনতা",
+        "ii. ভ্রাতৃত্ব",
+        "iii. সাম্য"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ফরাসি বিপ্লবের স্লোগান ছিল স্বাধীনতা, সাম্য ও ভ্রাতৃত্ব (প্রবক্তা জঁ জ্যাক রুশো)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "২৭",
+        "raw_fact": "ফরাসি বিপ্লবের স্লোগান ছিল → স্বাধীনতা, সাম্য ও ভ্রাতৃত্ব (প্রবক্তা-জঁ জ্যাক রুশো)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_28",
+      "type": "single",
+      "question": "ফরাসি বিপ্লবের মেয়াদকাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৭৮৯-১৭৯৫ সাল",
+        "b": "১৭৮৯-১৭৯৯ সাল",
+        "c": "১৭৮৩-১৭৯৩ সাল",
+        "d": "১৭৯৯-১৮১৫ সাল"
+      },
+      "answer": "b",
+      "explanation": "ফরাসি বিপ্লবের মেয়াদকাল ১৭৮৯-১৭৯৯ সাল পর্যন্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "২৮",
+        "raw_fact": "ফরাসি বিপ্লবের মেয়াদকাল → ১৭৮৯-১৭৯৯ সাল পর্যন্ত।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_29",
+      "type": "single",
+      "question": "ফরাসি বিপ্লবের সময় ফ্রান্সের রাজা কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ষোড়শ লুই",
+        "b": "চতুর্দশ লুই",
+        "c": "পঞ্চদশ লুই",
+        "d": "অষ্টাদশ লুই"
+      },
+      "answer": "a",
+      "explanation": "ফরাসি বিপ্লবের সময় ফ্রান্সের রাজা ছিলেন ষোড়শ লুই।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "২৯",
+        "raw_fact": "ফরাসি বিপ্লবের সময় ফ্রান্সের রাজা ছিলেন → ষোড়শ লুই।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_30",
+      "type": "multiple_completion",
+      "question": "যে দার্শনিক লেখনীর মাধ্যমে ফরাসি বিপ্লবের অনুপ্রেরণা দেন—",
+      "statements": [
+        "i. ভলতেয়ার",
+        "ii. রুশো",
+        "iii. ভি. আই. লেনিন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ভলতেয়ার ও রুশো লেখনীর মাধ্যমে ফরাসি বিপ্লবের অনুপ্রেরণা দেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৩০",
+        "raw_fact": "যে দার্শনিক লেখনীর মাধ্যমে ফরাসি বিপ্লবের অনুপ্রেরণা দেন → ভলতেয়ার ও রুশো।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_31",
+      "type": "single",
+      "question": "'ফরাসি বিপ্লবের শিশু' বলা হয় কাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ষোড়শ লুই",
+        "b": "নেপোলিয়ন",
+        "c": "রুশো",
+        "d": "ভলতেয়ার"
+      },
+      "answer": "b",
+      "explanation": "ফরাসি বিপ্লবের শিশু বলা হয় নেপোলিয়নকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৩১",
+        "raw_fact": "ফরাসি বিপ্লবের শিশু বলা হয় → নেপোলিয়নকে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_32",
+      "type": "single",
+      "question": "অক্টোবর বিপ্লবের মাধ্যমে কোন দল ক্ষমতা দখল করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেনশেভিক পার্টি",
+        "b": "সোশ্যালিস্ট রেভলিউশনারি পার্টি",
+        "c": "ক্যাডেট পার্টি",
+        "d": "বলশেভিক পার্টি"
+      },
+      "answer": "d",
+      "explanation": "অক্টোবর বিপ্লবের মাধ্যমে বলশেভিক পার্টি ক্ষমতা দখল করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৩২",
+        "raw_fact": "অক্টোবর বিপ্লবের মাধ্যমে ক্ষমতা দখল করে → বলশেভিক পার্টি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_33",
+      "type": "single",
+      "question": "ইরানে ইসলামী বিপ্লব হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭৯ সালে",
+        "b": "১৯৭৮ সালে",
+        "c": "১৯৮০ সালে",
+        "d": "১৯৭৩ সালে"
+      },
+      "answer": "a",
+      "explanation": "ইরানে ইসলামী বিপ্লব হয় ১৯৭৯ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৩৩",
+        "raw_fact": "ইরানে ইসলামী বিপ্লব হয় → ১৯৭৯ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_34",
+      "type": "single",
+      "question": "প্রথম বিশ্বযুদ্ধের অবসান হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯১৭ সালের ১১ নভেম্বর",
+        "b": "১৯১৯ সালের ১১ নভেম্বর",
+        "c": "১৯১৮ সালের ১১ নভেম্বর",
+        "d": "১৯১৮ সালের ১১ অক্টোবর"
+      },
+      "answer": "c",
+      "explanation": "প্রথম বিশ্বযুদ্ধের অবসান হয় ১৯১৮ সালের ১১ নভেম্বর।",
+      "exam_tags": [
+        "MAT: 05-06"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৩৪",
+        "raw_fact": "প্রথম বিশ্বযুদ্ধের অবসান হয় → ১৯১৮ সালের ১১ নভেম্বর। [MAT: 05-06]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_35",
+      "type": "single",
+      "question": "প্রথম বিশ্বযুদ্ধের সমাপ্তিতে কোন চুক্তি স্বাক্ষরিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রেস্ট-লিটভস্ক চুক্তি",
+        "b": "ওয়েস্টফেলিয়া চুক্তি",
+        "c": "ইউট্রেক্ট চুক্তি",
+        "d": "ভার্সাই চুক্তি"
+      },
+      "answer": "d",
+      "explanation": "প্রথম বিশ্বযুদ্ধের সমাপ্তিতে ভার্সাই চুক্তি স্বাক্ষরিত হয়।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৩৫",
+        "raw_fact": "প্রথম বিশ্বযুদ্ধের সমাপ্তিতে স্বাক্ষরিত চুক্তি → ভার্সাই চুক্তি। [BCS: 48th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_36",
+      "type": "single",
+      "question": "প্রথম বিশ্বযুদ্ধ চলাকালীন ১৯১৭ সালের বেলফোর ঘোষণার মূল প্রতিপাদ্য কী ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফিলিস্তিনকে দুই রাষ্ট্রে বিভক্তকরণ",
+        "b": "ইহুদীদের জন্য একটি জাতি রাষ্ট্র গঠন",
+        "c": "আরবদের জন্য স্বাধীন রাষ্ট্র গঠন",
+        "d": "সুয়েজ খালের আন্তর্জাতিকীকরণ"
+      },
+      "answer": "b",
+      "explanation": "বেলফোর ঘোষণা (১৯১৭) এর মূল প্রতিপাদ্য ছিল ইহুদীদের জন্য একটি জাতি রাষ্ট্র গঠন।",
+      "exam_tags": [
+        "BCS: 35th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৩৬",
+        "raw_fact": "প্রথম বিশ্বযুদ্ধ চলাকালীন বেলফোর ঘোষণা ১৯১৭ এর মূল প্রতিপাদ্য ছিল → ইহুদীদের জন্য একটি জাতি রাষ্ট্র গঠন। [BCS: 35th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_37",
+      "type": "single",
+      "question": "বেলফোর ঘোষণা দেয়া হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯১৭ সালে",
+        "b": "১৯১৪ সালে",
+        "c": "১৯১৮ সালে",
+        "d": "১৯১৯ সালে"
+      },
+      "answer": "a",
+      "explanation": "বেলফোর ঘোষণা দেয়া হয় ১৯১৭ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৩৭",
+        "raw_fact": "বেলফোর ঘোষণা দেয়া হয় → ১৯১৭ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_38",
+      "type": "single",
+      "question": "জাপানে পারমাণবিক বোমা নিক্ষেপের অনুমোদন করেছিলেন মার্কিন যুক্তরাষ্ট্রের কোন প্রেসিডেন্ট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্রাঙ্কলিন ডি. রুজভেল্ট",
+        "b": "ডোয়াইট ডি. আইজেনহাওয়ার",
+        "c": "হ্যাঁরি এস ট্রুম্যান",
+        "d": "জন এফ কেনেডি"
+      },
+      "answer": "c",
+      "explanation": "জাপানে পারমাণবিক বোমা নিক্ষেপের অনুমোদন করেছিলেন মার্কিন প্রেসিডেন্ট হ্যাঁরি এস ট্রুম্যান।",
+      "exam_tags": [
+        "BCS: 49th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৩৮",
+        "raw_fact": "জাপানে পারমাণবিক বোমা নিক্ষেপের অনুমোদন করেছিলেন মার্কিন যুক্তরাষ্ট্রের প্রেসিডেন্ট → হ্যাঁরি এস ট্রুম্যান। [BCS: 49th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_39",
+      "type": "single",
+      "question": "প্রথম আণবিক বোমা কোথায় ও কবে ফেলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জার্মানিতে, ১৯৪৫ সালে",
+        "b": "জাপানে, ১৯৪৫ সালে",
+        "c": "জাপানে, ১৯৪১ সালে",
+        "d": "জার্মানিতে, ১৯৪৪ সালে"
+      },
+      "answer": "b",
+      "explanation": "প্রথম আণবিক বোমা (লিটল বয়) ফেলা হয় জাপানে ১৯৪৫ সালে।",
+      "exam_tags": [
+        "BCS: 20th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৩৯",
+        "raw_fact": "প্রথম আণবিক বোমা ফেলা হয় → জাপানে ১৯৪৫ সালে (লিটল বয়)। [BCS: 20th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_40",
+      "type": "single",
+      "question": "জাপান পার্ল হারবার আক্রমণ করে কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭ ডিসেম্বর ১৯৪০",
+        "b": "৬ আগস্ট ১৯৪১",
+        "c": "১ সেপ্টেম্বর ১৯৪১",
+        "d": "৭ ডিসেম্বর ১৯৪১"
+      },
+      "answer": "d",
+      "explanation": "জাপান পার্ল হারবার আক্রমণ করে ৭ ডিসেম্বর ১৯৪১।",
+      "exam_tags": [
+        "BCS: 12th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৪০",
+        "raw_fact": "জাপান পার্ল হারবার আক্রমণ করে → ৭ ডিসেম্বর ১৯৪১। [BCS: 12th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_41",
+      "type": "single",
+      "question": "দ্বিতীয় মহাযুদ্ধে জার্মানি কবে আত্মসমর্পণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৪৫ সালের আগস্ট মাসে",
+        "b": "১৯৪৪ সালের জুন মাসে",
+        "c": "১৯৪৫ সালের সেপ্টেম্বর মাসে",
+        "d": "১৯৪৫ সালের মে মাসে"
+      },
+      "answer": "d",
+      "explanation": "দ্বিতীয় মহাযুদ্ধে জার্মানি আত্মসমর্পণ করে ১৯৪৫ সালের মে মাসে।",
+      "exam_tags": [
+        "BCS: 10th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৪১",
+        "raw_fact": "দ্বিতীয় মহাযুদ্ধে জার্মানি আত্মসমর্পণ করে → ১৯৪৫ সালের মে মাসে। [BCS: 10th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_42",
+      "type": "single",
+      "question": "জাপানের হিরোশিমার উপর আণবিক বোমা নিক্ষিপ্ত হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৯ আগস্ট, ১৯৪৫",
+        "b": "১৫ আগস্ট, ১৯৪৫",
+        "c": "৮ মে, ১৯৪৫",
+        "d": "৬ আগস্ট, ১৯৪৫"
+      },
+      "answer": "d",
+      "explanation": "জাপানের হিরোশিমার উপর আণবিক বোমা নিক্ষিপ্ত হয় ৬ আগস্ট, ১৯৪৫।",
+      "exam_tags": [
+        "BCS: 10th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৪২",
+        "raw_fact": "জাপানের হিরোশিমার উপর আণবিক বোমা নিক্ষিপ্ত হয় → ৬ আগস্ট, ১৯৪৫। [BCS: 10th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_43",
+      "type": "single",
+      "question": "দ্বিতীয় বিশ্বযুদ্ধ শুরু হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩ সেপ্টেম্বর ১৯৩৯",
+        "b": "১ সেপ্টেম্বর ১৯৩৮",
+        "c": "১ সেপ্টেম্বর ১৯৩৯",
+        "d": "১ সেপ্টেম্বর ১৯৪০"
+      },
+      "answer": "c",
+      "explanation": "দ্বিতীয় বিশ্বযুদ্ধ ১ সেপ্টেম্বর ১৯৩৯ থেকে ১৯৪৫ সাল পর্যন্ত চলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৪৩",
+        "raw_fact": "দ্বিতীয় বিশ্বযুদ্ধ শুরু ও শেষ হয় → ১ সেপ্টেম্বর ১৯৩৯ থেকে ১৯৪৫ সাল পর্যন্ত।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_44",
+      "type": "single",
+      "question": "দ্বিতীয় বিশ্বযুদ্ধকালে ব্রিটেনের প্রধানমন্ত্রী কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লয়েড জর্জ",
+        "b": "স্ট্যানলি বল্ডউইন",
+        "c": "অ্যান্থনি ইডেন",
+        "d": "উইন্সটন চার্চিল"
+      },
+      "answer": "d",
+      "explanation": "দ্বিতীয় বিশ্বযুদ্ধকালে ব্রিটেনের প্রধানমন্ত্রী ছিলেন উইন্সটন চার্চিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৪৪",
+        "raw_fact": "দ্বিতীয় বিশ্বযুদ্ধকালে ব্রিটেনের প্রধানমন্ত্রী ছিলেন → উইন্সটন চার্চিল।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_45",
+      "type": "single",
+      "question": "D-Day হিসেবে কোন দিনটি উদ্‌যাপন করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮ মে",
+        "b": "৬ আগস্ট",
+        "c": "৬ জুন",
+        "d": "১১ নভেম্বর"
+      },
+      "answer": "c",
+      "explanation": "D-Day হিসেবে উদ্‌যাপন হয় ৬ জুন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৪৫",
+        "raw_fact": "D-Day হিসেবে উদ্‌যাপন হয় → ৬ জুন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_46",
+      "type": "single",
+      "question": "V-E Day কোন দিন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬ জুন",
+        "b": "১১ নভেম্বর",
+        "c": "৮ মে",
+        "d": "৭ ডিসেম্বর"
+      },
+      "answer": "c",
+      "explanation": "V-E Day হলো ৮ মে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৪৬",
+        "raw_fact": "V-E Day → ৮ মে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_47",
+      "type": "single",
+      "question": "দ্বিতীয় বিশ্বযুদ্ধের সময় রাশিয়ার প্রেসিডেন্ট কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লেনিন",
+        "b": "স্টালিন",
+        "c": "ট্রটস্কি",
+        "d": "ক্রুশ্চেভ"
+      },
+      "answer": "b",
+      "explanation": "দ্বিতীয় বিশ্বযুদ্ধের সময় রাশিয়ার প্রেসিডেন্ট ছিলেন স্টালিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৪৭",
+        "raw_fact": "দ্বিতীয় বিশ্বযুদ্ধের সময় রাশিয়ার প্রেসিডেন্ট ছিলেন → স্টালিন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_48",
+      "type": "single",
+      "question": "দ্বিতীয় বিশ্বযুদ্ধের সময় জাপান-জার্মানি-ইতালি এই তিন শক্তিকে একত্রে কী বলা হত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিত্র শক্তি",
+        "b": "কেন্দ্রীয় শক্তি",
+        "c": "ত্রিশক্তি আঁতাত",
+        "d": "অক্ষ শক্তি"
+      },
+      "answer": "d",
+      "explanation": "দ্বিতীয় বিশ্বযুদ্ধের সময় জাপান-জার্মানি-ইতালিকে একত্রে অক্ষ শক্তি বলা হত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৪৮",
+        "raw_fact": "দ্বিতীয় বিশ্বযুদ্ধের সময় জাপান-জার্মানি-ইতালি এই তিন শক্তিকে একত্রে বলা হত → অক্ষ শক্তি।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_49",
+      "type": "single",
+      "question": "কোন সংকটকে কেন্দ্র করে ১৯৫০ সালে জাতিসংঘের মাধ্যমে 'শান্তির জন্য ঐক্য প্রস্তাব' (Uniting for peace resolution) পেশ করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুয়েজ খাল সংকট",
+        "b": "কোরিয়া সংকট",
+        "c": "কিউবা ক্ষেপণাস্ত্র সংকট",
+        "d": "বার্লিন অবরোধ সংকট"
+      },
+      "answer": "b",
+      "explanation": "কোরিয়া সংকটকে কেন্দ্র করে ১৯৫০ সালে 'শান্তির জন্য ঐক্য প্রস্তাব' পেশ করা হয়।",
+      "exam_tags": [
+        "BCS: 36th",
+        "BCS: 17th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৪৯",
+        "raw_fact": "যে সংকটকে কেন্দ্র করে ১৯৫০ সালে 'শান্তির জন্য ঐক্য প্রস্তাব'/'Uniting for peace resolution' জাতিসংঘের মাধ্যমে পেশ করা হয় → কোরিয়া সংকট। [BCS: 36th, 17th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_50",
+      "type": "single",
+      "question": "কিউবায় ক্ষেপণাস্ত্র সংকটের সময় যুক্তরাষ্ট্রের প্রেসিডেন্ট কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জন এফ কেনেডি",
+        "b": "ডোয়াইট ডি. আইজেনহাওয়ার",
+        "c": "লিন্ডন বি. জনসন",
+        "d": "হ্যাঁরি এস ট্রুম্যান"
+      },
+      "answer": "a",
+      "explanation": "কিউবায় ক্ষেপণাস্ত্র সংকটের সময় যুক্তরাষ্ট্রের প্রেসিডেন্ট ছিলেন জন এফ কেনেডি।",
+      "exam_tags": [
+        "BCS: 27th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৫০",
+        "raw_fact": "কিউবায় ক্ষেপণাস্ত্র সংকটের সময় যুক্তরাষ্ট্রের প্রেসিডেন্ট ছিলেন → জন এফ কেনেডি। [BCS: 27th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_51",
+      "type": "single",
+      "question": "বার্লিন প্রাচীর ভেঙ্গে দেয়া হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৬১ সালে",
+        "b": "১৯৯০ সালে",
+        "c": "১৯৯১ সালে",
+        "d": "১৯৮৯ সালে"
+      },
+      "answer": "d",
+      "explanation": "বার্লিন প্রাচীর ১৯৬১ সালে নির্মিত হয় এবং ১৯৮৯ সালে ভেঙ্গে দেয়া হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৫১",
+        "raw_fact": "বার্লিন প্রাচীর ভেঙ্গে দেয়া হয় → ১৯৮৯ সালে। (নির্মাণ-১৯৬১)",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_52",
+      "type": "single",
+      "question": "এমারেল্ড ট্রায়াঙ্গল নিয়ে কোন দুই দেশের মধ্যে বিরোধ আছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিয়ানমার-থাইল্যান্ড",
+        "b": "কম্বোডিয়া-ভিয়েতনাম",
+        "c": "মালয়েশিয়া-ইন্দোনেশিয়া",
+        "d": "থাইল্যান্ড-কম্বোডিয়া"
+      },
+      "answer": "d",
+      "explanation": "এমারেল্ড ট্রায়াঙ্গল নিয়ে থাইল্যান্ড-কম্বোডিয়ার মধ্যে বিরোধ আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৫২",
+        "raw_fact": "এমারেল্ড ট্রায়াঙ্গল (Emareld Triangle) নিয়ে বিরোধ আছে → থাইল্যান্ড-কম্বোডিয়ার মধ্যে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_53",
+      "type": "single",
+      "question": "সাবেক সোভিয়েত ইউনিয়ন ভেঙ্গে কতটি রাষ্ট্র গঠন করা হয়েছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৫টি",
+        "b": "১২টি",
+        "c": "১৪টি",
+        "d": "১৬টি"
+      },
+      "answer": "a",
+      "explanation": "সাবেক সোভিয়েত ইউনিয়ন ভেঙ্গে ১৯৯১ সালে ১৫টি রাষ্ট্র গঠন করা হয়েছিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 40,
+        "fact_no": "৫৩",
+        "raw_fact": "সাবেক সোভিয়েত ইউনিয়ন ভেঙ্গে রাষ্ট্র গঠন করা হয়েছিল → ১৫ টি (গ্লাসনস্ত নীতির আলোকে ১৯৯১ সালে)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_54",
+      "type": "single",
+      "question": "১৯৪৭ সালে জাতিসংঘের কোন প্রস্তাবের মাধ্যমে প্যালেস্টাইনকে বিভাজনের পরিকল্পনা গৃহীত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৪২ নং প্রস্তাব",
+        "b": "১৯৪ নং প্রস্তাব",
+        "c": "১৮১ নং প্রস্তাব",
+        "d": "৩৩৮ নং প্রস্তাব"
+      },
+      "answer": "c",
+      "explanation": "১৯৪৭ সালে জাতিসংঘের ১৮১ নং প্রস্তাবের মাধ্যমে প্যালেস্টাইন বিভাজনের পরিকল্পনা গৃহীত হয়।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৫৪",
+        "raw_fact": "১৯৪৭ সালে প্যালেস্টাইনকে বিভাজনের পরিকল্পনা জাতিসংঘের প্রস্তাবের মাধ্যমে গৃহীত হয় → ১৮১ নং প্রস্তাব। [BCS: 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_55",
+      "type": "single",
+      "question": "ফিলিস্তিনিদের মাতৃভূমিতে ইসরাইল রাষ্ট্র প্রতিষ্ঠিত হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৪৭ সালে",
+        "b": "১৯৫৬ সালে",
+        "c": "১৯১৭ সালে",
+        "d": "১৯৪৮ সালে"
+      },
+      "answer": "d",
+      "explanation": "ফিলিস্তিনিদের মাতৃভূমিতে ইসরাইল রাষ্ট্র প্রতিষ্ঠিত হয় ১৯৪৮ সালে।",
+      "exam_tags": [
+        "BCS: 26th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৫৫",
+        "raw_fact": "ফিলিস্তিনিদের মাতৃভূমিতে ইসরাইল রাষ্ট্র প্রতিষ্ঠিত হয় → ১৯৪৮ সালে। [BCS: 26th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_56",
+      "type": "single",
+      "question": "মধ্যপ্রাচ্যে প্রথম তেল অস্ত্র ব্যবহার করা হয়েছিল কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৬৭ সালে",
+        "b": "১৯৭৩ সালে",
+        "c": "১৯৫৬ সালে",
+        "d": "১৯৭৯ সালে"
+      },
+      "answer": "b",
+      "explanation": "মধ্যপ্রাচ্যে প্রথম তেল অস্ত্র ব্যবহার করা হয়েছিল ১৯৭৩ সালে (৪র্থ আরব-ইসরায়েল যুদ্ধ)।",
+      "exam_tags": [
+        "BCS: 25th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৫৬",
+        "raw_fact": "মধ্যপ্রাচ্যে প্রথম তেল অস্ত্র ব্যবহার করা হয়েছিল → ১৯৭৩ সালে (৪র্থ আরব-ইসরায়েল যুদ্ধ)। [BCS: 25th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_57",
+      "type": "single",
+      "question": "পিএলও (PLO) গঠিত হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৫৬ সালে",
+        "b": "১৯৬৭ সালে",
+        "c": "১৯৭৩ সালে",
+        "d": "১৯৬৪ সালে"
+      },
+      "answer": "d",
+      "explanation": "পিএলও (PLO) গঠিত হয় ১৯৬৪ সালে।",
+      "exam_tags": [
+        "BCS: 23rd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৫৭",
+        "raw_fact": "পিএলও (PLO) গঠিত হয় → ১৯৬৪ সালে। [BCS: 23rd]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_58",
+      "type": "single",
+      "question": "মিশর সুয়েজ খাল জাতীয়করণ করেছিল কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৫২ সালে",
+        "b": "১৯৬৪ সালে",
+        "c": "১৯৫৬ সালে",
+        "d": "১৯৬৭ সালে"
+      },
+      "answer": "c",
+      "explanation": "মিশর সুয়েজ খাল জাতীয়করণ করেছিল ১৯৫৬ সালে।",
+      "exam_tags": [
+        "BCS: 12th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৫৮",
+        "raw_fact": "মিশর সুয়েজ খাল জাতীয়করণ করেছিল → ১৯৫৬ সালে। [BCS: 12th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_59",
+      "type": "single",
+      "question": "হিজবুল্লাহ কোন দেশভিত্তিক সংগঠন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিরিয়া",
+        "b": "ইয়েমেন",
+        "c": "ফিলিস্তিন",
+        "d": "লেবানন"
+      },
+      "answer": "d",
+      "explanation": "হিজবুল্লাহ লেবাননভিত্তিক সংগঠন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৫৯",
+        "raw_fact": "হিজবুল্লাহ যে দেশভিত্তিক সংগঠন → লেবানন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_60",
+      "type": "single",
+      "question": "আফিম যুদ্ধ কোন দুই দেশের মধ্যে সংঘটিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চীন ও জাপান",
+        "b": "চীন ও ইংল্যান্ড",
+        "c": "ভারত ও ইংল্যান্ড",
+        "d": "চীন ও রাশিয়া"
+      },
+      "answer": "b",
+      "explanation": "আফিম যুদ্ধ সংঘটিত হয় চীন ও ইংল্যান্ডের মাঝে।",
+      "exam_tags": [
+        "BCS: 49th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৬০",
+        "raw_fact": "আফিম যুদ্ধ সংঘটিত হয় → চীন ও ইংল্যান্ডের মাঝে। [BCS: 49th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_61",
+      "type": "single",
+      "question": "ইসরায়েল ও ইরানের মধ্যে চলমান সংঘাতের কারণ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তেল সম্পদ",
+        "b": "সীমান্ত বিরোধ",
+        "c": "পানি বণ্টন",
+        "d": "পারমাণবিক শক্তি"
+      },
+      "answer": "d",
+      "explanation": "ইসরায়েল ও ইরানের মধ্যে চলমান সংঘাতের কারণ পারমাণবিক শক্তি।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৬১",
+        "raw_fact": "ইসরায়েল ও ইরানের মধ্যে চলমান সংঘাতের কারণ → পারমাণবিক শক্তি। [BCS: 48th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_62",
+      "type": "single",
+      "question": "যুক্তরাষ্ট্রের পরিচালিত 'অপারেশন মিডনাইট হ্যামার' ইরানে হামলা করে কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৩ জুন ২০২৫",
+        "b": "২২ জুন ২০২৪",
+        "c": "২২ জুন ২০২৫",
+        "d": "৭ অক্টোবর ২০২৩"
+      },
+      "answer": "c",
+      "explanation": "যুক্তরাষ্ট্রের পরিচালিত 'অপারেশন মিডনাইট হ্যামার' ইরানে হামলা করে ২২ জুন ২০২৫।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৬২",
+        "raw_fact": "যুক্তরাষ্ট্রের পরিচালিত 'অপারেশন মিডনাইট হ্যামার' ইরানে হামলা করে → ২২ জুন ২০২৫। [BCS: 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_63",
+      "type": "single",
+      "question": "মিয়ানমারে রোহিঙ্গারা তাদের নাগরিকত্ব হারায় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৮২ সালে",
+        "b": "১৯৭৮ সালে",
+        "c": "১৯৯১ সালে",
+        "d": "১৯৬২ সালে"
+      },
+      "answer": "a",
+      "explanation": "মিয়ানমারে রোহিঙ্গারা তাদের নাগরিকত্ব হারায় ১৯৮২ সালে।",
+      "exam_tags": [
+        "BCS: 38th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৬৩",
+        "raw_fact": "মিয়ানমারে রোহিঙ্গারা তাদের নাগরিকত্ব হারায় → ১৯৮২ সালে। [BCS: 38th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_64",
+      "type": "single",
+      "question": "মিয়ানমার থেকে বাংলাদেশে প্রথম রোহিঙ্গা শরণার্থীদের আগমন ঘটে কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৮২ সালে",
+        "b": "১৯৯১ সালে",
+        "c": "২০১৭ সালে",
+        "d": "১৯৭৮ সালে"
+      },
+      "answer": "d",
+      "explanation": "মিয়ানমার থেকে বাংলাদেশে প্রথম রোহিঙ্গা শরণার্থীদের আগমন ঘটে ১৯৭৮ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৬৪",
+        "raw_fact": "প্রথম মিয়ানমার থেকে বাংলাদেশে রোহিঙ্গা শরণার্থীদের আগমন ঘটে → ১৯৭৮ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_65",
+      "type": "single",
+      "question": "রোহিঙ্গা জনগোষ্ঠী মিয়ানমারের কোন রাজ্যে বসবাস করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শান",
+        "b": "রাখাইন",
+        "c": "কাচিন",
+        "d": "চিন"
+      },
+      "answer": "b",
+      "explanation": "রোহিঙ্গা জনগোষ্ঠী মিয়ানমারের রাখাইন রাজ্যে বসবাস করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৬৫",
+        "raw_fact": "রোহিঙ্গা জনগোষ্ঠী মায়ানমারের যে রাজ্যে বসবাস করে → রাখাইন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_66",
+      "type": "single",
+      "question": "মিয়ানমার কর্তৃক গঠিত রোহিঙ্গা সংক্রান্ত কমিশনের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাকব্রাইড কমিশন",
+        "b": "ব্রান্ডট কমিশন",
+        "c": "আনান কমিশন",
+        "d": "র‍্যাডক্লিফ কমিশন"
+      },
+      "answer": "c",
+      "explanation": "মিয়ানমার কর্তৃক গঠিত রোহিঙ্গা সংক্রান্ত কমিশনের নাম আনান কমিশন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৬৬",
+        "raw_fact": "মিয়ানমার কর্তৃক গঠিত রোহিঙ্গা সংক্রান্ত কমিশনের নাম → আনান কমিশন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_67",
+      "type": "single",
+      "question": "রোহিঙ্গা হত্যাকে কোন দেশের পার্লামেন্ট সর্বপ্রথম গণহত্যা হিসেবে স্বীকৃতি দিয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কানাডা",
+        "b": "যুক্তরাষ্ট্র",
+        "c": "যুক্তরাজ্য",
+        "d": "গাম্বিয়া"
+      },
+      "answer": "a",
+      "explanation": "রোহিঙ্গা হত্যাকে কানাডার পার্লামেন্ট সর্বপ্রথম গণহত্যা হিসেবে স্বীকৃতি দিয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৬৭",
+        "raw_fact": "রোহিঙ্গা হত্যাকে যে দেশের পার্লামেন্ট সর্বপ্রথম গণহত্যা হিসেবে স্বীকৃতি দিয়েছে → কানাডা।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_68",
+      "type": "single",
+      "question": "গোলান মালভূমিতে সিরিয়া-ইসরাইলের যুদ্ধবিরতি রেখার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্লু লাইন",
+        "b": "গ্রিন লাইন",
+        "c": "ম্যাকমোহন লাইন",
+        "d": "পার্পল লাইন"
+      },
+      "answer": "d",
+      "explanation": "গোলান মালভূমিতে সিরিয়া-ইসরাইলের যুদ্ধবিরতি রেখা পার্পল লাইন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৬৮",
+        "raw_fact": "গোলান মালভূমিতে সিরিয়া-ইসরাইলের যুদ্ধবিরতি রেখা → পার্পল লাইন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_69",
+      "type": "single",
+      "question": "সুদানের দারফুর অঞ্চলটি কী কারণে সুপরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রাচীন সভ্যতার ধ্বংসাবশেষের কারণে",
+        "b": "দীর্ঘমেয়াদি সংঘাত ও মানবিক সংকটের কারণে",
+        "c": "তেল ও খনিজ সম্পদের প্রাচুর্যের কারণে",
+        "d": "পর্যটন ও প্রাকৃতিক সৌন্দর্যের কারণে"
+      },
+      "answer": "b",
+      "explanation": "দারফুর অঞ্চলটি দীর্ঘমেয়াদি সংঘাত ও মানবিক সংকটের কারণে সুপরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৬৯",
+        "raw_fact": "দারফুর অঞ্চলটি সুপরিচিত → দীর্ঘমেয়াদি সংঘাত ও মানবিক সংকটের কারণে। (দারফুর 'সুদানের শহর')",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_70",
+      "type": "multiple_completion",
+      "question": "গণহত্যার অভিযোগে ইসরায়েলের বিরুদ্ধে মামলা প্রসঙ্গে—",
+      "statements": [
+        "i. মামলাকারী দেশ দক্ষিণ আফ্রিকা",
+        "ii. মামলাটি ইন্টারন্যাশনাল ক্রিমিনাল কোর্টে দায়ের করা হয়",
+        "iii. মামলাটি ইন্টারন্যাশনাল কোর্ট অব জাস্টিসে দায়ের করা হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "গণহত্যার অভিযোগে ইসরায়েলের বিরুদ্ধে দক্ষিণ আফ্রিকা ইন্টারন্যাশনাল কোর্ট অব জাস্টিসে মামলা করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৭০",
+        "raw_fact": "গণহত্যার অভিযোগে ইসরায়েলের বিরুদ্ধে মামলাকারী দেশ ও আদালত → দক্ষিণ আফ্রিকা, ইন্টারন্যাশনাল কোর্ট অব জাস্টিস।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_71",
+      "type": "single",
+      "question": "২০২৩ সালের এপ্রিল থেকে সুদানের সশস্ত্র বাহিনীর বিরুদ্ধে গৃহযুদ্ধে লিপ্ত বিদ্রোহী আধাসামরিক গোষ্ঠী কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হুথি",
+        "b": "হিজবুল্লাহ",
+        "c": "আল-শাবাব",
+        "d": "র‍্যাপিড সাপোর্ট ফোর্স (RSF)"
+      },
+      "answer": "d",
+      "explanation": "২০২৩ সালের এপ্রিল থেকে সুদানের সশস্ত্র বাহিনীর বিরুদ্ধে গৃহযুদ্ধে লিপ্ত আধাসামরিক গোষ্ঠী র‍্যাপিড সাপোর্ট ফোর্স (RSF)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৭১",
+        "raw_fact": "২০২৩ সালের এপ্রিল থেকে সুদানের সশস্ত্র বাহিনীর বিরুদ্ধে গৃহযুদ্ধে লিপ্ত হওয়া বিদ্রোহী আধাসামরিক গোষ্ঠী → র‍্যাপিড সাপোর্ট ফোর্স (RSF)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_72",
+      "type": "single",
+      "question": "লোহিত সাগরে হুথি (Houthi) হামলার জবাবে মার্কিন নেতৃত্বাধীন সামুদ্রিক নিরাপত্তা উদ্যোগের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপারেশন আয়রন সোর্ডস",
+        "b": "অপারেশন প্রসপারিটি গার্ডিয়ান",
+        "c": "অপারেশন আল আকসা ফ্লাড",
+        "d": "অপারেশন মিডনাইট হ্যামার"
+      },
+      "answer": "b",
+      "explanation": "লোহিত সাগরে হুথি হামলার জবাবে মার্কিন নেতৃত্বাধীন সামুদ্রিক নিরাপত্তা উদ্যোগ অপারেশন প্রসপারিটি গার্ডিয়ান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৭২",
+        "raw_fact": "লোহিত সাগরে হুথি (Houthi) হামলার জবাবে মার্কিন নেতৃত্বাধীন সামুদ্রিক নিরাপত্তা উদ্যোগ → অপারেশন প্রসপারিটি গার্ডিয়ান।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_73",
+      "type": "single",
+      "question": "নেপালে তরুণ প্রজন্মের আন্দোলনের মুখে কার পতন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কে. পি. শর্মা অলি",
+        "b": "পুষ্প কমল দাহাল",
+        "c": "শের বাহাদুর দেউবা",
+        "d": "বাবুরাম ভট্টরাই"
+      },
+      "answer": "a",
+      "explanation": "নেপালে তরুণ প্রজন্মের আন্দোলনের মুখে কে. পি. শর্মা অলির পতন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৭৩",
+        "raw_fact": "নেপালে তরুণ প্রজন্মের আন্দোলনের মুখে পতন হয় → কে. পি. শর্মা অলির।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_74",
+      "type": "single",
+      "question": "অক্টোবর সমাজতান্ত্রিক বিপ্লব সংঘটিত হয় কত খ্রিস্টাব্দে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯০৫ খ্রিস্টাব্দে",
+        "b": "১৯১৮ খ্রিস্টাব্দে",
+        "c": "১৯১৭ খ্রিস্টাব্দে",
+        "d": "১৯২১ খ্রিস্টাব্দে"
+      },
+      "answer": "c",
+      "explanation": "অক্টোবর সমাজতান্ত্রিক বিপ্লব সংঘটিত হয় ১৯১৭ খ্রিস্টাব্দে।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৭৪",
+        "raw_fact": "অক্টোবর সমাজতান্ত্রিক বিপ্লব সংঘটিত হয় → ১৯১৭ খ্রিস্টাব্দে। [BCS: 48th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_75",
+      "type": "single",
+      "question": "অক্টোবর বিপ্লবের নেতৃত্ব দিয়েছেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জোসেফ স্টালিন",
+        "b": "কার্ল মার্কস",
+        "c": "ভি. আই. লেনিন",
+        "d": "মাও সে তুং"
+      },
+      "answer": "c",
+      "explanation": "অক্টোবর বিপ্লবের নেতৃত্ব দিয়েছেন ভি. আই. লেনিন।",
+      "exam_tags": [
+        "BCS: 38th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৭৫",
+        "raw_fact": "অক্টোবর বিপ্লবের নেতৃত্ব দিয়েছেন → ভি. আই. লেনিন। [BCS: 38th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_76",
+      "type": "single",
+      "question": "১৯৭৯ সালে কোন দেশে ইসলামিক বিপ্লব সংঘটিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইরান",
+        "b": "ইরাক",
+        "c": "আফগানিস্তান",
+        "d": "সৌদি আরব"
+      },
+      "answer": "a",
+      "explanation": "ইরানে ইসলামিক বিপ্লব সংঘটিত হয় ১৯৭৯ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৭৬",
+        "raw_fact": "ইরানে ইসলামিক বিপ্লব সংঘটিত হয় → ১৯৭৯ সালে।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_77",
+      "type": "single",
+      "question": "আরব বসন্তের প্রেক্ষিতে সর্বশেষে কার পতন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাসার আল আসাদ",
+        "b": "বেন আলী",
+        "c": "হোসনি মোবারক",
+        "d": "মুয়াম্মার গাদ্দাফি"
+      },
+      "answer": "a",
+      "explanation": "আরব বসন্তের প্রেক্ষিতে সর্বশেষে পতন হয় সিরিয়ার বাসার আল আসাদের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৭৭",
+        "raw_fact": "আরব বসন্তের প্রেক্ষিতে সর্বশেষে পতন হয় → বাসার আল আসাদ (সিরিয়া)।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_78",
+      "type": "single",
+      "question": "ভারত ও পাকিস্তানের মধ্যে সিন্ধু নদের পানিবণ্টন চুক্তি সম্পাদিত হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৪৮",
+        "b": "১৯৬০",
+        "c": "১৯৬৫",
+        "d": "১৯৭২"
+      },
+      "answer": "b",
+      "explanation": "ভারত ও পাকিস্তানের মধ্যে সিন্ধু নদের পানিবণ্টন চুক্তি সম্পাদিত হয় ১৯৬০ সালে।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৭৮",
+        "raw_fact": "ভারত ও পাকিস্তানের মধ্যে সিন্ধু নদের পানিবণ্টন চুক্তি করে সম্পাদিত হয় → ১৯৬০। [BCS: 47th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_79",
+      "type": "multiple_completion",
+      "question": "ক্যাম্প ডেভিড (Camp David) চুক্তি (১৯৭৮) স্বাক্ষরের ফলশ্রুতিতে ইসরাইলের সঙ্গে পূর্ণ কূটনৈতিক সম্পর্ক স্থাপন করে যে আরব রাষ্ট্র—",
+      "statements": [
+        "i. সিরিয়া",
+        "ii. মিশর",
+        "iii. জর্দান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ক্যাম্প ডেভিড চুক্তি (১৯৭৮) স্বাক্ষরের ফলশ্রুতিতে জর্দান ও মিশর ইসরাইলের সঙ্গে পূর্ণ কূটনৈতিক সম্পর্ক স্থাপন করে।",
+      "exam_tags": [
+        "BCS: 44th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৭৯",
+        "raw_fact": "যে দুটি আরব রাষ্ট্র ক্যাম্প ডেভিড (Camp David) চুক্তি (১৯৭৮) স্বাক্ষরের ফলশ্রুতিতে ইসরাইলের সঙ্গে পূর্ণ কূটনৈতিক সম্পর্ক স্থাপন করেন → জর্দান ও মিশর। [BCS: 44th]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_80",
+      "type": "single",
+      "question": "মানবাধিকারের সর্বজনীন ঘোষণাপত্র জাতিসংঘ কর্তৃক গৃহীত হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০ ডিসেম্বর ১৯৪৬",
+        "b": "২৪ অক্টোবর ১৯৪৫",
+        "c": "২৬ জুন ১৯৪৮",
+        "d": "১০ ডিসেম্বর ১৯৪৮"
+      },
+      "answer": "d",
+      "explanation": "মানবাধিকারের সর্বজনীন ঘোষণাপত্র জাতিসংঘ কর্তৃক গৃহীত হয় ১০ ডিসেম্বর ১৯৪৮।",
+      "exam_tags": [
+        "BCS: 40th",
+        "JU-C: 23-24"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৮০",
+        "raw_fact": "মানবাধিকারের সর্বজনীন ঘোষণাপত্র জাতিসংঘ কর্তৃক গৃহীত হয় → ১০ ডিসেম্বর ১৯৪৮। [BCS: 40th, JU-C: 23-24]",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_81",
+      "type": "single",
+      "question": "অসলো চুক্তি (১৯৯৩) এর সাথে জড়িত রাষ্ট্রগুলো কোনগুলো?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইসরায়েল ও প্যালেস্টাইন",
+        "b": "ইসরায়েল ও মিশর",
+        "c": "ইসরায়েল ও জর্দান",
+        "d": "ইসরায়েল ও লেবানন"
+      },
+      "answer": "a",
+      "explanation": "অসলো চুক্তি (১৯৯৩) এর সাথে জড়িত রাষ্ট্র ইসরায়েল ও প্যালেস্টাইন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৮১",
+        "raw_fact": "অসলো চুক্তি (১৯৯৩) এর সাথে জড়িত রাষ্ট্রগুলো হলো → ইসরায়েল ও প্যালেস্টাইন।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_82",
+      "type": "single",
+      "question": "দুই জার্মানি পুনরায় একত্রিত হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৮৯ সালের ৯ নভেম্বর",
+        "b": "১৯৯১ সালের ৩ অক্টোবর",
+        "c": "১৯৯০ সালের ৩ অক্টোবর",
+        "d": "১৯৯০ সালের ৩ নভেম্বর"
+      },
+      "answer": "c",
+      "explanation": "দুই জার্মানি পুনরায় একত্রিত হয় ১৯৯০ সালের ৩ অক্টোবর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "৮২",
+        "raw_fact": "দুই জার্মানি পুনরায় একত্রিত হয় → ১৯৯০ সালের ৩ অক্টোবর।",
+        "section": null,
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_T01",
+      "type": "multiple_completion",
+      "question": "প্রাচীন লিপি ও বর্ণমালা প্রসঙ্গে—",
+      "statements": [
+        "i. কিউনিফর্ম লিপির আবিষ্কারক সুমেরীয়রা",
+        "ii. বর্ণমালা আবিষ্কারের কৃতিত্ব ক্যালডীয়দের",
+        "iii. হায়রোগ্লিফিক লিপির আবিষ্কারক মিশরীয়রা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কিউনিফর্ম লিপির আবিষ্কারক সুমেরীয়রা; পক্ষান্তরে, হায়রোগ্লিফিক লিপির আবিষ্কারক মিশরীয়রা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "T-01",
+        "raw_fact": "কিউনিফর্ম লিপির আবিষ্কারক সুমেরীয়রা; পক্ষান্তরে, হায়রোগ্লিফিক লিপির আবিষ্কারক মিশরীয়রা।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_T02",
+      "type": "multiple_completion",
+      "question": "প্রাচীন সভ্যতায় সময় গণনা প্রসঙ্গে—",
+      "statements": [
+        "i. প্রতিদিনকে ১২ জোড়া ঘণ্টায় বিভক্ত করে মিশরীয়রা",
+        "ii. সপ্তাহকে ৭ দিনে বিভক্ত করে ক্যালডীয়রা",
+        "iii. ৩০ দিনে মাস গণনা রীতি প্রবর্তন করে মিশরীয়রা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সপ্তাহকে ৭ দিনে ও প্রতিদিনকে ১২ জোড়া ঘণ্টায় বিভক্ত করে ক্যালডীয়রা; ১২ মাসে বছর ও ৩০ দিনে মাস গণনা রীতি প্রবর্তন করে মিশরীয়রা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "T-02",
+        "raw_fact": "সপ্তাহকে ৭ দিনে এবং প্রতিদিনকে ১২ জোড়া ঘন্টায় বিভক্ত করে ক্যালডীয়রা; পক্ষান্তরে, ১২ মাসে বছর এবং ৩০ দিনে মাস গণনা রীতি প্রবর্তন করে মিশরীয়রা।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_T03",
+      "type": "single",
+      "question": "অক্টোবর, ২০২৩ সালে ইসরাইল কর্তৃক গাজায় পরিচালিত অপারেশনের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপারেশন আয়রন সোর্ডস",
+        "b": "অপারেশন আল আকসা ফ্লাড",
+        "c": "অপারেশন প্রসপারিটি গার্ডিয়ান",
+        "d": "অপারেশন মিডনাইট হ্যামার"
+      },
+      "answer": "a",
+      "explanation": "হামাস কর্তৃক ইসরাইলে পরিচালিত অপারেশন \"অপারেশন আল আকসা ফ্লাড\" এবং ইসরাইল কর্তৃক গাজায় পরিচালিত অপারেশন \"অপারেশন আয়রন সোর্ডস\"।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "T-03",
+        "raw_fact": "অক্টোবর, ২০২৩ সালে হামাস কর্তৃক ইসরাইলে পরিচালিত অপারেশনের নাম \"অপারেশন আল আকসা ফ্লাড\" এবং ইসরাইল কর্তৃক গাজায় পরিচালিত অপারেশনের নাম \"অপারেশন আয়রন সোর্ডস\"।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_T04",
+      "type": "single",
+      "question": "আরব বসন্তের ফলে প্রথম কার সরকারের পতন ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাসার আল আসাদ",
+        "b": "হোসনি মোবারক",
+        "c": "মুয়াম্মার গাদ্দাফি",
+        "d": "বেন আলী"
+      },
+      "answer": "d",
+      "explanation": "আরব বসন্তের ফলে প্রথম পতন ঘটে তিউনেশিয়ার প্রেসিডেন্ট বেন আলী সরকারের এবং সর্বশেষ পতন ঘটে সিরিয়ার বাসার আল আসাদ সরকারের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "T-04",
+        "raw_fact": "আবর বসন্তের ফলে প্রথম পতন ঘটে তিউনেশিয়ার প্রেসিডেন্ট বেন আলী সরকারের এবং সর্বশেষ পতন ঘটে সিরিয়ার বাসার আল আসাদ সরকারের।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_T05",
+      "type": "multiple_completion",
+      "question": "ইসরাইলকে স্বীকৃতি প্রদান প্রসঙ্গে—",
+      "statements": [
+        "i. প্রথম রাষ্ট্র মার্কিন যুক্তরাষ্ট্র",
+        "ii. প্রথম মুসলিম রাষ্ট্র মিশর",
+        "iii. প্রথম আরব রাষ্ট্র মিশর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ইসরাইলকে স্বীকৃতি প্রদানকারী প্রথম রাষ্ট্র মার্কিন যুক্তরাষ্ট্র, প্রথম মুসলিম রাষ্ট্র তুর্কিয়ে এবং প্রথম আরব রাষ্ট্র মিশর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "T-05",
+        "raw_fact": "ইসরাইলকে স্বীকৃতি প্রদানকারী প্রথম রাষ্ট্র মার্কিন যুক্তরাষ্ট্র; প্রথম মুসলিম রাষ্ট্র তুর্কিয়ে এবং প্রথম আরব রাষ্ট্র মিশর।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_T06",
+      "type": "single",
+      "question": "ব্যাবিলনের ঝুলন্ত উদ্যানের নির্মাতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যালিডীয় রাজা নেবুচাঁদ নেজার",
+        "b": "ব্যাবিলনীয় রাজা হাম্মুরাবি",
+        "c": "সুমেরীয় রাজা গিলগামেশ",
+        "d": "পারস্য রাজা সাইরাস"
+      },
+      "answer": "a",
+      "explanation": "নাম ব্যাবিলনের ঝুলন্ত উদ্যান হলেও এর নির্মাতা ব্যাবিলনীয় রাজা নয়, বরং ক্যালিডীয় রাজা নেবুচাঁদ নেজার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "T-06",
+        "raw_fact": "নাম ব্যাবিলনের ঝুলন্ত উদ্যান কিন্তু নির্মাতা ব্যাবিলনীয় রাজা নয় বরং ক্যালিডীয় রাজা নেবুচাঁদ নেজার।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_T07",
+      "type": "multiple_completion",
+      "question": "ইউরোপের রেনেসাঁ ও শিল্প বিপ্লব প্রসঙ্গে—",
+      "statements": [
+        "i. শিল্প বিপ্লবের সূচনা হয় ইংল্যান্ডে",
+        "ii. রেনেসাঁ যুগের সূত্রপাত হয় ইতালীতে",
+        "iii. রেনেসাঁ যুগের সূত্রপাত হয় ফ্রান্সে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ইউরোপে রেনেসাঁ যুগের সূত্রপাত হয় ইতালীতে; পক্ষান্তরে, শিল্প বিপ্লবের সূচনা হয় ইংল্যান্ডে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "T-07",
+        "raw_fact": "ইউরোপে রেনেসাঁ যুগের সূত্রপাত হয় ইতালীতে; পক্ষান্তরে, শিল্প বিপ্লবের সূচনা হয় ইংল্যান্ডে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_T08",
+      "type": "single",
+      "question": "প্রযুক্তির সাথে মানুষের সৃজনশীলতা ও দক্ষতার সমন্বয়ে কোন শিল্প বিপ্লবের সূচনা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পঞ্চম শিল্প বিপ্লব",
+        "b": "চতুর্থ শিল্প বিপ্লব",
+        "c": "তৃতীয় শিল্প বিপ্লব",
+        "d": "দ্বিতীয় শিল্প বিপ্লব"
+      },
+      "answer": "a",
+      "explanation": "চতুর্থ শিল্প বিপ্লব প্রযুক্তি নির্ভর ডিজিটাল বিপ্লব; পক্ষান্তরে, প্রযুক্তির সাথে মানুষের সৃজনশীলতা ও দক্ষতার সমন্বয়ে পঞ্চম শিল্প বিপ্লবের সূচনা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "T-08",
+        "raw_fact": "চতুর্থ শিল্প বিপ্লব হলো প্রযুক্তি নির্ভর ডিজিটাল বিপ্লব; পক্ষান্তরে, প্রযুক্তির সাথে মানুষের সৃজনশীলতা ও দক্ষতার সমন্বয়ে পঞ্চম শিল্প বিপ্লবের সূচনা।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_T09",
+      "type": "multiple_completion",
+      "question": "বিপ্লবের সময়কাল প্রসঙ্গে—",
+      "statements": [
+        "i. রুশ বিপ্লবের সময়কাল ছিল ১০ বছর",
+        "ii. রুশ বিপ্লবের সময়কাল ছিল ১০ দিন",
+        "iii. ফরাসি বিপ্লবের সময়কাল ছিল ১০ বছর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "রুশ বিপ্লবের সময়কাল ছিল ১০ দিন; আর ফরাসি বিপ্লবের সময়কাল ছিল ১০ বছর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "T-09",
+        "raw_fact": "রুশ বিপ্লবের সময়কাল ছিল ১০ দিন; আর ফরাসি বিপ্লবের সময়কাল ছিল ১০ বছর।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_T10",
+      "type": "single",
+      "question": "নেপোলিয়ান বোনাপার্টকে প্রথম কোথায় নির্বাসিত করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেন্ট হেলেনা দ্বীপে",
+        "b": "কর্সিকা দ্বীপে",
+        "c": "সেন্ট এলবা দ্বীপে",
+        "d": "সার্ডিনিয়া দ্বীপে"
+      },
+      "answer": "c",
+      "explanation": "নেপোলিয়ানকে প্রথম ভূমধ্যসাগরীয় সেন্ট এলবা দ্বীপে এবং ওয়াটার লু যুদ্ধে পরাজয়ের পর চূড়ান্তভাবে সেন্ট হেলেনা দ্বীপে নির্বাসিত করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "T-10",
+        "raw_fact": "নেপোলিয়ান বোনাপার্টকে প্রথম নির্বাসিত করা হয় ভূমধ্যসাগরীয় সেন্ট এলবা দ্বীপে; পরবর্তীতে, ওয়াটার লু যুদ্ধে পরাজিত হলে চূড়ান্তভাবে তাকে নির্বাসিত করা হয় আটলান্টিক মহাসাগরীয় সেন্ট হেলেনা দ্বীপে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_T11",
+      "type": "single",
+      "question": "প্রথম ভার্সাই চুক্তি স্বাক্ষরিত হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৭৮৩ সালে",
+        "b": "১৯১৯ সালে",
+        "c": "১৬৪৮ সালে",
+        "d": "১৭৮৯ সালে"
+      },
+      "answer": "a",
+      "explanation": "প্রথম ভার্সাই চুক্তি স্বাক্ষরিত হয় ১৭৮৩ সালে এবং দ্বিতীয় ভার্সাই চুক্তি স্বাক্ষরিত হয় ১৯১৯ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "T-11",
+        "raw_fact": "প্রথম ভার্সাই চুক্তি স্বাক্ষরিত হয় ১৭৮৩ সালে এবং দ্বিতীয় ভার্সাই চুক্তি স্বাক্ষরিত হয় ১৯১৯ সালে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_T12",
+      "type": "single",
+      "question": "সোভিয়েত সমর্থিত পূর্ব-জার্মানি কর্তৃক বার্লিন দেয়াল নির্মিত হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৮৯ সালে",
+        "b": "১৯৪৯ সালে",
+        "c": "১৯৬১ সালে",
+        "d": "১৯৫৩ সালে"
+      },
+      "answer": "c",
+      "explanation": "বার্লিন দেয়াল নির্মিত হয় ১৯৬১ সালে এবং এর পতন হয় ১৯৮৯ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "T-12",
+        "raw_fact": "সোভিয়েত সমর্থিত পূর্ব-জার্মানি কর্তৃক বার্লিন দেয়াল নির্মিত হয় ১৯৬১ সালে এবং বার্লিন দেয়ালের পতন হয় ১৯৮৯ সালে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_T13",
+      "type": "multiple_completion",
+      "question": "২য় বিশ্বযুদ্ধোত্তর জার্মানি প্রসঙ্গে—",
+      "statements": [
+        "i. দুই জার্মানি বিভক্ত হয় ১৯৪৯ সালে",
+        "ii. দুই জার্মানি পুনরায় একত্রিত হয় ১৯৯০ সালে",
+        "iii. দুই জার্মানি পুনরায় একত্রিত হয় ১৯৮৯ সালে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "২য় বিশ্বযুদ্ধোত্তর দুই জার্মানি বিভক্ত হয় ১৯৪৯ সালে এবং পুনরায় একত্রিত হয় ১৯৯০ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "T-13",
+        "raw_fact": "২য় বিশ্বযুদ্ধোত্তর দুই জার্মানি বিভক্ত হয় ১৯৪৯ সালে এবং দুই জার্মানি পুনরায় একত্রিত হয় ১৯৯০ সালে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    },
+    {
+      "id": "gk_international_ch01_T14",
+      "type": "multiple_completion",
+      "question": "কাশ্মীর প্রসঙ্গে—",
+      "statements": [
+        "i. জম্মু-কাশ্মীর ভারতের দখলে",
+        "ii. আজাদ-কাশ্মীর পাকিস্তানের দখলে",
+        "iii. কাশ্মীরের চীনা অংশের নাম আকসাই চীন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "জম্মু-কাশ্মীর ভারতের দখলে, আজাদ-কাশ্মীর পাকিস্তানের দখলে এবং কাশ্মীরের চীনা অংশের নাম \"আকসাই চীন\"।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 41,
+        "fact_no": "T-14",
+        "raw_fact": "পৃথিবীর ভূ-স্বর্গ খ্যাত কাশ্মীরের জম্মু-কাশ্মীর ভারতের দখলে; পক্ষান্তরে, আজাদ-কাশ্মীর পাকিস্তানের দখলে। কাশ্মীরের চীনা অংশের নাম \"আকসাই চীন\"।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,937 @@
+{
+  "chapter_id": "international_rapid_review_5",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "আন্তর্জাতিক বিষয়াবলি",
+  "chapter_no": 95,
+  "chapter_title": "জাতিসংঘ মহাসচিব ও আন্তর্জাতিক সংস্থা",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_international_rapid_review_R28_01",
+      "type": "single",
+      "question": "জাতিসংঘের নির্বাচিত প্রথম মহাসচিব কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কফি আনান (ঘানা)",
+        "b": "উ-থান্ট (মিয়ানমার)",
+        "c": "দ্যাগ হ্যামারশোল্ড (সুইডেন)",
+        "d": "ট্রিগভেলি (নরওয়ে)"
+      },
+      "answer": "d",
+      "explanation": "জাতিসংঘের নির্বাচিত প্রথম মহাসচিব নরওয়ের ট্রিগভেলি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R28.01",
+        "raw_fact": "ট্রিগভেলি (নরওয়ে) → নির্বাচিত প্রথম মহাসচিব।",
+        "section": "জাতিসংঘের গুরুত্বপূর্ণ মহাসচিববৃন্দ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R28_02",
+      "type": "multiple_completion",
+      "question": "জাতিসংঘের মহাসচিব দ্যাগ হ্যামারশোল্ড সম্পর্কে—",
+      "statements": [
+        "i. তিনি বিমান দুর্ঘটনায় মারা যান",
+        "ii. তিনি এশিয়া থেকে নির্বাচিত প্রথম মহাসচিব",
+        "iii. ১৯৬১ সালে তিনি মরণোত্তর শান্তিতে নোবেল পুরস্কার পান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "দ্যাগ হ্যামারশোল্ড (সুইডেন) বিমান দুর্ঘটনায় মারা যান এবং ১৯৬১ সালে মরণোত্তর শান্তিতে নোবেল পান; এশিয়া থেকে প্রথম মহাসচিব উ-থান্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R28.02",
+        "raw_fact": "দ্যাগ হ্যামারশোল্ড (সুইডেন) → বিমান দুর্ঘটনায় মারা যান।; ১৯৬১ সালে (মরণোত্তর) শান্তিতে নোবেল পুরস্কারে ভূষিত হন।; শান্তিরক্ষা মিশনে নিহতদের দ্যাগ হ্যামারশোল্ড পদক দেয়া হয়।",
+        "section": "জাতিসংঘের গুরুত্বপূর্ণ মহাসচিববৃন্দ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R28_03",
+      "type": "single",
+      "question": "১৯৭১ সালে বাংলাদেশের স্বাধীনতাযুদ্ধ চলাকালীন জাতিসংঘের মহাসচিব কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্যাগ হ্যামারশোল্ড",
+        "b": "ট্রিগভেলি",
+        "c": "কফি আনান",
+        "d": "উ-থান্ট"
+      },
+      "answer": "d",
+      "explanation": "এশিয়া থেকে নির্বাচিত প্রথম মহাসচিব উ-থান্ট ১৯৭১ সালে বাংলাদেশের স্বাধীনতাযুদ্ধ চলাকালীন মহাসচিব ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R28.03",
+        "raw_fact": "উ-থান্ট (মিয়ানমার) → এশিয়া থেকে নির্বাচিত প্রথম মহাসচিব।; ১৯৭১ এ বাংলাদেশের স্বাধীনতাযুদ্ধ চলাকালীন মহাসচিব।",
+        "section": "জাতিসংঘের গুরুত্বপূর্ণ মহাসচিববৃন্দ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R28_04",
+      "type": "single",
+      "question": "জাতিসংঘ ও কফি আনান যৌথভাবে কত সালে শান্তিতে নোবেল পুরস্কার পান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৬১",
+        "b": "১৯৯৭",
+        "c": "২০০৫",
+        "d": "২০০১"
+      },
+      "answer": "d",
+      "explanation": "২০০১ সালে জাতিসংঘ ও কফি আনান যৌথভাবে শান্তিতে নোবেল পুরস্কারে ভূষিত হন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R28.04",
+        "raw_fact": "কফি আনান (ঘানা) → ২০০১ সালে জাতিসংঘ ও কফি আনান যৌথভাবে শান্তিতে নোবেল পুরস্কারে ভূষিত হন।",
+        "section": "জাতিসংঘের গুরুত্বপূর্ণ মহাসচিববৃন্দ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R28_05",
+      "type": "single",
+      "question": "জাতিসংঘের ৯ম মহাসচিব কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কফি আনান",
+        "b": "দ্যাগ হ্যামারশোল্ড",
+        "c": "অ্যান্তোনিও গুতেরেস",
+        "d": "উ-থান্ট"
+      },
+      "answer": "c",
+      "explanation": "জাতিসংঘের ৯ম মহাসচিব অ্যান্তোনিও গুতেরেস, যিনি পর্তুগালের সাবেক প্রধানমন্ত্রী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R28.05",
+        "raw_fact": "অ্যান্তোনিও গুতেরেস (পর্তুগাল) → বর্তমান (৯ম) মহাসচিব ও পর্তুগালের সাবেক প্রধানমন্ত্রী।",
+        "section": "জাতিসংঘের গুরুত্বপূর্ণ মহাসচিববৃন্দ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R29_01",
+      "type": "single",
+      "question": "ILO কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯১৯",
+        "b": "১৯৪৫",
+        "c": "১৯৪৮",
+        "d": "১৯২০"
+      },
+      "answer": "a",
+      "explanation": "ILO ১৯১৯ সালে প্রতিষ্ঠিত; সদর দপ্তর জেনেভা, সুইজারল্যান্ড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R29.01",
+        "raw_fact": "ILO → প্রতিষ্ঠা: ১৯১৯; সদর দপ্তর: জেনেভা, সুইজারল্যান্ড",
+        "section": "সংস্থা — জাতিসংঘের (বিশেষায়িত) সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R29_02",
+      "type": "single",
+      "question": "FAO কবে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৪ অক্টোবর, ১৯৪৫",
+        "b": "৭ এপ্রিল, ১৯৪৮",
+        "c": "১৬ অক্টোবর, ১৯৫০",
+        "d": "১৬ অক্টোবর, ১৯৪৫"
+      },
+      "answer": "d",
+      "explanation": "FAO ১৬ অক্টোবর, ১৯৪৫ সালে প্রতিষ্ঠিত; সদর দপ্তর রোম, ইতালি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R29.02",
+        "raw_fact": "FAO → প্রতিষ্ঠা: ১৬ অক্টোবর, ১৯৪৫; সদর দপ্তর: রোম, ইতালি",
+        "section": "সংস্থা — জাতিসংঘের (বিশেষায়িত) সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R29_03",
+      "type": "single",
+      "question": "UNESCO-এর সদর দপ্তর কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জেনেভা, সুইজারল্যান্ড",
+        "b": "রোম, ইতালি",
+        "c": "ভিয়েনা, অস্ট্রিয়া",
+        "d": "প্যারিস, ফ্রান্স"
+      },
+      "answer": "d",
+      "explanation": "UNESCO-এর সদর দপ্তর প্যারিস, ফ্রান্স (প্রতিষ্ঠা ১৯৪৫)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R29.03",
+        "raw_fact": "UNESCO → প্রতিষ্ঠা: ১৯৪৫; সদর দপ্তর: প্যারিস, ফ্রান্স",
+        "section": "সংস্থা — জাতিসংঘের (বিশেষায়িত) সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R29_04",
+      "type": "single",
+      "question": "WHO কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৪৫",
+        "b": "১৯৫০",
+        "c": "১৯৪৮",
+        "d": "১৯১৯"
+      },
+      "answer": "c",
+      "explanation": "WHO ৭ এপ্রিল, ১৯৪৮ সালে প্রতিষ্ঠিত; সদর দপ্তর জেনেভা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R29.04",
+        "raw_fact": "WHO → প্রতিষ্ঠা: ৭ এপ্রিল, ১৯৪৮; সদর দপ্তর: জেনেভা, সুইজারল্যান্ড",
+        "section": "সংস্থা — জাতিসংঘের (বিশেষায়িত) সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R30_01",
+      "type": "multiple_completion",
+      "question": "জেনেভা, সুইজারল্যান্ডে সদর দপ্তর অবস্থিত—",
+      "statements": [
+        "i. ILO",
+        "ii. WHO",
+        "iii. WMO"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ILO, WHO ও WMO—তিনটিরই সদর দপ্তর জেনেভা, সুইজারল্যান্ডে; WMO প্রতিষ্ঠিত হয় ১৯৫০ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R30.01",
+        "raw_fact": "WMO → প্রতিষ্ঠা: ১৯৫০; সদর দপ্তর: জেনেভা, সুইজারল্যান্ড",
+        "section": "সংস্থা — জাতিসংঘের (বিশেষায়িত) সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R30_02",
+      "type": "single",
+      "question": "IAEA কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৫০",
+        "b": "১৯৭৭",
+        "c": "১৯৫৭",
+        "d": "১৯৬৬"
+      },
+      "answer": "c",
+      "explanation": "IAEA ১৯৫৭ সালে প্রতিষ্ঠিত; সদর দপ্তর ভিয়েনা, অস্ট্রিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R30.02",
+        "raw_fact": "IAEA → প্রতিষ্ঠা: ১৯৫৭; সদর দপ্তর: ভিয়েনা, অস্ট্রিয়া",
+        "section": "সংস্থা — জাতিসংঘের (বিশেষায়িত) সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R30_03",
+      "type": "multiple_completion",
+      "question": "ভিয়েনা, অস্ট্রিয়ায় সদর দপ্তর অবস্থিত—",
+      "statements": [
+        "i. WMO",
+        "ii. IAEA",
+        "iii. UNIDO"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "IAEA ও UNIDO-এর সদর দপ্তর ভিয়েনায়; UNIDO প্রতিষ্ঠিত হয় ১৯৬৬ সালে। WMO-এর সদর দপ্তর জেনেভায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R30.03",
+        "raw_fact": "UNIDO → প্রতিষ্ঠা: ১৯৬৬; সদর দপ্তর: ভিয়েনা, অস্ট্রিয়া",
+        "section": "সংস্থা — জাতিসংঘের (বিশেষায়িত) সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R30_04",
+      "type": "multiple_completion",
+      "question": "রোম, ইতালিতে সদর দপ্তর অবস্থিত—",
+      "statements": [
+        "i. UNESCO",
+        "ii. FAO",
+        "iii. IFAD"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "FAO ও IFAD-এর সদর দপ্তর রোমে; IFAD প্রতিষ্ঠিত হয় ১৯৭৭ সালে। UNESCO-এর সদর দপ্তর প্যারিসে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R30.04",
+        "raw_fact": "IFAD → প্রতিষ্ঠা: ১৯৭৭; সদর দপ্তর: রোম, ইতালি",
+        "section": "সংস্থা — জাতিসংঘের (বিশেষায়িত) সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R31_01",
+      "type": "single",
+      "question": "বিশ্ব ব্যাংক (IBRD) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৪৫",
+        "b": "১৯৪৭",
+        "c": "১৯৬৬",
+        "d": "১৯৪৪"
+      },
+      "answer": "a",
+      "explanation": "বিশ্ব ব্যাংক ১৯৪৫ সালে প্রতিষ্ঠিত হয় এবং ১৯৪৬ সালে কার্যক্রম শুরু করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R31.01",
+        "raw_fact": "বিশ্ব ব্যাংক (World Bank / IBRD) → ১৯৪৫ (কার্যক্রম শুরু ১৯৪৬)",
+        "section": "সংস্থা — আন্তর্জাতিক আর্থিক ও বাণিজ্য সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R31_02",
+      "type": "single",
+      "question": "আন্তর্জাতিক মুদ্রা তহবিল (IMF) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৪৪",
+        "b": "১৯৯৫",
+        "c": "১৯৬৬",
+        "d": "১৯৪৫"
+      },
+      "answer": "a",
+      "explanation": "IMF ১৯৪৪ সালে প্রতিষ্ঠিত হয়; আনুষ্ঠানিক কার্যক্রম শুরু ১৯৪৭ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R31.02",
+        "raw_fact": "আন্তর্জাতিক মুদ্রা তহবিল (IMF) → ১৯৪৪ (আনুষ্ঠানিক কার্যক্রম শুরু ১৯৪৭)",
+        "section": "সংস্থা — আন্তর্জাতিক আর্থিক ও বাণিজ্য সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R31_03",
+      "type": "single",
+      "question": "বিশ্ব বাণিজ্য সংস্থা (WTO) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৯৩",
+        "b": "১৯৯৫",
+        "c": "১৯৯১",
+        "d": "১৯৯৭"
+      },
+      "answer": "b",
+      "explanation": "WTO ১৯৯৫ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R31.03",
+        "raw_fact": "বিশ্ব বাণিজ্য সংস্থা (WTO) → ১৯৯৫",
+        "section": "সংস্থা — আন্তর্জাতিক আর্থিক ও বাণিজ্য সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R31_04",
+      "type": "single",
+      "question": "এশীয় উন্নয়ন ব্যাংক (ADB) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭৩",
+        "b": "১৯৬৬",
+        "c": "১৯৭৪",
+        "d": "২০১৬"
+      },
+      "answer": "b",
+      "explanation": "ADB ১৯৬৬ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R31.04",
+        "raw_fact": "এশীয় উন্নয়ন ব্যাংক (ADB) → ১৯৬৬",
+        "section": "সংস্থা — আন্তর্জাতিক আর্থিক ও বাণিজ্য সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R32_01",
+      "type": "single",
+      "question": "ইসলামিক উন্নয়ন ব্যাংক (IsDB) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭৩",
+        "b": "১৯৭৪",
+        "c": "১৯৬৯",
+        "d": "১৯৬৬"
+      },
+      "answer": "a",
+      "explanation": "IsDB ১৯৭৩ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R32.01",
+        "raw_fact": "ইসলামিক উন্নয়ন ব্যাংক (IsDB) → ১৯৭৩",
+        "section": "সংস্থা — আন্তর্জাতিক আর্থিক ও বাণিজ্য সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R32_02",
+      "type": "single",
+      "question": "নিউ ডেভেলপমেন্ট ব্যাংক (NDB) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০১১",
+        "b": "২০১৬",
+        "c": "২০০১",
+        "d": "২০১৪"
+      },
+      "answer": "d",
+      "explanation": "NDB ২০১৪ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R32.02",
+        "raw_fact": "নিউ ডেভেলপমেন্ট ব্যাংক (NDB) → ২০১৪",
+        "section": "সংস্থা — আন্তর্জাতিক আর্থিক ও বাণিজ্য সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R32_03",
+      "type": "single",
+      "question": "এশীয় অবকাঠামো বিনিয়োগ ব্যাংক (AIIB) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০১৪",
+        "b": "২০০১",
+        "c": "১৯৬৬",
+        "d": "২০১৬"
+      },
+      "answer": "d",
+      "explanation": "AIIB ২০১৬ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R32.03",
+        "raw_fact": "এশীয় অবকাঠামো বিনিয়োগ ব্যাংক (AIIB) → ২০১৬",
+        "section": "সংস্থা — আন্তর্জাতিক আর্থিক ও বাণিজ্য সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R32_04",
+      "type": "single",
+      "question": "এশিয়ান ক্লিয়ারিং ইউনিয়ন (ACU) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭৩",
+        "b": "১৯৭৯",
+        "c": "১৯৭৪",
+        "d": "১৯৬৬"
+      },
+      "answer": "c",
+      "explanation": "ACU ১৯৭৪ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R32.04",
+        "raw_fact": "এশিয়ান ক্লিয়ারিং ইউনিয়ন (ACU) → ১৯৭৪",
+        "section": "সংস্থা — আন্তর্জাতিক আর্থিক ও বাণিজ্য সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R33_01",
+      "type": "single",
+      "question": "ইউরোপীয় ইউনিয়ন (EU) কবে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪ এপ্রিল, ১৯৪৯",
+        "b": "১ নভেম্বর, ১৯৯১",
+        "c": "১ নভেম্বর, ১৯৯৫",
+        "d": "১ নভেম্বর, ১৯৯৩"
+      },
+      "answer": "d",
+      "explanation": "ইউরোপীয় ইউনিয়ন ১ নভেম্বর, ১৯৯৩ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R33.01",
+        "raw_fact": "ইউরোপীয় ইউনিয়ন (EU) → ১ নভেম্বর, ১৯৯৩",
+        "section": "সংস্থা — আঞ্চলিক ও রাজনৈতিক জোট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R33_02",
+      "type": "single",
+      "question": "ওপেক (OPEC) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৬১",
+        "b": "১৯৬০",
+        "c": "১৯৬৭",
+        "d": "১৯৬৯"
+      },
+      "answer": "b",
+      "explanation": "ওপেক ১৯৬০ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R33.02",
+        "raw_fact": "ওপেক (OPEC) → ১৯৬০",
+        "section": "সংস্থা — আঞ্চলিক ও রাজনৈতিক জোট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R33_03",
+      "type": "single",
+      "question": "সার্ক (SAARC) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৬৭",
+        "b": "১৯৮৫",
+        "c": "১৯৯৭",
+        "d": "১৯৭৯"
+      },
+      "answer": "b",
+      "explanation": "সার্ক ১৯৮৫ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R33.03",
+        "raw_fact": "সার্ক (SAARC) → ১৯৮৫",
+        "section": "সংস্থা — আঞ্চলিক ও রাজনৈতিক জোট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R33_04",
+      "type": "single",
+      "question": "আসিয়ান (ASEAN) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৬৭",
+        "b": "১৯৬০",
+        "c": "১৯৮৫",
+        "d": "১৯৬৯"
+      },
+      "answer": "a",
+      "explanation": "আসিয়ান ১৯৬৭ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R33.04",
+        "raw_fact": "আসিয়ান (ASEAN) → ১৯৬৭",
+        "section": "সংস্থা — আঞ্চলিক ও রাজনৈতিক জোট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R33_05",
+      "type": "single",
+      "question": "বিমসটেক (BIMSTEC) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৯৫",
+        "b": "১৯৯৭",
+        "c": "১৯৯১",
+        "d": "১৯৮৫"
+      },
+      "answer": "b",
+      "explanation": "বিমসটেক ১৯৯৭ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R33.05",
+        "raw_fact": "বিমসটেক (BIMSTEC) → ১৯৯৭",
+        "section": "সংস্থা — আঞ্চলিক ও রাজনৈতিক জোট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R33_06",
+      "type": "single",
+      "question": "সিরডাপ (CIRDAP) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭৯",
+        "b": "১৯৭৩",
+        "c": "১৯৭৪",
+        "d": "১৯৮৫"
+      },
+      "answer": "a",
+      "explanation": "সিরডাপ ১৯৭৯ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R33.06",
+        "raw_fact": "সিরডাপ (CIRDAP) → ১৯৭৯",
+        "section": "সংস্থা — আঞ্চলিক ও রাজনৈতিক জোট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R33_07",
+      "type": "single",
+      "question": "ন্যাটো (NATO) কবে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৫ সেপ্টেম্বর, ১৯৬৯",
+        "b": "৪ এপ্রিল, ১৯৪৯",
+        "c": "২৮ এপ্রিল, ১৯৪৯",
+        "d": "৭ এপ্রিল, ১৯৪৮"
+      },
+      "answer": "b",
+      "explanation": "ন্যাটো ৪ এপ্রিল, ১৯৪৯ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R33.07",
+        "raw_fact": "ন্যাটো (NATO) → ৪ এপ্রিল, ১৯৪৯",
+        "section": "সংস্থা — আঞ্চলিক ও রাজনৈতিক জোট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R34_01",
+      "type": "single",
+      "question": "ইসলামী সহযোগিতা সংস্থা (OIC) কবে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৫ সেপ্টেম্বর, ১৯৬৯",
+        "b": "২৮ এপ্রিল, ১৯৪৯",
+        "c": "২৫ সেপ্টেম্বর, ১৯৭৩",
+        "d": "১ নভেম্বর, ১৯৯৩"
+      },
+      "answer": "a",
+      "explanation": "OIC ২৫ সেপ্টেম্বর, ১৯৬৯ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R34.01",
+        "raw_fact": "ইসলামী সহযোগিতা সংস্থা (OIC) → ২৫ সেপ্টেম্বর, ১৯৬৯",
+        "section": "সংস্থা — আঞ্চলিক ও রাজনৈতিক জোট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R34_02",
+      "type": "single",
+      "question": "জোটনিরপেক্ষ আন্দোলন (NAM) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৬৭",
+        "b": "১৯৬০",
+        "c": "১৯৬৩",
+        "d": "১৯৬১"
+      },
+      "answer": "d",
+      "explanation": "জোটনিরপেক্ষ আন্দোলন ১৯৬১ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R34.02",
+        "raw_fact": "জোটনিরপেক্ষ আন্দোলন (NAM) → ১৯৬১",
+        "section": "সংস্থা — আঞ্চলিক ও রাজনৈতিক জোট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R34_03",
+      "type": "single",
+      "question": "কমনওয়েলথ কবে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০ ডিসেম্বর, ১৯৪৮",
+        "b": "২৫ সেপ্টেম্বর, ১৯৬৯",
+        "c": "২৮ এপ্রিল, ১৯৪৯",
+        "d": "৪ এপ্রিল, ১৯৪৯"
+      },
+      "answer": "c",
+      "explanation": "কমনওয়েলথ ২৮ এপ্রিল, ১৯৪৯ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R34.03",
+        "raw_fact": "কমনওয়েলথ (Commonwealth) → ২৮ এপ্রিল, ১৯৪৯",
+        "section": "সংস্থা — আঞ্চলিক ও রাজনৈতিক জোট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R34_04",
+      "type": "single",
+      "question": "আফ্রিকান ইউনিয়ন (AU) কত সালে OAU হিসেবে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০০২",
+        "b": "১৯৬০",
+        "c": "১৯৬৩",
+        "d": "১৯৬১"
+      },
+      "answer": "c",
+      "explanation": "আফ্রিকান ইউনিয়ন ১৯৬৩ সালে OAU হিসেবে প্রতিষ্ঠিত হয়; ২০০২ সাল থেকে AU নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R34.04",
+        "raw_fact": "আফ্রিকান ইউনিয়ন (AU) → ১৯৬৩ (OAU হিসেবে; ২০০২ থেকে AU)",
+        "section": "সংস্থা — আঞ্চলিক ও রাজনৈতিক জোট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R34_05",
+      "type": "single",
+      "question": "কমনওয়েলথ অব ইন্ডিপেন্ডেন্ট স্টেটস (CIS) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০০১",
+        "b": "১৯৯১",
+        "c": "১৯৯৩",
+        "d": "১৯৯৫"
+      },
+      "answer": "b",
+      "explanation": "CIS ১৯৯১ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R34.05",
+        "raw_fact": "কমনওয়েলথ অব ইন্ডিপেন্ডেন্ট স্টেটস (CIS) → ১৯৯১",
+        "section": "সংস্থা — আঞ্চলিক ও রাজনৈতিক জোট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R34_06",
+      "type": "single",
+      "question": "সাংহাই কোঅপারেশন অর্গানাইজেশন (SCO) কত সালে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০০১",
+        "b": "১৯৯১",
+        "c": "২০১৪",
+        "d": "২০০২"
+      },
+      "answer": "a",
+      "explanation": "SCO ২০০১ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R34.06",
+        "raw_fact": "সাংহাই কোঅপারেশন অর্গানাইজেশন (SCO) → ২০০১",
+        "section": "সংস্থা — আঞ্চলিক ও রাজনৈতিক জোট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R34_07",
+      "type": "single",
+      "question": "'বোর্ড অব পিস (Board of Peace)' কবে প্রতিষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৫ জানুয়ারি, ২০২৫",
+        "b": "১৫ মার্চ, ২০২৬",
+        "c": "১৫ জানুয়ারি, ২০২৬",
+        "d": "১ জানুয়ারি, ২০২৬"
+      },
+      "answer": "c",
+      "explanation": "বোর্ড অব পিস ১৫ জানুয়ারি, ২০২৬ সালে প্রতিষ্ঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 63,
+        "book_page": 366,
+        "fact_no": "R34.07",
+        "raw_fact": "বোর্ড অব পিস (Board of Peace) → ১৫ জানুয়ারি, ২০২৬",
+        "section": "সংস্থা — আঞ্চলিক ও রাজনৈতিক জোট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "job_name": "batches/rovpat75m8lgk61o5grjonjjlvpx0qcd23og",
+  "subject": "biology",
+  "model": "gemini-3.8-flash",
+  "thinking": "low",
+  "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "input_file": "files/zcdzl3yy2jym",
+  "submitted_at": "2026-12-12T18:44:04+00:00",
+  "status": "collected",
+  "pages_ok": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "pages_failed": {}
+}

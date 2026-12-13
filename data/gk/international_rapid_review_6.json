@@ -1,0 +1,1365 @@
+{
+  "chapter_id": "international_rapid_review_6",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "আন্তর্জাতিক বিষয়াবলি",
+  "chapter_no": 96,
+  "chapter_title": "দিবস, সংবাদ ও বিমান সংস্থা, বৃহত্তম ও ক্ষুদ্রতম",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_international_rapid_review_R35_01",
+      "type": "single",
+      "question": "বিশ্ব জলাভূমি দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪ ফেব্রুয়ারি",
+        "b": "২২ মার্চ",
+        "c": "২ ফেব্রুয়ারি",
+        "d": "১৪ মার্চ"
+      },
+      "answer": "c",
+      "explanation": "বিশ্ব জলাভূমি দিবস ২ ফেব্রুয়ারি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R35.01",
+        "raw_fact": "বিশ্ব জলাভূমি দিবস → ২ ফেব্রুয়ারি",
+        "section": "পরিবেশ বিষয়ক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R35_02",
+      "type": "single",
+      "question": "আন্তর্জাতিক নদী রক্ষা দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২১ মার্চ",
+        "b": "২২ মার্চ",
+        "c": "১৪ মার্চ",
+        "d": "৮ মার্চ"
+      },
+      "answer": "c",
+      "explanation": "আন্তর্জাতিক নদী রক্ষা দিবস ১৪ মার্চ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R35.02",
+        "raw_fact": "আন্তর্জাতিক নদী রক্ষা দিবস → ১৪ মার্চ",
+        "section": "পরিবেশ বিষয়ক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R35_03",
+      "type": "single",
+      "question": "২১ মার্চ কোন দিবস পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আন্তর্জাতিক নদী রক্ষা দিবস",
+        "b": "বিশ্ব পানি দিবস",
+        "c": "বিশ্ব আবহাওয়া দিবস",
+        "d": "আন্তর্জাতিক বন দিবস"
+      },
+      "answer": "d",
+      "explanation": "আন্তর্জাতিক বন দিবস ২১ মার্চ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R35.03",
+        "raw_fact": "আন্তর্জাতিক বন দিবস → ২১ মার্চ",
+        "section": "পরিবেশ বিষয়ক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R35_04",
+      "type": "single",
+      "question": "বিশ্ব পানি দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৩ মার্চ",
+        "b": "২২ এপ্রিল",
+        "c": "২১ মার্চ",
+        "d": "২২ মার্চ"
+      },
+      "answer": "d",
+      "explanation": "বিশ্ব পানি দিবস ২২ মার্চ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R35.04",
+        "raw_fact": "বিশ্ব পানি দিবস → ২২ মার্চ",
+        "section": "পরিবেশ বিষয়ক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R35_05",
+      "type": "single",
+      "question": "বিশ্ব আবহাওয়া দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২১ মার্চ",
+        "b": "২৩ মার্চ",
+        "c": "১৬ সেপ্টেম্বর",
+        "d": "২২ মার্চ"
+      },
+      "answer": "b",
+      "explanation": "বিশ্ব আবহাওয়া দিবস ২৩ মার্চ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R35.05",
+        "raw_fact": "বিশ্ব আবহাওয়া দিবস → ২৩ মার্চ",
+        "section": "পরিবেশ বিষয়ক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R36_01",
+      "type": "single",
+      "question": "ধরিত্রী দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২২ মার্চ",
+        "b": "২২ এপ্রিল",
+        "c": "২২ মে",
+        "d": "৫ জুন"
+      },
+      "answer": "b",
+      "explanation": "ধরিত্রী দিবস ২২ এপ্রিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R36.01",
+        "raw_fact": "ধরিত্রী দিবস → ২২ এপ্রিল",
+        "section": "পরিবেশ বিষয়ক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R36_02",
+      "type": "single",
+      "question": "২২ মে কোন দিবস পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধরিত্রী দিবস",
+        "b": "আন্তর্জাতিক জীববৈচিত্র্য দিবস",
+        "c": "বিশ্ব পানি দিবস",
+        "d": "বিশ্ব পরিবেশ দিবস"
+      },
+      "answer": "b",
+      "explanation": "আন্তর্জাতিক জীববৈচিত্র্য দিবস ২২ মে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R36.02",
+        "raw_fact": "আন্তর্জাতিক জীববৈচিত্র্য দিবস → ২২ মে",
+        "section": "পরিবেশ বিষয়ক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R36_03",
+      "type": "single",
+      "question": "বিশ্ব পরিবেশ দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২২ মে",
+        "b": "১১ জুলাই",
+        "c": "২২ এপ্রিল",
+        "d": "৫ জুন"
+      },
+      "answer": "d",
+      "explanation": "বিশ্ব পরিবেশ দিবস ৫ জুন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R36.03",
+        "raw_fact": "বিশ্ব পরিবেশ দিবস → ৫ জুন",
+        "section": "পরিবেশ বিষয়ক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R36_04",
+      "type": "single",
+      "question": "আন্তর্জাতিক ওজোনস্তর সংরক্ষণ দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৩ মার্চ",
+        "b": "১৫ সেপ্টেম্বর",
+        "c": "২৭ সেপ্টেম্বর",
+        "d": "১৬ সেপ্টেম্বর"
+      },
+      "answer": "d",
+      "explanation": "আন্তর্জাতিক ওজোনস্তর সংরক্ষণ দিবস ১৬ সেপ্টেম্বর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R36.04",
+        "raw_fact": "আন্তর্জাতিক ওজোনস্তর সংরক্ষণ দিবস → ১৬ সেপ্টেম্বর",
+        "section": "পরিবেশ বিষয়ক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R36_05",
+      "type": "single",
+      "question": "২৭ সেপ্টেম্বর কোন দিবস পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিশ্ব আবহাওয়া দিবস",
+        "b": "গণতন্ত্র দিবস",
+        "c": "বিশ্ব পর্যটন দিবস",
+        "d": "আন্তর্জাতিক ওজোনস্তর সংরক্ষণ দিবস"
+      },
+      "answer": "c",
+      "explanation": "বিশ্ব পর্যটন দিবস ২৭ সেপ্টেম্বর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R36.05",
+        "raw_fact": "বিশ্ব পর্যটন দিবস → ২৭ সেপ্টেম্বর",
+        "section": "পরিবেশ বিষয়ক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R37_01",
+      "type": "single",
+      "question": "প্রাচীনতম সংবাদ সংস্থা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রয়টার্স",
+        "b": "এপি (AP)",
+        "c": "এএফপি (AFP)",
+        "d": "ইতার-তাস"
+      },
+      "answer": "c",
+      "explanation": "ফ্রান্সের এএফপি (Agency France-Presse) প্রাচীনতম সংবাদ সংস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R37.01",
+        "raw_fact": "এএফপি [Agency France-Presse (AFP)] প্রাচীনতম সংবাদ সংস্থা → ফ্রান্স",
+        "section": "সংবাদ সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R37_02",
+      "type": "single",
+      "question": "এপি (Associated Press) কোন দেশের সংবাদ সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রিটেন",
+        "b": "রাশিয়া",
+        "c": "যুক্তরাষ্ট্র",
+        "d": "ফ্রান্স"
+      },
+      "answer": "c",
+      "explanation": "এপি যুক্তরাষ্ট্রের সংবাদ সংস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R37.02",
+        "raw_fact": "এপি [Associated Press (AP)] → যুক্তরাষ্ট্র",
+        "section": "সংবাদ সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R37_03",
+      "type": "single",
+      "question": "রয়টার্স কোন দেশের সংবাদ সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্রান্স",
+        "b": "ব্রিটেন",
+        "c": "রাশিয়া",
+        "d": "যুক্তরাষ্ট্র"
+      },
+      "answer": "b",
+      "explanation": "পল জুলিয়াস রয়টার্স প্রতিষ্ঠিত রয়টার্স ব্রিটেনের সংবাদ সংস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R37.03",
+        "raw_fact": "রয়টার্স [Reuters] (প্রতিষ্ঠাতা-পল জুলিয়াস রয়টার্স) → ব্রিটেন",
+        "section": "সংবাদ সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R38_01",
+      "type": "single",
+      "question": "ইন্টারফ্যাক্স (Interfax) কোন দেশের সংবাদ সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রিটেন",
+        "b": "রাশিয়া",
+        "c": "ফ্রান্স",
+        "d": "যুক্তরাষ্ট্র"
+      },
+      "answer": "b",
+      "explanation": "ইন্টারফ্যাক্স রাশিয়ার সংবাদ সংস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R38.01",
+        "raw_fact": "ইন্টারফ্যাক্স [Interfax] → রাশিয়া",
+        "section": "সংবাদ সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R38_02",
+      "type": "multiple_completion",
+      "question": "রাশিয়ার সংবাদ সংস্থা—",
+      "statements": [
+        "i. রয়টার্স",
+        "ii. ইতার-তাস",
+        "iii. ইন্টারফ্যাক্স"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ইতার-তাস ও ইন্টারফ্যাক্স রাশিয়ার সংবাদ সংস্থা; রয়টার্স ব্রিটেনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R38.02",
+        "raw_fact": "ইতার-তাস [Information Telegraph Agency of Russia (ITAR-TASS)] → রাশিয়া",
+        "section": "সংবাদ সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R39_01",
+      "type": "single",
+      "question": "ইউনাইটেড এয়ারলাইন্স কোন দেশের বিমান সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অস্ট্রেলিয়া",
+        "b": "সংযুক্ত আরব আমিরাত",
+        "c": "যুক্তরাজ্য",
+        "d": "যুক্তরাষ্ট্র"
+      },
+      "answer": "d",
+      "explanation": "ইউনাইটেড এয়ারলাইন্স যুক্তরাষ্ট্রের বিমান সংস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R39.01",
+        "raw_fact": "ইউনাইটেড এয়ারলাইন্স → যুক্তরাষ্ট্র",
+        "section": "বিমান সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R39_02",
+      "type": "single",
+      "question": "ট্রান্স ওয়ার্ল্ড এয়ারলাইন্স বর্তমানে কোন নামে পরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আমেরিকান এয়ারলাইন্স",
+        "b": "ডেল্টা এয়ারলাইন্স",
+        "c": "ব্রিটিশ এয়ারওয়েজ",
+        "d": "ইউনাইটেড এয়ারলাইন্স"
+      },
+      "answer": "a",
+      "explanation": "যুক্তরাষ্ট্রের ট্রান্স ওয়ার্ল্ড এয়ারলাইন্স বর্তমানে আমেরিকান এয়ারলাইন্স।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R39.02",
+        "raw_fact": "ট্রান্স ওয়ার্ল্ড এয়ারলাইন্স (বর্তমান আমেরিকান এয়ারলাইন্স) → যুক্তরাষ্ট্র",
+        "section": "বিমান সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R39_03",
+      "type": "single",
+      "question": "বিশ্বের বৃহত্তম বিমান সংস্থা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এমিরেটস এয়ারলাইন্স",
+        "b": "ডেল্টা এয়ারলাইন্স",
+        "c": "কাতার এয়ারওয়েজ",
+        "d": "ইউনাইটেড এয়ারলাইন্স"
+      },
+      "answer": "b",
+      "explanation": "যুক্তরাষ্ট্রের ডেল্টা এয়ারলাইন্স বিশ্বের বৃহত্তম বিমান সংস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R39.03",
+        "raw_fact": "ডেল্টা এয়ারলাইন্স (বিশ্বের বৃহত্তম বিমান সংস্থা) → যুক্তরাষ্ট্র",
+        "section": "বিমান সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R39_04",
+      "type": "multiple_completion",
+      "question": "সংযুক্ত আরব আমিরাতের বিমান সংস্থা—",
+      "statements": [
+        "i. সৌদিয়া",
+        "ii. এমিরেটস এয়ারলাইন্স",
+        "iii. এয়ার এরাবিয়া"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "এমিরেটস এয়ারলাইন্স, ইতিহাদ ও এয়ার এরাবিয়া সংযুক্ত আরব আমিরাতের; সৌদিয়া সৌদি আরবের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R39.04",
+        "raw_fact": "এমিরেটস এয়ারলাইন্স, ইতিহাদ, এয়ার এরাবিয়া → সংযুক্ত আরব আমিরাত",
+        "section": "বিমান সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R39_05",
+      "type": "single",
+      "question": "লুফথানসা কোন দেশের বিমান সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জার্মানি",
+        "b": "যুক্তরাজ্য",
+        "c": "গ্রিস",
+        "d": "ফ্রান্স"
+      },
+      "answer": "a",
+      "explanation": "লুফথানসা জার্মানির বিমান সংস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R39.05",
+        "raw_fact": "লুফথানসা → জার্মানি",
+        "section": "বিমান সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R39_06",
+      "type": "single",
+      "question": "গারুদা কোন দেশের বিমান সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অস্ট্রেলিয়া",
+        "b": "মালয়েশিয়া",
+        "c": "ভারত",
+        "d": "ইন্দোনেশিয়া"
+      },
+      "answer": "d",
+      "explanation": "গারুদা ইন্দোনেশিয়ার বিমান সংস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R39.06",
+        "raw_fact": "গারুদা → ইন্দোনেশিয়া",
+        "section": "বিমান সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R39_07",
+      "type": "multiple_completion",
+      "question": "নিচের তথ্যগুলো লক্ষ করো—",
+      "statements": [
+        "i. কাতার এয়ারওয়েজ কাতারের বিমান সংস্থা",
+        "ii. সৌদিয়া কাতারের বিমান সংস্থা",
+        "iii. ইতিহাদ সংযুক্ত আরব আমিরাতের বিমান সংস্থা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কাতার এয়ারওয়েজ কাতারের এবং ইতিহাদ সংযুক্ত আরব আমিরাতের বিমান সংস্থা; সৌদিয়া সৌদি আরবের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R39.07",
+        "raw_fact": "কাতার এয়ারওয়েজ → কাতার",
+        "section": "বিমান সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R40_01",
+      "type": "single",
+      "question": "ইন্ডিগো কোন দেশের বিমান সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অস্ট্রেলিয়া",
+        "b": "ইন্দোনেশিয়া",
+        "c": "সংযুক্ত আরব আমিরাত",
+        "d": "ভারত"
+      },
+      "answer": "d",
+      "explanation": "এয়ার ইন্ডিয়া ও ইন্ডিগো ভারতের বিমান সংস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R40.01",
+        "raw_fact": "এয়ার ইন্ডিয়া, ইন্ডিগো → ভারত",
+        "section": "বিমান সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R40_02",
+      "type": "single",
+      "question": "কান্তাস এয়ারওয়েজ (Qantas) কোন দেশের বিমান সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাতার",
+        "b": "যুক্তরাজ্য",
+        "c": "অস্ট্রেলিয়া",
+        "d": "ইন্দোনেশিয়া"
+      },
+      "answer": "c",
+      "explanation": "কান্তাস এয়ারওয়েজ অস্ট্রেলিয়ার বিমান সংস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R40.02",
+        "raw_fact": "কান্তাস এয়ারওয়েজ/Qantas → অস্ট্রেলিয়া",
+        "section": "বিমান সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R40_03",
+      "type": "single",
+      "question": "ক্যাথে প্যাসিফিক কোন দেশের বিমান সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাপান",
+        "b": "ইন্দোনেশিয়া",
+        "c": "অস্ট্রেলিয়া",
+        "d": "চীন"
+      },
+      "answer": "d",
+      "explanation": "ক্যাথে প্যাসিফিক চীনের বিমান সংস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R40.03",
+        "raw_fact": "ক্যাথে প্যাসিফিক → চীন",
+        "section": "বিমান সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R40_04",
+      "type": "single",
+      "question": "এয়ার ফ্রান্স ও লুফথানসা যথাক্রমে কোন দেশের বিমান সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যুক্তরাজ্য ও জার্মানি",
+        "b": "ফ্রান্স ও জার্মানি",
+        "c": "ফ্রান্স ও গ্রিস",
+        "d": "জার্মানি ও ফ্রান্স"
+      },
+      "answer": "b",
+      "explanation": "এয়ার ফ্রান্স ফ্রান্সের এবং লুফথানসা জার্মানির বিমান সংস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R40.04",
+        "raw_fact": "এয়ার ফ্রান্স → ফ্রান্স",
+        "section": "বিমান সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R40_05",
+      "type": "single",
+      "question": "ব্রিটিশ এয়ারওয়েজ ও ইউনাইটেড এয়ারলাইন্স যথাক্রমে কোন দেশের বিমান সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যুক্তরাজ্য ও অস্ট্রেলিয়া",
+        "b": "যুক্তরাজ্য ও সংযুক্ত আরব আমিরাত",
+        "c": "যুক্তরাজ্য ও যুক্তরাষ্ট্র",
+        "d": "যুক্তরাষ্ট্র ও যুক্তরাজ্য"
+      },
+      "answer": "c",
+      "explanation": "ব্রিটিশ এয়ারওয়েজ যুক্তরাজ্যের এবং ইউনাইটেড এয়ারলাইন্স যুক্তরাষ্ট্রের বিমান সংস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R40.05",
+        "raw_fact": "ব্রিটিশ এয়ারওয়েজ → যুক্তরাজ্য",
+        "section": "বিমান সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R40_06",
+      "type": "single",
+      "question": "সৌদি আরবের বিমান সংস্থা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সৌদিয়া",
+        "b": "এয়ার এরাবিয়া",
+        "c": "ইতিহাদ",
+        "d": "কাতার এয়ারওয়েজ"
+      },
+      "answer": "a",
+      "explanation": "সৌদিয়া সৌদি আরবের বিমান সংস্থা; এয়ার এরাবিয়া সংযুক্ত আরব আমিরাতের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R40.06",
+        "raw_fact": "সৌদিয়া → সৌদি আরব",
+        "section": "বিমান সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R40_07",
+      "type": "single",
+      "question": "অলিম্পিক এয়ারওয়েজ কোন দেশের বিমান সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইতালি",
+        "b": "ফ্রান্স",
+        "c": "জার্মানি",
+        "d": "গ্রিস"
+      },
+      "answer": "d",
+      "explanation": "অলিম্পিক এয়ারওয়েজ গ্রিসের বিমান সংস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R40.07",
+        "raw_fact": "অলিম্পিক এয়ারওয়েজ → গ্রিস",
+        "section": "বিমান সংস্থা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R41_01",
+      "type": "single",
+      "question": "আন্তর্জাতিক নারী দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮ মার্চ",
+        "b": "৭ এপ্রিল",
+        "c": "২১ মার্চ",
+        "d": "১৪ মার্চ"
+      },
+      "answer": "a",
+      "explanation": "৮ মার্চ আন্তর্জাতিক নারী দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R41.01",
+        "raw_fact": "৮ মার্চ → আন্তর্জাতিক নারী দিবস",
+        "section": "আন্তর্জাতিক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R41_02",
+      "type": "single",
+      "question": "গণতন্ত্র দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৭ সেপ্টেম্বর",
+        "b": "১০ ডিসেম্বর",
+        "c": "১৫ সেপ্টেম্বর",
+        "d": "১৬ সেপ্টেম্বর"
+      },
+      "answer": "c",
+      "explanation": "১৫ সেপ্টেম্বর গণতন্ত্র দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R41.02",
+        "raw_fact": "১৫ সেপ্টেম্বর → গণতন্ত্র দিবস",
+        "section": "আন্তর্জাতিক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R41_03",
+      "type": "single",
+      "question": "বিশ্ব তামাকমুক্ত দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৯ মে",
+        "b": "৩১ মে",
+        "c": "২২ মে",
+        "d": "৫ জুন"
+      },
+      "answer": "b",
+      "explanation": "৩১ মে বিশ্ব তামাকমুক্ত দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R41.03",
+        "raw_fact": "৩১ মে → বিশ্ব তামাকমুক্ত দিবস",
+        "section": "আন্তর্জাতিক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R41_04",
+      "type": "single",
+      "question": "বিশ্ব ক্যান্সার দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪ ফেব্রুয়ারি",
+        "b": "২ ফেব্রুয়ারি",
+        "c": "১ ডিসেম্বর",
+        "d": "৭ এপ্রিল"
+      },
+      "answer": "a",
+      "explanation": "৪ ফেব্রুয়ারি বিশ্ব ক্যান্সার দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R41.04",
+        "raw_fact": "৪ ফেব্রুয়ারি → বিশ্ব ক্যান্সার দিবস",
+        "section": "আন্তর্জাতিক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R41_05",
+      "type": "single",
+      "question": "৭ এপ্রিল কোন দিবস পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিশ্ব স্বাস্থ্য দিবস",
+        "b": "বিশ্ব জনসংখ্যা দিবস",
+        "c": "বিশ্ব ক্যান্সার দিবস",
+        "d": "বিশ্ব এইডস দিবস"
+      },
+      "answer": "a",
+      "explanation": "৭ এপ্রিল বিশ্ব স্বাস্থ্য দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R41.05",
+        "raw_fact": "৭ এপ্রিল → বিশ্ব স্বাস্থ্য দিবস",
+        "section": "আন্তর্জাতিক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R42_01",
+      "type": "single",
+      "question": "বিশ্ব জনসংখ্যা দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১১ জুলাই",
+        "b": "৭ এপ্রিল",
+        "c": "১১ জুন",
+        "d": "২৯ মে"
+      },
+      "answer": "a",
+      "explanation": "১১ জুলাই বিশ্ব জনসংখ্যা দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R42.01",
+        "raw_fact": "১১ জুলাই → বিশ্ব জনসংখ্যা দিবস",
+        "section": "আন্তর্জাতিক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R42_02",
+      "type": "single",
+      "question": "আন্তর্জাতিক মানবাধিকার দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ ডিসেম্বর",
+        "b": "১০ ডিসেম্বর",
+        "c": "১৫ সেপ্টেম্বর",
+        "d": "২৪ অক্টোবর"
+      },
+      "answer": "b",
+      "explanation": "১০ ডিসেম্বর আন্তর্জাতিক মানবাধিকার দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R42.02",
+        "raw_fact": "১০ ডিসেম্বর → আন্তর্জাতিক মানবাধিকার দিবস",
+        "section": "আন্তর্জাতিক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R42_03",
+      "type": "single",
+      "question": "জাতিসংঘ দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬ অক্টোবর",
+        "b": "২৪ অক্টোবর",
+        "c": "১০ ডিসেম্বর",
+        "d": "২৯ মে"
+      },
+      "answer": "b",
+      "explanation": "২৪ অক্টোবর জাতিসংঘ দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R42.03",
+        "raw_fact": "২৪ অক্টোবর → জাতিসংঘ দিবস",
+        "section": "আন্তর্জাতিক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R42_04",
+      "type": "single",
+      "question": "১ ডিসেম্বর কোন দিবস পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আন্তর্জাতিক মানবাধিকার দিবস",
+        "b": "বিশ্ব ক্যান্সার দিবস",
+        "c": "বিশ্ব স্বাস্থ্য দিবস",
+        "d": "বিশ্ব এইডস দিবস"
+      },
+      "answer": "d",
+      "explanation": "১ ডিসেম্বর বিশ্ব এইডস দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R42.04",
+        "raw_fact": "১ ডিসেম্বর → বিশ্ব এইডস দিবস",
+        "section": "আন্তর্জাতিক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R42_05",
+      "type": "single",
+      "question": "জাতিসংঘ শান্তিরক্ষা দিবস কবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩১ মে",
+        "b": "২৪ অক্টোবর",
+        "c": "২৯ মে",
+        "d": "২২ মে"
+      },
+      "answer": "c",
+      "explanation": "২৯ মে জাতিসংঘ শান্তিরক্ষা দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R42.05",
+        "raw_fact": "২৯ মে → জাতিসংঘ, শান্তিরক্ষা দিবস",
+        "section": "আন্তর্জাতিক দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R43_01",
+      "type": "single",
+      "question": "পৃথিবীর বৃহত্তম মহাসাগর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রশান্ত মহাসাগর",
+        "b": "আর্কটিক মহাসাগর",
+        "c": "আটলান্টিক মহাসাগর",
+        "d": "ভারত মহাসাগর"
+      },
+      "answer": "a",
+      "explanation": "বৃহত্তম মহাসাগর প্রশান্ত মহাসাগর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R43.01",
+        "raw_fact": "মহাসাগর → প্রশান্ত মহাসাগর",
+        "section": "বৃহত্তম ও ক্ষুদ্রতম — বৃহত্তম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R43_02",
+      "type": "multiple_completion",
+      "question": "মুসলিম দেশ সম্পর্কে—",
+      "statements": [
+        "i. আয়তনে বৃহত্তম মুসলিম দেশ কাজাখস্তান",
+        "ii. জনসংখ্যায় বৃহত্তম মুসলিম দেশ ইন্দোনেশিয়া",
+        "iii. আয়তন ও জনসংখ্যায় ক্ষুদ্রতম মুসলিম দেশ মালদ্বীপ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "আয়তনে বৃহত্তম মুসলিম দেশ কাজাখস্তান ও জনসংখ্যায় ইন্দোনেশিয়া; ক্ষুদ্রতম মুসলিম দেশ মালদ্বীপ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R43.02",
+        "raw_fact": "মুসলিম দেশ → কাজাখস্তান (আয়তনে); ইন্দোনেশিয়া (জনসংখ্যায়)",
+        "section": "বৃহত্তম ও ক্ষুদ্রতম — বৃহত্তম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R43_03",
+      "type": "single",
+      "question": "পৃথিবীর বৃহত্তম হ্রদ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুপিরিয়র হ্রদ",
+        "b": "কাস্পিয়ান সাগর",
+        "c": "ভিক্টোরিয়া হ্রদ",
+        "d": "বৈকাল হ্রদ"
+      },
+      "answer": "b",
+      "explanation": "বৃহত্তম হ্রদ কাস্পিয়ান সাগর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R43.03",
+        "raw_fact": "হ্রদ → কাস্পিয়ান সাগর",
+        "section": "বৃহত্তম ও ক্ষুদ্রতম — বৃহত্তম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R44_01",
+      "type": "single",
+      "question": "পৃথিবীর বৃহত্তম সাগর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যারিবিয়ান সাগর",
+        "b": "ভূমধ্যসাগর",
+        "c": "দক্ষিণ চীন সাগর",
+        "d": "জাপান সাগর"
+      },
+      "answer": "c",
+      "explanation": "বৃহত্তম সাগর দক্ষিণ চীন সাগর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R44.01",
+        "raw_fact": "সাগর → দক্ষিণ চীন সাগর",
+        "section": "বৃহত্তম ও ক্ষুদ্রতম — বৃহত্তম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R44_02",
+      "type": "multiple_completion",
+      "question": "বৃহত্তম উপসাগর সম্পর্কে—",
+      "statements": [
+        "i. গালফ হিসেবে বৃহত্তম মেক্সিকো উপসাগর",
+        "ii. বে হিসেবে বৃহত্তম পারস্য উপসাগর",
+        "iii. বে হিসেবে বৃহত্তম বঙ্গোপসাগর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "গালফ হিসেবে বৃহত্তম উপসাগর মেক্সিকো উপসাগর এবং বে হিসেবে বৃহত্তম বঙ্গোপসাগর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R44.02",
+        "raw_fact": "উপসাগর → মেক্সিকো উপসাগর (গালফ হিসেবে); বঙ্গোপসাগর (বে হিসেবে)",
+        "section": "বৃহত্তম ও ক্ষুদ্রতম — বৃহত্তম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R44_03",
+      "type": "multiple_completion",
+      "question": "এশিয়া মহাদেশ—",
+      "statements": [
+        "i. আয়তনে বৃহত্তম মহাদেশ",
+        "ii. জনসংখ্যায় বৃহত্তম মহাদেশ",
+        "iii. এর দীর্ঘতম পর্বতমালা আন্দিজ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "এশিয়া আয়তন ও জনসংখ্যায় বৃহত্তম মহাদেশ; এর দীর্ঘতম পর্বতমালা হিমালয়, আন্দিজ দক্ষিণ আমেরিকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R44.03",
+        "raw_fact": "মহাদেশ → এশিয়া (আয়তন ও জনসংখ্যায়)",
+        "section": "বৃহত্তম ও ক্ষুদ্রতম — বৃহত্তম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R45_01",
+      "type": "single",
+      "question": "আয়তনে ক্ষুদ্রতম মহাদেশ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দক্ষিণ আমেরিকা",
+        "b": "অ্যান্টার্কটিকা",
+        "c": "ইউরোপ",
+        "d": "ওশেনিয়া"
+      },
+      "answer": "d",
+      "explanation": "আয়তনে ক্ষুদ্রতম মহাদেশ ওশেনিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R45.01",
+        "raw_fact": "আয়তনে মহাদেশ → ওশেনিয়া",
+        "section": "বৃহত্তম ও ক্ষুদ্রতম — ক্ষুদ্রতম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R45_02",
+      "type": "single",
+      "question": "আয়তন ও জনসংখ্যায় ক্ষুদ্রতম দেশ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নাউরু",
+        "b": "সান মারিনো",
+        "c": "ভ্যাটিকান সিটি",
+        "d": "মোনাকো"
+      },
+      "answer": "c",
+      "explanation": "আয়তন ও জনসংখ্যায় ক্ষুদ্রতম দেশ ভ্যাটিকান সিটি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R45.02",
+        "raw_fact": "আয়তন ও জনসংখ্যায় দেশ → ভ্যাটিকান সিটি",
+        "section": "বৃহত্তম ও ক্ষুদ্রতম — ক্ষুদ্রতম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R45_03",
+      "type": "single",
+      "question": "আয়তন ও জনসংখ্যায় ক্ষুদ্রতম মুসলিম দেশ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাতার",
+        "b": "মালদ্বীপ",
+        "c": "বাহরাইন",
+        "d": "কুয়েত"
+      },
+      "answer": "b",
+      "explanation": "আয়তন ও জনসংখ্যায় ক্ষুদ্রতম মুসলিম দেশ মালদ্বীপ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R45.03",
+        "raw_fact": "আয়তন ও জনসংখ্যায় মুসলিম দেশ → মালদ্বীপ",
+        "section": "বৃহত্তম ও ক্ষুদ্রতম — ক্ষুদ্রতম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R46_01",
+      "type": "single",
+      "question": "উত্তর গোলার্ধে ক্ষুদ্রতম দিন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২২ ডিসেম্বর",
+        "b": "২৩ সেপ্টেম্বর",
+        "c": "২১ মার্চ",
+        "d": "২১ জুন"
+      },
+      "answer": "a",
+      "explanation": "উত্তর গোলার্ধে ক্ষুদ্রতম দিন ২২ ডিসেম্বর এবং দক্ষিণ গোলার্ধে ২১ জুন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R46.01",
+        "raw_fact": "দিন → ২১ জুন (দক্ষিণ গোলার্ধে); ২২ ডিসেম্বর (উত্তর গোলার্ধে)",
+        "section": "বৃহত্তম ও ক্ষুদ্রতম — ক্ষুদ্রতম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R46_02",
+      "type": "multiple_completion",
+      "question": "ক্ষুদ্রতম রাত সম্পর্কে—",
+      "statements": [
+        "i. উত্তর গোলার্ধে ক্ষুদ্রতম রাত ২১ জুন",
+        "ii. দক্ষিণ গোলার্ধে ক্ষুদ্রতম রাত ২২ ডিসেম্বর",
+        "iii. উত্তর গোলার্ধে ক্ষুদ্রতম রাত ২২ ডিসেম্বর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "উত্তর গোলার্ধে ক্ষুদ্রতম রাত ২১ জুন এবং দক্ষিণ গোলার্ধে ২২ ডিসেম্বর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R46.02",
+        "raw_fact": "রাত → ২১ জুন (উত্তর গোলার্ধে); ২২ ডিসেম্বর (দক্ষিণ গোলার্ধে)",
+        "section": "বৃহত্তম ও ক্ষুদ্রতম — ক্ষুদ্রতম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R46_03",
+      "type": "single",
+      "question": "পৃথিবীর ক্ষুদ্রতম নদী কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পোটোম্যাক নদী",
+        "b": "টেমস নদী",
+        "c": "রো রিভার",
+        "d": "সেইন নদী"
+      },
+      "answer": "c",
+      "explanation": "পৃথিবীর ক্ষুদ্রতম নদী রো রিভার (যুক্তরাষ্ট্র)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 64,
+        "book_page": 367,
+        "fact_no": "R46.03",
+        "raw_fact": "নদী → রো রিভার (যুক্তরাষ্ট্র)",
+        "section": "বৃহত্তম ও ক্ষুদ্রতম — ক্ষুদ্রতম",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

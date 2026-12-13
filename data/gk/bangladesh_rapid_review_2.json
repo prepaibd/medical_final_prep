@@ -1,0 +1,1269 @@
+{
+  "chapter_id": "bangladesh_rapid_review_2",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "বাংলাদেশ বিষয়াবলি",
+  "chapter_no": 92,
+  "chapter_title": "ইতিহাস: জনপদ, রাজধানী, ইংরেজ শাসন ও ভাষা শহিদ",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_bangladesh_rapid_review_R12_01",
+      "type": "multiple_completion",
+      "question": "বঙ্গ জনপদ—",
+      "statements": [
+        "i. আয়তনে বৃহত্তম জনপদ",
+        "ii. দ্বিতীয় স্বাধীন জনপদ",
+        "iii. এর ভাষা ছিল অস্ট্রিক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "বঙ্গ আয়তনে বৃহত্তম ও দ্বিতীয় স্বাধীন জনপদ; এর ভাষা ছিল অস্ট্রিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R12.01",
+        "raw_fact": "বঙ্গ → অবস্থান: ঢাকা, ময়মনসিংহ ও ফরিদপুর; রাজধানী: –; বিশেষত্ব: আয়তনে বৃহত্তম ও দ্বিতীয় স্বাধীন জনপদ।; বঙ্গ জনপদের ভাষা ছিল অস্ট্রিক।",
+        "section": "প্রাচীন বাংলার জনপদ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R12_02",
+      "type": "multiple_completion",
+      "question": "পুণ্ড্র জনপদ সম্পর্কে—",
+      "statements": [
+        "i. এটি প্রথম স্বাধীন রাজ্য",
+        "ii. এটি প্রাচীন বাংলার সর্বপ্রাচীন জনপদ",
+        "iii. এ জনপদে অশোক লিপি পাওয়া যায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "পুণ্ড্র প্রাচীন বাংলার সর্বপ্রাচীন ও সমৃদ্ধ জনপদ, এখানে অশোক লিপি পাওয়া যায়; প্রথম স্বাধীন রাজ্য গৌড়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R12.02",
+        "raw_fact": "পুণ্ড্র → অবস্থান: বগুড়া, রংপুর, রাজশাহী, দিনাজপুর; রাজধানী: পুণ্ড্রনগর (বর্তমান নাম মহাস্থানগড়, বগুড়া জেলায় অবস্থিত); বিশেষত্ব: প্রাচীন সভ্যতার নিদর্শনের দিক থেকে পুণ্ড্রই ছিলো প্রাচীন বাংলার সবচেয়ে সমৃদ্ধ ও সর্বপ্রাচীন জনপদ।; বাংলাদেশের প্রাচীন শিলালিপি (অশোক লিপি) পাওয়া যায় এই জনপদেই।",
+        "section": "প্রাচীন বাংলার জনপদ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R12_03",
+      "type": "single",
+      "question": "গৌড় জনপদের রাজধানী কোথায় ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্ণসুবর্ণ",
+        "b": "পুণ্ড্রনগর",
+        "c": "শ্রীহট্ট",
+        "d": "বড়কামতা"
+      },
+      "answer": "a",
+      "explanation": "গৌড় জনপদের রাজধানী ছিল কর্ণসুবর্ণ (বর্তমান মুর্শিদাবাদ)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R12.03",
+        "raw_fact": "গৌড় → অবস্থান: মালদহ, মুর্শিদাবাদ, চাঁপাইনবাবগঞ্জ; রাজধানী: কর্ণসুবর্ণ (বর্তমান মুর্শিদাবাদ); বিশেষত্ব: প্রথম স্বাধীন রাজ্য।; পাণিনির 'অর্থশাস্ত্র' গ্রন্থে সর্বপ্রথম গৌড়ের উল্লেখ পাওয়া যায়।; শশাঙ্ককে বলা হতো- গৌড়রাজ।",
+        "section": "প্রাচীন বাংলার জনপদ",
+        "author": null,
+        "correction": "'অর্থশাস্ত্র' কৌটিল্যের রচনা। পাণিনির গ্রন্থ 'অষ্টাধ্যায়ী'-তে সর্বপ্রথম গৌড়ের উল্লেখ পাওয়া যায়।"
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R12_04",
+      "type": "single",
+      "question": "প্রাচীন বাংলার কোন জনপদ 'সূক্ষ্ম' নামে পরিচিত ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমতট",
+        "b": "রাঢ়",
+        "c": "হরিকেল",
+        "d": "বঙ্গ"
+      },
+      "answer": "b",
+      "explanation": "রাঢ় জনপদ সূক্ষ্ম নামে পরিচিত ছিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R12.04",
+        "raw_fact": "রাঢ় → অবস্থান: –; রাজধানী: –; বিশেষত্ব: সূক্ষ্ম নামে পরিচিত ছিলো।",
+        "section": "প্রাচীন বাংলার জনপদ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R12_05",
+      "type": "single",
+      "question": "হরিকেল জনপদের রাজধানী কোথায় ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বড়কামতা",
+        "b": "কর্ণসুবর্ণ",
+        "c": "শ্রীহট্ট",
+        "d": "পুণ্ড্রনগর"
+      },
+      "answer": "c",
+      "explanation": "সিলেট, চট্টগ্রাম ও পার্বত্য চট্টগ্রাম নিয়ে গঠিত হরিকেল জনপদের রাজধানী ছিল শ্রীহট্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R12.05",
+        "raw_fact": "হরিকেল → অবস্থান: সিলেট, চট্টগ্রাম ও পার্বত্য চট্টগ্রাম; রাজধানী: শ্রীহট্ট; বিশেষত্ব: –",
+        "section": "প্রাচীন বাংলার জনপদ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R12_06",
+      "type": "single",
+      "question": "বৃহত্তর কুমিল্লা ও বৃহত্তর নোয়াখালী অঞ্চল নিয়ে গঠিত প্রাচীন জনপদ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হরিকেল",
+        "b": "বঙ্গ",
+        "c": "পুণ্ড্র",
+        "d": "সমতট"
+      },
+      "answer": "d",
+      "explanation": "সমতট জনপদ বৃহত্তর কুমিল্লা ও নোয়াখালী নিয়ে গঠিত; এর রাজধানী বড়কামতা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R12.06",
+        "raw_fact": "সমতট → অবস্থান: বৃহত্তর কুমিল্লা ও বৃহত্তর নোয়াখালী; রাজধানী: বড়কামতা; বিশেষত্ব: বর্তমানে কুমিল্লা নামে পরিচিত।; শালবন বিহারের সন্ধান পাওয়া যায়।",
+        "section": "প্রাচীন বাংলার জনপদ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R13_01",
+      "type": "single",
+      "question": "পুণ্ড্র জনপদের রাজধানী কোথায় ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পুণ্ড্রনগর",
+        "b": "কর্ণসুবর্ণ",
+        "c": "শ্রীহট্ট",
+        "d": "বড়কামতা"
+      },
+      "answer": "a",
+      "explanation": "পুণ্ড্র জনপদের রাজধানী ছিল পুণ্ড্রনগর বা পুণ্ড্রবর্ধন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R13.01",
+        "raw_fact": "পুণ্ড্র জনপদ → পুণ্ড্রনগর/পুণ্ড্রবর্ধন",
+        "section": "বিভিন্ন শাসনামলের রাজধানী",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R13_02",
+      "type": "single",
+      "question": "মুঘল আমলে বাংলার রাজধানী কোথায় ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোনারগাঁও",
+        "b": "ঢাকা",
+        "c": "গৌড়",
+        "d": "বিক্রমপুর"
+      },
+      "answer": "b",
+      "explanation": "মুঘল আমলে বাংলার রাজধানী ছিল ঢাকা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R13.02",
+        "raw_fact": "মুঘল আমল → ঢাকা",
+        "section": "বিভিন্ন শাসনামলের রাজধানী",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R13_03",
+      "type": "single",
+      "question": "ফখরুদ্দিন মোবারক শাহের রাজধানী কোথায় ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গৌড়",
+        "b": "ঢাকা",
+        "c": "সোনারগাঁও",
+        "d": "লক্ষ্মৌ"
+      },
+      "answer": "c",
+      "explanation": "ফখরুদ্দিন মোবারক শাহের রাজধানী ছিল সোনারগাঁও।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R13.03",
+        "raw_fact": "ফখরুদ্দিন মোবারক শাহ → সোনারগাঁও",
+        "section": "বিভিন্ন শাসনামলের রাজধানী",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R13_04",
+      "type": "single",
+      "question": "সুলতানি আমলের শুরুতে বাংলার রাজধানী কোথায় ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গৌড়",
+        "b": "ঢাকা",
+        "c": "কর্ণসুবর্ণ",
+        "d": "সোনারগাঁও"
+      },
+      "answer": "d",
+      "explanation": "সুলতানি আমলের শুরুতে রাজধানী ছিল সোনারগাঁও এবং শেষে গৌড়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R13.04",
+        "raw_fact": "সুলতানি আমল (শুরুতে) → সোনারগাঁও",
+        "section": "বিভিন্ন শাসনামলের রাজধানী",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R13_05",
+      "type": "single",
+      "question": "সুলতানি আমলের শেষে বাংলার রাজধানী কোথায় ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গৌড়",
+        "b": "সোনারগাঁও",
+        "c": "ঢাকা",
+        "d": "বিক্রমপুর"
+      },
+      "answer": "a",
+      "explanation": "সুলতানি আমলের শেষে রাজধানী ছিল গৌড়; শুরুতে ছিল সোনারগাঁও।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R13.05",
+        "raw_fact": "সুলতানি আমল (শেষে) → গৌড়",
+        "section": "বিভিন্ন শাসনামলের রাজধানী",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R13_06",
+      "type": "single",
+      "question": "চন্দ্রগুপ্ত মৌর্যের রাজধানী কোথায় ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কনৌজ",
+        "b": "পাটলিপুত্র",
+        "c": "কর্ণসুবর্ণ",
+        "d": "পুণ্ড্রনগর"
+      },
+      "answer": "b",
+      "explanation": "চন্দ্রগুপ্ত মৌর্যের রাজধানী ছিল পাটলিপুত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R13.06",
+        "raw_fact": "চন্দ্রগুপ্ত মৌর্য → পাটলিপুত্র",
+        "section": "বিভিন্ন শাসনামলের রাজধানী",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R14_01",
+      "type": "single",
+      "question": "প্রাচীন বাংলার রাজধানী কোথায় ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোনারগাঁও",
+        "b": "ঢাকা",
+        "c": "মহাস্থানগড়",
+        "d": "পাটলিপুত্র"
+      },
+      "answer": "c",
+      "explanation": "প্রাচীন বাংলার রাজধানী ছিল মহাস্থানগড়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R14.01",
+        "raw_fact": "প্রাচীন বাংলা → মহাস্থানগড়",
+        "section": "বিভিন্ন শাসনামলের রাজধানী",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R14_02",
+      "type": "single",
+      "question": "সেন রাজা বিজয় সেন ও লক্ষ্মণ সেনের রাজধানী কোনটি ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোনারগাঁও",
+        "b": "কর্ণসুবর্ণ",
+        "c": "পাটলিপুত্র",
+        "d": "বিক্রমপুর"
+      },
+      "answer": "d",
+      "explanation": "বিজয় সেন ও লক্ষ্মণ সেনের রাজধানী ছিল নদীয়া বা নবদ্বীপ এবং বিক্রমপুর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R14.02",
+        "raw_fact": "বিজয় সেন, লক্ষ্মণ সেন → নদীয়া বা নবদ্বীপ, বিক্রমপুর",
+        "section": "বিভিন্ন শাসনামলের রাজধানী",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R14_03",
+      "type": "single",
+      "question": "বখতিয়ার খলজীর রাজধানী কোথায় ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লক্ষ্মৌ",
+        "b": "নদীয়া",
+        "c": "সোনারগাঁও",
+        "d": "বিক্রমপুর"
+      },
+      "answer": "a",
+      "explanation": "বখতিয়ার খলজীর রাজধানী ছিল লক্ষ্মৌ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R14.03",
+        "raw_fact": "বখতিয়ার খলজী → লক্ষ্মৌ",
+        "section": "বিভিন্ন শাসনামলের রাজধানী",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R14_04",
+      "type": "single",
+      "question": "গৌড় রাজ্যের রাজা শশাঙ্কের রাজধানী কোথায় ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাটলিপুত্র",
+        "b": "কর্ণসুবর্ণ",
+        "c": "কনৌজ",
+        "d": "পুণ্ড্রনগর"
+      },
+      "answer": "b",
+      "explanation": "গৌড় রাজ্যের রাজা শশাঙ্কের রাজধানী ছিল কর্ণসুবর্ণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R14.04",
+        "raw_fact": "শশাঙ্ক (গৌড় রাজ্যের) → কর্ণসুবর্ণ",
+        "section": "বিভিন্ন শাসনামলের রাজধানী",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R14_05",
+      "type": "single",
+      "question": "হর্ষবর্ধনের রাজধানী কোথায় ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্ণসুবর্ণ",
+        "b": "পাটলিপুত্র",
+        "c": "কনৌজ",
+        "d": "লক্ষ্মৌ"
+      },
+      "answer": "c",
+      "explanation": "হর্ষবর্ধনের রাজধানী ছিল কনৌজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R14.05",
+        "raw_fact": "হর্ষবর্ধন → কনৌজ",
+        "section": "বিভিন্ন শাসনামলের রাজধানী",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R15_01",
+      "type": "single",
+      "question": "বাংলায় দ্বৈত শাসন কায়েম করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ওয়ারেন হেস্টিংস",
+        "b": "লর্ড কর্নওয়ালিস",
+        "c": "লর্ড ডালহৌসি",
+        "d": "লর্ড ক্লাইভ"
+      },
+      "answer": "d",
+      "explanation": "বাংলার প্রথম ব্রিটিশ গভর্নর লর্ড ক্লাইভ ১৭৬৫ সালে দ্বৈত শাসন কায়েম করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R15.01",
+        "raw_fact": "লর্ড ক্লাইভ → বাংলার প্রথম ব্রিটিশ গভর্নর।; দ্বৈত শাসন কায়েম করেন (১৭৬৫ সালে)।",
+        "section": "বিভিন্ন ইংরেজ শাসক",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R15_02",
+      "type": "multiple_completion",
+      "question": "ওয়ারেন হেস্টিংস—",
+      "statements": [
+        "i. প্রথম গভর্নর জেনারেল ছিলেন",
+        "ii. দ্বৈতশাসন ব্যবস্থা বিলুপ্ত করেন",
+        "iii. দশশালা বন্দোবস্ত চালু করেন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ওয়ারেন হেস্টিংস প্রথম গভর্নর জেনারেল এবং ১৭৭২ সালে দ্বৈতশাসন বিলুপ্ত করেন; দশশালা বন্দোবস্ত চালু করেন লর্ড কর্নওয়ালিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R15.02",
+        "raw_fact": "ওয়ারেন হেস্টিংস → প্রথম গভর্নর জেনারেল হন।; দ্বৈতশাসন ব্যবস্থা বিলুপ্ত করেন (১৭৭২ সালে)।; উপমহাদেশে প্রথম রাজস্ব বোর্ড স্থাপন করেন।; পাঁচশালা বন্দোবস্ত চালু করেন।",
+        "section": "বিভিন্ন ইংরেজ শাসক",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R15_03",
+      "type": "single",
+      "question": "চিরস্থায়ী বন্দোবস্তের ব্যবস্থা করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লর্ড কর্নওয়ালিস",
+        "b": "ওয়ারেন হেস্টিংস",
+        "c": "লর্ড ক্লাইভ",
+        "d": "লর্ড উইলিয়াম বেন্টিঙ্ক"
+      },
+      "answer": "a",
+      "explanation": "লর্ড কর্নওয়ালিস ১৭৯৩ সালে চিরস্থায়ী বন্দোবস্ত ও সূর্যাস্ত আইন প্রবর্তন করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R15.03",
+        "raw_fact": "লর্ড কর্নওয়ালিস → দশশালা বন্দোবস্ত চালু করেন।; জমিদারি প্রথা চালু করেন।; চিরস্থায়ী বন্দোবস্তের ব্যবস্থা করেন (১৭৯৩ সালে)।; সূর্যাস্ত আইন প্রবর্তন করেন (১৭৯৩ সালে)।",
+        "section": "বিভিন্ন ইংরেজ শাসক",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R15_04",
+      "type": "single",
+      "question": "সতীদাহ প্রথা রহিত করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লর্ড ডালহৌসি",
+        "b": "লর্ড উইলিয়াম বেন্টিঙ্ক",
+        "c": "লর্ড কর্নওয়ালিস",
+        "d": "লর্ড রিপন"
+      },
+      "answer": "b",
+      "explanation": "লর্ড উইলিয়াম বেন্টিঙ্ক ১৮২৯ সালে সতীদাহ প্রথা রহিত করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R15.04",
+        "raw_fact": "লর্ড উইলিয়াম বেন্টিঙ্ক → সতীদাহ প্রথা রহিত করেন (১৮২৯ সালে)।",
+        "section": "বিভিন্ন ইংরেজ শাসক",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R15_05",
+      "type": "multiple_completion",
+      "question": "লর্ড ডালহৌসি—",
+      "statements": [
+        "i. রেলগাড়ি ও টেলিগ্রাফ চালু করেন",
+        "ii. সতীদাহ প্রথা রহিত করেন",
+        "iii. 'স্বত্ব বিলোপ নীতি' প্রয়োগ করেন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "লর্ড ডালহৌসি রেলগাড়ি, ডাকটিকিট ও টেলিগ্রাফ চালু করেন এবং 'স্বত্ব বিলোপ নীতি' প্রয়োগ করেন। সতীদাহ প্রথা রহিত করেন লর্ড উইলিয়াম বেন্টিঙ্ক। বিধবা বিবাহ আইন (১৮৫৬) পাশ হয় লর্ড ক্যানিংয়ের আমলে; বইয়ে এটি ডালহৌসির নামে লেখা আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R15.05",
+        "raw_fact": "লর্ড ডালহৌসি → রেলগাড়ি, ডাকটিকিট ও টেলিগ্রাফ চালু করেন।; 'স্বত্ব বিলোপ নীতি' প্রয়োগ করেন।; 'বিধবা বিবাহ আইন' পাশ করেন (ঈশ্বরচন্দ্র বিদ্যাসাগরের প্রচেষ্টায়) ।",
+        "section": "বিভিন্ন ইংরেজ শাসক",
+        "author": null,
+        "correction": "বিধবা বিবাহ আইন পাশ হয় জুলাই ১৮৫৬ সালে লর্ড ক্যানিংয়ের আমলে (লর্ড ডালহৌসি ফেব্রুয়ারি ১৮৫৬-তে বিদায় নেন)। ডালহৌসির আমলে বিলটি উত্থাপিত হয়েছিল।"
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R16_01",
+      "type": "single",
+      "question": "ভারতবর্ষে প্রথম আদমশুমারি চালু করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লর্ড রিপন",
+        "b": "লর্ড লিটন",
+        "c": "লর্ড মেয়ো",
+        "d": "লর্ড ক্যানিং"
+      },
+      "answer": "c",
+      "explanation": "লর্ড মেয়ো ১৮৭২ সালে ভারতবর্ষে প্রথম আদমশুমারি চালু করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R16.01",
+        "raw_fact": "লর্ড মেয়ো → ভারতবর্ষে প্রথম আদমশুমারি চালু করেন (১৮৭২ সালে)।",
+        "section": "বিভিন্ন ইংরেজ শাসক",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R16_02",
+      "type": "single",
+      "question": "সংবাদপত্র আইন পাশ করে দেশীয় সংবাদপত্রের স্বাধীনতা হরণ করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লর্ড রিপন",
+        "b": "লর্ড কার্জন",
+        "c": "লর্ড মেয়ো",
+        "d": "লর্ড লিটন"
+      },
+      "answer": "d",
+      "explanation": "লর্ড লিটন সংবাদপত্র আইন পাশ করে দেশীয় সংবাদপত্রের স্বাধীনতা হরণ করেন এবং আর্মস অ্যাক্ট প্রবর্তন করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R16.02",
+        "raw_fact": "লর্ড লিটন → সংবাদপত্র আইন পাশ করে দেশীয় সংবাদপত্রের স্বাধীনতা হরণ করেন।; আর্মস অ্যাক্ট বা অস্ত্র আইন প্রবর্তন করেন।",
+        "section": "বিভিন্ন ইংরেজ শাসক",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R16_03",
+      "type": "multiple_completion",
+      "question": "লর্ড রিপন—",
+      "statements": [
+        "i. সংবাদপত্র আইন রহিত করেন",
+        "ii. আর্মস অ্যাক্ট প্রবর্তন করেন",
+        "iii. স্থানীয় সরকার ব্যবস্থার প্রবর্তক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "লর্ড রিপন সংবাদপত্র আইন রহিত করেন এবং স্থানীয় সরকার ব্যবস্থার প্রবর্তক; আর্মস অ্যাক্ট প্রবর্তন করেন লর্ড লিটন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R16.03",
+        "raw_fact": "লর্ড রিপন → সংবাদপত্র আইন রহিত করে সংবাদপত্রের স্বাধীনতা প্রদান করেন।; ইলবার্ট বিল, হান্টার কমিশন ও স্থানীয় সরকার ব্যবস্থার প্রবর্তক।",
+        "section": "বিভিন্ন ইংরেজ শাসক",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R16_04",
+      "type": "single",
+      "question": "১৯০৫ সালে বঙ্গভঙ্গ কার্যকর করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লর্ড কার্জন",
+        "b": "লর্ড হার্ডিঞ্জ",
+        "c": "লর্ড লিটন",
+        "d": "লর্ড রিপন"
+      },
+      "answer": "a",
+      "explanation": "লর্ড কার্জন ১৯০৫ সালে বঙ্গভঙ্গ কার্যকর করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R16.04",
+        "raw_fact": "লর্ড কার্জন → বঙ্গভঙ্গ কার্যকর করেন (১৯০৫ সালে)।",
+        "section": "বিভিন্ন ইংরেজ শাসক",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R16_05",
+      "type": "single",
+      "question": "লর্ড হার্ডিঞ্জ কবে বঙ্গভঙ্গ রদ ঘোষণা করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১২ ডিসেম্বর, ১৯১২",
+        "b": "১২ ডিসেম্বর, ১৯১১",
+        "c": "১২ ডিসেম্বর, ১৯০৫",
+        "d": "১৬ ডিসেম্বর, ১৯১১"
+      },
+      "answer": "b",
+      "explanation": "লর্ড হার্ডিঞ্জ ১২ ডিসেম্বর, ১৯১১ সালে বঙ্গভঙ্গ রদ ঘোষণা করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 31,
+        "book_page": 335,
+        "fact_no": "R16.05",
+        "raw_fact": "লর্ড হার্ডিঞ্জ → ১২ ডিসেম্বর, ১৯১১ সালে বঙ্গভঙ্গ রদ ঘোষণা করেন।; ১৯১২ সালে বেঙ্গল প্রদেশ তৈরি করেন।; ১৯১২ সালে ব্রিটিশ ভারতের রাজধানী কলকাতা হতে দিল্লিতে স্থানান্তর করেন।; ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠায় তার গুরুত্বপূর্ণ অবদান রয়েছে।",
+        "section": "বিভিন্ন ইংরেজ শাসক",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R17_01",
+      "type": "multiple_completion",
+      "question": "লর্ড ক্যানিং—",
+      "statements": [
+        "i. কাগজের মুদ্রা চালু করেন",
+        "ii. প্রথম বাজেট দেন",
+        "iii. উপমহাদেশে প্রথম পুলিশ ব্যবস্থা চালু করেন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "লর্ড ক্যানিং কাগজের মুদ্রা চালু করেন, ১৮৬১ সালে প্রথম বাজেট দেন এবং প্রথম পুলিশ ব্যবস্থা চালু করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R17.01",
+        "raw_fact": "লর্ড ক্যানিং → তিনিই শেষ গভর্নর জেনারেল ও প্রথম ভাইসরয় (বড়লাট)।; কাগজের মুদ্রা চালু করেন।; টেন্যান্সি অ্যাক্ট বা বঙ্গীয় প্রজাস্বত্ব আইন, 'ইন্ডিয়ান সিভিল সার্ভিস আইন' চালু করেন।; প্রথম বাজেট দেন (১৮৬১ সালে)।; উপমহাদেশে প্রথম পুলিশ ব্যবস্থা চালু করেন।",
+        "section": "বিভিন্ন ইংরেজ শাসক",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R18_01",
+      "type": "single",
+      "question": "স্বাধীন ভারতের প্রথম গভর্নর জেনারেল কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লর্ড ক্যানিং",
+        "b": "ওয়ারেন হেস্টিংস",
+        "c": "লর্ড মাউন্টব্যাটেন",
+        "d": "লর্ড কার্জন"
+      },
+      "answer": "c",
+      "explanation": "ব্রিটিশ ভারতের শেষ ভাইসরয় লর্ড মাউন্টব্যাটেন স্বাধীন ভারতের প্রথম গভর্নর জেনারেল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R18.01",
+        "raw_fact": "লর্ড মাউন্টব্যাটেন → ব্রিটিশ ভারতের শেষ ভাইসরয় ছিলেন।; স্বাধীন ভারতের প্রথম গভর্নর জেনারেল।",
+        "section": "বিভিন্ন ইংরেজ শাসক",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R19_01",
+      "type": "single",
+      "question": "ফকির-সন্ন্যাসী বিদ্রোহের নেতৃত্ব দেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাজী শরীয়তউল্লাহ",
+        "b": "তিতুমীর",
+        "c": "সুফি বালাকী শাহ",
+        "d": "ফকির মজনু শাহ"
+      },
+      "answer": "d",
+      "explanation": "ফকির-সন্ন্যাসী বিদ্রোহের নেতৃত্ব দেন ফকির মজনু শাহ ও ভবানী পাঠক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R19.01",
+        "raw_fact": "ফকির-সন্ন্যাসী বিদ্রোহ → সময়কাল: ১৭৬০-১৮০০ (বা ১৮৪০); নেতৃত্ব / সংগঠক: ফকির মজনু শাহ, ভবানী পাঠক; গুরুত্বপূর্ণ তথ্য: ব্রিটিশদের বিরুদ্ধে বাঙালিদের প্রথম সংগঠিত বিদ্রোহ, রংপুরে শুরু। (মজনু শাহের মৃত্যু: ১৭৮৭)",
+        "section": "ব্রিটিশ ভারতে গুরুত্বপূর্ণ বিদ্রোহ, আন্দোলন ও ঘটনাপ্রবাহ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R19_02",
+      "type": "single",
+      "question": "চাকমা বিদ্রোহের নেতৃত্ব দেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জুম্মা খান",
+        "b": "বিশ্বনাথ সরদার",
+        "c": "ভবানী পাঠক",
+        "d": "দুদু মিয়া"
+      },
+      "answer": "a",
+      "explanation": "চাকমা বিদ্রোহের নেতৃত্ব দেন রাজা জোয়ান বকশ ও জুম্মা খান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R19.02",
+        "raw_fact": "চাকমা বিদ্রোহ → সময়কাল: ১৭৬০-১৭৮৫; নেতৃত্ব / সংগঠক: রাজা জোয়ান বকশ, জুম্মা খান; গুরুত্বপূর্ণ তথ্য: মুদ্রায় খাজনা দিতে অস্বীকৃতি, আর্থিক শোষণের বিরুদ্ধে প্রতিবাদ।",
+        "section": "ব্রিটিশ ভারতে গুরুত্বপূর্ণ বিদ্রোহ, আন্দোলন ও ঘটনাপ্রবাহ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R19_03",
+      "type": "single",
+      "question": "রংপুরের কৃষক বিদ্রোহ সংঘটিত হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৭৭২",
+        "b": "১৭৮৩",
+        "c": "১৭৮৭",
+        "d": "১৭৯৩"
+      },
+      "answer": "b",
+      "explanation": "রাজস্ব নীতির বিরুদ্ধে রংপুরের কৃষক বিদ্রোহ ১৭৮৩ সালে সংঘটিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R19.03",
+        "raw_fact": "কৃষক বিদ্রোহ (রংপুর) → সময়কাল: ১৭৮৩; নেতৃত্ব / সংগঠক: —; গুরুত্বপূর্ণ তথ্য: রাজস্ব নীতির বিরুদ্ধে ; গভর্নর জেনারেল ওয়ারেন হেস্টিংস।",
+        "section": "ব্রিটিশ ভারতে গুরুত্বপূর্ণ বিদ্রোহ, আন্দোলন ও ঘটনাপ্রবাহ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R19_04",
+      "type": "single",
+      "question": "সুবন্দিয়ায় 'শাহবন্দর' মাটির দুর্গ নির্মাণ করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তিতুমীর",
+        "b": "ফকির মজনু শাহ",
+        "c": "সুফি বালাকী শাহ",
+        "d": "দুদু মিয়া"
+      },
+      "answer": "c",
+      "explanation": "সুফি বালাকী শাহ সুবন্দিয়ায় শাহবন্দর মাটির দুর্গ নির্মাণ করেন; ১৭৯২ সালে তিনি পরাজিত হন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R19.04",
+        "raw_fact": "বালাকী শাহের বিদ্রোহ → সময়কাল: ১৭৯১-১৭৯২; নেতৃত্ব / সংগঠক: সুফি বালাকী শাহ; গুরুত্বপূর্ণ তথ্য: সুবন্দিয়ায় ‘শাহবন্দর’ মাটির দূর্গ ; ১৭৯২ সালে পরাজিত।",
+        "section": "ব্রিটিশ ভারতে গুরুত্বপূর্ণ বিদ্রোহ, আন্দোলন ও ঘটনাপ্রবাহ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R19_05",
+      "type": "multiple_completion",
+      "question": "ফরায়েজী আন্দোলন—",
+      "statements": [
+        "i. এর নেতৃত্ব দেন তিতুমীর",
+        "ii. এর নেতৃত্ব দেন হাজী শরীয়তউল্লাহ ও দুদু মিয়া",
+        "iii. এর কেন্দ্র ছিল ফরিদপুর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ফরায়েজী আন্দোলনের নেতৃত্ব দেন হাজী শরীয়তউল্লাহ ও দুদু মিয়া এবং এর কেন্দ্র ছিল ফরিদপুর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R19.05",
+        "raw_fact": "ফরায়েজী আন্দোলন → সময়কাল: ১৮১৮-১৮৬২; নেতৃত্ব / সংগঠক: হাজী শরীয়তউল্লাহ, দুদু মিয়া; গুরুত্বপূর্ণ তথ্য: ফরজ কাজ পালনের ধর্মীয় ও সামাজিক আন্দোলন, (কেন্দ্র ফরিদপুর)।",
+        "section": "ব্রিটিশ ভারতে গুরুত্বপূর্ণ বিদ্রোহ, আন্দোলন ও ঘটনাপ্রবাহ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R19_06",
+      "type": "single",
+      "question": "তিতুমীর বাঁশের কেল্লা নির্মাণ করেন কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৮২২",
+        "b": "১৮২৯",
+        "c": "১৮১৮",
+        "d": "১৮৩১"
+      },
+      "answer": "d",
+      "explanation": "তিতুমীর (মির নিসার আলী) ১৮৩১ সালে বাঁশের কেল্লা নির্মাণ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R19.06",
+        "raw_fact": "ওয়াহাবী ও তিতুমীর আন্দোলন → সময়কাল: ১৮২২-১৮৩১; নেতৃত্ব / সংগঠক: তিতুমীর (মির নিসার আলী); গুরুত্বপূর্ণ তথ্য: বাঁশের কেল্লা নির্মাণ (১৮৩১), বারাসাতের যুদ্ধ, শহীদ হন ৫০ সহচরসহ।",
+        "section": "ব্রিটিশ ভারতে গুরুত্বপূর্ণ বিদ্রোহ, আন্দোলন ও ঘটনাপ্রবাহ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R19_07",
+      "type": "single",
+      "question": "সাঁওতাল বিদ্রোহের নেতৃত্ব দেন কারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিধু ও কানু",
+        "b": "হাজী শরীয়তউল্লাহ ও দুদু মিয়া",
+        "c": "মাওলানা মোহাম্মদ আলী ও শওকত আলী",
+        "d": "ফকির মজনু শাহ ও ভবানী পাঠক"
+      },
+      "answer": "a",
+      "explanation": "১৮৫৪-১৮৫৬ সালের সাঁওতাল বিদ্রোহের নেতৃত্ব দেন সিধু ও কানু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R19.07",
+        "raw_fact": "সাঁওতাল বিদ্রোহ → সময়কাল: ১৮৫৪-১৮৫৬; নেতৃত্ব / সংগঠক: সিধু ও কানু; গুরুত্বপূর্ণ তথ্য: ভাগনাডিহিতে ঘোষণা, সত্য যুগ প্রতিষ্ঠার ঘোষণা, মিরাট যুদ্ধ",
+        "section": "ব্রিটিশ ভারতে গুরুত্বপূর্ণ বিদ্রোহ, আন্দোলন ও ঘটনাপ্রবাহ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R19_08",
+      "type": "single",
+      "question": "নীল বিদ্রোহের প্রথম নেতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জুম্মা খান",
+        "b": "বিশ্বনাথ সরদার",
+        "c": "দুদু মিয়া",
+        "d": "ভবানী পাঠক"
+      },
+      "answer": "b",
+      "explanation": "কুষ্টিয়ায় শুরু হওয়া নীল বিদ্রোহের প্রথম নেতা ছিলেন বিশ্বনাথ সরদার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R19.08",
+        "raw_fact": "নীল বিদ্রোহ → সময়কাল: ১৮৫৯-১৮৬২; নেতৃত্ব / সংগঠক: বিশ্বনাথ সরদার (প্রথম নেতা); গুরুত্বপূর্ণ তথ্য: কুষ্টিয়ায় শুরু, নীলচাষ বন্ধ হয় (১৮৬২); নীল দর্পণ নাটক (দীনবন্ধু মিত্র)",
+        "section": "ব্রিটিশ ভারতে গুরুত্বপূর্ণ বিদ্রোহ, আন্দোলন ও ঘটনাপ্রবাহ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R19_09",
+      "type": "multiple_completion",
+      "question": "১৮৫৭ সালের সিপাহী বিদ্রোহে নেতৃত্ব দেন—",
+      "statements": [
+        "i. মঙ্গল পান্ডে",
+        "ii. রজব আলী",
+        "iii. লক্ষ্মীবাই"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "১৮৫৭ সালের সিপাহী বিদ্রোহে নেতৃত্ব দেন মঙ্গল পান্ডে, রজব আলী ও লক্ষ্মীবাই।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R19.09",
+        "raw_fact": "সিপাহী বিদ্রোহ → সময়কাল: ১৮৫৭; নেতৃত্ব / সংগঠক: মঙ্গল পান্ডে, রজব আলী, লক্ষ্মীবাই; গুরুত্বপূর্ণ তথ্য: এনফিল্ড কার্তুজ বিরোধিতা, দিল্লি দখল, বাহাদুর শাহ জাফরকে সম্রাট ঘোষণা।",
+        "section": "ব্রিটিশ ভারতে গুরুত্বপূর্ণ বিদ্রোহ, আন্দোলন ও ঘটনাপ্রবাহ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R19_10",
+      "type": "single",
+      "question": "মাওলানা মোহাম্মদ আলী ও শওকত আলী কোন আন্দোলনের নেতৃত্ব দেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অসহযোগ আন্দোলন",
+        "b": "ফরায়েজী আন্দোলন",
+        "c": "খিলাফত আন্দোলন",
+        "d": "ওয়াহাবী আন্দোলন"
+      },
+      "answer": "c",
+      "explanation": "তুরস্কের মুসলিম খেলাফতের সমর্থনে খিলাফত আন্দোলনের নেতৃত্ব দেন মাওলানা মোহাম্মদ আলী ও শওকত আলী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R19.10",
+        "raw_fact": "খিলাফত আন্দোলন → সময়কাল: ১৯১৯-১৯২৪; নেতৃত্ব / সংগঠক: মাওলানা মোহাম্মদ আলী, শওকত আলী; গুরুত্বপূর্ণ তথ্য: তুরস্কের মুসলিম খেলাফতের সমর্থনে ভারতীয় মুসলমানদের আন্দোলন।",
+        "section": "ব্রিটিশ ভারতে গুরুত্বপূর্ণ বিদ্রোহ, আন্দোলন ও ঘটনাপ্রবাহ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R19_11",
+      "type": "multiple_completion",
+      "question": "জালিয়ানওয়ালাবাগ হত্যাকাণ্ড—",
+      "statements": [
+        "i. পাঞ্জাবের অমৃতসরে সংঘটিত হয়",
+        "ii. এর সাথে জেনারেল ডায়ার জড়িত",
+        "iii. এর প্রতিবাদে রবীন্দ্রনাথ ঠাকুর নাইট উপাধি পরিত্যাগ করেন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "১৩ এপ্রিল, ১৯১৯ সালে পাঞ্জাবের অমৃতসরে জেনারেল ডায়ারের নেতৃত্বে জালিয়ানওয়ালাবাগ হত্যাকাণ্ড ঘটে; রবীন্দ্রনাথ ঠাকুর নাইট উপাধি পরিত্যাগ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R19.11",
+        "raw_fact": "জালিয়ানওয়ালাবাগ হত্যাকাণ্ড → সময়কাল: ১৩ এপ্রিল, ১৯১৯; নেতৃত্ব / সংগঠক: জেনারেল ডায়ার; গুরুত্বপূর্ণ তথ্য: পাঞ্জাবের অমৃতসারে সংগঠিত গণহত্যা ; রবীন্দ্রনাথ ঠাকুর নাইট উপাধি পরিত্যাগ করেন। -২০১৩ সালে ব্রিটিশ প্রধানমন্ত্রী ডেভিড ক্যামেরন অনুতাপ প্রকাশ করেন।",
+        "section": "ব্রিটিশ ভারতে গুরুত্বপূর্ণ বিদ্রোহ, আন্দোলন ও ঘটনাপ্রবাহ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R19_12",
+      "type": "single",
+      "question": "মহাত্মা গান্ধীর নেতৃত্বে অসহযোগ আন্দোলনের সময়কাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯১৯-১৯২৪",
+        "b": "১৯২০-১৯২৪",
+        "c": "১৯১৮-১৯২০",
+        "d": "১৯২০-১৯২২"
+      },
+      "answer": "d",
+      "explanation": "মহাত্মা গান্ধীর নেতৃত্বে অসহযোগ আন্দোলন চলে ১৯২০-১৯২২ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R19.12",
+        "raw_fact": "অসহযোগ আন্দোলন → সময়কাল: ১৯২০-১৯২২; নেতৃত্ব / সংগঠক: মহাত্মা গান্ধী; গুরুত্বপূর্ণ তথ্য: ব্রিটিশদের বিরুদ্ধে অহিংস অসহযোগ আন্দোলন ; ইংরেজ শাসকের সামাজিক বর্জন ছিল লক্ষ্য।",
+        "section": "ব্রিটিশ ভারতে গুরুত্বপূর্ণ বিদ্রোহ, আন্দোলন ও ঘটনাপ্রবাহ",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R20_01",
+      "type": "single",
+      "question": "ভাষা আন্দোলনের প্রথম শহিদ কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রফিকউদ্দিন আহমদ",
+        "b": "আব্দুল জব্বার",
+        "c": "আবুল বরকত",
+        "d": "অহিউল্লাহ"
+      },
+      "answer": "a",
+      "explanation": "ভাষা আন্দোলনের প্রথম শহিদ রফিকউদ্দিন আহমদ, তিনি জগন্নাথ কলেজের হিসাববিজ্ঞান বিভাগের ছাত্র ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R20.01",
+        "raw_fact": "রফিকউদ্দিন আহমদ → ভাষা আন্দোলনের প্রথম শহিদ।; ভাষা আন্দোলনের সময় জগন্নাথ কলেজের (বর্তমান জগন্নাথ বিশ্ববিদ্যালয়) হিসাববিজ্ঞান বিভাগের ছাত্র ছিলেন।",
+        "section": "ভাষা শহিদদের সংক্ষিপ্ত পরিচিতি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R20_02",
+      "type": "single",
+      "question": "ভাষা শহিদদের মধ্যে কে আনসার কমান্ডার ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শফিউর রহমান",
+        "b": "আব্দুল জব্বার",
+        "c": "আবুল বরকত",
+        "d": "সালাম"
+      },
+      "answer": "b",
+      "explanation": "ভাষা আন্দোলনের দ্বিতীয় শহিদ আব্দুল জব্বার আনসার কমান্ডার ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R20.02",
+        "raw_fact": "আব্দুল জব্বার → ভাষা আন্দোলনের দ্বিতীয় শহিদ। আনসার কমান্ডার ছিলেন।",
+        "section": "ভাষা শহিদদের সংক্ষিপ্ত পরিচিতি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R20_03",
+      "type": "single",
+      "question": "কোন ভাষা শহিদের ডাকনাম ছিল 'আবাই'?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রফিকউদ্দিন আহমদ",
+        "b": "আব্দুল জব্বার",
+        "c": "আবুল বরকত",
+        "d": "শফিউর রহমান"
+      },
+      "answer": "c",
+      "explanation": "ভাষা শহিদ আবুল বরকতের ডাকনাম ছিল আবাই; তিনি ঢাকা বিশ্ববিদ্যালয়ের রাষ্ট্রবিজ্ঞান বিভাগের ছাত্র ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R20.03",
+        "raw_fact": "আবুল বরকত → তাঁর ডাকনাম ছিলো আবাই।; ঢাকা বিশ্ববিদ্যালয়ের রাষ্ট্রবিজ্ঞান বিভাগের মাস্টার্স শেষ পর্বের ছাত্র ছিলেন।",
+        "section": "ভাষা শহিদদের সংক্ষিপ্ত পরিচিতি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R21_01",
+      "type": "single",
+      "question": "ঢাকার প্রথম শহিদ মিনার উদ্বোধন করেন কোন ভাষা শহিদের পিতা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আবুল বরকত",
+        "b": "রফিকউদ্দিন আহমদ",
+        "c": "অহিউল্লাহ",
+        "d": "শফিউর রহমান"
+      },
+      "answer": "d",
+      "explanation": "ভাষা শহিদ শফিউর রহমানের পিতা মৌলভি মাহবুবুর রহমান ঢাকার প্রথম শহিদ মিনার উদ্বোধন করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R21.01",
+        "raw_fact": "শফিউর রহমান → হাইকোর্টের হিসাব রক্ষণ শাখায় কেরানি পদে চাকরি করতেন। ঢাকার প্রথম শহিদ মিনার উদ্বোধন করেন তাঁর পিতা মৌলভি মাহবুবুর রহমান।",
+        "section": "ভাষা শহিদদের সংক্ষিপ্ত পরিচিতি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R21_02",
+      "type": "single",
+      "question": "ভাষা শহিদ সালাম ২১ ফেব্রুয়ারি গুলিবিদ্ধ হয়ে কবে মৃত্যুবরণ করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭ এপ্রিল",
+        "b": "২২ ফেব্রুয়ারি",
+        "c": "৭ মার্চ",
+        "d": "১৭ এপ্রিল"
+      },
+      "answer": "a",
+      "explanation": "ভাষা শহিদ সালাম ২১ ফেব্রুয়ারি গুলিবিদ্ধ হয়ে ৭ এপ্রিল মৃত্যুবরণ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R21.02",
+        "raw_fact": "সালাম → তিনি ২১ ফেব্রুয়ারি গুলিবিদ্ধ হয়ে ৭ এপ্রিল মৃত্যুবরণ করেন।",
+        "section": "ভাষা শহিদদের সংক্ষিপ্ত পরিচিতি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R21_03",
+      "type": "single",
+      "question": "ভাষা আন্দোলনের সর্বকনিষ্ঠ শহিদ কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শফিউর রহমান",
+        "b": "অহিউল্লাহ",
+        "c": "সালাম",
+        "d": "রফিকউদ্দিন আহমদ"
+      },
+      "answer": "b",
+      "explanation": "ভাষা আন্দোলনের সর্বকনিষ্ঠ শহিদ অহিউল্লাহ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 32,
+        "book_page": 336,
+        "fact_no": "R21.03",
+        "raw_fact": "অহিউল্লাহ → ভাষা আন্দোলনের সর্বকনিষ্ঠ শহিদ।",
+        "section": "ভাষা শহিদদের সংক্ষিপ্ত পরিচিতি",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

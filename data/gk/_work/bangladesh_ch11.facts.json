@@ -1,0 +1,997 @@
+{
+ "chapter_id": "bangladesh_ch11",
+ "chapter_title": "বাংলাদেশের অর্থনীতি, শিল্প ও বাণিজ্য",
+ "paper": "বাংলাদেশ বিষয়াবলি",
+ "facts": [
+  {
+   "fact_id": "০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতিসংঘ ঘোষিত টেকসই উন্নয়ন লক্ষ্যমাত্রা অর্জিত হওয়ার নির্ধারিত সময়সীমা → ২০৩০ সাল। [DAT: 24-25]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বব্যাংক যে তারিখে বাংলাদেশকে নিম্ন মধ্যম আয়ের দেশ হিসাবে তালিকাভুক্ত করে → ১ জুলাই ২০১৫। [DAT: 23-24; BCS: 44th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের অর্থনৈতিক নীতি ও উন্নয়ন পরিকল্পনা অনুমোদনের সর্বোচ্চ কর্তৃপক্ষ → জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটি (ECNEC)। [BCS: 50th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "GDP হিসাব করে → বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS)। [BCS: 50th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "GDP এর জন্য অর্থনীতিকে ভাগ করা হয় → ১৯ টি প্রধান খাতে। [BCS: 48th, 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বর্তমানে সবচেয়ে বেশি প্রবাসী বাংলাদেশি কর্মরত রয়েছে→ সৌদি আরব। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ব্যাংকের রিজার্ভ থেকে চুরি করা অর্থ পাচার করা হয় → শ্রীলংকা ও ফিলিপাইনে। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে মূল্য সংযোজন কর (VAT) চালু করা হয় → ১ জুলাই ১৯৯১। [BCS: 40th, 25th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে উৎস থেকে বাংলাদেশ সরকারে সর্বোচ্চ রাজস্ব আয় হয় → মূল্য সংযোজন কর বা ভ্যাট। [BCS: 46th, 43rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব-দ্বীপ পরিকল্পনা ২১০০-এ ভৌগোলিক হটস্পট নির্ধারণ করা হয়েছে → ৬ টি। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে পঞ্চবার্ষিক পরিকল্পনা গ্রহণ করা হয়েছে → মোট ৮ টি। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "‘e- TIN’ চালু করা হয় → ২০১৩ সালে। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে বয়স্ক ভাতা চালু হয়→ ১৯৯৮ সালে। [BCS: 43rd, 36th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ যে সালে মুক্ত বাজার অর্থনীতিতে প্রবেশ করে→ ১৯৯১ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের অর্থনৈতিক ব্যবস্থা → মিশ্র।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "অর্থনৈতিক খাতগুলোর মধ্যে কর্মসংস্থান বেশি → কৃষিখাতে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় বাজেট কার্যকর হয় → ১ জুলাই।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় বাজেট ২০২৬-২৭ এ সর্বোচ্চ বরাদ্দ → জন প্রশাসনে ২,৬৩,৯৪৫ কোটি টাকা, শিক্ষা-১,২২,৪৯৫ কোটি টাকা। (২য়-শিক্ষায়)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "‘বেইল আউট’ শব্দটি যে বিষয়ের সঙ্গে সম্পর্কিত → অর্থনীতি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মূল্য সংযোজন কর একটি → পরোক্ষ কর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রত্যক্ষ করের উদাহরণ → আয়কর, ভূমিকর, মুনাফা কর, ব্যয়কর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পরোক্ষ করের উদাহরণ → ভ্যাট, আমদানি শুল্ক, বিক্রয় কর, পণ্য কর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় ভ্যাট দিবস → ১০ ডিসেম্বর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের অর্থনৈতিক নীতিনির্ধারণ এবং উন্নয়ন প্রকল্প অনুমোদন সংক্রান্ত সর্বোচ্চ অর্থনৈতিক সংস্থার নাম → একনেক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম পঞ্চবার্ষিক পরিকল্পনার মেয়াদ ছিল → ১৯৭৩ – ১৯৭৮।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "PRSP এর পূর্ণরূপ → Poverty Reduction Strategy Paper।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ফ্যামিলি কার্ড চালু হয় → ১০ মার্চ, ২০২৬ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কৃষক কার্ড চালু হয় → ১৪ এপ্রিল, ২০২৬ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "PRSP গৃহীত হয় → ২০০৫ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রবাসী আয়কে হিসাবে ধরা হয় → GNP।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের পঞ্চবার্ষিক পরিকল্পনা প্রণয়ন করে যে সংস্থা → পরিকল্পনা মন্ত্রণালয়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বয়স্ক ভাতা যে কর্মসূচির আওতাভুক্ত → সামাজিক নিরাপত্তা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "VAT এর পূর্ণরূপ → Value Added Tax।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "VGF বলতে বুঝায় → Vulnerable Group Feeding।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ থেকে প্রথম পোশাক রপ্তানি হয়→ ফ্রান্স। [DAT: 10-11]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশকে সর্বাধিক ঋণ প্রদানকারী দেশ → জাপান। [MAT: 04-05, BCS: 31st, 21st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের পোশাক সর্বাধিক রপ্তানি করা হয় → যুক্তরাষ্ট্রে। [BCS: 48th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ যে দুটি দেশ হতে সিংহভাগ সয়াবিন তেল আমদানী করে → আর্জেন্টিনা ও ব্রাজিল। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "‘ট্রেডিং কর্পোরেশন অব বাংলাদেশ’ যে মন্ত্রণালয়ের আওতাভুক্ত → বাণিজ্য। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাণিজ্যিকভাবে মৌমাছি পালনকে বলা হয় → এপিকালচার। [BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ বর্তমানে সর্বাধিক পরিমাণ অর্থের বিভিন্ন পণ্য আমদানি করে → চীন থেকে। [BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ট্যারিফ কমিশন যে মন্ত্রণালয়ের অধীন→ বাণিজ্য মন্ত্রণালয়। [BCS: 37th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ প্রথম জাহাজ রপ্তানি করে → ডেনমার্কে (২০০৮), নাম- স্টেলা মেরিস। [BCS: 37th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সবচেয়ে বেশি বৈদেশিক মুদ্রা অর্জিত হয় যে খাত থেকে → তৈরি পোশাক। [BCS: 33rd, 23rd, 22nd, 21st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশের রপ্তানি আয়ের মধ্যে চামড়ার অবস্থান → ২য়। [BCS: 19th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সাথে বাণিজ্যিক সম্পর্ক আছে কিন্তু কূটনৈতিক সম্পর্ক নেই → তাইওয়ান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম দ্বিপক্ষীয় বাণিজ্য চুক্তি স্বাক্ষর হয় যে দেশের সাথে → ভুটান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের রপ্তানি আয়ের প্রধান উৎস → তৈরি পোশাক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "স্বাধীন বাংলাদেশের প্রথম তৈরি পোশাক রপ্তানিকারক → রিয়াজউদ্দিন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যুক্তরাষ্ট্র বাংলাদেশকে ১ম GSP সুবিধা দেয় → ১৯৭৬ সালে, ২০১৩ সালে স্থগিত করে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে দেশে বাংলাদেশ থেকে সবচেয়ে বেশি ঔষধ রপ্তানি হয় → মিয়ানমার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ প্রথম ওষুধ রপ্তানি করে → ব্রাজিলে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ওষুধ শিল্প পার্ক অবস্থিত → গজারিয়া, মুন্সিগঞ্জ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে যে প্রতিষ্ঠান বিলুপ্ত করে Invest Bangladesh Authority প্রতিষ্ঠা করা হয়েছে → BIDA, BEPZA, PPPA.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "Invest Bangladesh Authority এর বর্তমান প্রধান → চৌধুরী আশিক মাহমুদ বিন হারুন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের বৃহত্তম অর্থনৈতিক অঞ্চল অবস্থিত → মিরসরাই, চট্টগ্রাম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাপানের বৈদেশিক সাহায্য সংস্থার নাম → জাইকা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ যুক্তরাষ্ট্রের সঙ্গে যে বাণিজ্য চুক্তি সম্পাদন করেছে তার নাম → TICFA (২০১৩)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে সরকারি EPZ সংখ্যা → ৮ টি। [BCS: 37th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম ‘ইপিজেড’ অবস্থিত → চট্টগ্রাম। [BCS: 20th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশের একমাত্র কৃষিভিত্তিক EPZ → উত্তরা, নীলফামারী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "EPZ এর পূর্ণরূপ → Export Processing Zone.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে প্রথম মুদ্রা চালু হয় → ৪ মার্চ, ১৯৭২। [DAT: 23-24; MAT: 10-11]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ উন্নয়ন ফোরামের প্রধান সমন্বয়কারীর হিসেবে কাজ করে → বিশ্ব ব্যাংক। [MAT: 10-11; BCS: 34th, 25th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মানি লন্ডারিং প্রতিরোধ আইনটি প্রবর্তন করা হয় → ২০১২ সালে। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ব্যাংকের গভর্নরের স্বাক্ষর থাকে না → ১ টাকা, ২ টাকা ও ৫ টাকা। [BCS: 43rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের অন্যতম বিশেষায়িত ব্যাংক → বাংলাদেশ কৃষি ব্যাংক। [BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে প্রথম মোবাইল ব্যাংকিং শুরু করে → ডাচ-বাংলা ব্যাংক (রকেট)। [BCS: 37th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে শেয়ারবাজারের কার্যক্রম যে সংস্থা নিয়ন্ত্রণ করে → সিকিউরিটিজ এক্সচেঞ্জ কমিশন। [BCS: 34th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম বেসরকারি ব্যাংক → আরব বাংলাদেশ ব্যাংক। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের কেন্দ্রীয় ব্যাংক → বাংলাদেশ ব্যাংক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ব্যাংকের গভর্নরের মেয়াদকাল → ৪ বছর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ব্যাংকের প্রথম গভর্নর → এ. এন. এম হামিদুল্লাহ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ব্যাংকের প্রধানকে বলা হয় → গভর্নর (বর্তমান গভর্নর মোঃ মোস্তাকুর রহমান)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে ব্যাংক নোট → ৭টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে মুদ্রানীতি পরিচালনার দায়িত্ব → বাংলাদেশ ব্যাংক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে বছরে মুদ্রানীতি ঘোষিত হয় → ২ বার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ব্যাংক প্রতিষ্ঠিত হয় → ১৬ ডিসেম্বর, ১৯৭১।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ব্যাংকের গভর্নরের অবসরের বয়সসীমা → বর্তমানে নেই।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ব্যাংকের শাখা → ১০টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে বিশেষায়িত ব্যাংক আছে → ৩ টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের যে প্রতিষ্ঠানটি মাইক্রো ক্রেডিট সম্মেলনের অন্যতম উদ্যোক্তা → গ্রামীণ ব্যাংক। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গ্রামীণ ব্যাংক প্রতিষ্ঠিত হয় → ১৯৮৩ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে সমবায় আন্দোলনের প্রবক্তা → ড. আখতার হামিদ খান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ড. ইউনূস যে গ্রাম থেকে ক্ষুদ্র ঋণ কার্যক্রম শুরু করে → জোবরা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্র্যাকের প্রতিষ্ঠাতা → স্যার ফজলে হাসান আবেদ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সামাজিক ব্যবসা ধারণাটির প্রবক্তা → মুহাম্মদ ইউনূস।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বের সর্ববৃহৎ এনজিও’র নাম → ব্র্যাক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ড. ইউনূস শান্তিতে দক্ষিণ এশিয়ার যততম নোবেল বিজয়ী → দ্বিতীয়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ড. মুহাম্মদ ইউনূসের আত্মজীবনীমূলক গ্রন্থ → দারিদ্র্যহীন বিশ্বের অভিমুখে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে ক্ষুদ্রঋণ কার্যক্রমের উদ্যোক্তা → গ্রামীণ ব্যাংক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের বৃহত্তম সার কারখানার নাম → পলাশ ইউরিয়া ফার্টিলাইজার কোম্পানি লিমিটেড। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইউরিয়া সারের কাঁচামাল → মিথেন গ্যাস। [BCS: 45th, 11th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "Alliance যে দেশভিত্তিক গার্মেন্টস ব্রান্ডগুলোর সংগঠন → যুক্তরাষ্ট্রের। [BCS: 40th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ রেলওয়ের সর্ববৃহৎ কারখানা → সৈয়দপুর (নীলফামারি)। [BCS: 32nd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "‘Craft City of Jamdani’ নামে পরিচিত → নারায়ণগঞ্জ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের চামড়া শিল্প নগরী অবস্থিত → সাভার, ঢাকা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সর্বপ্রথম কাগজকল → কর্ণফুলী কাগজকল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশের প্রথম কাগজ কল স্থাপিত হয় → ১৯৫৩ সালে, চট্টগ্রামে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ স্বল্পোন্নত (LDC) দেশের তালিকা থেকে উন্নয়নশীল দেশের তালিকায় যুক্ত হবে → ২৪ নভেম্বর ২০২৯।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "WTO এর পণ্যের শুল্কমুক্ত সুবিধার নাম → GSP.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-01",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "যুক্তরাষ্ট্র থেকে বাংলাদেশ জিএসপি (GSP) সুবিধা পায়১৯৭৬ সালে; আবার ২০১৩ সালে সেই সুবিধা হারায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-02",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বাংলাদেশি পণ্য বেশি রপ্তানি হয় যুক্তরাষ্ট্রে; অন্যদিকে বাংলাদেশ সবচেয়ে বেশি পণ্য আমদানি করে চীন থেকে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-03",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "প্রত্যক্ষ কর- আয়কর, ভূমিকর, মুনাফা কর, সম্পত্তি কর ইত্যাদি। অন্যদিকে পরোক্ষ কর- মূল্য সংযোজন কর (VAT), আমদানি শুল্ক, বিক্রয়কর, পণ্যকর ইত্যাদি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-04",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বাংলাদেশের অর্থনৈতিক উন্নয়নের লক্ষ্যে নিয়োজিত সর্বোচ্চ রাজনৈতিক কর্তৃপক্ষ NEC। অন্যদিকে দেশের অর্থনৈতিক নীতিনির্ধারণ ও উন্নয়ন প্রকল্প অনুমোদনে সর্বোচ্চ অর্থনৈতিক সংস্থা একনেক (ECNEC)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-05",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "১৯৭১ সালে প্রথম স্বল্পোন্নত দেশের তালিকা করে ECOSOC বাংলাদেশ ১৯৭৫ সালে LDC তালিকায় অন্তর্ভুক্ত হয়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-06",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বয়স্কভাতা কর্মসূচি চালু হয় ১৯৯৮ সালে অন্যদিকে কাজের বিনিময়ে খাদ্য (কাবিখা) কর্মসূচি শুরু হয় ১৯৭৪ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-07",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "ব্লু ইকোনমি- সমুদ্র নির্ভর অর্থনীতি; গ্রীন ইকোনমি- পরিবেশবান্ধব অর্থনীতি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-08",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "Alliance- যুক্তরাষ্ট্রভিত্তিক গার্মেন্টস ব্রান্ডগুলোর সংগঠন। অন্যদিকে Accord- EU ভুক্ত গার্মেন্টস ব্রান্ডগুলোর সংগঠন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-09",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "দেশে মোবাইল ব্যাংকিং চালু করে প্রথম ডাচ বাংলা ব্যাংক; অন্যদিকে এজেন্ট ব্যাংকিং চালু করে প্রথম ব্যাংক এশিয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  }
+ ]
+}

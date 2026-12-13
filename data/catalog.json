@@ -1,0 +1,761 @@
+{
+  "subjects": [
+    {
+      "id": "biology",
+      "name_bn": "জীববিজ্ঞান",
+      "name_en": "Biology",
+      "code": "BIO",
+      "accent": "#0d7a5f",
+      "chapters": [
+        {
+          "chapter_id": "botany_ch01",
+          "file": "biology/botany_ch01.json",
+          "paper": "উদ্ভিদবিজ্ঞান",
+          "chapter_no": 1,
+          "chapter_title": "কোষ ও এর গঠন",
+          "reference_book": "হাসান স্যার",
+          "question_count": 10,
+          "single_count": 6,
+          "multiple_completion_count": 4,
+          "exam_tagged_count": 6,
+          "exam_type_counts": {
+            "MAT": 3,
+            "DAT": 4
+          },
+          "author_counts": {}
+        }
+      ],
+      "total_questions": 10
+    },
+    {
+      "id": "chemistry",
+      "name_bn": "রসায়ন",
+      "name_en": "Chemistry",
+      "code": "CHEM",
+      "accent": "#9a3412",
+      "chapters": [
+        {
+          "chapter_id": "paper1_ch01",
+          "file": "chemistry/paper1_ch01.json",
+          "paper": "রসায়ন ১ম পত্র",
+          "chapter_no": 1,
+          "chapter_title": "ল্যাবরেটরির নিরাপদ ব্যবহার",
+          "reference_book": "হাজারী স্যার",
+          "question_count": 157,
+          "single_count": 130,
+          "multiple_completion_count": 27,
+          "exam_tagged_count": 33,
+          "exam_type_counts": {
+            "MAT": 20,
+            "DAT": 16
+          },
+          "author_counts": {
+            "হাজারী স্যার": 116,
+            "গুহ স্যার": 13,
+            "কবীর স্যার": 10,
+            "লিংকন স্যার": 6
+          }
+        }
+      ],
+      "total_questions": 157
+    },
+    {
+      "id": "physics",
+      "name_bn": "পদার্থবিজ্ঞান",
+      "name_en": "Physics",
+      "code": "PHY",
+      "accent": "#1d4ed8",
+      "chapters": [
+        {
+          "chapter_id": "paper1_ch01",
+          "file": "physics/paper1_ch01.json",
+          "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+          "chapter_no": 1,
+          "chapter_title": "ভৌত জগত ও পরিমাপ",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 8,
+          "single_count": 5,
+          "multiple_completion_count": 3,
+          "exam_tagged_count": 5,
+          "exam_type_counts": {
+            "MAT": 5,
+            "DAT": 1
+          },
+          "author_counts": {}
+        }
+      ],
+      "total_questions": 8
+    },
+    {
+      "id": "english",
+      "name_bn": "ইংরেজি",
+      "name_en": "English",
+      "code": "ENG",
+      "accent": "#6d28d9",
+      "chapters": [],
+      "total_questions": 0
+    },
+    {
+      "id": "gk",
+      "name_bn": "সাধারণ জ্ঞান",
+      "name_en": "General Knowledge",
+      "code": "GK",
+      "accent": "#b45309",
+      "chapters": [
+        {
+          "chapter_id": "bangladesh_ch01",
+          "file": "gk/bangladesh_ch01.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 1,
+          "chapter_title": "বাংলাদেশ পরিচিতি",
+          "reference_book": "",
+          "question_count": 276,
+          "single_count": 234,
+          "multiple_completion_count": 42,
+          "exam_tagged_count": 106,
+          "exam_type_counts": {
+            "BCS": 95,
+            "MAT": 10,
+            "DAT": 10,
+            "অন্যান্য": 1
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_ch02",
+          "file": "gk/bangladesh_ch02.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 2,
+          "chapter_title": "প্রাচীন ও মধ্যযুগে বাংলার ইতিহাস",
+          "reference_book": "",
+          "question_count": 128,
+          "single_count": 109,
+          "multiple_completion_count": 19,
+          "exam_tagged_count": 38,
+          "exam_type_counts": {
+            "BCS": 35,
+            "MAT": 4,
+            "DAT": 1,
+            "অন্যান্য": 1
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_ch03",
+          "file": "gk/bangladesh_ch03.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 3,
+          "chapter_title": "ইউরোপীয়দের আগমন ও ব্রিটিশ শাসন",
+          "reference_book": "",
+          "question_count": 93,
+          "single_count": 79,
+          "multiple_completion_count": 14,
+          "exam_tagged_count": 24,
+          "exam_type_counts": {
+            "BCS": 23,
+            "MAT": 2,
+            "DAT": 1
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_ch04",
+          "file": "gk/bangladesh_ch04.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 4,
+          "chapter_title": "পাকিস্তান আমলে বাংলাদেশ",
+          "reference_book": "",
+          "question_count": 87,
+          "single_count": 75,
+          "multiple_completion_count": 12,
+          "exam_tagged_count": 27,
+          "exam_type_counts": {
+            "BCS": 23,
+            "MAT": 3,
+            "DAT": 2
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_ch05",
+          "file": "gk/bangladesh_ch05.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 5,
+          "chapter_title": "বাংলাদেশের মহান মুক্তিযুদ্ধ",
+          "reference_book": "",
+          "question_count": 179,
+          "single_count": 150,
+          "multiple_completion_count": 29,
+          "exam_tagged_count": 62,
+          "exam_type_counts": {
+            "BCS": 38,
+            "MAT": 24,
+            "DAT": 10
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_ch06",
+          "file": "gk/bangladesh_ch06.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 6,
+          "chapter_title": "মুক্তযুদ্ধ পরবর্তী রাজনৈতিক পট পরিবর্তন",
+          "reference_book": "",
+          "question_count": 39,
+          "single_count": 33,
+          "multiple_completion_count": 6,
+          "exam_tagged_count": 10,
+          "exam_type_counts": {
+            "BCS": 6,
+            "MAT": 2,
+            "DAT": 2
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_ch07",
+          "file": "gk/bangladesh_ch07.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 7,
+          "chapter_title": "বাংলাদেশের সংবিধান ও রাজনৈতিক কাঠামো",
+          "reference_book": "",
+          "question_count": 151,
+          "single_count": 128,
+          "multiple_completion_count": 23,
+          "exam_tagged_count": 70,
+          "exam_type_counts": {
+            "BCS": 66,
+            "MAT": 8,
+            "DAT": 4
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_ch08",
+          "file": "gk/bangladesh_ch08.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 8,
+          "chapter_title": "বাংলাদেশের জনতত্ত্ব ও শিক্ষা ব্যবস্থা",
+          "reference_book": "",
+          "question_count": 98,
+          "single_count": 83,
+          "multiple_completion_count": 15,
+          "exam_tagged_count": 24,
+          "exam_type_counts": {
+            "BCS": 23,
+            "MAT": 2
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_ch09",
+          "file": "gk/bangladesh_ch09.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 9,
+          "chapter_title": "বাংলাদেশের স্বাস্থ্য ও চিকিৎসা ব্যবস্থা",
+          "reference_book": "",
+          "question_count": 115,
+          "single_count": 99,
+          "multiple_completion_count": 16,
+          "exam_tagged_count": 9,
+          "exam_type_counts": {
+            "BCS": 1,
+            "MAT": 4,
+            "DAT": 4
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_ch10",
+          "file": "gk/bangladesh_ch10.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 10,
+          "chapter_title": "বাংলাদেশের প্রাকৃতিক সম্পদ",
+          "reference_book": "",
+          "question_count": 107,
+          "single_count": 91,
+          "multiple_completion_count": 16,
+          "exam_tagged_count": 46,
+          "exam_type_counts": {
+            "BCS": 37,
+            "MAT": 6,
+            "DAT": 5
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_ch11",
+          "file": "gk/bangladesh_ch11.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 11,
+          "chapter_title": "বাংলাদেশের অর্থনীতি, শিল্প ও বাণিজ্য",
+          "reference_book": "",
+          "question_count": 110,
+          "single_count": 93,
+          "multiple_completion_count": 17,
+          "exam_tagged_count": 39,
+          "exam_type_counts": {
+            "BCS": 36,
+            "MAT": 3,
+            "DAT": 4
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_ch12",
+          "file": "gk/bangladesh_ch12.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 12,
+          "chapter_title": "বাংলাদেশের প্রতিরক্ষা, যোগাযোগ ব্যবস্থা এবং তথ্য প্রযুক্তি",
+          "reference_book": "",
+          "question_count": 40,
+          "single_count": 34,
+          "multiple_completion_count": 6,
+          "exam_tagged_count": 10,
+          "exam_type_counts": {
+            "BCS": 10,
+            "DAT": 1
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_ch13",
+          "file": "gk/bangladesh_ch13.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 13,
+          "chapter_title": "বাংলাদেশের শিল্প ,সংস্কৃতি ও সাহিত্য",
+          "reference_book": "",
+          "question_count": 90,
+          "single_count": 75,
+          "multiple_completion_count": 15,
+          "exam_tagged_count": 38,
+          "exam_type_counts": {
+            "BCS": 27,
+            "MAT": 8,
+            "DAT": 6,
+            "অন্যান্য": 2
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_ch14",
+          "file": "gk/bangladesh_ch14.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 14,
+          "chapter_title": "বাংলাদেশ সম্পর্কিত অন্যান্য তথ্যাবলি",
+          "reference_book": "",
+          "question_count": 87,
+          "single_count": 74,
+          "multiple_completion_count": 13,
+          "exam_tagged_count": 26,
+          "exam_type_counts": {
+            "BCS": 19,
+            "MAT": 6,
+            "DAT": 7
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_recent",
+          "file": "gk/bangladesh_recent.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 90,
+          "chapter_title": "সাম্প্রতিক তথ্যাবলি",
+          "reference_book": "",
+          "question_count": 52,
+          "single_count": 44,
+          "multiple_completion_count": 8,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_rapid_review_1",
+          "file": "gk/bangladesh_rapid_review_1.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 91,
+          "chapter_title": "ভূগোল: সীমান্ত, নদী, দ্বীপ, চর, পাহাড় ও ফসল",
+          "reference_book": "",
+          "question_count": 61,
+          "single_count": 52,
+          "multiple_completion_count": 9,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_rapid_review_2",
+          "file": "gk/bangladesh_rapid_review_2.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 92,
+          "chapter_title": "ইতিহাস: জনপদ, রাজধানী, ইংরেজ শাসন ও ভাষা শহিদ",
+          "reference_book": "",
+          "question_count": 47,
+          "single_count": 38,
+          "multiple_completion_count": 9,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_rapid_review_3",
+          "file": "gk/bangladesh_rapid_review_3.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 93,
+          "chapter_title": "মুক্তিযুদ্ধ: অপারেশন, খেতাব, স্বীকৃতি, সাহিত্য ও গান",
+          "reference_book": "",
+          "question_count": 58,
+          "single_count": 51,
+          "multiple_completion_count": 7,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_rapid_review_4",
+          "file": "gk/bangladesh_rapid_review_4.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 94,
+          "chapter_title": "মুক্তিযুদ্ধ: চলচ্চিত্র, স্থাপনা ও ভাস্কর্য",
+          "reference_book": "",
+          "question_count": 26,
+          "single_count": 22,
+          "multiple_completion_count": 4,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_rapid_review_5",
+          "file": "gk/bangladesh_rapid_review_5.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 95,
+          "chapter_title": "রাষ্ট্র ও প্রতিষ্ঠান: ঢাবি, ইপিআই, নৃ-গোষ্ঠী, সংবিধান, সংসদ, জাদুঘর",
+          "reference_book": "",
+          "question_count": 58,
+          "single_count": 46,
+          "multiple_completion_count": 12,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_rapid_review_6",
+          "file": "gk/bangladesh_rapid_review_6.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 96,
+          "chapter_title": "সাহিত্য ও সংস্কৃতি: সংবাদপত্র, সাহিত্যে প্রথম, ছদ্মনাম, বৌদ্ধ বিহার, দিবস",
+          "reference_book": "",
+          "question_count": 62,
+          "single_count": 55,
+          "multiple_completion_count": 7,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "bangladesh_rapid_review_7",
+          "file": "gk/bangladesh_rapid_review_7.json",
+          "paper": "বাংলাদেশ বিষয়াবলি",
+          "chapter_no": 97,
+          "chapter_title": "প্রথম ও বৃহত্তম",
+          "reference_book": "",
+          "question_count": 67,
+          "single_count": 57,
+          "multiple_completion_count": 10,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_ch01",
+          "file": "gk/international_ch01.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 1,
+          "chapter_title": "বৈশ্বিক ইতিহাস",
+          "reference_book": "",
+          "question_count": 96,
+          "single_count": 81,
+          "multiple_completion_count": 15,
+          "exam_tagged_count": 40,
+          "exam_type_counts": {
+            "BCS": 36,
+            "MAT": 3,
+            "অন্যান্য": 6
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_ch02",
+          "file": "gk/international_ch02.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 2,
+          "chapter_title": "বিশ্ব পরিচিতি",
+          "reference_book": "",
+          "question_count": 156,
+          "single_count": 134,
+          "multiple_completion_count": 22,
+          "exam_tagged_count": 51,
+          "exam_type_counts": {
+            "BCS": 45,
+            "MAT": 4,
+            "DAT": 4,
+            "অন্যান্য": 1
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_ch03",
+          "file": "gk/international_ch03.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 3,
+          "chapter_title": "বিশ্বের ভৌগোলিক পরিচিতি",
+          "reference_book": "",
+          "question_count": 100,
+          "single_count": 89,
+          "multiple_completion_count": 11,
+          "exam_tagged_count": 27,
+          "exam_type_counts": {
+            "BCS": 22,
+            "MAT": 2,
+            "DAT": 4,
+            "অন্যান্য": 4
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_ch04",
+          "file": "gk/international_ch04.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 4,
+          "chapter_title": "বৈশ্বিক স্বাস্থ্য ও চিকিৎসা ব্যবস্থা",
+          "reference_book": "",
+          "question_count": 51,
+          "single_count": 43,
+          "multiple_completion_count": 8,
+          "exam_tagged_count": 6,
+          "exam_type_counts": {
+            "BCS": 4,
+            "MAT": 1,
+            "DAT": 1
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_ch05",
+          "file": "gk/international_ch05.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 5,
+          "chapter_title": "জাতিসংঘ, জাতিসংঘের অঙ্গ সংগঠন ও সহযোগী সংস্থা",
+          "reference_book": "",
+          "question_count": 76,
+          "single_count": 64,
+          "multiple_completion_count": 12,
+          "exam_tagged_count": 34,
+          "exam_type_counts": {
+            "BCS": 32,
+            "MAT": 2,
+            "DAT": 1,
+            "অন্যান্য": 1
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_ch06",
+          "file": "gk/international_ch06.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 6,
+          "chapter_title": "বিশ্বের উল্লেখযোগ্য অর্থনৈতিক জোট ও আর্থিক প্রতিষ্ঠান",
+          "reference_book": "",
+          "question_count": 70,
+          "single_count": 59,
+          "multiple_completion_count": 11,
+          "exam_tagged_count": 21,
+          "exam_type_counts": {
+            "BCS": 21
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_ch07",
+          "file": "gk/international_ch07.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 7,
+          "chapter_title": "অন্যান্য আন্তর্জাতিক, আঞ্চলিক সংগঠন ও সংস্থা",
+          "reference_book": "",
+          "question_count": 121,
+          "single_count": 104,
+          "multiple_completion_count": 17,
+          "exam_tagged_count": 39,
+          "exam_type_counts": {
+            "BCS": 36,
+            "MAT": 6
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_ch08",
+          "file": "gk/international_ch08.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 8,
+          "chapter_title": "আন্তর্জাতিক সামরিক জোট, অস্ত্র নিয়ন্ত্রণ সংস্থা ও নিরস্ত্রীকরণ চুক্তি",
+          "reference_book": "",
+          "question_count": 46,
+          "single_count": 38,
+          "multiple_completion_count": 8,
+          "exam_tagged_count": 11,
+          "exam_type_counts": {
+            "BCS": 11
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_ch09",
+          "file": "gk/international_ch09.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 9,
+          "chapter_title": "পরিবেশ ইস্যু ও কূটনীতি",
+          "reference_book": "",
+          "question_count": 59,
+          "single_count": 50,
+          "multiple_completion_count": 9,
+          "exam_tagged_count": 23,
+          "exam_type_counts": {
+            "BCS": 22,
+            "DAT": 1
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_ch10",
+          "file": "gk/international_ch10.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 10,
+          "chapter_title": "বিশ্বের অন্যান্য গুরুত্বপূর্ণ বিষয়াবলি",
+          "reference_book": "",
+          "question_count": 253,
+          "single_count": 215,
+          "multiple_completion_count": 38,
+          "exam_tagged_count": 44,
+          "exam_type_counts": {
+            "BCS": 30,
+            "MAT": 12,
+            "DAT": 7,
+            "অন্যান্য": 1
+          },
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_recent",
+          "file": "gk/international_recent.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 90,
+          "chapter_title": "সাম্প্রতিক তথ্যাবলি",
+          "reference_book": "",
+          "question_count": 52,
+          "single_count": 43,
+          "multiple_completion_count": 9,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_rapid_review_1",
+          "file": "gk/international_rapid_review_1.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 91,
+          "chapter_title": "বিশ্বযুদ্ধ, চুক্তি ও মুদ্রা",
+          "reference_book": "",
+          "question_count": 43,
+          "single_count": 35,
+          "multiple_completion_count": 8,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_rapid_review_2",
+          "file": "gk/international_rapid_review_2.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 92,
+          "chapter_title": "পার্লামেন্ট/আইনসভা ও ভৌগলিক উপনাম",
+          "reference_book": "",
+          "question_count": 65,
+          "single_count": 55,
+          "multiple_completion_count": 10,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_rapid_review_3",
+          "file": "gk/international_rapid_review_3.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 93,
+          "chapter_title": "পূর্বনাম, দ্বীপ, সমুদ্রবন্দর ও প্রণালি",
+          "reference_book": "",
+          "question_count": 65,
+          "single_count": 54,
+          "multiple_completion_count": 11,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_rapid_review_4",
+          "file": "gk/international_rapid_review_4.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 94,
+          "chapter_title": "পর্বত, সীমারেখা ও চিকিৎসাবিজ্ঞানে প্রথম",
+          "reference_book": "",
+          "question_count": 30,
+          "single_count": 28,
+          "multiple_completion_count": 2,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_rapid_review_5",
+          "file": "gk/international_rapid_review_5.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 95,
+          "chapter_title": "জাতিসংঘ মহাসচিব ও আন্তর্জাতিক সংস্থা",
+          "reference_book": "",
+          "question_count": 35,
+          "single_count": 31,
+          "multiple_completion_count": 4,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "international_rapid_review_6",
+          "file": "gk/international_rapid_review_6.json",
+          "paper": "আন্তর্জাতিক বিষয়াবলি",
+          "chapter_no": 96,
+          "chapter_title": "দিবস, সংবাদ ও বিমান সংস্থা, বৃহত্তম ও ক্ষুদ্রতম",
+          "reference_book": "",
+          "question_count": 51,
+          "single_count": 44,
+          "multiple_completion_count": 7,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        }
+      ],
+      "total_questions": 3400
+    },
+    {
+      "id": "manobik_gunaboli",
+      "name_bn": "মানবিক গুণাবলি",
+      "name_en": "Manobik Gunaboli",
+      "code": "MG",
+      "accent": "#be123c",
+      "chapters": [],
+      "total_questions": 0
+    }
+  ],
+  "total_questions": 3575,
+  "total_chapters": 42
+}

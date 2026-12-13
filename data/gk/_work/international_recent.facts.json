@@ -1,0 +1,475 @@
+{
+ "chapter_id": "international_recent",
+ "chapter_title": "সাম্প্রতিক তথ্যাবলি",
+ "paper": "আন্তর্জাতিক বিষয়াবলি",
+ "facts": [
+  {
+   "fact_id": "০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৬ সালের বৈশ্বিক শান্তি সূচকে শীর্ষ দেশ → আইসল্যান্ড।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যুক্তরাষ্ট্র ও ইরানের মধ্যে অস্থায়ী যুদ্ধবিরতি শুরু হয় → ৮ এপ্রিল, ২০২৬।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বালেন্দ্র শাহ -এর রাজনৈতিক দলের নাম → রাষ্ট্রীয় স্বতন্ত্র পার্টি (Rastriya Swatantra Party-RSP)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৬ সালের বিশ্ব সুখ প্রতিবেদনে বিশ্বের সবচেয়ে সুখী দেশ → ফিনল্যান্ড।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৬ সালের আন্তর্জাতিক বুকার পুরস্কার বিজয়ী উপন্যাস → Taiwan Travelogue.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৬ সালে মোট নোবেল পুরস্কার বিজয়ীর সংখ্যা → ১০ জন (পুরুষ ৮ জন, নারী ২ জন)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৬ সালে চিকিৎসাশাস্ত্রে নোবেল পুরস্কার বিজয়ী → ৩ জন। কার্ল ডাইসারোথ (যুক্তরাষ্ট্র), পিটার হেগেম্যান (জার্মানি) এবং গেয়র্গ নাগেল (জার্মানি)",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৬ সালে পদার্থবিদ্যায় নোবেল বিজয়ী → ১ জন। ফ্রান্সিস হালজেন (বেলজিয়াম)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৬ সালে রসায়নশাস্ত্রে নোবেল বিজয়ী → ২ জন। হেনরি বি. ক্যাগান (ফ্রান্স) এবং কেনসো সোয়াই (জাপান)",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৬ সালে সাহিত্যে নোবেল বিজয়ী → ১ জন। অ্যান কারসন (কানাডা)",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৬ সালে শান্তিতে নোবেল বিজয়ী → ১ জন (নাভানেথিম নাভি পিল্লাই- ভারতীয় তামিল বংশোদ্ভূত দক্ষিণ আফ্রিকান)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৬ সালে অর্থনীতিতে নোবেল বিজয়ী → ২ জন। রবার্ট ই. হল (যুক্তরাষ্ট্র) এবং মাইকেল উডফোর্ড (যুক্তরাষ্ট্র)",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইরানের অর্থনীতিকে বিশ্ব থেকে বিচ্ছিন্ন করতে 'Operation Economic Outcast' নামক নতুন নিষেধাজ্ঞা আরোপ করেছে → যুক্তরাষ্ট্র।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বৃহত্তম বাণিজ্যিক অংশীদার → চীন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বে ডায়াবেটিস রোগীতে শীর্ষ দেশ → পাকিস্তান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "Pax Silica → মার্কিন নেতৃত্বাধীন ২৪ টি দেশ ও ৩ সংস্থার জোট। Pax Silica -র ক্ষেত্রসমূহ-কৃত্রিম বুদ্ধিমত্তা (AI), সেমিকন্ডাক্টর, খনিজ পদার্থ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বের প্রথম SDG ভিলেজ প্রকল্প চালু হয় → চীনে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জিসিসি গ্র্যান্ড ট্যুরিস্ট ভিসা চালু করবে → উপসাগরীয় সহযোগিতা পরিষদ (GCC)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভারত মহাসাগর থেকে সুয়েজ খালে প্রবেশের একমাত্র পথ → বাব-আল-মানদেব প্রণালি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "BIMSTEC এর বর্তমান সভাপতি → বাংলাদেশ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইরানের সর্বোচ্চ নেতা (সুপ্রিম লিডার) আয়াতুল্লাহ খামেনি নিহত হন → ২৮ ফেব্রুয়ারি ২০২৬।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "Operation Epic Fury → ২০২৬ সালের ২৮ ফেব্রুয়ারিতে ইরানে পরিচালিত মার্কিন অপারেশন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বে পর্যটন আয়ে শীর্ষদেশ → যুক্তরাষ্ট্র।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সম্প্রতি গ্রিনল্যান্ড ও ডেনমার্কের সঙ্গে নিরাপত্তা চুক্তি স্বাক্ষর করেছে → যুক্তরাষ্ট্র।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতিসংঘের নতুন মানচিত্র গ্রহণে টোগো Correct the Map প্রস্তাব উত্থাপন করে। জাতিসংঘের অনুমোদিত নতুন মানচিত্রের নাম → Equal Earth. এই মানচিত্রে আফ্রিকা মহাদেশকে পূর্বের তুলনায় বড় করে দেখানো হয়েছে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যুক্তরাষ্ট্র আনুষ্ঠানিকভাবে UNESCO ত্যাগ করবে → ৩১ ডিসেম্বর ২০২৬।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইউরোপীয় ইউনিয়ন (EU)- এ যোগদানের প্রস্তাব প্রত্যাখ্যানকারী দেশ → আইসল্যান্ড।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৬ সালের ইউএস ওপেনে চ্যাম্পিয়ন → আলেকজান্ডার জেভেরভ (পুরুষ) এবং এলেনা রিবাকিনা (নারী)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মহাকাশে অস্ত্র মোতায়েনকারী প্রথম দেশ → যুক্তরাষ্ট্র (USA)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বের ব্যস্ততম সমুদ্রবন্দর → সাংহাই (চীন)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাব-আল- মানদেব প্রণালিতে অবস্থিত উল্লেখযোগ্য দ্বীপ → Perim (মায়ুন), Hanish, Seven Brothers.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "হুথি বিদ্রোহীরা বাব-আল-মানদেব প্রণালি দখলে নেয় → ২১ সেপ্টেম্বর, ২০২৬।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "হুথিদের বিরুদ্ধে ইয়েমেনের সেনাবাহিনীর (সৌদি সমর্থিত) পরিচালিত অভিযান → অপারেশন ডন অব ইয়েমেন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "হুথি গেরিলা বাহিনীর প্রধান → আব্দুল মালিক আল হুথি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "অ্যাকিলিস শিল্ড → ইসরায়েল-গ্রীস আকাশ প্রতিরক্ষা চুক্তি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯৫১ সালে Seventeen-Point Agreement চুক্তির মাধ্যমে তিব্বত চীনের অন্তর্ভুক্ত হয়। ২০২৬ সালে এই ঘটনার → ৭৫ বছর পূর্ণ হয়েছে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "শিশুদের সামাজিক যোগাযোগ মাধ্যম ব্যবহার নিষিদ্ধকারী প্রথম দেশ → অস্ট্রেলিয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশেষ নাম: অ্যাবল পুরস্কারকে ‘গণিতের নোবেল’, মুস্তফা পুরস্কার → ইসলামিক নোবেল, কিয়োটো পুরস্কার → জাপানের নোবেল এবং র‍্যামন ম্যাগসেসে পুরস্কার → এশিয়ার নোবেল বলে অভিহিত করা হয়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্ব স্বাস্থ্য সংস্থা বা (WHO)-র বর্তমান সদস্যদেশ → ১৯৪ টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মধ্যপ্রাচ্যে মার্কিন সামরিক ঘাঁটি → আল-উদেইদ (কাতার), আল-দাফরা (সংযুক্ত আরব আমিরাত), প্রিন্স সুলতান (সৌদি আরব), এরবিল (ইরাক), আইন-আল-আসাদ (ইরাক)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মধ্যপ্রাচ্যের দেশ ইরাক থেকে সেনা প্রত্যাহার করেছে → মার্কিন যুক্তরাষ্ট্র।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বের তেল উৎপাদনকারী দেশগুলোর জোট → ওপেক (OPEC) থেকে পদত্যাগ করেছে → সংযুক্ত আরব আমিরাত (UAE)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ককরোচ জনতা পার্টি → ব্যাঙ্গাত্মক স্যোশাল মিডিয়া প্ল্যাটফর্ম (ভারত)। যা বর্তমান বিজেপি সরকারের নানা দুর্নীতির বিরুদ্ধে আন্দোলনরত।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাইদু স্যাটেলাইট সিস্টেম → চীন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ফার্মগেট কেলেঙ্কারিতে অভিযুক্ত → দক্ষিণ আফ্রিকার প্রেসিডেন্ট সিরিল রামাফোসা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গায়িরং পোর্ট → তিব্বত ও নেপালকে সংযোগকারী স্থলবন্দর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সেউতা ও মেলিলা → আফ্রিকা মহাদেশে অবস্থিত স্পেনের ছিটমহল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মধ্যপ্রাচ্যে সংঘাতের সময় হরমুজ প্রণালিতে আটকে পড়া বাংলাদেশি জাহাজ → বাংলার জয়যাত্রা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সুয়ালকি করিডোর অবস্থিত → পোল্যান্ড ও লিথুয়ানিয়া সীমান্তে ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ন্যাটোর অ্যাকিলিস হিল (দুর্বলতম স্থান) নামে পরিচিত → সুয়ালকি করিডোর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ড্যারিয়েন গ্যাপ → কলম্বিয়া এবং পানামা সীমান্তে অবস্থিত (মাদক, চোরাচালান এবং মানবপাচার রুট)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "লিথিয়াম ট্রায়াঙ্গেল → আর্জেন্টিনা-চিলি-বলিভিয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  }
+ ]
+}

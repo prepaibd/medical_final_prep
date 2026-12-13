@@ -1,0 +1,2379 @@
+{
+  "chapter_id": "bangladesh_ch04",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "বাংলাদেশ বিষয়াবলি",
+  "chapter_no": 4,
+  "chapter_title": "পাকিস্তান আমলে বাংলাদেশ",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_bangladesh_ch04_01",
+      "type": "single",
+      "question": "\"আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি\" গানটির প্রথম সুরকার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলতাফ মাহমুদ",
+        "b": "নিজামুল হক",
+        "c": "গাজীউল হক",
+        "d": "আবদুল লতিফ"
+      },
+      "answer": "d",
+      "explanation": "গানটির প্রথম সুরকার আবদুল লতিফ; বর্তমান সুরকার আলতাফ মাহমুদ।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "০১",
+        "raw_fact": "\"আমার ভাই এর রক্তে রাঙানো একুশে ফেব্রুয়ারি\" – এ গানের প্রথম সুরকার → আবদুল লতিফ (বর্তমান- আলতাফ মাহমুদ)। [MAT: 22-23]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_02",
+      "type": "single",
+      "question": "একাত্তরপূর্ব পাকিস্তানের মোট জনসংখ্যার কত শতাংশের মাতৃভাষা বাংলা ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫৪%",
+        "b": "৫৬%",
+        "c": "৫৮%",
+        "d": "৬৬%"
+      },
+      "answer": "b",
+      "explanation": "একাত্তরপূর্ব পাকিস্তানের মোট জনসংখ্যার ৫৬% এর মাতৃভাষা ছিল বাংলা।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "০২",
+        "raw_fact": "একাত্তরপূর্ব পাকিস্তানের মোট জনসংখ্যার মাতৃভাষা বাংলা ছিল → ৫৬%। [DAT: 22-23]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_03",
+      "type": "single",
+      "question": "বাংলা একাডেমির মূল ভবনের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আহসান মঞ্জিল",
+        "b": "কার্জন হল",
+        "c": "বঙ্গভবন",
+        "d": "বর্ধমান হাউজ"
+      },
+      "answer": "d",
+      "explanation": "বাংলা একাডেমির মূল ভবনের নাম বর্ধমান হাউজ।",
+      "exam_tags": [
+        "MAT: 19-20",
+        "BCS: 22nd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "০৩",
+        "raw_fact": "বাংলা একাডেমির মূল ভবনের নাম → বর্ধমান হাউজ। [MAT: 19-20; BCS: 22nd]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_04",
+      "type": "single",
+      "question": "দেশের বাইরে নির্মিত প্রথম শহীদ মিনার কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লন্ডন, যুক্তরাজ্য",
+        "b": "টোকিও, জাপান",
+        "c": "কলকাতা, ভারত",
+        "d": "সিডনি, অস্ট্রেলিয়া"
+      },
+      "answer": "a",
+      "explanation": "দেশের বাইরে নির্মিত প্রথম শহীদ মিনার লন্ডন, যুক্তরাজ্যে (১৯৯৭)।",
+      "exam_tags": [
+        "BCS: 50th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "০৪",
+        "raw_fact": "দেশের বাহিরে নির্মিত ১ম শহীদ মিনার → লন্ডন, যুক্তরাজ্য (১৯৯৭)। [BCS: 50th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_05",
+      "type": "single",
+      "question": "তমুদ্দুন মজলিস-এর প্রতিষ্ঠাতা অধ্যাপক আবুল কাশেম ঢাকা বিশ্ববিদ্যালয়ের কোন বিভাগের শিক্ষক ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পদার্থ বিজ্ঞান",
+        "b": "রাষ্ট্রবিজ্ঞান",
+        "c": "রসায়ন",
+        "d": "বাংলা"
+      },
+      "answer": "a",
+      "explanation": "তমুদ্দুন মজলিসের প্রতিষ্ঠাতা অধ্যাপক আবুল কাশেম ঢাকা বিশ্ববিদ্যালয়ের পদার্থ বিজ্ঞান বিভাগের শিক্ষক ছিলেন।",
+      "exam_tags": [
+        "BCS: 49th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "০৫",
+        "raw_fact": "১৯৫২ সালের ভাষা আন্দোলনে নেতৃস্থানীয় ভূমিকা পালন করে সাংস্কৃতিক সংগঠন → 'তমুদ্দুন মজলিস'। তমুদ্দুন মজলিস এর প্রতিষ্ঠাতা অধ্যাপক আবুল কাশেম ঢাকা বিশ্ববিদ্যালয়ের যে বিভাগের শিক্ষক ছিলেন → পদার্থ বিজ্ঞান। [BCS: 49th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_06",
+      "type": "single",
+      "question": "বাংলাদেশের ২১শে ফেব্রুয়ারির শহিদ দিবসকে 'আন্তর্জাতিক মাতৃভাষা দিবস' হিসেবে স্বীকৃতি প্রদান করে কোন সংস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউনিসেফ",
+        "b": "ইউনেস্কো",
+        "c": "জাতিসংঘ সাধারণ পরিষদ",
+        "d": "কমনওয়েলথ"
+      },
+      "answer": "b",
+      "explanation": "২১শে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে স্বীকৃতি দেয় ইউনেস্কো।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "০৬",
+        "raw_fact": "বাংলাদেশের ২১শে ফেব্রুয়ারির শহিদ দিবসকে 'আন্তর্জাতিক মাতৃভাষা দিবস' হিসেবে স্বীকৃতি প্রদান করে → ইউনেস্কো। [BCS: 48th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_07",
+      "type": "single",
+      "question": "পাকিস্তান সরকার কত সালে বাংলাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৫২",
+        "b": "১৯৪৮",
+        "c": "১৯৫৬",
+        "d": "১৯৬২"
+      },
+      "answer": "c",
+      "explanation": "পাকিস্তান সরকার ১৯৫৬ সালে বাংলাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেয়।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "০৭",
+        "raw_fact": "পাকিস্তান সরকার বাংলাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেয় → ১৯৫৬। [BCS: 47th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_08",
+      "type": "single",
+      "question": "ভাষা আন্দোলনের 'আঁতুড়ঘর' বলা হয় কোন সংগঠনকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সর্বদলীয় রাষ্ট্রভাষা সংগ্রাম পরিষদ",
+        "b": "পূর্ব পাকিস্তান ছাত্রলীগ",
+        "c": "বাংলা একাডেমি",
+        "d": "তমদ্দুন মজলিশ"
+      },
+      "answer": "d",
+      "explanation": "তমদ্দুন মজলিশকে ভাষা আন্দোলনের আঁতুড়ঘর বলা হয়।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "০৮",
+        "raw_fact": "ভাষা আন্দোলনের আঁতুড়ঘর বলা হয় → তমদ্দুন মজলিশ সংগঠনকে [BCS: 47th]।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_09",
+      "type": "single",
+      "question": "সর্বদলীয় কেন্দ্রীয় রাষ্ট্রভাষা সংগ্রাম পরিষদের আহ্বায়ক কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাজী গোলাম মাহবুব",
+        "b": "আবুল কাশেম",
+        "c": "আবদুল মতিন",
+        "d": "গাজীউল হক"
+      },
+      "answer": "a",
+      "explanation": "সর্বদলীয় কেন্দ্রীয় রাষ্ট্রভাষা সংগ্রাম পরিষদের আহ্বায়ক ছিলেন কাজী গোলাম মাহবুব।",
+      "exam_tags": [
+        "BCS: 45th",
+        "BCS: 36th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "০৯",
+        "raw_fact": "সর্বদলীয় কেন্দ্রীয় রাষ্ট্রভাষা সংগ্রাম পরিষদ এর আহ্বায়ক → কাজী গোলাম মাহবুব। [BCS: 45th, 36th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_10",
+      "type": "single",
+      "question": "'সর্বদলীয় রাষ্ট্রভাষা সংগ্রাম কমিটি' গঠিত হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১১ মার্চ, ১৯৪৮",
+        "b": "৩১ জানুয়ারি, ১৯৫২",
+        "c": "২১ ফেব্রুয়ারি, ১৯৫২",
+        "d": "৩১ জানুয়ারি, ১৯৫৩"
+      },
+      "answer": "b",
+      "explanation": "সর্বদলীয় রাষ্ট্রভাষা সংগ্রাম কমিটি গঠিত হয় ৩১ জানুয়ারি, ১৯৫২ সালে।",
+      "exam_tags": [
+        "BCS: 45th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "১০",
+        "raw_fact": "'সর্বদলীয় রাষ্ট্রভাষা সংগ্রাম কমিটি' গঠিত হয় → ৩১ জানুয়ারি, ১৯৫২ সালে। [BCS: 45th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_11",
+      "type": "single",
+      "question": "কোন দেশ বাংলাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাইবেরিয়া",
+        "b": "ঘানা",
+        "c": "সিয়েরা লিয়ন",
+        "d": "নাইজেরিয়া"
+      },
+      "answer": "c",
+      "explanation": "সিয়েরা লিয়ন বাংলাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে।",
+      "exam_tags": [
+        "BCS: 44th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "১১",
+        "raw_fact": "যে দেশ বাংলাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে → সিয়েরা লিয়ন। [BCS: 44th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_12",
+      "type": "single",
+      "question": "'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি' গানটির রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আব্দুল লতিফ",
+        "b": "গাজীউল হক",
+        "c": "আলতাফ মাহমুদ",
+        "d": "আব্দুল গাফফার চৌধুরী"
+      },
+      "answer": "d",
+      "explanation": "গানটির রচয়িতা আব্দুল গাফফার চৌধুরী।",
+      "exam_tags": [
+        "BCS: 44th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "১২",
+        "raw_fact": "'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি' গানটির রচয়িতা → আব্দুল গাফফার চৌধুরী। [BCS: 44th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_13",
+      "type": "single",
+      "question": "'তমদ্দুন মজলিশ' প্রতিষ্ঠা করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আবুল কাশেম",
+        "b": "কাজী গোলাম মাহবুব",
+        "c": "আবুল মনসুর আহমদ",
+        "d": "মাওলানা আকরাম খাঁ"
+      },
+      "answer": "a",
+      "explanation": "তমদ্দুন মজলিশ প্রতিষ্ঠা করেন আবুল কাশেম (১ সেপ্টেম্বর, ১৯৪৭)।",
+      "exam_tags": [
+        "BCS: 44th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "১৩",
+        "raw_fact": "'তমদ্দুন মজলিশ' প্রতিষ্ঠা করেন → আবুল কাশেম (১ সেপ্টেম্বর, ১৯৪৭)। [BCS: 44th]",
+        "section": null,
+        "author": null,
+        "correction": "তমদ্দুন মজলিসের প্রতিষ্ঠার তারিখ সূত্রভেদে ১ বা ২ সেপ্টেম্বর ১৯৪৭; এই বইয়েরই ইনফরমেশন টুইস্ট T-01-এ ২ সেপ্টেম্বর লেখা আছে।"
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_14",
+      "type": "single",
+      "question": "১৯৪৮-১৯৫২ সালের ভাষা আন্দোলনের সময় কোন দিনটি 'ভাষা দিবস' হিসেবে পালন করা হতো?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২১শে ফেব্রুয়ারি",
+        "b": "১১ই মার্চ",
+        "c": "৩১শে জানুয়ারি",
+        "d": "২৩শে ফেব্রুয়ারি"
+      },
+      "answer": "b",
+      "explanation": "১৯৪৮-১৯৫২ সময়কালে ১১ই মার্চ 'ভাষা দিবস' হিসেবে পালিত হতো।",
+      "exam_tags": [
+        "BCS: 42nd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "১৪",
+        "raw_fact": "১৯৪৮-১৯৫২ সালের ভাষা আন্দোলনের সময় 'ভাষা দিবস' হিসেবে যে দিনটি পালন করা হতো → ১১ই মার্চ। [BCS: 42nd]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_15",
+      "type": "single",
+      "question": "ভাষা আন্দোলনের সময় পাকিস্তানের প্রধানমন্ত্রী কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লিয়াকত আলী খান",
+        "b": "নুরুল আমিন",
+        "c": "খাজা নাজিম উদ্দীন",
+        "d": "মোহাম্মদ আলী বগুড়া"
+      },
+      "answer": "c",
+      "explanation": "ভাষা আন্দোলনের সময় পাকিস্তানের প্রধানমন্ত্রী ছিলেন খাজা নাজিম উদ্দীন।",
+      "exam_tags": [
+        "BCS: 41st",
+        "BCS: 13th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 9,
+        "book_page": 313,
+        "fact_no": "১৫",
+        "raw_fact": "ভাষা আন্দোলনের সময় পাকিস্তানের প্রধানমন্ত্রী ছিলেন → খাজা নাজিম উদ্দীন। [BCS: 41st, 13th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_16",
+      "type": "single",
+      "question": "পাকিস্তান গণপরিষদ কবে বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসাবে স্বীকৃতি দেয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬ ফেব্রুয়ারি ১৯৫৬",
+        "b": "২৯ ফেব্রুয়ারি ১৯৫৬",
+        "c": "৪ ডিসেম্বর ১৯৫৩",
+        "d": "৯ মে ১৯৫৪"
+      },
+      "answer": "d",
+      "explanation": "পাকিস্তান গণপরিষদ ৯ মে ১৯৫৪ বাংলাকে অন্যতম রাষ্ট্রভাষা হিসাবে স্বীকৃতি দেয়।",
+      "exam_tags": [
+        "BCS: 36th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "১৬",
+        "raw_fact": "বাংলা ভাষাকে পাকিস্তান গণপরিষদ অন্যতম রাষ্ট্রভাষা হিসাবে স্বীকৃতি দেয় → ৯ মে ১৯৫৪। [BCS: 36th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_17",
+      "type": "single",
+      "question": "পাকিস্তানের গণপরিষদে উর্দুর পাশাপাশি বাংলাকে রাষ্ট্রভাষা করার দাবি জানিয়েছিলেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধীরেন্দ্রনাথ দত্ত",
+        "b": "হোসেন শহিদ সোহরাওয়ার্দী",
+        "c": "এ কে ফজলুল হক",
+        "d": "মাওলানা আকরাম খাঁ"
+      },
+      "answer": "a",
+      "explanation": "গণপরিষদে বাংলাকে রাষ্ট্রভাষা করার দাবি জানিয়েছিলেন ধীরেন্দ্রনাথ দত্ত।",
+      "exam_tags": [
+        "BCS: 35th",
+        "BCS: 24th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "১৭",
+        "raw_fact": "পাকিস্তানের গণপরিষদে উর্দুর পাশাপাশি বাংলাকে রাষ্ট্রভাষা করার দাবি জানিয়েছিলেন → ধীরেন্দ্রনাথ দত্ত। [BCS: 35th, 24th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_18",
+      "type": "single",
+      "question": "UNESCO কত সালে ২১শে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০০০",
+        "b": "১৯৯৯",
+        "c": "১৯৯৮",
+        "d": "২০০১"
+      },
+      "answer": "b",
+      "explanation": "UNESCO ১৯৯৯ সালে ২১শে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করে।",
+      "exam_tags": [
+        "BCS: 34th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "১৮",
+        "raw_fact": "২১শে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করে → UNESCO (১৯৯৯ সালে)। [BCS: 34th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_19",
+      "type": "single",
+      "question": "ভাষা আন্দোলনের স্মৃতিতে নির্মিত শহিদ মিনারের স্থপতি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সৈয়দ মাইনুল হোসেন",
+        "b": "অখিল পাল",
+        "c": "শিল্পী হামিদুর রহমান",
+        "d": "শামীম সিকদার"
+      },
+      "answer": "c",
+      "explanation": "ভাষা আন্দোলনের স্মৃতি শহিদ মিনারের স্থপতি শিল্পী হামিদুর রহমান।",
+      "exam_tags": [
+        "BCS: 27th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "১৯",
+        "raw_fact": "ভাষা আন্দোলনের স্মৃতি শহিদ মিনারের স্থপতি → শিল্পী হামিদুর রহমান। [BCS: 27th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_20",
+      "type": "single",
+      "question": "পাকিস্তানের প্রথম প্রধানমন্ত্রী কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খাজা নাজিম উদ্দীন",
+        "b": "ইস্কান্দার মীর্জা",
+        "c": "মোহাম্মদ আলী বগুড়া",
+        "d": "লিয়াকত আলী খান"
+      },
+      "answer": "d",
+      "explanation": "পাকিস্তানের প্রথম প্রধানমন্ত্রী লিয়াকত আলী খান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "২০",
+        "raw_fact": "পাকিস্তানের প্রথম প্রধানমন্ত্রী → লিয়াকত আলী খান।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_21",
+      "type": "single",
+      "question": "বাঙালি জাতীয়তাবাদের মূলভিত্তি কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভাষা ও সংস্কৃতি",
+        "b": "ধর্ম ও ঐতিহ্য",
+        "c": "ভৌগোলিক অবস্থান",
+        "d": "অর্থনৈতিক বৈষম্য"
+      },
+      "answer": "a",
+      "explanation": "বাঙালি জাতীয়তাবাদের মূলভিত্তি হলো ভাষা ও সংস্কৃতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "২১",
+        "raw_fact": "বাঙালি জাতীয়তাবাদের মূলভিত্তি হলো → ভাষা ও সংস্কৃতি।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_22",
+      "type": "single",
+      "question": "বাংলা একাডেমিতে ভাষা আন্দোলনের শহীদদের স্মরণে নির্মিত ভাস্কর্যের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপরাজেয় বাংলা",
+        "b": "মোদের গরব",
+        "c": "সাবাশ বাংলাদেশ",
+        "d": "জাগ্রত চৌরঙ্গী"
+      },
+      "answer": "b",
+      "explanation": "বাংলা একাডেমিতে ভাষা শহীদদের স্মরণে নির্মিত ভাস্কর্য 'মোদের গরব' (ভাস্কর অখিল পাল)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "২২",
+        "raw_fact": "বাংলা একাডেমিতে ভাষা আন্দোলনের শহীদদের স্মরণে নির্মিত ভাস্কর্যের নাম → মোদের গরব (ভাস্কর- অখিল পাল)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_23",
+      "type": "single",
+      "question": "১৯৫২ সালের ২১ ফেব্রুয়ারি দিনটি ছিল ফাল্গুন মাসের কত তারিখ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭ তারিখ",
+        "b": "৯ তারিখ",
+        "c": "৮ তারিখ",
+        "d": "১১ তারিখ"
+      },
+      "answer": "c",
+      "explanation": "১৯৫২ সালের ২১ ফেব্রুয়ারি ছিল ৮ ফাল্গুন (বৃহস্পতিবার)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "২৩",
+        "raw_fact": "১৯৫২ সালের ২১ ফেব্রুয়ারি দিনটি ছিল ফাল্গুন মাসের → ৮ তারিখ (বৃহস্পতিবার)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_24",
+      "type": "single",
+      "question": "বাংলা কত সালে পাকিস্তানের রাষ্ট্রভাষা হিসেবে সাংবিধানিক স্বীকৃতি লাভ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৫৪",
+        "b": "১৯৫২",
+        "c": "১৯৬২",
+        "d": "১৯৫৬"
+      },
+      "answer": "d",
+      "explanation": "বাংলা ১৯৫৬ সালে পাকিস্তানের রাষ্ট্রভাষা হিসেবে সাংবিধানিক স্বীকৃতি লাভ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "২৪",
+        "raw_fact": "বাংলা রাষ্ট্রভাষা হিসেবে পাকিস্তানের সাংবিধানিক স্বীকৃতি লাভ করে → ১৯৫৬ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_25",
+      "type": "multiple_completion",
+      "question": "'কবর' নাটক সম্পর্কে—",
+      "statements": [
+        "i. এটি ভাষা আন্দোলনের নাটক",
+        "ii. এর নাট্যকার মুনীর চৌধুরী",
+        "iii. এর নাট্যকার জহির রায়হান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "'কবর' ভাষা আন্দোলনের নাটক; নাট্যকার মুনীর চৌধুরী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "২৫",
+        "raw_fact": "ভাষা আন্দোলনের নাটক → কবর (মুনীর চৌধুরী)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_26",
+      "type": "single",
+      "question": "জহির রায়হানের 'আরেক ফাল্গুন' উপন্যাসের পটভূমি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একুশে ফেব্রুয়ারির ভাষা আন্দোলন",
+        "b": "উনসত্তরের গণ-অভ্যুত্থান",
+        "c": "১৯৬২ সালের শিক্ষা আন্দোলন",
+        "d": "একাত্তরের মুক্তিযুদ্ধ"
+      },
+      "answer": "a",
+      "explanation": "'আরেক ফাল্গুন' উপন্যাসের পটভূমি একুশে ফেব্রুয়ারির ভাষা আন্দোলন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "২৬",
+        "raw_fact": "জহির রায়হানের 'আরেক ফাল্গুন' উপন্যাসটির পটভূমি হলো → একুশে ফেব্রুয়ারির ভাষা আন্দোলন।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_27",
+      "type": "single",
+      "question": "ভাষা শহিদ আবুল বরকত ঢাকা বিশ্ববিদ্যালয়ের কোন বিভাগের ছাত্র ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পদার্থ বিজ্ঞান",
+        "b": "রাষ্ট্রবিজ্ঞান",
+        "c": "অর্থনীতি",
+        "d": "বাংলা"
+      },
+      "answer": "b",
+      "explanation": "ভাষা শহিদ আবুল বরকত ঢাকা বিশ্ববিদ্যালয়ের রাষ্ট্রবিজ্ঞান বিভাগের ছাত্র ছিলেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "২৭",
+        "raw_fact": "ভাষা শহিদ আবুল বরকত ঢাকা বিশ্ববিদ্যালয়ের যে বিভাগের ছাত্র ছিলেন → রাষ্ট্রবিজ্ঞান।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_28",
+      "type": "single",
+      "question": "\"ওরা আমার মুখের ভাষা কাইড়া নিতে চায়\" গানটির রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আব্দুল গাফফার চৌধুরী",
+        "b": "গাজীউল হক",
+        "c": "আব্দুল লতিফ",
+        "d": "মাহবুবুল আলম চৌধুরী"
+      },
+      "answer": "c",
+      "explanation": "\"ওরা আমার মুখের ভাষা কাইড়া নিতে চায়\" গানটির রচয়িতা আব্দুল লতিফ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "২৮",
+        "raw_fact": "\"ওরা আমার মুখের ভাষা কাইড়া নিতে চায়\"– গানটির রচয়িতা → আব্দুল লতিফ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_29",
+      "type": "single",
+      "question": "বিশ্বের প্রথম ভাষা জাদুঘর কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কলকাতা, ভারত",
+        "b": "প্যারিস, ফ্রান্স",
+        "c": "লন্ডন, যুক্তরাজ্য",
+        "d": "ঢাকা, বাংলাদেশ"
+      },
+      "answer": "d",
+      "explanation": "বিশ্বের প্রথম ভাষা জাদুঘর ঢাকা, বাংলাদেশে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "২৯",
+        "raw_fact": "বিশ্বের প্রথম ভাষা জাদুঘর → ঢাকা, বাংলাদেশ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_30",
+      "type": "single",
+      "question": "২১ ফেব্রুয়ারি প্রথম শহিদ দিবস পালিত হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৫৩",
+        "b": "১৯৫২",
+        "c": "১৯৫৪",
+        "d": "১৯৫৬"
+      },
+      "answer": "a",
+      "explanation": "২১ ফেব্রুয়ারি প্রথম শহিদ দিবস পালিত হয় ১৯৫৩ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৩০",
+        "raw_fact": "২১ ফেব্রুয়ারি প্রথম শহিদ দিবস পালিত হয় → ১৯৫৩ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_31",
+      "type": "single",
+      "question": "আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউট কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শাহবাগ, ঢাকা",
+        "b": "সেগুনবাগিচা, ঢাকা",
+        "c": "আগারগাঁও, ঢাকা",
+        "d": "রমনা, ঢাকা"
+      },
+      "answer": "b",
+      "explanation": "আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউট সেগুনবাগিচা, ঢাকায় অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৩১",
+        "raw_fact": "আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউট অবস্থিত → সেগুনবাগিচা, ঢাকা।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_32",
+      "type": "single",
+      "question": "ভাষা আন্দোলনের মুখপাত্র ছিল কোন পত্রিকা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দৈনিক আজাদ",
+        "b": "দৈনিক ইত্তেফাক",
+        "c": "সাপ্তাহিক সৈনিক",
+        "d": "দৈনিক সংবাদ"
+      },
+      "answer": "c",
+      "explanation": "ভাষা আন্দোলনের মুখপাত্র ছিল সাপ্তাহিক সৈনিক পত্রিকা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৩২",
+        "raw_fact": "ভাষা আন্দোলনের মুখপাত্র ছিল → সাপ্তাহিক সৈনিক পত্রিকা।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_33",
+      "type": "single",
+      "question": "ভাষা আন্দোলনে প্রথম শহিদ কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আবুল বরকত",
+        "b": "আব্দুল জব্বার",
+        "c": "অহিউল্লাহ",
+        "d": "রফিকউদ্দিন আহমদ"
+      },
+      "answer": "d",
+      "explanation": "ভাষা আন্দোলনে প্রথম শহিদ রফিকউদ্দিন আহমদ (জগন্নাথ বিশ্ববিদ্যালয়)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৩৩",
+        "raw_fact": "ভাষা আন্দোলনে প্রথম শহিদ → রফিকউদ্দিন আহমদ (জগন্নাথ বিশ্ববিদ্যালয়)",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_34",
+      "type": "single",
+      "question": "ভাষা আন্দোলনে সর্বকনিষ্ঠ শহিদ কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অহিউল্লাহ",
+        "b": "রফিকউদ্দিন আহমদ",
+        "c": "আবুল বরকত",
+        "d": "আব্দুস সালাম"
+      },
+      "answer": "a",
+      "explanation": "ভাষা আন্দোলনে সর্বকনিষ্ঠ শহিদ অহিউল্লাহ (মাত্র ৮/৯ বছর বয়সে)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৩৪",
+        "raw_fact": "ভাষা আন্দোলনে সর্বকনিষ্ঠ শহিদ → অহিউল্লাহ (মাত্র ৮/৯ বছর বয়সে)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_35",
+      "type": "single",
+      "question": "প্রথম শহিদ মিনার নির্মাণ করা হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৪ ফেব্রুয়ারি ১৯৫২",
+        "b": "২৩ ফেব্রুয়ারি ১৯৫২",
+        "c": "২২ ফেব্রুয়ারি ১৯৫২",
+        "d": "২১ ফেব্রুয়ারি ১৯৫৩"
+      },
+      "answer": "b",
+      "explanation": "প্রথম শহিদ মিনার নির্মাণ করা হয় ২৩ ফেব্রুয়ারি ১৯৫২; উদ্বোধন ২৪ ফেব্রুয়ারি ১৯৫২।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৩৫",
+        "raw_fact": "প্রথম শহিদ মিনার নির্মাণ করা হয় → ২৩ ফেব্রুয়ারি ১৯৫২।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_36",
+      "type": "multiple_completion",
+      "question": "প্রথম শহিদ মিনারের স্থপতি ছিলেন—",
+      "statements": [
+        "i. ডা. বদরুল আলম",
+        "ii. ডা. সাঈদ হায়দার",
+        "iii. শিল্পী হামিদুর রহমান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "প্রথম শহিদ মিনারের স্থপতি ডা. বদরুল আলম ও ডা. সাঈদ হায়দার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৩৬",
+        "raw_fact": "প্রথম শহিদ মিনারের স্থপতি → ডা. বদরুল আলম ও ডা. সাঈদ হায়দার।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_37",
+      "type": "single",
+      "question": "প্রথম নির্মাণকৃত শহিদ মিনার উদ্বোধন করা হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৩ ফেব্রুয়ারি ১৯৫২",
+        "b": "২১ ফেব্রুয়ারি ১৯৫৩",
+        "c": "২৪ ফেব্রুয়ারি ১৯৫২",
+        "d": "২২ ফেব্রুয়ারি ১৯৫২"
+      },
+      "answer": "c",
+      "explanation": "প্রথম নির্মাণকৃত শহিদ মিনার উদ্বোধন করা হয় ২৪ ফেব্রুয়ারি ১৯৫২।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৩৭",
+        "raw_fact": "প্রথম নির্মাণকৃত শহিদ মিনার উদ্বোধন করা হয় → ২৪ ফেব্রুয়ারি ১৯৫২।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_38",
+      "type": "single",
+      "question": "বর্তমান কেন্দ্রীয় শহিদ মিনারটি কবে উদ্বোধন করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২১ ফেব্রুয়ারি ১৯৫৩",
+        "b": "২১ ফেব্রুয়ারি ১৯৫৬",
+        "c": "২৪ ফেব্রুয়ারি ১৯৫২",
+        "d": "২১ ফেব্রুয়ারি ১৯৬৩"
+      },
+      "answer": "d",
+      "explanation": "বর্তমান কেন্দ্রীয় শহিদ মিনার ২১ ফেব্রুয়ারি ১৯৬৩ সালে উদ্বোধন করেন শহিদ বরকতের মা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৩৮",
+        "raw_fact": "বর্তমান কেন্দ্রীয় শহিদ মিনারটি উদ্বোধন করেন → ২১ ফেব্রুয়ারি ১৯৬৩ সালে (শহিদ বরকতের মা উদ্বোধন করেন)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_39",
+      "type": "single",
+      "question": "\"ভুলব না, ভুলব না, একুশে ফেব্রুয়ারি\" গানটির গীতিকার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গাজীউল হক",
+        "b": "নিজামুল হক",
+        "c": "আব্দুল লতিফ",
+        "d": "আব্দুল গাফফার চৌধুরী"
+      },
+      "answer": "a",
+      "explanation": "\"ভুলব না, ভুলব না, একুশে ফেব্রুয়ারি\" গানটির গীতিকার গাজীউল হক; সুরকার নিজামুল হক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৩৯",
+        "raw_fact": "\"ভুলব না, ভুলব না, একুশে ফেব্রুয়ারি\"- গানটির গীতিকার → গাজীউল হক।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_40",
+      "type": "single",
+      "question": "\"ভুলব না, ভুলব না, একুশে ফেব্রুয়ারি\" গানটির সুরকার কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গাজীউল হক",
+        "b": "নিজামুল হক",
+        "c": "আলতাফ মাহমুদ",
+        "d": "আব্দুল লতিফ"
+      },
+      "answer": "b",
+      "explanation": "\"ভুলব না, ভুলব না, একুশে ফেব্রুয়ারি\" গানটির সুরকার নিজামুল হক; গীতিকার গাজীউল হক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৪০",
+        "raw_fact": "\"ভুলব না, ভুলব না, একুশে ফেব্রুয়ারি\"- গানটির সুরকার → নিজামুল হক।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_41",
+      "type": "single",
+      "question": "২১ ফেব্রুয়ারি ১৯৫৩ সালে 'কবর' নাটকটি প্রথম কোথায় মঞ্চস্থ হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাংলা একাডেমিতে",
+        "b": "ঢাকা বিশ্ববিদ্যালয়ের কার্জন হলে",
+        "c": "ঢাকা কেন্দ্রীয় কারাগারে",
+        "d": "শিল্পকলা একাডেমিতে"
+      },
+      "answer": "c",
+      "explanation": "'কবর' নাটকটি প্রথম মঞ্চস্থ হয় ২১ ফেব্রুয়ারি ১৯৫৩ ঢাকা কেন্দ্রীয় কারাগারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৪১",
+        "raw_fact": "'কবর' নাটকটি প্রথম মঞ্চস্থ হয় → ২১ ফেব্রুয়ারি ১৯৫৩ (ঢাকা কেন্দ্রীয় কারাগারে)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_42",
+      "type": "multiple_completion",
+      "question": "ইউনেস্কো ২১শে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবসের স্বীকৃতি দেয়—",
+      "statements": [
+        "i. ২০০০ সালের ১৭ নভেম্বর",
+        "ii. ১৯৯৯ সালের ১৭ নভেম্বর",
+        "iii. ৩০ তম অধিবেশনে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ইউনেস্কো ১৯৯৯ সালের ১৭ নভেম্বর ৩০ তম অধিবেশনে এ স্বীকৃতি দেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৪২",
+        "raw_fact": "২১শে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা স্বীকৃতি দেয় → ইউনেস্কো, ১৯৯৯ সালের ১৭ নভেম্বর (৩০ তম অধিবেশনে)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_43",
+      "type": "single",
+      "question": "পূর্ব বাংলা ভাষা কমিটির সভাপতি কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাজী গোলাম মাহবুব",
+        "b": "আবুল কাশেম",
+        "c": "ধীরেন্দ্রনাথ দত্ত",
+        "d": "মাওলানা আকরাম খাঁ"
+      },
+      "answer": "d",
+      "explanation": "পূর্ব বাংলা ভাষা কমিটির সভাপতি ছিলেন মাওলানা আকরাম খাঁ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৪৩",
+        "raw_fact": "পূর্ব বাংলা ভাষা কমিটির সভাপতি ছিলেন → মাওলানা আকরাম খাঁ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_44",
+      "type": "single",
+      "question": "সরকারি উদ্যোগে দেশের বাইরে প্রথম শহীদ মিনার নির্মিত হয় কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টোকিও, জাপান",
+        "b": "লন্ডন, যুক্তরাজ্য",
+        "c": "কলকাতা, ভারত",
+        "d": "সিডনি, অস্ট্রেলিয়া"
+      },
+      "answer": "a",
+      "explanation": "সরকারি উদ্যোগে দেশের বাইরে প্রথম শহীদ মিনার নির্মিত হয় টোকিও, জাপানে (২০০৫)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৪৪",
+        "raw_fact": "সরকারি উদ্যোগে দেশের বাহিরে প্রথম শহীদ মিনার নির্মিত হয় → টোকিও, জাপান (২০০৫)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_45",
+      "type": "single",
+      "question": "একুশের প্রথম চলচ্চিত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আরেক ফাল্গুন",
+        "b": "জীবন থেকে নেয়া",
+        "c": "স্টপ জেনোসাইড",
+        "d": "ওরা ১১ জন"
+      },
+      "answer": "b",
+      "explanation": "একুশের প্রথম চলচ্চিত্র 'জীবন থেকে নেয়া' (জহির রায়হান)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৪৫",
+        "raw_fact": "একুশের প্রথম চলচ্চিত্র → জীবন থেকে নেয়া (জহির রায়হান)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_46",
+      "type": "single",
+      "question": "একুশের প্রথম কবিতা 'কাঁদতে আসিনি ফাঁসির দাবী নিয়ে এসেছি'-এর রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শামসুর রাহমান",
+        "b": "আব্দুল গাফফার চৌধুরী",
+        "c": "মাহবুবুল আলম চৌধুরী",
+        "d": "আল মাহমুদ"
+      },
+      "answer": "c",
+      "explanation": "একুশের প্রথম কবিতা 'কাঁদতে আসিনি ফাঁসির দাবী নিয়ে এসেছি'-এর রচয়িতা মাহবুবুল আলম চৌধুরী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৪৬",
+        "raw_fact": "একুশের প্রথম কবিতা → কাঁদতে আসিনি ফাঁসির দাবী নিয়ে এসেছি, রচয়িতা- মাহবুবুল আলম চৌধুরী।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_47",
+      "type": "single",
+      "question": "বাংলাদেশে 'গণঅভ্যুত্থান দিবস' পালিত হয় কোন দিন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০ জানুয়ারি",
+        "b": "১৮ ফেব্রুয়ারি",
+        "c": "২২ ফেব্রুয়ারি",
+        "d": "২৪ জানুয়ারি"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশে গণঅভ্যুত্থান দিবস পালিত হয় ২৪ জানুয়ারি। ২০ জানুয়ারি শহিদ আসাদ দিবস, ১৮ ফেব্রুয়ারি শহিদ ড. শামসুজ্জোহা দিবস।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৪৭",
+        "raw_fact": "বাংলাদেশে \"গণঅভ্যুত্থান দিবস\" পালিত হয় → ২৪ জানুয়ারি (শহিদ আসাদ দিবস)। [MAT: 23-24]",
+        "section": null,
+        "author": null,
+        "correction": "২৪ জানুয়ারি গণঅভ্যুত্থান দিবস। শহিদ আসাদ দিবস ২০ জানুয়ারি (আসাদ ২০ জানুয়ারি ১৯৬৯ শহিদ হন)।"
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_48",
+      "type": "single",
+      "question": "১৯৬৯ সালের ১৫ ফেব্রুয়ারি বিচারাধীন অবস্থায় পাকিস্তানিরা জেলখানায় কাকে নির্মমভাবে হত্যা করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সার্জেন্ট জহুরুল হক",
+        "b": "ড. শামসুজ্জোহা",
+        "c": "আসাদুজ্জামান আসাদ",
+        "d": "মতিউর রহমান"
+      },
+      "answer": "a",
+      "explanation": "১৯৬৯ সালের ১৫ ফেব্রুয়ারি বিচারাধীন অবস্থায় সার্জেন্ট জহুরুল হককে জেলখানায় হত্যা করা হয়।",
+      "exam_tags": [
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৪৮",
+        "raw_fact": "১৯৬৯ সালের ১৫ ফেব্রুয়ারি বিচারাধীন থাকা অবস্থায় অত্যন্ত নিষ্ঠুরভাবে জেলখানায় পাকিস্তানিরা হত্যা করে → সার্জেন্ট জহুরুল হককে। [DAT: 10-11]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_49",
+      "type": "single",
+      "question": "আসাদুজ্জামান আসাদ পুলিশের গুলিতে শহিদ হন কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৪ জানুয়ারি ১৯৬৯",
+        "b": "২০ জানুয়ারি ১৯৬৯",
+        "c": "১৫ ফেব্রুয়ারি ১৯৬৯",
+        "d": "১৮ ফেব্রুয়ারি ১৯৬৯"
+      },
+      "answer": "b",
+      "explanation": "আসাদুজ্জামান আসাদ ২০ জানুয়ারি ১৯৬৯ পুলিশের গুলিতে শহিদ হন।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৪৯",
+        "raw_fact": "আসাদুজ্জামান আসাদ পুলিশের গুলিতে শহিদ হন → ২০ জানুয়ারি ১৯৬৯। [BCS: 47th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_50",
+      "type": "single",
+      "question": "১৯৫৪ সালের যুক্তফ্রন্ট নির্বাচনে যুক্তফ্রন্ট কতটি আসনে জয়ী হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৩৭ টি",
+        "b": "২১৫ টি",
+        "c": "২২৩ টি",
+        "d": "২২৮ টি"
+      },
+      "answer": "c",
+      "explanation": "১৯৫৪ সালের নির্বাচনে যুক্তফ্রন্ট ২২৩টি আসনে জয়ী হয়।",
+      "exam_tags": [
+        "BCS: 46th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৫০",
+        "raw_fact": "১৯৫৪ সালের যুক্তফ্রন্ট নির্বাচনে যুক্তফ্রন্ট জয়ী হয় → ২২৩ টি আসনে। [BCS: 46th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_51",
+      "type": "single",
+      "question": "কাগমারি সম্মেলন (১৯৫৭) কোথায় অনুষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাহোরে",
+        "b": "রোজ গার্ডেনে",
+        "c": "পল্টন ময়দানে",
+        "d": "সন্তোষে"
+      },
+      "answer": "d",
+      "explanation": "কাগমারি সম্মেলন ১৯৫৭ সালে সন্তোষে অনুষ্ঠিত হয়।",
+      "exam_tags": [
+        "BCS: 41st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৫১",
+        "raw_fact": "কাগমারি সম্মেলন অনুষ্ঠিত হয় → সন্তোষে (১৯৫৭)। [BCS: 41st]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_52",
+      "type": "single",
+      "question": "আগরতলা ষড়যন্ত্র মামলার আসামি ছিলেন কতজন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩৫ জন",
+        "b": "৩৪ জন",
+        "c": "৩৬ জন",
+        "d": "৩০ জন"
+      },
+      "answer": "a",
+      "explanation": "আগরতলা ষড়যন্ত্র মামলার আসামি ছিলেন ৩৫ জন।",
+      "exam_tags": [
+        "BCS: 40th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৫২",
+        "raw_fact": "আগরতলা ষড়যন্ত্র মামলার আসামি ছিলেন → ৩৫ জন। [BCS: 40th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_53",
+      "type": "single",
+      "question": "১৯৫৪ সালের পূর্ববাংলা প্রাদেশিক পরিষদ নির্বাচনে যুক্ত ছিলেন না কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এ কে ফজলুল হক",
+        "b": "নবাব স্যার সলিমুল্লাহ",
+        "c": "মওলানা ভাসানী",
+        "d": "হোসেন শহিদ সোহরাওয়ার্দী"
+      },
+      "answer": "b",
+      "explanation": "১৯৫৪ সালের পূর্ববাংলা প্রাদেশিক পরিষদ নির্বাচনে নবাব স্যার সলিমুল্লাহ যুক্ত ছিলেন না।",
+      "exam_tags": [
+        "BCS: 38th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৫৩",
+        "raw_fact": "১৯৫৪ সালের পূর্ববাংলা প্রাদেশিক পরিষদ নির্বাচনে যুক্ত ছিলেন না → নবাব স্যার সলিমুল্লাহ। [BCS: 38th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_54",
+      "type": "single",
+      "question": "যুক্তফ্রন্টের ২১ দফার ১ নং দফা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পূর্ব বাংলাকে পূর্ণ স্বায়ত্তশাসন প্রদান",
+        "b": "বিনা ক্ষতিপূরণে জমিদারি প্রথা উচ্ছেদ",
+        "c": "বাংলাকে পাকিস্তানের অন্যতম রাষ্ট্রভাষা করা",
+        "d": "২১ ফেব্রুয়ারিকে শহিদ দিবস ও সরকারি ছুটি ঘোষণা"
+      },
+      "answer": "c",
+      "explanation": "২১ দফার ১ নং দফা ছিল বাংলাকে পাকিস্তানের অন্যতম রাষ্ট্রভাষা করা।",
+      "exam_tags": [
+        "BCS: 28th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৫৪",
+        "raw_fact": "২১ দফার ১ নং দফা → বাংলাকে পাকিস্তানের অন্যতম রাষ্ট্রভাষা করা। [BCS: 28th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_55",
+      "type": "single",
+      "question": "যুক্তফ্রন্ট গঠিত হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪ ডিসেম্বর ১৯৫৪",
+        "b": "৫ ডিসেম্বর ১৯৫৩",
+        "c": "৩ ডিসেম্বর ১৯৫৫",
+        "d": "৪ ডিসেম্বর ১৯৫৩"
+      },
+      "answer": "d",
+      "explanation": "যুক্তফ্রন্ট গঠিত হয় ১৯৫৩ সালের ৪ ডিসেম্বর; নির্বাচন হয় ১৯৫৪ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৫৫",
+        "raw_fact": "যুক্তফ্রন্ট গঠিত হয় → ১৯৫৩ সালের ৪ ডিসেম্বর, নির্বাচন হয় ১৯৫৪।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_56",
+      "type": "single",
+      "question": "যুক্তফ্রন্টের ২১ দফার খসড়া প্রণয়ন করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আবুল মনসুর আহমদ",
+        "b": "আবুল কাশেম",
+        "c": "আবুল হাশিম",
+        "d": "তাজউদ্দীন আহমদ"
+      },
+      "answer": "a",
+      "explanation": "যুক্তফ্রন্টের ২১ দফার খসড়া প্রণয়ন করেন আবুল মনসুর আহমদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৫৬",
+        "raw_fact": "যুক্তফ্রন্টের ২১ দফার খসড়া প্রণয়ন করেন → আবুল মনসুর আহমদ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_57",
+      "type": "single",
+      "question": "যুক্তফ্রন্টে রাজনৈতিক দলের সংখ্যা কত ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তিন",
+        "b": "চার",
+        "c": "পাঁচ",
+        "d": "ছয়"
+      },
+      "answer": "b",
+      "explanation": "যুক্তফ্রন্টে রাজনৈতিক দলের সংখ্যা ছিল চার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৫৭",
+        "raw_fact": "যুক্তফ্রন্টে রাজনৈতিক দলের সংখ্যা → চার।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_58",
+      "type": "single",
+      "question": "১৯৫৪ সালে যুক্তফ্রন্টের নির্বাচনের পর পূর্ব বাংলার মুখ্যমন্ত্রী হয়েছিলেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খাজা নাজিমুদ্দীন",
+        "b": "হোসেন শহিদ সোহরাওয়ার্দী",
+        "c": "এ কে ফজলুল হক",
+        "d": "আতাউর রহমান খান"
+      },
+      "answer": "c",
+      "explanation": "১৯৫৪ সালের নির্বাচনের পর পূর্ব বাংলার মুখ্যমন্ত্রী হন এ কে ফজলুল হক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৫৮",
+        "raw_fact": "১৯৫৪ সালে যুক্তফ্রন্টের নির্বাচনের পর পূর্ব বাংলার মুখ্যমন্ত্রী হয়েছিলেন → এ কে ফজলুল হক।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_59",
+      "type": "single",
+      "question": "কত সালে পূর্ব বাংলার নাম পূর্ব পাকিস্তান রাখা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৫৪",
+        "b": "১৯৫৮",
+        "c": "১৯৪৭",
+        "d": "১৯৫৬"
+      },
+      "answer": "d",
+      "explanation": "১৯৫৬ সালে পূর্ব বাংলার নাম পূর্ব পাকিস্তান রাখা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৫৯",
+        "raw_fact": "পূর্ব বাংলার নাম যে সালে পূর্ব পাকিস্তান রাখা হয় → ১৯৫৬।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_60",
+      "type": "single",
+      "question": "ঐতিহাসিক 'কাগমারি সম্মেলন' (১৯৫৭)-এর নেতৃত্ব দেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মওলানা ভাসানী",
+        "b": "শেখ মুজিবুর রহমান",
+        "c": "হোসেন শহিদ সোহরাওয়ার্দী",
+        "d": "এ কে ফজলুল হক"
+      },
+      "answer": "a",
+      "explanation": "কাগমারি সম্মেলন (১৯৫৭)-এর নেতৃত্ব দেন মওলানা ভাসানী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৬০",
+        "raw_fact": "ঐতিহাসিক 'কাগমারি সম্মেলন' (১৯৫৭) এর নেতৃত্বে দেন → মওলানা ভাসানী।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_61",
+      "type": "single",
+      "question": "পাকিস্তানের প্রথম প্রেসিডেন্ট কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আইয়ুব খান",
+        "b": "ইস্কান্দার মীর্জা",
+        "c": "লিয়াকত আলী খান",
+        "d": "ইয়াহিয়া খান"
+      },
+      "answer": "b",
+      "explanation": "পাকিস্তানের প্রথম প্রেসিডেন্ট ছিলেন ইস্কান্দার মীর্জা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৬১",
+        "raw_fact": "পাকিস্তানের প্রথম প্রেসিডেন্ট ছিলেন → ইস্কান্দার মীর্জা।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_62",
+      "type": "single",
+      "question": "পাকিস্তানে প্রথম সামরিক শাসন জারি হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৫৬",
+        "b": "১৯৬২",
+        "c": "১৯৫৮",
+        "d": "১৯৬৯"
+      },
+      "answer": "c",
+      "explanation": "পাকিস্তানে প্রথম সামরিক শাসন জারি হয় ১৯৫৮ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৬২",
+        "raw_fact": "পাকিস্তানে প্রথম সামরিক শাসন জারি হয় → ১৯৫৮ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_63",
+      "type": "single",
+      "question": "পাকিস্তানে মৌলিক গণতন্ত্র চালু করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইয়াহিয়া খান",
+        "b": "ইস্কান্দার মীর্জা",
+        "c": "জুলফিকার আলী ভুট্টো",
+        "d": "আইয়ুব খান"
+      },
+      "answer": "d",
+      "explanation": "মৌলিক গণতন্ত্র চালু করেন আইয়ুব খান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৬৩",
+        "raw_fact": "মৌলিক গণতন্ত্র চালু করেন → আইয়ুব খান।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_64",
+      "type": "single",
+      "question": "আগরতলা ষড়যন্ত্র মামলা দায়ের করা হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জানুয়ারি ১৯৬৮",
+        "b": "ফেব্রুয়ারি ১৯৬৯",
+        "c": "জানুয়ারি ১৯৬৯",
+        "d": "জুন ১৯৬৬"
+      },
+      "answer": "a",
+      "explanation": "আগরতলা ষড়যন্ত্র মামলা দায়ের করা হয় জানুয়ারি ১৯৬৮ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৬৪",
+        "raw_fact": "আগরতলা ষড়যন্ত্র মামলা দায়ের করা হয় → জানুয়ারি ১৯৬৮।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_65",
+      "type": "single",
+      "question": "আগরতলা মামলা প্রত্যাহার করা হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৫ ফেব্রুয়ারি ১৯৬৯",
+        "b": "২২ ফেব্রুয়ারি ১৯৬৯",
+        "c": "১৮ ফেব্রুয়ারি ১৯৬৯",
+        "d": "২৪ জানুয়ারি ১৯৬৯"
+      },
+      "answer": "b",
+      "explanation": "আগরতলা মামলা প্রত্যাহার করা হয় ২২ ফেব্রুয়ারি ১৯৬৯।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৬৫",
+        "raw_fact": "আগরতলা মামলা প্রত্যাহার করা হয় → ২২ ফেব্রুয়ারি ১৯৬৯।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_66",
+      "type": "single",
+      "question": "১৯৬৯ সালে সর্বদলীয় ছাত্রসংগ্রাম পরিষদের কর্মসূচি কোনটি ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬ দফা",
+        "b": "২১ দফা",
+        "c": "১১ দফা",
+        "d": "৮ দফা"
+      },
+      "answer": "c",
+      "explanation": "১৯৬৯ সালে সর্বদলীয় ছাত্রসংগ্রাম পরিষদের কর্মসূচি ছিল ১১ দফা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৬৬",
+        "raw_fact": "১৯৬৯ সালে সর্বদলীয় ছাত্রসংগ্রাম পরিষদের কর্মসূচি ছিল → ১১ দফা।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_67",
+      "type": "single",
+      "question": "'আসাদের শার্ট' কবিতাটির রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আল মাহমুদ",
+        "b": "নির্মলেন্দু গুণ",
+        "c": "হেলাল হাফিজ",
+        "d": "শামসুর রাহমান"
+      },
+      "answer": "d",
+      "explanation": "'আসাদের শার্ট' কবিতাটির রচয়িতা শামসুর রাহমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৬৭",
+        "raw_fact": "'আসাদের শার্ট' কবিতাটির রচয়িতা → শামসুর রাহমান।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_68",
+      "type": "single",
+      "question": "আসাদ গেট কোন ঘটনার স্মৃতি রক্ষার্থে নির্মিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৬৯ সালের গণ-অভ্যুত্থান",
+        "b": "১৯৫২ সালের ভাষা আন্দোলন",
+        "c": "১৯৬২ সালের শিক্ষা আন্দোলন",
+        "d": "১৯৬৬ সালের ছয় দফা আন্দোলন"
+      },
+      "answer": "a",
+      "explanation": "আসাদ গেট ১৯৬৯ সালের গণ-অভ্যুত্থানের স্মৃতি রক্ষার্থে নির্মিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৬৮",
+        "raw_fact": "আসাদ গেট যে স্মৃতি রক্ষার্থে নির্মিত → ১৯৬৯ সালের গণ-অভ্যুত্থান।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_69",
+      "type": "single",
+      "question": "উনসত্তরের গণ-অভ্যুত্থানের পটভূমিতে রচিত উপন্যাস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খোয়াবনামা",
+        "b": "চিলেকোঠার সেপাই",
+        "c": "আরেক ফাল্গুন",
+        "d": "হাঙর নদী গ্রেনেড"
+      },
+      "answer": "b",
+      "explanation": "উনসত্তরের গণ-অভ্যুত্থানের পটভূমিতে রচিত উপন্যাস 'চিলেকোঠার সেপাই'।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৬৯",
+        "raw_fact": "উনসত্তরের গণ-অভ্যুত্থানের পটভূমিতে রচিত উপন্যাস → চিলেকোঠার সেপাই।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_70",
+      "type": "single",
+      "question": "ড. শামসুজ্জোহাকে হত্যা করা হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৫ ফেব্রুয়ারি ১৯৬৯",
+        "b": "২২ ফেব্রুয়ারি ১৯৬৯",
+        "c": "১৮ ফেব্রুয়ারি ১৯৬৯",
+        "d": "২০ জানুয়ারি ১৯৬৯"
+      },
+      "answer": "c",
+      "explanation": "ড. শামসুজ্জোহাকে হত্যা করা হয় ১৮ ফেব্রুয়ারি ১৯৬৯।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৭০",
+        "raw_fact": "ড. শামসুজ্জোহাকে হত্যা করা হয় → ১৮ ফেব্রুয়ারি ১৯৬৯।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_71",
+      "type": "single",
+      "question": "বাংলাদেশের স্বাধিকার আন্দোলনের (৬৯-এর গণঅভ্যুত্থান) প্রথম শহীদ বুদ্ধিজীবী কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুনীর চৌধুরী",
+        "b": "ড. গোবিন্দ চন্দ্র দেব",
+        "c": "জ্যোতির্ময় গুহঠাকুরতা",
+        "d": "অধ্যাপক ড. শামসুজ্জোহা"
+      },
+      "answer": "d",
+      "explanation": "রাজশাহী বিশ্ববিদ্যালয়ের প্রক্টর অধ্যাপক ড. শামসুজ্জোহা ১৮ ফেব্রুয়ারি ১৯৬৯ সালে শহীদ হন; তিনি স্বাধিকার আন্দোলনের প্রথম শহীদ বুদ্ধিজীবী। মুনীর চৌধুরী, ড. গোবিন্দ চন্দ্র দেব ও জ্যোতির্ময় গুহঠাকুরতা শহীদ হন ১৯৭১ সালে। (বইয়ে 'মুক্তিযুদ্ধের প্রথম শহীদ বুদ্ধিজীবী' লেখা আছে।)",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৭১",
+        "raw_fact": "মুক্তিযুদ্ধের প্রথম শহীদ বুদ্ধিজীবী → অধ্যাপক ড. শামসুজ্জোহা।",
+        "section": null,
+        "author": null,
+        "correction": "ড. শামসুজ্জোহা ১৮ ফেব্রুয়ারি ১৯৬৯ সালে ৬৯-এর গণঅভ্যুত্থানের সময় শহীদ হন। তিনি স্বাধিকার আন্দোলনের প্রথম শহীদ বুদ্ধিজীবী; ১৯৭১ সালের মুক্তিযুদ্ধের সময়কার শহীদ নন।"
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_72",
+      "type": "single",
+      "question": "পূর্ব পাকিস্তানের নাম 'বাংলাদেশ' হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫ ডিসেম্বর ১৯৬৯",
+        "b": "৫ ডিসেম্বর ১৯৬৮",
+        "c": "২৩ ফেব্রুয়ারি ১৯৬৯",
+        "d": "৫ ডিসেম্বর ১৯৭০"
+      },
+      "answer": "a",
+      "explanation": "পূর্ব পাকিস্তানের নাম বাংলাদেশ হয় ৫ ডিসেম্বর ১৯৬৯।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৭২",
+        "raw_fact": "পূর্ব পাকিস্তানের নাম বাংলাদেশ হয় → ৫ ডিসেম্বর ১৯৬৯।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_73",
+      "type": "single",
+      "question": "কোন কমিশনের রিপোর্ট প্রকাশের পর ১৯৬২ সালে শিক্ষা আন্দোলন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হামুদুর রহমান শিক্ষা কমিশন",
+        "b": "শরিফ শিক্ষা কমিশন",
+        "c": "আতাউর রহমান খান শিক্ষা কমিশন",
+        "d": "কুদরাত-এ-খুদা শিক্ষা কমিশন"
+      },
+      "answer": "b",
+      "explanation": "শরিফ শিক্ষা কমিশনের রিপোর্ট প্রকাশের পর ১৯৬২ সালে শিক্ষা আন্দোলন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৭৩",
+        "raw_fact": "যে কমিশনের রিপোর্ট প্রকাশের পর শিক্ষা আন্দোলন হয় → ১৯৬২ সালে শরিফ শিক্ষা কমিশন।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_74",
+      "type": "multiple_completion",
+      "question": "১৯৬২ সালের শিক্ষা আন্দোলনে শহিদ হন—",
+      "statements": [
+        "i. ওয়াহিউল্লাহ",
+        "ii. আসাদুজ্জামান আসাদ",
+        "iii. বাবুল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "১৯৬২ সালের শিক্ষা আন্দোলনে শহিদ হন ওয়াহিউল্লাহ, মোস্তাফা ও বাবুল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 10,
+        "book_page": 314,
+        "fact_no": "৭৪",
+        "raw_fact": "১৯৬২ শিক্ষা আন্দোলনে শহিদ → ওয়াহিউল্লাহ, মোস্তাফা ও বাবুল।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_T01",
+      "type": "multiple_completion",
+      "question": "ভাষা আন্দোলন প্রসঙ্গে—",
+      "statements": [
+        "i. ভাষা আন্দোলনের প্রেক্ষিতে গড়ে ওঠা প্রথম সংগঠন তমদ্দুন মজলিস",
+        "ii. ভাষা আন্দোলনের ফলে সৃষ্ট প্রথম প্রতিষ্ঠান বাংলা একাডেমি",
+        "iii. বাংলা একাডেমি প্রতিষ্ঠিত হয় ৩ ডিসেম্বর, ১৯৫৫"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ভাষা আন্দোলনের প্রেক্ষিতে গড়ে ওঠা প্রথম সংগঠন তমদ্দুন মজলিস (সেপ্টেম্বর ১৯৪৭; সূত্রভেদে ১ বা ২ সেপ্টেম্বর)। ভাষা আন্দোলনের ফলে সৃষ্ট প্রথম প্রতিষ্ঠান বাংলা একাডেমি (৩ ডিসেম্বর, ১৯৫৫)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "book_page": 315,
+        "fact_no": "T-01",
+        "raw_fact": "ভাষা আন্দোলনের প্রেক্ষিতে গড়ে উঠা প্রথম সংগঠন তমদ্দুন মজলিস (২ সেপ্টেম্বর, ১৯৪৭)। আর ভাষা আন্দোলনের ফলে সৃষ্ট প্রথম প্রতিষ্ঠান বাংলা একাডেমি (৩ ডিসেম্বর, ১৯৫৫)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": "তমদ্দুন মজলিসের প্রতিষ্ঠার তারিখ সূত্রভেদে ১ বা ২ সেপ্টেম্বর ১৯৪৭; এই বইয়েরই ১৩ নং তথ্যে ১ সেপ্টেম্বর লেখা আছে।"
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_T02",
+      "type": "single",
+      "question": "২১ ফেব্রুয়ারি আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে প্রথম উদযাপন করা হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৯৯",
+        "b": "২০০১",
+        "c": "২০০০",
+        "d": "১৯৯৮"
+      },
+      "answer": "c",
+      "explanation": "ইউনেস্কো ১৯৯৯ সালের ১৭ নভেম্বর স্বীকৃতি দিলেও দিবসটি প্রথম উদযাপিত হয় ২০০০ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "book_page": 315,
+        "fact_no": "T-02",
+        "raw_fact": "ইউনেস্কো ২১ ফেব্রুয়ারিকে আর্ন্তজাতিক মাতৃভাষা দিবস হিসেবে স্বীকৃতি দেয় ১৯৯৯ সালের ১৭ নভেম্বর। কিন্তু ২১ ফেব্রুয়ারি আর্ন্তজাতিক মাতৃভাষা দিবস হিসেবে প্রথম উদযাপন করা হয় ২০০০ সালে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_T03",
+      "type": "single",
+      "question": "পাকিস্তান জাতীয় পরিষদ উর্দুর পাশাপাশি বাংলাকে রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৯ মে ১৯৫৪",
+        "b": "২৯ ফেব্রুয়ারি ১৯৫৬",
+        "c": "২১ ফেব্রুয়ারি ১৯৫৩",
+        "d": "১৬ ফেব্রুয়ারি ১৯৫৬"
+      },
+      "answer": "d",
+      "explanation": "পাকিস্তান জাতীয় পরিষদ ১৬ ফেব্রুয়ারি ১৯৫৬ স্বীকৃতি দেয়; গণপরিষদ দেয় ৯ মে ১৯৫৪।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "book_page": 315,
+        "fact_no": "T-03",
+        "raw_fact": "পাকিস্তান গণপরিষদ বাংলাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেয় ১৯৫৪ সালের ৯ মে। আর পাকিস্তান জাতীয় পরিষদ উর্দুর পাশাপাশি বাংলাকে রাষ্ট্রভাষা হিসেবে স্বীকৃতি দেয় ১৯৫৬ সালের ১৬ ফেব্রুয়ারি, (সাংবিধানিক স্বীকৃতি ১৯৫৬ সালের ২৯ ফেব্রুয়ারি)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_T04",
+      "type": "multiple_completion",
+      "question": "ভাষা দিবস প্রসঙ্গে—",
+      "statements": [
+        "i. আন্তর্জাতিক মাতৃভাষা দিবস ২১শে ফেব্রুয়ারি",
+        "ii. বাঙালির প্রথম ভাষা দিবস ছিল ১১ মার্চ",
+        "iii. ১১ মার্চ ভাষা দিবস হিসেবে পালিত হতো ১৯৫৩ থেকে ১৯৫৬ সময়কালে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "আন্তর্জাতিক মাতৃভাষা দিবস ২১শে ফেব্রুয়ারি; বাঙালির প্রথম ভাষা দিবস ১১ মার্চ (১৯৪৮ থেকে ১৯৫২ পর্যন্ত)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "book_page": 315,
+        "fact_no": "T-04",
+        "raw_fact": "আর্ন্তজাতিক মাতৃভাষা দিবস ২১ শে ফেব্রুয়ারি। কিন্তু বাঙালির প্রথম ভাষা দিবস ছিল ১১ মার্চ (১৯৪৮ থেকে ১৯৫২ পর্যন্ত সময়কালে)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_T05",
+      "type": "multiple_completion",
+      "question": "'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি' গানটির—",
+      "statements": [
+        "i. গীতিকার আবদুল গাফফার চৌধুরী",
+        "ii. প্রথম সুরকার আলতাফ মাহমুদ",
+        "iii. বর্তমান সুরকার আলতাফ মাহমুদ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "গানটির গীতিকার আবদুল গাফফার চৌধুরী; প্রথম সুরকার আব্দুল লতিফ, বর্তমান সুরকার আলতাফ মাহমুদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "book_page": 315,
+        "fact_no": "T-05",
+        "raw_fact": "গীতিকার আবদুল গাফফার চৌধুরীর 'আমার ভাইয়ের রক্তের রাঙানো একুশে ফেব্রুয়ারি ...' গানটির প্রথম সুরকার- আব্দুল লতিফ এবং বর্তমান সুরকার আলতাফ মাহমুদ।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_T06",
+      "type": "single",
+      "question": "'জুলাই গণঅভ্যুত্থান দিবস' পালিত হয় কোন দিন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫ আগস্ট",
+        "b": "১৬ জুলাই",
+        "c": "২৪ জানুয়ারি",
+        "d": "২০ জানুয়ারি"
+      },
+      "answer": "a",
+      "explanation": "৫ আগস্ট 'জুলাই গণঅভ্যুত্থান দিবস'; ২৪ জানুয়ারি গণঅভ্যুত্থান দিবস ও ২০ জানুয়ারি শহীদ আসাদ দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "book_page": 315,
+        "fact_no": "T-06",
+        "raw_fact": "২০ জানুয়ারি- শহীদ আসাদ দিবস; ২৪ জানুয়ারি গণঅভ্যুত্থান দিবস। আর ৫ আগস্ট 'জুলাই গণঅভ্যুত্থান দিবস'।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_T07",
+      "type": "multiple_completion",
+      "question": "ঢাকা বিশ্ববিদ্যালয়ের উপাচার্য প্রসঙ্গে—",
+      "statements": [
+        "i. ভাষা আন্দোলনের সময় উপাচার্য ছিলেন বিচারপতি আবু সাঈদ চৌধুরী",
+        "ii. ভাষা আন্দোলনের সময় উপাচার্য ছিলেন ড. সৈয়দ মোয়াজ্জেম হোসেন",
+        "iii. মুক্তিযুদ্ধের প্রাক্কালে উপাচার্য ছিলেন বিচারপতি আবু সাঈদ চৌধুরী"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ভাষা আন্দোলনের সময় ঢাবির উপাচার্য ছিলেন ড. সৈয়দ মোয়াজ্জেম হোসেন। মুক্তিযুদ্ধের প্রাক্কালে (মার্চ ১৯৭১ পর্যন্ত) ছিলেন বিচারপতি আবু সাঈদ চৌধুরী, যিনি প্রতিবাদে পদত্যাগ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "book_page": 315,
+        "fact_no": "T-07",
+        "raw_fact": "ভাষা আন্দোলনের সময় ঢাবির ভিসি ছিলেন ড. সৈয়দ মোয়াজ্জেম হোসেন। কিন্তু মুক্তিযুদ্ধের সময় ঢাবির ভিসি ছিলেন বিচারপতি আবু সাঈদ চৌধুরী।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": "আবু সাঈদ চৌধুরী ছিলেন মুক্তিযুদ্ধের প্রাক্কালে (মার্চ ১৯৭১ পর্যন্ত) ঢাবির উপাচার্য; তিনি প্রতিবাদে পদত্যাগ করেন। যুদ্ধের বেশিরভাগ সময় উপাচার্য ছিলেন ড. সৈয়দ সাজ্জাদ হোসায়েন।"
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_T08",
+      "type": "multiple_completion",
+      "question": "মুখ্যমন্ত্রী প্রসঙ্গে—",
+      "statements": [
+        "i. অবিভক্ত বাংলার প্রথম মুখ্যমন্ত্রী এ.কে. ফজলুল হক",
+        "ii. পূর্ব বাংলার প্রথম মুখ্যমন্ত্রী হোসেন শহিদ সোহরাওয়ার্দী",
+        "iii. অবিভক্ত বাংলার সর্বশেষ মুখ্যমন্ত্রী হোসেন শহিদ সোহরাওয়ার্দী"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "অবিভক্ত বাংলার প্রথম মুখ্যমন্ত্রী এ.কে. ফজলুল হক (১৯৩৭), সর্বশেষ হোসেন শহিদ সোহরাওয়ার্দী; পূর্ব বাংলার প্রথম মুখ্যমন্ত্রী খাজা নাজিমুদ্দীন (১৯৪৭)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "book_page": 315,
+        "fact_no": "T-08",
+        "raw_fact": "অবিভক্ত বাংলার প্রথম মুখ্যমন্ত্রী ছিলেন শেরে বাংলা এ.কে. ফজলুল হক (১৯৩৭)। আর পূর্ব বাংলায় প্রথম মুখ্যমন্ত্রী ছিলেন খাজা নাজিমুদ্দীন (১৯৪৭)। অন্যদিকে অবিভক্ত বাংলার সর্বশেষ মুখ্যমন্ত্রী হোসেন শহিদ সোহরাওয়ার্দী।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_T09",
+      "type": "single",
+      "question": "বাংলা একাডেমি প্রাঙ্গণের বইমেলার নাম 'অমর একুশে গ্রন্থমেলা' করা হয় কত সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭৮",
+        "b": "১৯৮৪",
+        "c": "১৯৭২",
+        "d": "১৯৮৮"
+      },
+      "answer": "b",
+      "explanation": "বইমেলার সূচনা ১৯৭৮ সালে হলেও 'অমর একুশে গ্রন্থমেলা' নামকরণ করা হয় ১৯৮৪ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "book_page": 315,
+        "fact_no": "T-09",
+        "raw_fact": "বাংলা একাডেমি প্রাঙ্গনে বইমেলার সূচনা হয় ১৯৭৮ সালে। কিন্তু 'অমর একুশে গ্রন্থমেলা' নামকরণ করা হয় ১৯৮৪ সালে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_T10",
+      "type": "multiple_completion",
+      "question": "৬ দফা প্রসঙ্গে—",
+      "statements": [
+        "i. ৬ দফা ঘোষণা করা হয় ১৯৬৬ সালের ৫ ফেব্রুয়ারি",
+        "ii. আনুষ্ঠানিকভাবে ৬ দফা ঘোষণা করা হয় ১৯৬৬ সালের ২৩ মার্চ",
+        "iii. ৬ দফা দিবস হিসেবে পালিত হয় ৭ জুন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "৬ দফা প্রথম উত্থাপিত হয় ৫ ফেব্রুয়ারি ১৯৬৬ (লাহোরে), আনুষ্ঠানিকভাবে ঘোষণা করা হয় ২৩ মার্চ ১৯৬৬। ৬ দফা দিবস ৭ জুন। (বইয়ে '২ মার্চ' ছাপা হয়েছে, যা ছাপার ভুল।)",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "book_page": 315,
+        "fact_no": "T-10",
+        "raw_fact": "৬ দফা ঘোষণা করা হয় ১৯৬৬ সালের ৫ ফেব্রুয়ারি। কিন্তু আনুষ্ঠানিকভাবে ৬ দফা ঘোষণা করা হয় ১৯৬৬ সালের ২ মার্চ। তবে ৬ দফা দিবস হিসেবে পালিত হয় ৭ জুন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": "বইয়ে '২ মার্চ' ছাপা হয়েছে, সঠিক হবে ২৩ মার্চ ১৯৬৬। ৫ ফেব্রুয়ারি ১৯৬৬ লাহোরে ৬ দফা প্রথম উত্থাপিত হয়; ২৩ মার্চ ১৯৬৬ আনুষ্ঠানিকভাবে ঘোষণা করা হয়।"
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_T11",
+      "type": "multiple_completion",
+      "question": "গণঅভ্যুত্থানের প্রথম শহীদ প্রসঙ্গে—",
+      "statements": [
+        "i. ৬৯-এর গণঅভ্যুত্থানের প্রথম শহীদ সার্জেন্ট জহুরুল হক",
+        "ii. জুলাই গণঅভ্যুত্থানের প্রথম শহীদ আবু সাঈদ",
+        "iii. আবু সাঈদ শহীদ হন ১৬ জুলাই ২০২৪"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "৬৯-এর গণঅভ্যুত্থানের প্রথম শহীদ আসাদ (২০ জানুয়ারি ১৯৬৯); জুলাই গণঅভ্যুত্থানের প্রথম শহীদ আবু সাঈদ (১৬ জুলাই ২০২৪)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "book_page": 315,
+        "fact_no": "T-11",
+        "raw_fact": "৬৯ এর গণঅভ্যুত্থানের প্রথম শহীদ 'শহীদ আসাদ' (২০ জানুয়ারি ১৯৬৯) এবং জুলাই গণঅভ্যুত্থানের প্রথম শহীদ 'শহীদ আবু সাঈদ' (১৬ জুলাই ২০২৪)",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_T12",
+      "type": "multiple_completion",
+      "question": "যুক্তফ্রন্ট প্রসঙ্গে—",
+      "statements": [
+        "i. যুক্তফ্রন্টের প্রধান রাজনৈতিক দল ছিল কৃষক-শ্রমিক পার্টি",
+        "ii. যুক্তফ্রন্টের মুখ্যমন্ত্রী ছিলেন শেরে বাংলা এ.কে. ফজলুল হক",
+        "iii. এ.কে. ফজলুল হক ছিলেন কৃষক-শ্রমিক পার্টির নেতা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "যুক্তফ্রন্টের প্রধান দল আওয়ামী মুসলিম লীগ; মুখ্যমন্ত্রী কৃষক-শ্রমিক পার্টির নেতা এ.কে. ফজলুল হক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "book_page": 315,
+        "fact_no": "T-12",
+        "raw_fact": "যুক্তফ্রন্টের প্রধান রাজনৈতিক দল ছিল আওয়ামী মুসলিমলীগ। কিন্তু মুখ্যমন্ত্রী ছিলেন কৃষক-শ্রমিক পার্টির নেতা শেরে বাংলা এ.কে. ফজলুল হক।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch04_T13",
+      "type": "single",
+      "question": "পূর্ব বাংলার প্রথম গভর্নর কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্যার ফ্রেডরিক বারোজ",
+        "b": "ইস্কান্দার মীর্জা",
+        "c": "ফ্রেডরিক চালমার্স বোর্ন",
+        "d": "লর্ড মাউন্টব্যাটেন"
+      },
+      "answer": "c",
+      "explanation": "পূর্ব বাংলার প্রথম গভর্নর ফ্রেডরিক চালমার্স বোর্ন; অবিভক্ত বাংলার শেষ গভর্নর স্যার ফ্রেডরিক বারোজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 11,
+        "book_page": 315,
+        "fact_no": "T-13",
+        "raw_fact": "অবিভক্ত বাংলার শেষ গভর্নর ছিলেন স্যার ফ্রেডরিক বারোজ। আর পূর্ব বাংলার প্রথম গভর্নর ছিলেন ফ্রেডরিক চালমার্স বোর্ন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

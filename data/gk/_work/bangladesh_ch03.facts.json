@@ -1,0 +1,844 @@
+{
+ "chapter_id": "bangladesh_ch03",
+ "chapter_title": "ইউরোপীয়দের আগমন ও ব্রিটিশ শাসন",
+ "paper": "বাংলাদেশ বিষয়াবলি",
+ "facts": [
+  {
+   "fact_id": "০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পলাশির যুদ্ধ হয় → ২৩ জুন ১৭৫৭ সালে। [MAT: 25-26; BCS: 39th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইউরোপীয় বণিকদের মধ্যে প্রথম বাংলায় এসেছিলেন → পর্তুগিজ। [MAT: 22-23; BCS: 40th, 16th, 10th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "লর্ড কর্নওয়ালিস ব্রিটিশ ভারতের গভর্নর জেনারেল হওয়ার পূর্বে → যুক্তরাষ্ট্রের স্বাধীনতা যুদ্ধে ব্রিটিশ বাহিনীর প্রধান। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আশিস নন্দী, শশী থারুর প্রমুখ লেখকের মতে দ্বি জাতি তত্ত্বের প্রথম প্রবক্তা → মুসলিম লীগ। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভারতে আসার জলপথ আবিষ্কার করেন → ভাস্কো-ডা-গামা। [BCS: 48th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রিটিশ ভারতের রাজধানী কলকাতা থেকে দিল্লিতে স্থানান্তরিত হয় → ১৯১২ সালে। [BCS: 41st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "লর্ড ক্যানিং ভারত উপমহাদেশে প্রথম চালু করেন → পুলিশ ব্যবস্থা, কাগজের নোট। [BCS: 35th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "চিরস্থায়ী বন্দোবস্ত প্রবর্তন করা হয় → ১৭৯৩ খ্রি. (প্রবর্তক লর্ড কর্নওয়ালিস)। [BCS: 34th, 10th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রিটিশ ভারতের শেষ ভাইসরয় ছিলেন → লর্ড মাউন্টব্যাটেন। [BCS: 29th, 16th, 10th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইংরেজ ইস্ট-ইন্ডিয়া কোম্পানি বাংলা, বিহার ও উড়িষ্যার দেওয়ানী লাভ করেন → ১৭৬৫ সালে। [BCS: 24th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯০৫ সালে নবগঠিত প্রদেশের প্রথম লেফটেন্যান্ট গভর্নর ছিলেন → ব্যামফিল্ড ফুলার। [BCS: 15th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভারতে 'বর্গী' নামে পরিচিত ছিল → মারাঠারা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ফিরিঙ্গি বলা হয় → পর্তুগিজদের।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পর্তুগিজ জলদস্যুদের বলা হয় → হার্মাদ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ডাচ নামে পরিচিত → নেদারল্যান্ডস।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দিনেমার বলা হয় → ডেনমার্ক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কলকাতা নগরী প্রতিষ্ঠা করেন → জব চার্নক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানি যে মুঘল সম্রাটের কাছ থেকে বাংলার দিওয়ানি লাভ করে → দ্বিতীয় শাহ আলম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইংল্যান্ডে ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানি গঠিত হয় → ১৬০০ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভারতবর্ষে 'ইস্ট ইন্ডিয়া কোম্পানি'র শাসন প্রাতিষ্ঠানিকভাবে শেষ হয় → ১৮৫৮ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "উপমহাদেশে প্রথম আদমশুমারি প্রচলন করেন → লর্ড মেয়ো (১৮৭২)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সতীদাহ প্রথা বিলোপ করেন → লর্ড উইলিয়াম বেন্টিঙ্ক (১৮২৯)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তিতুমীরের বাঁশের কেল্লা ধ্বংস হয় → ১৮৩১ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ফোর্ট উইলিয়াম কলেজ প্রতিষ্ঠিত হয় → ১৮০০ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "স্বাধীন ভারতের প্রথম গভর্নর জেনারেল ছিলেন → লর্ড মাউন্টব্যাটেন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রিটিশ পার্লামেন্টে 'ভারত শাসন আইন' পাশ হয় → ১৭৮৪ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভারতবর্ষে প্রথম ভাইসরয় নিযুক্ত হয়েছিলেন → লর্ড ক্যানিং।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পর্তুগিজ নাবিক ভাস্কো-দা-গামা ভারত পৌঁছেন → ১৪৯৮ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'স্বত্ব-বিলোপ নীতি' যে গভর্নর জেনারেলের আমলে প্রণীত হয় → লর্ড ডালহৌসি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইউরোপীয়দের মধ্যে সর্বশেষে ভারতে এসেছিল → ফরাসিরা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ফরায়েজী আন্দোলনের নেতা ছিলেন → হাজী শরীয়তউল্লাহ। [BCS: 24th, 21st, 20th, 15th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'জমি থেকে খাজনা আদায় আল্লাহর আইনের পরিপন্থী'- ঘোষণা দিয়েছিলেন → দুদু মিয়া। [BCS: 14th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলায় ব্রিটিশ-বিরোধী প্রথম সশস্ত্র প্রতিরোধ আন্দোলন → ফকির সন্ন্যাসী বিদ্রোহ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকায় ১৮৫৭ সালের সিপাহী বিদ্রোহের স্মৃতিজড়িত স্থান → বাহাদুরশাহ পার্ক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তেভাগা আন্দোলনের নেত্রী → ইলা মিত্র।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মজনুশাহ ছিলেন → ফকির সন্ন্যাসী আন্দোলনের নেতা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৮৫৭ খ্রি. প্রথম স্বাধীনতা সংগ্রামে নেতৃত্ব দেন মুঘল সম্রাট → বাহাদুর শাহ জাফর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নীল বিদ্রোহ ছিল → কৃষক আন্দোলন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৮৫৭ খ্রি. মহাবিদ্রোহের পর বাংলায় মুসলমান জাগরণে নেতৃত্ব দেন → নবাব আবদুল লতিফ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৮৫৭ মহাবিদ্রোহের সময় কারাগারে বন্দি রাখা হয় → দুদু মিয়াকে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকায় সিপাহী বিদ্রোহের নেতৃত্ব দেন → সিপাহী রজব আলী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সিপাহী বিদ্রোহের সময় ভারতের গভর্নর জেনারেল → লর্ড ক্যানিং।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'আলীগড় আন্দোলন' পরিচালনা করেন → স্যার সৈয়দ আহমদ খান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'The Spirit of Islam' গ্রন্থটি লেখক → সৈয়দ আমীর আলী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সৈয়দ মীর নিসার আলী বাংলায় যে নামে পরিচিত → তিতুমীর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সিপাহি বিদ্রোহের নেতা ছিলেন → মঙ্গল পান্ডে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নীল কমিশন গঠন করা হয় → ১৮৬০ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মাস্টারদা সূর্যসেনকে ফাঁসি দেয়া হয় → ১৯৩৪ সালে (স্বদেশী আন্দোলনে যুক্ত ছিলেন)। [DAT: 23-24]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'টঙ্ক (Tonk) আন্দোলন' → কৃষক আন্দোলন। [BCS: 48th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মুসলিম চিন্তাবিদ প্রথম 'দ্বি-জাতি তত্ত্ব' সম্পর্কে স্পষ্ট ধারণা দেন → আল্লামা ইকবাল। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'ভারত ছাড়' আন্দোলন শুরু হয় → ১৯৪২ সালে। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বঙ্গভঙ্গের কারণে সৃষ্ট নতুন প্রদেশ → পূর্ববঙ্গ ও আসাম। (১৯১১ সালে) [BCS: 44th, 42nd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বঙ্গভঙ্গ রদ ঘোষণা করেন → রাজা পঞ্চম জর্জ (১৯১১)। [BCS: 41st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠায় অগ্রণী ভূমিকা পালন করেন → নওয়াব স্যার সলিমুল্লাহ। [BCS: 41st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'কালো বরফ' উপন্যাসটির বিষয় → দেশভাগ। [BCS: 40th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯০৫ সালে বঙ্গভঙ্গের সময় ভারতের গভর্নর জেনারেল ছিলেন → লর্ড কার্জন। [BCS: 40th, 29th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভারতের সবচেয়ে প্রাচীন রাজনৈতিক দল → ইন্ডিয়ান ন্যাশনাল কংগ্রেস (১৮৮৫)। [BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলায় মুসলমানদের মধ্যে আধুনিক শিক্ষা প্রচলনে অগ্রণী ভূমিকা পালন করেন → নওয়াব আব্দুল লতিফ। [BCS: 24th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যার প্রচেষ্টায় বিধবা বিবাহ আইন প্রবর্তিত হয় → ঈশ্বরচন্দ্র বিদ্যাসাগর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'মোহামেডান লিটারেরি সোসাইটি' এর প্রতিষ্ঠাতা → নওয়াব আবদুল লতিফ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলায় 'ঋণ সালিশি আইন' যার আমলে প্রণীত হয় → এ.কে.ফজলুল হক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বঙ্গভঙ্গ কার্যকর করেন → লর্ড কার্জন (১৬ অক্টোবর, ১৯০৫ সালে)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রিটিশ শাসনামলে ঢাকাকে প্রাদেশিক রাজধানী করা হয় → ১৯০৫ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "নিখিল ভারত মুসলিম লীগ প্রতিষ্ঠিত হয় → ১৯০৬ সালে ঢাকায় (প্রতিষ্ঠাতা-নবাব সলিমুল্লাহ)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রাহ্ম সমাজের প্রতিষ্ঠাতা → রাজা রামমোহন রায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "অবিভক্ত বাংলার দুইবারের প্রধানমন্ত্রী একই সময় শিক্ষা মন্ত্রীর দায়িত্বে ছিলেন → শের-ই-বাংলা এ কে ফজলুল হক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জমিদারি প্রথা রদে/ বিলোপে প্রধান ভূমিকা রাখেন → এ. কে. ফজলুল হক (১৯৫০)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রীতিলতা ওয়াদ্দেদার জড়িত ছিলেন → ব্রিটিশ বিরোধী আন্দোলনে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় কবি কাজী নজরুল ইসলামকে, ব্রিটিশ সরকার রাজদ্রোহিতার অপরাধে কারাবন্দী করে → ১৯২২ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশবন্ধু উপাধি → চিত্তরঞ্জন দাস।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'মিরাতুল আখবার' সংবাদপত্রের সম্পাদক ছিলেন → রাজা রামমোহন রায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মাস্টার দা সূর্যসেন চট্টগ্রাম অস্ত্রাগার লুণ্ঠন করেন → ১৯৩০ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে ঘটনার প্রতিবাদে রবীন্দ্রনাথ ঠাকুর 'নাইট' উপাধি প্রত্যাখ্যান করেন → জালিয়ানওয়ালাবাগ হত্যাকাণ্ড (১৯১৯)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ব্রিটিশ বিরোধী আন্দোলনের প্রথম নারী শহিদ → প্রীতিলতা ওয়াদ্দেদার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মহাত্মা গান্ধী অসহযোগ আন্দোলন শুরু করেন → ১৯২০ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বেঙ্গল প্যাক্টের রূপকার → দেশবন্ধু চিত্তরঞ্জন দাশ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "অবিভক্ত বাংলায় প্রথম প্রাদেশিক নির্বাচন হয় → ১৯৩৭ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "অবিভক্ত বাংলার শেষ মুখ্যমন্ত্রী ছিলেন → হোসেন শহীদ সোহরাওয়ার্দী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "অবিভক্ত বাংলার প্রথম মুখ্যমন্ত্রী ছিলেন → এ. কে. ফজলুল হক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "অবিভক্ত বাংলার সর্বশেষ গভর্নর ছিলেন → স্যার এফ বারোজ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দ্বিজাতি তত্ত্বের প্রবক্তা → মোহাম্মদ আলী জিন্নাহ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "লাহোর প্রস্তাবের উত্থাপক → এ. কে. ফজলুল হক (১৯৪০)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "লাহোর প্রস্তাব ১৯৪০-এর মূল বিষয় ছিল → ব্রিটিশ ভারতের মুসলমান সংখ্যাগরিষ্ঠদের নিয়ে একটি দেশ গঠন করা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভারত স্বাধীনতা আইন পাস হয় → ১৮ জুলাই, ১৯৪৭।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯৪৭ সালের সীমানা কমিশন যে নামে পরিচিত → র‍্যাডক্লিফ কমিশন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-01",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "রাজা রামমোহনের প্রচেষ্টায় লর্ড বেন্টিং ১৮২৯ সালে সতীদাহ প্রথা বিলুপ্ত করেন। অন্যদিকে ঈশ্বরচন্দ্র বিদ্যাসাগরের প্রচেষ্টায় ১৮৫৬ সালে লর্ড ডালহৌসি বিধবা বিবাহ আইন পাশ করে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-02",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "ক্ষুদিরামকে ফাঁসি দেয়া ১৯০৮ সালে আর সূর্যসেনকে ১৯৩৪ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-03",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠায় গঠিত প্রথম কমিশন নাথান কমিশন (১৯১২)। ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠায় গঠিত দ্বিতীয় কমিশন স্যাডলার কমিশন (১৯১৭)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-04",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "১৭৬৫ সালে বাংলায় দ্বৈতশাসন প্রবর্তন করেন লর্ড ক্লাইভ। আর ১৭৭২ সালে দ্বৈতশাসনের অবসান ঘটান লর্ড ওয়ারেন হেস্টিংস।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-05",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বাংলার হাতেম তাঈ খ্যাত হাজি মুহাম্মদ মহসীন। অন্যদিকে, বাংলার সৈয়দ আহমেদ নামে খ্যাত নওয়াব আব্দুল লতিফ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-06",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বঙ্গভঙ্গ করা হয় ১৯০৫ সালে এবং রদ করা হয় ১৯১১ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-07",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "ভারতের প্রথম রাজনৈতিক দল কংগ্রেস গঠিত হয় ১৮৮৫ সালে। পক্ষান্তরে, ভারতের মুসলিমাদের প্রথম রাজনৈতিক দল মুসলিম লীগ গঠিত ১৯০৬ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-08",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "ফকির সন্ন্যাসী আন্দোলনের নেতৃত্বের ছিলেন ফকির মজনু শাহ। অন্যদিকে ফরায়েজী আন্দোলনের নেতৃত্বে ছিলেন হাজী শরিয়তউল্লাহ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+You are extracting study material from ONE scanned page of "মেডিকেল Final Touch" (Bangladesh Medical & Dental Admission Care). Return the page as a list of BLOCKS in exact reading order.
+
+1. `page_type`
+   - `"divider"`: only a section/paper cover page (e.g. "উদ্ভিদবিজ্ঞান", "পদার্থবিজ্ঞান ১ম পত্র", "সাধারণ জ্ঞান").
+   - `"content"`: numbered facts and/or Information Twist boxes.
+   - `"rapid_review"`: a "Rapid Review" page made of tables.
+   - `"other"`: blank, index, or anything else.
+   - `paper`: the paper/section name in the top-right header (e.g. "উদ্ভিদবিজ্ঞান", "প্রাণিবিজ্ঞান", "রসায়ন ১ম পত্র", "বাংলাদেশ বিষয়াবলি"), else null.
+
+2. READING ORDER — go down the page section by section:
+   - A pink/ribbon heading starts a new section. Inside one section, read its LEFT column top to bottom, then its RIGHT column top to bottom, then move on to the next section below.
+   - A page can end one chapter and start the next: keep every block in the exact order it appears (e.g. Information Twist of chapter 1, then the "অধ্যায়-০২" banner, then chapter 2's reference book facts).
+
+3. BLOCK KINDS (`kind`):
+   - `chapter_banner`: the "অধ্যায়-০১ | কোষ ও এর গঠন" banner. Set `chapter_no` (integer) and `chapter_title`. No facts.
+   - `reference_book`: section "রেফারেন্স বুক (হাসান স্যার)". `author` = the name in brackets, e.g. "হাসান স্যার".
+   - `extra_writers_info`: section "এক্সট্রা রাইটার'স ইনফো". It has sub-columns, each under its own writer bar (e.g. "আলীম স্যার", "আজিবুর স্যার"). Output ONE block PER writer, with that writer in `author`.
+   - `update_info`: section "আপডেট ইনফো" / "আপডেটেড ইনফো". Same as above: one block per writer bar; `author` = the full bar text, e.g. "হাসান স্যার (চতুর্দশ সংস্করণ-২০২৬)".
+   - `information_twist`: the boxed section "ইনফরমেশন টুইস্ট". Each ➤ bullet is ONE item: `fact_no` = null, `raw_text` = the whole bullet text.
+   - `rapid_review_banner`: the big "Rapid Review" heading. No facts.
+   - `table`: any table. `heading` = the table title above it (e.g. "একত্রে সব বিশেষ নাম", "শতকরা সংক্রান্ত তথ্যঃ"), `columns` = header cells, `rows` = one list of cell texts per row.
+       * If a table is printed as two side-by-side halves with the SAME headers (e.g. নাম | বিশেষ নাম || নাম | বিশেষ নাম), output it as ONE table with the base columns: all left-half rows first, then all right-half rows.
+       * Every row must have exactly as many cells as `columns`. If a cell is visually merged across rows, repeat its text in each row.
+       * A table that continues from the previous page without a title: `kind` = "table", `heading` = null, `columns` = the header cells if printed again, else [].
+   - `continued`: numbered facts at the top of the page that continue a section from the previous page (no section heading above them). Set `author` only if a writer bar is visible.
+   - `other_section`: any other headed section. Put its heading text in `heading`.
+   - `heading`: for every block, the printed heading text on THIS page if there is one, else null.
+
+4. FACTS (`facts` list, for all kinds except banners and tables):
+   - `fact_no`: the printed number exactly as printed (`০১`, `১৩৮`, …); null for ➤ bullets.
+   - `raw_text`: the printed text VERBATIM. A fact often wraps onto 2–3 lines: join them into one line with single spaces.
+   - Keep the `→` arrow, `।`, and every bracket exactly where printed. Exam tags such as `[MAT: 20-21; 19-20; DAT: 19-20]` or `[MAT: 14-15; BCS: 22nd, 14th]` stay inside `raw_text` at their printed position (sometimes in the MIDDLE of a fact). Write ordinal superscripts as plain text: `26th`, `22nd`.
+   - Square brackets that are NOT exam tags are part of the fact, e.g. `K₄[Fe(CN)₆]`, `[H⁺]`, `মসৃণ ER [রাইবোসোম বিহীন]`.
+   - Do NOT correct, translate, summarize, reword, merge, split, or skip anything. Every numbered fact and every ➤ bullet on the page appears exactly once.
+
+5. Formulas & terms: clean Unicode as printed (`H₂SO₄`, `ML²T⁻²`, `10⁻¹⁵ m`, `9.4 × 10¹⁵ m`, `45°`, `50S + 30S`, `3 × 10⁷`). Keep English terms exactly (`Ribosome`, `E. coli`, `Robert Hooke`).
+
+6. IGNORE everything handwritten: pen ticks, circles, underlines, crosses, handwritten numbers or words, highlighter. Also ignore the "মেডিকেল Final Touch" header, the "CamScanner" watermark, the coaching footer ("উন্মেষ…", "সংস্পর্শে স্বপ্নের বিকাশ…") and the page number. Extract ONLY the printed book text.

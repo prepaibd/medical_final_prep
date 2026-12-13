@@ -1,0 +1,889 @@
+{
+ "chapter_id": "bangladesh_ch08",
+ "chapter_title": "বাংলাদেশের জনতত্ত্ব ও শিক্ষা ব্যবস্থা",
+ "paper": "বাংলাদেশ বিষয়াবলি",
+ "facts": [
+  {
+   "fact_id": "০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "Demographic Dividend বলতে বুঝায়→ কর্মক্ষম বয়স গোষ্ঠীর অনুপাত বৃদ্ধি। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ভাষা পরিবার অনুযায়ী সাঁওতাল জনগোষ্ঠী প্রধানত যে পরিবারভুক্ত → অস্ট্রিক-অস্ট্রো এশিয়াটিক (মুণ্ডা)। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২২ সালের জনশুমারি অনুযায়ী বাংলাদেশের জনসংখ্যা → প্রায় সতেরো কোটি। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মাতৃপ্রধান পরিবার ব্যবস্থার প্রচলন রয়েছে → গারো ও খাসিয়া সম্প্রদায়ে। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মারমা জাতিসত্তার বর্ষবরণ উৎসব পরিচিত → সাংগ্রাই। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ক্ষুদ্র নৃ-গোষ্ঠী ‘মনিপুরী’ বাংলাদেশের বেশি বসবাস করে → মৌলভীবাজার। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের ষষ্ঠ জাতীয় জনশুমারি ও গৃহ অনুষ্ঠিত হয় → ১৫ জুন থেকে ২১ জুন ২০২২। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে প্রথম আদমশুমারি অনুষ্ঠিত হয় → ১৯৭৪ সালে। [BCS: 44th, 40th, 38th, 36th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের ক্ষুদ্র নৃগোষ্ঠীর সংখ্যা → ৫০ টি। [BCS: 44th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "‘নিপোর্ট’ (NIPORT) যে বিষয়ের সাথে জড়িত → জনসংখ্যা গবেষণা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ওরাওঁ জনগোষ্ঠী বসবাস করে → রাজশাহী-দিনাজপুর। [BCS: 43rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "‘গারো উপজাতি’ বাস করে → ময়মনসিংহ। [BCS: 40th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "চাকমা জনগোষ্ঠীর লোকসংখ্যা সর্বাধিক → রাঙ্গামাটি জেলায়। [BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "হাজংদের বসবাস নেই → সিলেট। [BCS: 37th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে ক্ষুদ্র নৃগোষ্ঠীর ধর্ম ইসলাম → পাঙন। [BCS: 36th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "খাসিয়া গ্রামগুলো পরিচিত → পুঞ্জি নামে। [BCS: 35th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "হাজংদের অধিবাস → ময়মনসিংহ ও নেত্রকোনা। [BCS: 28th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জনসংখ্যায় বাংলাদেশ → এশিয়ায়-৫ম, বিশ্বে-৮ম, মুসলিম বিশ্বে-৪র্থ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৫ সালের বাংলাদেশের অর্থনৈতিক সমীক্ষা অনুযায়ী বাংলাদেশে প্রতি বর্গকিলোমিটারে জনসংখ্যার ঘনত্ব → ১,১৭৩ জন; আদমশুমারি ২০২২ অনুসারে - ১১১৯।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৫ সালের বাংলাদেশের অর্থনৈতিক সমীক্ষা অনুযায়ী বাংলাদেশিদের গড় আয়ু → ৭২.৩ বছর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "খাসিয়া উপজাতির বাস বাংলাদেশের → সিলেটে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সর্বশেষ বা ষষ্ঠ আদমশুমারি হয় → ২০২২।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশে পরবর্তী আদমশুমারি হবে → ২০৩১ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রতি বছর বাংলাদেশের জাতীয় জনসংখ্যা দিবস উদযাপন করা হয় → ২ ফেব্রুয়ারি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জনসংখ্যার দিক থেকে বৃহত্তম বিভাগ → ঢাকা বিভাগ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জনসংখ্যার দিক থেকে ক্ষুদ্রতম বিভাগ → বরিশাল বিভাগ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জনসংখ্যার ঘনত্ব কম → রাঙ্গামাটি জেলায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জনসংখ্যার দিক দিয়ে বাংলাদেশের বৃহত্তম ক্ষুদ্র নৃগোষ্ঠী → চাকমা (ক্ষুদ্রতম- ভিল)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সর্বাধিক ক্ষুদ্র নৃগোষ্ঠী বসবাস করে → রাঙ্গামাটি জেলায় (সর্বনিম্ন- লালমনিরহাট জেলায়)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পার্বত্য চট্টগ্রামে উপজাতি বাস করে → ১১ টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের অধিকাংশ ক্ষুদ্র-নৃগোষ্ঠী → বৌদ্ধ ধর্মের।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের খুমি নৃগোষ্ঠীর নিবাস → বান্দরবান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের যে ক্ষুদ্র জাতিসত্তা সিলেটে বাস করে না → তঞ্চঙ্গ্যা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "‘ওয়াঙ্গালা উৎসব’ যারা উদযাপন করে → গারো।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতিসত্তার ভাষার নাম ‘মান্দি খুসিক’ → গারো।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গারোদের সনাতনী ধর্মের নাম → সাংসারেক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পার্বত্য চট্টগ্রামের বিজু উৎসবটি পালিত হয় → পহেলা বৈশাখে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বেদে বা বাইদ্যা নামে পরিচিত ভ্রাম্যমাণ জনগোষ্ঠীর আদি নাম → মনতং।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "চাকমাদের সবচেয়ে বড় ধর্মীয় ও সামাজিক অনুষ্ঠান → বিজু।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "চাকমারা অনুসারী → বৌদ্ধ ধর্মের।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "‘হাদি’ যে নৃ-গোষ্ঠীর মেয়েদের পোশাক → চাকমা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ক্ষুদ্র নৃ-গোষ্ঠীর মানুষের নিজস্ব বর্ণমালা ও ভাষা আছের → চাকমা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "উপজাতিদের জন্য সাংস্কৃতিক প্রতিষ্ঠান রয়েছে → ১০ টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম উপজাতীয় কালচারাল একাডেমি প্রতিষ্ঠিত হয় → নেত্রকোণায় (১৯৭৭)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের যে নৃগোষ্ঠী সমতলে বসবাস করে → সাঁওতাল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সাঁওতালরা প্রধানত বাস করে → রাজশাহী ও দিনাজপুর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সোহরাই উৎসব পালন করে → সাঁওতাল নৃগোষ্ঠী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সাঁওতালদের গ্রাম প্রধানকে বলা হয় → মাজি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বীর মুক্তিযোদ্ধা কাঁকন বিবি যে সম্প্রদায়ের মানুষ ছিলেন → খাসিয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পান-সুপারি ও চা দিয়ে আপ্যায়ন করে → খাসিয়া নৃগোষ্ঠী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ত্রিপুরাদের মাতৃভাষা → ককবরক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের ত্রিপুরা আদিবাসী গোষ্ঠী ধর্মবিশ্বাসের অনুসারী → হিন্দু ধর্ম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ত্রিপুরাদের উৎসব → বৈসু/বৈসুক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সিলেটে ‘আবাদি’ বলা হয় → লন্ডনে বসবাসরত সিলেটি জনগোষ্ঠী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "‘সাদরি’ ভাষায় কথা বলে বাংলাদেশের → ওঁরাও উপজাতি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মারমারা প্রধানত যে ধর্মের অনুসারী → বৌদ্ধ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের কক্সবাজার, বরগুনা ও পটুয়াখালী জেলায় বাস → রাখাইন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জলকেলি কাদের উৎসব → রাখাইন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পার্বত্য চট্টগ্রামে বাংলা নববর্ষকে স্বাগত জানানোর সর্ববৃহৎ উৎসবের নাম → বৈসাবি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বৈসাবি উৎসব → ত্রিপুরা, মারমা ও চাকমাদের।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ফাল্গুনী পূর্ণিমা ধর্মীয় উৎসব → বৌদ্ধদের।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের দ্বিতীয় বৃহত্তম উপজাতি গোষ্ঠী → মারমা/মগ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সাংগ্রাই, ওয়াগ্যই বা প্রবারণা পূর্ণিমা → মারমাদের উৎসব।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মারমা উপজাতিরা যে পাহাড়ের পাদদেশে বসবাস করে → চিম্বুক পাহাড়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মণিপুরিদের উৎসব → মহা রাসলীলা, রাস পূর্ণিমা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম শিক্ষা কমিশন → ড. কুদরত-এ-খুদা শিক্ষা কমিশন (১৯৭২)। [MAT: 21-22]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয় → ১৯২১ সালে। [MAT: 12-13; BCS: 31st, 29th, 22nd, 10th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গণতান্ত্রিক ব্যবস্থায় ফলপ্রসূতার জন্য অগ্রাধিকার পাবে → গুণগত শিক্ষা। [BCS: 50th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পার্বত্য চট্টগ্রাম শান্তিচুক্তি স্বাক্ষরিত হয় → ২ ডিসেম্বর ১৯৯৭ সালে। [BCS: 50th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯১১ সালে বঙ্গভঙ্গ রদের পর ঢাকায় একটি বিশ্ববিদ্যালয় প্রতিষ্ঠার জন্য ব্রিটিশ সরকারের কাছে দেনদরবার করার ক্ষেত্রে অগ্রণী ভূমিকা পালন করেন → স্যার সলিমুল্লাহ। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সাঁওতালরা প্রধানত → অস্ট্রিক/অস্ট্রোএশিয়াটিক পরিবারভুক্ত। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয় বিল আইনে পরিণত হয় → ১৮ মার্চ ১৯২০ সালে। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠায় অগ্রণী ভূমিকা পালন করেন → নওয়াব স্যার সলিমুল্লাহ। [BCS: 41st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠার জন্য গঠিত কমিশনের নাম → নাথান কমিশন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে ইংরেজ ভাইসরয় ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠার জন্য গুরুত্বপূর্ণ ভূমিকা পালন করেন → লর্ড হার্ডিঞ্জ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয়ের প্রথম উপাচার্য → পি জে হার্টগ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয়ের প্রথম বাঙালি উপাচার্য ছিলেন → স্যার এ.এফ রহমান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'৫২ এর ভাষা আন্দোলনের সময় ঢাকা বিশ্ববিদ্যালয়ের ভাইস চ্যান্সেলর ছিলেন → ড. সৈয়দ মোয়াজ্জেম হোসেন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মুক্তিযুদ্ধ চলাকালীন ঢাকা বিশ্ববিদ্যালয়ের উপাচার্য ছিলেন → বিচারপতি আবু সাঈদ চৌধুরী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯২১ সালে ঢাকা বিশ্ববিদ্যালয় যাত্রা শুরু করে → ৩ টি অনুষদ নিয়ে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয় দিবস পালিত হয় → ১ জুলাই।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয়ে অধ্যায়নকারী প্রথম ছাত্রীর নাম → লীলা নাগ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয়ের প্রথম মুসলিম ছাত্রী → ফজিলাতুন্নেসা জোহা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয়ের শিক্ষক ছিলেন বিজ্ঞানী → সত্যেন্দ্রনাথ বসু।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয়ের প্রথম সমাবর্তন অনুষ্ঠিত হয়েছিল → ১৯২৩ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয় কবি কাজী নজরুল ইসলামকে ডি.লিট. ডিগ্রী প্রদান করে → ১৯৭৪ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের একমাত্র খাদ্য ও পুষ্টি ইনস্টিটিউট অবস্থিত → ঢাকা বিশ্ববিদ্যালয়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয় → ১৯৬২ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় শিক্ষানীতি ২০১০ অনুযায়ী প্রাথমিক শিক্ষার মেয়াদ → ৮ম শ্রেণি পর্যন্ত।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "National Academy for Primary Education (NAPE) অবস্থিত → ময়মনসিংহে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশব্যাপী বাধ্যতামূলক প্রাথমিক শিক্ষা চালু হয়েছে → ১ জানুয়ারি, ১৯৯৩।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় শিক্ষানীতি গৃহীত হয় → ২০১০ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের শিক্ষার স্তর → তিন স্তর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম নিরক্ষরমুক্ত জেলা মাগুরার সাক্ষরতা আন্দোলনের নাম → বিকশিত।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-01",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "ভারতীয় উপমহাদেশের প্রথম শিক্ষা কমিশন ‘হান্টার কমিশন’ (১৮৮২); আবার বাংলাদেশের প্রথম শিক্ষা কমিশন কুদরত-ই-খুদা শিক্ষা কমিশন (১৯৭২)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-02",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "মিলিটারি একাডেমি- ভাটিয়ারী, চট্টগ্রাম; মেরিন একাডেমি- জলদিয়া, চট্টগ্রাম; নেভাল একাডেমি- পতেঙ্গা, চট্টগ্রাম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-03",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠার জন্য গঠিত হয় নাথান কমিশন ১৯১২ সালে; কমিশন রিপোর্ট দেয় ১৯১৩ সালে; আবার এই রিপোর্ট বিধানসভায় পায় হয় ১৯২০ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-04",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বিজু উৎসব- চাকমাদের; বৈসুক- ত্রিপুরাদের; ওয়ানগালা- গারোদের; সাংগ্রাই- মারমাদের; সোহরাই- সাঁওতালদের; জলকেলি- রাখাইনদের।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  }
+ ]
+}

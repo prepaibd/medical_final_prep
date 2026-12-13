@@ -1,0 +1,48 @@
+# Adjudication of first/second reading differences
+
+- p04 fact:177 — kept first — কুশিয়ার
+- p05 fact:253 — kept first — মণিপুর
+- p06 fact:43 — kept first — নেপোলিয়ন
+- p06 fact:51 — kept first — নিদর্শন
+- p07 fact:83 — took second — সম্রাজ্যের
+- p07 bullet:6 — took second — সম্রাজ্যের (both occurrences)
+- p08 fact:34 — kept first — সিপাহী
+- p11 bullet:2 — kept first — আর্ন্তজাতিক (printed misspelling, both occurrences)
+- p11 bullet:4 — kept first — আর্ন্তজাতিক (printed misspelling)
+- p11 bullet:5 — kept first — ... (three printed dots)
+- p14 bullet:2 — kept first — জেনালে (printed misspelling)
+- p18 fact:42 — kept first — আছের (printed misspelling)
+- p19 fact:91 — took second — ১৯৯৩ (last digit matches the italic ৩ of ১৯২৩ in fact ৮৫, not the round ০ of ২০১০)
+- p19 bullet:3 — kept first — পায় হয় (printed misspelling)
+- p21 bullet:3 — kept first — টেস্টটিউভ (printed misspelling)
+- p21 fact:06 — kept first — ভূট্টা
+- p22 fact:82 — took second — এ নামে ("এ" visible at curled edge)
+- p22 fact:88 — unreadable — শামসুল (kept first; শ/স blurred at curled right edge; marked uncertain)
+- p26 fact:49 — took second — দিগ্‌দর্শন (explicit hasanta printed)
+- p26 fact:52 — took second — কাথার (no chandrabindu printed)
+- p26 fact:56 — took second — ধূমকেতু
+- p26 fact:57 — kept first — বাঙ্গালি
+- p27 bullet:8 — took second — ধূপছায়া
+- p29 fact:06 — kept first — কিয়াকিফিউ
+- p30 row:ব্রহ্মপুত্র (লৌহিত্য) — took second — ব্রহ্মপুত্র (লোহিত্য) (first cell changed)
+- p32 row:বালাকী শাহের বিদ্রোহ — took second — ‘শাহবন্দর’ মাটির দূর্গ
+- p33 row:শামসুর রাহমান — kept first — অদ্ভুত আধারে (no chandrabindu printed)
+- p35 row:সাঁওতাল — took second — সান্দ্রে
+- p37 row:বাংলা সাহিত্যের প্রথম সার্থক ট্রাজেডি নাটক — kept first — ট্রাজেডি (no য-ফলা printed)
+- p40 fact:19 — took second — ম্যাকলুহান
+- p40 fact:27 — kept first — জঁ জ্যাক
+- p40 fact:44 — took second — উইন্সটন
+- p40 fact:51 — kept first — ভেঙ্গে
+- p40 fact:53 — kept first — ভেঙ্গে
+- p41 bullet:4 — kept first — আবর (printed misspelling)
+- p42 fact:08 — took second — আচেহ্ (same print; dropped invisible ZWNJ)
+- p42 fact:51 — kept first — লরেঞ্চ (conjunct matches ঞ্চ of পঞ্চম on p41)
+- p42 fact:57 — took second — সাহিত্য নোবেল
+- p44 fact:35 — kept first — ইয়োলো
+- p48 fact:06 — took second — [BCS: 42th, 24nd] (printed ordinals, as printed)
+- p49 fact:42 — took second — D-৪ (printed glyph is Bengali ৪, matching ৪ in "৪৮।"/"২০০৪", not Latin 8 or ৮)
+- p54 fact:23 — took second — শ্যুটিং
+- p55 fact:111 — took second — ভ্যালেনটিনা
+- p55 fact:135 — kept first — ইউমুউরি (print has ু under ম, like লু/ভু on same page; no ি-kar)
+- p56 fact:219 — took second — লিয়ান্ (hasanta printed)
+- p57 fact:238 — took second — ইনটেনসিভ

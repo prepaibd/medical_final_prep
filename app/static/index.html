@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>মেডিকেল ফাইনাল প্রিপ — বাংলাদেশ মেডিকেল ভর্তি প্রস্তুতি</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <button type="button" class="brand-btn" id="brand-home-btn" aria-label="হোম পেজে ফিরে যান">
+        <span class="brand-mark" aria-hidden="true">+</span>
+        <span class="brand-text">
+          <span class="brand-title">মেডিকেল ফাইনাল প্রিপ</span>
+          <span class="brand-sub">MBBS · BDS Admission Drill</span>
+        </span>
+      </button>
+
+      <nav class="top-nav" id="top-nav" aria-label="প্রাথমিক নেভিগেশন">
+        <button type="button" class="top-nav-btn" id="nav-home-btn" aria-current="page">
+          <span>বিষয়সমূহ</span>
+        </button>
+        <button type="button" class="top-nav-btn top-nav-wrong" id="nav-wrong-btn">
+          <span>ভুল প্রশ্ন</span>
+          <span class="nav-count-badge" id="nav-wrong-count">০</span>
+        </button>
+        <button type="button" class="top-nav-btn top-nav-saved" id="nav-saved-btn">
+          <span>সংরক্ষিত</span>
+          <span class="nav-count-badge" id="nav-saved-count">০</span>
+        </button>
+      </nav>
+
+      <div class="header-meta" id="header-meta" aria-label="পরীক্ষার নিয়মাবলি">
+        <span class="meta-chip" id="cfg-time-chip">৩০ সে./প্রশ্ন</span>
+        <span class="meta-chip meta-chip-positive" id="cfg-right-chip">+১.০০</span>
+        <span class="meta-chip meta-chip-negative" id="cfg-neg-chip">−০.২৫</span>
+      </div>
+    </div>
+
+    <div class="breadcrumb-strip" id="breadcrumb-strip" hidden>
+      <div class="container">
+        <nav class="breadcrumb-nav" id="breadcrumb-nav" aria-label="বর্তমান অবস্থান">
+          <ol class="breadcrumb-list" id="breadcrumb-list"></ol>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Exam Telemetry Bar (Test Mode Only) -->
+  <div class="exam-sticky-bar" id="exam-sticky-bar" hidden>
+    <div class="container exam-bar-inner">
+      <div class="exam-bar-left">
+        <span class="exam-mode-pill">TEST MODE</span>
+        <span class="exam-chapter-label" id="exam-bar-title"></span>
+      </div>
+
+      <div class="exam-bar-center">
+        <div class="timer-pill" id="exam-timer-pill" role="timer" aria-live="off" aria-label="অবশিষ্ট সময়">
+          <svg class="timer-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="13" r="8"></circle>
+            <path d="M12 9v4l2.5 1.5"></path>
+            <path d="M9 2h6"></path>
+          </svg>
+          <span class="timer-readout" id="exam-timer-readout">00:00</span>
+        </div>
+        <span class="answered-pill" id="exam-answered-readout">উত্তর: 0 / 0</span>
+      </div>
+
+      <div class="exam-bar-right">
+        <button type="button" class="btn btn-danger" id="open-submit-modal-btn">সাবমিট করুন</button>
+      </div>
+    </div>
+    <div class="exam-progress-track" aria-hidden="true">
+      <div class="exam-progress-fill" id="exam-progress-fill"></div>
+    </div>
+  </div>
+
+  <main class="main-shell" id="main-shell">
+    <div class="container">
+      <!-- VIEW 1: SUBJECTS HOME -->
+      <section class="view" id="view-home" aria-labelledby="home-heading">
+        <div class="hero-band">
+          <div class="hero-copy">
+            <p class="eyebrow">FINAL TOUCH CORPUS · SOURCE-GROUNDED MCQ ENGINE</p>
+            <h1 id="home-heading">মেডিকেল ভর্তি পরীক্ষার চূড়ান্ত অধ্যায়ভিত্তিক অনুশীলন</h1>
+            <p class="hero-desc">
+              মূল বই ও ফাইনাল টাচ পিডিএফের প্রতিটি গুরুত্বপূর্ণ তথ্য থেকে তৈরি একপদী ও বহুপদী সমাপ্তিসূচক প্রশ্ন।
+              প্র্যাকটিস মোডে তাৎক্ষণিক ব্যাখ্যা দেখুন অথবা নেগেটিভ মার্কিংসহ রিয়েল টাইমড টেস্ট দিন।
+            </p>
+          </div>
+          <dl class="hero-stats" id="hero-stats">
+            <div class="stat-box">
+              <dt>মোট বিষয়</dt>
+              <dd id="stat-subjects">৬</dd>
+            </div>
+            <div class="stat-box">
+              <dt>প্রস্তুত অধ্যায়</dt>
+              <dd id="stat-chapters">০</dd>
+            </div>
+            <div class="stat-box">
+              <dt>মোট প্রশ্ন</dt>
+              <dd id="stat-questions">০</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="section-heading-row">
+          <h2>বিষয় নির্বাচন করুন</h2>
+          <span class="section-hint">Subject → Chapter → Practice / Test</span>
+        </div>
+
+        <div class="subject-grid" id="subject-grid" aria-live="polite"></div>
+      </section>
+
+      <!-- VIEW 2: SUBJECT CHAPTERS -->
+      <section class="view" id="view-subject" aria-labelledby="subject-heading" hidden>
+        <div class="view-top-bar">
+          <button type="button" class="btn btn-ghost" id="back-to-home-btn">← সকল বিষয়</button>
+          <button type="button" class="btn btn-outline xr-open-btn" id="open-expert-review-btn" hidden>বিশেষজ্ঞ রিভিউ</button>
+        </div>
+
+        <div class="subject-banner" id="subject-banner">
+          <div>
+            <span class="subject-code-tag" id="subject-code-tag"></span>
+            <h1 id="subject-heading"></h1>
+            <p class="subject-sub" id="subject-sub"></p>
+          </div>
+          <div class="subject-banner-counts" id="subject-banner-counts"></div>
+        </div>
+
+        <div class="chapters-container" id="chapters-container"></div>
+      </section>
+
+      <!-- VIEW: EXPERT REVIEW (subject expert checks questions; verdicts saved on this computer) -->
+      <section class="view" id="view-expert-review" aria-labelledby="xr-heading" hidden>
+        <div class="view-top-bar">
+          <button type="button" class="btn btn-ghost" id="xr-back-btn">← অধ্যায় তালিকা</button>
+          <a class="btn btn-outline" id="xr-export-btn" href="#" download>রিপোর্ট ডাউনলোড (ভুল ও সন্দেহজনক)</a>
+        </div>
+
+        <div class="xr-panel">
+          <div class="xr-panel-head">
+            <div>
+              <span class="subject-code-tag">EXPERT REVIEW</span>
+              <h1 id="xr-heading">বিশেষজ্ঞ রিভিউ</h1>
+              <p class="xr-sub">প্রতিটি প্রশ্ন, উত্তর ও ব্যাখ্যা যাচাই করুন। মূল বইয়ের পৃষ্ঠা মিলিয়ে দেখতে "বইয়ের পৃষ্ঠা দেখুন" ব্যবহার করুন। আপনার মতামত এই কম্পিউটারে সংরক্ষিত হয়।</p>
+            </div>
+            <label class="xr-reviewer">
+              <span>রিভিউয়ারের নাম</span>
+              <input type="text" id="xr-reviewer" maxlength="80" placeholder="আপনার নাম লিখুন" autocomplete="name">
+            </label>
+          </div>
+          <div class="xr-progress" id="xr-progress"></div>
+
+          <fieldset class="xr-filter">
+            <legend>কোন প্রশ্নগুলো দেখবেন</legend>
+            <div class="chip-group" id="xr-category-chips"></div>
+            <label class="xr-set-select">
+              <span>অথবা একটি সেট বেছে নিন:</span>
+              <select id="xr-set-select"><option value="">— সেট নির্বাচন —</option></select>
+            </label>
+          </fieldset>
+          <fieldset class="xr-filter">
+            <legend>অবস্থা</legend>
+            <div class="chip-group" id="xr-status-chips"></div>
+          </fieldset>
+        </div>
+
+        <p class="xr-list-meta" id="xr-list-meta"></p>
+        <div class="xr-list" id="xr-list"></div>
+        <div class="xr-pager" id="xr-pager"></div>
+      </section>
+
+      <!-- VIEW 3: CHAPTER SETUP (MODE SELECTION) -->
+      <section class="view" id="view-chapter-setup" aria-labelledby="setup-heading" hidden>
+        <div class="view-top-bar">
+          <button type="button" class="btn btn-ghost" id="back-to-subject-btn">← অধ্যায় তালিকা</button>
+        </div>
+
+        <div class="setup-card">
+          <div class="setup-header">
+            <div class="setup-badges" id="setup-badges"></div>
+            <h1 id="setup-heading"></h1>
+            <p class="setup-meta" id="setup-meta"></p>
+          </div>
+
+          <div class="setup-controls">
+            <fieldset class="control-group" id="author-filter-group" hidden>
+              <legend>লেখক নির্বাচন (Writer Filter)</legend>
+              <div class="chip-group" id="author-filter-chips"></div>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend>প্রশ্নের সংখ্যা নির্বাচন</legend>
+              <div class="chip-group" id="question-limit-chips"></div>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend>ফিল্টার ও ক্রম</legend>
+              <div class="toggle-row">
+                <label class="check-pill">
+                  <input type="checkbox" id="opt-shuffle">
+                  <span>প্রশ্ন এলোমেলো (Shuffle) করুন</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" id="opt-exam-only">
+                  <span id="opt-exam-only-label">শুধুমাত্র বিগত পরীক্ষার প্রশ্ন</span>
+                </label>
+              </div>
+              <div class="chip-group exam-type-chips" id="exam-type-chips" hidden></div>
+            </fieldset>
+          </div>
+
+          <div class="mode-cards">
+            <article class="mode-card mode-card-practice">
+              <div class="mode-card-top">
+                <span class="mode-tag">PRACTICE MODE</span>
+                <h2>অনুশীলন মোড</h2>
+              </div>
+              <p>কোনো সময়সীমা নেই। প্রতিটি প্রশ্নের সমাধান শুরুতে ভাঁজ করা (collapsed) থাকবে; অপশন সিলেক্ট করলেই সঠিক/ভুল ও মূল বইয়ের ব্যাখ্যা দেখতে পারবেন।</p>
+              <ul class="mode-points">
+                <li>তাৎক্ষণিক সঠিক/ভুল যাচাই</li>
+                <li>প্রতিটি প্রশ্নের সাথে মূল PDF সূত্র ও ব্যাখ্যা</li>
+                <li>বহুপদী ও সাধারণ উভয় প্রশ্নের অনুশীলন</li>
+              </ul>
+              <button type="button" class="btn btn-primary btn-block" id="start-practice-btn">প্র্যাকটিস শুরু করুন</button>
+            </article>
+
+            <article class="mode-card mode-card-test">
+              <div class="mode-card-top">
+                <span class="mode-tag mode-tag-test">TIMED TEST MODE</span>
+                <h2>পরীক্ষা মোড (টাইমড)</h2>
+              </div>
+              <p>মেডিকেল ভর্তি পরীক্ষার অনুরূপ সময়নির্ভর পরীক্ষা। প্রতিটি প্রশ্নের জন্য <strong id="setup-sec-per-q">৩০ সেকেন্ড</strong>; সঠিক উত্তরে <strong id="setup-right-mark">+১</strong> এবং ভুল উত্তরে <strong id="setup-neg-mark">−০.২৫</strong>।</p>
+              <ul class="mode-points">
+                <li>উপরে ফিক্সড লাইভ কাউন্টডাউন টাইমার</li>
+                <li>সাবমিটের আগে কনফার্মেশন পপআপ</li>
+                <li>ফলাফল, নেগেটিভ মার্ক হিসাব ও ফিল্টারসহ সম্পূর্ণ রিভিউ</li>
+              </ul>
+              <div class="estimated-time" id="estimated-time-box">মোট সময়: —</div>
+              <button type="button" class="btn btn-test btn-block" id="start-test-btn">পরীক্ষা শুরু করুন</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 4: PRACTICE MODE -->
+      <section class="view" id="view-practice" aria-labelledby="practice-heading" hidden>
+        <div class="session-toolbar">
+          <button type="button" class="btn btn-ghost" id="practice-back-btn">← অধ্যায়ে ফিরুন</button>
+          <div class="practice-live-stats" id="practice-live-stats" aria-live="polite">
+            <span class="pill-stat pill-neutral" id="pr-progress">সমাধান: 0 / 0</span>
+            <span class="pill-stat pill-right" id="pr-right">সঠিক: 0</span>
+            <span class="pill-stat pill-wrong" id="pr-wrong">ভুল: 0</span>
+          </div>
+          <button type="button" class="btn btn-outline" id="practice-reset-btn">রিসেট করুন</button>
+        </div>
+
+        <div class="session-header">
+          <p class="session-kicker" id="practice-kicker"></p>
+          <h1 id="practice-heading"></h1>
+          <p class="session-tip">যেকোনো একটি অপশনে ক্লিক করুন—সঠিক/ভুল যাচাই হয়ে যাবে এবং সমাধান অংশটি খুলে যাবে।</p>
+        </div>
+
+        <div class="question-list" id="practice-question-list"></div>
+      </section>
+
+      <!-- VIEW 5: TEST MODE -->
+      <section class="view" id="view-test" aria-labelledby="test-heading" hidden>
+        <div class="session-header test-session-header">
+          <p class="session-kicker" id="test-kicker"></p>
+          <h1 id="test-heading"></h1>
+          <p class="session-tip">উত্তর নির্বাচন করুন। কোনো প্রশ্নের উত্তর বাদ দিতে চাইলে নির্বাচিত অপশনে পুনরায় ক্লিক করুন (নেগেটিভ মার্ক এড়াতে সহায়ক)।</p>
+        </div>
+
+        <div class="question-list" id="test-question-list"></div>
+
+        <div class="test-bottom-submit">
+          <button type="button" class="btn btn-danger btn-lg" id="bottom-submit-modal-btn">পরীক্ষা সাবমিট করুন</button>
+        </div>
+      </section>
+
+      <!-- VIEW 6: TEST RESULT & REVIEW -->
+      <section class="view" id="view-result" aria-labelledby="result-heading" hidden>
+        <div class="view-top-bar result-top-actions">
+          <button type="button" class="btn btn-ghost" id="result-back-chapter-btn">← অধ্যায়ে ফিরুন</button>
+          <div class="result-action-group">
+            <button type="button" class="btn btn-outline" id="result-wrong-practice-btn" hidden>ভুল প্রশ্ন অনুশীলন</button>
+            <button type="button" class="btn btn-outline" id="result-retake-btn">পুনরায় পরীক্ষা দিন</button>
+            <button type="button" class="btn btn-primary" id="result-practice-btn">প্র্যাকটিস মোডে দেখুন</button>
+          </div>
+        </div>
+
+        <div class="scorecard-hero" id="scorecard-hero">
+          <div class="score-main">
+            <p class="eyebrow" id="result-chapter-label"></p>
+            <h1 id="result-heading">পরীক্ষার ফলাফল</h1>
+            <div class="net-score-display">
+              <span class="net-score-value" id="res-net-score">0.00</span>
+              <span class="net-score-total" id="res-total-marks">/ 0.00</span>
+            </div>
+            <p class="score-subline" id="res-meta-line"></p>
+          </div>
+
+          <dl class="score-metrics-grid">
+            <div class="metric-card">
+              <dt>মোট প্রশ্ন</dt>
+              <dd id="res-total-q">0</dd>
+            </div>
+            <div class="metric-card">
+              <dt>মোট নম্বর</dt>
+              <dd id="res-max-marks">0</dd>
+            </div>
+            <div class="metric-card">
+              <dt>উত্তর দিয়েছেন</dt>
+              <dd id="res-answered">0</dd>
+            </div>
+            <div class="metric-card">
+              <dt>উত্তর দেননি</dt>
+              <dd id="res-unanswered">0</dd>
+            </div>
+            <div class="metric-card metric-positive">
+              <dt>সঠিক উত্তর</dt>
+              <dd id="res-right-count">0</dd>
+            </div>
+            <div class="metric-card metric-negative">
+              <dt>ভুল উত্তর</dt>
+              <dd id="res-wrong-count">0</dd>
+            </div>
+            <div class="metric-card metric-positive">
+              <dt>সঠিক মার্কস (+1)</dt>
+              <dd id="res-right-marks">+0.00</dd>
+            </div>
+            <div class="metric-card metric-negative">
+              <dt>নেগেটিভ মার্কস (−0.25)</dt>
+              <dd id="res-neg-marks">−0.00</dd>
+            </div>
+          </dl>
+        </div>
+
+        <section class="review-section" aria-labelledby="review-heading">
+          <div class="review-toolbar">
+            <h2 id="review-heading">বিস্তারিত উত্তর রিভিউ</h2>
+            <div class="filter-bar" id="review-filter-bar" role="group" aria-label="উত্তর ফিল্টার">
+              <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">সকল (<span id="flt-all">0</span>)</button>
+              <button type="button" class="filter-btn" data-filter="right" aria-pressed="false">সঠিক (<span id="flt-right">0</span>)</button>
+              <button type="button" class="filter-btn" data-filter="wrong" aria-pressed="false">ভুল (<span id="flt-wrong">0</span>)</button>
+              <button type="button" class="filter-btn" data-filter="unanswered" aria-pressed="false">উত্তরবিহীন (<span id="flt-unanswered">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="question-list" id="review-question-list"></div>
+        </section>
+      </section>
+      <!-- VIEW 7: WRONG ANSWERS / SAVED QUESTIONS (STUDY & PRACTICE) -->
+      <section class="view" id="view-collection" aria-labelledby="collection-heading" hidden>
+        <div class="view-top-bar">
+          <button type="button" class="btn btn-ghost" id="col-back-home-btn">← সকল বিষয়</button>
+          <div class="col-utility-actions">
+            <button type="button" class="btn btn-outline btn-sm" id="col-export-btn">ব্যাকআপ ডাউনলোড</button>
+            <button type="button" class="btn btn-outline btn-sm" id="col-import-btn">ব্যাকআপ রিস্টোর</button>
+            <input type="file" id="col-import-input" accept="application/json,.json" hidden>
+            <button type="button" class="btn btn-outline btn-sm btn-danger-outline" id="col-clear-btn">সব মুছুন</button>
+          </div>
+        </div>
+
+        <div class="subject-banner col-banner" id="col-banner">
+          <div>
+            <span class="subject-code-tag" id="col-tag">WRONG ANSWERS</span>
+            <h1 id="collection-heading">ভুল প্রশ্ন অনুশীলন</h1>
+            <p class="subject-sub" id="col-sub"></p>
+          </div>
+          <div class="subject-banner-counts" id="col-banner-counts"></div>
+        </div>
+
+        <div class="col-controls-panel">
+          <fieldset class="control-group">
+            <legend>বিষয় অনুযায়ী ফিল্টার (Subject Filter)</legend>
+            <div class="chip-group" id="col-subject-chips" role="group" aria-label="বিষয় ফিল্টার"></div>
+          </fieldset>
+
+          <div class="col-toolbar-row">
+            <div class="col-mode-switch" role="group" aria-label="পড়ার ধরন">
+              <button type="button" class="filter-btn is-active" id="col-mode-practice-btn" data-col-mode="practice" aria-pressed="true">প্র্যাকটিস মোড</button>
+              <button type="button" class="filter-btn" id="col-mode-study-btn" data-col-mode="study" aria-pressed="false">অধ্যয়ন মোড (উত্তরসহ)</button>
+            </div>
+
+            <div class="col-toolbar-right">
+              <div class="practice-live-stats" id="col-practice-stats" aria-live="polite">
+                <span class="pill-stat pill-neutral" id="col-pr-progress">সমাধান: ০ / ০</span>
+                <span class="pill-stat pill-right" id="col-pr-right">সঠিক: ০</span>
+                <span class="pill-stat pill-wrong" id="col-pr-wrong">ভুল: ০</span>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm" id="col-shuffle-btn" aria-pressed="false">এলোমেলো করুন</button>
+              <button type="button" class="btn btn-outline btn-sm" id="col-reset-btn">রিসেট</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="question-list" id="col-question-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>মেডিকেল ফাইনাল প্রিপ — শুধুমাত্র নির্ধারিত সোর্স PDF ভিত্তিক অধ্যায়ভিত্তিক প্রশ্নব্যাংক।</p>
+      <p class="footer-note">JSON-driven · No database required · Config via <code>.env</code></p>
+    </div>
+  </footer>
+
+  <!-- Native Modal Confirmation Dialog (Modern Web Guidance compliant) -->
+  <dialog id="submit-confirm-dialog" class="confirm-dialog" aria-labelledby="confirm-dialog-title">
+    <h1 id="confirm-dialog-title" class="dialog-title">পরীক্ষা সাবমিট করতে নিশ্চিত?</h1>
+    <p class="dialog-body" id="confirm-dialog-summary"></p>
+    <dl class="dialog-stats">
+      <div>
+        <dt>মোট প্রশ্ন</dt>
+        <dd id="dlg-total">0</dd>
+      </div>
+      <div>
+        <dt>উত্তর দিয়েছেন</dt>
+        <dd id="dlg-answered">0</dd>
+      </div>
+      <div>
+        <dt>বাকি আছে</dt>
+        <dd id="dlg-unanswered">0</dd>
+      </div>
+    </dl>
+    <p class="dialog-warning" id="dlg-warning" hidden>অনেকগুলো প্রশ্ন উত্তরবিহীন রয়েছে। আপনি চাইলে ফিরে গিয়ে আরও উত্তর দিতে পারেন।</p>
+    <form method="dialog" class="dialog-actions">
+      <button type="submit" value="cancel" class="btn btn-outline" autofocus>ফিরে যান</button>
+      <button type="submit" value="confirm" class="btn btn-danger">হ্যাঁ, সাবমিট করুন</button>
+    </form>
+  </dialog>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,2394 @@
+{
+  "chapter_id": "bangladesh_ch14",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "বাংলাদেশ বিষয়াবলি",
+  "chapter_no": 14,
+  "chapter_title": "বাংলাদেশ সম্পর্কিত অন্যান্য তথ্যাবলি",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_bangladesh_ch14_01",
+      "type": "single",
+      "question": "বাংলাদেশ প্রথম কোন আন্তর্জাতিক সংস্থার সদস্যপদ লাভ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাতিসংঘ",
+        "b": "কমনওয়েলথ",
+        "c": "ওআইসি",
+        "d": "ইন্টারপোল"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশ প্রথম কমনওয়েলথের সদস্যপদ লাভ করে (১৯৭২)।",
+      "exam_tags": [
+        "DAT: 23-24",
+        "BCS: 20th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "০১",
+        "raw_fact": "বাংলাদেশ প্রথম যে আন্তর্জাতিক সংস্থার সদস্যপদ লাভ করে → কমনওয়েলথ (১৯৭২)। [DAT: 23-24, BCS: 20th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_02",
+      "type": "single",
+      "question": "বাংলাদেশ জাতিসংঘ শান্তিরক্ষা মিশনে প্রথম অংশগ্রহণ করে কোন সালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭৪ সালে",
+        "b": "১৯৮৬ সালে",
+        "c": "১৯৮৮ সালে",
+        "d": "১৯৯১ সালে"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশ ১৯৮৮ সালে জাতিসংঘ শান্তিরক্ষা মিশনে প্রথম অংশগ্রহণ করে।",
+      "exam_tags": [
+        "DAT: 21-22",
+        "BCS: 31st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "০২",
+        "raw_fact": "বাংলাদেশ জাতিসংঘ শান্তিরক্ষা মিশনে প্রথম অংশগ্রহণ করে → ১৯৮৮ সাল। [DAT: 21-22, BCS: 31st]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_03",
+      "type": "single",
+      "question": "বাংলাদেশ কবে জাতিসংঘের সদস্যপদ লাভ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৭ নভেম্বর ১৯৭৪",
+        "b": "১৭ সেপ্টেম্বর ১৯৭৪",
+        "c": "১৮ সেপ্টেম্বর ১৯৭৪",
+        "d": "১৭ সেপ্টেম্বর ১৯৭৩"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশ ১৭ সেপ্টেম্বর ১৯৭৪ জাতিসংঘের সদস্যপদ লাভ করে।",
+      "exam_tags": [
+        "DAT: 21-22",
+        "DAT: 20-21",
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "০৩",
+        "raw_fact": "বাংলাদেশ জাতিসংঘের সদস্যপদ লাভ করে → ১৭ সেপ্টেম্বর ১৯৭৪। [DAT: 21-22, 20-21, MAT: 18-19]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_04",
+      "type": "single",
+      "question": "ইউনেস্কো কবে ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে স্বীকৃতি দেয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৭ নভেম্বর, ১৯৯৯",
+        "b": "১৭ সেপ্টেম্বর, ১৯৯৯",
+        "c": "২১ ফেব্রুয়ারি, ২০০০",
+        "d": "১৭ নভেম্বর, ২০০০"
+      },
+      "answer": "a",
+      "explanation": "ইউনেস্কো ১৭ নভেম্বর, ১৯৯৯ তারিখে ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে স্বীকৃতি দেয়।",
+      "exam_tags": [
+        "MAT: 20-21",
+        "DAT: 10-11",
+        "BCS: 44th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "০৪",
+        "raw_fact": "ইউনেস্কো ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে স্বীকৃতি দেয় → ১৭ নভেম্বর, ১৯৯৯। [MAT: 20-21, DAT: 10-11, BCS: 44th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_05",
+      "type": "single",
+      "question": "এ পর্যন্ত কতজন বাংলাদেশি নাগরিক এভারেস্ট চূড়ায় আরোহণ করতে পেরেছেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫ জন",
+        "b": "৬ জন",
+        "c": "৭ জন",
+        "d": "৮ জন"
+      },
+      "answer": "d",
+      "explanation": "এ পর্যন্ত ৮ জন বাংলাদেশি নাগরিক এভারেস্ট চূড়ায় আরোহণ করেছেন।",
+      "exam_tags": [
+        "MAT: 11-12"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "০৫",
+        "raw_fact": "এ পর্যন্ত বাংলাদেশি নাগরিক 'এভারেস্ট চূড়ায়' আরোহণ করতে পেরেছেন → ৮ জন। [MAT: 11-12]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_06",
+      "type": "single",
+      "question": "বাংলাদেশ কোন সালে ইন্টারপোলের সদস্য হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭২ সালে",
+        "b": "১৯৭৪ সালে",
+        "c": "১৯৭৬ সালে",
+        "d": "১৯৭৭ সালে"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশ ১৯৭৬ সালে ইন্টারপোলের সদস্য হয়।",
+      "exam_tags": [
+        "DAT: 07-08"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "০৬",
+        "raw_fact": "বাংলাদেশ ইন্টারপোলের সদস্য হয় → ১৯৭৬ সালে। [DAT: 07-08]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_07",
+      "type": "single",
+      "question": "১৯৭৪ সালে বাংলাদেশ জাতিসংঘের কততম সদস্য রাষ্ট্র হিসেবে অন্তর্ভুক্ত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৩৫তম",
+        "b": "১৩৭তম",
+        "c": "১৩৮তম",
+        "d": "১৩৬তম"
+      },
+      "answer": "d",
+      "explanation": "১৯৭৪ সালে বাংলাদেশ জাতিসংঘের ১৩৬তম রাষ্ট্র হিসেবে অন্তর্ভুক্ত হয়।",
+      "exam_tags": [
+        "BCS: 48th",
+        "BCS: 40th",
+        "BCS: 27th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "০৭",
+        "raw_fact": "১৯৭৪ সালে জাতিসংঘের যততম রাষ্ট্র হিসেবে বাংলাদেশ অন্তর্ভুক্ত হয় → ১৩৬তম। [BCS: 48th, 40th, 27th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_08",
+      "type": "single",
+      "question": "বাংলাদেশ কোন সালে ইসলামি সম্মেলন সংস্থার (OIC) সদস্যপদ লাভ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭৪ সালে",
+        "b": "১৯৭২ সালে",
+        "c": "১৯৭৩ সালে",
+        "d": "১৯৭৫ সালে"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশ ১৯৭৪ সালে OIC-এর সদস্যপদ লাভ করে।",
+      "exam_tags": [
+        "BCS: 43rd",
+        "BCS: 27th",
+        "BCS: 26th",
+        "BCS: 22nd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "০৮",
+        "raw_fact": "বাংলাদেশে ইসলামি সম্মেলন সংস্থার (OIC) সদস্য লাভ করে → ১৯৭৪ সালে। [BCS: 43rd, 27th, 26th, 22nd]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_09",
+      "type": "single",
+      "question": "জাতিসংঘ সাধারণ পরিষদের প্রথম বাংলাদেশি সভাপতি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হুমায়ুন রশীদ চৌধুরী",
+        "b": "ড. খলিলুর রহমান",
+        "c": "শাহ এ এম এস কিবরিয়া",
+        "d": "ড. কামাল হোসেন"
+      },
+      "answer": "a",
+      "explanation": "জাতিসংঘ সাধারণ পরিষদের প্রথম বাংলাদেশি সভাপতি হুমায়ুন রশীদ চৌধুরী।",
+      "exam_tags": [
+        "BCS: 27th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "০৯",
+        "raw_fact": "জাতিসংঘ সাধারণ পরিষদের প্রথম বাংলাদেশি সভাপতি → হুমায়ুন রশীদ চৌধুরী। [BCS: 27th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_10",
+      "type": "single",
+      "question": "২০২৬-২৭ সালের জন্য জাতিসংঘ সাধারণ পরিষদের ৮১তম অধিবেশনের সভাপতি কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হুমায়ুন রশীদ চৌধুরী",
+        "b": "ড. খলিলুর রহমান",
+        "c": "ড. কামাল হোসেন",
+        "d": "শাহ এ এম এস কিবরিয়া"
+      },
+      "answer": "b",
+      "explanation": "২০২৬-২৭ সালের জন্য জাতিসংঘ সাধারণ পরিষদের ৮১তম অধিবেশনের সভাপতি ড. খলিলুর রহমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "১০",
+        "raw_fact": "২০২৬-২৭ সালের জন্য জাতিসংঘের সাধারণ পরিষদের ৮১ তম অধিবেশনের সভাপতি → ড. খলিলুর রহমান।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_11",
+      "type": "single",
+      "question": "বাংলাদেশ জাতিসংঘের নিরাপত্তা পরিষদের অস্থায়ী সদস্য নির্বাচিত হয়েছিল কতবার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ বার",
+        "b": "৩ বার",
+        "c": "২ বার",
+        "d": "৪ বার"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশ ২ বার জাতিসংঘ নিরাপত্তা পরিষদের অস্থায়ী সদস্য নির্বাচিত হয়েছিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "১১",
+        "raw_fact": "বাংলাদেশ জাতিসংঘের নিরাপত্তা পরিষদের অস্থায়ী সদস্য নির্বাচিত হয়েছিল → ২ বার।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_12",
+      "type": "single",
+      "question": "'বাংলাদেশ স্কয়ার' কোন দেশে অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আইভরিকোস্ট",
+        "b": "সিয়েরা লিওন",
+        "c": "যুক্তরাষ্ট্র",
+        "d": "লাইবেরিয়া"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশ স্কয়ার লাইবেরিয়ায় অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "১২",
+        "raw_fact": "বাংলাদেশ স্কয়ার অবস্থিত → লাইবেরিয়া।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_13",
+      "type": "single",
+      "question": "'লিটল বাংলাদেশ' কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউইয়র্ক, যুক্তরাষ্ট্র",
+        "b": "লন্ডন, যুক্তরাজ্য",
+        "c": "লস অ্যাঞ্জেলেস, যুক্তরাষ্ট্র",
+        "d": "সিডনি, অস্ট্রেলিয়া"
+      },
+      "answer": "c",
+      "explanation": "লিটল বাংলাদেশ যুক্তরাষ্ট্রের লস অ্যাঞ্জেলেসে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "১৩",
+        "raw_fact": "লিটল বাংলাদেশ অবস্থিত → লস অ্যাঞ্জেলেস, যুক্তরাষ্ট্র।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_14",
+      "type": "multiple_completion",
+      "question": "ইউনেস্কো কর্তৃক ওয়ার্ল্ড হেরিটেজ হিসেবে ঘোষিত হয়েছে—",
+      "statements": [
+        "i. ষাট গম্বুজ মসজিদ",
+        "ii. টাঙ্গুয়ার হাওর",
+        "iii. সোমপুর বিহার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ইউনেস্কো ঘোষিত বিশ্ব ঐতিহ্য ষাট গম্বুজ মসজিদ, সোমপুর বিহার ও সুন্দরবন; টাঙ্গুয়ার হাওর রামসার এলাকা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "১৪",
+        "raw_fact": "ইউনেস্কো কর্তৃক ওয়ার্ল্ড হেরিটেজ হিসেবে ঘোষিত হয়েছে → ষাট গম্বুজ মসজিদ, সোমপুর বিহার ও সুন্দরবন।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_15",
+      "type": "single",
+      "question": "বাংলাদেশে রামসার এলাকা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১টি",
+        "b": "৩টি",
+        "c": "৪টি",
+        "d": "২টি"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের রামসার এলাকা ২টি — সুন্দরবন ও টাঙ্গুয়ার হাওর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "১৫",
+        "raw_fact": "বাংলাদেশের রামসার এলাকা → ২ টি (সুন্দরবন ও টাঙ্গুয়ার হাওর)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_16",
+      "type": "single",
+      "question": "বাংলাদেশের কয়টি বিষয় ইউনেস্কোর বিমূর্ত সাংস্কৃতিক ঐতিহ্যের তালিকায় রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪টি",
+        "b": "৫টি",
+        "c": "৬টি",
+        "d": "৭টি"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের ৬টি বিষয় ইউনেস্কোর বিমূর্ত সাংস্কৃতিক ঐতিহ্যের স্বীকৃতি পেয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "১৬",
+        "raw_fact": "ইউনেস্কোর বিমূর্ত সাংস্কৃতিক ঐতিহ্য → ৬টি।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_17",
+      "type": "multiple_completion",
+      "question": "ইউনেস্কোর বিমূর্ত সাংস্কৃতিক ঐতিহ্যের তালিকায় বাংলাদেশের রয়েছে—",
+      "statements": [
+        "i. নকশিকাঁথা",
+        "ii. শীতলপাটি",
+        "iii. ঢাকার রিকশা ও রিকশা চিত্র"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ইউনেস্কোর বিমূর্ত সাংস্কৃতিক ঐতিহ্যে বাংলাদেশের বাউল গান, জামদানি বয়ন শিল্প, মঙ্গল শোভাযাত্রা, শীতলপাটি, ঢাকার রিকশা ও রিকশা চিত্র এবং টাঙ্গাইল শাড়ির বয়ন রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "১৭",
+        "raw_fact": "ইউনেস্কোর বিমূর্ত সাংস্কৃতিক ঐতিহ্যগুলো → বাউল গান, জামদানি বয়ন শিল্প, মঙ্গল শোভাযাত্রা, শীতলপাটি, ঢাকার রিকশা ও রিকশা চিত্র এবং টাঙ্গাইল শাড়ির বয়ন।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_18",
+      "type": "single",
+      "question": "টেকসই উন্নয়ন সংক্রান্ত ২০৩০ এজেন্ডায় (The Agenda for Sustainable Development) লক্ষ্য কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৭টি",
+        "b": "৮টি",
+        "c": "১৫টি",
+        "d": "১৬৯টি"
+      },
+      "answer": "a",
+      "explanation": "টেকসই উন্নয়নের ২০৩০ এজেন্ডায় ১৭টি লক্ষ্য রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "১৮",
+        "raw_fact": "টেকসই উন্নয়ন সংক্রান্ত ২০৩০ এজেন্ডা-তে (The Agenda for Sustainable Development) লক্ষ্য রয়েছে → ১৭।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_19",
+      "type": "single",
+      "question": "বিশ্বে পারমাণবিক শক্তি ব্যবহারকারী দেশের তালিকায় বাংলাদেশের অবস্থান কততম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩৩তম",
+        "b": "৩১তম",
+        "c": "৩২তম",
+        "d": "৩৪তম"
+      },
+      "answer": "a",
+      "explanation": "পারমাণবিক শক্তি ব্যবহারকারী দেশের তালিকায় বাংলাদেশ ৩৩তম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "১৯",
+        "raw_fact": "বিশ্বে পারমাণবিক শক্তি ব্যবহারকারী দেশের তালিকায় বাংলাদেশের অবস্থান → ৩৩ তম।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_20",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের ভৌগোলিক নির্দেশক (GI) পণ্য সম্পর্কে—",
+      "statements": [
+        "i. বাংলাদেশের প্রথম GI পণ্য ইলিশ",
+        "ii. বাংলাদেশের প্রথম GI পণ্য জামদানি",
+        "iii. বাংলাদেশের দ্বিতীয় GI পণ্য ইলিশ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের প্রথম GI পণ্য জামদানি, দ্বিতীয় ইলিশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "২০",
+        "raw_fact": "বাংলাদেশের প্রথম ভৌগোলিক নির্দেশক (GI) পণ্য → জামদানি (২য়- ইলিশ)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_21",
+      "type": "single",
+      "question": "বাংলাদেশ ICCPR-এর স্বাক্ষরকারী দেশ। ICCPR-এর পূর্ণরূপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "International Convention on Civil and Political Rights",
+        "b": "International Covenant on Economic, Social and Cultural Rights",
+        "c": "International Covenant on Civil and Political Rights",
+        "d": "International Council on Civil and Political Rights"
+      },
+      "answer": "c",
+      "explanation": "ICCPR-এর পূর্ণরূপ International Covenant on Civil and Political Rights।",
+      "exam_tags": [
+        "BCS: 49th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "২১",
+        "raw_fact": "বাংলাদেশ-ICCPRএর স্বাক্ষরকারী একটি দেশ। ICCPR এর পূর্ণরূপ → International Covenant on Civil and Political Rights। [BCS: 49th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_22",
+      "type": "multiple_completion",
+      "question": "ভারত-বাংলাদেশ গঙ্গা নদীর পানি চুক্তি সম্পর্কে—",
+      "statements": [
+        "i. চুক্তির মেয়াদ ৩০ বছর",
+        "ii. চুক্তির মেয়াদ ২০২৬ সালে শেষ হবে",
+        "iii. চুক্তির মেয়াদ ২৫ বছর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ভারত-বাংলাদেশ গঙ্গা পানি চুক্তির মেয়াদ ৩০ বছর, যা ২০২৬ সালে শেষ হবে।",
+      "exam_tags": [
+        "BCS: 22nd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "২২",
+        "raw_fact": "ভারত-বাংলাদেশ (গঙ্গা নদীর) পানি চুক্তির মেয়াদ → ৩০ বছর (২০২৬ সালে শেষ হবে)। [BCS: 22nd]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_23",
+      "type": "single",
+      "question": "বাংলাদেশ-ভুটান ট্রানজিট চুক্তি কোন সালে স্বাক্ষরিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০২০ সালে",
+        "b": "২০২১ সালে",
+        "c": "২০২৩ সালে",
+        "d": "২০২২ সালে"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশ-ভুটান ট্রানজিট চুক্তি ২০২৩ সালে স্বাক্ষরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "২৩",
+        "raw_fact": "বাংলাদেশ ভুটান ট্রানজিট চুক্তি যখন স্বাক্ষর হয় → ২০২৩ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_24",
+      "type": "single",
+      "question": "দক্ষিণ এশিয়ার প্রথম দেশ হিসেবে ই-পাসপোর্ট চালু করেছে কোন দেশ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাংলাদেশ",
+        "b": "ভারত",
+        "c": "শ্রীলঙ্কা",
+        "d": "পাকিস্তান"
+      },
+      "answer": "a",
+      "explanation": "দক্ষিণ এশিয়ার প্রথম দেশ হিসেবে বাংলাদেশ ই-পাসপোর্ট চালু করেছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "২৪",
+        "raw_fact": "দক্ষিণ এশিয়ার প্রথম দেশ হিসেবে ই-পাসপোর্ট চালু করেছে → বাংলাদেশ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_25",
+      "type": "multiple_completion",
+      "question": "ড. মোহাম্মদ ইউনূসের 'তিন শূন্য (Three Zeros)' তত্ত্বের অন্তর্ভুক্ত—",
+      "statements": [
+        "i. জিরো দারিদ্র",
+        "ii. জিরো ক্ষুধা",
+        "iii. জিরো নেট কার্বন নিঃসরণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "তিন শূন্য তত্ত্বে রয়েছে জিরো দারিদ্র, জিরো বেকারত্ব ও জিরো নেট কার্বন নিঃসরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "২৫",
+        "raw_fact": "তিন শূন্য (Three Zeros) তত্ত্বের অন্তর্ভুক্ত → জিরো দারিদ্র, জিরো বেকারত্ব, জিরো নেট কার্বন নিঃসরণ (প্রবক্তা ড. মোহাম্মদ ইউনূস)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_26",
+      "type": "single",
+      "question": "অধরা কণার অস্তিত্ব আবিষ্কারে নেতৃত্ব দিয়েছেন বাংলাদেশি বংশোদ্ভূত কোন পদার্থবিজ্ঞানী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জামাল নজরুল ইসলাম",
+        "b": "সত্যেন্দ্রনাথ বসু",
+        "c": "ফজলুর রহমান খান",
+        "d": "এম জাহিদ হাসান"
+      },
+      "answer": "d",
+      "explanation": "অধরা কণার অস্তিত্ব আবিষ্কারে নেতৃত্ব দেন বাংলাদেশি বংশোদ্ভূত পদার্থবিজ্ঞানী এম জাহিদ হাসান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "২৬",
+        "raw_fact": "অধরা কণার অস্তিত্ব আবিষ্কারে নেতৃত্ব দিয়েছেন বাংলাদেশি বংশোদ্ভূত যে পদার্থবিজ্ঞানী → এম জাহিদ হাসান।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_27",
+      "type": "single",
+      "question": "কবি কাজী নজরুল ইসলাম কোন সালে মারা যান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭২ সালে",
+        "b": "১৯৭৪ সালে",
+        "c": "১৯৭৬ সালে",
+        "d": "১৯৭৮ সালে"
+      },
+      "answer": "c",
+      "explanation": "কাজী নজরুল ইসলাম ১৯৭৬ সালে মারা যান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "২৭",
+        "raw_fact": "কবি কাজী নজরুল ইসলাম মারা যান → ১৯৭৬ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_28",
+      "type": "multiple_completion",
+      "question": "কাজী নজরুল ইসলামের জাতীয় কবির মর্যাদা সম্পর্কে—",
+      "statements": [
+        "i. ১৯৭২ সালে তাঁকে জাতীয় কবির মর্যাদা দেওয়া হয়",
+        "ii. ১৯৭২ সালেই এ মর্যাদা গেজেট আকারে প্রকাশিত হয়",
+        "iii. ২৪ ডিসেম্বর ২০২৪ সালে এ মর্যাদা গেজেট আকারে প্রকাশিত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "নজরুলকে ১৯৭২ সালে জাতীয় কবির মর্যাদা দেওয়া হয়, তবে গেজেট আকারে প্রকাশিত হয় ২৪ ডিসেম্বর ২০২৪ সালে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "২৮",
+        "raw_fact": "কাজী নজরুলকে জাতীয় কবির মর্যাদা দেওয়া হয় → ১৯৭২ সালে, তবে গেজেট আকারে প্রকাশিত হয় ২৪ ডিসেম্বর ২০২৪ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_29",
+      "type": "single",
+      "question": "একুশে পদক ও স্বাধীনতা পদক — দুটোই পেয়েছেন কোন ভাস্কর?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হামিদুজ্জামান খান",
+        "b": "নভেরা আহমেদ",
+        "c": "সৈয়দ আব্দুল্লাহ খালিদ",
+        "d": "নিতুন কুন্ডু"
+      },
+      "answer": "b",
+      "explanation": "ভাস্কর নভেরা আহমেদ একুশে পদক (১৯৯৭) ও স্বাধীনতা পুরস্কার (২০২৫, মরণোত্তর) দুটোই পেয়েছেন।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "২৯",
+        "raw_fact": "একুশে পদক ও স্বাধীনতা পদক দুটোই পেয়েছেন → ভাস্কর নভেরা আহমেদ। [BCS: 47th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_30",
+      "type": "single",
+      "question": "গীতাঞ্জলি কাব্যের ইংরেজি অনুবাদ 'Song Offerings'-এর জন্য রবীন্দ্রনাথ ঠাকুর কোন সালে নোবেল পুরস্কার পান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯১০ সালে",
+        "b": "১৯১৩ সালে",
+        "c": "১৯১২ সালে",
+        "d": "১৯২১ সালে"
+      },
+      "answer": "b",
+      "explanation": "'Song Offerings'-এর জন্য রবীন্দ্রনাথ ঠাকুর ১৯১৩ সালে নোবেল পুরস্কার পান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "৩০",
+        "raw_fact": "গীতাঞ্জলি কাব্যের ইংরেজি অনুবাদ 'Song Offerings' এর জন্য রবীন্দ্রনাথ নোবেল পান → ১৯১৩ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_31",
+      "type": "single",
+      "question": "ড. মুহাম্মদ ইউনূসকে কোন বিষয়ে নোবেল পুরস্কার দেওয়া হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্থনীতিতে",
+        "b": "সাহিত্যে",
+        "c": "চিকিৎসায়",
+        "d": "শান্তিতে"
+      },
+      "answer": "d",
+      "explanation": "ড. মুহাম্মদ ইউনূস ২০০৬ সালে শান্তিতে নোবেল পুরস্কার পান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "৩১",
+        "raw_fact": "ড. মুহাম্মদ ইউনূসকে নোবেল পুরস্কার দেওয়া হয় → শান্তিতে (২০০৬ সালে)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_32",
+      "type": "single",
+      "question": "বাংলাদেশের সর্বোচ্চ রাষ্ট্রীয় পুরস্কার কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একুশে পদক",
+        "b": "বাংলা একাডেমি পদক",
+        "c": "রাষ্ট্রপতি পুরস্কার",
+        "d": "স্বাধীনতা পদক"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশের সর্বোচ্চ রাষ্ট্রীয় পুরস্কার স্বাধীনতা পদক (প্রবর্তন ১৯৭৭ সালে)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "৩২",
+        "raw_fact": "বাংলাদেশের সর্বোচ্চ রাষ্ট্রীয় পুরস্কার হলো → স্বাধীনতা পদক (১৯৭৭ সালে)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_33",
+      "type": "single",
+      "question": "দারিদ্র্য বিমোচনে অবদানের জন্য কোন বাংলাদেশি 'নাইট' উপাধি পেয়েছেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফজলে হাসান আবেদ",
+        "b": "ড. মুহাম্মদ ইউনূস",
+        "c": "ডা. জাফরুল্লাহ চৌধুরী",
+        "d": "হুমায়ুন রশীদ চৌধুরী"
+      },
+      "answer": "a",
+      "explanation": "দারিদ্র্য বিমোচনে অবদানের জন্য ব্র্যাকের প্রতিষ্ঠাতা ফজলে হাসান আবেদ 'নাইট' উপাধি পান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "৩৩",
+        "raw_fact": "দারিদ্র্য বিমোচনে অবদানের জন্য যে বাংলাদেশি 'নাইট' উপাধি পেয়েছেন → ফজলে হাসান আবেদ (ব্রাকের প্রতিষ্ঠাতা)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_34",
+      "type": "single",
+      "question": "ক্যামব্রিজ বিশ্ববিদ্যালয় বাংলাদেশের কোন শিল্পীকে 'ম্যান অব এশিয়া' পদকে ভূষিত করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জয়নুল আবেদিন",
+        "b": "এস.এম. সুলতান",
+        "c": "কামরুল হাসান",
+        "d": "হাশেম খান"
+      },
+      "answer": "b",
+      "explanation": "ক্যামব্রিজ বিশ্ববিদ্যালয় শিল্পী এস.এম. সুলতানকে 'ম্যান অব এশিয়া' পদকে ভূষিত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "৩৪",
+        "raw_fact": "ক্যামব্রিজ বিশ্ববিদ্যালয় বাংলাদেশের যে শিল্পীকে 'ম্যান অব এশিয়া' পদকে ভূষিত করে → এস.এম. সুলতান।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_35",
+      "type": "single",
+      "question": "রাষ্ট্রপতি পুরস্কার প্রদান করা হয় কোন ক্ষেত্রে অবদানের জন্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শিক্ষা উন্নয়নের জন্য",
+        "b": "ক্রীড়া উন্নয়নের জন্য",
+        "c": "বিজ্ঞান ও প্রযুক্তি উন্নয়নের জন্য",
+        "d": "কৃষি উন্নয়নের জন্য"
+      },
+      "answer": "d",
+      "explanation": "রাষ্ট্রপতি পুরস্কার প্রদান করা হয় কৃষি উন্নয়নের জন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "৩৫",
+        "raw_fact": "রাষ্ট্রপতি পুরস্কার প্রদান করা হয় → কৃষি উন্নয়নের জন্য।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_36",
+      "type": "single",
+      "question": "২০২৬ সালে 'রাজনীতি, গণতন্ত্র ও নারী শিক্ষায়' স্বাধীনতা পুরস্কার পান কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেগম সুফিয়া কামাল",
+        "b": "বেগম খালেদা জিয়া",
+        "c": "প্রীতিলতা ওয়াদ্দেদার",
+        "d": "ইলা মিত্র"
+      },
+      "answer": "b",
+      "explanation": "২০২৬ সালে 'রাজনীতি, গণতন্ত্র ও নারী শিক্ষায়' স্বাধীনতা পুরস্কার পান বেগম খালেদা জিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 27,
+        "book_page": 331,
+        "fact_no": "৩৬",
+        "raw_fact": "২০২৬ সালে 'রাজনীতি, গণতন্ত্র ও নারী শিক্ষায়' স্বাধীনতা পুরস্কার পান → বেগম খালেদা জিয়া।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_37",
+      "type": "single",
+      "question": "১৯৭১ সালে স্বাধীন বাংলা ফুটবল দলের অধিনায়ক কে ছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাকারিয়া পিন্টু",
+        "b": "প্রতাপ শংকর হাজরা",
+        "c": "কাজী সালাউদ্দিন",
+        "d": "মোনেম মুন্না"
+      },
+      "answer": "a",
+      "explanation": "১৯৭১ সালে স্বাধীন বাংলা ফুটবল দলের অধিনায়ক ছিলেন জাকারিয়া পিন্টু।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৩৭",
+        "raw_fact": "১৯৭১ সালে স্বাধীন বাংলা ফুটবল দলের অধিনায়ক ছিলেন → জাকারিয়া পিন্টু। [MAT: 24-25]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_38",
+      "type": "single",
+      "question": "ক্রিকেটে বাংলাদেশ কোন সালে টেস্ট মর্যাদা লাভ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৯৭ সালে",
+        "b": "১৯৯৯ সালে",
+        "c": "২০০১ সালে",
+        "d": "২০০০ সালে"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশ ২০০০ সালে টেস্ট মর্যাদা লাভ করে।",
+      "exam_tags": [
+        "DAT: 22-23",
+        "BCS: 37th",
+        "BCS: 30th",
+        "BCS: 25th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৩৮",
+        "raw_fact": "ক্রিকেটে বাংলাদেশ টেস্ট মর্যাদা লাভ করে → ২০০০ সালে। [DAT: 22-23, BCS: 37th, 30th, 25th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_39",
+      "type": "single",
+      "question": "বাংলাদেশ ক্রিকেট দল কোন সালে 'ওয়ান ডে স্ট্যাটাস' লাভ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭৭ সালে",
+        "b": "১৯৯৭ সালে",
+        "c": "১৯৯৯ সালে",
+        "d": "২০০০ সালে"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশ ১৯৯৭ সালে ওয়ানডে স্ট্যাটাস লাভ করে।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৩৯",
+        "raw_fact": "বাংলাদেশ ক্রিকেট \"ওয়ান ডে স্ট্যাটাস\" লাভ করে → ১৯৯৭ সালে। [MAT: 19-20]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_40",
+      "type": "single",
+      "question": "টেস্ট ক্রিকেটে প্রথম বাংলাদেশি হিসেবে ডাবল সেঞ্চুরি করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাকিব আল হাসান",
+        "b": "তামিম ইকবাল",
+        "c": "মোহাম্মদ আশরাফুল",
+        "d": "মুশফিকুর রহিম"
+      },
+      "answer": "d",
+      "explanation": "টেস্টে প্রথম বাংলাদেশি হিসেবে ডাবল সেঞ্চুরি করেন মুশফিকুর রহিম।",
+      "exam_tags": [
+        "BCS: 47th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৪০",
+        "raw_fact": "টেস্ট ক্রিকেটে প্রথম বাংলাদেশি হিসেবে ডাবল সেঞ্চুরি করেন → মুশফিকুর রহিম। [BCS: 47th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_41",
+      "type": "single",
+      "question": "বাংলাদেশ প্রথম কোন অলিম্পিক গেমসে অংশগ্রহণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মস্কো (১৯৮০)",
+        "b": "সিউল (১৯৮৮)",
+        "c": "লস এঞ্জেলস্ (১৯৮৪)",
+        "d": "বার্সেলোনা (১৯৯২)"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশ প্রথম অংশগ্রহণ করে ১৯৮৪ সালের লস এঞ্জেলস্ অলিম্পিকে।",
+      "exam_tags": [
+        "BCS: 50th",
+        "BCS: 21st"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৪১",
+        "raw_fact": "যে অলিম্পিক গেমসে বাংলাদেশ প্রথম অংশগ্রহণ করে → লস এঞ্জেলস্ (১৯৮৪)। [BCS: 50th, 21st]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_42",
+      "type": "single",
+      "question": "বাংলাদেশ ক্রিকেট বোর্ডের সর্বকনিষ্ঠ সভাপতি কে? (২০২৬ সালের তথ্য অনুযায়ী)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তামিম ইকবাল",
+        "b": "নাজমুল হাসান পাপন",
+        "c": "ফারুক আহমেদ",
+        "d": "আমিনুল ইসলাম বুলবুল"
+      },
+      "answer": "a",
+      "explanation": "বইয়ের তথ্য অনুযায়ী তামিম ইকবাল বাংলাদেশ ক্রিকেট বোর্ডের সর্বকনিষ্ঠ সভাপতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৪২",
+        "raw_fact": "ক্রিকেট বোর্ডের বর্তমান সভাপতি → তামিম ইকবাল (সর্বকনিষ্ঠ)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_43",
+      "type": "single",
+      "question": "বাংলাদেশ জাতীয় নারী ক্রিকেট দল কবে টেস্ট মর্যাদা লাভ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ এপ্রিল, ২০২১",
+        "b": "২৬ জুন, ২০২১",
+        "c": "১ এপ্রিল, ২০১৭",
+        "d": "১ এপ্রিল, ২০২০"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশ জাতীয় নারী ক্রিকেট দল ১ এপ্রিল, ২০২১ টেস্ট মর্যাদা লাভ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৪৩",
+        "raw_fact": "বাংলাদেশ জাতীয় নারী ক্রিকেট দল টেস্ট মর্যাদা লাভ করে → ১ এপ্রিল, ২০২১।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_44",
+      "type": "single",
+      "question": "গিনেজ বুক অব রেকর্ডসে নাম উঠেছে বাংলাদেশের একমাত্র কোন ক্রীড়াবিদের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাণী হামিদ",
+        "b": "জোবায়রা লীনু",
+        "c": "নিয়াজ মোর্শেদ",
+        "d": "জাকারিয়া পিন্টু"
+      },
+      "answer": "b",
+      "explanation": "গিনেজ বুক অব রেকর্ডসে নাম ওঠা বাংলাদেশের একমাত্র ক্রীড়াবিদ জোবায়রা লীনু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৪৪",
+        "raw_fact": "গিনেজ বুক অব রেকর্ডে নাম উঠেছে বাংলাদেশের একমাত্র যে খেলোয়াড়ের/ ক্রীড়াবিদের → জোবায়রা লীনু।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_45",
+      "type": "single",
+      "question": "বাংলাদেশ ক্রিকেট দল প্রথম টেস্ট খেলে কোন দলের বিরুদ্ধে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জিম্বাবুয়ে",
+        "b": "পাকিস্তান",
+        "c": "শ্রীলঙ্কা",
+        "d": "ভারত"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশ প্রথম টেস্ট খেলে ভারতের বিরুদ্ধে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৪৫",
+        "raw_fact": "বাংলাদেশ ক্রিকেট দল যে দলের বিরুদ্ধে প্রথম টেস্ট খেলে → ভারত।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_46",
+      "type": "single",
+      "question": "টেস্ট ক্রিকেটে বাংলাদেশ কততম ম্যাচে প্রথম জয়লাভ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩৫তম ম্যাচে",
+        "b": "৩০তম ম্যাচে",
+        "c": "৩৪তম ম্যাচে",
+        "d": "৩৬তম ম্যাচে"
+      },
+      "answer": "a",
+      "explanation": "টেস্ট ক্রিকেটে বাংলাদেশ ৩৫তম ম্যাচে প্রথম জয়লাভ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৪৬",
+        "raw_fact": "টেস্ট ক্রিকেটে বাংলাদেশ প্রথম জয়লাভ করে → ৩৫তম ম্যাচে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_47",
+      "type": "multiple_completion",
+      "question": "দাবা খেলায় বাংলাদেশের গ্র্যান্ডমাস্টার সম্পর্কে—",
+      "statements": [
+        "i. মোট ৫ জন বাংলাদেশি গ্র্যান্ডমাস্টার উপাধি পেয়েছেন",
+        "ii. বাংলাদেশের প্রথম গ্র্যান্ডমাস্টার রাণী হামিদ",
+        "iii. বাংলাদেশের প্রথম গ্র্যান্ডমাস্টার নিয়াজ মোর্শেদ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "দাবায় মোট ৫ জন বাংলাদেশি গ্র্যান্ডমাস্টার উপাধি পেয়েছেন; প্রথম নিয়াজ মোর্শেদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৪৭",
+        "raw_fact": "দাবা খেলায় মোট বাংলাদেশি গ্রান্ডমাস্টার উপাধি পায় → ৫ জন (১ম- নিয়াজ মোর্শেদ)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_48",
+      "type": "single",
+      "question": "বাংলাদেশ প্রথম কোন সালে বিশ্বকাপ ক্রিকেটে অংশ নেয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৯৯ সালে",
+        "b": "১৯৯৬ সালে",
+        "c": "১৯৯৭ সালে",
+        "d": "২০০৩ সালে"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশ ১৯৯৯ সালে প্রথম বিশ্বকাপ ক্রিকেটে অংশ নেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৪৮",
+        "raw_fact": "বাংলাদেশ প্রথম বিশ্বকাপ ক্রিকেটে অংশ নেয় → ১৯৯৯ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_49",
+      "type": "single",
+      "question": "বাংলাদেশ কোন সালে International Cricket Council (ICC)-এর সদস্যপদ লাভ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭৬ সালে",
+        "b": "১৯৭৯ সালে",
+        "c": "১৯৭৭ সালে",
+        "d": "১৯৯৭ সালে"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশ ১৯৭৭ সালে ICC-এর সদস্যপদ লাভ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৪৯",
+        "raw_fact": "বাংলাদেশ \"International Cricket Council\"- এর সদস্যপদ লাভ করে → ১৯৭৭ সালে।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_50",
+      "type": "single",
+      "question": "সাফ নারী চ্যাম্পিয়নশিপ-২০২৪ এ টানা দ্বিতীয়বারের মতো চ্যাম্পিয়ন হয় কোন দেশ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাংলাদেশ",
+        "b": "নেপাল",
+        "c": "ভারত",
+        "d": "ভুটান"
+      },
+      "answer": "a",
+      "explanation": "সাফ নারী চ্যাম্পিয়নশিপ-২০২৪ এ বাংলাদেশ টানা দ্বিতীয়বারের মতো চ্যাম্পিয়ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৫০",
+        "raw_fact": "সাফ নারী চ্যাম্পিয়নশীপ-২০২৪ এ টানা দ্বিতীয়বারের মতো চ্যাম্পিয়ন হয় যে দেশে → বাংলাদেশ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_51",
+      "type": "single",
+      "question": "বাংলাদেশের একমাত্র আন্তর্জাতিক মহিলা দাবাড়ু কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জোবায়রা লীনু",
+        "b": "মাহফুজা খাতুন শিলা",
+        "c": "রাণী হামিদ",
+        "d": "সাবিনা খাতুন"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের একমাত্র আন্তর্জাতিক মহিলা দাবাড়ু রাণী হামিদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৫১",
+        "raw_fact": "বাংলাদেশের একমাত্র আন্তর্জাতিক মহিলা দাবাড়ু → রাণী হামিদ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_52",
+      "type": "single",
+      "question": "বাংলাদেশের জাতীয় দিবস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৫ মার্চ",
+        "b": "১৬ ডিসেম্বর",
+        "c": "২৬ মার্চ",
+        "d": "২১ ফেব্রুয়ারি"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশের জাতীয় দিবস ২৬ মার্চ।",
+      "exam_tags": [
+        "BCS: 49th",
+        "BCS: 33rd",
+        "BCS: 20th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৫২",
+        "raw_fact": "বাংলাদেশের জাতীয় দিবস → ২৬ মার্চ। [BCS: 49th, 33rd, 20th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_53",
+      "type": "single",
+      "question": "বাংলাদেশে প্রতিবছর কোন তারিখে জাতীয় জনসংখ্যা দিবস পালন করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ মার্চ",
+        "b": "২ ফেব্রুয়ারি",
+        "c": "১১ জুলাই",
+        "d": "১৮ ফেব্রুয়ারি"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশে প্রতিবছর ২ ফেব্রুয়ারি জাতীয় জনসংখ্যা দিবস পালিত হয়।",
+      "exam_tags": [
+        "BCS: 42nd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৫৩",
+        "raw_fact": "প্রতিবছর যে তারিখে বাংলাদেশ জাতীয় জনসংখ্যা দিবস পালন করা হয় → ২ ফেব্রুয়ারি। [BCS: 42nd]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_54",
+      "type": "single",
+      "question": "৫ আগস্ট কোন দিবস হিসেবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জুলাই গণঅভ্যুত্থান দিবস",
+        "b": "গণঅভ্যুত্থান দিবস",
+        "c": "জাতীয় বিপ্লব ও সংহতি দিবস",
+        "d": "জাতীয় শোক দিবস"
+      },
+      "answer": "a",
+      "explanation": "৫ আগস্ট জুলাই গণঅভ্যুত্থান দিবস; আর ২৪ জানুয়ারি গণঅভ্যুত্থান দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৫৪",
+        "raw_fact": "৫ আগস্ট যে দিবস → জুলাই গণঅভ্যুত্থান দিবস।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_55",
+      "type": "single",
+      "question": "বাংলাদেশে 'কৃষি দিবস' পালিত হয় কোন তারিখে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ বৈশাখ",
+        "b": "১ কার্তিক",
+        "c": "১ ফাল্গুন",
+        "d": "১ অগ্রহায়ণ"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশে ১ অগ্রহায়ণ কৃষি দিবস পালিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৫৫",
+        "raw_fact": "বাংলাদেশে 'কৃষি দিবস' পালিত হয় যে তারিখে → ১ অগ্রহায়ণ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_56",
+      "type": "single",
+      "question": "বাংলাদেশের জাতীয় পতাকা দিবস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩ মার্চ",
+        "b": "২ মার্চ",
+        "c": "২৬ মার্চ",
+        "d": "২ ফেব্রুয়ারি"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশের জাতীয় পতাকা দিবস ২ মার্চ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৫৬",
+        "raw_fact": "বাংলাদেশের জাতীয় পতাকা দিবস → ২ মার্চ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_57",
+      "type": "single",
+      "question": "আন্তর্জাতিক শিক্ষক দিবস পালিত হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮ সেপ্টেম্বর",
+        "b": "১৭ সেপ্টেম্বর",
+        "c": "৫ নভেম্বর",
+        "d": "৫ অক্টোবর"
+      },
+      "answer": "d",
+      "explanation": "আন্তর্জাতিক শিক্ষক দিবস ৫ অক্টোবর পালিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৫৭",
+        "raw_fact": "আন্তর্জাতিক শিক্ষক দিবস পালিত হয় → ৫ অক্টোবর।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_58",
+      "type": "single",
+      "question": "জাতীয় বিপ্লব ও সংহতি দিবস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩ নভেম্বর",
+        "b": "২১ নভেম্বর",
+        "c": "৭ নভেম্বর",
+        "d": "৭ মার্চ"
+      },
+      "answer": "c",
+      "explanation": "জাতীয় বিপ্লব ও সংহতি দিবস ৭ নভেম্বর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৫৮",
+        "raw_fact": "জাতীয় বিপ্লব ও সংহতি দিবস → ৭ নভেম্বর।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_59",
+      "type": "single",
+      "question": "'জাতীয় কর দিবস' পালিত হয় কোন তারিখে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২১ নভেম্বর",
+        "b": "৩০ নভেম্বর",
+        "c": "৩০ জুন",
+        "d": "৯ ডিসেম্বর"
+      },
+      "answer": "b",
+      "explanation": "জাতীয় কর দিবস পালিত হয় ৩০ নভেম্বর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৫৯",
+        "raw_fact": "'জাতীয় কর দিবস' পালিত হয় → ৩০ নভেম্বর।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_60",
+      "type": "single",
+      "question": "রোকেয়া দিবস পালিত হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮ ডিসেম্বর",
+        "b": "১৪ ডিসেম্বর",
+        "c": "৯ নভেম্বর",
+        "d": "৯ ডিসেম্বর"
+      },
+      "answer": "d",
+      "explanation": "রোকেয়া দিবস পালিত হয় ৯ ডিসেম্বর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৬০",
+        "raw_fact": "রোকেয়া দিবস পালিত হয় → ৯ ডিসেম্বর।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_61",
+      "type": "single",
+      "question": "শহীদ জোহা দিবস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০ জানুয়ারি",
+        "b": "২৪ জানুয়ারি",
+        "c": "১৮ ফেব্রুয়ারি",
+        "d": "২১ ফেব্রুয়ারি"
+      },
+      "answer": "c",
+      "explanation": "শহীদ জোহা দিবস ১৮ ফেব্রুয়ারি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৬১",
+        "raw_fact": "শহীদ জোহা দিবস → ১৮ ফেব্রুয়ারি।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_62",
+      "type": "single",
+      "question": "বাংলাদেশে শহীদ বুদ্ধিজীবী দিবস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৯ ডিসেম্বর",
+        "b": "১৪ ডিসেম্বর",
+        "c": "১৬ ডিসেম্বর",
+        "d": "২৫ মার্চ"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশে শহীদ বুদ্ধিজীবী দিবস ১৪ ডিসেম্বর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৬২",
+        "raw_fact": "বাংলাদেশে শহীদ বুদ্ধিজীবী দিবস → ১৪ ডিসেম্বর।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_63",
+      "type": "single",
+      "question": "বাংলাদেশে গণহত্যা দিবস পালিত হয় কবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ মার্চ",
+        "b": "২৫ মার্চ",
+        "c": "২৬ মার্চ",
+        "d": "১৪ ডিসেম্বর"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশে ২৫ মার্চ গণহত্যা দিবস পালিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৬৩",
+        "raw_fact": "বাংলাদেশে গণহত্যা দিবস পালিত হয় → ২৫ মার্চ।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_64",
+      "type": "single",
+      "question": "২১ নভেম্বর কোন দিবস পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাতীয় বিপ্লব ও সংহতি দিবস",
+        "b": "জাতীয় কর দিবস",
+        "c": "শহীদ বুদ্ধিজীবী দিবস",
+        "d": "সশস্ত্র বাহিনী দিবস"
+      },
+      "answer": "d",
+      "explanation": "২১ নভেম্বর সশস্ত্র বাহিনী দিবস পালিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৬৪",
+        "raw_fact": "২১ নভেম্বর যে দিবস পালিত হয় → সশস্ত্র বাহিনী দিবস।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_65",
+      "type": "single",
+      "question": "বাংলাদেশের সিভিল সার্ভিস (বিসিএস) পরীক্ষা সর্বপ্রথম কোন সালে অনুষ্ঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৯৭৩",
+        "b": "১৯৭২",
+        "c": "১৯৭৪",
+        "d": "১৯৮২"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশে সর্বপ্রথম বিসিএস পরীক্ষা হয় ১৯৭৩ সালে।",
+      "exam_tags": [
+        "BCS: 48th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৬৫",
+        "raw_fact": "বাংলাদেশের সিভিল সার্ভিস (বিসিএস) পরীক্ষা সর্বপ্রথম হয় → ১৯৭৩। [BCS: 48th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_66",
+      "type": "single",
+      "question": "বিডিআর হত্যাকাণ্ড কবে সংঘটিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৫ ফেব্রুয়ারি, ২০০৯",
+        "b": "২৫ ফেব্রুয়ারি, ২০০৮",
+        "c": "১৮ ফেব্রুয়ারি, ২০০৯",
+        "d": "২৫ মার্চ, ২০০৯"
+      },
+      "answer": "a",
+      "explanation": "বিডিআর হত্যাকাণ্ড সংঘটিত হয় ২৫ ফেব্রুয়ারি, ২০০৯।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৬৬",
+        "raw_fact": "বিডিআর হত্যাকাণ্ড সংঘটিত হয় → ২৫ ফেব্রুয়ারি, ২০০৯।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_67",
+      "type": "single",
+      "question": "দেশের প্রথম নারী মেট্রোরেল চালক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মরিয়াম আফিজা",
+        "b": "নিশাত মজুমদার",
+        "c": "ওয়াসফিয়া নাজরীন",
+        "d": "নুরুন্নাহার নিম্নি"
+      },
+      "answer": "a",
+      "explanation": "দেশের প্রথম নারী মেট্রোরেল চালক মরিয়াম আফিজা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৬৭",
+        "raw_fact": "দেশের প্রথম নারী মেট্রোরেল চালক → মরিয়াম আফিজা।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_68",
+      "type": "single",
+      "question": "প্রথম বাংলাদেশি চিকিৎসক হিসেবে এভারেস্ট জয় করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুসা ইব্রাহীম",
+        "b": "এম এ মুহিত",
+        "c": "সজল খালেদ",
+        "d": "ডা. বাবর আলী"
+      },
+      "answer": "d",
+      "explanation": "প্রথম বাংলাদেশি চিকিৎসক হিসেবে এভারেস্ট জয় করেন ডা. বাবর আলী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৬৮",
+        "raw_fact": "প্রথম বাংলাদেশী চিকিৎসক হিসেবে এভারেস্ট জয় করেন → ডা. বাবর আলী।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_69",
+      "type": "multiple_completion",
+      "question": "নুরুন্নাহার নিম্নি সম্পর্কে—",
+      "statements": [
+        "i. তিনি বাংলাদেশের সর্বশেষ এভারেস্ট বিজয়ী",
+        "ii. তিনি এভারেস্ট জয়ী ৮ম বাংলাদেশি",
+        "iii. তিনি এভারেস্ট জয়ী প্রথম বাংলাদেশি চিকিৎসক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "নুরুন্নাহার নিম্নি বাংলাদেশের সর্বশেষ (৮ম) এভারেস্ট বিজয়ী; প্রথম চিকিৎসক এভারেস্ট জয়ী ডা. বাবর আলী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৬৯",
+        "raw_fact": "বাংলাদেশের সর্বশেষ এভারেস্ট বিজয়ী → নুরুন্নাহার নিম্নি (৮ম)।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_70",
+      "type": "single",
+      "question": "'NAEM'-এর পূর্ণরূপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "National Association for Educational Management",
+        "b": "National Academy for Educational Measurement",
+        "c": "National Academy for Educational Management",
+        "d": "National Authority for Education and Management"
+      },
+      "answer": "c",
+      "explanation": "NAEM-এর পূর্ণরূপ National Academy for Educational Management।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৭০",
+        "raw_fact": "'NAEM' stands for → National Academy for Educational Management। [DAT: 17-18]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_71",
+      "type": "single",
+      "question": "CGPA-এর পূর্ণ অভিব্যক্তি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Combined Grade Point Average",
+        "b": "Cumulative Grade Point Average",
+        "c": "Calculated Grade Point Average",
+        "d": "Cumulative General Performance Assessment"
+      },
+      "answer": "b",
+      "explanation": "CGPA-এর পূর্ণরূপ Cumulative Grade Point Average।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৭১",
+        "raw_fact": "CGPA এর পূর্ণ অভিব্যক্তি হচ্ছে → Cumulative Grade Point Average। [MAT: 16-17]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_72",
+      "type": "single",
+      "question": "জিএসপি (GSP)-এর পূর্ণরূপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "General Scheme of Preference",
+        "b": "Generalized System of Payment",
+        "c": "Generalized System of Preference",
+        "d": "Global System of Preference"
+      },
+      "answer": "c",
+      "explanation": "GSP-এর পূর্ণরূপ Generalized System of Preference।",
+      "exam_tags": [
+        "BCS: 49th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৭২",
+        "raw_fact": "জিএসপি (GSP) এর পূর্ণরূপ → Generalized System of Preference। [BCS: 49th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_73",
+      "type": "single",
+      "question": "BSTI-এর পূর্ণ অভিব্যক্তি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Bangladesh Standards and Technology Institute",
+        "b": "Bangladesh Science and Technology Institution",
+        "c": "Bangladesh Standards and Testing Industry",
+        "d": "Bangladesh Standards and Testing Institution"
+      },
+      "answer": "d",
+      "explanation": "BSTI-এর পূর্ণরূপ Bangladesh Standards and Testing Institution।",
+      "exam_tags": [
+        "BCS: 44th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৭৩",
+        "raw_fact": "BSTI-এর পূর্ণ অভিব্যক্তি → Bangladesh Standards and Testing Institution। [BCS: 44th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_74",
+      "type": "single",
+      "question": "NILG-এর পূর্ণরূপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "National Institute of Local Governance",
+        "b": "National Institute of Legal Governance",
+        "c": "National Institute of Local Government",
+        "d": "National Institute of Land Governance"
+      },
+      "answer": "c",
+      "explanation": "NILG-এর পূর্ণরূপ National Institute of Local Government।",
+      "exam_tags": [
+        "BCS: 37th"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৭৪",
+        "raw_fact": "NILG-এর পূর্ণরূপ → National Institute of Local Government। [BCS: 37th]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_75",
+      "type": "single",
+      "question": "BTRC-এর ইংরেজি পূর্ণরূপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Bangladesh Telecommunication Research Council",
+        "b": "Bangladesh Television and Radio Commission",
+        "c": "Bangladesh Telecommunication Regulatory Corporation",
+        "d": "Bangladesh Telecommunication Regulatory Commission"
+      },
+      "answer": "d",
+      "explanation": "BTRC-এর পূর্ণরূপ Bangladesh Telecommunication Regulatory Commission।",
+      "exam_tags": [
+        "BCS: 32nd"
+      ],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৭৫",
+        "raw_fact": "BTRC-এর ইংরেজি পূর্ণরূপ → Bangladesh Telecommunication Regulatory Commission। [BCS: 32nd]",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_76",
+      "type": "single",
+      "question": "BEPZA-এর পূর্ণরূপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Bangladesh Export Processing Zones Authority",
+        "b": "Bangladesh Economic Processing Zones Authority",
+        "c": "Bangladesh Export Promotion Zones Association",
+        "d": "Bangladesh Export Processing Zones Association"
+      },
+      "answer": "a",
+      "explanation": "BEPZA-এর পূর্ণরূপ Bangladesh Export Processing Zones Authority।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৭৬",
+        "raw_fact": "BEPZA এর পূর্ণরূপ- → Bangladesh Export Processing Zones Authority।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_77",
+      "type": "single",
+      "question": "MBBS-এর পূর্ণরূপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Bachelor of Medicine and Bachelor of Science",
+        "b": "Bachelor of Medical and Biological Sciences",
+        "c": "Bachelor of Medicine and Bachelor of Surgery",
+        "d": "Master of Medicine and Bachelor of Surgery"
+      },
+      "answer": "c",
+      "explanation": "MBBS-এর পূর্ণরূপ Bachelor of Medicine and Bachelor of Surgery।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৭৭",
+        "raw_fact": "MBBS এর পূর্ণ রূপ → Bachelor of Medicine and Bachelor of Surgery।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_78",
+      "type": "single",
+      "question": "VAT-এর পূর্ণরূপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Value Assessed Tax",
+        "b": "Value Added Tax",
+        "c": "Variable Added Tax",
+        "d": "Value Added Tariff"
+      },
+      "answer": "b",
+      "explanation": "VAT-এর পূর্ণরূপ Value Added Tax।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "৭৮",
+        "raw_fact": "VAT এর পূর্ণ রূপ → Value Added Tax।",
+        "section": null,
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_T01",
+      "type": "single",
+      "question": "কাজী নজরুল ইসলাম তাঁর কোন কাব্যগ্রন্থটি রবীন্দ্রনাথ ঠাকুরকে উৎসর্গ করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বসন্ত",
+        "b": "সঞ্চিতা",
+        "c": "অগ্নিবীণা",
+        "d": "বিষের বাঁশি"
+      },
+      "answer": "b",
+      "explanation": "নজরুল 'সঞ্চিতা' রবীন্দ্রনাথকে উৎসর্গ করেন; আর রবীন্দ্রনাথ 'বসন্ত' নাটকটি নজরুলকে উৎসর্গ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "T-01",
+        "raw_fact": "রবীন্দ্রনাথ ঠাকুর তার রচিত 'বসন্ত' নাটকটি কাজী নজরুল ইসলামকে উৎসর্গ করেন; একইভাবে কাজী নজরুল ইসলাম তার 'সঞ্চিতা' কাব্যগ্রন্থটি রবীন্দ্রনাথ ঠাকুরকে উৎসর্গ করেন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_T02",
+      "type": "multiple_completion",
+      "question": "সতীদাহ প্রথা সম্পর্কে—",
+      "statements": [
+        "i. এর উচ্ছেদে অগ্রণী ভূমিকা পালন করেন রাজা রামমোহন রায়",
+        "ii. প্রথাটি রহিত করেন লর্ড উইলিয়াম বেন্টিঙ্ক",
+        "iii. ১৮২৯ সালে আইনের মাধ্যমে প্রথাটি রহিত করা হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "সতীদাহ প্রথা উচ্ছেদে অগ্রণী ছিলেন রাজা রামমোহন রায়, আর ১৮২৯ সালে আইনের মাধ্যমে তা রহিত করেন লর্ড উইলিয়াম বেন্টিঙ্ক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "T-02",
+        "raw_fact": "সতীদাহ প্রথা উচ্ছেদে অগ্রণী ভূমিকা পালন করেন রাজা রামমোহন রায় কিন্তু সতীদাহ প্রথা রহিত করেন লর্ড উইলিয়াম বেন্টিঙ্ক (১৮২৯ সালে আইনের মাধ্যমে)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_T03",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের রামসার সাইট ও বিশ্ব ঐতিহ্য সম্পর্কে—",
+      "statements": [
+        "i. বাংলাদেশে আন্তর্জাতিক স্বীকৃতিপ্রাপ্ত রামসার সাইট ২টি",
+        "ii. ইউনেস্কো স্বীকৃত বিশ্ব ঐতিহ্য ৩টি",
+        "iii. সুন্দরবন রামসার সাইট ও বিশ্ব ঐতিহ্য — উভয় তালিকায় রয়েছে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "রামসার সাইট ২টি (সুন্দরবন, টাঙ্গুয়ার হাওর) এবং ইউনেস্কো বিশ্ব ঐতিহ্য ৩টি (ষাট গম্বুজ মসজিদ, পাহাড়পুরের বৌদ্ধবিহার, সুন্দরবন)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "T-03",
+        "raw_fact": "বাংলাদেশে আন্তর্জাতিক স্বীকৃতিপ্রাপ্ত রামসার সাইট ২টি (সুন্দরবন, টাঙ্গুয়ার হাওর); ইউনেস্কো কর্তৃক স্বীকৃতিপ্রাপ্ত বিশ্ব ঐতিহ্য ৩টি (ষাট গম্বুজ মসজিদ, পাহাড়পুরের বৌদ্ধবিহার, সুন্দরবন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_T04",
+      "type": "single",
+      "question": "'বাংলাদেশ স্ট্রিট' কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লস অ্যাঞ্জেলেস, যুক্তরাষ্ট্র",
+        "b": "নিউইয়র্ক, যুক্তরাষ্ট্র",
+        "c": "লন্ডন, যুক্তরাজ্য",
+        "d": "সিডনি, অস্ট্রেলিয়া"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশ স্ট্রিট যুক্তরাষ্ট্রের নিউইয়র্কে (একই নামে আইভরিকোস্টে একটি সড়ক রয়েছে); আর বাংলাদেশ স্কয়ার লাইবেরিয়ায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "T-04",
+        "raw_fact": "বাংলাদেশ স্কয়ার- লাইবেরিয়াতে; বাংলাদেশ স্ট্রিট- নিউইয়র্ক, যুক্তরাষ্ট্র (তবে একই নামে আইভরিকোস্টে একটি সড়ক রয়েছে)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_T05",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের রাষ্ট্রীয় ও জাতীয় পদকের প্রবর্তন সম্পর্কে—",
+      "statements": [
+        "i. বাংলা একাডেমি পদক প্রবর্তন হয় ১৯৭৬ সালে",
+        "ii. স্বাধীনতা পদক প্রবর্তন হয় ১৯৭৭ সালে",
+        "iii. একুশে পদক প্রবর্তন হয় ১৯৭৬ সালে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "স্বাধীনতা পদক ১৯৭৭, একুশে পদক ১৯৭৬ এবং বাংলা একাডেমি পদক ১৯৬০ সালে প্রবর্তিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "T-05",
+        "raw_fact": "স্বাধীনতা পদক প্রবর্তন হয় ১৯৭৭ সালে; অন্যদিকে একুশে পদক প্রবর্তন হয় ১৯৭৬ সালে; আবার বাংলা একাডেমি পদক প্রবর্তন হয় ১৯৬০ সালে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_T06",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশ ক্রিকেট দলের মর্যাদা লাভ সম্পর্কে—",
+      "statements": [
+        "i. ODI স্ট্যাটাস লাভ করে ১৫ জুন ১৯৯৭",
+        "ii. টেস্ট মর্যাদা লাভ করে ২৬ জুন ২০০০",
+        "iii. টেস্ট মর্যাদা লাভ করে ১৫ জুন ২০০০"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশ ODI স্ট্যাটাস লাভ করে ১৫ জুন ১৯৯৭ এবং টেস্ট মর্যাদা লাভ করে ২৬ জুন ২০০০।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "T-06",
+        "raw_fact": "বাংলাদেশ ODI (ওয়ানডে) স্ট্যাটাস লাভ করে- ১৫ জুন ১৯৯৭; অপরদিকে টেস্ট মর্যাদা লাভ করে- ২৬ জুন ২০০০।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_T07",
+      "type": "single",
+      "question": "বাংলাদেশ-ভারত সীমান্তের কোন স্থলবন্দরটি বাংলাদেশের অংশ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেট্রোপোল",
+        "b": "ডাউকি",
+        "c": "চ্যাংড়াবান্ধা",
+        "d": "বেনাপোল"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশ-ভারত সীমান্তে বেনাপোল বাংলাদেশের অংশ, অন্যদিকে পেট্রোপোল ভারতের অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "T-07",
+        "raw_fact": "বাংলাদেশ ভারত সীমান্তে বেনাপোল বাংলাদেশের অংশ অন্যদিকে পেট্রোপোল ভারতের অংশ।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_T08",
+      "type": "single",
+      "question": "২৪ জানুয়ারি কোন দিবস হিসেবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গণঅভ্যুত্থান দিবস",
+        "b": "জুলাই গণঅভ্যুত্থান দিবস",
+        "c": "শহীদ জোহা দিবস",
+        "d": "জাতীয় পতাকা দিবস"
+      },
+      "answer": "a",
+      "explanation": "২৪ জানুয়ারি গণঅভ্যুত্থান দিবস; আর ৫ আগস্ট জুলাই গণঅভ্যুত্থান দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "T-08",
+        "raw_fact": "২৪ জানুয়ারি- গণঅভ্যুত্থান দিবস; ৫ আগস্ট- জুলাই গণঅভ্যুত্থান দিবস।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_ch14_T09",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশের জাহাজ সম্পর্কে—",
+      "statements": [
+        "i. বাংলাদেশে তৈরি প্রথম যুদ্ধ জাহাজ বিএনএস সমুদ্রজয়",
+        "ii. বাংলাদেশের বৃহত্তম যুদ্ধ জাহাজ বিএনএস সমুদ্রজয়",
+        "iii. বাংলাদেশের বৃহত্তম কনটেইনার জাহাজ বাংলার দূত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশে তৈরি প্রথম যুদ্ধ জাহাজ বানৌজা পদ্মা; বৃহত্তম যুদ্ধ জাহাজ বিএনএস সমুদ্রজয়; বৃহত্তম কনটেইনার জাহাজ বাংলার দূত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 28,
+        "book_page": 332,
+        "fact_no": "T-09",
+        "raw_fact": "বাংলাদেশে তৈরি প্রথম যুদ্ধ জাহাজ বানৌজা পদ্মা; বৃহত্তম যুদ্ধ জাহাজ বিএনএস সমুদ্রজয়; বৃহত্তম কনটেইনার জাহাজ বাংলার দূত।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

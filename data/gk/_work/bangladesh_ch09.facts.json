@@ -1,0 +1,1042 @@
+{
+ "chapter_id": "bangladesh_ch09",
+ "chapter_title": "বাংলাদেশের স্বাস্থ্য ও চিকিৎসা ব্যবস্থা",
+ "paper": "বাংলাদেশ বিষয়াবলি",
+ "facts": [
+  {
+   "fact_id": "০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "টিকার মাধ্যমে সম্পূর্ণভাবে নির্মূল করা সংক্রামক রোগ → গুটিবসন্ত। [MAT: 25-26]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা মেডিকেল কলেজ প্রতিষ্ঠিত হয় → ১৯৪৬ সালে। [MAT: 24-25]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "১৯০৫ সালে ঢাকা মেডিকেল কলেজের মূল ভবনে তদানীন্তন পূর্ব বাংলা ও আসাম প্রদেশের যে দপ্তরটি স্থাপিত ছিলো → সচিবালয়। [DAT: 24-25]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইপিআই কর্মসূচীতে সর্বশেষ অন্তর্ভুক্ত টিকা → টাইফয়েড কনজুগেট ভ্যাকসিন। [MAT: 23-24]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্ব স্বাস্থ্য সংস্থা কর্তৃক কালাজ্বর নির্মূল করার ক্ষেত্রে বাংলাদেশ প্রথম দেশ হিসেবে স্বীকৃতি লাভ করে → ৩১ অক্টোবর ২০২৩। [MAT: 23-24]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ থেকে সবচেয়ে বেশি ঔষধ রপ্তানি হয় → মিয়ানমার। [DAT: 17-18]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সর্বাধিক আর্সেনিক আক্রান্ত উপজেলা → শাহরাস্তি (চাঁদপুর)। [DAT: 10-11]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে সর্বপ্রথম মহিলা টেস্টটিউব শিশুর মা হন → ফিরোজা বেগম। [BCS: 27th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মাতৃমৃত্যুহার কমাতে অবদান রাখছে → সায়েবাস মেথড।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'বাবল সি-প্যাপ' প্রযুক্তি উদ্ভাবন করেন → ডা: মোহাম্মদ জোবায়ের চিশতী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "উপমহাদেশে প্রথম মুসলিম মহিলা চিকিৎসা বিজ্ঞানী → ডা. জোহরা বেগম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম ভাসমান হাসপাতাল → জীবনতরী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রথম শতভাগ স্যানিটেশনের আওতায় এসেছে বাংলাদেশের → কুমিল্লা জেলা ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ আর্সেনিক প্রথম শনাক্ত করা হয় → ১৯৯৩ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "WHO এর তথ্যমতে বাংলাদেশের পানিতে আর্সেনিকের গ্রহণযোগ্য মাত্রা → ০.০৫ মিগ্রা/লিটার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সর্বাধিক আর্সেনিক আক্রান্ত জেলা → চাঁদপুর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আর্সেনিক আক্রান্ত জেলার সংখ্যা → ৬১।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে তিনটি জেলায় আর্সেনিক সংক্রমণ নাই → রাঙ্গামাটি, বান্দরবান এবং খাগড়াছড়ি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম আর্সেনিক ট্রিটমেন্ট প্লান্ট স্থাপিত হয় → টুঙ্গিপাড়া, গোপালগঞ্জ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আর্সেনিক দূরীকরণে ব্যবহৃত সনোফিল্টারের উদ্ভাবক → অধ্যাপক আবুল হুসসাম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মা ও শিশুর স্বাস্থ্য সেবার প্রতীক → সূর্যের হাসি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "অর্থনৈতিক সমীক্ষা ২০২৫ অনুযায়ী বাংলাদেশে শিশু মৃত্যুর হার → ২৭ জন (প্রতি হাজারে)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সবুজ ছাতা প্রতীক → পারিবারিক স্বাস্থ্যসেবা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় স্বাস্থ্য নীতিমালা প্রণীত হয়েছে → ২০১১ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গণস্বাস্থ্যের প্রতিষ্ঠাতা → ডা. জাফরুল্লাহ চৌধুরী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দুইবার স্বাধীনতা পুরস্কার প্রাপ্ত → ডা: জাফরুল্লাহ চৌধুরী (১৯৭৭, ২০২৬)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বারডেম হাসপাতালের প্রতিষ্ঠাতা → ড. মুহম্মদ ইব্রাহীম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "icddr,b এর পূর্ণরূপ → International Centre For Diarrhoeal Disease Research, Bangladesh.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আইসিডিডিআরবি এর পূর্ব নাম → পাকিস্তান কলেরা রিসার্চ ল্যাবরেটরী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আইসিডিডিআরবি প্রতিষ্ঠা হয় → ১৯৬০ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আইসিডিডিআরবি অবস্থিত → মহাখালী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আইসিডিডিআরবি ওর-স্যালাইন আবিষ্কার করে → ১৯৬৮।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ওর স্যালাইনের আবিষ্কারক → ডাক্তার রফিকুল ইসলাম ও রিচার্ড ক্যাশ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আইসিডিডিআরবি জিংক ট্যাবলেট আবিষ্কার করে → ১৯৯০ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "IEDCR এর প্রধান কাজ → মহামারী ও সংক্রামক রোগ নিয়ে গবেষণা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আইইডিসিআর প্রতিষ্ঠিত হয় → ১৯৭৬ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আইইডিসিআর এর প্রধান কার্যালয় → মহাখালী ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে অবস্থিত কলেরা গবেষণার জন্য আন্তর্জাতিকভাবে স্বীকৃত → icddr,b।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্বের একমাত্র ফাইলেরিয়া হাসপাতাল → নীলফামারীর সৈয়দপুরে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সরকারি মেডিকেল কলেজের সংখ্যা → ৩৯টি (পরিবর্তনশীল)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৬ সালে চিকিৎসাবিদ্যায় স্বাধীনতা পুরস্কার পায় → ঢাকা মেডিকেল কলেজ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জরায়ুমুখ ক্যান্সারের কারণ → HPV- Human Papilloma virus ভাইরাস।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "স্বাস্থ্য অধিদপ্তরের বর্তমান মহাপরিচালক → অধ্যাপক ডা. প্রভাত চন্দ্র বিশ্বাস।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মেডিকেল ও ডেন্টাল চিকিৎসকদের লাইসেন্স প্রদান করে → BMDC।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "EPI এর পূর্ণরূপ → Expanded Program on Immunization.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সারা বিশ্বে ইপিআই প্রোগ্রাম কবে চালু হয় → ১৯৭৪ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে সংস্থা ইপিআই প্রোগ্রাম চালু করে → WHO.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে যে সালে ইপিআই প্রোগ্রাম শুরু হয় → ১৯৭৯।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইপিআই প্রোগ্রামে যে টিকাটি আগামীতে যুক্ত হতে পারে → জাপানিজ এনসেফালাইটিস।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জরায়ু মুখ ক্যান্সার প্রতিরোধের HPV ভ্যাকসিন ইপিআই প্রোগ্রামে যুক্ত হয় → ২০২৩ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পেন্টাভ্যালেন্ট ভ্যাকসিনের মধ্যে যে যে ভ্যাকসিন রয়েছে → ডিপথেরিয়া, হুপিং কাশি, ধনুষ্টংকার, হেপাটাইটিস বি, হিমোফাইলাস ইনফ্লুয়েঞ্জা বি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "BCG টিকার পূর্ণরূপ → Bacille Calmette -Guerin.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জন্মের পর পরই যে টিকাটি দিতে হয়→ BCG.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যক্ষ্মার জন্য টিকা দেওয়া হয় → বিসিজি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "MR টিকাটি যে রোগের বিরুদ্ধে দেওয়া হয় → হাম ও রুবেলা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মেয়েদের টিটি টিকা দেওয়ার সময় কাল → ১৫-৪৯ বছর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রথম জাতীয় টিকা দিবস পালন করা হয় → ১৯৯৫ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মানসিক ব্যাধি হসপিটাল অবস্থিত → পাবনার হেমায়েতপুরে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ মেডিকেল বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয় → ১৯৯৮ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিশ্ববিদ্যালয়ের নাম পরিবর্তন হয় → ১৯৯৮ (BSMMU), ২০২৫ (BMU)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ মেডিকেল বিশ্ববিদ্যালয়ের বর্তমান উপাচার্য → অধ্যাপক ডা. এফএম সিদ্দিকী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মা ও শিশুস্বাস্থ্য ইনস্টিটিউট অবস্থিত → মাতুয়াইল, ঢাকা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় প্রতিষেধক ও সামাজিক চিকিৎসা প্রতিষ্ঠান (NIPSOM) অবস্থিত → মহাখালী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় মানসিক স্বাস্থ্য ইনস্টিটিউট অবস্থিত → শেরেবাংলা নগর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় শিশু নীতি গৃহীত হয় → ১৯৯৪ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "স্বাস্থ্য পরিচর্যায় সবুজ ছাতার প্রচলন শুরু হয় → ১৯৯৮ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের পরিবার পরিকল্পনা কর্মসূচি চালু হয় → ১৯৭৬ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশের প্রথম মেডিকেল স্কুলের নাম → মিটফোর্ড মেডিকেল স্কুল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা মেডিকেল কলেজের মূল ভবনটি পূর্বে যে কাজে ব্যবহৃত হতো → পূর্ব বাংলা ও আসামের সচিবালয়। [DAT: 24-25]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশের বর্তমানে কমিউনিটি ক্লিনিক চালু আছে → ১৪৪৬৭ টি (পরিবর্তনশীল)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় ঔষধ নীতি প্রণয়ন করা হয় → ১৯৮২ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশের পূর্ণাঙ্গ ডিজিটাল স্বাস্থ্যসেবা প্লাটফর্মের নাম → সুখী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম টেস্টটিউব বেবিত্রয়ের নাম → হীরা, মনি, মুক্তা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশের প্রথম হিমায়িত ভ্রূণ → অপ্সরা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রথম হিমাইত ভ্রূণ অপ্সরার রূপকার → ডাক্তার রাশিদা বেগম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "একমাত্র সরকারি ওষুধ তৈরি প্রতিষ্ঠান → এসেন্সিয়াল ড্রাগ কোম্পানি লিমিটেড।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশকে জলবসন্ত মুক্ত ঘোষণা করা হয় → ১৯৭৭ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশকে ফাইলেরিয়া ও কালাজ্বর মুক্ত ঘোষণা করা হয় → ২০২৩ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পালস অক্সিমিটারের কাজ → রক্তে অক্সিজেনের মাত্রা যাচাই।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "IEDCR এর পূর্ণরূপ → Institute of Epidemiology, Disease Control and Research.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "BIRDEM এর পূর্ণরূপ → Bangladesh Institute of Research and Rehabilitation in Diabetes Endocrine and Metabolic Disorder.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশের প্রথম জৈব প্রযুক্তির ওষুধ তৈরিতে নেতৃত্ব দেন → কাকন নাগ ও নাজনীন সুলতানা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশে প্রথমবার যে ডেঙ্গুটিকা সফল প্রয়োগ হয় → TV-005.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "TV-005 এর উদ্ভাবক প্রতিষ্ঠান → আইসিডিডিআরবি এবং যুক্তরাষ্ট্রের ভারমন্ড বিশ্ববিদ্যালয়ের লার্নার কলেজ অফ মেডিসিন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "রক্তদান অ্যাপ তৈরি করেছেন → তামজীদ রহমান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশের প্রথম রক্তদান অ্যাপটির নাম → ব্লাড লিংক।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "স্বাধীন বাংলাদেশের প্রথম স্বাস্থ্য কেন্দ্র → গণস্বাস্থ্য কেন্দ্র।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গণস্বাস্থ্য কেন্দ্রের প্রথম কমান্ডিং অফিসার → ক্যাপ্টেন ডক্টর সিতারা বেগম (বীর প্রতীক) ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গণস্বাস্থ্য কেন্দ্র প্রতিষ্ঠা হয় → ১৯৭১ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গণস্বাস্থ্য কেন্দ্রের পূর্ব নাম → বাংলাদেশ ফিল্ড হসপিটাল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গণস্বাস্থ্য কেন্দ্র কবে স্বাধীনতা পুরস্কার লাভ করে → ১৯৭৭ ও ২০২৬ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ডক্টর জাফরুল্লাহ ছাড়াও গণস্বাস্থ্য কেন্দ্রের অন্যতম প্রতিষ্ঠাতা → এম এ মবিন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গণস্বাস্থ্য কেন্দ্রের যাত্রা শুরু হয় → ত্রিপুরা রাজ্যের মেলাঘরে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ ফিল্ড হসপিটাল এর সেবিকাদের মধ্যে অন্যতম ছিলেন → ইডেন কলেজের শিক্ষিকা জাকিয়া, তার সহকারী ছিলেন সুলতানা কামাল, একমাত্র পাশ করা স্টাফ সেবিকা ছিলেন নীলিমা বৈদ্য।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সর্বশেষ বিদ্যানন্দ ফাউন্ডেশন এর উদ্যোগে যে ভাসমান হসপিটালটি চালু হয় → জীবন খেয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে এইডস শনাক্ত হয় কবে → ১৯৮৯ (বিশ্বে ১৯৮০)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশের প্রথম রোবটিক এনজিওপ্লাস্ট এর নেতৃত্ব দেন → ডাক্তার প্রদীপ কুমার কর্মকার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশের প্রথম রোবটিক এনজিওপ্লাস্ট পদ্ধতিতে রিং পড়ানো হয় → জাতীয় হৃদরোগ ইনস্টিটিউট হসপিটালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশে প্রথম মেকানিক্যাল হার্ট প্রতিস্থাপন হয় যার নেতৃত্বে → ডাক্তার জাহাঙ্গীর আলম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে সরকারিভাবে টাইফয়েড ভ্যাক্সিনেশন প্রোগ্রাম শুরু হয়েছে → ১২ অক্টোবর ২০২৫। EPI এর অধীনে- ১ আগস্ট ২০২৬",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যাদের দেওয়া হচ্ছে টাইফয়েড কনজুগেট ভ্যাক্সিন → ৯ মাস বয়সের শিশু থেকে ১৫ বছরের নিচের বয়সী কিশোর-কিশোরী পর্যন্ত।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২৪ ফেব্রুয়ারী ২০২৫ যে ম্যালেরিয়া ভ্যাক্সিনের ট্রায়াল বাংলাদেশে শুরু হয়েছে → R21/Matrix-M.",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "BMDC প্রতিষ্ঠিত হয় → ১৯৭২ সালে (পূর্ণাঙ্গ রূপ পায় ১৯৭৩ সালে বাংলাদেশ মেডিকেল কাউন্সিল আইন, ১৯৭৩ (Bangladesh Medical Council Act, 1973) এর মাধ্যমে)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "BMDC এর বর্তমান প্রেসিডেন্ট → প্রফেসর ড. মোহাম্মদ সাইফুল ইসলাম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "২০২৬-২৭ বাজেটে স্বাস্থ্য খাতে বাজেটের পরিমাণ → ৪৯৩৮৭ কোটি টাকা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের স্বাস্থ্য ব্যবস্থার স্তর → ৩টি। যথা: ১.প্রাথমিক (কমিউনিটি ক্লিনিক, ইউনিয়ন স্বাস্থ্য কেন্দ্র, উপজেলা স্বাস্থ্য কমপ্লেক্স), ২.সেকেন্ডারি (জেলা পর্যায়ের বিভিন্ন হাসপাতাল), ৩.টারশিয়ারি (মেডিকেল কলেজ ও বিশেষায়িত হাসপাতাল) ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "স্বাস্থ্য খাতের সাথে সম্পর্কিত SDG এর লক্ষ্য → ৩ নং (এছাড়া নিবিড়ভাবে জড়িত ২,৪,৫,৬, এবং ৭) ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "WHO এর হিসাব (২০২৫) অনুযায়ী বাংলাদেশে মাতৃমৃত্যু হার → প্রতি লাখে ১২৩।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "WHO এর হিসাব (২০২৫) অনুযায়ী বাংলাদেশে ৫ বছরের কমবয়সী শিশুমৃত্যু হার → প্রতি হাজারে ৩১।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় পুষ্টি নীতি প্রণয়ন হয় → ২০১৫ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-01",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "গণস্বাস্থ্য কেন্দ্রের প্রতিষ্ঠাতা ডা. মো: জাফরুল্লাহ চৌধুরী; অন্যদিকে গণস্বাস্থ্য কেন্দ্রের প্রথম কমান্ডিং অফিসার ক্যাপ্টেন ডা. সিতারা বেগম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-02",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "দেশের প্রথম ভাসমান হাসপাতাল- জীবনতরী; দেশের সর্বশেষ ভাসমান হাসপাতাল- জীবনখেয়া।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-03",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বাংলাদেশের প্রথম টেস্ট টিউব বেবি হীরা, মনি, মুক্তা; অন্যদিকে বিশ্বের প্রথম টেস্টটিউভ বেবি লুইস ব্রাউন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-04",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বিশ্বের প্রথম এইডস রোগী শনাক্ত হয় ১৯৮১ সালে (যুক্তরাষ্ট্রে); অন্যদিকে বাংলাদেশে প্রথম এইডস শনাক্ত হয় ১৯৮৯ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-05",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বাংলাদেশ ১৯৭৭ সালে গুটি বসন্ত, ২০১৪ সালে পোলিও এবং ২০২৩ সালে কালাজ্বর মুক্ত হয়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "job_name": "batches/qf1x9x033ion1fyawetem8uaohkvdpvmem5j",
+  "subject": "biology",
+  "model": "gemini-3.8-flash",
+  "thinking": "low",
+  "pages": [
+    4,
+    5,
+    96,
+    97
+  ],
+  "input_file": "files/hoflhiq9ouri",
+  "submitted_at": "2026-12-12T18:50:10+00:00",
+  "status": "collected",
+  "pages_ok": [],
+  "pages_failed": {
+    "4": "finish_reason=MAX_TOKENS (answer cut off or blocked)",
+    "5": "rejected: paper is 272 characters long (runaway text)",
+    "96": "rejected: paper is 2296 characters long (runaway text)",
+    "97": "finish_reason=MAX_TOKENS (answer cut off or blocked)"
+  }
+}

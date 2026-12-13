@@ -1,0 +1,1651 @@
+{
+  "chapter_id": "bangladesh_rapid_review_6",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "বাংলাদেশ বিষয়াবলি",
+  "chapter_no": 96,
+  "chapter_title": "সাহিত্য ও সংস্কৃতি: সংবাদপত্র, সাহিত্যে প্রথম, ছদ্মনাম, বৌদ্ধ বিহার, দিবস",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_bangladesh_rapid_review_R51_01",
+      "type": "single",
+      "question": "উপমহাদেশের প্রথম সংবাদপত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দিগ্‌দর্শন",
+        "b": "বেঙ্গল গেজেট",
+        "c": "সমাচার দর্পণ",
+        "d": "সংবাদ প্রভাকর"
+      },
+      "answer": "b",
+      "explanation": "উপমহাদেশের প্রথম সংবাদপত্র (ইংরেজি) বেঙ্গল গেজেট, ১৭৮০ সালে জেমস অগাস্টাস হিকি প্রকাশ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 36,
+        "book_page": 340,
+        "fact_no": "R51.01",
+        "raw_fact": "বেঙ্গল গেজেট → প্রথম প্রকাশ: ১৭৮০; প্রথম সম্পাদক: জেমস অগাস্টাস হিকি; বিশেষ বৈশিষ্ট্য: উপমহাদেশের প্রথম সংবাদপত্র (ইংরেজি)।",
+        "section": "সংবাদপত্র ও সাহিত্য",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R51_02",
+      "type": "single",
+      "question": "বাংলা ভাষার প্রথম সাময়িকপত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমাচার দর্পণ",
+        "b": "সংবাদ প্রভাকর",
+        "c": "দিগ্‌দর্শন",
+        "d": "বেঙ্গল গেজেট"
+      },
+      "answer": "c",
+      "explanation": "বাংলা ভাষার প্রথম সাময়িকপত্র দিগ্‌দর্শন (১৮১৮)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 36,
+        "book_page": 340,
+        "fact_no": "R51.02",
+        "raw_fact": "দিগ্‌দর্শন → প্রথম প্রকাশ: ১৮১৮; প্রথম সম্পাদক: জন ক্লার্ক মার্শম্যান; বিশেষ বৈশিষ্ট্য: বাংলা ভাষার প্রথম সাময়িকপত্র।",
+        "section": "সংবাদপত্র ও সাহিত্য",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R51_03",
+      "type": "multiple_completion",
+      "question": "‘সমাচার দর্পণ’ সম্পর্কে—",
+      "statements": [
+        "i. বাংলা ভাষার প্রথম সাপ্তাহিক সংবাদপত্র",
+        "ii. ১৮১৮ সালে প্রথম প্রকাশিত",
+        "iii. প্রথম সম্পাদক জন ক্লার্ক মার্শম্যান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "সমাচার দর্পণ বাংলা ভাষার প্রথম সাপ্তাহিক সংবাদপত্র; ১৮১৮ সালে জন ক্লার্ক মার্শম্যানের সম্পাদনায় প্রকাশিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 36,
+        "book_page": 340,
+        "fact_no": "R51.03",
+        "raw_fact": "সমাচার দর্পণ → প্রথম প্রকাশ: ১৮১৮; প্রথম সম্পাদক: জন ক্লার্ক মার্শম্যান; বিশেষ বৈশিষ্ট্য: বাংলা ভাষার প্রথম সাপ্তাহিক সংবাদপত্র।",
+        "section": "সংবাদপত্র ও সাহিত্য",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R51_04",
+      "type": "single",
+      "question": "বাংলায় প্রকাশিত প্রথম দৈনিক পত্রিকা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমাচার দর্পণ",
+        "b": "দিগ্‌দর্শন",
+        "c": "ঢাকা প্রকাশ",
+        "d": "সংবাদ প্রভাকর"
+      },
+      "answer": "d",
+      "explanation": "বাংলায় প্রকাশিত প্রথম দৈনিক পত্রিকা সংবাদ প্রভাকর (১৮৩১), সম্পাদক ঈশ্বরচন্দ্র গুপ্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 36,
+        "book_page": 340,
+        "fact_no": "R51.04",
+        "raw_fact": "সংবাদ প্রভাকর → প্রথম প্রকাশ: ১৮৩১; প্রথম সম্পাদক: ঈশ্বরচন্দ্র গুপ্ত; বিশেষ বৈশিষ্ট্য: বাংলায় প্রকাশিত প্রথম দৈনিক পত্রিকা।",
+        "section": "সংবাদপত্র ও সাহিত্য",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R51_05",
+      "type": "single",
+      "question": "বাংলাদেশের ভূখণ্ড থেকে প্রথম প্রকাশিত পত্রিকা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রংপুর বার্তাবহ",
+        "b": "ঢাকা প্রকাশ",
+        "c": "সংবাদ প্রভাকর",
+        "d": "সমাচার দর্পণ"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশের ভূখণ্ড থেকে প্রথম প্রকাশিত পত্রিকা রংপুর বার্তাবহ (১৮৪৭)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 36,
+        "book_page": 340,
+        "fact_no": "R51.05",
+        "raw_fact": "রংপুর বার্তাবহ → প্রথম প্রকাশ: ১৮৪৭; প্রথম সম্পাদক: গুরুচরণ শর্মা; বিশেষ বৈশিষ্ট্য: বাংলাদেশের ভূখণ্ড থেকে প্রথম প্রকাশিত।",
+        "section": "সংবাদপত্র ও সাহিত্য",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R51_06",
+      "type": "single",
+      "question": "ঢাকা থেকে প্রকাশিত প্রথম সংবাদপত্র ‘ঢাকা প্রকাশ’-এর প্রথম সম্পাদক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গুরুচরণ শর্মা",
+        "b": "কৃষ্ণচন্দ্র মজুমদার",
+        "c": "ঈশ্বরচন্দ্র গুপ্ত",
+        "d": "জন ক্লার্ক মার্শম্যান"
+      },
+      "answer": "b",
+      "explanation": "ঢাকা প্রকাশ (১৮৬১)-এর প্রথম সম্পাদক কৃষ্ণচন্দ্র মজুমদার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 36,
+        "book_page": 340,
+        "fact_no": "R51.06",
+        "raw_fact": "ঢাকা প্রকাশ → প্রথম প্রকাশ: ১৮৬১; প্রথম সম্পাদক: কৃষ্ণচন্দ্র মজুমদার; বিশেষ বৈশিষ্ট্য: ঢাকা থেকে প্রকাশিত প্রথম সংবাদ পত্র।",
+        "section": "সংবাদপত্র ও সাহিত্য",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R52_01",
+      "type": "single",
+      "question": "ছাপার অক্ষরে প্রথম বাংলা বই কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেতাল পঞ্চবিংশতি",
+        "b": "আলালের ঘরের দুলাল",
+        "c": "কৃপার শাস্ত্রের অর্থভেদ",
+        "d": "ভদ্রার্জুন"
+      },
+      "answer": "c",
+      "explanation": "ছাপার অক্ষরে প্রথম বাংলা বই ‘কৃপার শাস্ত্রের অর্থভেদ’, লেখক ম্যানুয়েল দা অ্যাসসুম্পসাঁও।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 36,
+        "book_page": 340,
+        "fact_no": "R52.01",
+        "raw_fact": "ছাপার অক্ষরে প্রথম বাংলা বই → গ্রন্থ: কৃপার শাস্ত্রের অর্থভেদ; লেখক: ম্যানুয়েল দা অ্যাসসুম্পসাঁও",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R52_02",
+      "type": "single",
+      "question": "বাংলা ভাষার প্রথম ব্যাকরণ গ্রন্থ ‘A Grammar of The Bengal Language’-এর রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উইলিয়াম কেরি",
+        "b": "পঞ্চানন কর্মকার",
+        "c": "জন ক্লার্ক মার্শম্যান",
+        "d": "ন্যাথানিয়েল ব্রাসি হ্যালহেড"
+      },
+      "answer": "d",
+      "explanation": "‘A Grammar of The Bengal Language’-এর রচয়িতা ন্যাথানিয়েল ব্রাসি হ্যালহেড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 36,
+        "book_page": 340,
+        "fact_no": "R52.02",
+        "raw_fact": "বাংলা ভাষার প্রথম ব্যাকরণ গ্রন্থ → গ্রন্থ: A Grammar of The Bengal Language; লেখক: ন্যাথানিয়েল ব্রাসি হ্যালহেড",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R52_03",
+      "type": "single",
+      "question": "প্রথম বাংলা অক্ষর খোদাইকারী কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পঞ্চানন কর্মকার",
+        "b": "ন্যাথানিয়েল ব্রাসি হ্যালহেড",
+        "c": "তারাচরণ শিকদার",
+        "d": "ম্যানুয়েল দা অ্যাসসুম্পসাঁও"
+      },
+      "answer": "a",
+      "explanation": "প্রথম বাংলা অক্ষর খোদাইকারী পঞ্চানন কর্মকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 36,
+        "book_page": 340,
+        "fact_no": "R52.03",
+        "raw_fact": "প্রথম বাংলা অক্ষর খোদাইকারী → গ্রন্থ: -; লেখক: পঞ্চানন কর্মকার",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R52_04",
+      "type": "single",
+      "question": "বাংলা ভাষায় প্রথম নাটক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শর্মিষ্ঠা",
+        "b": "ভদ্রার্জুন",
+        "c": "কৃষ্ণকুমারী",
+        "d": "কবর"
+      },
+      "answer": "b",
+      "explanation": "বাংলা ভাষায় প্রথম নাটক তারাচরণ শিকদারের ‘ভদ্রার্জুন’।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 36,
+        "book_page": 340,
+        "fact_no": "R52.04",
+        "raw_fact": "বাংলা ভাষায় প্রথম নাটক → গ্রন্থ: ভদ্রার্জুন; লেখক: তারাচরণ শিকদার",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R52_05",
+      "type": "single",
+      "question": "বাংলা সাহিত্যে প্রথম যতিচিহ্নের ব্যবহারকারী কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রমথ চৌধুরী",
+        "b": "প্যারীচাঁদ মিত্র",
+        "c": "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+        "d": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়"
+      },
+      "answer": "c",
+      "explanation": "‘বেতাল পঞ্চবিংশতি’ গ্রন্থে ঈশ্বরচন্দ্র বিদ্যাসাগর প্রথম যতিচিহ্ন ব্যবহার করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 36,
+        "book_page": 340,
+        "fact_no": "R52.05",
+        "raw_fact": "প্রথম যতিচিহ্নের ব্যবহারকারী → গ্রন্থ: বেতাল পঞ্চবিংশতি; লেখক: ঈশ্বরচন্দ্র বিদ্যাসাগর",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R52_06",
+      "type": "single",
+      "question": "বাংলা সাহিত্যের প্রথম উপন্যাস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুর্গেশনন্দিনী",
+        "b": "দীপ নির্বাণ",
+        "c": "আরেক ফাল্গুন",
+        "d": "আলালের ঘরের দুলাল"
+      },
+      "answer": "d",
+      "explanation": "বাংলা সাহিত্যের প্রথম উপন্যাস প্যারীচাঁদ মিত্রের ‘আলালের ঘরের দুলাল’।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 36,
+        "book_page": 340,
+        "fact_no": "R52.06",
+        "raw_fact": "প্রথম উপন্যাস → গ্রন্থ: আলালের ঘরের দুলাল; লেখক: প্যারীচাঁদ মিত্র",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R52_07",
+      "type": "single",
+      "question": "বাংলা সাহিত্যের প্রথম সার্থক উপন্যাস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুর্গেশনন্দিনী",
+        "b": "আলালের ঘরের দুলাল",
+        "c": "দীপ নির্বাণ",
+        "d": "কপালকুণ্ডলা"
+      },
+      "answer": "a",
+      "explanation": "প্রথম সার্থক উপন্যাস বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের ‘দুর্গেশনন্দিনী’ (১৮৬৫)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 36,
+        "book_page": 340,
+        "fact_no": "R52.07",
+        "raw_fact": "প্রথম সার্থক উপন্যাস → গ্রন্থ: দুর্গেশনন্দিনী (১৮৬৫); লেখক: বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R53_01",
+      "type": "single",
+      "question": "বাংলা সাহিত্যের প্রথম সার্থক/আধুনিক নাটক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভদ্রার্জুন",
+        "b": "শর্মিষ্ঠা",
+        "c": "কৃষ্ণকুমারী",
+        "d": "নীলদর্পণ"
+      },
+      "answer": "b",
+      "explanation": "বাংলা সাহিত্যের প্রথম সার্থক/আধুনিক নাটক মাইকেল মধুসূদন দত্তের ‘শর্মিষ্ঠা’।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R53.01",
+        "raw_fact": "বাংলা সাহিত্যের প্রথম সার্থক/আধুনিক নাটক → গ্রন্থ: শর্মিষ্ঠা; লেখক: মাইকেল মধুসূদন দত্ত",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R53_02",
+      "type": "single",
+      "question": "বাংলা সাহিত্যের প্রথম সনেটগ্রন্থ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেঘনাদবধ কাব্য",
+        "b": "বীরাঙ্গনা কাব্য",
+        "c": "চতুর্দশপদী কবিতাবলী",
+        "d": "তিলোত্তমাসম্ভব কাব্য"
+      },
+      "answer": "c",
+      "explanation": "বাংলা সাহিত্যের প্রথম সনেটগ্রন্থ মাইকেল মধুসূদন দত্তের ‘চতুর্দশপদী কবিতাবলী’।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R53.02",
+        "raw_fact": "বাংলা সাহিত্যের প্রথম সনেটগ্রন্থ → গ্রন্থ: চতুর্দশপদী কবিতাবলী; লেখক: মাইকেল মধুসূদন দত্ত",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R53_03",
+      "type": "single",
+      "question": "বাংলা সাহিত্যের প্রথম সার্থক ট্রাজেডি নাটক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শর্মিষ্ঠা",
+        "b": "ভদ্রার্জুন",
+        "c": "নীলদর্পণ",
+        "d": "কৃষ্ণকুমারী"
+      },
+      "answer": "d",
+      "explanation": "প্রথম সার্থক ট্রাজেডি নাটক মাইকেল মধুসূদন দত্তের ‘কৃষ্ণকুমারী’।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R53.03",
+        "raw_fact": "বাংলা সাহিত্যের প্রথম সার্থক ট্রাজেডি নাটক → গ্রন্থ: কৃষ্ণকুমারী; লেখক: মাইকেল মধুসূদন দত্ত",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R53_04",
+      "type": "single",
+      "question": "বাংলা সাহিত্যে চলিতরীতির প্রবর্তক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রমথ চৌধুরী",
+        "b": "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+        "c": "প্যারীচাঁদ মিত্র",
+        "d": "রবীন্দ্রনাথ ঠাকুর"
+      },
+      "answer": "a",
+      "explanation": "চলিতরীতির প্রবর্তক প্রমথ চৌধুরী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R53.04",
+        "raw_fact": "চলিতরীতির প্রবর্তক → গ্রন্থ: -; লেখক: প্রমথ চৌধুরী",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R53_05",
+      "type": "single",
+      "question": "ঢাকা থেকে প্রকাশিত প্রথম গ্রন্থ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কবর",
+        "b": "নীলদর্পণ",
+        "c": "আলালের ঘরের দুলাল",
+        "d": "দুর্গেশনন্দিনী"
+      },
+      "answer": "b",
+      "explanation": "ঢাকা থেকে প্রকাশিত প্রথম গ্রন্থ দীনবন্ধু মিত্রের ‘নীলদর্পণ’।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R53.05",
+        "raw_fact": "ঢাকা থেকে প্রকাশিত প্রথম গ্রন্থ → গ্রন্থ: নীলদর্পণ; লেখক: দীনবন্ধু মিত্র",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R53_06",
+      "type": "single",
+      "question": "একুশের প্রথম নাটক ‘কবর’-এর রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জহির রায়হান",
+        "b": "মাহবুব উল আলম চৌধুরী",
+        "c": "মুনীর চৌধুরী",
+        "d": "শওকত ওসমান"
+      },
+      "answer": "c",
+      "explanation": "একুশের প্রথম নাটক ‘কবর’-এর রচয়িতা মুনীর চৌধুরী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R53.06",
+        "raw_fact": "একুশের প্রথম নাটক → গ্রন্থ: কবর; লেখক: মুনীর চৌধুরী",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R53_07",
+      "type": "single",
+      "question": "একুশের প্রথম উপন্যাস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কবর",
+        "b": "হাঙর নদী গ্রেনেড",
+        "c": "রাইফেল রোটি আওরাত",
+        "d": "আরেক ফাল্গুন"
+      },
+      "answer": "d",
+      "explanation": "একুশের প্রথম উপন্যাস জহির রায়হানের ‘আরেক ফাল্গুন’।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R53.07",
+        "raw_fact": "একুশের প্রথম উপন্যাস → গ্রন্থ: আরেক ফাল্গুন; লেখক: জহির রায়হান",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R53_08",
+      "type": "single",
+      "question": "কোরআন শরীফ প্রথম বাংলায় অনুবাদ করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভাই গিরিশচন্দ্র সেন",
+        "b": "মওলানা আকরম খাঁ",
+        "c": "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+        "d": "কাজী নজরুল ইসলাম"
+      },
+      "answer": "a",
+      "explanation": "কোরআন শরীফ প্রথম বাংলায় অনুবাদ করেন ভাই গিরিশচন্দ্র সেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R53.08",
+        "raw_fact": "কোরআন শরীফ প্রথম বাংলায় অনুবাদ → গ্রন্থ: -; লেখক: ভাই গিরিশচন্দ্র সেন",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R53_09",
+      "type": "single",
+      "question": "একুশের প্রথম কবিতা ‘কাঁদতে আসিনি, ফাঁসির দাবি নিয়ে এসেছি’-এর রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুনীর চৌধুরী",
+        "b": "মাহবুব উল আলম চৌধুরী",
+        "c": "শামসুর রাহমান",
+        "d": "আবদুল গাফফার চৌধুরী"
+      },
+      "answer": "b",
+      "explanation": "একুশের প্রথম কবিতা ‘কাঁদতে আসিনি, ফাঁসির দাবি নিয়ে এসেছি’-এর রচয়িতা মাহবুব উল আলম চৌধুরী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R53.09",
+        "raw_fact": "একুশের প্রথম কবিতা → গ্রন্থ: কাঁদতে আসিনি, ফাঁসির দাবি নিয়ে এসেছি; লেখক: মাহবুব উল আলম চৌধুরী",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R53_10",
+      "type": "single",
+      "question": "বাংলা সাহিত্যের প্রথম মহিলা ঔপন্যাসিক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাবেয়া খাতুন",
+        "b": "সেলিনা হোসেন",
+        "c": "স্বর্ণকুমারী দেবী",
+        "d": "জাহানারা ইমাম"
+      },
+      "answer": "c",
+      "explanation": "প্রথম মহিলা ঔপন্যাসিক স্বর্ণকুমারী দেবী; তাঁর উপন্যাস ‘দীপ নির্বাণ’।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R53.10",
+        "raw_fact": "প্রথম মহিলা ঔপন্যাসিকের লেকা উপন্যাস → গ্রন্থ: দীপ নির্বাণ; লেখক: স্বর্ণকুমারী দেবী",
+        "section": "বাংলা সাহিত্যে প্রথম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R54_01",
+      "type": "single",
+      "question": "বিমল ঘোষের ছদ্মনাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বনফুল",
+        "b": "হুতোম পেঁচা",
+        "c": "বীরবল",
+        "d": "মৌমাছি"
+      },
+      "answer": "d",
+      "explanation": "বিমল ঘোষের ছদ্মনাম মৌমাছি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R54.01",
+        "raw_fact": "বিমল ঘোষ → মৌমাছি",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R54_02",
+      "type": "single",
+      "question": "‘চারণ কবি’ নামে পরিচিত কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুকুন্দ দাস",
+        "b": "সুকান্ত ভট্টাচার্য",
+        "c": "জসীমউদ্দিন",
+        "d": "বিহারীলাল চক্রবর্তী"
+      },
+      "answer": "a",
+      "explanation": "মুকুন্দ দাস ‘চারণ কবি’ নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R54.02",
+        "raw_fact": "মুকুন্দ দাস → চারণ কবি",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R54_03",
+      "type": "single",
+      "question": "শরৎচন্দ্র চট্টোপাধ্যায়ের ছদ্মনাম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কমলাকান্ত",
+        "b": "অনিলা দেবী",
+        "c": "ভানুসিংহ ঠাকুর",
+        "d": "বীরবল"
+      },
+      "answer": "b",
+      "explanation": "শরৎচন্দ্র চট্টোপাধ্যায়ের ছদ্মনাম অনিলা দেবী; তাঁকে অপরাজেয় কথাশিল্পী বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R54.03",
+        "raw_fact": "শরৎচন্দ্র চট্টোপাধ্যায় → অপরাজেয় কথাশিল্পী/ অনিলা দেবী",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R54_04",
+      "type": "single",
+      "question": "শওকত ওসমানের প্রকৃত নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাজেম আল কোরায়েশী",
+        "b": "সৈয়দ ইসমাইল হোসেন",
+        "c": "শেখ আজিজুর রহমান",
+        "d": "আব্দুল করিম"
+      },
+      "answer": "c",
+      "explanation": "শওকত ওসমানের প্রকৃত নাম শেখ আজিজুর রহমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R54.04",
+        "raw_fact": "শেখ আজিজুর রহমান → শওকত ওসমান",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R54_05",
+      "type": "single",
+      "question": "‘ভোরের পাখি’ কাকে বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সত্যেন্দ্রনাথ দত্ত",
+        "b": "কালীপ্রসন্ন সিংহ",
+        "c": "মুকুন্দ দাস",
+        "d": "বিহারীলাল চক্রবর্তী"
+      },
+      "answer": "d",
+      "explanation": "বিহারীলাল চক্রবর্তীকে ‘ভোরের পাখি’ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R54.05",
+        "raw_fact": "বিহারীলাল চক্রবর্তী → ভোরের পাখি",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R54_06",
+      "type": "single",
+      "question": "‘সাহিত্য বিশারদ’ উপাধি কার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আব্দুল করিম",
+        "b": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "c": "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+        "d": "প্রমথ চৌধুরী"
+      },
+      "answer": "a",
+      "explanation": "আব্দুল করিমের উপাধি ‘সাহিত্য বিশারদ’।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R54.06",
+        "raw_fact": "আব্দুল করিম → সাহিত্য বিশারদ",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R54_07",
+      "type": "multiple_completion",
+      "question": "রবীন্দ্রনাথ ঠাকুরের উপাধি/ছদ্মনাম—",
+      "statements": [
+        "i. সাহিত্য সম্রাট",
+        "ii. বিশ্বকবি",
+        "iii. ভানুসিংহ ঠাকুর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "রবীন্দ্রনাথ ঠাকুরের উপাধি বিশ্বকবি ও ছদ্মনাম ভানুসিংহ ঠাকুর; ‘সাহিত্য সম্রাট’ বঙ্কিমচন্দ্র চট্টোপাধ্যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R54.07",
+        "raw_fact": "রবীন্দ্রনাথ ঠাকুর → বিশ্বকবি, ভানুসিংহ ঠাকুর",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R54_08",
+      "type": "single",
+      "question": "‘ছন্দের যাদুকর’ কাকে বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিহারীলাল চক্রবর্তী",
+        "b": "সত্যেন্দ্রনাথ দত্ত",
+        "c": "জীবনানন্দ দাশ",
+        "d": "কাজী নজরুল ইসলাম"
+      },
+      "answer": "b",
+      "explanation": "সত্যেন্দ্রনাথ দত্তকে ‘ছন্দের যাদুকর’ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R54.08",
+        "raw_fact": "সত্যেন্দ্রনাথ দত্ত → ছন্দের যাদুকর",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R54_09",
+      "type": "single",
+      "question": "‘সাহিত্য সম্রাট’ কাকে বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শরৎচন্দ্র চট্টোপাধ্যায়",
+        "b": "আব্দুল করিম",
+        "c": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "d": "রবীন্দ্রনাথ ঠাকুর"
+      },
+      "answer": "c",
+      "explanation": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়কে ‘সাহিত্য সম্রাট’ বলা হয়; তাঁর ছদ্মনাম কমলাকান্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R54.09",
+        "raw_fact": "বঙ্কিমচন্দ্র চট্টোপাধ্যায় → সাহিত্য সম্রাট/ কমলাকান্ত",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R54_10",
+      "type": "multiple_completion",
+      "question": "কাজী নজরুল ইসলামের উপাধি/ছদ্মনাম—",
+      "statements": [
+        "i. বীরবল",
+        "ii. বিদ্রোহী কবি",
+        "iii. ব্যাঙাচি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "কাজী নজরুল ইসলামের উপাধি 'বিদ্রোহী কবি', ছদ্মনাম 'ব্যাঙাচি'। 'বীরবল' প্রমথ চৌধুরীর ছদ্মনাম। (বইয়ের সারণিতে 'ধূমকেতু'কেও ছদ্মনাম বলা হয়েছে; আসলে ধূমকেতু নজরুলের সম্পাদিত পত্রিকা।)",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R54.10",
+        "raw_fact": "কাজী নজরুল ইসলাম → বিদ্রোহী কবি/ ধূমকেতু, ব্যাঙাচি",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": "'ধূমকেতু' নজরুলের ছদ্মনাম নয়, এটি ১৯২২ সালে তাঁর প্রকাশিত অর্ধসাপ্তাহিক পত্রিকা। নজরুলের ছদ্মনাম ব্যাঙাচি; উপাধি বিদ্রোহী কবি।"
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R55_01",
+      "type": "single",
+      "question": "‘গদ্যের জনক’ কাকে বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রমথ চৌধুরী",
+        "b": "প্যারীচাঁদ মিত্র",
+        "c": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "d": "ঈশ্বরচন্দ্র বিদ্যাসাগর"
+      },
+      "answer": "d",
+      "explanation": "ঈশ্বরচন্দ্রের উপাধি বিদ্যাসাগর; তাঁকে গদ্যের জনক বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R55.01",
+        "raw_fact": "ঈশ্বরচন্দ্র → বিদ্যাসাগর, গদ্যের জনক",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R55_02",
+      "type": "single",
+      "question": "কবি কায়কোবাদের প্রকৃত নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাজেম আল কোরায়েশী",
+        "b": "শেখ আজিজুর রহমান",
+        "c": "সৈয়দ ইসমাইল হোসেন",
+        "d": "কালীপ্রসন্ন সিংহ"
+      },
+      "answer": "a",
+      "explanation": "কায়কোবাদের প্রকৃত নাম কাজেম আল কোরায়েশী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R55.02",
+        "raw_fact": "কাজেম আল কোরায়েশী → কায়কোবাদ",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R55_03",
+      "type": "single",
+      "question": "‘হুতোম পেঁচা’ ছদ্মনামে কে লিখতেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রমথ চৌধুরী",
+        "b": "কালীপ্রসন্ন সিংহ",
+        "c": "বিমল ঘোষ",
+        "d": "প্যারীচাঁদ মিত্র"
+      },
+      "answer": "b",
+      "explanation": "কালীপ্রসন্ন সিংহের ছদ্মনাম হুতোম পেঁচা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R55.03",
+        "raw_fact": "কালীপ্রসন্ন সিংহ → হুতোম পেঁচা",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R55_04",
+      "type": "single",
+      "question": "‘পল্লীকবি’ কাকে বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জীবনানন্দ দাশ",
+        "b": "সত্যেন্দ্রনাথ দত্ত",
+        "c": "জসীমউদ্দিন",
+        "d": "মুকুন্দ দাস"
+      },
+      "answer": "c",
+      "explanation": "জসীমউদ্দিনকে ‘পল্লীকবি’ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R55.04",
+        "raw_fact": "জসীমউদ্দিন → পল্লীকবি/ জসিমউদ্দীন মোল্লা",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R55_05",
+      "type": "multiple_completion",
+      "question": "জীবনানন্দ দাশকে বলা হয়—",
+      "statements": [
+        "i. রূপসী বাংলার কবি",
+        "ii. তিমির হননের কবি",
+        "iii. নাগরিক কবি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "জীবনানন্দ দাশকে রূপসী বাংলার কবি ও তিমির হননের কবি বলা হয়; ‘নাগরিক কবি’ শামসুর রাহমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R55.05",
+        "raw_fact": "জীবনানন্দ দাশ → রূপসী বাংলার কবি, তিমির হননের কবি",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R55_06",
+      "type": "single",
+      "question": "‘নাগরিক কবি’ কাকে বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জীবনানন্দ দাশ",
+        "b": "আল মাহমুদ",
+        "c": "সুকান্ত ভট্টাচার্য",
+        "d": "শামসুর রাহমান"
+      },
+      "answer": "d",
+      "explanation": "শামসুর রাহমানকে ‘নাগরিক কবি’ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R55.06",
+        "raw_fact": "শামসুর রাহমান → নাগরিক কবি",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R55_07",
+      "type": "single",
+      "question": "‘স্বপ্নাতুর কবি’ নামে কে পরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সৈয়দ ইসমাইল হোসেন",
+        "b": "কাজেম আল কোরায়েশী",
+        "c": "বিহারীলাল চক্রবর্তী",
+        "d": "সত্যেন্দ্রনাথ দত্ত"
+      },
+      "answer": "a",
+      "explanation": "সৈয়দ ইসমাইল হোসেন ‘স্বপ্নাতুর কবি’ ও ‘সিরাজী’ নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R55.07",
+        "raw_fact": "সৈয়দ ইসমাইল হোসেন → স্বপ্নাতুর কবি, সিরাজী",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R55_08",
+      "type": "single",
+      "question": "‘মহাকবি’ উপাধি কার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুকুন্দ দাস",
+        "b": "আলাওল",
+        "c": "বিহারীলাল চক্রবর্তী",
+        "d": "সত্যেন্দ্রনাথ দত্ত"
+      },
+      "answer": "b",
+      "explanation": "আলাওলকে ‘মহাকবি’ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R55.08",
+        "raw_fact": "আলাওল → মহাকবি",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R55_09",
+      "type": "single",
+      "question": "প্রমথ চৌধুরীর ছদ্মনাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কমলাকান্ত",
+        "b": "হুতোম পেঁচা",
+        "c": "বীরবল",
+        "d": "মৌমাছি"
+      },
+      "answer": "c",
+      "explanation": "প্রমথ চৌধুরীর ছদ্মনাম বীরবল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R55.09",
+        "raw_fact": "প্রমথ চৌধুরী → বীরবল",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R55_10",
+      "type": "single",
+      "question": "‘কিশোর কবি’ কাকে বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জসীমউদ্দিন",
+        "b": "মুকুন্দ দাস",
+        "c": "জীবনানন্দ দাশ",
+        "d": "সুকান্ত ভট্টাচার্য"
+      },
+      "answer": "d",
+      "explanation": "সুকান্ত ভট্টাচার্যকে ‘কিশোর কবি’ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R55.10",
+        "raw_fact": "সুকান্ত ভট্টাচার্য → কিশোর কবি",
+        "section": "কবি-সাহিত্যিকদের উপাধি ও ছদ্মনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R56_01",
+      "type": "single",
+      "question": "কুমিল্লার ময়নামতিতে অবস্থিত শালবন বিহার কে নির্মাণ করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজাধিরাজ ভবদেব",
+        "b": "রাজা আনন্দ দেব",
+        "c": "রাজা রামপাল",
+        "d": "রাজা ধর্মপাল"
+      },
+      "answer": "a",
+      "explanation": "শালবন বিহার রাজাধিরাজ ভবদেব নির্মাণ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R56.01",
+        "raw_fact": "শালবন বিহার → অবস্থান: কুমিল্লা জেলার ময়নামতিতে; বিশেষত্ব: রাজাধিরাজ ভবদেব নির্মাণ করেন।",
+        "section": "প্রাচীন বৌদ্ধ বিহার",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R56_02",
+      "type": "single",
+      "question": "রাজা আনন্দ দেব নির্মিত আনন্দ বিহার কোন জেলায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নওগাঁ",
+        "b": "কুমিল্লা",
+        "c": "দিনাজপুর",
+        "d": "বগুড়া"
+      },
+      "answer": "b",
+      "explanation": "আনন্দ বিহার কুমিল্লা জেলার ময়নামতিতে লালমাই পাহাড়ের পাদদেশে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R56.02",
+        "raw_fact": "আনন্দ বিহার → অবস্থান: কুমিল্লা জেলার ময়নামতিতে; বিশেষত্ব: লালমাই পাহাড়ের পাদদেশে রাজা আনন্দ দেব নির্মাণ করেন।",
+        "section": "প্রাচীন বৌদ্ধ বিহার",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R56_03",
+      "type": "single",
+      "question": "বাংলাদেশের সবচেয়ে প্রাচীন বৌদ্ধ বিহার কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শালবন বিহার",
+        "b": "জগদ্দল বিহার",
+        "c": "সীতাকোট বিহার",
+        "d": "ভাসু বিহার"
+      },
+      "answer": "c",
+      "explanation": "দিনাজপুরের সীতাকোট বিহার বাংলাদেশের সবচেয়ে প্রাচীন বৌদ্ধ বিহার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R56.03",
+        "raw_fact": "সীতাকোট বিহার → অবস্থান: দিনাজপুরে; বিশেষত্ব: বাংলাদেশের সবচেয়ে প্রাচীন বৌদ্ধ বিহার।",
+        "section": "প্রাচীন বৌদ্ধ বিহার",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R56_04",
+      "type": "single",
+      "question": "মহামুনি বিহার কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাপ্তাই হ্রদ, রাঙ্গামাটি",
+        "b": "ধামইরহাট, নওগাঁ",
+        "c": "মহাস্থানগড়, বগুড়া",
+        "d": "রাউজান, চট্টগ্রাম"
+      },
+      "answer": "d",
+      "explanation": "মহামুনি বিহার রাউজান, চট্টগ্রামে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R56.04",
+        "raw_fact": "মহামুনি বিহার → অবস্থান: রাউজান, চট্টগ্রাম; বিশেষত্ব: ১৮১৫ সালে (মতান্তরে ১৮১৩ সালে) পাহাড়তলীর মহামুনি গ্রামে টিলার উপর এটি নির্মিত হয়। প্রায় ২০০ বছরের পুরোনো।",
+        "section": "প্রাচীন বৌদ্ধ বিহার",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R56_05",
+      "type": "single",
+      "question": "কোন বৌদ্ধবিহারে প্রতি বছর ‘কঠিন চীবর দান’ অনুষ্ঠান উদ্‌যাপিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজবন বৌদ্ধবিহার",
+        "b": "মহামুনি বিহার",
+        "c": "সীতাকোট বিহার",
+        "d": "শালবন বিহার"
+      },
+      "answer": "a",
+      "explanation": "কাপ্তাই হ্রদ, রাঙ্গামাটির রাজবন বিহারে প্রতি বছর ‘কঠিন চীবর দান’ অনুষ্ঠান উদ্‌যাপিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R56.05",
+        "raw_fact": "রাজবন বৌদ্ধবিহার → অবস্থান: কাপ্তাই হ্রদ, রাঙ্গামাটি; বিশেষত্ব: প্রতি বছর পূর্ণিমা তিথিতে রাজবন বিহারে বৌদ্ধ ভিক্ষুদের ‘কঠিন চীবর দান’ অনুষ্ঠান উদ্‌যাপন করা হয়।",
+        "section": "প্রাচীন বৌদ্ধ বিহার",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R56_06",
+      "type": "single",
+      "question": "রাজা রামপাল নির্মিত জগদ্দল বিহার কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাউজান, চট্টগ্রাম",
+        "b": "ধামইরহাট, নওগাঁ",
+        "c": "মহাস্থানগড়, বগুড়া",
+        "d": "ময়নামতি, কুমিল্লা"
+      },
+      "answer": "b",
+      "explanation": "জগদ্দল বিহার ধামইরহাট, নওগাঁয় অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R56.06",
+        "raw_fact": "জগদ্দল বিহার → অবস্থান: ধামইরহাট, নওগাঁ; বিশেষত্ব: একাদশ-দ্বাদশ শতকে নির্মিত হয়। রাজা রামপাল এটি নির্মাণ করেন।",
+        "section": "প্রাচীন বৌদ্ধ বিহার",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R56_07",
+      "type": "single",
+      "question": "চীনা পরিব্রাজক হিউয়েন সাং ৬৩৮ খ্রিষ্টাব্দে কোন বিহারে আগমন করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সীতাকোট বিহার",
+        "b": "জগদ্দল বিহার",
+        "c": "ভাসু বা বসু বিহার",
+        "d": "শালবন বিহার"
+      },
+      "answer": "c",
+      "explanation": "হিউয়েন সাং ৬৩৮ খ্রিষ্টাব্দে মহাস্থানগড়, বগুড়ার ভাসু বা বসু বিহারে আগমন করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R56.07",
+        "raw_fact": "ভাসু বা বসু বিহার → অবস্থান: মহাস্থানগড়, বগুড়া; বিশেষত্ব: চীনা পরিব্রাজক হিউয়েন সাং ৬৩৮ খ্রিষ্টাব্দে এখানে আগমন করেন।",
+        "section": "প্রাচীন বৌদ্ধ বিহার",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R57_01",
+      "type": "single",
+      "question": "শহিদ আসাদ দিবস পালিত হয় কোন তারিখে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০ জানুয়ারি",
+        "b": "২৪ জানুয়ারি",
+        "c": "২১ ফেব্রুয়ারি",
+        "d": "২ মার্চ"
+      },
+      "answer": "a",
+      "explanation": "২০ জানুয়ারি শহিদ আসাদ দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R57.01",
+        "raw_fact": "২০ জানুয়ারি → শহিদ আসাদ দিবস",
+        "section": "জাতীয় ও অন্যান্য দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R57_02",
+      "type": "single",
+      "question": "২৪ জানুয়ারি কোন দিবস হিসেবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শহিদ আসাদ দিবস",
+        "b": "গণঅভ্যুত্থান দিবস",
+        "c": "গণহত্যা দিবস",
+        "d": "জাতীয় পতাকা দিবস"
+      },
+      "answer": "b",
+      "explanation": "২৪ জানুয়ারি গণঅভ্যুত্থান দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R57.02",
+        "raw_fact": "২৪ জানুয়ারি → গণঅভ্যুত্থান দিবস",
+        "section": "জাতীয় ও অন্যান্য দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R57_03",
+      "type": "multiple_completion",
+      "question": "২১ ফেব্রুয়ারি পালিত হয়—",
+      "statements": [
+        "i. শহিদ দিবস",
+        "ii. আন্তর্জাতিক মাতৃভাষা দিবস",
+        "iii. জাতীয় পতাকা দিবস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "২১ ফেব্রুয়ারি শহিদ দিবস এবং আন্তর্জাতিক মাতৃভাষা দিবস; জাতীয় পতাকা দিবস ২ মার্চ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R57.03",
+        "raw_fact": "২১ ফেব্রুয়ারি → শহিদ দিবস এবং আন্তর্জাতিক মাতৃভাষা দিবস",
+        "section": "জাতীয় ও অন্যান্য দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R57_04",
+      "type": "single",
+      "question": "জাতীয় পতাকা দিবস কোন তারিখে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৫ মার্চ",
+        "b": "২৬ মার্চ",
+        "c": "২ মার্চ",
+        "d": "২৪ জানুয়ারি"
+      },
+      "answer": "c",
+      "explanation": "২ মার্চ জাতীয় পতাকা দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R57.04",
+        "raw_fact": "২ মার্চ → জাতীয় পতাকা দিবস",
+        "section": "জাতীয় ও অন্যান্য দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R57_05",
+      "type": "multiple_completion",
+      "question": "জাতীয় ও অন্যান্য দিবস সম্পর্কে—",
+      "statements": [
+        "i. ১ ডিসেম্বর মুক্তিযোদ্ধা দিবস",
+        "ii. ১ ডিসেম্বর জাতীয় আয়কর দিবস",
+        "iii. ৩০ নভেম্বর জাতীয় আয়কর দিবস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "১ ডিসেম্বর মুক্তিযোদ্ধা দিবস এবং ৩০ নভেম্বর জাতীয় আয়কর দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R57.05",
+        "raw_fact": "১ ডিসেম্বর → মুক্তিযোদ্ধা দিবস",
+        "section": "জাতীয় ও অন্যান্য দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R57_06",
+      "type": "single",
+      "question": "গণহত্যা দিবস পালিত হয় কোন তারিখে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৬ মার্চ",
+        "b": "১৪ ডিসেম্বর",
+        "c": "২ মার্চ",
+        "d": "২৫ মার্চ"
+      },
+      "answer": "d",
+      "explanation": "২৫ মার্চ গণহত্যা দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R57.06",
+        "raw_fact": "২৫ মার্চ → গণহত্যা দিবস",
+        "section": "জাতীয় ও অন্যান্য দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R58_01",
+      "type": "single",
+      "question": "২৬ মার্চ কোন দিবস হিসেবে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বাধীনতা দিবস",
+        "b": "বিজয় দিবস",
+        "c": "গণহত্যা দিবস",
+        "d": "জাতীয় পতাকা দিবস"
+      },
+      "answer": "a",
+      "explanation": "২৬ মার্চ স্বাধীনতা দিবস (জাতীয় দিবস)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R58.01",
+        "raw_fact": "২৬ মার্চ → স্বাধীনতা দিবস (জাতীয় দিবস)",
+        "section": "জাতীয় ও অন্যান্য দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R58_02",
+      "type": "single",
+      "question": "ঢাকা বিশ্ববিদ্যালয় দিবস কোন তারিখে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ ডিসেম্বর",
+        "b": "১ জুলাই",
+        "c": "২১ নভেম্বর",
+        "d": "৩০ নভেম্বর"
+      },
+      "answer": "b",
+      "explanation": "১ জুলাই ঢাকা বিশ্ববিদ্যালয় দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R58.02",
+        "raw_fact": "১ জুলাই → ঢাকা বিশ্ববিদ্যালয় দিবস",
+        "section": "জাতীয় ও অন্যান্য দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R58_03",
+      "type": "single",
+      "question": "সশস্ত্র বাহিনী দিবস কোন তারিখে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩০ নভেম্বর",
+        "b": "১ ডিসেম্বর",
+        "c": "২১ নভেম্বর",
+        "d": "১৬ ডিসেম্বর"
+      },
+      "answer": "c",
+      "explanation": "২১ নভেম্বর সশস্ত্র বাহিনী দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R58.03",
+        "raw_fact": "২১ নভেম্বর → সশস্ত্র বাহিনী দিবস",
+        "section": "জাতীয় ও অন্যান্য দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R58_04",
+      "type": "single",
+      "question": "জাতীয় আয়কর দিবস কোন তারিখে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২১ নভেম্বর",
+        "b": "১ ডিসেম্বর",
+        "c": "১ জুলাই",
+        "d": "৩০ নভেম্বর"
+      },
+      "answer": "d",
+      "explanation": "৩০ নভেম্বর জাতীয় আয়কর দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R58.04",
+        "raw_fact": "৩০ নভেম্বর → জাতীয় আয়কর দিবস",
+        "section": "জাতীয় ও অন্যান্য দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R58_05",
+      "type": "single",
+      "question": "শহিদ বুদ্ধিজীবী দিবস কোন তারিখে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৪ ডিসেম্বর",
+        "b": "১৬ ডিসেম্বর",
+        "c": "২৫ মার্চ",
+        "d": "১ ডিসেম্বর"
+      },
+      "answer": "a",
+      "explanation": "১৪ ডিসেম্বর শহিদ বুদ্ধিজীবী দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R58.05",
+        "raw_fact": "১৪ ডিসেম্বর → শহিদ বুদ্ধিজীবী দিবস",
+        "section": "জাতীয় ও অন্যান্য দিবস",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_bangladesh_rapid_review_R58_06",
+      "type": "multiple_completion",
+      "question": "ডিসেম্বর মাসের জাতীয় দিবস সম্পর্কে—",
+      "statements": [
+        "i. ১৬ ডিসেম্বর বিজয় দিবস",
+        "ii. ১ ডিসেম্বর মুক্তিযোদ্ধা দিবস",
+        "iii. ১৪ ডিসেম্বর শহিদ বুদ্ধিজীবী দিবস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "১৬ ডিসেম্বর বিজয় দিবস; ১ ডিসেম্বর মুক্তিযোদ্ধা দিবস ও ১৪ ডিসেম্বর শহিদ বুদ্ধিজীবী দিবস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 37,
+        "book_page": 341,
+        "fact_no": "R58.06",
+        "raw_fact": "১৬ ডিসেম্বর → বিজয় দিবস",
+        "section": "জাতীয় ও অন্যান্য দিবস",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

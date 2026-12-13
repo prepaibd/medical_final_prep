@@ -1,0 +1,247 @@
+{
+  "chapter_id": "botany_ch01",
+  "subject_id": "biology",
+  "subject_name": "জীববিজ্ঞান",
+  "paper": "উদ্ভিদবিজ্ঞান",
+  "chapter_no": 1,
+  "chapter_title": "কোষ ও এর গঠন",
+  "reference_book": "হাসান স্যার",
+  "questions": [
+    {
+      "id": "bio_b_01_001",
+      "type": "single",
+      "question": "'Cell' শব্দের উৎপত্তি কোন ল্যাটিন শব্দ থেকে হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cellula",
+        "b": "Cytos",
+        "c": "Karyon",
+        "d": "Plastos"
+      },
+      "answer": "a",
+      "explanation": "'Cell' শব্দটির উৎপত্তি ল্যাটিন 'Cellula' শব্দ থেকে, যার অর্থ ক্ষুদ্র প্রকোষ্ঠ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "fact_no": "০১",
+        "raw_fact": "Cell শব্দের উৎপত্তি → ল্যাটিন Cellula থেকে।"
+      }
+    },
+    {
+      "id": "bio_b_01_002",
+      "type": "single",
+      "question": "আধুনিক কোষবিদ্যার জনক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Robert Hooke",
+        "b": "Carl P. Swanson",
+        "c": "Antonie van Leeuwenhoek",
+        "d": "Theodor Schwann"
+      },
+      "answer": "b",
+      "explanation": "Robert Hooke কোষবিদ্যার জনক, কিন্তু আধুনিক কোষবিদ্যার জনক হলেন Carl P. Swanson।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "fact_no": "০৪",
+        "raw_fact": "আধুনিক কোষবিদ্যার জনক → Carl P. Swanson।"
+      }
+    },
+    {
+      "id": "bio_b_01_003",
+      "type": "single",
+      "question": "মানবদেহের দীর্ঘতম কোষ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নেফ্রন",
+        "b": "পেশিকোষ",
+        "c": "নিউরন",
+        "d": "লোহিত রক্তকণিকা"
+      },
+      "answer": "c",
+      "explanation": "মানবদেহের দীর্ঘতম কোষ হলো নিউরন (স্নায়ুকোষ)।",
+      "exam_tags": ["DAT: 24-25"],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "fact_no": "০৫",
+        "raw_fact": "মানবদেহের দীর্ঘতম কোষ → নিউরন। [DAT: 24-25]"
+      }
+    },
+    {
+      "id": "bio_b_01_004",
+      "type": "multiple_completion",
+      "question": "প্রোটোপ্লাজমের অংশ হলো—",
+      "statements": [
+        "i. কোষ ঝিল্লি",
+        "ii. সাইটোপ্লাজম",
+        "iii. নিউক্লিয়াস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "প্রোটোপ্লাজম তিনটি প্রধান অংশ নিয়ে গঠিত— কোষ ঝিল্লি, সাইটোপ্লাজম ও নিউক্লিয়াস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "fact_no": "১১",
+        "raw_fact": "প্রোটোপ্লাজমের ৩টি অংশ → i) কোষ ঝিল্লি ii) সাইটোপ্লাজম ও iii) নিউক্লিয়াস।"
+      }
+    },
+    {
+      "id": "bio_b_01_005",
+      "type": "multiple_completion",
+      "question": "কোষের বর্জ্য পদার্থের অন্তর্ভুক্ত কোনগুলো?",
+      "statements": [
+        "i. রেজিন ও টেনিন",
+        "ii. গাম ও উদ্বায়ী তেল",
+        "iii. হরমোন ও পিগমেন্ট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "রেজিন, টেনিন, গাম ও উদ্বায়ী তেল হলো বর্জ্য পদার্থ। অন্যদিকে হরমোন, পিগমেন্ট, এনজাইম ও নেকটার হলো নিঃসৃত পদার্থ।",
+      "exam_tags": ["DAT: 09-10"],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "fact_no": "১৪",
+        "raw_fact": "রেজিন, টেনিন, গাম, উদ্বায়ী তেল → বর্জ্য পদার্থ। [DAT: 09-10]"
+      }
+    },
+    {
+      "id": "bio_b_01_006",
+      "type": "single",
+      "question": "ছত্রাকের কোষ প্রাচীরের প্রধান উপাদান কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেলুলোজ",
+        "b": "কাইটিন",
+        "c": "পেপটিডোগ্লাইক্যান",
+        "d": "হেমিসেলুলোজ"
+      },
+      "answer": "b",
+      "explanation": "উদ্ভিদের কোষ প্রাচীরের প্রধান উপাদান সেলুলোজ, কিন্তু ছত্রাকের কোষ প্রাচীরের প্রধান উপাদান হলো কাইটিন।",
+      "exam_tags": ["MAT: 20-21", "MAT: 19-20", "MAT: 11-12", "DAT: 19-20"],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "fact_no": "২১",
+        "raw_fact": "ছত্রাকের কোষ প্রাচীরের প্রধান উপাদান → কাইটিন। [MAT: 20-21; 19-20; 11-12; DAT: 19-20]"
+      }
+    },
+    {
+      "id": "bio_b_01_007",
+      "type": "single",
+      "question": "কোন অঙ্গাণুটিকে 'কোষের প্রোটিন ফ্যাক্টরি' বলা হয় এবং যা 'Translation' প্রক্রিয়ার সাথে জড়িত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গলগি বডি",
+        "b": "লাইসোজোম",
+        "c": "মাইটোকন্ড্রিয়া",
+        "d": "রাইবোসোম"
+      },
+      "answer": "d",
+      "explanation": "রাইবোসোম প্রোটিন সংশ্লেষণ করে বলে একে কোষের প্রোটিন ফ্যাক্টরি বলা হয়; এটি Translation প্রক্রিয়ার সাথে জড়িত।",
+      "exam_tags": ["MAT: 18-19"],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "fact_no": "৩১",
+        "raw_fact": "প্রোটিন সংশ্লেষণ করে/কোষের প্রোটিন ফ্যাক্টরি/ 'Translation' প্রক্রিয়ার সাথে জড়িত → Ribosome. [MAT: 18-19]"
+      }
+    },
+    {
+      "id": "bio_b_01_008",
+      "type": "multiple_completion",
+      "question": "রাইবোসোমের কাজ হলো—",
+      "statements": [
+        "i. প্রোটিন সংশ্লেষণ ও স্নেহ বিপাক",
+        "ii. গ্লুকোজের ফসফোরাইলেশন ও সাইটোক্রোম উৎপাদন",
+        "iii. শুক্রাণুর অ্যাক্রোজোম তৈরি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "প্রোটিন সংশ্লেষণ, স্নেহ বিপাক, গ্লুকোজের ফসফোরাইলেশন ও সাইটোক্রোম উৎপাদন রাইবোসোমের কাজ। শুক্রাণুর অ্যাক্রোজোম তৈরি করে গলগি বডি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "fact_no": "৩৬",
+        "raw_fact": "রাইবোসোমের কাজ → প্রোটিন সংশ্লেষণ, স্নেহ বিপাক, গ্লুকোজের ফসফোরাইলেশন, সাইটোক্রোম উৎপাদন।"
+      }
+    },
+    {
+      "id": "bio_b_01_009",
+      "type": "multiple_completion",
+      "question": "লাইসোজোমের ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. ফ্যাগোসাইটোসিস ও অন্তঃকোষীয় পরিপাক করে",
+        "ii. অটোফ্যাগী (স্ব-গ্রাস) ও অটোলাইসিস ঘটায়",
+        "iii. এন্ডোপ্লাজমিক রেটিকুলাম হতে উৎপন্ন ও গলগি বডি কর্তৃক প্যাকেজকৃত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "লাইসোজোম এন্ডোপ্লাজমিক রেটিকুলাম থেকে উৎপন্ন ও গলগি বডি কর্তৃক প্যাকেজকৃত হয় এবং ফ্যাগোসাইটোসিস, অন্তঃকোষীয় পরিপাক, অটোফ্যাগী ও অটোলাইসিস সম্পন্ন করে।",
+      "exam_tags": ["DAT: 20-21", "DAT: 09-10"],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "fact_no": "৪৫",
+        "raw_fact": "ফ্যাগোসাইটোসিস, অন্তঃকোষীয় পরিপাক, স্ব-গ্রাস বা অটোফ্যাগী (Autophagy), অটোলাইসিস করে → লাইসোজোম। [DAT: 20-21]"
+      }
+    },
+    {
+      "id": "bio_b_01_010",
+      "type": "single",
+      "question": "ক্রেবস চক্র (Krebs cycle) কোষের কোন অঙ্গাণুতে সংঘটিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্লোরোপ্লাস্ট",
+        "b": "সাইটোপ্লাজম",
+        "c": "মাইটোকন্ড্রিয়া",
+        "d": "গলগি বডি"
+      },
+      "answer": "c",
+      "explanation": "ক্রেবস চক্র এবং অক্সিডেটিভ ফসফোরাইলেশন মাইটোকন্ড্রিয়াতে সংঘটিত হয়।",
+      "exam_tags": ["MAT: 20-21", "MAT: 12-13"],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "fact_no": "৫২",
+        "raw_fact": "ক্রেবস চক্র (Krebs cycle) সংঘটিত হয় → Mitochondria. [MAT: 20-21; 12-13]"
+      }
+    }
+  ]
+}

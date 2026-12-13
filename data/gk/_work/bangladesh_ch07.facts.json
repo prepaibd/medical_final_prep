@@ -1,0 +1,1366 @@
+{
+ "chapter_id": "bangladesh_ch07",
+ "chapter_title": "বাংলাদেশের সংবিধান ও রাজনৈতিক কাঠামো",
+ "paper": "বাংলাদেশ বিষয়াবলি",
+ "facts": [
+  {
+   "fact_id": "০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানের মূলনীতি → ৪ টি। [MAT: 21-22]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "স্বাধীন বাংলাদেশের সাংবিধানিক ঘোষণা হয়েছিল → ২৬ মার্চ ১৯৭১। [DAT: 19-20]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "রাষ্ট্রপতি হতে কমপক্ষে বয়স হতে হয় → ৩৫ বছর। [DAT: 02-03, BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধান কার্যকর হয় → ১৬ ডিসেম্বর ১৯৭২। [BCS: 50th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে আদালতের বিরুদ্ধে আপিল করা যায় না → সামরিক। [BCS: 50th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের ওয়ারেন্ট অফ প্রেসিডেন্স অনুযায়ী সর্ব প্রথম অবস্থান করেন → রাষ্ট্রপতি। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধানের আলোকে যে অধিকারটি মৌলিক অধিকারের অন্তর্ভুক্ত নয় → শিক্ষার অধিকার। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধানের কত নং অনুচ্ছেদে চিন্তা, বিবেক ও বাকস্বাধীনতা নাগরিকের মৌলিক অধিকার হিসেবে স্বীকৃত → ৩৯ নং। [BCS: 48th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধানের নাম → গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান। [BCS: 48th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংসদীয় সরকার ব্যবস্থায় নিয়মতান্ত্রিক প্রধান → রাষ্ট্রপতি। [BCS: 48th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জনস্বাস্থ্য ও নৈতিকতা নিশ্চিতকরণে রাষ্ট্র কার্যকর ব্যবস্থা গ্রহণ করবে- এ বিষয়ে সংবিধানের উল্লেখ রয়েছে → অনুচ্ছেদ-১৮। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'সরকারি নিয়োগ-লাভে সুযোগের সমতা' বিষয়টি সংবিধান মতে → মৌলিক অধিকার। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যে অনুচ্ছেদ বলে বাংলাদেশের সংবিধানের মৌলিক বিধানাবলি পরিবর্তনযোগ্য নয় → অনুচ্ছেদ ৭(খ)। [BCS: 47th, 41st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তত্ত্বাবধায়ক সরকার ব্যবস্থা পুনঃপ্রবর্তনের জন্য সংবিধানের সংশোধন বাতিল করতে হবে → পঞ্চদশ। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের পররাষ্ট্র নীতি সংক্রান্ত নির্দেশনা সংবিধানের উল্লেখ করা হয়েছে → ২৫ নং অনুচ্ছেদে। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ সংবিধান রচনা কমিটির একমাত্র মহিলা সদস্য ছিলেন → বেগম রাজিয়া বানু। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ সংবিধানের অনুযায়ী রাষ্ট্রপতি প্রধান বিচারপতি নিয়োগ দেন → ৯৫ নং অনুচ্ছেদ অনুযায়ী। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "অ্যাটর্নি জেনারেল যে বিভাগের কর্মকর্তা → নির্বাহী। [BCS: 46th, 43rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'প্রজাতন্ত্রের রাষ্ট্র ভাষা বাংলা'-বাংলাদেশের সংবিধানে উল্লেখ করা হয়েছে → অনুচ্ছেদ-৩। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধানের রক্ষক → সুপ্রিম কোর্ট। [BCS: 44th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "'ধর্মীয় স্বাধীনতা' বাংলাদেশ সংবিধানের অন্তর্ভুক্ত → অনুচ্ছেদ ৪১। [BCS: 44th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ সংবিধানের নারী-পুরুষের সমতা নিশ্চিত করা হয়েছে → ২৮(২) নং অনুচ্ছেদে। [BCS: 43rd, 27th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ সংবিধানে 'বার্ষিক আর্থিক বিবৃতি' (বাজেট) এর কথা উল্লেখ করা হয়েছে → ৮৭ নং অনুচ্ছেদে। [BCS: 43rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সাংবিধানিক পদ নয় → চেয়ারম্যান, মানবাধিকার কমিশন। [BCS: 43rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম সংবিধানের লিপিকার → এ.কে.এম. আব্দুর রউফ। [BCS: 43rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে ভোটার হওয়ার সর্বনিম্ন বয়স → ১৮ বছর। [BCS: 43rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বিরোধী দলকে বলা হয় → বিকল্প সরকার। [BCS: 43rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সংবিধানে সরকারি কর্ম কমিশন গঠনের উল্লেখ আছে → ১৩৭ নং অনুচ্ছেদে। [BCS: 42nd, 40th, 37th, 31st, 22nd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রধানমন্ত্রী হতে হলে ন্যূনতম বয়স → ২৫ বছর। [BCS: 39th, 18th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধানের যে অনুচ্ছেদে নির্বাহী বিভাগ থেকে বিচার বিভাগের পৃথকীকরণের কথা বলা হয়েছে → ২২। [BCS: 39th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান অনুযায়ী আইন প্রণয়ন ক্ষমতা যার হাতে রয়েছে → জাতীয় সংসদ। [BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তত্ত্বাবধায়ক সরকার ব্যবস্থা সংবিধানের যততম সংশোধনীর মাধ্যমে রদ করা হয়েছে → ১৫ তম। [BCS: 36th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধানে প্রশাসনিক ট্রাইব্যুনাল বিষয়টি সন্নিবেশিত হয়েছে → ১১৭ নং অনুচ্ছেদে। [BCS: 35th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "এ পর্যন্ত বাংলাদেশের সংবিধান সংশোধিত হয়েছে → ১৭ বার। [BCS: 33rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের নাগরিকগণ বাংলাদেশি বলে পরিচিত হবেন → ৬ (২) নং অনুচ্ছেদে। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধানে যে অনুচ্ছেদ বলে রাষ্ট্র নারী, শিশু বা অনগ্রসর নাগরিকদের অগ্রগতির জন্য বিশেষ বিধান তৈরির ক্ষমতা পায় → ২৮ নং। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তত্ত্বাবধায়ক সরকার যার কাছে দায়বদ্ধ → রাষ্ট্রপতি। [BCS: 24th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধানের প্রথম সংশোধনীর উদ্দেশ্য ছিল→ ৯৩ হাজার যুদ্ধবন্দীর বিচার অনুষ্ঠান। [BCS: 21st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৩৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের রাষ্ট্রপতি শাসিত সরকারের পরিবর্তে সংসদীয় শাসনব্যবস্থা চালু হয় সংবিধানের → দ্বাদশ সংশোধনীর মাধ্যমে। [BCS: 20th, 17th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "অলিখিত সংবিধান → ব্রিটেন, নিউজিল্যান্ড, সৌদি আরব ও ইসরায়েল।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "রাষ্ট্রের সর্বোচ্চ আইন হলো → সাংবিধানিক আইন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গণপরিষদের প্রথম অধিবেশনের সভাপতি → মাওলানা আব্দুর রশীদ তর্কবাগীশ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধান রচনা কমিটির সদস্য সংখ্যা → ৩৪ জন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ সংবিধানে মোট ভাগ আছে → ১১টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানে অনুচ্ছেদ আছে → ১৫৩ টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সংবিধানে 'ধর্মনিরপেক্ষতা' নিয়ে আলোচনা করা হয়েছে → অনুচ্ছেদ-১২।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সংবিধানের যে অনুচ্ছেদে উপজাতি সম্পর্কে বলা হয়েছে → অনুচ্ছেদ-২৩ (ক)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সংবিধানের যে অনুচ্ছেদে চলাফেরার স্বাধীনতার কথা বলা হয়েছে → ৩৬।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৪৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সংবিধানের ন্যায়পাল নিয়োগের বিধান আছে → ৭৭ নং অনুচ্ছেদে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ন্যায়পাল প্রতিষ্ঠানটির উদ্ভব হয় → সুইডেন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সংবিধানের ১৪১(ক) অনুচ্ছেদের বিষয়বস্তু → জরুরি অবস্থা ঘোষণা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "রাষ্ট্রের মুখপাত্র → রাষ্ট্রপতি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সংসদীয় পদ্ধতিতে সর্বোচ্চ পদমর্যাদার অধিকারী → রাষ্ট্রপতি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের রাষ্ট্রপতিকে শপথ বাক্য পাঠ করান → স্পিকার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রধান বিচারপতিকে শপথ বাক্য পাঠ করান → রাষ্ট্রপতি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "যার কর্তৃত্বের উপর আদালতের কোন এখতিয়ার নেই → রাষ্ট্রপতি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রধানমন্ত্রীর শপথ অনুষ্ঠান পরিচালনা করেন → রাষ্ট্রপতি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "রাষ্ট্রপতি জারিকৃত আইনকে বলে → অধ্যাদেশ (অনুচ্ছেদ ৯৩)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৫৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের রাষ্ট্রপতির সরকারি বাসভবনের নাম → বঙ্গভবন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধান অনুযায়ী যুদ্ধ ঘোষণা করতে পারেন → রাষ্ট্রপতি (জাতীয় সংসদের সম্মতিক্রমে) (অনুচ্ছেদ ৬৩)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ সশস্ত্র বাহিনীর সর্বাধিনায়ক → রাষ্ট্রপতি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের রাষ্ট্রপতি অনধিক যত দিনের জন্য জরুরি অবস্থা ঘোষণা করতে পারেন → ১২০।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ সরকারের নির্বাহী প্রধান → প্রধানমন্ত্রী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সিটি কর্পোরেশনের মেয়র ও জেলা পরিষদের চেয়ারম্যানদের শপথবাক্য পাঠ করান → প্রধানমন্ত্রী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মন্ত্রিপরিষদ শাসন ব্যবস্থায় প্রধানমন্ত্রী যার কাছে জবাবদিহি করেন → আইন সভা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রশাসনের 'স্নায়ুকেন্দ্র' বলা হয় → সচিবালয়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মন্ত্রণালয়ের প্রশাসনিক প্রধান → সচিব, নির্বাহী প্রধানমন্ত্রী।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ কোস্ট গার্ড যে মন্ত্রণালয়ের অধীন → স্বরাষ্ট্র মন্ত্রণালয়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৬৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের রাষ্ট্রপতি অভিশংসন করেন → জাতীয় সংসদ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে সর্বশেষ গণভোট অনুষ্ঠিত হয় → ২০২৬ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ সরকারী কর্ম কমিশন গঠিত হয় → ৮ এপ্রিল ১৯৭২। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আইন ও সালিশ কেন্দ্র → মানবাধিকার সংস্থা। [BCS: 40th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান মতে প্রধান নির্বাচন কমিশনারের নিয়োগের মেয়াদকাল → ৫ বছর। [BCS: 38th, 25th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম প্রধান নির্বাচন কমিশনার → এম ইদ্রিস।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় মানবাধিকার কমিশন গঠিত হয় → ২০০৮।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ সংবিধানের যে সংশোধনীর মাধ্যমে বাকশাল প্রবর্তন করা হয়েছিলো → ৪র্থ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সংবিধানে 'বিসমিল্লাহির রাহমানির রাহিম' সংযুক্ত করা হয় → ৫ম সংশোধনীর মাধ্যমে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাঙালি জাতীয়তাবাদের পরিবর্তে বাংলাদেশি জাতীয়তাবাদ প্রবর্তন করা হয় সংবিধানের → ৫ম সংশোধনীর মাধ্যমে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৭৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধানের যে সংশোধনীর মাধ্যমে ইসলামকে রাষ্ট্র ধর্ম হিসেবে ঘোষণা করা হয় → অষ্টম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তত্ত্বাবধায়ক সরকার ব্যবস্থা চালু করা হয় → ত্রয়োদশ সংশোধনীর মাধ্যমে",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "প্রথম তত্ত্বাবধায়ক সরকারের প্রধান ছিলেন → বিচারপতি সাহাবুদ্দীন আহমদ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সংবিধান সংস্কার কমিশনের সুপারিশে যে ধারাকে বিলুপ্ত করা হয় → ৭ক ,৭খ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আয়তন অনুযায়ী বাংলাদেশের বৃহত্তম ও ক্ষুদ্রতম জেলা → রাঙ্গামাটি ও নারায়ণগঞ্জ। [MAT: 21-22, 18-19]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রশাসনিক কাঠামো → কেন্দ্রীভূত। [BCS: 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মাত্র ১টি সংসদীয় আসন → রাঙ্গামাটি জেলায়। [BCS: 38th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "গ্রাম সরকার গঠিত → ১৫ জন নিয়ে। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জেলা পরিষদ গঠিত → ২১ জন নিয়ে। [BCS: 26th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে বর্তমানে স্থানীয় সরকার ব্যবস্থা চালু আছে → ৩ স্তরবিশিষ্ট। [BCS: 25th, 18th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৮৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের ১৩তম সিটি কর্পোরেশন → বগুড়া (সর্বশেষ)। [BCS: 50th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আয়তনে বড় বিভাগ → চট্টগ্রাম ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের নারীরা ইউনিয়ন পরিষদের সংরক্ষিত আসনে প্রথম সরাসরি ভোটে নির্বাচিত হন → ১৯৯৭ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের স্থানীয় সরকার কাঠামোর সর্বনিম্ন স্তর → ইউনিয়ন পরিষদ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ইউনিয়ন পরিষদ গঠিত হয় → ১৩ জন প্রতিনিধি নিয়ে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে উপজেলা ব্যবস্থা প্রথম প্রবর্তিত হয় → ১৯৮২ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে বর্তমানে বিভাগীয় শহর আছে → ৮ টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মুক্তিযুদ্ধের সময় বাংলাদেশে জেলা ছিল → ১৯টি (বৃহত্তর জেলা)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সবচেয়ে কম বসতিপূর্ণ জেলা → বান্দরবান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বর্তমানে দেশে উপজেলা → ৫০৩ টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "৯৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "দেশের সর্বশেষ উপজেলা ৩ টি হল → ফটিকছড়ি উত্তর (চট্টগ্রাম), দক্ষিণ গফরগাঁও (ময়মনসিংহ), বাঙ্গারা (কুমিল্লা)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের আইনসভা/বাংলাদেশের জাতীয় সংসদ → এক কক্ষ বিশিষ্ট। [MAT: 21-22, BCS: 36th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয় → ৭ মার্চ ১৯৭৩। [MAT: 20-21, BCS: 34th, 28th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংসদ ভবনের স্থপতি → লুই আই কান। [MAT: 19-20, DAT: 03-04; BCS: 21st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় সংসদের অধিবেশন আহবান করেন → মহামান্য রাষ্ট্রপতি। [MAT: 17-18, BCS: 45th, 24th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের পার্বত্য চট্টগ্রামে জেলা আছে → ৩টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বর্তমানে বাংলাদেশের জাতীয় সংসদে মহিলাদের জন্য আসন সংরক্ষিত→ ৫০টি। [MAT: 12-13; BCS: 20th, 15th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "চব্বিশের গণঅভ্যুত্থান এর পর বাংলাদেশের জাতীয় সংসদের সংস্কার বিষয়ে ঐক্যমতের অন্যতম প্রস্তাব → দ্বি-স্তর বিশিষ্ট সংসদ। [BCS: 49th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আইন প্রণয়নের ক্ষমতা- [BCS: 38th] → জাতীয় সংসদের।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সংসদ কাস্টিং (Casting) ভোট → স্পিকারের ভোট। [BCS: 37th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১০৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের যে জাতীয় সংসদে প্রধানমন্ত্রীর প্রশ্নোত্তর পর্ব চালু হয় → সপ্তম। [BCS: 37th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "কোরামের জন্য জাতীয় সংসদে সদস্যের উপস্থিতি প্রয়োজন → ৬০ জন। [BCS: 25th, 21st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তত্ত্বাবধায়ক সরকারের আইনটি জাতীয় সংসদে পাস হয় → ২৭ মার্চ ১৯৯৬। [BCS: 21st]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় সংসদের ইংরেজি নাম → হাউস অব দ্য নেশন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় সংসদের প্রতীক → শাপলা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ক্রিসেন্ট লেকের অবস্থান → জাতীয় সংসদ ভবন, ঢাকা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ জাতীয় সংসদের সভাপতি → মাননীয় স্পিকার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় সংসদের বর্তমান স্পিকার → হাফিজ উদ্দিন আহমেদ (বীর বিক্রম)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের রাষ্ট্রপতির অভিশংসন করেন → জাতীয় সংসদ।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ জাতীয় সংসদের সদস্য পদপ্রার্থীর ন্যূনতম বয়স → ২৫ বছর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১১৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় সংসদে নির্বাচিত কোন সদস্য একটানা অনুপস্থিত থাকলে তার সদস্যপদ বাতিল করার বিধান সংবিধানে রাখা হয়েছে → ৯০ দিন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় সংসদের ১নং আসনটি বাংলাদেশের → পঞ্চগড় জেলায়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের জাতীয় সংসদের ৩০০ তম আসন → বান্দরবান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "ঢাকা বিশ্ববিদ্যালয়ের যে হলে একসময় সংসদের কার্যক্রম চলতো → জগন্নাথ হল (পূর্ব বাংলার আইনসভা)।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল (বাংলাদেশ) এর বিচারালয় অবস্থিত → হাইকোর্ট ভবন। [DAT: 21-22]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সুপ্রিম কোর্টের আপিল বিভাগের ফুল বেঞ্চ গঠিত → ১১ জন বিচারপতি নিয়ে। [MAT: 04-05, BCS: 33rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধানের রক্ষাকর্তা→ বাংলাদেশ সুপ্রীম কোর্ট/ প্রধান বিচারপতি। [BCS: 50th, 47th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় শুদ্ধাচার কৌশল নীতিমালা পাশ হয় → ২০১২ সালে। [BCS: 46th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "পারিবারিক আদালত অধ্যাদেশ জারি হয় → ১৯৮৫ সালে। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধান অনুযায়ী “কোর্ট অব রেকর্ড” হিসাবে গণ্য → সুপ্রিম কোর্টকে। [BCS: 45th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১২৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ সরকারের প্রধান আইন কর্মকর্তা হলো → অ্যাটর্নি জেনারেল (নির্বাহী বিভাগ)। [BCS: 43rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "তথ্য অধিকার আইন চালু হয় → ২০০৯ সালে। [BCS: 43rd]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রধান বিচারপতি নিয়োগ দেন → রাষ্ট্রপতি। [BCS: 39th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের নির্বাহী বিভাগ হতে বিচার বিভাগ পৃথক করা হয় → ১ নভেম্বর ২০০৭। [BCS: 30th]",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের সংবিধানের অভিভাবক ও ব্যাখ্যা প্রদানকারী প্রতিষ্ঠান → সুপ্রিমকোর্ট।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশের প্রথম প্রধান বিচারপতি ছিলেন → এ.এস.এম সায়েম।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ হাইকোর্টের প্রথম মহিলা বিচারপতি → নাজমুন আরা সুলতানা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৬",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মাদক নিয়ন্ত্রণ অধিদপ্তর যে মন্ত্রণালয়ের অধীন → স্বরাষ্ট্র মন্ত্রণালয়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৭",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "সর্বস্তরে বাংলা ভাষা চালু করার লক্ষ্যে ‘বাংলা ভাষা প্রচলন আইন’ জারি হয় → ১৯৮৭ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৮",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশে নারী ও শিশু নির্যাতন দমন আইন চালু হয় → ২০০০ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৩৯",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "FIR এর পূর্ণ অভিব্যক্তি → First Information Report।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪০",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "মানুষের চলাচল, আচরণ ও কর্মকাণ্ডের উপর বিধি-নিষেধ বা নিয়ন্ত্রণ আরোপের জন্য জারী করা হয় → ১৪৪ ধারা।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪১",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ জামায়াতে ইসলাম প্রতিষ্ঠিত হয় → ১৯৪১ সালে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪২",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "জাতীয় নাগরিক পার্টি (NCP) কবে প্রতিষ্ঠিত হয় → ২৮ ফেব্রুয়ারি ২০২৫।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৩",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) প্রতিষ্ঠিত হয় → ১ সেপ্টেম্বর ১৯৭৮।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৪",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ জাতীয়তাবাদী দল প্রতিষ্ঠিত হয় → ১৯ দফার মাধ্যমে।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "১৪৫",
+   "section": "other_section",
+   "section_heading": null,
+   "raw_text": "বাংলাদেশ জাতীয়তাবাদী দলের প্রতিষ্ঠাতা → জিয়াউর রহমান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-01",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "এক নজরে ১৯৭২ সালের সংবিধান রচনার প্রেক্ষাপট: ১০ এপ্রিল- গণপরিষদের প্রথম অধিবেশন; ১১ এপ্রিল- সংবিধান রচনা কমিটির গঠন; ১৭ এপ্রিল- সংবিধান রচনা কমিটির প্রথম অধিবেশন; ১২ অক্টোবর- খসড়া সংবিধান গণপরিষদে উত্থাপন; ৪ নভেম্বর- খসড়া সংবিধান গণপরিষদে গৃহীত ও পাস; ১৬ ডিসেম্বর- বাংলাদেশের সংবিধান কার্যকর হয়।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-02",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "গণপরিষদের প্রথম স্পিকার শাহ আবদুল হামিদ; ডেপুটি স্পিকার মোহাম্মদ উল্লাহ (তিনিই আবার জাতীয় সংসদের প্রথম স্পিকার।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-03",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "বাংলাদেশ সংবিধানের মূলনীতি ৪টি; তফসিল ৭টি; অধ্যায় ১১টি; পরিচ্ছেদ ১৩টি; সংশোধনী ১৭টি; অনুচ্ছেদ ১৫৩টি।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-04",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "প্রধানমন্ত্রী, মন্ত্রী, প্রতিমন্ত্রী ও উপমন্ত্রী হওয়ার ন্যূনতম বয়স ২৫ বছর কিন্তু রাষ্ট্রপতি হওয়ার ন্যূনতম বয়স ৩৫ বছর।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-05",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "আয়তনে বাংলাদেশের বৃহত্তম জেলা রাঙামাটি, জনসংখ্যায় ঢাকা অন্যদিকে আয়তনে ক্ষুদ্রতম জেলা নারায়ণগঞ্জ এবং জনসংখ্যায় বান্দরবান।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  },
+  {
+   "fact_id": "T-06",
+   "section": "information_twist",
+   "section_heading": "ইনফরমেশন টুইস্ট",
+   "raw_text": "গণ পরিষদের প্রথম সভাপতি ছিলেন মাওলানা আবদুর রশীদ তর্কবাগীশ। কিন্তু খসড়া সংবিধান প্রণয়ন কমিটির সভাপতি ছিলেন ড. কামাল হোসেন।",
+   "table_columns": null,
+   "table_row": null,
+   "user_note": null
+  }
+ ]
+}

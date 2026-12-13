@@ -1,0 +1,15 @@
+{
+  "job_name": "batches/xqu9irp84dlwm2vhhhdwxm53y4r6g1kj6bbi",
+  "subject": "biology",
+  "model": "gemini-3.8-flash",
+  "thinking": "low",
+  "pages": [
+    4,
+    5,
+    96,
+    97
+  ],
+  "input_file": "files/qpgx5lddxqpf",
+  "submitted_at": "2026-12-12T19:05:47+00:00",
+  "status": "submitted"
+}

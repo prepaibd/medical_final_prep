@@ -1,0 +1,1741 @@
+{
+  "chapter_id": "international_rapid_review_2",
+  "subject_id": "gk",
+  "subject_name": "সাধারণ জ্ঞান",
+  "paper": "আন্তর্জাতিক বিষয়াবলি",
+  "chapter_no": 92,
+  "chapter_title": "পার্লামেন্ট/আইনসভা ও ভৌগলিক উপনাম",
+  "reference_book": "",
+  "questions": [
+    {
+      "id": "gk_international_rapid_review_R9_01",
+      "type": "single",
+      "question": "চীনের আইনসভার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পিপলস মজলিস",
+        "b": "গ্রান্ড ন্যাশনাল অ্যাসেম্বলি",
+        "c": "ন্যাশনাল পিপলস কংগ্রেস",
+        "d": "কংগ্রেস"
+      },
+      "answer": "c",
+      "explanation": "চীনের এককক্ষবিশিষ্ট আইনসভার নাম ন্যাশনাল পিপলস কংগ্রেস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 59,
+        "book_page": 362,
+        "fact_no": "R9.01",
+        "raw_fact": "চীন → ন্যাশনাল পিপলস কংগ্রেস",
+        "section": "পার্লামেন্ট/আইনসভা — এককক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R9_02",
+      "type": "single",
+      "question": "ইরানের আইনসভার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পিপলস মজলিস",
+        "b": "লয়া জিরগা",
+        "c": "মজলিশ-ই-শুরা",
+        "d": "মজলিস/পিপলস হাউজ"
+      },
+      "answer": "d",
+      "explanation": "ইরানের এককক্ষবিশিষ্ট আইনসভার নাম মজলিস/পিপলস হাউজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 59,
+        "book_page": 362,
+        "fact_no": "R9.02",
+        "raw_fact": "ইরান → মজলিস/পিপলস হাউজ",
+        "section": "পার্লামেন্ট/আইনসভা — এককক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R9_03",
+      "type": "single",
+      "question": "ইসরায়েলের আইনসভার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাসেম্বলি/নেসেট",
+        "b": "মজলিস/পিপলস হাউজ",
+        "c": "ফোকেটিং",
+        "d": "ডায়েট/রিকসড্যাগ"
+      },
+      "answer": "a",
+      "explanation": "ইসরায়েলের এককক্ষবিশিষ্ট আইনসভার নাম অ্যাসেম্বলি/নেসেট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 59,
+        "book_page": 362,
+        "fact_no": "R9.03",
+        "raw_fact": "ইসরায়েল → অ্যাসেম্বলি/নেসেট",
+        "section": "পার্লামেন্ট/আইনসভা — এককক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R9_04",
+      "type": "single",
+      "question": "মালদ্বীপের আইনসভার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মজলিস/পিপলস হাউজ",
+        "b": "পিপলস মজলিস",
+        "c": "মজলিশ-ই-শুরা",
+        "d": "লয়া জিরগা"
+      },
+      "answer": "b",
+      "explanation": "মালদ্বীপের এককক্ষবিশিষ্ট আইনসভার নাম পিপলস মজলিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 59,
+        "book_page": 362,
+        "fact_no": "R9.04",
+        "raw_fact": "মালদ্বীপ → পিপলস মজলিস",
+        "section": "পার্লামেন্ট/আইনসভা — এককক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R9_05",
+      "type": "single",
+      "question": "নিচের কোন দেশের আইনসভা এককক্ষবিশিষ্ট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভারত",
+        "b": "মালয়েশিয়া",
+        "c": "সিঙ্গাপুর",
+        "d": "যুক্তরাজ্য"
+      },
+      "answer": "c",
+      "explanation": "সিঙ্গাপুরের আইনসভা (পার্লামেন্ট) এককক্ষবিশিষ্ট; ভারত, মালয়েশিয়া ও যুক্তরাজ্যের আইনসভা দ্বিকক্ষবিশিষ্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 59,
+        "book_page": 362,
+        "fact_no": "R9.05",
+        "raw_fact": "সিঙ্গাপুর → পার্লামেন্ট",
+        "section": "পার্লামেন্ট/আইনসভা — এককক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R9_06",
+      "type": "single",
+      "question": "দক্ষিণ এশিয়ার নিচের কোন দেশের আইনসভা এককক্ষবিশিষ্ট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভুটান",
+        "b": "নেপাল",
+        "c": "পাকিস্তান",
+        "d": "শ্রীলঙ্কা"
+      },
+      "answer": "d",
+      "explanation": "শ্রীলঙ্কার আইনসভা (পার্লামেন্ট) এককক্ষবিশিষ্ট; ভুটান, নেপাল ও পাকিস্তানের আইনসভা দ্বিকক্ষবিশিষ্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 59,
+        "book_page": 362,
+        "fact_no": "R9.06",
+        "raw_fact": "শ্রীলঙ্কা → পার্লামেন্ট",
+        "section": "পার্লামেন্ট/আইনসভা — এককক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R10_01",
+      "type": "single",
+      "question": "তুর্কিয়ের আইনসভার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রান্ড ন্যাশনাল অ্যাসেম্বলি",
+        "b": "গ্রেট অ্যাসেম্বলি/স্টরটিং",
+        "c": "ফেডারেল অ্যাসেম্বলি",
+        "d": "ন্যাশনাল পিপলস কংগ্রেস"
+      },
+      "answer": "a",
+      "explanation": "তুর্কিয়ের এককক্ষবিশিষ্ট আইনসভার নাম গ্রান্ড ন্যাশনাল অ্যাসেম্বলি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 59,
+        "book_page": 362,
+        "fact_no": "R10.01",
+        "raw_fact": "তুর্কিয়ে → গ্রান্ড ন্যাশনাল অ্যাসেম্বলি",
+        "section": "পার্লামেন্ট/আইনসভা — এককক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R10_02",
+      "type": "single",
+      "question": "নরওয়ের আইনসভার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডায়েট/রিকসড্যাগ",
+        "b": "গ্রেট অ্যাসেম্বলি/স্টরটিং",
+        "c": "ফোকেটিং",
+        "d": "গ্রান্ড ন্যাশনাল অ্যাসেম্বলি"
+      },
+      "answer": "b",
+      "explanation": "নরওয়ের এককক্ষবিশিষ্ট আইনসভার নাম গ্রেট অ্যাসেম্বলি/স্টরটিং।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 59,
+        "book_page": 362,
+        "fact_no": "R10.02",
+        "raw_fact": "নরওয়ে → গ্রেট অ্যাসেম্বলি/স্টরটিং",
+        "section": "পার্লামেন্ট/আইনসভা — এককক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R10_03",
+      "type": "single",
+      "question": "সুইডেনের আইনসভার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রেট অ্যাসেম্বলি/স্টরটিং",
+        "b": "ফোকেটিং",
+        "c": "ডায়েট/রিকসড্যাগ",
+        "d": "অ্যাসেম্বলি/নেসেট"
+      },
+      "answer": "c",
+      "explanation": "সুইডেনের এককক্ষবিশিষ্ট আইনসভার নাম ডায়েট/রিকসড্যাগ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 59,
+        "book_page": 362,
+        "fact_no": "R10.03",
+        "raw_fact": "সুইডেন → ডায়েট/রিকসড্যাগ",
+        "section": "পার্লামেন্ট/আইনসভা — এককক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R10_04",
+      "type": "single",
+      "question": "'ফোকেটিং' কোন দেশের আইনসভার নাম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নরওয়ে",
+        "b": "সুইডেন",
+        "c": "ফিনল্যান্ড",
+        "d": "ডেনমার্ক"
+      },
+      "answer": "d",
+      "explanation": "ডেনমার্কের এককক্ষবিশিষ্ট আইনসভার নাম ফোকেটিং।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 59,
+        "book_page": 362,
+        "fact_no": "R10.04",
+        "raw_fact": "ডেনমার্ক → ফোকেটিং",
+        "section": "পার্লামেন্ট/আইনসভা — এককক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R10_05",
+      "type": "single",
+      "question": "'লয়া জিরগা' কোন দেশের আইনসভার নাম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আফগানিস্তান",
+        "b": "পাকিস্তান",
+        "c": "ইরান",
+        "d": "মালদ্বীপ"
+      },
+      "answer": "a",
+      "explanation": "আফগানিস্তানের এককক্ষবিশিষ্ট আইনসভার নাম লয়া জিরগা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 59,
+        "book_page": 362,
+        "fact_no": "R10.05",
+        "raw_fact": "আফগানিস্তান → লয়া জিরগা",
+        "section": "পার্লামেন্ট/আইনসভা — এককক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R11_01",
+      "type": "multiple_completion",
+      "question": "ভারতের আইনসভা সম্পর্কে—",
+      "statements": [
+        "i. উচ্চকক্ষের নাম রাজ্যসভা",
+        "ii. নিম্নকক্ষের নাম লোকসভা",
+        "iii. আইনসভার নাম মজলিশ-ই-শুরা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ভারতের আইনসভা পার্লামেন্ট; উচ্চকক্ষ রাজ্যসভা ও নিম্নকক্ষ লোকসভা। মজলিশ-ই-শুরা পাকিস্তানের আইনসভা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R11.01",
+        "raw_fact": "ভারত → আইনসভার নাম: পার্লামেন্ট; উচ্চকক্ষ: রাজ্যসভা; নিম্নকক্ষ: লোকসভা",
+        "section": "পার্লামেন্ট/আইনসভা — দ্বিকক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R11_02",
+      "type": "single",
+      "question": "পাকিস্তানের আইনসভার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পিপলস মজলিস",
+        "b": "মজলিশ-ই-শুরা",
+        "c": "মজলিস/পিপলস হাউজ",
+        "d": "লয়া জিরগা"
+      },
+      "answer": "b",
+      "explanation": "পাকিস্তানের দ্বিকক্ষবিশিষ্ট আইনসভার নাম মজলিশ-ই-শুরা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R11.02",
+        "raw_fact": "পাকিস্তান → আইনসভার নাম: মজলিশ-ই-শুরা; উচ্চকক্ষ: সিনেট; নিম্নকক্ষ: ন্যাশনাল অ্যাসেম্বলি",
+        "section": "পার্লামেন্ট/আইনসভা — দ্বিকক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R11_03",
+      "type": "single",
+      "question": "ভুটানের আইনসভার উচ্চকক্ষের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ন্যাশনাল অ্যাসেম্বলি",
+        "b": "রাজ্যসভা",
+        "c": "ন্যাশনাল কাউন্সিল",
+        "d": "ফেডারেশন কাউন্সিল"
+      },
+      "answer": "c",
+      "explanation": "ভুটানের আইনসভার উচ্চকক্ষ ন্যাশনাল কাউন্সিল ও নিম্নকক্ষ ন্যাশনাল অ্যাসেম্বলি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R11.03",
+        "raw_fact": "ভুটান → আইনসভার নাম: পার্লামেন্ট; উচ্চকক্ষ: ন্যাশনাল কাউন্সিল; নিম্নকক্ষ: ন্যাশনাল অ্যাসেম্বলি",
+        "section": "পার্লামেন্ট/আইনসভা — দ্বিকক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R11_04",
+      "type": "single",
+      "question": "মিয়ানমারের আইনসভার উচ্চকক্ষের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাউজ অফ দ্যা স্টেটস",
+        "b": "হাউজ অফ কাউন্সিল",
+        "c": "হাউজ অফ লর্ডস",
+        "d": "হাউজ অফ ন্যাশনালিটিস"
+      },
+      "answer": "d",
+      "explanation": "মিয়ানমারের আইনসভা পিদাংসু হুত্তাও; এর উচ্চকক্ষ হাউজ অফ ন্যাশনালিটিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R11.04",
+        "raw_fact": "মিয়ানমার → আইনসভার নাম: পিদাংসু হুত্তাও/অ্যাসেম্বলি অফ দ্যা ইউনিয়ন; উচ্চকক্ষ: হাউজ অফ ন্যাশনালিটিস; নিম্নকক্ষ: হাউজ অফ রিপ্রেজেন্টেটিভস",
+        "section": "পার্লামেন্ট/আইনসভা — দ্বিকক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R11_05",
+      "type": "single",
+      "question": "নেপালের আইনসভার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফেডারেল পার্লামেন্ট",
+        "b": "ফেডারেল অ্যাসেম্বলি",
+        "c": "মজলিশ-ই-শুরা",
+        "d": "কংগ্রেস"
+      },
+      "answer": "a",
+      "explanation": "নেপালের দ্বিকক্ষবিশিষ্ট আইনসভার নাম ফেডারেল পার্লামেন্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R11.05",
+        "raw_fact": "নেপাল → আইনসভার নাম: ফেডারেল পার্লামেন্ট; উচ্চকক্ষ: হাউজ অফ দ্যা স্টেটস; নিম্নকক্ষ: হাউজ অফ রিপ্রেজেন্টেটিভস",
+        "section": "পার্লামেন্ট/আইনসভা — দ্বিকক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R11_06",
+      "type": "multiple_completion",
+      "question": "জাপানের আইনসভা সম্পর্কে—",
+      "statements": [
+        "i. আইনসভার নাম ডায়েট/কোকাই",
+        "ii. উচ্চকক্ষের নাম হাউজ অফ কাউন্সিল",
+        "iii. নিম্নকক্ষের নাম হাউজ অফ রিপ্রেজেন্টেটিভস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "জাপানের আইনসভা ডায়েট/কোকাই; উচ্চকক্ষ হাউজ অফ কাউন্সিল ও নিম্নকক্ষ হাউজ অফ রিপ্রেজেন্টেটিভস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R11.06",
+        "raw_fact": "জাপান → আইনসভার নাম: ডায়েট/কোকাই; উচ্চকক্ষ: হাউজ অফ কাউন্সিল; নিম্নকক্ষ: হাউজ অফ রিপ্রেজেন্টেটিভস",
+        "section": "পার্লামেন্ট/আইনসভা — দ্বিকক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R11_07",
+      "type": "single",
+      "question": "মালয়েশিয়ার আইনসভার উচ্চকক্ষের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজ্যসভা",
+        "b": "সিনেট",
+        "c": "হাউজ অফ লর্ডস",
+        "d": "ন্যাশনাল কাউন্সিল"
+      },
+      "answer": "b",
+      "explanation": "মালয়েশিয়ার আইনসভার উচ্চকক্ষ সিনেট ও নিম্নকক্ষ হাউজ অফ রিপ্রেজেন্টেটিভস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R11.07",
+        "raw_fact": "মালয়েশিয়া → আইনসভার নাম: পার্লামেন্ট; উচ্চকক্ষ: সিনেট; নিম্নকক্ষ: হাউজ অফ রিপ্রেজেন্টেটিভস",
+        "section": "পার্লামেন্ট/আইনসভা — দ্বিকক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R11_08",
+      "type": "single",
+      "question": "যুক্তরাজ্যের আইনসভার উচ্চকক্ষের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাউজ অফ কমন্স",
+        "b": "সিনেট",
+        "c": "হাউজ অফ লর্ডস",
+        "d": "ফেডারেশন কাউন্সিল"
+      },
+      "answer": "c",
+      "explanation": "যুক্তরাজ্যের আইনসভার উচ্চকক্ষ হাউজ অফ লর্ডস ও নিম্নকক্ষ হাউজ অফ কমন্স।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R11.08",
+        "raw_fact": "যুক্তরাজ্য → আইনসভার নাম: পার্লামেন্ট; উচ্চকক্ষ: হাউজ অফ লর্ডস; নিম্নকক্ষ: হাউজ অফ কমন্স",
+        "section": "পার্লামেন্ট/আইনসভা — দ্বিকক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R11_09",
+      "type": "multiple_completion",
+      "question": "রাশিয়ার আইনসভা সম্পর্কে—",
+      "statements": [
+        "i. আইনসভার নাম ফেডারেল পার্লামেন্ট",
+        "ii. উচ্চকক্ষের নাম ফেডারেশন কাউন্সিল",
+        "iii. নিম্নকক্ষের নাম স্টেট ডুমা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "রাশিয়ার আইনসভা ফেডারেল অ্যাসেম্বলি; উচ্চকক্ষ ফেডারেশন কাউন্সিল ও নিম্নকক্ষ স্টেট ডুমা। ফেডারেল পার্লামেন্ট নেপালের আইনসভা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R11.09",
+        "raw_fact": "রাশিয়া → আইনসভার নাম: ফেডারেল অ্যাসেম্বলি; উচ্চকক্ষ: ফেডারেশন কাউন্সিল; নিম্নকক্ষ: স্টেট ডুমা",
+        "section": "পার্লামেন্ট/আইনসভা — দ্বিকক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R11_10",
+      "type": "single",
+      "question": "ফ্রান্সের আইনসভার নিম্নকক্ষের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিনেট",
+        "b": "হাউজ অফ কমন্স",
+        "c": "বান্দেসট্যাগ",
+        "d": "ন্যাশনাল অ্যাসেম্বলি"
+      },
+      "answer": "d",
+      "explanation": "ফ্রান্সের আইনসভার উচ্চকক্ষ সিনেট ও নিম্নকক্ষ ন্যাশনাল অ্যাসেম্বলি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R11.10",
+        "raw_fact": "ফ্রান্স → আইনসভার নাম: পার্লামেন্ট; উচ্চকক্ষ: সিনেট; নিম্নকক্ষ: ন্যাশনাল অ্যাসেম্বলি",
+        "section": "পার্লামেন্ট/আইনসভা — দ্বিকক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R11_11",
+      "type": "single",
+      "question": "জার্মানির আইনসভার নিম্নকক্ষের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বান্দেসট্যাগ",
+        "b": "বান্দেসর‍্যাট",
+        "c": "স্টেট ডুমা",
+        "d": "হাউজ অফ কমন্স"
+      },
+      "answer": "a",
+      "explanation": "জার্মানির আইনসভার উচ্চকক্ষ বান্দেসর‍্যাট ও নিম্নকক্ষ বান্দেসট্যাগ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R11.11",
+        "raw_fact": "জার্মানি → আইনসভার নাম: পার্লামেন্ট; উচ্চকক্ষ: বান্দেসর‍্যাট; নিম্নকক্ষ: বান্দেসট্যাগ",
+        "section": "পার্লামেন্ট/আইনসভা — দ্বিকক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R11_12",
+      "type": "multiple_completion",
+      "question": "যুক্তরাষ্ট্রের আইনসভা সম্পর্কে—",
+      "statements": [
+        "i. আইনসভার নাম কংগ্রেস",
+        "ii. উচ্চকক্ষের নাম হাউজ অফ লর্ডস",
+        "iii. নিম্নকক্ষের নাম হাউজ অফ রিপ্রেজেন্টেটিভস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "যুক্তরাষ্ট্রের আইনসভা কংগ্রেস; উচ্চকক্ষ সিনেট ও নিম্নকক্ষ হাউজ অফ রিপ্রেজেন্টেটিভস। হাউজ অফ লর্ডস যুক্তরাজ্যের উচ্চকক্ষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R11.12",
+        "raw_fact": "যুক্তরাষ্ট্র → আইনসভার নাম: কংগ্রেস; উচ্চকক্ষ: সিনেট; নিম্নকক্ষ: হাউজ অফ রিপ্রেজেন্টেটিভস",
+        "section": "পার্লামেন্ট/আইনসভা — দ্বিকক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R11_13",
+      "type": "single",
+      "question": "কানাডার আইনসভার নিম্নকক্ষের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাউজ অফ রিপ্রেজেন্টেটিভস",
+        "b": "হাউজ অফ কমন্স",
+        "c": "ন্যাশনাল অ্যাসেম্বলি",
+        "d": "হাউজ অফ লর্ডস"
+      },
+      "answer": "b",
+      "explanation": "কানাডার আইনসভার উচ্চকক্ষ সিনেট ও নিম্নকক্ষ হাউজ অফ কমন্স।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R11.13",
+        "raw_fact": "কানাডা → আইনসভার নাম: পার্লামেন্ট; উচ্চকক্ষ: সিনেট; নিম্নকক্ষ: হাউজ অফ কমন্স",
+        "section": "পার্লামেন্ট/আইনসভা — দ্বিকক্ষ বিশিষ্ট আইনসভা",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_01",
+      "type": "single",
+      "question": "'ভাটির দেশ' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভুটান",
+        "b": "থাইল্যান্ড",
+        "c": "বাংলাদেশ",
+        "d": "মিয়ানমার"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশকে ভাটির দেশ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.01",
+        "raw_fact": "ভাটির দেশ → বাংলাদেশ",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_02",
+      "type": "single",
+      "question": "'পবিত্র দেশ' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তিব্বত",
+        "b": "কোরিয়া",
+        "c": "মিশর",
+        "d": "ফিলিস্তিন"
+      },
+      "answer": "d",
+      "explanation": "ফিলিস্তিনকে পবিত্র দেশ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.02",
+        "raw_fact": "পবিত্র দেশ → ফিলিস্তিন",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_03",
+      "type": "single",
+      "question": "'বজ্রপাতের দেশ' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভুটান",
+        "b": "তিব্বত",
+        "c": "জাপান",
+        "d": "নরওয়ে"
+      },
+      "answer": "a",
+      "explanation": "ভুটানকে বজ্রপাতের দেশ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.03",
+        "raw_fact": "বজ্রপাতের দেশ → ভুটান",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_04",
+      "type": "single",
+      "question": "'সূর্যোদয়ের দেশ' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নরওয়ে",
+        "b": "জাপান",
+        "c": "কোরিয়া",
+        "d": "থাইল্যান্ড"
+      },
+      "answer": "b",
+      "explanation": "জাপানকে সূর্যোদয়ের দেশ বলা হয়; নরওয়ে নিশীথ সূর্যের দেশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.04",
+        "raw_fact": "সূর্যোদয়ের দেশ → জাপান",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_05",
+      "type": "multiple_completion",
+      "question": "জাপানকে বলা হয়—",
+      "statements": [
+        "i. সূর্যোদয়ের দেশ",
+        "ii. ভূমিকম্পের দেশ",
+        "iii. শান্ত সকালের দেশ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "জাপানকে সূর্যোদয়ের দেশ ও ভূমিকম্পের দেশ বলা হয়; শান্ত সকালের দেশ হলো কোরিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.05",
+        "raw_fact": "ভূমিকম্পের দেশ → জাপান",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_06",
+      "type": "single",
+      "question": "'নিষিদ্ধ দেশ' বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফিলিস্তিন",
+        "b": "ভুটান",
+        "c": "তিব্বত",
+        "d": "কোরিয়া"
+      },
+      "answer": "c",
+      "explanation": "তিব্বতকে নিষিদ্ধ দেশ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.06",
+        "raw_fact": "নিষিদ্ধ দেশ → তিব্বত",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_07",
+      "type": "single",
+      "question": "'শান্ত সকালের দেশ' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাপান",
+        "b": "থাইল্যান্ড",
+        "c": "তিব্বত",
+        "d": "কোরিয়া"
+      },
+      "answer": "d",
+      "explanation": "কোরিয়াকে শান্ত দেশ/শান্ত সকালের দেশ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.07",
+        "raw_fact": "শান্ত দেশ/শান্ত সকালের দেশ → কোরিয়া",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_08",
+      "type": "single",
+      "question": "'সাদা হাতির দেশ' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থাইল্যান্ড",
+        "b": "মিয়ানমার",
+        "c": "কোরিয়া",
+        "d": "ভুটান"
+      },
+      "answer": "a",
+      "explanation": "থাইল্যান্ডকে সাদা হাতির দেশ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.08",
+        "raw_fact": "সাদা হাতির দেশ → থাইল্যান্ড",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_09",
+      "type": "single",
+      "question": "'প্যাগোডার দেশ' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থাইল্যান্ড",
+        "b": "মিয়ানমার",
+        "c": "জাপান",
+        "d": "তিব্বত"
+      },
+      "answer": "b",
+      "explanation": "মিয়ানমারকে (বার্মা) প্যাগোডার দেশ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.09",
+        "raw_fact": "প্যাগোডার দেশ → মিয়ানমার (বার্মা)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_10",
+      "type": "single",
+      "question": "'মার্বেলের দেশ' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিশর",
+        "b": "কিউবা",
+        "c": "ইতালি",
+        "d": "বেলজিয়াম"
+      },
+      "answer": "c",
+      "explanation": "ইতালিকে মার্বেলের দেশ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.10",
+        "raw_fact": "মার্বেলের দেশ → ইতালি",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_11",
+      "type": "single",
+      "question": "'নিশীথ সূর্যের দেশ' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাপান",
+        "b": "ফিনল্যান্ড",
+        "c": "কানাডা",
+        "d": "নরওয়ে"
+      },
+      "answer": "d",
+      "explanation": "নরওয়েকে নিশীথ সূর্যের দেশ বলা হয়; জাপান সূর্যোদয়ের দেশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.11",
+        "raw_fact": "নিশীথ সূর্যের দেশ → নরওয়ে",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_12",
+      "type": "single",
+      "question": "'হাজার হ্রদের দেশ' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফিনল্যান্ড",
+        "b": "নরওয়ে",
+        "c": "কানাডা",
+        "d": "সুইজারল্যান্ড"
+      },
+      "answer": "a",
+      "explanation": "ফিনল্যান্ডকে হাজার হ্রদের দেশ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.12",
+        "raw_fact": "হাজার হ্রদের দেশ → ফিনল্যান্ড",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_13",
+      "type": "multiple_completion",
+      "question": "মিশরকে বলা হয়—",
+      "statements": [
+        "i. মার্বেলের দেশ",
+        "ii. নীল নদের দেশ",
+        "iii. পিরামিডের দেশ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মিশরকে নীল নদের দেশ ও পিরামিডের দেশ বলা হয়; মার্বেলের দেশ হলো ইতালি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.13",
+        "raw_fact": "নীল নদের দেশ → মিশর",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_14",
+      "type": "single",
+      "question": "'পিরামিডের দেশ' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইতালি",
+        "b": "মিশর",
+        "c": "ফিলিস্তিন",
+        "d": "ইরাক"
+      },
+      "answer": "b",
+      "explanation": "মিশরকে পিরামিডের দেশ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.14",
+        "raw_fact": "পিরামিডের দেশ → মিশর",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_15",
+      "type": "single",
+      "question": "'ম্যাপল পাতার দেশ' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফিনল্যান্ড",
+        "b": "নরওয়ে",
+        "c": "কানাডা",
+        "d": "সুইজারল্যান্ড"
+      },
+      "answer": "c",
+      "explanation": "কানাডাকে ম্যাপল পাতার দেশ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.15",
+        "raw_fact": "ম্যাপল পাতার দেশ → কানাডা",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_16",
+      "type": "multiple_completion",
+      "question": "কানাডাকে বলা হয়—",
+      "statements": [
+        "i. ম্যাপল পাতার দেশ",
+        "ii. হাজার হ্রদের দেশ",
+        "iii. লিলি ফুলের দেশ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কানাডাকে ম্যাপল পাতার দেশ ও লিলি ফুলের দেশ বলা হয়; হাজার হ্রদের দেশ হলো ফিনল্যান্ড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.16",
+        "raw_fact": "লিলি ফুলের দেশ → কানাডা",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_17",
+      "type": "single",
+      "question": "'মুক্তার দেশ' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাহরাইন",
+        "b": "থাইল্যান্ড",
+        "c": "মিশর",
+        "d": "কিউবা"
+      },
+      "answer": "d",
+      "explanation": "কিউবাকে মুক্তার দেশ বলা হয়; আর বাহরাইন মুক্তার দ্বীপ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.17",
+        "raw_fact": "মুক্তার দেশ → কিউবা",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_18",
+      "type": "single",
+      "question": "'স্বর্ণ নগরী' বলা হয় কোন শহরকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জোহানেসবার্গ",
+        "b": "জয়পুর",
+        "c": "বেলগ্রেড",
+        "d": "কায়রো"
+      },
+      "answer": "a",
+      "explanation": "দক্ষিণ আফ্রিকার জোহানেসবার্গকে স্বর্ণ নগরী বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.18",
+        "raw_fact": "স্বর্ণ নগরী → জোহানেসবার্গ (দ. আফ্রিকা)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_19",
+      "type": "single",
+      "question": "'ইউরোপের প্রবেশদ্বার' বলা হয় কোন শহরকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জেনেভা",
+        "b": "ভিয়েনা",
+        "c": "রোম",
+        "d": "বেলগ্রেড"
+      },
+      "answer": "b",
+      "explanation": "অস্ট্রিয়ার ভিয়েনাকে ইউরোপের প্রবেশদ্বার বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.19",
+        "raw_fact": "ইউরোপের প্রবেশদ্বার → ভিয়েনা (অস্ট্রিয়া)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_20",
+      "type": "single",
+      "question": "'ভূমধ্যসাগরের প্রবেশদ্বার' বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভিয়েনা",
+        "b": "ভেনিস",
+        "c": "জিব্রাল্টার",
+        "d": "জাঞ্জিবার"
+      },
+      "answer": "c",
+      "explanation": "জিব্রাল্টারকে ভূমধ্যসাগরের প্রবেশদ্বার বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.20",
+        "raw_fact": "ভূমধ্যসাগরের প্রবেশদ্বার → জিব্রাল্টার",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R12_21",
+      "type": "single",
+      "question": "'ছিদ্রায়িত/আফ্রিকার শিল্পোন্নত রাষ্ট্র' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিশর",
+        "b": "ঘানা",
+        "c": "ইথিওপিয়া",
+        "d": "দক্ষিণ আফ্রিকা"
+      },
+      "answer": "d",
+      "explanation": "দক্ষিণ আফ্রিকাকে ছিদ্রায়িত বা আফ্রিকার শিল্পোন্নত রাষ্ট্র বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R12.21",
+        "raw_fact": "ছিদ্রায়িত/আফ্রিকার শিল্পোন্নত রাষ্ট্র → দক্ষিণ আফ্রিকা",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_01",
+      "type": "single",
+      "question": "'গোলাপি শহর' বলা হয় কোন শহরকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জয়পুর",
+        "b": "বেলগ্রেড",
+        "c": "কায়রো",
+        "d": "ভেনিস"
+      },
+      "answer": "a",
+      "explanation": "ভারতের রাজস্থানের জয়পুরকে গোলাপি শহর বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.01",
+        "raw_fact": "গোলাপি শহর → জয়পুর, রাজস্থান (ভারত)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_02",
+      "type": "single",
+      "question": "'সম্মেলনের শহর' বলা হয় কোন শহরকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভিয়েনা",
+        "b": "জেনেভা",
+        "c": "রোম",
+        "d": "নিউইয়র্ক"
+      },
+      "answer": "b",
+      "explanation": "সুইজারল্যান্ডের জেনেভাকে সম্মেলনের শহর বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.02",
+        "raw_fact": "সম্মেলনের শহর → জেনেভা (সুইজারল্যান্ড)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_03",
+      "type": "single",
+      "question": "'নিশ্চুপ সড়ক শহর' বলা হয় কোন শহরকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যাংকক",
+        "b": "রোম",
+        "c": "ভেনিস",
+        "d": "জেনেভা"
+      },
+      "answer": "c",
+      "explanation": "ইতালির ভেনিসকে নিশ্চুপ সড়ক শহর বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.03",
+        "raw_fact": "নিশ্চুপ সড়ক শহর → ভেনিস (ইতালি)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_04",
+      "type": "single",
+      "question": "'সাত পাহাড়ের শহর' বলা হয় কোন শহরকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভেনিস",
+        "b": "কায়রো",
+        "c": "জয়পুর",
+        "d": "রোম"
+      },
+      "answer": "d",
+      "explanation": "ইতালির রোমকে সাত পাহাড়ের শহর বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.04",
+        "raw_fact": "সাত পাহাড়ের শহর → রোম (ইতালি)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_05",
+      "type": "single",
+      "question": "'সাদা শহর' বলা হয় কোন শহরকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেলগ্রেড",
+        "b": "জয়পুর",
+        "c": "জোহানেসবার্গ",
+        "d": "ভিয়েনা"
+      },
+      "answer": "a",
+      "explanation": "বেলগ্রেডকে সাদা শহর বলা হয়; আর জয়পুর গোলাপি শহর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.05",
+        "raw_fact": "সাদা শহর → বেলগ্রেড (সার্বিয়া ও মন্টিনিগ্রো)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_06",
+      "type": "single",
+      "question": "'বাজারের শহর' বলা হয় কোন শহরকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শিকাগো",
+        "b": "কায়রো",
+        "c": "নিউইয়র্ক",
+        "d": "ভেনিস"
+      },
+      "answer": "b",
+      "explanation": "মিশরের কায়রোকে বাজারের শহর বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.06",
+        "raw_fact": "বাজারের শহর → কায়রো (মিশর)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_07",
+      "type": "single",
+      "question": "'গগনচুম্বী অট্টালিকার শহর' বলা হয় কোন শহরকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শিকাগো",
+        "b": "জোহানেসবার্গ",
+        "c": "নিউইয়র্ক",
+        "d": "জেনেভা"
+      },
+      "answer": "c",
+      "explanation": "যুক্তরাষ্ট্রের নিউইয়র্ককে গগনচুম্বী অট্টালিকার শহর বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.07",
+        "raw_fact": "গগনচুম্বী অট্টালিকার শহর → নিউইয়র্ক (যুক্তরাষ্ট্র)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_08",
+      "type": "single",
+      "question": "'উদ্যানের শহর' বলা হয় কোন শহরকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউইয়র্ক",
+        "b": "জয়পুর",
+        "c": "কায়রো",
+        "d": "শিকাগো"
+      },
+      "answer": "d",
+      "explanation": "যুক্তরাষ্ট্রের শিকাগোকে উদ্যানের শহর বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.08",
+        "raw_fact": "উদ্যানের শহর → শিকাগো (যুক্তরাষ্ট্র)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_09",
+      "type": "multiple_completion",
+      "question": "শিকাগোকে বলা হয়—",
+      "statements": [
+        "i. বাতাসের শহর",
+        "ii. উদ্যানের শহর",
+        "iii. গগনচুম্বী অট্টালিকার শহর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "শিকাগোকে বাতাসের শহর ও উদ্যানের শহর বলা হয়; গগনচুম্বী অট্টালিকার শহর হলো নিউইয়র্ক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.09",
+        "raw_fact": "বাতাসের শহর → শিকাগো (যুক্তরাষ্ট্র)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_10",
+      "type": "multiple_completion",
+      "question": "ভেনিসকে বলা হয়—",
+      "statements": [
+        "i. সাত পাহাড়ের শহর",
+        "ii. দ্বীপের নগরী",
+        "iii. নিশ্চুপ সড়ক শহর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ভেনিসকে দ্বীপের নগরী ও নিশ্চুপ সড়ক শহর বলা হয়; সাত পাহাড়ের শহর হলো রোম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.10",
+        "raw_fact": "দ্বীপের নগরী → ভেনিস (ইতালি)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_11",
+      "type": "single",
+      "question": "'ভূ-স্বর্গ' বলা হয় কোন স্থানকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাশ্মীর",
+        "b": "তিব্বত",
+        "c": "ভুটান",
+        "d": "পামির মালভূমি"
+      },
+      "answer": "a",
+      "explanation": "ভারতের কাশ্মীরকে ভূ-স্বর্গ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.11",
+        "raw_fact": "ভূ-স্বর্গ → কাশ্মীর (ভারত)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_12",
+      "type": "single",
+      "question": "'পবিত্র পাহাড়' বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাউন্ট কিলিমাঞ্জারো",
+        "b": "ফুজিয়ামা",
+        "c": "মাউন্ট এলব্রুস",
+        "d": "মাউন্ট এভারেস্ট"
+      },
+      "answer": "b",
+      "explanation": "জাপানের ফুজিয়ামাকে পবিত্র পাহাড় বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.12",
+        "raw_fact": "পবিত্র পাহাড় → ফুজিয়ামা (জাপান)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_13",
+      "type": "single",
+      "question": "'প্রাচ্যের ভেনিস' বলা হয় কোন শহরকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জয়পুর",
+        "b": "কায়রো",
+        "c": "ব্যাংকক",
+        "d": "জাকার্তা"
+      },
+      "answer": "c",
+      "explanation": "থাইল্যান্ডের ব্যাংককে প্রাচ্যের ভেনিস বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.13",
+        "raw_fact": "প্রাচ্যের ভেনিস → ব্যাংকক (থাইল্যান্ড)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_14",
+      "type": "single",
+      "question": "'পৃথিবীর ছাদ' বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জিব্রাল্টার মালভূমি",
+        "b": "ফুজিয়ামা",
+        "c": "কাশ্মীর",
+        "d": "পামির মালভূমি"
+      },
+      "answer": "d",
+      "explanation": "পামির মালভূমিকে পৃথিবীর ছাদ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.14",
+        "raw_fact": "পৃথিবীর ছাদ → পামির মালভূমি",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_15",
+      "type": "single",
+      "question": "'লবঙ্গ দ্বীপ' বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাঞ্জিবার",
+        "b": "বাহরাইন",
+        "c": "জাভা দ্বীপ",
+        "d": "মিন্দানাও"
+      },
+      "answer": "a",
+      "explanation": "তানজানিয়ার জাঞ্জিবারকে লবঙ্গ দ্বীপ বলা হয়; বাহরাইন মুক্তার দ্বীপ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.15",
+        "raw_fact": "লবঙ্গ দ্বীপ → জাঞ্জিবার (তানজানিয়া)",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_16",
+      "type": "single",
+      "question": "'ইউরোপের ক্রীড়াভূমি' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেলজিয়াম",
+        "b": "সুইজারল্যান্ড",
+        "c": "অস্ট্রিয়া",
+        "d": "ইতালি"
+      },
+      "answer": "b",
+      "explanation": "সুইজারল্যান্ডকে ইউরোপের ক্রীড়াভূমি বলা হয়; বেলজিয়াম ইউরোপের ককপিট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.16",
+        "raw_fact": "ইউরোপের ক্রীড়াভূমি → সুইজারল্যান্ড",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_17",
+      "type": "single",
+      "question": "'ইউরোপের ককপিট/রণক্ষেত্র' বলা হয় কোন দেশকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুইজারল্যান্ড",
+        "b": "অস্ট্রিয়া",
+        "c": "বেলজিয়াম",
+        "d": "ফ্রান্স"
+      },
+      "answer": "c",
+      "explanation": "বেলজিয়ামকে ইউরোপের ককপিট বা রণক্ষেত্র বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.17",
+        "raw_fact": "ইউরোপের ককপিট/রণক্ষেত্র → বেলজিয়াম",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_18",
+      "type": "single",
+      "question": "'হারকিউলিসের স্তম্ভ' বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পামির মালভূমি",
+        "b": "ফুজিয়ামা",
+        "c": "জাঞ্জিবার",
+        "d": "জিব্রাল্টার মালভূমি"
+      },
+      "answer": "d",
+      "explanation": "জিব্রাল্টার মালভূমিকে হারকিউলিসের স্তম্ভ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.18",
+        "raw_fact": "হারকিউলিসের স্তম্ভ → জিব্রাল্টার মালভূমি",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_19",
+      "type": "multiple_completion",
+      "question": "নিউইয়র্ককে বলা হয়—",
+      "statements": [
+        "i. বিগ অ্যাপল",
+        "ii. বাতাসের শহর",
+        "iii. গগনচুম্বী অট্টালিকার শহর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "নিউইয়র্ককে বিগ অ্যাপল ও গগনচুম্বী অট্টালিকার শহর বলা হয়; বাতাসের শহর হলো শিকাগো।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.19",
+        "raw_fact": "বিগ অ্যাপল → নিউইয়র্ক",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "gk_international_rapid_review_R13_20",
+      "type": "single",
+      "question": "'মুক্তার দ্বীপ' বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাহরাইন",
+        "b": "কিউবা",
+        "c": "জাঞ্জিবার",
+        "d": "শ্রীলঙ্কা"
+      },
+      "answer": "a",
+      "explanation": "বাহরাইনকে মুক্তার দ্বীপ বলা হয়; আর কিউবা মুক্তার দেশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "medi- general knowledge .pdf",
+        "page": 60,
+        "book_page": 363,
+        "fact_no": "R13.20",
+        "raw_fact": "মুক্তার দ্বীপ → বাহরাইন",
+        "section": "ভৌগলিক উপনাম",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}
