@@ -1,0 +1,3607 @@
+{
+  "chapter_id": "paper1_ch09",
+  "subject_id": "physics",
+  "subject_name": "পদার্থবিজ্ঞান",
+  "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+  "chapter_no": 9,
+  "chapter_title": "তরঙ্গ",
+  "reference_book": "ইসহাক স্যার",
+  "questions": [
+    {
+      "id": "physics_paper1_ch09_01",
+      "type": "single",
+      "question": "SI এককে Hz কোন রাশির একক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পর্যায়কাল",
+        "b": "তরঙ্গদৈর্ঘ্য",
+        "c": "তরঙ্গ বেগ",
+        "d": "কম্পাঙ্ক"
+      },
+      "answer": "d",
+      "explanation": "SI এককে কম্পাঙ্কের একক হলো Hz।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "SI ইউনিটে Hz যে রাশির একক → কম্পাঙ্ক। [DAT: 24-25]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_02",
+      "type": "multiple_completion",
+      "question": "একটি শব্দ তরঙ্গ এক মাধ্যম হতে অন্য মাধ্যমে প্রবেশ করলে পরিবর্তিত হয়—",
+      "statements": [
+        "i. তরঙ্গদৈর্ঘ্য",
+        "ii. বেগ",
+        "iii. কম্পাঙ্ক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "শব্দ তরঙ্গ এক মাধ্যম হতে অন্য মাধ্যমে প্রবেশ করলে তরঙ্গদৈর্ঘ্য ও বেগ পরিবর্তিত হয়, কম্পাঙ্ক অপরিবর্তিত থাকে।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "একটি শব্দ তরঙ্গ এক মাধ্যম হতে অন্য মাধ্যমে প্রবেশ করলে পরিবর্তিত হয় → তরঙ্গদৈর্ঘ্য ও বেগ। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_03",
+      "type": "single",
+      "question": "শব্দ তরঙ্গকে বায়ুতে সমবর্তন করা যায় না, কারণ এটি—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনুপ্রস্থ তরঙ্গ",
+        "b": "তড়িৎ চুম্বকীয় তরঙ্গ",
+        "c": "স্থির তরঙ্গ",
+        "d": "অনুদৈর্ঘ্য তরঙ্গ"
+      },
+      "answer": "d",
+      "explanation": "শব্দ তরঙ্গ অনুদৈর্ঘ্য তরঙ্গ, তাই একে বায়ুতে সমবর্তন করা যায় না।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "শব্দ তরঙ্গকে বায়ুতে সমবর্তন করা যায় না কারণ → অনুদৈর্ঘ্য তরঙ্গ। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_04",
+      "type": "multiple_completion",
+      "question": "যান্ত্রিক তরঙ্গ নির্দেশ করে—",
+      "statements": [
+        "i. আলোক তরঙ্গ",
+        "ii. শব্দ তরঙ্গ",
+        "iii. দীঘল তরঙ্গ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "যান্ত্রিক তরঙ্গ বলতে শব্দ তরঙ্গ বা দীঘল তরঙ্গকে নির্দেশ করে; আলোক তরঙ্গ তড়িৎ চুম্বকীয় তরঙ্গ।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "যান্ত্রিক তরঙ্গ নির্দেশ করে → শব্দ তরঙ্গ/দীঘল তরঙ্গ। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_05",
+      "type": "multiple_completion",
+      "question": "লম্বিক তরঙ্গের উদাহরণ—",
+      "statements": [
+        "i. পানি তরঙ্গ",
+        "ii. শব্দ তরঙ্গ",
+        "iii. সুর-শলাকার কম্পন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "শব্দ তরঙ্গ ও সুর-শলাকার কম্পন লম্বিক তরঙ্গ; পানি তরঙ্গ আড় তরঙ্গ।",
+      "exam_tags": [
+        "DAT: 22-23",
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "লম্বিক তরঙ্গ → শব্দ তরঙ্গ, সুর-শলাকার কম্পন। [DAT: 22-23, DAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_06",
+      "type": "single",
+      "question": "নিচের কোনটি আড় তরঙ্গের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শব্দ তরঙ্গ",
+        "b": "সুর-শলাকার কম্পন",
+        "c": "শব্দেতর তরঙ্গ",
+        "d": "পানি তরঙ্গ"
+      },
+      "answer": "d",
+      "explanation": "পানি তরঙ্গ আড় তরঙ্গের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "আড় তরঙ্গ → পানি তরঙ্গ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_07",
+      "type": "single",
+      "question": "পানির ঢেউ কোন ধরনের তরঙ্গ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অগ্রগামী লম্বিক তরঙ্গ",
+        "b": "স্থির আড় তরঙ্গ",
+        "c": "স্থির লম্বিক তরঙ্গ",
+        "d": "অগ্রগামী আড় তরঙ্গ"
+      },
+      "answer": "d",
+      "explanation": "পানির ঢেউ অগ্রগামী আড় তরঙ্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "পানির ঢেউ → অগ্রগামী আড় তরঙ্গ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_08",
+      "type": "single",
+      "question": "তরঙ্গদৈর্ঘ্য (λ), তরঙ্গ বেগ (v) এবং কম্পাঙ্ক (n) এর মধ্যে সঠিক সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "v = n/λ",
+        "b": "v = λ/n",
+        "c": "v = nλ",
+        "d": "n = vλ"
+      },
+      "answer": "c",
+      "explanation": "তরঙ্গ বেগ, কম্পাঙ্ক ও তরঙ্গদৈর্ঘ্যের সম্পর্ক v = nλ।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "তরঙ্গ দৈর্ঘ্য (λ), তরঙ্গ বেগ (v) এবং কম্পাঙ্ক (n) এর মধ্যে সঠিক সম্পর্ক → v = nλ [MAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_09",
+      "type": "single",
+      "question": "নিচের কোন ধর্মটি শব্দতরঙ্গ প্রদর্শন করে না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রতিফলন",
+        "b": "ব্যতিচার",
+        "c": "সমবর্তন",
+        "d": "উপরিপাতন"
+      },
+      "answer": "c",
+      "explanation": "শব্দতরঙ্গ সমবর্তন ধর্ম প্রদর্শন করে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "যে ধর্মটি শব্দতরঙ্গ প্রদর্শন করে না → সমবর্তন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_10",
+      "type": "single",
+      "question": "কোনো তরঙ্গের উপর সমদশাসম্পন্ন কণাগুলো যে তলে অবস্থান করে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লুপ",
+        "b": "সুস্পন্দ তল",
+        "c": "তরঙ্গমুখ",
+        "d": "নিস্পন্দ তল"
+      },
+      "answer": "c",
+      "explanation": "কোনো তরঙ্গের উপর সমদশাসম্পন্ন কণাগুলো যে তলে থাকে তাকে তরঙ্গমুখ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "কোনো তরঙ্গের উপর সমদশাসম্পন্ন কণাগুলো যে তলে থাকে তাকে বলে → তরঙ্গমুখ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_11",
+      "type": "single",
+      "question": "তরঙ্গ মাধ্যমের মধ্য দিয়ে সঞ্চালিত হলে মাধ্যমের কণাগুলো কোন গতি লাভ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঘূর্ণন গতি",
+        "b": "চলন গতি",
+        "c": "বৃত্তীয় গতি",
+        "d": "সরল দোলন গতি"
+      },
+      "answer": "d",
+      "explanation": "তরঙ্গ সঞ্চালনের সময় মাধ্যমের কণাগুলো সরল দোলন গতি লাভ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "তরঙ্গ মাধ্যমের মধ্য দিয়ে সঞ্চালিত হলে মাধ্যমের কণাগুলো যে গতি লাভ করে → সরল দোলন গতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_12",
+      "type": "single",
+      "question": "কোন রাশিটি তরঙ্গের সঙ্গে একই বেগে অগ্রসর হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাধ্যমের কণা",
+        "b": "শক্তি",
+        "c": "মাধ্যমের ভর",
+        "d": "কণার বিস্তার"
+      },
+      "answer": "b",
+      "explanation": "তরঙ্গের সঙ্গে একই বেগে শক্তি অগ্রসর হয়; মাধ্যমের কণা স্থানান্তরিত হয় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "যে রাশিটি তরঙ্গের সঙ্গে একই বেগে অগ্রসর হয় → শক্তি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_13",
+      "type": "multiple_completion",
+      "question": "শব্দ বিস্তারের জন্য জড় মাধ্যমকে হতে হবে—",
+      "statements": [
+        "i. স্থিতিস্থাপক",
+        "ii. বিচ্ছিন্ন",
+        "iii. অবিচ্ছিন্ন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "শব্দ বিস্তারের জন্য জড় মাধ্যম স্থিতিস্থাপক ও অবিচ্ছিন্ন হওয়া উচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "শব্দ বিস্তারের জন্য জড় মাধ্যমের প্রকৃতি যেমন হওয়া উচিত → স্থিতিস্থাপক ও অবিচ্ছিন্ন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_14",
+      "type": "single",
+      "question": "কোন ধর্মের ভিত্তিতে অনুদৈর্ঘ্য ও অনুপ্রস্থ তরঙ্গের পার্থক্য করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যতিচার",
+        "b": "প্রতিফলন",
+        "c": "সমবর্তন",
+        "d": "উপরিপাতন"
+      },
+      "answer": "c",
+      "explanation": "সমবর্তনের ভিত্তিতে অনুদৈর্ঘ্য ও অনুপ্রস্থ তরঙ্গের পার্থক্য করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "যে ধর্মের ভিত্তিতে অনুদৈর্ঘ্য ও অনুপ্রস্থ তরঙ্গের পার্থক্য করা হয় → সমবর্তন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_15",
+      "type": "multiple_completion",
+      "question": "অগ্রগামী তরঙ্গের ক্ষেত্রে—",
+      "statements": [
+        "i. মাধ্যমের কণাগুলো কখনো স্থিরাবস্থা প্রাপ্ত হয় না",
+        "ii. মাধ্যমের সকল কণাই পর্যায়বৃত্ত গতি লাভ করে",
+        "iii. কণাগুলোর দশা এক কণা থেকে অন্য কণায় সঞ্চালিত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "অগ্রগামী তরঙ্গে কণাগুলো কখনো স্থিরাবস্থা প্রাপ্ত হয় না, সকল কণাই পর্যায়বৃত্ত গতি লাভ করে এবং দশা এক কণা থেকে অন্য কণায় সঞ্চালিত হয়।",
+      "exam_tags": [
+        "MAT: 11-12"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "অগ্রগামী তরঙ্গের বৈশিষ্ট্য → মাধ্যমের কণাগুলো কখনো স্থিরাবস্থা প্রাপ্ত হয় না। মাধ্যমের সকল কণাই পর্যায়বৃত্ত গতি লাভ করে। মাধ্যমের কণাগুলোর দশা এক কণা থেকে অন্য কণায় সঞ্চালিত হয়। [MAT: 11-12]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_16",
+      "type": "single",
+      "question": "তরঙ্গের যেকোনো দুটি কণার দশা পার্থক্য তাদের মধ্যবর্তী দূরত্বের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যস্তানুপাতিক",
+        "b": "সমানুপাতিক",
+        "c": "বর্গের সমানুপাতিক",
+        "d": "বর্গমূলের সমানুপাতিক"
+      },
+      "answer": "b",
+      "explanation": "যেকোনো দুটি কণার দশা পার্থক্য তাদের মধ্যবর্তী দূরত্বের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "যে কোন দুইটি কণার দশা পার্থক্য তাদের মধ্যবর্তী দূরত্বের → সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_17",
+      "type": "single",
+      "question": "একটি তরঙ্গের দুটি বিন্দুর মধ্যে পথ পার্থক্য λ/2 হলে দশা পার্থক্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "π/2",
+        "b": "π",
+        "c": "2π",
+        "d": "π/4"
+      },
+      "answer": "b",
+      "explanation": "δ = (2π/λ)x = (2π/λ) × (λ/2) = π।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "একটি তরঙ্গের দুটি বিন্দুর মধ্যে পথ পার্থক্য λ/2 হলে, দশা পার্থক্য হবে → π.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_18",
+      "type": "single",
+      "question": "একটি sine ও একটি cosine তরঙ্গের মধ্যে দশা পার্থক্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "π",
+        "b": "2π",
+        "c": "π/2",
+        "d": "π/4"
+      },
+      "answer": "c",
+      "explanation": "sine ও cosine তরঙ্গের মধ্যে দশা পার্থক্য π/2।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "একটি sine ও একটি cosine তরঙ্গের মধ্যে দশা পার্থক্য হবে → π/2.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_19",
+      "type": "single",
+      "question": "একটি অগ্রগামী তরঙ্গে বিপরীত দশাসম্পন্ন নিকটতম দুটি বিন্দুর মধ্যে দূরত্ব কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "λ/2",
+        "b": "λ",
+        "c": "λ/4",
+        "d": "2λ"
+      },
+      "answer": "a",
+      "explanation": "বিপরীত দশাসম্পন্ন নিকটতম দুটি বিন্দুর মধ্যে দূরত্ব λ/2।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "একটি অগ্রগামী তরঙ্গে বিপরীত দশাসম্পন্ন নিকটতম দুটি বিন্দুর মধ্যে দূরত্ব হল → λ/2.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_20",
+      "type": "single",
+      "question": "একটি তরঙ্গ কোনো কঠিন বা শক্ত দেয়ালে প্রতিফলিত হলে দশার পরিবর্তন কত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "π/2",
+        "b": "2π",
+        "c": "π",
+        "d": "3π/2"
+      },
+      "answer": "c",
+      "explanation": "শক্ত দেয়ালে প্রতিফলিত হলে তরঙ্গের দশায় π পরিবর্তন ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "একটি তরঙ্গ কোনো কঠিন বা শক্ত দেয়ালে প্রতিফলিত হলে দশায় যে পরিবর্তন ঘটে তা হল → π.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_21",
+      "type": "single",
+      "question": "কোনো উৎস হতে r দূরত্বে তরঙ্গের বিস্তার A হলে, উৎস হতে 4r দূরত্বে বিস্তার কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "A/16",
+        "b": "A/2",
+        "c": "4A",
+        "d": "A/4"
+      },
+      "answer": "d",
+      "explanation": "উৎস হতে r দূরত্বে বিস্তার A হলে 4r দূরত্বে বিস্তার হবে A/4।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "যদি কোনো উৎস হতে তরঙ্গের r দূরত্বের বিস্তার A হয়, তবে উৎস হতে 4r দূরত্বে বিস্তার হবে → A/4.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_22",
+      "type": "multiple_completion",
+      "question": "তরঙ্গের পথ পার্থক্য x ও দশা পার্থক্য δ হলে—",
+      "statements": [
+        "i. δ = (2π/λ)x",
+        "ii. x = λ হলে δ = π",
+        "iii. x = λ/2 হলে δ = π"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "দশা পার্থক্য ও পথ পার্থক্যের সম্পর্ক δ = (2π/λ)x; x = λ/2 হলে δ = π এবং x = λ হলে δ = 2π।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "দশা পার্থক্য ও পথ পার্থক্যের সম্পর্ক → δ = (2π/λ)x.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_23",
+      "type": "single",
+      "question": "শব্দের উপরিপাতন নীতির ভিত্তিতে কোনটি ব্যাখ্যা করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনুনাদ",
+        "b": "পরবশ কম্পন",
+        "c": "সমবর্তন",
+        "d": "স্বরকম্প"
+      },
+      "answer": "d",
+      "explanation": "শব্দের উপরিপাতন নীতির উপর ভিত্তি করে স্বরকম্প ব্যাখ্যা করা যায়।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "শব্দের উপরিপাতন নীতির উপর ভিত্তি করে ব্যাখ্যা করা যায় → স্বরকম্প। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_24",
+      "type": "single",
+      "question": "বীট কোন ঘটনার ফল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনুনাদ",
+        "b": "সমবর্তন",
+        "c": "প্রতিফলন",
+        "d": "উপরিপাতন"
+      },
+      "answer": "d",
+      "explanation": "বীট বা স্বরকম্প উপরিপাতনের ফল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "বীট যে ঘটনার ফল → উপরিপাতন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_25",
+      "type": "single",
+      "question": "গঠনমূলক ব্যতিচারের ক্ষেত্রে তরঙ্গদ্বয়—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিপরীত দশায় মিলিত হয়",
+        "b": "সমদশায় মিলিত হয়",
+        "c": "π/2 দশা পার্থক্যে মিলিত হয়",
+        "d": "λ/2 পথ পার্থক্যে মিলিত হয়"
+      },
+      "answer": "b",
+      "explanation": "গঠনমূলক ব্যতিচারের ক্ষেত্রে তরঙ্গদ্বয় সমদশায় মিলিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "গঠনমূলক ব্যতিচারের ক্ষেত্রে তরঙ্গদ্বয় → সমদশায় মিলিত হয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_26",
+      "type": "multiple_completion",
+      "question": "দুটি তরঙ্গের প্রাবল্য যথাক্রমে I ও 4I। একে অপরের ওপর উপরিপাতিত হলে—",
+      "statements": [
+        "i. সর্বোচ্চ প্রাবল্য 5I",
+        "ii. সর্বোচ্চ প্রাবল্য 9I",
+        "iii. সর্বনিম্ন প্রাবল্য I"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "প্রাবল্য I ও 4I হলে উপরিপাতনে সর্বোচ্চ প্রাবল্য 9I এবং সর্বনিম্ন প্রাবল্য I হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "দুটি তরঙ্গের প্রাবল্য যথাক্রমে I ও 4I। একে অপরের ওপর উপরিপাতন হলে সর্বোচ্চ ও সর্বনিম্ন প্রাবল্য হবে → 9I, I.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_27",
+      "type": "single",
+      "question": "সমবিস্তারসম্পন্ন দুটি তরঙ্গ কোনো বিন্দুতে সমদশায় আপতিত হলে কণার সরণ কেমন হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শূন্য",
+        "b": "সর্বনিম্ন",
+        "c": "সর্বাধিক",
+        "d": "অপরিবর্তিত"
+      },
+      "answer": "c",
+      "explanation": "সমবিস্তারসম্পন্ন দুটি তরঙ্গ সমদশায় আপতিত হলে কণার সরণ সর্বাধিক হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "সমবিস্তার সম্পন্ন দুইটি তরঙ্গ কোন বিন্দুতে সমদশায় আপতিত হলে কণার সরণ হবে → সর্বাধিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_28",
+      "type": "single",
+      "question": "তরঙ্গের উপরিপাতনের সূত্র কে আবিষ্কার করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেলডি",
+        "b": "হাইগেনস",
+        "c": "নিউটন",
+        "d": "ফ্রেনেল"
+      },
+      "answer": "b",
+      "explanation": "তরঙ্গের উপরিপাতনের সূত্র আবিষ্কার করেন হাইগেনস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "তরঙ্গের উপরিপাতনের সূত্র আবিষ্কার করেন → হাইগেনস।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_29",
+      "type": "single",
+      "question": "টানা তারে স্থির তরঙ্গ উৎপন্ন হওয়ার কারণ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উপরিপাতন",
+        "b": "সমবর্তন",
+        "c": "অনুনাদ",
+        "d": "স্বরকম্প"
+      },
+      "answer": "a",
+      "explanation": "টানা তারে স্থির তরঙ্গ উৎপন্ন হওয়ার কারণ উপরিপাতন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "টানা তারে স্থির তরঙ্গ উৎপন্ন হওয়ার কারণ → উপরিপাতন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_30",
+      "type": "multiple_completion",
+      "question": "স্থির তরঙ্গের ক্ষেত্রে—",
+      "statements": [
+        "i. একটি নিস্পন্দ বিন্দু ও পার্শ্ববর্তী সুস্পন্দ বিন্দুর মধ্যবর্তী দূরত্ব λ/2",
+        "ii. পর পর দুটি নিস্পন্দ বিন্দুর মধ্যবর্তী দূরত্ব λ/2",
+        "iii. পর পর দুটি সুস্পন্দ বিন্দুর মধ্যবর্তী দূরত্ব λ/2"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "স্থির তরঙ্গের পর পর দুটি নিস্পন্দ বিন্দু বা সুস্পন্দ বিন্দুর মধ্যবর্তী দূরত্ব λ/2; তাই নিস্পন্দ ও পার্শ্ববর্তী সুস্পন্দ বিন্দুর দূরত্ব λ/4।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "স্থির তরঙ্গের পর পর দুইটি নিস্পন্দ বিন্দুর/সুস্পন্দ বিন্দুর মধ্যবর্তী দূরত্ব → λ/2.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_31",
+      "type": "single",
+      "question": "একটি স্থির তরঙ্গ সৃষ্টিকারী তরঙ্গগুলোর বিস্তার A হলে সুস্পন্দ বিন্দুগুলোর বিস্তার কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "± A",
+        "b": "± A/2",
+        "c": "± 2A",
+        "d": "± 4A"
+      },
+      "answer": "c",
+      "explanation": "স্থির তরঙ্গ সৃষ্টিকারী তরঙ্গগুলোর বিস্তার A হলে সুস্পন্দ বিন্দুর বিস্তার ± 2A।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "একটি স্থির তরঙ্গ সৃষ্টিকারী তরঙ্গগুলোর বিস্তার A হলে সুস্পন্দ বিন্দুগুলোর বিস্তার হবে → ± 2A.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_32",
+      "type": "single",
+      "question": "স্থির তরঙ্গে পাশাপাশি দুটি সুস্পন্দ বিন্দুর মধ্যবর্তী দশা পার্থক্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "π/2",
+        "b": "2π",
+        "c": "π",
+        "d": "π/4"
+      },
+      "answer": "c",
+      "explanation": "পাশাপাশি দুটি সুস্পন্দ বিন্দুর মধ্যবর্তী দশা পার্থক্য π।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "পাশাপাশি দুটি সুস্পন্দ বিন্দুর মধ্যবর্তী দশা পার্থক্য → π.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_33",
+      "type": "single",
+      "question": "স্থির তরঙ্গের তরঙ্গদৈর্ঘ্য λ হলে পর পর তিনটি নিস্পন্দ বিন্দুর মধ্যবর্তী দূরত্ব কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "λ",
+        "b": "λ/2",
+        "c": "3λ/2",
+        "d": "2λ"
+      },
+      "answer": "a",
+      "explanation": "পর পর দুটি নিস্পন্দ বিন্দুর দূরত্ব λ/2, তাই পর পর তিনটি নিস্পন্দ বিন্দুর মধ্যবর্তী দূরত্ব 2 × λ/2 = λ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "তরঙ্গদৈর্ঘ্য λ হলে পর পর তিনটি নিস্পন্দ বিন্দুর মধ্যবর্তী দূরত্ব → λ",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_34",
+      "type": "single",
+      "question": "স্থির তরঙ্গে সর্বোচ্চ বিস্তারে কম্পনরত বিন্দুগুলোকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুস্পন্দ বিন্দু",
+        "b": "নিস্পন্দ বিন্দু",
+        "c": "লুপ",
+        "d": "তরঙ্গমুখ"
+      },
+      "answer": "a",
+      "explanation": "স্থির তরঙ্গে সর্বোচ্চ বিস্তারে কম্পনরত বিন্দুগুলোকে সুস্পন্দ বিন্দু বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "স্থির তরঙ্গে সর্বোচ্চ বিস্তারে কম্পনরত বিন্দুগুলিকে বলে → সুস্পন্দ বিন্দু।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_35",
+      "type": "single",
+      "question": "স্থির তরঙ্গে সুস্পন্দ বিন্দুর বিস্তার তরঙ্গ সৃষ্টিকারী মূল তরঙ্গের বিস্তারের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্বিগুণ",
+        "b": "সমান",
+        "c": "অর্ধেক",
+        "d": "চারগুণ"
+      },
+      "answer": "a",
+      "explanation": "স্থির তরঙ্গে সুস্পন্দ বিন্দুর বিস্তার মূল তরঙ্গের বিস্তারের দ্বিগুণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "স্থির তরঙ্গের ক্ষেত্রে সুস্পন্দ বিন্দুর বিস্তার তরঙ্গ সৃষ্টিকারী মূল তরঙ্গের বিস্তারের → দ্বিগুণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_36",
+      "type": "single",
+      "question": "স্থির তরঙ্গের নিস্পন্দ বিন্দুতে চাপ ও ঘনত্বের পরিবর্তন কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সর্বনিম্ন",
+        "b": "শূন্য",
+        "c": "সর্বাধিক",
+        "d": "গড় মানের সমান"
+      },
+      "answer": "c",
+      "explanation": "স্থির তরঙ্গের নিস্পন্দ বিন্দুতে চাপ ও ঘনত্বের পরিবর্তন সর্বাধিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "স্থির তরঙ্গের নিস্পন্দ বিন্দুতে চাপ ও ঘনত্বের পরিবর্তন → সর্বাধিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_37",
+      "type": "single",
+      "question": "স্থির তরঙ্গে পর পর দুটি নিস্পন্দ বিন্দুর মধ্যবর্তী অংশকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তরঙ্গমুখ",
+        "b": "সুস্পন্দ বিন্দু",
+        "c": "তরঙ্গশীর্ষ",
+        "d": "লুপ"
+      },
+      "answer": "d",
+      "explanation": "পর পর দুটি নিস্পন্দ বিন্দুর মধ্যবর্তী অংশকে লুপ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "পর পর দুটি নিস্পন্দ বিন্দুর মধ্যবর্তী অংশকে বলে → লুপ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_38",
+      "type": "single",
+      "question": "স্থির তরঙ্গের স্থির বিন্দুস্থ কণাগুলো ছাড়া সকল কণার গতি কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঘূর্ণন গতি",
+        "b": "চলন গতি",
+        "c": "বৃত্তীয় গতি",
+        "d": "সরল ছন্দিত গতি"
+      },
+      "answer": "d",
+      "explanation": "স্থির তরঙ্গের স্থির বিন্দুস্থ কণাগুলো ছাড়া সকল কণা সরল ছন্দিত গতি লাভ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "স্থির তরঙ্গের স্থির বিন্দুস্থ কণাগুলো ছাড়া সকল কণার গতি → সরল ছন্দিত গতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_39",
+      "type": "single",
+      "question": "একটি টানা তারে কম্পনের সৃষ্টি করলে কোন তরঙ্গ উৎপন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অগ্রগামী লম্বিক তরঙ্গ",
+        "b": "স্থির তরঙ্গ",
+        "c": "তড়িৎ চুম্বকীয় তরঙ্গ",
+        "d": "শব্দেতর তরঙ্গ"
+      },
+      "answer": "b",
+      "explanation": "টানা তারে কম্পনের সৃষ্টি করলে স্থির তরঙ্গ উৎপন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "একটি টানা তারে কম্পনের সৃষ্টি করলে উৎপন্ন তরঙ্গ → স্থির তরঙ্গ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_40",
+      "type": "single",
+      "question": "শব্দের কোন বৈশিষ্ট্যের জন্য তীব্র ভূমিকম্পের সময় ঘরবাড়ি ভেঙ্গে যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরবশ কম্পন",
+        "b": "মুক্ত কম্পন",
+        "c": "স্বরকম্প",
+        "d": "সমবর্তন"
+      },
+      "answer": "a",
+      "explanation": "পরবশ কম্পনের জন্য তীব্র ভূমিকম্পের সময় ঘরবাড়ি ভেঙ্গে যায়।",
+      "exam_tags": [
+        "MAT: 23-24",
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "শব্দের যে বৈশিষ্ট্যের জন্য তীব্র ভূমিকম্পের সময় ঘরবাড়ি ভেঙ্গে যায় → পরবশ কম্পন। [MAT: 23-24; DAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_41",
+      "type": "single",
+      "question": "বস্তুর কম্পাঙ্ক আরোপিত পর্যাবৃত্ত স্পন্দনের কম্পাঙ্কের সমান হলে কী ঘটবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বরকম্প",
+        "b": "মুক্ত কম্পন",
+        "c": "সমবর্তন",
+        "d": "অনুনাদ"
+      },
+      "answer": "d",
+      "explanation": "বস্তুর কম্পাঙ্ক আরোপিত পর্যাবৃত্ত স্পন্দনের কম্পাঙ্কের সমান হলে অনুনাদ ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "বস্তুর কম্পাঙ্ক আরোপিত পর্যাবৃত্ত স্পন্দনের কম্পাঙ্কের সমান হলে ঘটবে → অনুনাদ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_42",
+      "type": "single",
+      "question": "পরবশ কম্পন সৃষ্টিকারী তরঙ্গদ্বয়ের কোন রাশিটি সমান না হলে অনুনাদ হবে না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিস্তার",
+        "b": "কম্পাঙ্ক",
+        "c": "প্রাবল্য",
+        "d": "দশা"
+      },
+      "answer": "b",
+      "explanation": "পরবশ কম্পন সৃষ্টিকারী তরঙ্গদ্বয়ের কম্পাঙ্ক সমান না হলে অনুনাদ হবে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "পরবশ কম্পন অনুনাদ হবে না, যদি না পরবশ কম্পন সৃষ্টিকারী তরঙ্গদ্বয়ের সমান হয় → কম্পাঙ্ক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_43",
+      "type": "multiple_completion",
+      "question": "পরবশ কম্পনের ক্ষেত্রে—",
+      "statements": [
+        "i. এর বিস্তার মুক্ত কম্পনের বিস্তারের চেয়ে বেশি",
+        "ii. তীব্র ভূমিকম্পের সময় এর কারণে ঘরবাড়ি ভেঙ্গে যায়",
+        "iii. বস্তুর কম্পাঙ্ক আরোপিত কম্পাঙ্কের সমান হলে স্বরকম্প ঘটে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "পরবশ কম্পনের বিস্তার মুক্ত কম্পনের বিস্তারের চেয়ে বেশি এবং এর জন্য ভূমিকম্পে ঘরবাড়ি ভাঙে; কম্পাঙ্ক সমান হলে স্বরকম্প নয়, অনুনাদ ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "পরবশ কম্পনের বিস্তার → মুক্ত কম্পনের বিস্তারের চেয়ে বেশি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_44",
+      "type": "single",
+      "question": "দুটি শব্দ উৎস কখন অনুনাদ সৃষ্টি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একই বিস্তারের শব্দ উৎপন্ন করলে",
+        "b": "একই কম্পাঙ্কের শব্দ উৎপন্ন করলে",
+        "c": "একই তীব্রতার শব্দ উৎপন্ন করলে",
+        "d": "একই প্রাবল্যের শব্দ উৎপন্ন করলে"
+      },
+      "answer": "b",
+      "explanation": "দুটি শব্দ উৎস একই কম্পাঙ্কের শব্দ উৎপন্ন করলে অনুনাদ সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "দুটি শব্দ উৎস অনুনাদ সৃষ্টি করে যখন → তারা একই কম্পাঙ্কের শব্দ উৎপন্ন করে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_45",
+      "type": "multiple_completion",
+      "question": "শব্দের তীব্রতা লেভেল 120 ডেসিবেল হলে—",
+      "statements": [
+        "i. কানে শ্রুতি যন্ত্রণা শুরু হয়",
+        "ii. একে কানের শ্রবণসীমা বলে",
+        "iii. এটি শব্দোচ্চতার সর্বোচ্চ সীমা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "120 ডেসিবেল তীব্রতায় কানে শ্রুতি যন্ত্রণা শুরু হয় এবং এটি শব্দোচ্চতার সর্বোচ্চ সীমা; কানের শ্রবণসীমা হলো 0 dB।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "যে শব্দ (Sound intensity) তীব্রতায় কানে শ্রুতি যন্ত্রণা শুরু হয় → ১২০ ডেসিবেল/শব্দোচ্চতার সর্বোচ্চ সীমা। [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_46",
+      "type": "single",
+      "question": "মানুষের কান সবচেয়ে মৃদু যে শব্দ শুনতে পায় তার তীব্রতা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻¹¹ Wm⁻²",
+        "b": "10⁻⁶ Wm⁻²",
+        "c": "10⁻¹² Wm⁻²",
+        "d": "10⁻³ Wm⁻²"
+      },
+      "answer": "c",
+      "explanation": "মানুষের কান সবচেয়ে মৃদু যে শব্দ শুনতে পায় তার তীব্রতা 10⁻¹² Wm⁻²।",
+      "exam_tags": [
+        "MAT: 23-24",
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "মানুষের কান সবচেয়ে মৃদু যে শব্দ শুনতে পায় তার তীব্রতা → 10⁻¹² Wm⁻². [MAT: 23-24; DAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_47",
+      "type": "multiple_completion",
+      "question": "কানের শ্রবণসীমা (threshold of audibility of ear) হলো—",
+      "statements": [
+        "i. 0 dB",
+        "ii. প্রমাণ তীব্রতার শব্দের তীব্রতা লেভেল",
+        "iii. কানের শ্রুতির শুরু"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "0 dB তীব্রতা লেভেলকে কানের শ্রবণসীমা বলে; এটি প্রমাণ তীব্রতার শব্দের তীব্রতা লেভেল বা কানের শ্রুতির শুরু।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "যে তীব্রতার মাত্রাকে কানের শ্রবণসীমা (threshold of audibility of ear) বলে → 0 dB/ প্রমাণ তীব্রতার শব্দের তীব্রতা লেভেল/কানের শ্রুতির শুরু। [MAT: 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_48",
+      "type": "single",
+      "question": "শব্দের প্রবলতা মাপার একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Wm⁻¹",
+        "b": "Wm⁻²",
+        "c": "Wm⁻³",
+        "d": "Jm⁻²"
+      },
+      "answer": "b",
+      "explanation": "শব্দের প্রবলতা মাপার একক Wm⁻²।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "শব্দের প্রবলতা মাপার একক হচ্ছে → Wm⁻². [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_49",
+      "type": "single",
+      "question": "মানুষের কর্ণ শব্দের সর্বোচ্চ কত তীব্রতা সহ্য করতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "60 dB",
+        "b": "50 dB",
+        "c": "12 dB",
+        "d": "120 dB"
+      },
+      "answer": "d",
+      "explanation": "মানুষের কর্ণ সর্বোচ্চ 120 dB তীব্রতার শব্দ সহ্য করতে পারে।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "শব্দের সর্বোচ্চ যে তীব্রতা মানুষের কর্ণ সহ্য করতে পারে → 120 dB. [DAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_50",
+      "type": "single",
+      "question": "শ্রেণিকক্ষের শব্দের তীব্রতা লেভেল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "60 dB",
+        "b": "50 dB",
+        "c": "0 dB",
+        "d": "120 dB"
+      },
+      "answer": "b",
+      "explanation": "শ্রেণিকক্ষের শব্দের তীব্রতা লেভেল 50 dB।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "শ্রেণিকক্ষের শব্দের তীব্রতা লেভেল → 50 dB. [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_51",
+      "type": "single",
+      "question": "স্বাভাবিক শ্বাস-প্রশ্বাসের শব্দের তীব্রতা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻¹² Wm⁻²",
+        "b": "10⁻⁶ Wm⁻²",
+        "c": "10⁻¹¹ Wm⁻²",
+        "d": "10⁻⁸ Wm⁻²"
+      },
+      "answer": "c",
+      "explanation": "স্বাভাবিক শ্বাস-প্রশ্বাসের তীব্রতা 10⁻¹¹ Wm⁻²।",
+      "exam_tags": [
+        "MAT: 10-11"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "স্বাভাবিক শ্বাস-প্রশ্বাসের তীব্রতা (Wm⁻²) → 10⁻¹¹. [MAT: 10-11]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_52",
+      "type": "single",
+      "question": "স্বাভাবিক কথোপকথনে শব্দের তীব্রতা লেভেল β কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "50 dB",
+        "b": "120 dB",
+        "c": "60 dB",
+        "d": "6 dB"
+      },
+      "answer": "c",
+      "explanation": "স্বাভাবিক কথোপকথনে শব্দের তীব্রতা লেভেল 60 dB।",
+      "exam_tags": [
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "স্বাভাবিক কথোপকথনে শব্দের তীব্রতা লেভেল β (dB) → 60. [DAT: 10-11]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_53",
+      "type": "single",
+      "question": "প্রমাণ তীব্রতা থেকে 10 গুণ তীব্রতাসম্পন্ন কোনো শব্দের তীব্রতা লেভেল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10 বেল",
+        "b": "1 ডেসিবেল",
+        "c": "1 বেল",
+        "d": "0.1 বেল"
+      },
+      "answer": "c",
+      "explanation": "β = log(I/I₀) B = log 10 = 1 বেল।",
+      "exam_tags": [
+        "MAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "প্রমাণ তীব্রতা থেকে 10 গুণ তীব্রতা সম্পন্ন কোন শব্দের তীব্রতার পরিমাণ → 1 বেল। [MAT: 09-10]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_54",
+      "type": "single",
+      "question": "মাধ্যমের ঘনত্ব বেশি হলে—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শব্দের তীব্রতা কম হয়",
+        "b": "শব্দের তীব্রতা অপরিবর্তিত থাকে",
+        "c": "শব্দের তীব্রতা বেশি হয়",
+        "d": "শব্দের কম্পাঙ্ক বেশি হয়"
+      },
+      "answer": "c",
+      "explanation": "মাধ্যমের ঘনত্ব বেশি হলে শব্দের তীব্রতা বেশি হয়।",
+      "exam_tags": [
+        "MAT: 09-10",
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "মাধ্যমের ঘনত্ব বেশি হলে → শব্দের তীব্রতা বেশি হয়। [MAT: 09-10; DAT: 10-11]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_55",
+      "type": "single",
+      "question": "শব্দের কোন বৈশিষ্ট্য দ্বারা একটি শব্দ অন্য একটি শব্দ হতে কত বেশি জোরালো তা বুঝা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তীক্ষ্ণতা",
+        "b": "স্বরের গুণ",
+        "c": "শব্দোচ্চতা",
+        "d": "কম্পাঙ্ক"
+      },
+      "answer": "c",
+      "explanation": "শব্দোচ্চতা দ্বারা একটি শব্দ অন্য শব্দ হতে কত বেশি জোরালো তা বুঝা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "যে বৈশিষ্ট্য দ্বারা একটি শব্দ অন্য একটি শব্দ হতে কত বেশি জোরালো তা বুঝা যায় → শব্দোচ্চতা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_56",
+      "type": "multiple_completion",
+      "question": "প্রমাণ তীব্রতার ক্ষেত্রে—",
+      "statements": [
+        "i. কম্পাঙ্ক 1000 Hz",
+        "ii. তীব্রতা লেভেল 1 বেল",
+        "iii. তীব্রতা 10⁻¹² Wm⁻²"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "প্রমাণ তীব্রতার ক্ষেত্রে কম্পাঙ্ক 1000 Hz ও তীব্রতা 10⁻¹² Wm⁻²; এর তীব্রতা লেভেল 0 dB।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "প্রমাণ তীব্রতার ক্ষেত্র → কম্পাঙ্ক 1000 Hz ও তীব্রতা 10⁻¹² Wm⁻².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_57",
+      "type": "single",
+      "question": "শব্দের তীব্রতা বাড়লে প্রাবল্যের কী পরিবর্তন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কমে",
+        "b": "অপরিবর্তিত থাকে",
+        "c": "শূন্য হয়",
+        "d": "বাড়ে"
+      },
+      "answer": "d",
+      "explanation": "শব্দের তীব্রতা বাড়লে প্রাবল্য বাড়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "শব্দের তীব্রতা বাড়লে প্রাবল্য → বাড়ে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_58",
+      "type": "multiple_completion",
+      "question": "শব্দের তীব্রতা নির্ভর করে—",
+      "statements": [
+        "i. উৎসের আকারের উপর",
+        "ii. মাধ্যমের ঘনত্বের উপর",
+        "iii. উৎস থেকে দূরত্বের উপর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "শব্দের তীব্রতা উৎসের আকার, মাধ্যমের ঘনত্ব ও উৎস থেকে দূরত্বের উপর নির্ভর করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "যার উপর শব্দের তীব্রতা নির্ভর করে → উৎসের আকার, মাধ্যমের ঘনত্ব, উৎস থেকে দূরত্ব।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_59",
+      "type": "single",
+      "question": "শব্দের তীব্রতা লেভেল কোন এককে মাপা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফন",
+        "b": "বেল",
+        "c": "Wm⁻²",
+        "d": "Hz"
+      },
+      "answer": "b",
+      "explanation": "শব্দের তীব্রতা লেভেল বেল এককে মাপা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "শব্দের তীব্রতা লেভেল যে এককে মাপা হয় → বেল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_60",
+      "type": "single",
+      "question": "সাধারণ কথাবার্তার শব্দের তীব্রতা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻⁶ Wm⁻²",
+        "b": "10⁻¹² Wm⁻²",
+        "c": "10⁻¹¹ Wm⁻²",
+        "d": "10⁻³ Wm⁻²"
+      },
+      "answer": "a",
+      "explanation": "সাধারণ কথাবার্তার তীব্রতা 10⁻⁶ Wm⁻²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "সাধারণ কথাবার্তার তীব্রতা → 10⁻⁶ Wm⁻².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_61",
+      "type": "single",
+      "question": "যেকোনো শব্দের তীব্রতা এবং প্রমাণ তীব্রতার শব্দের শব্দোচ্চতার পার্থক্যকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রাবল্য",
+        "b": "শব্দোচ্চতা",
+        "c": "তীব্রতা লেভেল",
+        "d": "সুর বিরাম"
+      },
+      "answer": "c",
+      "explanation": "যেকোনো শব্দের তীব্রতা এবং প্রমাণ তীব্রতার শব্দের শব্দোচ্চতার পার্থক্যকে তীব্রতা লেভেল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "যে কোন শব্দের তীব্রতা এবং আদর্শ বা প্রমাণ তীব্রতার শব্দের শব্দোচ্চতার পার্থক্যকে বলে → তীব্রতা লেভেল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_62",
+      "type": "single",
+      "question": "মানুষের কান কত dB এর কম শব্দোচ্চতার পার্থক্য বুঝতে পারে না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0 dB",
+        "b": "10 dB",
+        "c": "0.1 dB",
+        "d": "1 dB"
+      },
+      "answer": "d",
+      "explanation": "মানুষের কান 1 dB এর কম শব্দোচ্চতার পার্থক্য বুঝতে পারে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "মানুষের কান যত dB এর কম শব্দোচ্চতার পার্থক্য বুঝতে পারে না → 1 dB.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_63",
+      "type": "single",
+      "question": "শব্দ প্রাবল্যের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেল",
+        "b": "হার্জ",
+        "c": "ফন",
+        "d": "ওয়াট"
+      },
+      "answer": "c",
+      "explanation": "শব্দ প্রাবল্যের একক ফন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "শব্দ প্রাবল্যের একক → ফন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_64",
+      "type": "single",
+      "question": "সর্বনিম্ন শ্রাব্য শব্দের তীব্রতা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 × 10⁻¹¹ Wm⁻²",
+        "b": "1 × 10⁻⁶ Wm⁻²",
+        "c": "1 × 10⁻¹² Wm⁻²",
+        "d": "2 × 10⁻⁵ Wm⁻²"
+      },
+      "answer": "c",
+      "explanation": "সর্বনিম্ন শ্রাব্য শব্দের তীব্রতা 1 × 10⁻¹² Wm⁻²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "সর্বনিম্ন শ্রাব্য শব্দের তীব্রতা → 1 × 10⁻¹² Wm⁻².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_65",
+      "type": "single",
+      "question": "বেল এককে শব্দের তীব্রতা লেভেলের সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "β = log(I₀/I) B",
+        "b": "β = log(I/I₀) B",
+        "c": "β = 10 log(I/I₀) B",
+        "d": "β = (I/I₀) B"
+      },
+      "answer": "b",
+      "explanation": "শব্দের তীব্রতা লেভেলের সমীকরণ β = log(I/I₀) B।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "শব্দের তীব্রতা লেভেলের সমীকরণ → β = log(I/I₀) B.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_66",
+      "type": "single",
+      "question": "বেল একক অনুসারে শব্দের তীব্রতা লেভেলের সর্বোচ্চ সীমা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "12",
+        "b": "120",
+        "c": "10",
+        "d": "1.2"
+      },
+      "answer": "a",
+      "explanation": "বেল একক অনুসারে শব্দের তীব্রতা লেভেলের সর্বোচ্চ সীমা 12।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "বেল একক অনুসারে শব্দের তীব্রতা লেভেলের সর্বোচ্চ সীমা হলো → 12.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_67",
+      "type": "single",
+      "question": "অগ্রগামী তরঙ্গের (progressive wave) শক্তি ঘনত্বের রাশিমালা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "E = 2π²af²ρv",
+        "b": "E = 2π²a²fρv",
+        "c": "E = π²a²f²ρv",
+        "d": "E = 2π²a²f²ρv"
+      },
+      "answer": "d",
+      "explanation": "অগ্রগামী তরঙ্গের শক্তি ঘনত্বের রাশিমালা E = 2π²a²f²ρv।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "অগ্রগামী তরঙ্গ (progressive wave)-এর শক্তি ঘনত্বের রাশিমালা → E = 2π²a²f²ρv.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_68",
+      "type": "single",
+      "question": "একটি বিন্দু উৎস থেকে শব্দ তরঙ্গ বের হচ্ছে। কোনো বিন্দুতে শব্দের তীব্রতা উৎস থেকে দূরত্বের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বর্গের ব্যস্তানুপাতিক",
+        "b": "ব্যস্তানুপাতিক",
+        "c": "বর্গের সমানুপাতিক",
+        "d": "সমানুপাতিক"
+      },
+      "answer": "a",
+      "explanation": "বিন্দু উৎস থেকে নির্গত শব্দের তীব্রতা উৎস থেকে দূরত্বের বর্গের ব্যস্তানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "একটি বিন্দু উৎস থেকে শব্দ তরঙ্গ বের হচ্ছে। কোন একটি বিন্দুতে শব্দের তীব্রতা উৎস থেকে দূরত্বের → বর্গের ব্যস্তানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_69",
+      "type": "single",
+      "question": "I : I₀ = 10 : 1 হলে শব্দের তীব্রতা লেভেল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 বেল",
+        "b": "10 বেল",
+        "c": "2 বেল",
+        "d": "0 বেল"
+      },
+      "answer": "a",
+      "explanation": "β = log(I/I₀) = log 10 = 1 বেল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "যদি I : I₀ সমান 10 : 1 হয়, তবে শব্দের তীব্রতা লেভেল → 1 বেল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_70",
+      "type": "single",
+      "question": "শব্দোচ্চতা ও শব্দের তীব্রতার লগারিদমের সম্পর্ক কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমানুপাতিক",
+        "b": "ব্যস্তানুপাতিক",
+        "c": "বর্গের সমানুপাতিক",
+        "d": "বর্গমূলের সমানুপাতিক"
+      },
+      "answer": "a",
+      "explanation": "শব্দোচ্চতা শব্দের তীব্রতার লগারিদমের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "শব্দোচ্চতা ও শব্দের তীব্রতার লগারিদম এর সম্পর্ক → সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_71",
+      "type": "multiple_completion",
+      "question": "শ্রবণোত্তর শব্দের ব্যবহারিক প্রয়োগ—",
+      "statements": [
+        "i. সমুদ্রের গভীরতা নির্ণয়",
+        "ii. জীবাণু ধ্বংস",
+        "iii. খনিতে দূষিত বাতাসের অস্তিত্ব নির্ণয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সমুদ্রের গভীরতা নির্ণয়, জীবাণু ধ্বংস ও দ্রাব্যতা বৃদ্ধি শ্রবণোত্তর শব্দের প্রয়োগ; খনিতে দূষিত বাতাসের অস্তিত্ব নির্ণয় বীটের প্রয়োগ।",
+      "exam_tags": [
+        "MAT: 11-12"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "শ্রবণোত্তর শব্দের ব্যবহারিক প্রয়োগ → সমুদ্রের গভীরতা নির্ণয়, জীবাণু ধ্বংস, দ্রাব্যতা বৃদ্ধি। [MAT: 11-12]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_72",
+      "type": "single",
+      "question": "দুটি শব্দ উৎসের ক্রিয়ায় লব্ধি শব্দের তীব্রতা প্রতি সেকেন্ডে চারবার পর্যায়ক্রমিক হ্রাস-বৃদ্ধি পায়। প্রতি সেকেন্ডে উৎপন্ন বীট সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2",
+        "b": "8",
+        "c": "4",
+        "d": "1"
+      },
+      "answer": "c",
+      "explanation": "তীব্রতার প্রতিটি পর্যায়ক্রমিক হ্রাস-বৃদ্ধি একটি বীট; তাই প্রতি সেকেন্ডে বীট সংখ্যা 4।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "দুইটি শব্দ উৎসের ক্রিয়ায় লব্ধি শব্দের তীব্রতা প্রতি সেকেন্ডে চারবার পর্যায়ক্রমিক হ্রাস-বৃদ্ধি পায়। এ থেকে বুঝা যায় প্রতি সেকেন্ডে উৎপন্ন বীট সংখ্যা → 4.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_73",
+      "type": "single",
+      "question": "দুটি উৎসের কম্পাঙ্ক যথাক্রমে f₁ ও f₂ হলে প্রতি সেকেন্ডে উৎপন্ন বীট সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "f₁ + f₂",
+        "b": "f₁ - f₂",
+        "c": "(f₁ + f₂)/2",
+        "d": "f₁/f₂"
+      },
+      "answer": "b",
+      "explanation": "প্রতি সেকেন্ডে উৎপন্ন বীট সংখ্যা কম্পাঙ্কদ্বয়ের পার্থক্য f₁ - f₂ এর সমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "দুটি উৎসের কম্পাঙ্ক যথাক্রমে f₁ ও f₂ হলে প্রতি সেকেন্ডে উৎপন্ন বীট সংখ্যা হবে → f₁ - f₂.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_74",
+      "type": "single",
+      "question": "কোন পরীক্ষার সাহায্যে সুরশলাকার কম্পাঙ্ক নির্ণয় করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইয়ং-এর দ্বিচিড় পরীক্ষা",
+        "b": "মাইকেলসন-মর্লি পরীক্ষা",
+        "c": "মিলিকানের তেলবিন্দু পরীক্ষা",
+        "d": "মেলডির পরীক্ষা"
+      },
+      "answer": "d",
+      "explanation": "মেলডির পরীক্ষার সাহায্যে সুরশলাকার কম্পাঙ্ক নির্ণয় করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "সুরশলাকার কম্পাঙ্ক নির্ণয় করা যায় যে পরীক্ষার সাহায্যে → মেলডির পরীক্ষা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_75",
+      "type": "single",
+      "question": "বীটের ক্ষেত্রে লব্ধি তরঙ্গের কম্পাঙ্ক বীট উৎপন্নকারী তরঙ্গদ্বয়ের গড় কম্পাঙ্কের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমান",
+        "b": "দ্বিগুণ",
+        "c": "অর্ধেক",
+        "d": "চারগুণ"
+      },
+      "answer": "a",
+      "explanation": "বীটের ক্ষেত্রে লব্ধি তরঙ্গের কম্পাঙ্ক তরঙ্গদ্বয়ের গড় কম্পাঙ্কের সমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "বীটের ক্ষেত্রে লব্ধি তরঙ্গের কম্পাঙ্ক বীট উৎপন্নকারী তরঙ্গদ্বয়ের গড় কম্পাঙ্কের → সমান।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_76",
+      "type": "single",
+      "question": "বীটের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "s",
+        "b": "m⁻¹",
+        "c": "ms⁻¹",
+        "d": "s⁻¹"
+      },
+      "answer": "d",
+      "explanation": "বীটের একক s⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "বীটের একক → s⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_77",
+      "type": "single",
+      "question": "দুটি শব্দ তরঙ্গের উপরিপাতনের ফলে স্বরকম্পের সৃষ্টি হলে শব্দের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তীব্রতা পর্যায়ক্রমে বাড়ে ও কমে",
+        "b": "কম্পাঙ্ক পর্যায়ক্রমে বাড়ে ও কমে",
+        "c": "তরঙ্গদৈর্ঘ্য পর্যায়ক্রমে বাড়ে ও কমে",
+        "d": "বেগ পর্যায়ক্রমে বাড়ে ও কমে"
+      },
+      "answer": "a",
+      "explanation": "স্বরকম্পের সৃষ্টি হলে শব্দের তীব্রতা পর্যায়ক্রমে বাড়ে ও কমে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "দুটি শব্দ তরঙ্গের উপরিপাতনের ফলে স্বরকম্পের সৃষ্টি হলে শব্দের- → তীব্রতা পর্যায়ক্রমে বাড়ে ও কমে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_78",
+      "type": "single",
+      "question": "শব্দের কোন তিনটি কম্পাঙ্কের সমন্বয়ে ত্রয়ীর সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "256 Hz, 288 Hz, 320 Hz",
+        "b": "256 Hz, 320 Hz, 384 Hz",
+        "c": "256 Hz, 320 Hz, 512 Hz",
+        "d": "256 Hz, 384 Hz, 512 Hz"
+      },
+      "answer": "b",
+      "explanation": "256 Hz, 320 Hz ও 384 Hz কম্পাঙ্কের অনুপাত 4 : 5 : 6, তাই এদের সমন্বয়ে ত্রয়ীর সৃষ্টি হয়।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "শব্দের তিনটি কম্পাঙ্কের সমন্বয়ে ত্রয়ীর সৃষ্টি হয় → 256 Hz, 320 Hz, 384 Hz. [DAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_79",
+      "type": "single",
+      "question": "গুরু তিস্রক সুর বিরামের অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "6 : 5",
+        "b": "9 : 8",
+        "c": "10 : 9",
+        "d": "5 : 4"
+      },
+      "answer": "d",
+      "explanation": "গুরু তিস্রক সুর বিরামের অনুপাত 5 : 4।",
+      "exam_tags": [
+        "MAT: 10-11"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "গুরু তিস্রক সুর বিরামের অনুপাত → 5 : 4 [MAT: 10-11]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_80",
+      "type": "single",
+      "question": "সমসঙ্গতিপূর্ণ স্বর সমষ্টিকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বরগ্রাম",
+        "b": "ত্রয়ী",
+        "c": "মেলডি",
+        "d": "সুর বিরাম"
+      },
+      "answer": "a",
+      "explanation": "সমসঙ্গতিপূর্ণ স্বর সমষ্টিকে স্বরগ্রাম বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "সমসঙ্গতিপূর্ণ স্বর সমষ্টিকে বলা হয় → স্বরগ্রাম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_81",
+      "type": "single",
+      "question": "তিনটি শব্দের কম্পাঙ্কের অনুপাত 4 : 5 : 6 হলে তাদের সমন্বয়ে যে সুরযুক্ত শব্দের উৎপত্তি হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বরগ্রাম",
+        "b": "মেলডি",
+        "c": "সমমেল",
+        "d": "ত্রয়ী"
+      },
+      "answer": "d",
+      "explanation": "কম্পাঙ্কের অনুপাত 4 : 5 : 6 হলে তিনটি শব্দের সমন্বয়ে উৎপন্ন সুরযুক্ত শব্দকে ত্রয়ী বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "তিনটি শব্দের কম্পাঙ্কের অনুপাত 4 : 5 : 6 হলে তাদের সমন্বয়ে যে সুরযুক্ত শব্দের উৎপত্তি হয় তাকে বলে → ত্রয়ী।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_82",
+      "type": "single",
+      "question": "দুই সুরের কম্পাঙ্কের অনুপাতকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ত্রয়ী",
+        "b": "স্বরগ্রাম",
+        "c": "সমমেল",
+        "d": "সুর বিরাম"
+      },
+      "answer": "d",
+      "explanation": "দুই সুরের কম্পাঙ্কের অনুপাতকে সুর বিরাম বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "দুই সুরের কম্পাঙ্কের অনুপাতকে বলা হয় → সুর বিরাম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_83",
+      "type": "single",
+      "question": "হারমোনিক বা সমমেল হচ্ছে সেই উপসুর, যার কম্পাঙ্ক মূল সুরের কম্পাঙ্কের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সরল ভগ্নাংশ",
+        "b": "সরল গুণিতক",
+        "c": "বর্গের সমান",
+        "d": "বর্গমূলের সমান"
+      },
+      "answer": "b",
+      "explanation": "যে উপসুরের কম্পাঙ্ক মূল সুরের কম্পাঙ্কের সরল গুণিতক তাকে হারমোনিক বা সমমেল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "হারমোনিক বা সমমেল হচ্ছে যে উপসুরের কম্পাঙ্ক মৌলিক সুরের কম্পাঙ্কের → সরল গুণিতক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_84",
+      "type": "single",
+      "question": "কয়েকটি শব্দ একের পর এক উচ্চারিত হয়ে একটি সুরযুক্ত শব্দের সৃষ্টি করলে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ত্রয়ী",
+        "b": "মেলডি",
+        "c": "স্বরগ্রাম",
+        "d": "স্বরকম্প"
+      },
+      "answer": "b",
+      "explanation": "কয়েকটি শব্দ একের পর এক উচ্চারিত হয়ে সুরযুক্ত শব্দের সৃষ্টি করলে তাকে মেলডি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "যদি কয়েকটি শব্দ একের পর এক উচ্চারিত হয়ে একটি সুরযুক্ত শব্দের সৃষ্টি করে, তবে তাকে বলে → মেলডি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_85",
+      "type": "single",
+      "question": "কোনো স্বরের বিভিন্ন সুরের মধ্যে যে সুরের কম্পাঙ্ক সবচেয়ে কম তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উপসুর",
+        "b": "সমমেল",
+        "c": "মূল সুর",
+        "d": "ত্রয়ী"
+      },
+      "answer": "c",
+      "explanation": "কোনো স্বরের বিভিন্ন সুরের মধ্যে সবচেয়ে কম কম্পাঙ্কের সুরকে মূল সুর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "কোন স্বরে যে সব বিভিন্ন সুর থাকে, তাদের মধ্যে যে সুরের কম্পাঙ্ক সবচেয়ে কম তাকে বলে → মূল সুর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_86",
+      "type": "multiple_completion",
+      "question": "মূল সুরকে বলা হয়—",
+      "statements": [
+        "i. প্রথম সমমেল",
+        "ii. প্রথম উপসুর",
+        "iii. স্বরের সবচেয়ে কম কম্পাঙ্কের সুর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মূল সুরকে প্রথম সমমেল বলে এবং এটি স্বরের সবচেয়ে কম কম্পাঙ্কের সুর; এটি উপসুর নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "মূল সুরকে বলে → প্রথম সমমেল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_87",
+      "type": "single",
+      "question": "সঙ্গীত গুণসম্পন্ন শব্দের বৈশিষ্ট্য কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুটি",
+        "b": "চারটি",
+        "c": "পাঁচটি",
+        "d": "তিনটি"
+      },
+      "answer": "d",
+      "explanation": "সঙ্গীত গুণসম্পন্ন শব্দের বৈশিষ্ট্য তিনটি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "সঙ্গীত গুণসম্পন্ন শব্দের বৈশিষ্ট্য রয়েছে → তিনটি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_88",
+      "type": "single",
+      "question": "স্বরগ্রামে মাইনর টোনের অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10/9",
+        "b": "9/8",
+        "c": "5/4",
+        "d": "6/5"
+      },
+      "answer": "a",
+      "explanation": "স্বরগ্রামে মাইনর টোনের অনুপাত 10/9।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "স্বরগ্রামে মাইনর টোন অনুপাত → 10/9.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_89",
+      "type": "multiple_completion",
+      "question": "টানা তারের আড় কম্পনের সূত্রমতে—",
+      "statements": [
+        "i. তারের দৈর্ঘ্য কমালে কম্পাঙ্ক বাড়বে",
+        "ii. তারের কম্পাঙ্ক ব্যাসার্ধের ব্যস্তানুপাতিক",
+        "iii. তারের টান চারগুণ করলে কম্পাঙ্ক চারগুণ হবে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "আড় কম্পনের সূত্রমতে দৈর্ঘ্য কমালে কম্পাঙ্ক বাড়ে, কম্পাঙ্ক ব্যাসার্ধের ব্যস্তানুপাতিক এবং টান চারগুণ করলে কম্পাঙ্ক দ্বিগুণ হয়।",
+      "exam_tags": [
+        "MAT: 14-15"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "টানা তারের আড় কম্পনের সূত্রমতে → তারের দৈর্ঘ্য কমালে কম্পাঙ্ক বাড়বে। তারের কম্পাঙ্ক ব্যাসার্ধের ব্যস্তানুপাতিক। তারের টান চারগুণ করলে কম্পাঙ্ক দ্বিগুণ হবে। [MAT: 14-15]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_90",
+      "type": "single",
+      "question": "একটি সরু তারের মধ্য দিয়ে প্রবাহিত অনুদৈর্ঘ্য তরঙ্গের বেগ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "v = √(ρ/Y)",
+        "b": "v = √(Y/ρ)",
+        "c": "v = Y/ρ",
+        "d": "v = √(Yρ)"
+      },
+      "answer": "b",
+      "explanation": "সরু তারের মধ্য দিয়ে অনুদৈর্ঘ্য তরঙ্গের বেগ v = √(Y/ρ)।",
+      "exam_tags": [
+        "DAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "একটি সরু তারের মধ্য দিয়ে প্রবাহিত অনুদৈর্ঘ্য তরঙ্গের বেগ → v = √(Y/ρ). [DAT: 09-10]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_91",
+      "type": "single",
+      "question": "বদ্ধ নলে উৎপন্ন পঞ্চম সমমেল হলো এই নলের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্বিতীয় উপসুর",
+        "b": "চতুর্থ উপসুর",
+        "c": "তৃতীয় উপসুর",
+        "d": "প্রথম উপসুর"
+      },
+      "answer": "a",
+      "explanation": "বদ্ধ নলে উৎপন্ন পঞ্চম সমমেল হলো নলের দ্বিতীয় উপসুর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "বদ্ধ নলে উৎপন্ন পঞ্চম সমমেল হলো এই নলের → দ্বিতীয় উপসুর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_92",
+      "type": "single",
+      "question": "একটি টানা তারের মূলসুরের কম্পাঙ্ক n₀। তারটির টান দ্বিগুণ করলে মূলসুরের কম্পাঙ্ক কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "√2n₀",
+        "b": "2n₀",
+        "c": "n₀/√2",
+        "d": "4n₀"
+      },
+      "answer": "a",
+      "explanation": "কম্পাঙ্ক টানের বর্গমূলের সমানুপাতিক, তাই টান দ্বিগুণ করলে কম্পাঙ্ক হবে √2n₀।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "একটি টানা তারের মূলসুরের কম্পাঙ্ক n₀। তারটির টান দ্বিগুণ করলে মূলসুরের কম্পাঙ্ক হবে → √2n₀.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_93",
+      "type": "single",
+      "question": "L m দৈর্ঘ্যের টানা তারের ভর M kg হলে কম্পাঙ্ক f এর সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "f ∝ √(L/M)",
+        "b": "f ∝ √(1/(ML))",
+        "c": "f ∝ 1/(ML)",
+        "d": "f ∝ √(ML)"
+      },
+      "answer": "b",
+      "explanation": "L m দৈর্ঘ্যের টানা তারের ভর M kg হলে f ∝ √(1/(ML))।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "L m দৈর্ঘ্যের টানা তারের ভর M kg হলে কম্পাঙ্ক f হবে → f ∝ √(1/(ML)).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_94",
+      "type": "single",
+      "question": "টানা তারে আড় কম্পনের সূত্র কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3 টি",
+        "b": "2 টি",
+        "c": "4 টি",
+        "d": "5 টি"
+      },
+      "answer": "a",
+      "explanation": "টানা তারে আড় কম্পনের সূত্র 3 টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "টানা তারে আড় কম্পনের সূত্র → 3 টি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_95",
+      "type": "single",
+      "question": "কোনো কম্পমান তারের টান (T) ও প্রতি একক দৈর্ঘ্যের ভর (μ) স্থির থাকলে তারের কম্পাঙ্ক (f) তারের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দৈর্ঘ্যের সমানুপাতিক",
+        "b": "দৈর্ঘ্যের ব্যস্তানুপাতিক",
+        "c": "দৈর্ঘ্যের বর্গের ব্যস্তানুপাতিক",
+        "d": "দৈর্ঘ্যের বর্গমূলের ব্যস্তানুপাতিক"
+      },
+      "answer": "b",
+      "explanation": "T ও μ স্থির থাকলে তারের কম্পাঙ্ক দৈর্ঘ্যের ব্যস্তানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "কোনো কম্পমান তারের টান (T) ও প্রতি একক দৈর্ঘ্যের ভর (μ) স্থির থাকলে তারের কম্পাঙ্ক (f) তারের → দৈর্ঘ্যের ব্যস্তানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_96",
+      "type": "single",
+      "question": "অনুদৈর্ঘ্য তরঙ্গে মাধ্যমের কণার গতি এবং তরঙ্গ অভিমুখের মধ্যবর্তী কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0°",
+        "b": "90°",
+        "c": "45°",
+        "d": "60°"
+      },
+      "answer": "a",
+      "explanation": "অনুদৈর্ঘ্য তরঙ্গে কণার গতি ও তরঙ্গ অভিমুখের মধ্যবর্তী কোণ 0°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "অনুদৈর্ঘ্য তরঙ্গে মাধ্যমের কণার গতি এবং তরঙ্গ অভিমুখের মধ্যবর্তী কোণ → 0°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_97",
+      "type": "single",
+      "question": "শক্তি প্রবাহের দিক অনুসারে তরঙ্গ কত প্রকার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ প্রকার",
+        "b": "৪ প্রকার",
+        "c": "৩ প্রকার",
+        "d": "৫ প্রকার"
+      },
+      "answer": "c",
+      "explanation": "শক্তি প্রবাহের দিক অনুসারে তরঙ্গ ৩ প্রকার — তড়িৎ চুম্বকীয়, অগ্রগামী ও ত্রিমাত্রিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "শক্তি প্রবাহের দিক অনুসারে তরঙ্গ প্রকার → ৩ প্রকার (তড়িৎ চুম্বকীয়, অগ্রগামী, ত্রিমাত্রিক)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_98",
+      "type": "single",
+      "question": "অগ্রগামী তরঙ্গের বেগ মাধ্যমের কোন ধর্মের উপর নির্ভর করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঘনত্ব ও সান্দ্রতা",
+        "b": "সান্দ্রতা ও স্থিতিস্থাপকতা",
+        "c": "পৃষ্ঠটান ও সান্দ্রতা",
+        "d": "ঘনত্ব ও স্থিতিস্থাপকতা"
+      },
+      "answer": "d",
+      "explanation": "অগ্রগামী তরঙ্গের বেগ মাধ্যমের ঘনত্ব ও স্থিতিস্থাপকতার উপর নির্ভর করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "অগ্রগামী তরঙ্গের বেগ মাধ্যমের কোন ধর্মের উপর নির্ভর করে → ঘনত্ব ও স্থিতিস্থাপকতা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_99",
+      "type": "single",
+      "question": "মুক্ত কম্পনের তুলনায় পরবশ কম্পনের বিস্তার কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেশি",
+        "b": "কম",
+        "c": "সমান",
+        "d": "শূন্য"
+      },
+      "answer": "a",
+      "explanation": "পরবশ কম্পনের বিস্তার মুক্ত কম্পনের বিস্তারের চেয়ে বেশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "পরবশ কম্পনের বিস্তার মুক্ত কম্পনের বিস্তারের চেয়ে → বেশি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_100",
+      "type": "single",
+      "question": "আমাদের কানে সহনীয় সবচেয়ে জোরালো শব্দের বিস্তার কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻⁵m",
+        "b": "10⁻³m",
+        "c": "10⁻⁷m",
+        "d": "10⁻¹¹m"
+      },
+      "answer": "a",
+      "explanation": "আমাদের কানে সহনীয় সবচেয়ে জোরালো শব্দের বিস্তার 10⁻⁵m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "আমাদের কানে সহনীয় সবচেয়ে জোরালো শব্দের বিস্তার → 10⁻⁵m.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_101",
+      "type": "multiple_completion",
+      "question": "বীট বা স্বরকম্পের প্রয়োগ—",
+      "statements": [
+        "i. সমুদ্রের গভীরতা নির্ণয়",
+        "ii. সুর শলাকার অজ্ঞাত কম্পাঙ্ক নির্ণয়",
+        "iii. খনিতে দূষিত বাতাসের অস্তিত্ব নির্ণয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বীটের প্রয়োগ: সুর শলাকার অজ্ঞাত কম্পাঙ্ক নির্ণয়, খনিতে দূষিত বাতাসের অস্তিত্ব নির্ণয় ও বাদ্যযন্ত্রের সুর নির্ণয়; সমুদ্রের গভীরতা নির্ণয় শ্রবণোত্তর শব্দের প্রয়োগ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "বীটের/স্বরকম্পের প্রয়োগসমূহ → i. সুর শলাকার অজ্ঞাত কম্পাঙ্ক নির্ণয়, ii. খনিতে দূষিত বাতাসের অস্তিত্ব নির্ণয়, iii. বাদ্যযন্ত্রটির সুর নির্ণয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_102",
+      "type": "single",
+      "question": "নয়েজ সৃষ্টির কারণ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মূলসুর এবং উপসুরের মাঝে সরল গাণিতিক সম্পর্ক না থাকা",
+        "b": "মূলসুর এবং উপসুরের মাঝে সরল গাণিতিক সম্পর্ক থাকা",
+        "c": "উৎসের কম্পাঙ্ক শ্রাব্যতার নিম্নসীমার চেয়ে কম হওয়া",
+        "d": "দুটি উৎসের কম্পাঙ্কের পার্থক্য 10 এর বেশি হওয়া"
+      },
+      "answer": "a",
+      "explanation": "মূলসুর এবং উপসুরের মাঝে সরল গাণিতিক সম্পর্ক না থাকলে নয়েজ সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "নয়েজ সৃষ্টির কারণ → মূলসুর এবং উপসুরের মাঝে সরল গাণিতিক সম্পর্ক না থাকা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_103",
+      "type": "single",
+      "question": "শব্দ তরঙ্গের অভিমুখ ও মাধ্যমের কণাগুলোর কম্পনের দিকের মধ্যবর্তী কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "90°",
+        "b": "0°",
+        "c": "30°",
+        "d": "45°"
+      },
+      "answer": "b",
+      "explanation": "শব্দ তরঙ্গ অনুদৈর্ঘ্য, তাই তরঙ্গের অভিমুখ ও কণার কম্পনের দিকের মধ্যবর্তী কোণ 0°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "শব্দ তরঙ্গের অভিমুখ ও মাধ্যমের কণাগুলো কম্পনের দিকের মধ্যবর্তী কোণ → 0°.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_104",
+      "type": "single",
+      "question": "নিচের কোনটিকে সমবর্তিত করা যায় না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলোক তরঙ্গ",
+        "b": "বেতার তরঙ্গ",
+        "c": "এক্স-রে",
+        "d": "শব্দ তরঙ্গ"
+      },
+      "answer": "d",
+      "explanation": "শব্দ তরঙ্গকে সমবর্তিত করা যায় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "সমবর্তিত করা যায় না → শব্দ তরঙ্গ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_105",
+      "type": "single",
+      "question": "লোহার মধ্যে শব্দের দ্রুতি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "5130 ms⁻¹",
+        "b": "332 ms⁻¹",
+        "c": "338 ms⁻¹",
+        "d": "1450 ms⁻¹"
+      },
+      "answer": "a",
+      "explanation": "লোহার মধ্যে শব্দের দ্রুতি 5130 ms⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "লোহার মধ্যে শব্দের দ্রুতি → 5130 ms⁻¹.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_106",
+      "type": "single",
+      "question": "10°C তাপমাত্রায় বায়ুতে শব্দের দ্রুতি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "332 ms⁻¹",
+        "b": "338 ms⁻¹",
+        "c": "326 ms⁻¹",
+        "d": "344 ms⁻¹"
+      },
+      "answer": "b",
+      "explanation": "10°C তাপমাত্রায় বায়ুতে শব্দের দ্রুতি 338 ms⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "10°C তাপমাত্রায় বায়ুতে শব্দের দ্রুতি → 338 ms⁻¹.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_107",
+      "type": "single",
+      "question": "দুটি স্পন্দনরত কণার সরণ যথাক্রমে x = A sin(ωt) ও x = A cos(ωt) হলে এদের মধ্যে দশার পার্থক্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "π",
+        "b": "2π",
+        "c": "π/2",
+        "d": "π/4"
+      },
+      "answer": "c",
+      "explanation": "sin(ωt) ও cos(ωt) এর মধ্যে দশার পার্থক্য π/2।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "দুটি স্পন্দনরত কণার সরণ যথাক্রমে x = A sin(ωt) ও x = A cos(ωt) হলে এদের মধ্যে দশার পার্থক্য → π/2.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_108",
+      "type": "single",
+      "question": "দুটি সদৃশ অগ্রগামী তরঙ্গ পরস্পরের উপর উপরিপাতিত হলে লব্ধি তরঙ্গের বেগ—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্বিগুণ হয়",
+        "b": "অর্ধেক হয়",
+        "c": "শূন্য হয়",
+        "d": "অপরিবর্তিত থাকে"
+      },
+      "answer": "d",
+      "explanation": "দুটি সদৃশ অগ্রগামী তরঙ্গের উপরিপাতনে লব্ধি তরঙ্গের বেগ অপরিবর্তিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "যখন দুটি সদৃশ অগ্রগামী তরঙ্গ পরস্পরের উপর উপরিপাতিত হয়, তখন লব্ধি তরঙ্গের বেগ → অপরিবর্তিত থাকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_109",
+      "type": "single",
+      "question": "গ্যাস মাধ্যমে শব্দের বেগ এর উষ্ণতার—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বর্গমূলের সমানুপাতিক",
+        "b": "সমানুপাতিক",
+        "c": "বর্গের সমানুপাতিক",
+        "d": "বর্গমূলের ব্যস্তানুপাতিক"
+      },
+      "answer": "a",
+      "explanation": "গ্যাস মাধ্যমে শব্দের বেগ উষ্ণতার বর্গমূলের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "গ্যাস মাধ্যমে শব্দের বেগ এর উষ্ণতার → বর্গমূলের সমানুপাতিক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_110",
+      "type": "multiple_completion",
+      "question": "শব্দের দ্রুতির ক্ষেত্রে—",
+      "statements": [
+        "i. 0°C তাপমাত্রায় বায়ুতে শব্দের বেগ 332 ms⁻¹",
+        "ii. 10°C তাপমাত্রায় বায়ুতে শব্দের বেগ 332 ms⁻¹",
+        "iii. লোহার মধ্যে শব্দের দ্রুতি 5130 ms⁻¹"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "0°C তাপমাত্রায় বায়ুতে শব্দের বেগ 332 ms⁻¹ এবং লোহার মধ্যে 5130 ms⁻¹; 10°C তাপমাত্রায় বায়ুতে এটি 338 ms⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "0°C তাপমাত্রায় বায়ুতে শব্দের বেগ → 332 ms⁻¹.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_111",
+      "type": "single",
+      "question": "ক্ষীণ ও জোরালো শব্দের তীব্রতার অনুপাতের মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁶",
+        "b": "10¹²",
+        "c": "10¹⁰",
+        "d": "10⁴"
+      },
+      "answer": "b",
+      "explanation": "ক্ষীণ ও জোরালো শব্দের অনুপাত 10¹²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "ক্ষীণ ও জোরালো শব্দের অনুপাত → 10¹².",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_112",
+      "type": "single",
+      "question": "লাইব্রেরি ও কোলাহলপূর্ণ অফিসের শব্দের আপেক্ষিক তীব্রতার অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 : 10³",
+        "b": "1 : 10²",
+        "c": "10⁴ : 1",
+        "d": "1 : 10⁴"
+      },
+      "answer": "d",
+      "explanation": "লাইব্রেরি ও কোলাহলপূর্ণ অফিসের শব্দের আপেক্ষিক তীব্রতার অনুপাত 1 : 10⁴।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "লাইব্রেরি ও কোলাহলপূর্ণ অফিসের শব্দের আপেক্ষিক তীব্রতার অনুপাত → 1 : 10⁴.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_113",
+      "type": "single",
+      "question": "ইনফ্রাসোনিক সাউন্ডের ফ্রিকোয়েন্সি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "20 Hz এর কম",
+        "b": "20 kHz এর বেশি",
+        "c": "20 Hz থেকে 20 kHz",
+        "d": "1000 Hz এর কম"
+      },
+      "answer": "a",
+      "explanation": "ইনফ্রাসোনিক সাউন্ডের ফ্রিকোয়েন্সি 20 Hz এর কম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "ইনফ্রাসোনিক সাউন্ডের ফ্রিকোয়েন্সি → 20 Hz এর কম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_114",
+      "type": "single",
+      "question": "ভূমিকম্প হতে উৎপন্ন শব্দ কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শব্দোত্তর তরঙ্গ",
+        "b": "শ্রাব্য শব্দ",
+        "c": "তড়িৎ চুম্বকীয় তরঙ্গ",
+        "d": "শব্দেতর তরঙ্গ"
+      },
+      "answer": "d",
+      "explanation": "ভূমিকম্প হতে উৎপন্ন শব্দ শব্দেতর তরঙ্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "ভূমিকম্প হতে উৎপন্ন শব্দ → শব্দেতর তরঙ্গ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_115",
+      "type": "multiple_completion",
+      "question": "শ্রাব্যতার সীমার ক্ষেত্রে—",
+      "statements": [
+        "i. নিম্নতম কম্পাঙ্ক 20 Hz",
+        "ii. নিম্নতম কম্পাঙ্ক 20 kHz",
+        "iii. 20 Hz এর কম কম্পাঙ্কের শব্দ ইনফ্রাসোনিক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "শ্রাব্যতার সীমার নিম্নতম কম্পাঙ্ক 20 Hz; এর কম কম্পাঙ্কের শব্দ ইনফ্রাসোনিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "শ্রাব্যতার সীমার নিম্নতম কম্পাঙ্ক → 20 Hz.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_116",
+      "type": "single",
+      "question": "টানা তারে স্থির তরঙ্গ উৎপন্ন হওয়ার কারণ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপবর্তন",
+        "b": "সমবর্তন",
+        "c": "স্বরকম্প",
+        "d": "ব্যতিচার"
+      },
+      "answer": "d",
+      "explanation": "টানা তারে স্থির তরঙ্গ উৎপন্ন হওয়ার কারণ ব্যতিচার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "টানা তারে স্থির তরঙ্গ উৎপন্ন হওয়ার কারণ → ব্যতিচার।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_117",
+      "type": "single",
+      "question": "দুটি মাধ্যমে একটি শব্দের বেগের মধ্যে সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "v_a/v_b = λ_b/λ_a",
+        "b": "v_a/v_b = √(λ_a/λ_b)",
+        "c": "v_a/v_b = λ_a/λ_b",
+        "d": "v_a/v_b = (λ_a/λ_b)²"
+      },
+      "answer": "c",
+      "explanation": "দুটি মাধ্যমে একই শব্দের কম্পাঙ্ক অপরিবর্তিত থাকে, তাই v_a/v_b = λ_a/λ_b।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "দুটি মাধ্যমে একটি শব্দের বেগের মধ্যে সম্পর্ক → v_a/v_b = λ_a/λ_b.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_118",
+      "type": "single",
+      "question": "শব্দের বেগ কোন মাধ্যমে সবচেয়ে বেশি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তরল মাধ্যমে",
+        "b": "কঠিন মাধ্যমে",
+        "c": "বায়বীয় মাধ্যমে",
+        "d": "শূন্য মাধ্যমে"
+      },
+      "answer": "b",
+      "explanation": "শব্দের বেগ কঠিন মাধ্যমে সবচেয়ে বেশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "শব্দের বেগ সবচেয়ে বেশি → কঠিন মাধ্যমে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_119",
+      "type": "single",
+      "question": "বাতাসে সৃষ্ট শব্দ তরঙ্গ কোন ধরনের তরঙ্গ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যান্ত্রিক তরঙ্গ",
+        "b": "তড়িৎ চুম্বকীয় তরঙ্গ",
+        "c": "অনুপ্রস্থ তরঙ্গ",
+        "d": "স্থির তরঙ্গ"
+      },
+      "answer": "a",
+      "explanation": "বাতাসে সৃষ্ট শব্দ তরঙ্গ যান্ত্রিক তরঙ্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "বাতাসে সৃষ্ট শব্দ তরঙ্গ → যান্ত্রিক তরঙ্গ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_120",
+      "type": "single",
+      "question": "পানিতে সৃষ্ট তরঙ্গের তরঙ্গমুখের আকৃতি কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গোলীয়",
+        "b": "সমতল",
+        "c": "বৃত্তাকার",
+        "d": "বেলনাকার"
+      },
+      "answer": "c",
+      "explanation": "পানিতে সৃষ্ট তরঙ্গের তরঙ্গমুখ বৃত্তাকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "পানিতে সৃষ্ট তরঙ্গের তরঙ্গমুখের আকৃতি → বৃত্তাকার।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_121",
+      "type": "single",
+      "question": "স্থির তরঙ্গে একটি পূর্ণ কম্পনে কণাগুলো কতবার একইসঙ্গে সাম্যাবস্থানে ফিরে আসে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ বার",
+        "b": "৩ বার",
+        "c": "৪ বার",
+        "d": "২ বার"
+      },
+      "answer": "d",
+      "explanation": "স্থির তরঙ্গে একটি পূর্ণ কম্পনে কণাগুলো ২ বার একইসঙ্গে সাম্যাবস্থানে ফিরে আসে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "স্থির তরঙ্গে একটি পূর্ণ কম্পনে কণাগুলো একইসঙ্গে সাম্যাবস্থানে ফিরে আসে → ২ বার।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_122",
+      "type": "single",
+      "question": "কোন ধরনের তরঙ্গে শক্তি সঞ্চালন হয় না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অগ্রগামী তরঙ্গ",
+        "b": "তড়িৎ চুম্বকীয় তরঙ্গ",
+        "c": "স্থির তরঙ্গ",
+        "d": "ত্রিমাত্রিক তরঙ্গ"
+      },
+      "answer": "c",
+      "explanation": "স্থির তরঙ্গে শক্তি সঞ্চালন হয় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "যে ধরনের তরঙ্গে শক্তি সঞ্চালন হয় না → স্থির তরঙ্গ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_123",
+      "type": "single",
+      "question": "স্বাভাবিক কানে শ্রাব্যতার প্রারম্ভের মানের জন্য চাপ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2 × 10⁻⁶ Pa",
+        "b": "2 × 10⁻⁵ Pa",
+        "c": "2 × 10⁻³ Pa",
+        "d": "1 × 10⁻¹² Pa"
+      },
+      "answer": "b",
+      "explanation": "স্বাভাবিক কানে শ্রাব্যতার প্রারম্ভের মানের জন্য চাপ 2 × 10⁻⁵ Pa।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "স্বাভাবিক কানে শ্রাব্যতার প্রারম্ভের মানের জন্য চাপ → 2 × 10⁻⁵ Pa.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_124",
+      "type": "single",
+      "question": "একজন যুবকের জন্য শ্রাব্যতার সীমা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "20 Hz থেকে 20 kHz",
+        "b": "20 Hz থেকে 2 kHz",
+        "c": "2 Hz থেকে 20 kHz",
+        "d": "200 Hz থেকে 20 kHz"
+      },
+      "answer": "a",
+      "explanation": "একজন যুবকের জন্য শ্রাব্যতার সীমা 20 Hz থেকে 20 kHz।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "একজন যুবকের জন্য শ্রাব্যতার সীমা → 20 Hz থেকে 20 kHz.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_125",
+      "type": "single",
+      "question": "প্রতি সেকেন্ডে স্বরকম্পের সংখ্যা 10 এর বেশি হলে তা—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পষ্টভাবে উপলব্ধি করা যায়",
+        "b": "অনুনাদ সৃষ্টি করে",
+        "c": "সমবর্তিত হয়",
+        "d": "উপলব্ধি করা যায় না"
+      },
+      "answer": "d",
+      "explanation": "প্রতি সেকেন্ডে স্বরকম্পের সংখ্যা 10 এর বেশি হলে তা উপলব্ধি করা যায় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "প্রতি সেকেন্ডে স্বরকম্পের সংখ্যা 10 এর বেশি হলে, তা → উপলব্ধি করা যায় না।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_126",
+      "type": "single",
+      "question": "2 m তরঙ্গদৈর্ঘ্যের একটি তরঙ্গের বেগ 300 ms⁻¹ হলে এর কম্পাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "150 Hz",
+        "b": "600 Hz",
+        "c": "75 Hz",
+        "d": "300 Hz"
+      },
+      "answer": "a",
+      "explanation": "v = fλ ⇒ f = v/λ = (300 ms⁻¹)/(2 m) = 150 Hz।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "2 m তরঙ্গদৈর্ঘ্যের একটি তরঙ্গের বেগ 300 ms⁻¹ হলে, এর কম্পাঙ্ক → v = fλ ⇒ f = v/λ = (300ms⁻¹)/2m = 150 Hz. [MAT: 23-24]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_127",
+      "type": "single",
+      "question": "কোনো শ্রেণিকক্ষের শব্দের তীব্রতা 1 × 10⁻⁸ Wm⁻² হলে শব্দের তীব্রতা লেভেল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "40 dB",
+        "b": "4 dB",
+        "c": "80 dB",
+        "d": "400 dB"
+      },
+      "answer": "a",
+      "explanation": "β = 10 log(I/I₀) dB = 10 log(10⁻⁸/10⁻¹²) = 10 log 10⁴ = 40 dB।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "কোনো শ্রেণিকক্ষের শব্দের তীব্রতা 1 × 10⁻⁸Wm⁻² হলে শব্দের তীব্রতা লেভেল → β = 10 log(I/I₀) dB = 10 log(10⁻⁸/10⁻¹²) = 10 log 10⁴ = 40 dB.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_128",
+      "type": "single",
+      "question": "দুটি সুরেলা কাঁটার কম্পাঙ্ক 220 Hz ও 210 Hz। কাঁটা দুটি একত্রে শব্দ তৈরি করলে প্রতি সেকেন্ডে উৎপন্ন বীট সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "430 Hz",
+        "b": "10 Hz",
+        "c": "215 Hz",
+        "d": "5 Hz"
+      },
+      "answer": "b",
+      "explanation": "বীট সংখ্যা N = f₁ ~ f₂ = (220 - 210) Hz = 10 Hz।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "দুটি সুরেলা কাঁটার কম্পাঙ্ক 220 ও 210 Hz। যদি সুরেলা কাঁটা দুটি একত্রে শব্দ তৈরি করে তবে প্রতি সেকেন্ডে উৎপন্ন বীট সংখ্যা হবে → (220 - 210)Hz = 10 Hz. (N = f₁~f₂ = কম্পাঙ্কদ্বয়ের পার্থক্যের সমান)।",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_T01",
+      "type": "multiple_completion",
+      "question": "কোলাহলপূর্ণ অফিসে শব্দের তীব্রতা হিসেবে উল্লেখিত মান—",
+      "statements": [
+        "i. 1 × 10⁻³ Wm⁻²",
+        "ii. 1 × 10⁻⁴ Wm⁻²",
+        "iii. 1 × 10⁻⁵ Wm⁻²"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "কোলাহলপূর্ণ অফিসে শব্দের তীব্রতা 1 × 10⁻³, 1 × 10⁻⁴ বা 1 × 10⁻⁵ Wm⁻² হিসেবে উল্লেখ করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "কোলাহলপূর্ণ অফিসে শব্দের তীব্রতা = 1 × 10⁻³ / 1 × 10⁻⁴ / 1 × 10⁻⁵.",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_T02",
+      "type": "multiple_completion",
+      "question": "সুরশলাকার বাহু ঘষার ক্ষেত্রে—",
+      "statements": [
+        "i. মোম দিয়ে ঘষলে শলাকা ক্ষয়ে যায় ও ভর হ্রাস পায়",
+        "ii. মোম দিয়ে ঘষলে শলাকায় মোম লেগে ভর বৃদ্ধি পায়",
+        "iii. শিরিশ কাগজ দিয়ে ঘষলে শলাকা ক্ষয়ে যায় ও ভর হ্রাস পায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মোম দিয়ে ঘষলে শলাকায় মোম লেগে যায় ও ভর বৃদ্ধি পায়; কিন্তু শিরিশ কাগজ দিয়ে ঘষলে শলাকা ক্ষয়ে যায় ও ভর হ্রাস পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "মোম দিয়ে ঘষলে শলাকায় মোম লেগে যায় ও ভর বৃদ্ধি পায়। কিন্তু শিরিশ কাগজ দিয়ে ঘষলে শলাকা ক্ষয়ে যায় ও ভর হ্রাস পায়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_T03",
+      "type": "single",
+      "question": "অজানা কম্পাঙ্কের সুরশলাকার বাহুতে মোম লাগালে যদি বীট সংখ্যা কমে, তাহলে অজানা কম্পাঙ্ক জানা কম্পাঙ্কের চেয়ে—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ছোট হবে",
+        "b": "বড় হবে",
+        "c": "সমান হবে",
+        "d": "অর্ধেক হবে"
+      },
+      "answer": "b",
+      "explanation": "মোম লাগালে বীট সংখ্যা কমলে অজানা কম্পাঙ্ক জানা কম্পাঙ্কের চেয়ে বড়; কিন্তু বীট সংখ্যা বাড়লে অজানা কম্পাঙ্ক ছোট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "অজানা কম্পাঙ্কের বাহুতে মোম লাগালে যদি বীট সংখ্যা কমে তাহলে অজানা কম্পাঙ্ক জানা কম্পাঙ্কের চেয়ে → বড় হবে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_T04",
+      "type": "single",
+      "question": "অজানা কম্পাঙ্কের সুরশলাকার বাহুতে মোম লাগালে যদি বীট সংখ্যা বাড়ে, তাহলে অজানা কম্পাঙ্ক জানা কম্পাঙ্কের চেয়ে—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বড় হবে",
+        "b": "সমান হবে",
+        "c": "ছোট হবে",
+        "d": "দ্বিগুণ হবে"
+      },
+      "answer": "c",
+      "explanation": "মোম লাগালে বীট সংখ্যা বাড়লে অজানা কম্পাঙ্ক জানা কম্পাঙ্কের চেয়ে ছোট; কিন্তু বীট সংখ্যা কমলে অজানা কম্পাঙ্ক বড়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "অজানা কম্পাঙ্কের বাহুতে মোম লাগালে যদি বীট সংখ্যাবাড়ে, তাহলে অজানা কম্পাঙ্ক জানা কম্পাঙ্কের চেয়ে → ছোট হবে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch09_T05",
+      "type": "single",
+      "question": "লঘু তিস্রক সুর বিরামের অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "5 : 4",
+        "b": "9 : 8",
+        "c": "6 : 5",
+        "d": "10 : 9"
+      },
+      "answer": "c",
+      "explanation": "সুর বিরাম: গুরু তিস্রক 5 : 4 আর লঘু তিস্রক 6 : 5।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "সুরবিরাম: গুরু তিস্রক 5 : 4 আর লঘু তিস্রক 6 : 5.",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

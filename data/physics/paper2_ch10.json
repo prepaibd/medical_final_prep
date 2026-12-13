@@ -1,0 +1,3293 @@
+{
+  "chapter_id": "paper2_ch10",
+  "subject_id": "physics",
+  "subject_name": "পদার্থবিজ্ঞান",
+  "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+  "chapter_no": 10,
+  "chapter_title": "সেমিকন্ডাক্টর ও ইলেকট্রনিক্স",
+  "reference_book": "ইসহাক স্যার",
+  "questions": [
+    {
+      "id": "physics_paper2_ch10_01",
+      "type": "multiple_completion",
+      "question": "সেমিকন্ডাক্টর রূপে ব্যবহৃত অপধাতুর প্রতীক হলো—",
+      "statements": [
+        "i. Ge",
+        "ii. Si",
+        "iii. Al"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "অর্ধপরিবাহী বা সেমিকন্ডাক্টর রূপে ব্যবহৃত অপধাতুর প্রতীক হলো Ge ও Si; Al ত্রিযোজী অপদ্রব্য হিসেবে ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "সেমিকন্ডাক্টর রূপে ব্যবহৃত অপধাতুর প্রতীক হলো → Ge, Si. [MAT: 25-26]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_02",
+      "type": "single",
+      "question": "n-টাইপ অর্ধপরিবাহী তৈরিতে অপদ্রব্য হিসেবে কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আর্সেনিক",
+        "b": "অ্যালুমিনিয়াম",
+        "c": "ইন্ডিয়াম",
+        "d": "গ্যালিয়াম"
+      },
+      "answer": "a",
+      "explanation": "n-টাইপ অর্ধপরিবাহী তৈরিতে পঞ্চযোজী অপদ্রব্য হিসেবে আর্সেনিক ব্যবহৃত হয়।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "n-type অর্ধ-পরিবাহী তৈরিতে অপদ্রব্য হিসেবে ব্যবহৃত হয় → আর্সেনিক। [DAT: 24-25]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_03",
+      "type": "single",
+      "question": "সিরামিক নিচের কোন শ্রেণির পদার্থ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অতিপরিবাহী",
+        "b": "অন্তরক",
+        "c": "অর্ধপরিবাহী",
+        "d": "পরিবাহী"
+      },
+      "answer": "b",
+      "explanation": "সিরামিক একটি অন্তরক পদার্থ।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "সিরামিক হলো → অন্তরক। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_04",
+      "type": "single",
+      "question": "সিলিকন কী ধরনের পদার্থ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অন্তরক পদার্থ",
+        "b": "পরিবাহী পদার্থ",
+        "c": "বিশুদ্ধ অর্ধপরিবাহী পদার্থ",
+        "d": "অতিপরিবাহী পদার্থ"
+      },
+      "answer": "c",
+      "explanation": "সিলিকন একটি বিশুদ্ধ অর্ধপরিবাহী বা সেমিকন্ডাক্টর পদার্থ।",
+      "exam_tags": [
+        "DAT: 20-21",
+        "DAT: 17-18",
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "সিলিকন → সেমিকন্ডাক্টর/বিশুদ্ধ অর্ধপরিবাহী পদার্থ। [DAT: 20-21, 17-18, 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_05",
+      "type": "single",
+      "question": "কাঁচ নিচের কোন ধরনের পদার্থ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্ধপরিবাহী",
+        "b": "অতিপরিবাহী",
+        "c": "পরিবাহী",
+        "d": "অপরিবাহী"
+      },
+      "answer": "d",
+      "explanation": "কাঁচ একটি অপরিবাহী পদার্থ।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "কাঁচ হলো → অপরিবাহী। [DAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_06",
+      "type": "single",
+      "question": "ডোপান্ট বলতে কী বোঝায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্ধপরিবাহীর সাথে মিশ্রিত অপদ্রব্য",
+        "b": "জাংশনের নিঃশেষিত অঞ্চলের আয়ন",
+        "c": "বিশুদ্ধ অর্ধপরিবাহী কেলাস",
+        "d": "যোজন ব্যান্ডের মুক্ত ইলেকট্রন"
+      },
+      "answer": "a",
+      "explanation": "অর্ধপরিবাহীর পরিবাহিতা বৃদ্ধির জন্য এর সাথে মিশ্রিত অপদ্রব্যকে ডোপান্ট বলে।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "ডোপান্ট → অর্ধপরিবাহীর সাথে মিশ্রিত অপদ্রব্য। [DAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_07",
+      "type": "single",
+      "question": "কম্পিউটার আবিষ্কার করা হয়েছে কিসের ভিত্তিতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জার্মেনিয়ামের ভিত্তিতে",
+        "b": "সিলিকন এর ভিত্তিতে",
+        "c": "আর্সেনিকের ভিত্তিতে",
+        "d": "অ্যালুমিনিয়ামের ভিত্তিতে"
+      },
+      "answer": "b",
+      "explanation": "কম্পিউটার আবিষ্কার করা হয়েছে সিলিকনের ভিত্তিতে।",
+      "exam_tags": [
+        "MAT: 11-12"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "কম্পিউটার আবিষ্কার করা হয়েছে → সিলিকন এর ভিত্তিতে। [MAT: 11-12]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_08",
+      "type": "single",
+      "question": "ডোপায়নের মাধ্যমে বহির্জাত অর্ধপরিবাহী তৈরিতে অপদ্রব্য হিসেবে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিরামিক",
+        "b": "কাঁচ",
+        "c": "আর্সেনিক",
+        "d": "সিলিকন"
+      },
+      "answer": "c",
+      "explanation": "ডোপায়নের মাধ্যমে বহির্জাত অর্ধপরিবাহী তৈরিতে অপদ্রব্য হিসেবে আর্সেনিক ব্যবহৃত হয়।",
+      "exam_tags": [
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "ডোপায়নের মাধ্যমে বহির্জাত অর্ধপরিবাহী তৈরিতে ব্যবহৃত হয় → আর্সেনিক। [DAT: 10-11]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_09",
+      "type": "single",
+      "question": "p-টাইপ সেমিকন্ডাক্টর নিচের কোন ধরনের সেমিকন্ডাক্টর?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একটি অন্তরক পদার্থ",
+        "b": "একটি intrinsic semiconductor",
+        "c": "একটি আদর্শ পরিবাহী",
+        "d": "একটি extrinsic semiconductor"
+      },
+      "answer": "d",
+      "explanation": "p-টাইপ সেমিকন্ডাক্টর হলো একটি বহির্জাত (extrinsic) সেমিকন্ডাক্টর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "p-টাইপ Semiconductor হলো → একটি extrinsic semiconductor.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_10",
+      "type": "single",
+      "question": "পরম শূন্য উষ্ণতায় একটি অর্ধপরিবাহী কিসের মতো আচরণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অন্তরক পদার্থ এর মতো",
+        "b": "পরিবাহী পদার্থের মতো",
+        "c": "সুপরিবাহী পদার্থের মতো",
+        "d": "অতিপরিবাহী পদার্থের মতো"
+      },
+      "answer": "a",
+      "explanation": "পরম শূন্য উষ্ণতায় একটি অর্ধপরিবাহী অন্তরক পদার্থের মতো আচরণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "পরম শূন্য উষ্ণতায় একটি অর্ধপরিবাহী আচরণ করে → অন্তরক পদার্থ এর মতো।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_11",
+      "type": "single",
+      "question": "যোজন ব্যান্ড ও পরিবহন ব্যান্ড পরস্পরে মিলে গেলে পদার্থটির প্রকৃতি কেমন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্ধপরিবাহী",
+        "b": "পরিবাহী",
+        "c": "অপরিবাহী",
+        "d": "অন্তরক"
+      },
+      "answer": "b",
+      "explanation": "যোজন ব্যান্ড ও পরিবহন ব্যান্ড পরস্পরে মিলে গেলে পদার্থটি পরিবাহী প্রকৃতির হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "যোজন ব্যান্ড ও পরিবহন ব্যান্ড পরস্পরে মিলে গেলে পদার্থটির প্রকৃতি → পরিবাহী।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_12",
+      "type": "single",
+      "question": "পরিবাহী পদার্থের যোজন ব্যান্ড ও পরিবহন ব্যান্ডের মধ্যে শক্তি ব্যবধান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "6.0 eV",
+        "b": "0.7 eV",
+        "c": "0 eV",
+        "d": "1.1 eV"
+      },
+      "answer": "c",
+      "explanation": "পরিবাহী পদার্থের যোজন ব্যান্ড ও পরিবহন ব্যান্ডের মধ্যে শক্তি ব্যবধান 0 eV।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "পরিবাহী পদার্থের যোজন ব্যান্ড ও পরিবহন ব্যান্ডের মধ্যে শক্তি ব্যবধান → 0 eV.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_13",
+      "type": "single",
+      "question": "সাধারণ তাপমাত্রায় পরিবাহীর আপেক্ষিক রোধ কোন ক্রমের হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻⁴ Ωm",
+        "b": "10⁴ Ωm",
+        "c": "10¹² Ωm",
+        "d": "10⁻⁸ Ωm"
+      },
+      "answer": "d",
+      "explanation": "সাধারণ তাপমাত্রায় পরিবাহীর আপেক্ষিক রোধ 10⁻⁸ Ωm ক্রমের হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "সাধারণ তাপমাত্রায় পরিবাহীর আপেক্ষিক রোধ → 10⁻⁸ Ωm ক্রমের।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_14",
+      "type": "single",
+      "question": "অর্ধপরিবাহী পদার্থের আপেক্ষিক রোধ কোন ক্রমের হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻⁵ − 10⁸ Ωm",
+        "b": "10⁻⁸ − 10⁻⁶ Ωm",
+        "c": "10¹⁰ − 10¹⁴ Ωm",
+        "d": "10⁻¹² − 10⁻⁸ Ωm"
+      },
+      "answer": "a",
+      "explanation": "অর্ধপরিবাহী পদার্থের আপেক্ষিক রোধ 10⁻⁵ − 10⁸ Ωm ক্রমের হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "অর্ধপরিবাহী পদার্থের আপেক্ষিক রোধ → 10⁻⁵ − 10⁸ Ωm ক্রমের।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_15",
+      "type": "single",
+      "question": "পরম শূন্য তাপমাত্রায় অর্ধপরিবাহী পদার্থ কেমন আচরণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অতিপরিবাহী",
+        "b": "কুপরিবাহী",
+        "c": "সুপরিবাহী",
+        "d": "পরিবাহী"
+      },
+      "answer": "b",
+      "explanation": "পরম শূন্য তাপমাত্রায় অর্ধপরিবাহী পদার্থ কুপরিবাহী হিসেবে আচরণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "পরম শূন্য তাপমাত্রায় অর্ধপরিবাহী পদার্থ → কুপরিবাহী।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_16",
+      "type": "single",
+      "question": "বোর পরমাণুর একেকটি শক্তিস্তর একেকটি পাল্লার ন্যায় থাকে; একে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যোজন ব্যান্ড",
+        "b": "পরিবহন ব্যান্ড",
+        "c": "শক্তি ব্যান্ড",
+        "d": "নিষিদ্ধ ব্যান্ড"
+      },
+      "answer": "c",
+      "explanation": "বোর পরমাণুর একেকটি শক্তিস্তর একেকটি ব্যান্ড বা পাল্লার ন্যায় থাকে, একে শক্তি ব্যান্ড বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "বোর পরমাণুর একেকটি শক্তিস্তর একেকটি ব্যান্ড বা পাল্লার ন্যায়, একে → শক্তি ব্যান্ড বলে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_17",
+      "type": "single",
+      "question": "পরমাণুর যোজন ইলেকট্রনগুলোর দরুন যে শক্তি ব্যান্ড তৈরি হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিষিদ্ধ ব্যান্ড",
+        "b": "শক্তি ব্যান্ড",
+        "c": "পরিবহন ব্যান্ড",
+        "d": "যোজন ব্যান্ড"
+      },
+      "answer": "d",
+      "explanation": "পরমাণুর যোজন ইলেকট্রনগুলোর দরুন যে শক্তি ব্যান্ড তৈরি হয় তা যোজন ব্যান্ড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "পরমাণুর যোজন ইলেকট্রনগুলোর দরুণ যে শক্তি ব্যান্ড তৈরি হয় তা → যোজন ব্যান্ড।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_18",
+      "type": "multiple_completion",
+      "question": "অন্তরক পদার্থের ব্যান্ড তত্ত্ব অনুসারে—",
+      "statements": [
+        "i. যোজন ব্যান্ড ইলেকট্রন দ্বারা আংশিক পূর্ণ থাকে",
+        "ii. পরিবহন ব্যান্ড সম্পূর্ণ খালি থাকে",
+        "iii. যোজন ব্যান্ড ও পরিবহন ব্যান্ড পরস্পরে মিলে যায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "অন্তরক পদার্থে যোজন ব্যান্ড ইলেকট্রন দ্বারা আংশিক পূর্ণ থাকে এবং পরিবহন ব্যান্ড সম্পূর্ণ খালি থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "যোজন ব্যান্ড ইলেকট্রন দ্বারা আংশিক পূর্ণ থাকে এবং পরিবহন ব্যান্ড সম্পূর্ণ খালি থাকে → অন্তরক পদার্থে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_19",
+      "type": "single",
+      "question": "বিশুদ্ধ অর্ধপরিবাহীর যোজন ইলেকট্রনের চেয়ে অপদ্রব্যের যোজন ইলেকট্রন সংখ্যা বেশি হলে কী তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "n-টাইপ কেলাস",
+        "b": "p-টাইপ কেলাস",
+        "c": "বিশুদ্ধ কেলাস",
+        "d": "অন্তরক কেলাস"
+      },
+      "answer": "a",
+      "explanation": "বিশুদ্ধ অর্ধপরিবাহীর যোজন ইলেকট্রনের চেয়ে অপদ্রব্যের যোজন ইলেকট্রন সংখ্যা বেশি হলে n-টাইপ কেলাস তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "বিশুদ্ধ অর্ধপরিবাহীর যোজন ইলেকট্রনের চেয়ে অপদ্রব্যের যোজন ইলেকট্রন সংখ্যা বেশি হলে → n-টাইপ কেলাস তৈরি হয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_20",
+      "type": "single",
+      "question": "n-টাইপ সেমিকন্ডাক্টরে লঘিষ্ঠ বাহক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটন",
+        "b": "হোল",
+        "c": "নিউট্রন",
+        "d": "ইলেকট্রন"
+      },
+      "answer": "b",
+      "explanation": "n-টাইপ সেমিকন্ডাক্টরে লঘিষ্ঠ আধান বাহক হলো হোল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "n-টাইপ সেমিকন্ডাক্টরে লঘিষ্ঠ বাহক → হোল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_21",
+      "type": "single",
+      "question": "অর্ধপরিবাহী পদার্থের পরমাণুসমূহের মধ্যে কোন ধরনের বন্ধন বিদ্যমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইড্রোজেন",
+        "b": "আয়নিক",
+        "c": "সমযোজী",
+        "d": "ধাতব"
+      },
+      "answer": "c",
+      "explanation": "অর্ধপরিবাহী পদার্থের বন্ধন হলো সমযোজী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "অর্ধপরিবাহী পদার্থের বন্ধন → সমযোজী।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_22",
+      "type": "single",
+      "question": "একটি n-টাইপ অর্ধপরিবাহীর ইলেকট্রন সংখ্যা প্রোটন সংখ্যার তুলনায় কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেশি",
+        "b": "কম",
+        "c": "দ্বিগুণ",
+        "d": "সমান"
+      },
+      "answer": "d",
+      "explanation": "একটি n-টাইপ অর্ধপরিবাহীর ইলেকট্রন সংখ্যা প্রোটন সংখ্যার তুলনায় সমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "একটি n-টাইপ অর্ধপরিবাহীর ইলেকট্রন সংখ্যা প্রোটন সংখ্যার তুলনায় → সমান।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_23",
+      "type": "multiple_completion",
+      "question": "একটি p-টাইপ সিলিকনের ক্ষেত্রে—",
+      "statements": [
+        "i. হোলসমূহ সংখ্যাগরিষ্ঠ বাহক",
+        "ii. পঞ্চযোজী পরমাণুসমূহ ডোপ্যান্ট",
+        "iii. ত্রিযোজী পরমাণুসমূহ ডোপ্যান্ট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "একটি p-টাইপ সিলিকনের ক্ষেত্রে হোলসমূহ সংখ্যাগরিষ্ঠ বাহক এবং ত্রিযোজী পরমাণুসমূহ ডোপ্যান্ট হিসেবে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "একটি p-type সিলিকনের ক্ষেত্রে → হোলসমূহ সংখ্যাগরিষ্ঠ বাহক এবং ত্রিযোজী পরমাণুসমূহ ডোপ্যান্ট।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_24",
+      "type": "single",
+      "question": "সাধারণ তাপমাত্রায় অর্ধপরিবাহী কোনটির মতো কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপরিবাহীর মত",
+        "b": "অতিপরিবাহীর মত",
+        "c": "পরিবাহীর মত",
+        "d": "সুপরিবাহীর মত"
+      },
+      "answer": "a",
+      "explanation": "সাধারণ তাপমাত্রায় অর্ধপরিবাহী অপরিবাহীর মতো কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "সাধারণ তাপমাত্রায় অর্ধপরিবাহী → অপরিবাহীর মত কাজ করে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_25",
+      "type": "single",
+      "question": "যেসব পদার্থের পরিবাহিতা অন্তরকের চেয়ে বেশি কিন্তু পরিবাহীর চেয়ে কম তাদের কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপরিবাহী",
+        "b": "অর্ধপরিবাহী",
+        "c": "সুপরিবাহী",
+        "d": "অতিপরিবাহী"
+      },
+      "answer": "b",
+      "explanation": "যাদের পরিবাহিতা অন্তরকের চেয়ে বেশি কিন্তু পরিবাহীর চেয়ে কম তাদের অর্ধপরিবাহী বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "যে সব পদার্থের পরিবাহিতা অন্তরকের চেয়ে বেশি কিন্তু পরিবাহীর চেয়ে কম তাদেরকে বলে → অর্ধপরিবাহী।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_26",
+      "type": "multiple_completion",
+      "question": "অর্ধপরিবাহীতে তড়িৎ পরিবহনে অংশগ্রহণ করে—",
+      "statements": [
+        "i. ইলেকট্রন",
+        "ii. প্রোটন",
+        "iii. হোল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "অর্ধপরিবাহীতে তড়িৎ পরিবহনে হোল ও ইলেকট্রন অংশগ্রহণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "অর্ধপরিবাহীতে তড়িৎ পরিবহনে অংশ গ্রহণ করে → হোল ও ইলেকট্রন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_27",
+      "type": "single",
+      "question": "নিচের কোনটিতে হোল গরিষ্ঠ আধান বাহক হিসেবে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরিবাহীতে",
+        "b": "n-টাইপ অর্ধপরিবাহীতে",
+        "c": "p-টাইপ অর্ধপরিবাহীতে",
+        "d": "বিশুদ্ধ অর্ধপরিবাহীতে"
+      },
+      "answer": "c",
+      "explanation": "p-টাইপ অর্ধপরিবাহীতে হোল গরিষ্ঠ আধান বাহক হিসেবে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "হোল গরিষ্ঠ আধান বাহক → p-টাইপ অর্ধপরিবাহীতে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_28",
+      "type": "single",
+      "question": "একটি অবিশুদ্ধ অর্ধপরিবাহীতে ইলেকট্রন ও হোলের সংখ্যা যথাক্রমে n_e এবং n_p হলে কোন সম্পর্কটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "n_e = n_p",
+        "b": "n_e + n_p = 0",
+        "c": "n_e × n_p = 0",
+        "d": "n_e ≠ n_p"
+      },
+      "answer": "d",
+      "explanation": "একটি অবিশুদ্ধ অর্ধপরিবাহীতে ইলেকট্রন ও হোলের সংখ্যা সমান থাকে না, অর্থাৎ n_e ≠ n_p।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "একটি অবিশুদ্ধ অর্ধপরিবাহীতে যদি ইলেকট্রন ও হোলের সংখ্যা n_e এবং n_p হলে → n_e ≠ n_p.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_29",
+      "type": "single",
+      "question": "ডায়োড বিমুখী বায়াস (reversed biased) হলে নিঃশেষিত স্তর (depletion layer) কী হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃদ্ধি পাবে",
+        "b": "অপরিবর্তিত থাকবে",
+        "c": "বিলুপ্ত হবে",
+        "d": "হ্রাস পাবে"
+      },
+      "answer": "a",
+      "explanation": "ডায়োড বিমুখী বায়াস (reversed biased) হলে নিঃশেষিত স্তর বৃদ্ধি পাবে।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "ডায়োড বিমুখী বায়াস (reversed biased) হলে নিঃশেষিত স্তর (depletion layer) → বৃদ্ধি পাবে। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_30",
+      "type": "single",
+      "question": "নিচের কোনটি এসি-কে ডিসি-তে রূপান্তরিত করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রান্সফরমার",
+        "b": "ডায়োড",
+        "c": "ট্রানজিস্টর",
+        "d": "আবেশক"
+      },
+      "answer": "b",
+      "explanation": "ডায়োড পরিবর্তী প্রবাহ (AC)-কে একমুখী প্রবাহ (DC)-তে রূপান্তরিত করে।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "এসি-কে ডিসি-তে রূপান্তরিত করে → ডায়োড (Diode)। [MAT: 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_31",
+      "type": "single",
+      "question": "নিচের কোন যন্ত্রে ডায়োড ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৈদ্যুতিক ইস্ত্রিতে",
+        "b": "বৈদ্যুতিক হিটারে",
+        "c": "টেলিভিশনে",
+        "d": "বৈদ্যুতিক বাল্বে"
+      },
+      "answer": "c",
+      "explanation": "টেলিভিশনে ডায়োড ব্যবহৃত হয়।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "ডায়োড ব্যবহৃত হয় → টেলিভিশনে। [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_32",
+      "type": "single",
+      "question": "জাংশন ডায়োড সাধারণত কী হিসেবে ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পন্দক হিসেবে",
+        "b": "সুইচ হিসেবে",
+        "c": "অ্যামপ্লিফায়ার হিসেবে",
+        "d": "রেকটিফায়ার হিসেবে"
+      },
+      "answer": "d",
+      "explanation": "জাংশন ডায়োড সাধারণত রেকটিফায়ার হিসেবে ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "জাংশন ডায়োড সাধারণত ব্যবহার করা হয় → রেকটিফায়ার হিসেবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_33",
+      "type": "single",
+      "question": "একটি p-n সংযোগকে বিপরীত বায়াসে রাখলে নিঃশেষিত অঞ্চলের ক্ষেত্রে কী ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিঃশেষিত অঞ্চলের বেধ বাড়ে",
+        "b": "নিঃশেষিত অঞ্চল বিলুপ্ত হয়",
+        "c": "নিঃশেষিত অঞ্চলের বেধ কমে",
+        "d": "নিঃশেষিত অঞ্চলের বেধ অপরিবর্তিত থাকে"
+      },
+      "answer": "a",
+      "explanation": "একটি p-n সংযোগকে বিপরীত বায়াসে রাখলে নিঃশেষিত অঞ্চলের বেধ বাড়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "একটি p - n সংযোগকে বিপরীত বায়াসে রাখলে → নিঃশেষিত অঞ্চলের বেধ বাড়ে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_34",
+      "type": "single",
+      "question": "ঝোঁক প্রদানকারী একটি p-n জাংশনের নিঃশেষিত অঞ্চলে কী থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেবলমাত্র মুক্ত ইলেকট্রন",
+        "b": "কেবলমাত্র আয়ন",
+        "c": "কেবলমাত্র হোল",
+        "d": "মুক্ত ইলেকট্রন ও হোল"
+      },
+      "answer": "b",
+      "explanation": "ঝোঁক প্রদানকারী একটি p-n জাংশনের নিঃশেষিত অঞ্চলে কেবলমাত্র আয়ন থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "ঝোঁক প্রদানকারী একটি p − n জাংশনের নিঃশেষিত অঞ্চলে থাকে → কেবলমাত্র আয়ন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_35",
+      "type": "single",
+      "question": "p-n জাংশন সংযোগস্থলে ডিপ্লেশন স্তর সৃষ্টির কারণ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তাপীয় বিয়োজন",
+        "b": "বহিঃভোল্টেজ প্রয়োগ",
+        "c": "আধান বাহকের ব্যাপন",
+        "d": "আধান বাহকের তাড়ন"
+      },
+      "answer": "c",
+      "explanation": "p-n জাংশন সংযোগস্থলে আধান বাহকের ব্যাপনের কারণে ডিপ্লেশন স্তরের সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "p − n জাংশন সংযোগস্থলে ডিপ্লেশন স্তরের সৃষ্টির কারণ হলো → আধান বাহকের ব্যাপন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_36",
+      "type": "single",
+      "question": "অর্ধপরিবাহী ডায়োডকে সম্মুখী বায়াস করলে নিঃশেষিত স্তর কী হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অসীম হয়",
+        "b": "বৃদ্ধি পায়",
+        "c": "অপরিবর্তিত থাকে",
+        "d": "হ্রাস পায়"
+      },
+      "answer": "d",
+      "explanation": "অর্ধপরিবাহী ডায়োডকে সম্মুখী বায়াস করলে নিঃশেষিত স্তর হ্রাস পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "অর্ধপরিবাহী ডায়োডকে সম্মুখী বায়াস করলে নিঃশেষিত স্তর → হ্রাস পায়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_37",
+      "type": "single",
+      "question": "বিপরীত বায়াসযুক্ত p-n সংযোগের রোধ কীরূপ হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অসীম",
+        "b": "শূন্য",
+        "c": "খুবই কম",
+        "d": "মধ্যম"
+      },
+      "answer": "a",
+      "explanation": "বিপরীত বায়াসযুক্ত p-n সংযোগের রোধ অসীম হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "বিপরীত বায়াসযুক্ত p − n সংযোগের রোধ → অসীম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_38",
+      "type": "single",
+      "question": "ফরোয়ার্ড বায়াস প্রয়োগের ফলে প্রবাহিত তড়িৎ প্রবাহের মান কোন মাত্রায় হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "nA মাত্রায়",
+        "b": "mA মাত্রায়",
+        "c": "kA মাত্রায়",
+        "d": "μA মাত্রায়"
+      },
+      "answer": "b",
+      "explanation": "ফরোয়ার্ড বায়াস প্রয়োগের ফলে প্রবাহিত তড়িৎ প্রবাহের মান mA মাত্রায় হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "ফরোয়ার্ড বায়াস প্রয়োগের ফলে প্রবাহিত তড়িৎ প্রবাহের মান → mA মাত্রায় হয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_39",
+      "type": "single",
+      "question": "সম্মুখবর্তী বায়াসের বহিঃবর্তনীতে তড়িৎ প্রবাহ উৎপন্ন হয় কিসের দ্বারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আয়নের দ্বারা",
+        "b": "শুধুমাত্র হোল দ্বারা",
+        "c": "শুধুমাত্র ইলেকট্রন দ্বারা",
+        "d": "ইলেকট্রন ও হোল দ্বারা"
+      },
+      "answer": "c",
+      "explanation": "সম্মুখবর্তী বায়াসের বহিঃবর্তনীতে তড়িৎ প্রবাহ উৎপন্ন হয় শুধুমাত্র ইলেকট্রন দ্বারা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "সম্মুখবর্তী বায়াসের বহিঃবর্তনীতে তড়িৎ প্রবাহ উৎপন্ন হয় → শুধুমাত্র ইলেকট্রন দ্বারা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_40",
+      "type": "multiple_completion",
+      "question": "রিভার্স বায়াসের জাংশন ডায়োডের অভ্যন্তরে তড়িৎ প্রবাহিত হয়—",
+      "statements": [
+        "i. ইলেকট্রনের জন্য",
+        "ii. হোলের জন্য",
+        "iii. প্রোটনের জন্য"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "রিভার্স বায়াসের জাংশন ডায়োডের অভ্যন্তরে ইলেকট্রন ও হোল উভয়ের জন্য তড়িৎ প্রবাহিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "রিভার্স বায়াসের জাংশন ডায়োডের অভ্যন্তরে তড়িৎ প্রবাহিত হয় → ইলেকট্রন ও হোল এর জন্য।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_41",
+      "type": "single",
+      "question": "রেকটিফায়ার সাধারণত কত ধরনের হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চার ধরনের",
+        "b": "পাঁচ ধরনের",
+        "c": "তিন ধরনের",
+        "d": "দুই ধরনের"
+      },
+      "answer": "d",
+      "explanation": "রেকটিফায়ার সাধারণত দুই ধরনের হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "রেকটিফায়ার সাধারণত → দুই ধরনের হয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_42",
+      "type": "single",
+      "question": "একটি ট্রান্সফরমার ও চারটি জাংশন ডায়োডের সাহায্যে পরিবর্তী প্রবাহকে পূর্ণ তরঙ্গ একমুখীকরণ পদ্ধতির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রিজ রেকটিফিকেশন",
+        "b": "বিবর্ধন পদ্ধতি",
+        "c": "অর্ধ-তরঙ্গ রেকটিফিকেশন",
+        "d": "ডোপিং পদ্ধতি"
+      },
+      "answer": "a",
+      "explanation": "একটি ট্রান্সফরমার ও চারটি জাংশন ডায়োডের সাহায্যে পরিবর্তী প্রবাহকে পূর্ণ তরঙ্গ একমুখীকরণ পদ্ধতির নাম ব্রিজ রেকটিফিকেশন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "একটি ট্রান্সফরমার ও চারটি জাংশন ডায়োডের সাহায্যে পরিবর্তী প্রবাহকে পূর্ণ তরঙ্গ একমুখীকরণ পদ্ধতির নাম → ব্রিজ রেকটিফিকেশন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_43",
+      "type": "single",
+      "question": "রেকটিফায়ার বর্তনীতে ব্যবহৃত ট্রান্সফরমারের গৌণ কুণ্ডলীর পাক সংখ্যা মুখ্য কুণ্ডলীর পাক সংখ্যা অপেক্ষা কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেশি",
+        "b": "কম",
+        "c": "সমান",
+        "d": "অসীম"
+      },
+      "answer": "b",
+      "explanation": "রেকটিফায়ার বর্তনীতে ব্যবহৃত ট্রান্সফরমারের গৌণ কুণ্ডলীর পাক সংখ্যা মুখ্য কুণ্ডলীর পাক সংখ্যা অপেক্ষা কম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "রেকটিফায়ার বর্তনীতে ব্যবহৃত ট্রান্সফরমারের গৌণ কুণ্ডলীর পাক সংখ্যা মুখ্য কুণ্ডলীর পাক সংখ্যা অপেক্ষা → কম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_44",
+      "type": "single",
+      "question": "p-n ডায়োডকে রেকটিফায়ার হিসেবে ব্যবহার করা হলে তড়িৎ প্রবাহ কীরূপ হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিপরীতমুখী হয়",
+        "b": "শূন্য হয়",
+        "c": "একমুখী হয়",
+        "d": "পরিবর্তী হয়"
+      },
+      "answer": "c",
+      "explanation": "p-n ডায়োডকে রেকটিফায়ার হিসেবে ব্যবহার করা হলে তড়িৎ প্রবাহ একমুখী হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "p-n ডায়োডকে রেক্টিফায়ার হিসাবে ব্যবহার করা হলে, তড়িৎ প্রবাহ → একমুখী হয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_45",
+      "type": "single",
+      "question": "p-n জাংশনে সম্মুখ ঝোঁক সৃষ্টি করতে কী করতে হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উভয় প্রান্ত ভূ-সংযুক্ত করতে হয়",
+        "b": "p-প্রান্তে ঋণাত্মক ভোল্টেজ প্রয়োগ করতে হয়",
+        "c": "n-প্রান্তে ধনাত্মক ভোল্টেজ প্রয়োগ করতে হয়",
+        "d": "p-প্রান্তে ধনাত্মক ভোল্টেজ প্রয়োগ করতে হয়"
+      },
+      "answer": "d",
+      "explanation": "p-n জাংশনে সম্মুখ ঝোঁক করতে p-প্রান্তে ধনাত্মক ভোল্টেজ প্রয়োগ করতে হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "p-n জাংশনে সম্মুখ ঝোঁক করতে → p-প্রান্তে ধনাত্মক ভোল্টেজ প্রয়োগ করতে হয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_46",
+      "type": "single",
+      "question": "অর্ধপরিবাহী ডায়োডকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেকটিফায়ার",
+        "b": "অ্যামপ্লিফায়ার",
+        "c": "স্পন্দক",
+        "d": "ইনভার্টার"
+      },
+      "answer": "a",
+      "explanation": "অর্ধপরিবাহী ডায়োডকে রেকটিফায়ার বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "অর্ধপরিবাহী ডায়োডকে বলা হয় → রেকটিফায়ার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_47",
+      "type": "single",
+      "question": "p-n জাংশন কখন অন্তরক হিসেবে কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভূ-সংযোগে",
+        "b": "বিমুখী ঝোঁকে",
+        "c": "তাপীয় সাম্যাবস্থায়",
+        "d": "সম্মুখী ঝোঁকে"
+      },
+      "answer": "b",
+      "explanation": "p-n জাংশনকে বিমুখী ঝোঁকে সংযুক্ত করা হলে তা অন্তরক হিসেবে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "p − n জাংশন অন্তরক হিসেবে কাজ করে যখন তা সংযুক্ত করা হয়- → বিমুখী ঝোঁকে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_48",
+      "type": "single",
+      "question": "রেকটিফায়ার হিসেবে ডায়োড কোন রূপান্তর ঘটায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলোক থেকে তড়িৎ",
+        "b": "ডিসি থেকে এসি",
+        "c": "এসি থেকে ডিসি",
+        "d": "তাপ থেকে তড়িৎ"
+      },
+      "answer": "c",
+      "explanation": "রেকটিফায়ার হিসেবে ডায়োড এসি থেকে ডিসি-তে রূপান্তর করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "রেকটিফায়ার হিসেবে ডায়োড রূপান্তর করে → এসি থেকে ডিসি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_49",
+      "type": "single",
+      "question": "বিমুখী ঝোঁকে ভোল্টেজ ক্রমশ বাড়তে থাকলে একটি বিশেষ ভোল্টেজে প্রবাহমাত্রা হঠাৎ খুব বেড়ে যায়; এই ভোল্টেজকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নী ভোল্টেজ",
+        "b": "সূচন ভোল্টেজ",
+        "c": "পীঠ বিভব",
+        "d": "জেনার ভোল্টেজ"
+      },
+      "answer": "d",
+      "explanation": "বিমুখী ঝোঁকে যে বিশেষ ভোল্টেজে প্রবাহমাত্রা হঠাৎ খুব বেড়ে যায় তাকে জেনার ভোল্টেজ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "বিমুখী ঝোঁকে ভোল্টেজ ক্রমশ বাড়তে থাকলে একটি বিশেষ ভোল্টেজে প্রবাহমাত্রা হঠাৎ খুব বেড়ে যায়, এই ভোল্টেজকে বলা হয় → জেনার ভোল্টেজ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_50",
+      "type": "single",
+      "question": "দুর্বল সংকেতকে বিবর্ধিত করে নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রানজিস্টর",
+        "b": "ক্যাপাসিটর",
+        "c": "আবেশক",
+        "d": "ডায়োড"
+      },
+      "answer": "a",
+      "explanation": "ট্রানজিস্টর দুর্বল সংকেতকে বিবর্ধিত করে।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "দুর্বল সংকেতকে বিবর্ধিত করে → ট্রানজিস্টর। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_51",
+      "type": "single",
+      "question": "ট্রানজিস্টরের কোন জাংশনে বিমুখী বায়াস প্রদান করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেবল নিঃসারক প্রান্তে",
+        "b": "পীঠ ও সংগ্রাহক জাংশনে",
+        "c": "নিঃসারক ও পীঠ জাংশনে",
+        "d": "নিঃসারক ও সংগ্রাহক জাংশনে"
+      },
+      "answer": "b",
+      "explanation": "ট্রানজিস্টরের পীঠ ও সংগ্রাহক জাংশনে বিমুখী বায়াস প্রদান করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "বিমুখী বায়াস প্রদান করা হয় → পীঠ ও সংগ্রাহক জাংশনে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_52",
+      "type": "single",
+      "question": "কমন এমিটার অ্যামপ্লিফায়ারে ইনপুট ও আউটপুট সিগন্যালের মধ্যকার দশা পার্থক্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0°",
+        "b": "90°",
+        "c": "180°",
+        "d": "360°"
+      },
+      "answer": "c",
+      "explanation": "কমন এমিটার অ্যামপ্লিফায়ারে ইনপুট ও আউটপুট সিগন্যালের মধ্যকার দশা পার্থক্য 180°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "কমন এমিটার অ্যামপ্লিফায়ারে ইনপুট ও আউটপুট সিগন্যালের মধ্যকার দশা পার্থক্য → 180°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_53",
+      "type": "single",
+      "question": "একটি p-n-p ট্রানজিস্টরের ডোপিং-এর ক্ষেত্রে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিঃসারকের তুলনায় সংগ্রাহকের ডোপিং-এর মাত্রা বেশি",
+        "b": "পীঠ ও নিঃসারকের ডোপিং-এর মাত্রা সমান",
+        "c": "নিঃসারকের তুলনায় পীঠের ডোপিং-এর মাত্রা বেশি",
+        "d": "সংগ্রাহকের তুলনায় নিঃসারকের ডোপিং-এর মাত্রা বেশি"
+      },
+      "answer": "d",
+      "explanation": "একটি p-n-p ট্রানজিস্টরের ক্ষেত্রে সংগ্রাহকের তুলনায় নিঃসারকের ডোপিং-এর মাত্রা বেশি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "একটি p - n - p ট্রানজিস্টরের ক্ষেত্রে → সংগ্রাহকের তুলনায় নিঃসারকের ডোপিং-এর মাত্রা বেশি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_54",
+      "type": "multiple_completion",
+      "question": "ট্রানজিস্টরের মৌলিক বিন্যাস হলো—",
+      "statements": [
+        "i. সাধারণ পীঠ বিন্যাস",
+        "ii. সাধারণ নিঃসারক বিন্যাস",
+        "iii. সাধারণ সংগ্রাহক বিন্যাস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ট্রানজিস্টরের মৌলিক বিন্যাস তিনটি: সাধারণ পীঠ, সাধারণ নিঃসারক ও সাধারণ সংগ্রাহক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "ট্রানজিস্টরের মৌলিক বিন্যাস → সাধারণ পীঠ, নিঃসারক ও সংগ্রাহক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_55",
+      "type": "single",
+      "question": "একটি ট্রানজিস্টরে কয়টি নিঃশেষিত স্তর থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুইটি",
+        "b": "একটি",
+        "c": "তিনটি",
+        "d": "চারটি"
+      },
+      "answer": "a",
+      "explanation": "একটি ট্রানজিস্টরে দুইটি নিঃশেষিত স্তর থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "একটি ট্রানজিস্টরে নিঃশেষিত স্তর থাকে → দুইটি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_56",
+      "type": "single",
+      "question": "একটি ট্রানজিস্টরের কমন এমিটার বিন্যাসের ক্ষেত্রে প্রবাহ লাভ β-এর জন্য কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "β = 1",
+        "b": "β > 1",
+        "c": "β = 0",
+        "d": "β < 1"
+      },
+      "answer": "b",
+      "explanation": "একটি ট্রানজিস্টরের কমন এমিটার বিন্যাসের ক্ষেত্রে প্রবাহ লাভ β > 1 হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "একটি ট্রানজিস্টরের কমন এমিটার বিন্যাসের ক্ষেত্রে প্রবাহ লাভ β এর জন্য সঠিক → β > 1.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_57",
+      "type": "single",
+      "question": "ট্রানজিস্টরের কারেন্ট বিবর্ধক গুণক α-এর সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ΔI_B/ΔI_E",
+        "b": "ΔI_E/ΔI_C",
+        "c": "ΔI_C/ΔI_E",
+        "d": "ΔI_C/ΔI_B"
+      },
+      "answer": "c",
+      "explanation": "ট্রানজিস্টরের কারেন্ট বিবর্ধক গুণক α = ΔI_C/ΔI_E।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "ট্রানজিস্টরের কারেন্ট বিবর্ধক গুণক, α → ΔI_C/ΔI_E.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_58",
+      "type": "single",
+      "question": "ট্রানজিস্টরে নিঃসারককে পীঠের সাপেক্ষে কীভাবে সংযোগ দেওয়া হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিমুখী বায়াস হিসেবে",
+        "b": "অন্তরক হিসেবে",
+        "c": "ভূ-সংযোগ হিসেবে",
+        "d": "সম্মুখী বায়াস হিসেবে"
+      },
+      "answer": "d",
+      "explanation": "নিঃসারককে পীঠের সাপেক্ষে সম্মুখী বায়াস হিসেবে সংযোগ দেওয়া হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "নিঃসারককে পীঠের সাপেক্ষে সংযোগ দেওয়া হয় → সম্মুখী বায়াস হিসেবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_59",
+      "type": "single",
+      "question": "ট্রানজিস্টরের কোন অংশে বেশি পরিমাণে ডোপিং করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এমিটার অংশে",
+        "b": "কালেক্টর অংশে",
+        "c": "জাংশন অংশে",
+        "d": "বেস অংশে"
+      },
+      "answer": "a",
+      "explanation": "ট্রানজিস্টরের এমিটার অংশে সবচেয়ে বেশি পরিমাণে ডোপিং করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 64,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "ট্রানজিস্টরের বেশি পরিমাণে ডোপিং করা হয় → এমিটার অংশে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_60",
+      "type": "single",
+      "question": "ট্রানজিস্টরকে অ্যামপ্লিফায়ার হিসেবে ব্যবহারের সময় এমিটারকে কীভাবে রাখা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভূ-সংযুক্ত",
+        "b": "সম্মুখ বায়াসযুক্ত",
+        "c": "বিমুখী বায়াসযুক্ত",
+        "d": "বায়াসবিহীন"
+      },
+      "answer": "b",
+      "explanation": "ট্রানজিস্টরকে অ্যামপ্লিফায়ার হিসেবে ব্যবহারের সময় এমিটারকে সম্মুখ বায়াসযুক্ত রাখা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "ট্রানজিস্টরকে অ্যামপ্লিফায়ার হিসেবে ব্যবহারের সময় এমিটারকে রাখা হয় → সম্মুখ বায়াসযুক্ত।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_61",
+      "type": "single",
+      "question": "ট্রানজিস্টরের কোন প্রাথমিক বর্তনীটি সবচেয়ে কার্যকরী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কমন বেস",
+        "b": "কমন কালেক্টর",
+        "c": "কমন এমিটার",
+        "d": "ব্রিজ রেকটিফায়ার"
+      },
+      "answer": "c",
+      "explanation": "ট্রানজিস্টরের প্রাথমিক বর্তনীগুলোর মধ্যে কমন এমিটার সবচেয়ে কার্যকরী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "যে প্রাথমিক বর্তনীটি সবচেয়ে কার্যকরী → কমন এমিটার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_62",
+      "type": "single",
+      "question": "কোন অ্যামপ্লিফায়ারে ভোল্টেজ গেইন ও পাওয়ার গেইন সবচেয়ে বেশি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাধারণ সংগ্রাহক অ্যামপ্লিফায়ারে",
+        "b": "সাধারণ গেট অ্যামপ্লিফায়ারে",
+        "c": "সাধারণ পীঠ অ্যামপ্লিফায়ারে",
+        "d": "সাধারণ নিঃসারক অ্যামপ্লিফায়ারে"
+      },
+      "answer": "d",
+      "explanation": "সাধারণ নিঃসারক অ্যামপ্লিফায়ারে ভোল্টেজ গেইন ও পাওয়ার গেইন সবচেয়ে বেশি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "ভোল্টেজ গেইন ও পাওয়ার গেইন সবচেয়ে বেশি → সাধারণ নিঃসারক অ্যামপ্লিফায়ারে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_63",
+      "type": "single",
+      "question": "সিলিকন ট্রানজিস্টরের “কাট অফ” অবস্থায় পীঠ বিভবের মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.7 V",
+        "b": "6.0 V",
+        "c": "0.3 V",
+        "d": "1.1 V"
+      },
+      "answer": "a",
+      "explanation": "সিলিকন ট্রানজিস্টরের “কাট অফ” অবস্থায় পীঠ বিভবের মান 0.7 V।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "সিলিকন ট্রানজিস্টরের “কাট অফ” অবস্থায় পীঠ বিভবের মান → 0.7 V",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_64",
+      "type": "single",
+      "question": "ট্রানজিস্টরের প্রবাহ লাভ (β) ও প্রবাহ বিবর্ধক গুণকের (α) মধ্যে সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "β = α/(1+α)",
+        "b": "β = α/(1−α)",
+        "c": "β = (1−α)/α",
+        "d": "β = α(1−α)"
+      },
+      "answer": "b",
+      "explanation": "ট্রানজিস্টরের প্রবাহ লাভ ও প্রবাহ বিবর্ধক গুণকের মধ্যে সম্পর্ক হলো β = α/(1−α)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "ট্রানজিস্টরের প্রবাহ লাভ ও প্রবাহ বিবর্ধক গুণকের মধ্যে সম্পর্ক → β = α/(1−α).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_65",
+      "type": "single",
+      "question": "ট্রানজিস্টরের সবচেয়ে কম ডোপায়িত অঞ্চল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কালেক্টর",
+        "b": "নিঃশেষিত স্তর",
+        "c": "বেস",
+        "d": "এমিটার"
+      },
+      "answer": "c",
+      "explanation": "ট্রানজিস্টরের সবচেয়ে কম ডোপায়িত অঞ্চল হলো বেস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "ট্রানজিস্টরের সবচেয়ে কম ডোপায়িত অঞ্চল হলো → বেস।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_66",
+      "type": "multiple_completion",
+      "question": "ট্রানজিস্টরকে ব্যবহার করা যায়—",
+      "statements": [
+        "i. অ্যামপ্লিফায়ার হিসেবে",
+        "ii. সুইচ হিসেবে",
+        "iii. রেকটিফায়ার হিসেবে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ট্রানজিস্টরকে অ্যামপ্লিফায়ার ও সুইচ হিসেবে ব্যবহার করা যায়; রেকটিফায়ার হিসেবে ডায়োড ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "ট্রানজিস্টরকে ব্যবহার করা যায় → অ্যামপ্লিফায়ার ও সুইচ হিসেবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_67",
+      "type": "single",
+      "question": "ডেসিমেল সংখ্যা পদ্ধতিতে মোট কয়টি ডিজিট থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২টি",
+        "b": "৮টি",
+        "c": "১৬টি",
+        "d": "১০টি"
+      },
+      "answer": "d",
+      "explanation": "ডেসিমেল সংখ্যা পদ্ধতিতে ১০টি ডিজিট থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "ডেসিমেল সংখ্যা পদ্ধতিতে ডিজিট → ১০টি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_68",
+      "type": "single",
+      "question": "0.3789 সংখ্যাটির সব থেকে কম তাৎপর্যপূর্ণ অঙ্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "9",
+        "b": "3",
+        "c": "7",
+        "d": "0"
+      },
+      "answer": "a",
+      "explanation": "0.3789 সংখ্যাটির সব থেকে কম তাৎপর্যপূর্ণ সংখ্যা হলো 9।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "0.3789 সংখ্যাটির সব থেকে কম তাৎপর্যপূর্ণ সংখ্যা হলো → 9.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_69",
+      "type": "single",
+      "question": "4 বিট নাম্বারে প্রকাশিত সর্বোচ্চ সংখ্যাটি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "16",
+        "b": "15",
+        "c": "7",
+        "d": "8"
+      },
+      "answer": "b",
+      "explanation": "4 বিট নাম্বারে সর্বোচ্চ সংখ্যাটি হলো 15।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "4 বিট নাম্বারে সর্বোচ্চ সংখ্যাটি → 15.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_70",
+      "type": "single",
+      "question": "বুলিয়ান বীজগণিত অনুযায়ী 0̅-এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0",
+        "b": "−1",
+        "c": "1",
+        "d": "∞"
+      },
+      "answer": "c",
+      "explanation": "বুলিয়ান বীজগণিত অনুযায়ী 0̅-এর মান 1।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "বুলিয়ান বীজগণিত অনুযায়ী 0̅ এর মান → 1.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_71",
+      "type": "single",
+      "question": "বাইনারি পদ্ধতিতে কয়টি লজিক অবস্থা থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আটটি",
+        "b": "দশটি",
+        "c": "তিনটি",
+        "d": "দুটি"
+      },
+      "answer": "d",
+      "explanation": "বাইনারি পদ্ধতিতে লজিক অবস্থা দুটি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "বাইনারি পদ্ধতিতে লজিক অবস্থা → দুটি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_72",
+      "type": "multiple_completion",
+      "question": "NAND গেট তৈরি হয় যে গেটগুলোর সমন্বয়ে—",
+      "statements": [
+        "i. AND গেট",
+        "ii. OR গেট",
+        "iii. NOT গেট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "AND এবং NOT গেটের সমন্বয়ে NAND গেট তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "AND এবং NOT গেটের সমন্বয়ে তৈরি → NAND.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_73",
+      "type": "single",
+      "question": "নিচের কোন গেটে সকল ইনপুট 1 হলে আউটপুট 1 হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "AND গেটে",
+        "b": "NAND গেটে",
+        "c": "NOR গেটে",
+        "d": "XOR গেটে"
+      },
+      "answer": "a",
+      "explanation": "সকল ইনপুট 1 হলে কেবল AND গেটে আউটপুট 1 হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "সকল ইনপুট 1 হলে আউটপুট 1 হয় → AND গেটে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_74",
+      "type": "single",
+      "question": "AND গেইট কিসের জন্য ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যৌক্তিক পূরকের জন্য",
+        "b": "যৌক্তিক গুণের জন্য",
+        "c": "যৌক্তিক বিয়োগের জন্য",
+        "d": "যৌক্তিক যোগের জন্য"
+      },
+      "answer": "b",
+      "explanation": "AND গেইট যৌক্তিক গুণের জন্য ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "AND গেইট ব্যবহৃত হয় → যৌক্তিক গুণের জন্য।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_75",
+      "type": "multiple_completion",
+      "question": "মৌলিক লজিক গেইট হলো—",
+      "statements": [
+        "i. AND",
+        "ii. OR",
+        "iii. NOT"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মৌলিক লজিক গেইট তিনটি: AND, OR ও NOT।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "মৌলিক গেইট → AND, OR, NOT.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_76",
+      "type": "multiple_completion",
+      "question": "NOR গেইট তৈরি হয়—",
+      "statements": [
+        "i. AND গেইট দিয়ে",
+        "ii. OR গেইট দিয়ে",
+        "iii. NOT গেইট দিয়ে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "OR এবং NOT গেইট দিয়ে NOR গেইট তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "OR এবং NOT গেইট দিয়ে তৈরি → NOR.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_77",
+      "type": "multiple_completion",
+      "question": "সার্বজনীন গেট বলা হয়—",
+      "statements": [
+        "i. XOR গেটকে",
+        "ii. NOR গেটকে",
+        "iii. NAND গেটকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "NOR ও NAND এই দুটি গেটকে সার্বজনীন গেট বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "সার্বজনীন গেট বলে → NOR ও NAND দুটি গেটকে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_78",
+      "type": "single",
+      "question": "1 Byte সমান কত Bit?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "16 Bit",
+        "b": "2 Bit",
+        "c": "8 Bit",
+        "d": "4 Bit"
+      },
+      "answer": "c",
+      "explanation": "1 Byte সমান 8 Bit।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "1Byte → 8 Bit.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_79",
+      "type": "single",
+      "question": "সবচেয়ে সরলতম গণনা পদ্ধতি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অক্টাল",
+        "b": "ডেসিমেল",
+        "c": "হেক্সাডেসিমেল",
+        "d": "বাইনারি"
+      },
+      "answer": "d",
+      "explanation": "সরলতম গণনা পদ্ধতি হলো বাইনারি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "সরলতম গণনা পদ্ধতি → বাইনারি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_80",
+      "type": "single",
+      "question": "1 kilobyte সমান কত Byte?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1024 Byte",
+        "b": "1000 Byte",
+        "c": "2048 Byte",
+        "d": "512 Byte"
+      },
+      "answer": "a",
+      "explanation": "1 kilobyte সমান 1024 Byte।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "1 kilobyte → 1024 Byte.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_81",
+      "type": "single",
+      "question": "ছোট-বড় প্রায় সকল কম্পিউটারে নিচের কোন গণনা পদ্ধতি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টার্নারি গণনা পদ্ধতি",
+        "b": "হেক্সাডেসিমেল গণনা পদ্ধতি",
+        "c": "অক্টাল গণনা পদ্ধতি",
+        "d": "ডেসিমেল গণনা পদ্ধতি"
+      },
+      "answer": "b",
+      "explanation": "ছোট-বড় প্রায় সকল কম্পিউটারে হেক্সাডেসিমেল গণনা পদ্ধতি ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "ছোট বড় প্রায় সকল কম্পিউটারে ব্যবহৃত হয় → হেক্সাডেসিমেল গণনা পদ্ধতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_82",
+      "type": "single",
+      "question": "কোন গেটে ইনপুট ও আউটপুট লাইন সমান থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "AND গেটে",
+        "b": "OR গেটে",
+        "c": "NOT গেটে",
+        "d": "NAND গেটে"
+      },
+      "answer": "c",
+      "explanation": "NOT গেটে ইনপুট ও আউটপুট লাইন সমান থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "ইনপুট ও আউটপুট লাইন সমান থাকে → NOT গেটে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_83",
+      "type": "single",
+      "question": "নিচের কোন গেটে কেবল একটি ইনপুট ও একটি আউটপুট থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "NOR গেটে",
+        "b": "XOR গেটে",
+        "c": "AND গেটে",
+        "d": "NOT গেটে"
+      },
+      "answer": "d",
+      "explanation": "NOT গেটে একটি ইনপুট ও একটি আউটপুট থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "একটি ইনপুট ও একটি আউটপুট থাকে → NOT গেটে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_84",
+      "type": "single",
+      "question": "মৌলিক লজিক গেট কত ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তিন ধরনের",
+        "b": "পাঁচ ধরনের",
+        "c": "দুই ধরনের",
+        "d": "চার ধরনের"
+      },
+      "answer": "a",
+      "explanation": "মৌলিক লজিক গেট তিন ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "মৌলিক লজিক গেট → তিন ধরনের।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_85",
+      "type": "single",
+      "question": "Si-এর নিঃশেষিত অঞ্চলের বিভব পার্থক্য কত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.2V − 0.3V",
+        "b": "0.6V − 0.7V",
+        "c": "1.1V − 1.5V",
+        "d": "6.0V − 7.0V"
+      },
+      "answer": "b",
+      "explanation": "Si-এর নিঃশেষিত অঞ্চলের বিভব পার্থক্য হয় 0.6V − 0.7V।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "Si এর নিঃশেষিত অঞ্চলের বিভব পার্থক্য হয় → 0.6V − 0.7V.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_86",
+      "type": "single",
+      "question": "Ge-এর নিঃশেষিত অঞ্চলের বিভব পার্থক্য কত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.9V − 1.1V",
+        "b": "1.5V − 2.0V",
+        "c": "0.2V − 0.3V",
+        "d": "0.6V − 0.7V"
+      },
+      "answer": "c",
+      "explanation": "Ge-এর নিঃশেষিত অঞ্চলের বিভব পার্থক্য হয় 0.2V − 0.3V।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "Ge এর নিঃশেষিত অঞ্চলের বিভব পার্থক্য হয় → 0.2V − 0.3V.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_87",
+      "type": "single",
+      "question": "Si-এর ক্ষেত্রে ক্ষরণ কারেন্টের (Current) মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 A",
+        "b": "1 mA",
+        "c": "10 mA",
+        "d": "1 μA"
+      },
+      "answer": "d",
+      "explanation": "Si-এর ক্ষেত্রে ক্ষরণ কারেন্ট হলো 1 μA।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "Si এর ক্ষেত্রে ক্ষরণ Current → 1 μA.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_88",
+      "type": "single",
+      "question": "একটি নির্দিষ্ট তাপমাত্রা পাল্লায় পানির রোধ তাপমাত্রা বৃদ্ধির সাথে কীভাবে পরিবর্তিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হ্রাস পায়",
+        "b": "বৃদ্ধি পায়",
+        "c": "অপরিবর্তিত থাকে",
+        "d": "প্রথমে বাড়ে পরে কমে"
+      },
+      "answer": "a",
+      "explanation": "একটি নির্দিষ্ট তাপমাত্রা পাল্লায় পানির রোধ তাপমাত্রা বৃদ্ধির সাথে হ্রাস পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "একটি নির্দিষ্ট তাপমাত্রা পাল্লায় পানির রোধ তাপমাত্রা বৃদ্ধির সাথে → হ্রাস পায়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_89",
+      "type": "single",
+      "question": "যোজন ব্যান্ড ও পরিবহন ব্যান্ডের ইলেকট্রন সংখ্যা সমান থাকে কোন পদার্থে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অন্তরকে",
+        "b": "পরিবাহীতে",
+        "c": "অপরিবাহীতে",
+        "d": "অর্ধপরিবাহীতে"
+      },
+      "answer": "b",
+      "explanation": "যোজন ব্যান্ড ও পরিবহন ব্যান্ডের ইলেকট্রন সংখ্যা সমান থাকে পরিবাহীতে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "যোজন ব্যান্ড ও পরিবহন ব্যান্ডের ইলেকট্রন সংখ্যা সমান থাকে → পরিবাহীতে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_90",
+      "type": "multiple_completion",
+      "question": "n-টাইপ অর্ধপরিবাহী তৈরিতে ব্যবহৃত পর্যায় সারণির পঞ্চযোজী মৌল হলো—",
+      "statements": [
+        "i. অ্যান্টিমনি",
+        "ii. আর্সেনিক",
+        "iii. বিসমাথ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "পর্যায় সারণির পঞ্চযোজী মৌল অ্যান্টিমনি, আর্সেনিক ও বিসমাথ ব্যবহার করে n-টাইপ অর্ধপরিবাহী পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "n-টাইপ অর্ধপরিবাহী পাওয়া যায় পর্যায় সারণির → অ্যান্টিমনি, আর্সেনিক, বিসমাথ ব্যবহার করে (পঞ্চযোজী)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_91",
+      "type": "multiple_completion",
+      "question": "p-টাইপ অর্ধপরিবাহী প্রস্তুত করা হয় যে ত্রিযোজী মৌল দ্বারা—",
+      "statements": [
+        "i. গ্যালিয়াম",
+        "ii. আর্সেনিক",
+        "iii. অ্যালুমিনিয়াম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ত্রিযোজী মৌল গ্যালিয়াম ও অ্যালুমিনিয়াম দ্বারা p-টাইপ অর্ধপরিবাহী প্রস্তুত করা হয়; আর্সেনিক হলো পঞ্চযোজী মৌল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "p-টাইপ অর্ধপরিবাহী প্রস্তুত করা হয় → গ্যালিয়াম, অ্যালুমিনিয়াম দ্বারা। (ত্রিযোজী)",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_92",
+      "type": "single",
+      "question": "অক্টাল সংখ্যা পদ্ধতির ভিত্তি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10",
+        "b": "16",
+        "c": "8",
+        "d": "2"
+      },
+      "answer": "c",
+      "explanation": "অক্টাল সংখ্যা পদ্ধতির ভিত্তি 8।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "অক্টাল সংখ্যা পদ্ধতির ভিত্তি → 8.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_93",
+      "type": "single",
+      "question": "লজিক বর্তনীর সংক্ষিপ্ততম তুল্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "NOR গেইট",
+        "b": "AND গেইট",
+        "c": "NAND গেইট",
+        "d": "XOR গেইট"
+      },
+      "answer": "d",
+      "explanation": "লজিক বর্তনীর সংক্ষিপ্ততম তুল্য হলো XOR গেইট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "লজিক বর্তনীর সংক্ষিপ্ততম তুল্য → XOR গেইট।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_94",
+      "type": "single",
+      "question": "Y = A̅⊕̅B̅ এটি কোন লজিক গেটের আউটপুট ফাংশন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "X-NOR",
+        "b": "X-OR",
+        "c": "NAND",
+        "d": "NOR"
+      },
+      "answer": "a",
+      "explanation": "Y = A̅⊕̅B̅ হলো X-NOR লজিক গেটের আউটপুট ফাংশন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "Y = A̅⊕̅B̅ এটি কোন লজিক গেটের আউটপুট ফাংশন → X-NOR.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_95",
+      "type": "single",
+      "question": "অন্তরক পদার্থের আপেক্ষিক রোধ কোন ক্রমের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻⁵ Ω-m",
+        "b": "10¹² Ω-m",
+        "c": "10⁸ Ω-m",
+        "d": "10⁻⁸ Ω-m"
+      },
+      "answer": "b",
+      "explanation": "অন্তরক পদার্থের আপেক্ষিক রোধ 10¹² Ω-m ক্রমের হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "অন্তরক পদার্থের আপেক্ষিক রোধ → 10¹² Ω-m ক্রমের।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_96",
+      "type": "single",
+      "question": "অন্তরকে যোজন ব্যান্ড ও পরিবহন ব্যান্ডের মধ্যবর্তী নিষিদ্ধ শক্তি ব্যবধানের ক্রম কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.1 eV",
+        "b": "0 eV",
+        "c": "6.0 eV",
+        "d": "0.7 eV"
+      },
+      "answer": "c",
+      "explanation": "অন্তরকে যোজন ব্যান্ড ও পরিবহন ব্যান্ডের মধ্যবর্তী নিষিদ্ধ শক্তি ব্যবধানের ক্রম 6.0 eV।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "অন্তরকে যোজন ব্যান্ড ও পরিবহন ব্যান্ডের মধ্যবর্তী নিষিদ্ধ শক্তি ব্যবধানের ক্রম → 6.0 eV.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_97",
+      "type": "single",
+      "question": "LED নিচের কোনটি নিঃসরণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "X-ray",
+        "b": "Gamma ray",
+        "c": "Alpha particle",
+        "d": "Visible light"
+      },
+      "answer": "d",
+      "explanation": "LED দৃশ্যমান আলো (Visible light) নিঃসরণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "LED নিঃসরণ করে → Visible light.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_98",
+      "type": "single",
+      "question": "কোনো ট্রানজিস্টরে পীঠ (Base) হলো—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একটি বহির্জাত অর্ধপরিবাহী",
+        "b": "একটি পরিবাহী",
+        "c": "একটি অন্তরক",
+        "d": "একটি বিশুদ্ধ অর্ধপরিবাহী"
+      },
+      "answer": "a",
+      "explanation": "কোনো ট্রানজিস্টরে পীঠ হচ্ছে একটি বহির্জাত অর্ধপরিবাহী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "কোনো ট্রানজিস্টরে পীঠ হচ্ছে- → একটি বহির্জাত অর্ধপরিবাহী।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_99",
+      "type": "single",
+      "question": "একটি ট্রানজিস্টরের পীঠ খুব সংকীর্ণ করা হয় কেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেস কারেন্টের মান সর্বোচ্চ হয়",
+        "b": "অধিকাংশ আধান বাহক সংগ্রাহকে চলে যেতে পারে",
+        "c": "অধিকাংশ আধান বাহক পীঠে থেকে যেতে পারে",
+        "d": "সমস্ত আধান বাহক নিঃসারকে ফিরে আসতে পারে"
+      },
+      "answer": "b",
+      "explanation": "একটি ট্রানজিস্টরের পীঠ খুব সংকীর্ণ করা হয় যাতে অধিকাংশ আধান বাহক সংগ্রাহকে চলে যেতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "একটি ট্রানজিস্টরের পীঠ খুব সংকীর্ণ করা হয় যাতে করে → অধিকাংশ আধান বাহক সংগ্রাহকে চলে যেতে পারে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_100",
+      "type": "single",
+      "question": "সূর্য কিরণের মাধ্যমে আলোক শক্তিকে তড়িৎ শক্তিতে রূপান্তরিত করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জেনার ডায়োড",
+        "b": "LED",
+        "c": "সৌর কোষ",
+        "d": "ট্রানজিস্টর"
+      },
+      "answer": "c",
+      "explanation": "সৌর কোষ সূর্য কিরণের মাধ্যমে আলোক শক্তিকে তড়িৎ শক্তিতে রূপান্তরিত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "সূর্য কিরণের মাধ্যমে আলোক শক্তিকে তড়িৎ শক্তিতে রূপান্তরিত করে → সৌর কোষ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_101",
+      "type": "single",
+      "question": "I_E-এর সামান্য পরিবর্তনের জন্য I_C-এর যে পরিবর্তন হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভোল্টেজ গেইন",
+        "b": "পাওয়ার গেইন",
+        "c": "প্রবাহ লাভ",
+        "d": "প্রবাহ বিবর্ধন গুণক"
+      },
+      "answer": "d",
+      "explanation": "I_E-এর সামান্য পরিবর্তনের জন্য I_C-এর যে পরিবর্তন হয় তাকে প্রবাহ বিবর্ধন গুণক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "I_E এর সামান্য পরিবর্তনের জন্য I_C এর যে পরিবর্তন হয় তাকে বলে → প্রবাহ বিবর্ধন গুণক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_102",
+      "type": "single",
+      "question": "কোন গেইটের ইনপুটে বিজোড় সংখ্যক 1 হলে আউটপুট 1 হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "X-OR গেইটে",
+        "b": "NOR গেইটে",
+        "c": "X-NOR গেইটে",
+        "d": "NAND গেইটে"
+      },
+      "answer": "a",
+      "explanation": "ইনপুটে বিজোড় সংখ্যক 1 হলে X-OR গেইটে আউটপুট 1 হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "ইনপুটে বিজোড় সংখ্যক 1 হলে আউটপুট 1 হয় → X-OR গেইটে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_103",
+      "type": "single",
+      "question": "একটি সমন্বিত বর্তনীতে (IC) নিচের কোনটি অনুপস্থিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডায়োড",
+        "b": "আবেশক",
+        "c": "ট্রানজিস্টর",
+        "d": "রোধক"
+      },
+      "answer": "b",
+      "explanation": "একটি সমন্বিত বর্তনীতে আবেশক অনুপস্থিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "একটি সমন্বিত বর্তনীতে অনুপস্থিত → আবেশক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_104",
+      "type": "single",
+      "question": "ট্রানজিস্টরের মৌলিক বিন্যাস কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪টি",
+        "b": "৬টি",
+        "c": "৩টি",
+        "d": "২টি"
+      },
+      "answer": "c",
+      "explanation": "ট্রানজিস্টরের মৌলিক বিন্যাস ৩টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "ট্রানজিস্টরের মৌলিক বিন্যাস → ৩টি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_105",
+      "type": "single",
+      "question": "একটি ট্রানজিস্টরের মূল ব্যবহার কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আবেশক হিসেবে",
+        "b": "রেকটিফায়ার হিসেবে",
+        "c": "ধারক হিসেবে",
+        "d": "স্পন্দক হিসেবে"
+      },
+      "answer": "d",
+      "explanation": "একটি ট্রানজিস্টরের মূল ব্যবহার হলো স্পন্দক হিসেবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "একটি ট্রানজিস্টরের মূল ব্যবহার হলো → স্পন্দক হিসেবে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_106",
+      "type": "single",
+      "question": "বুলিয়ান বীজগণিত অনুযায়ী A̅+̅B̅-এর মান কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "A̅. B̅",
+        "b": "A + B",
+        "c": "A . B",
+        "d": "A̅ + B̅"
+      },
+      "answer": "a",
+      "explanation": "বুলিয়ান বীজগণিত অনুযায়ী A̅+̅B̅-এর মান হলো A̅. B̅।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "বুলিয়ান বীজগণিত অনুযায়ী A̅+̅B̅ এর মান → A̅. B̅",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_107",
+      "type": "single",
+      "question": "মেমোরি পরিমাপের ক্ষুদ্রতম একক কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কিলোবাইট",
+        "b": "বিট",
+        "c": "নিবল",
+        "d": "বাইট"
+      },
+      "answer": "b",
+      "explanation": "মেমোরি পরিমাপের ক্ষুদ্রতম একক হলো বিট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "মেমোরি পরিমাপের ক্ষুদ্রতম একক → বিট।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_108",
+      "type": "single",
+      "question": "লজিক গেটের আইসিগুলোর বায়াসিং প্রান্ত কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪টি",
+        "b": "১টি",
+        "c": "২টি",
+        "d": "৩টি"
+      },
+      "answer": "c",
+      "explanation": "লজিক গেটের আইসিগুলোর বায়াসিং প্রান্ত ২টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "লজিক গেটের আইসিগুলোর বায়াসিং প্রান্ত → ২টি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_109",
+      "type": "single",
+      "question": "হীরক নিচের কোন ধরনের পদার্থ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরিবাহী",
+        "b": "অর্ধপরিবাহী",
+        "c": "অতিপরিবাহী",
+        "d": "অন্তরক"
+      },
+      "answer": "d",
+      "explanation": "হীরক একটি অন্তরক পদার্থ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "হীরক একটি → অন্তরক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_110",
+      "type": "single",
+      "question": "কোনো p-n জাংশনে 0.2 V বিভব পার্থক্য পরিবর্তনের জন্য 5 mA বিদ্যুৎ প্রবাহের পরিবর্তন পাওয়া গেল। জাংশনের রোধ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "40Ω",
+        "b": "4Ω",
+        "c": "400Ω",
+        "d": "1Ω"
+      },
+      "answer": "a",
+      "explanation": "জাংশনের রোধ, R = ΔV/ΔI = 0.2/(5 × 10⁻³) ∴ R = 40Ω।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "কোনো p − n জাংশনে 0.2V বিভবপার্থক্য পরিবর্তনের জন্য 5mA বিদ্যুৎ প্রবাহের পরিবর্তন পাওয়া গেল। জাংশনের রোধ → জাংশনের রোধ, R = ΔV/ΔI বা, R = 0.2/(5×10⁻³) ∴ R = 40Ω",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_111",
+      "type": "single",
+      "question": "একটি ট্রানজিস্টরের ক্ষেত্রে α = 0.95 এবং I_E = 1 mA হলে β-এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "95",
+        "b": "1.9",
+        "c": "19",
+        "d": "20"
+      },
+      "answer": "c",
+      "explanation": "I_C = α × I_E = 0.95 × 1 = 0.95 mA। আবার, I_B = I_E − I_C = 1 − 0.95 = 0.05 mA। ∴ β = 0.95/0.05 = 19।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "একটি ট্রানজিস্টরের ক্ষেত্রে α = 0.95 এবং I_E = 1 mA হলে β এর মান → I_C = α × I_E = 0.95 × 1 = 0.95 mA আবার, I_B = I_E − I_C = 1 − 0.95 = 0.05 mA ∴ β = 0.95/0.05 = 19",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_112",
+      "type": "multiple_completion",
+      "question": "কোনো কমন বেস ট্রানজিস্টরে বেস কারেন্ট ও অ্যামিটার কারেন্ট যথাক্রমে 5 × 10⁻⁴ A ও 10⁻³ A হলে—",
+      "statements": [
+        "i. কালেক্টর কারেন্ট 5 × 10⁻⁴ A",
+        "ii. কারেন্ট গেইন ফ্যাক্টর α = 0.5",
+        "iii. কারেন্ট গেইন ফ্যাক্টর α = 2"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "I_E = I_B + I_C ⇒ I_C = I_E − I_B = 10⁻³ − 5 × 10⁻⁴ = 5 × 10⁻⁴ A এবং α = I_C/I_E = (5 × 10⁻⁴)/10⁻³ = 0.5।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "কোনো কমন বেস ট্রানজিস্টরে বেস কারেন্ট ও অ্যামিটার কারেন্ট যথাক্রমে 5 × 10⁻⁴A ও 10⁻³ A। কালেক্টর কারেন্ট ও কারেন্ট গেইন ফ্যাক্টর α → I_E = I_B + I_C ⇒ I_C = I_E − I_B = 10⁻³ − 5 × 10⁻⁴ = 5 × 10⁻⁴A α = I_C/I_E = (5×10⁻⁴)/10⁻³ = 0.5.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_113",
+      "type": "single",
+      "question": "একটি ট্রানজিস্টর বর্তনীতে এমিটার কারেন্ট 2 mA এবং বেইজ কারেন্ট 20 μA পাওয়া গেল। প্রবাহ বিবর্ধন গুণক (β)-এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "9.9",
+        "b": "100",
+        "c": "0.99",
+        "d": "99"
+      },
+      "answer": "d",
+      "explanation": "I_C = I_E − I_B = (2 − 0.02) mA = 1.98 mA। ∴ β = I_C/I_B = (1.98 mA)/(0.02 mA) = 99।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 65,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "একটি ট্রানজিস্টর বর্তনীতে এমিটার কারেন্ট 2mA এবং বেইজ কারেন্ট 20μA পাওয়া গেল। প্রবাহ বিবর্ধন গুণক (β) এর মান → I_C = I_E − I_B = (2 − 0.02)mA = 1.98 mA ∴ β = I_C/I_B = (1.98 mA)/(0.02 mA) = 99.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_T01",
+      "type": "multiple_completion",
+      "question": "অর্ধপরিবাহীর বৈশিষ্ট্যের ক্ষেত্রে—",
+      "statements": [
+        "i. তাপমাত্রা বাড়লে রোধ কমে",
+        "ii. তাপমাত্রা বাড়লে পরিবাহিতা কমে",
+        "iii. অপদ্রব্য মেশালে তড়িৎ পরিবাহিতাঙ্ক বাড়ে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "অর্ধপরিবাহীর তাপমাত্রা বাড়লে রোধ কমে ও পরিবাহিতা বাড়ে এবং অপদ্রব্য মেশালে তড়িৎ পরিবাহিতাঙ্ক বাড়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 66,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "অর্ধপরিবাহীর তাপমাত্রা বাড়লে → রোধ কমে, পরিবাহিতা বাড়ে। অপদ্রব্য মেশালে → তড়িৎ পরিবাহিতাঙ্ক বাড়ে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_T02",
+      "type": "multiple_completion",
+      "question": "নিষিদ্ধ শক্তি ব্যান্ডের ক্ষেত্রে—",
+      "statements": [
+        "i. অর্ধপরিবাহী = 6 eV",
+        "ii. অন্তরক = (6-15) eV",
+        "iii. পরিবাহী = 0 eV"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "নিষিদ্ধ ব্যান্ড: অর্ধপরিবাহী = <1.1 eV, অন্তরক = (6-15) eV এবং পরিবাহী = 0 eV।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 66,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "নিষিদ্ধ ব্যান্ড: অর্ধপরিবাহী = <1.1 eV, অন্তরক = (6-15) eV, পরিবাহী = 0 eV",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_T03",
+      "type": "multiple_completion",
+      "question": "n-টাইপ অর্ধপরিবাহী তৈরিতে Ge বা Si-এর সাথে যুক্ত করা হয়—",
+      "statements": [
+        "i. As",
+        "ii. P",
+        "iii. Sb"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "n-টাইপ অর্ধপরিবাহী তৈরিতে Ge বা Si-এর সাথে পঞ্চযোজী মৌল (As, P, Bi, Sb) যুক্ত করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 66,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "n-type অর্ধপরিবাহী: Ge/Si+ পঞ্চযোজী মৌল (As, P, Bi, Sb)",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_T04",
+      "type": "multiple_completion",
+      "question": "p-টাইপ অর্ধপরিবাহী তৈরিতে Ge বা Si-এর সাথে যুক্ত করা হয়—",
+      "statements": [
+        "i. As",
+        "ii. Ga",
+        "iii. Al"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "p-টাইপ অর্ধপরিবাহী তৈরিতে Ge বা Si-এর সাথে ত্রিযোজী মৌল (Ga, Al, B, In) যুক্ত করা হয়; As একটি পঞ্চযোজী মৌল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 66,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "p-type অর্ধপরিবাহী: Ge/Si + ত্রিযোজী মৌল (Ga, Al, B, In)",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_T05",
+      "type": "multiple_completion",
+      "question": "ট্রানজিস্টরের অংশসমূহের গঠনের ক্ষেত্রে—",
+      "statements": [
+        "i. এর তিনটি অংশ হলো এমিটার, বেস ও কালেক্টর",
+        "ii. সবচেয়ে পুরু স্তর হলো এমিটার",
+        "iii. সবচেয়ে বেশি ডোপিং করা হয় এমিটারে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ট্রানজিস্টরের ৩টি অংশের (এমিটার, বেস ও কালেক্টর) মধ্যে সবচেয়ে পুরু স্তর কালেক্টর কিন্তু সবচেয়ে বেশি ডোপিং করা হয় এমিটারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 66,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "ট্রানজিস্টরের ৩টি অংশ (এমিটার, বেস ও কালেক্টর), এর মধ্যে সবচেয়ে পুরু স্তর কালেক্টর কিন্তু সবচেয়ে বেশি ডোপিং করা হয় এমিটারে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_T06",
+      "type": "multiple_completion",
+      "question": "ট্রানজিস্টরের প্রবাহ লাভ (β) ও প্রবাহ বিবর্ধন গুণকের (α) ক্ষেত্রে—",
+      "statements": [
+        "i. β = α/(1−α) এবং β > 1",
+        "ii. α = β/(1−β) এবং α > 1",
+        "iii. α = I_C/I_E এবং α < 1"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "প্রবাহ লাভ β = α/(1−α) = I_C/I_B যেখানে β > 1, কিন্তু প্রবাহ বিবর্ধন গুণক α = β/(1+β) = I_C/I_E যেখানে α < 1।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 66,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "প্রবাহ লাভ, β = α/(1−α) = I_C/I_B; β > 1 কিন্তু, প্রবাহ বিবর্ধন গুণক, α = β/(1+β) = I_C/I_E; α < 1",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_T07",
+      "type": "multiple_completion",
+      "question": "নিষিদ্ধ ব্যান্ড বা শক্তি ব্যবধানের ক্ষেত্রে—",
+      "statements": [
+        "i. Ge → 0.7 eV",
+        "ii. Si → 1.1 eV",
+        "iii. Ge → 0.3 eV"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "নিষিদ্ধ ব্যান্ড বা শক্তি ব্যবধান হলো Ge-এর জন্য 0.7 eV এবং Si-এর জন্য 1.1 eV।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 66,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "নিষিদ্ধ ব্যান্ড/শক্তি ব্যবধান: Ge → 0.7 eV ; Si → 1.1 eV.",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_T08",
+      "type": "single",
+      "question": "জার্মেনিয়ামের (Ge) নী ভোল্টেজের মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.7V",
+        "b": "1.1V",
+        "c": "0.3V",
+        "d": "6.0V"
+      },
+      "answer": "c",
+      "explanation": "নী ভোল্টেজ Ge-এর জন্য 0.3V এবং Si-এর জন্য 0.7 V।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 66,
+        "book_page": null,
+        "fact_no": "T-08",
+        "raw_fact": "নী ভোল্টেজ: Ge → 0.3V; Si → 0.7 V.",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch10_T09",
+      "type": "single",
+      "question": "ডায়োডের ক্ষেত্রে ব্রেকডাউন বা জেনার ভোল্টেজ কোন বায়াসে পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শূন্য বায়াসে",
+        "b": "তাপীয় বায়াসে",
+        "c": "Forward বায়াসে",
+        "d": "Reverse বায়াসে"
+      },
+      "answer": "d",
+      "explanation": "সূচন বা নী ভোল্টেজ পাওয়া যায় Forward বায়াসে তবে ব্রেকডাউন বা জেনার ভোল্টেজ পাওয়া যায় Reverse বায়াসে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 66,
+        "book_page": null,
+        "fact_no": "T-09",
+        "raw_fact": "সূচন/নী ভোল্টেজ পাওয়া যায় Forward বায়াসে তবে, ব্রেকডাউন / জেনার ভোল্টেজ পাওয়া যায় Reverse বায়াসে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

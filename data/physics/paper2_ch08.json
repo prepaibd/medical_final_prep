@@ -1,0 +1,2866 @@
+{
+  "chapter_id": "paper2_ch08",
+  "subject_id": "physics",
+  "subject_name": "পদার্থবিজ্ঞান",
+  "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+  "chapter_no": 8,
+  "chapter_title": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+  "reference_book": "ইসহাক স্যার",
+  "questions": [
+    {
+      "id": "physics_paper2_ch08_01",
+      "type": "single",
+      "question": "স্থির কাঠামোর তুলনায় গতিশীল কাঠামোয় ঘড়ির ধীরে চলার ঘটনাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দৈর্ঘ্য সংকোচন",
+        "b": "কাল দীর্ঘায়ন",
+        "c": "গ্যালিলীয় রূপান্তর",
+        "d": "লরেঞ্জ রূপান্তর"
+      },
+      "answer": "b",
+      "explanation": "স্থির কাঠামোর তুলনায় গতিশীল কাঠামোয় ঘড়ির ধীরে চলার ঘটনাকে কাল দীর্ঘায়ন বলে।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "স্থির কাঠামোর তুলনায় গতিশীল কাঠামোয় ঘড়ির ধীরে চলার ঘটনাকে বলে → কাল দীর্ঘায়ন। [MAT: 25-26]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_02",
+      "type": "single",
+      "question": "বিকিরণের কোয়ান্টাকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটন",
+        "b": "নিউট্রিনো",
+        "c": "ফোটন",
+        "d": "ইলেকট্রন"
+      },
+      "answer": "c",
+      "explanation": "বিকিরণের কোয়ান্টাকে ফোটন বলা হয়।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "বিকিরণ কোয়ান্টা → ফোটন। [DAT: 24-25]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_03",
+      "type": "single",
+      "question": "নিচের কোন পরীক্ষায় ইথারের অস্তিত্ব ভুল প্রমাণিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইকেলসন-মর্লির পরীক্ষায়",
+        "b": "রন্টজেনের পরীক্ষায়",
+        "c": "হাইজেনবার্গের পরীক্ষায়",
+        "d": "কম্পটনের পরীক্ষায়"
+      },
+      "answer": "a",
+      "explanation": "মাইকেলসন-মর্লির পরীক্ষায় ইথারের অস্তিত্ব ভুল প্রমাণিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "ইথারের অস্তিত্ব ভুল প্রমাণিত হয় → মাইকেলসন-মর্লির পরীক্ষায়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_04",
+      "type": "single",
+      "question": "চিরায়ত ও নিউটনীয় বলবিদ্যায় মৌলিক রাশির সংখ্যা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২টি",
+        "b": "৪টি",
+        "c": "৭টি",
+        "d": "৩টি"
+      },
+      "answer": "d",
+      "explanation": "চিরায়ত ও নিউটনীয় বলবিদ্যায় মৌলিক রাশির সংখ্যা ৩টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "চিরায়ত ও নিউটনীয় বলবিদ্যায় মৌলিক রাশির সংখ্যা → ৩ টি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_05",
+      "type": "single",
+      "question": "কোন কাঠামোতে কাল্পনিক বল দ্বারা ত্বরণ ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জড় কাঠামোতে",
+        "b": "অজড় কাঠামোতে",
+        "c": "গ্যালিলিও কাঠামোতে",
+        "d": "মহাকর্ষীয় কাঠামোতে"
+      },
+      "answer": "b",
+      "explanation": "অজড় কাঠামোতে কাল্পনিক বল দ্বারা ত্বরণ ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "কাল্পনিক বল দ্বারা ত্বরণ ঘটে → অজড় কাঠামোতে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_06",
+      "type": "single",
+      "question": "কোনো বস্তুর গতিশীল অবস্থার দৈর্ঘ্য ঐ বস্তুর নিশ্চল অবস্থার দৈর্ঘ্যের চেয়ে ছোট হলে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দৈর্ঘ্য সংকোচন",
+        "b": "কাল দীর্ঘায়ন",
+        "c": "লরেঞ্জ রূপান্তর",
+        "d": "গ্যালিলীয় রূপান্তর"
+      },
+      "answer": "a",
+      "explanation": "কোনো বস্তুর গতিশীল অবস্থার দৈর্ঘ্য নিশ্চল অবস্থার দৈর্ঘ্যের চেয়ে ছোট হলে তাকে দৈর্ঘ্য সংকোচন বলে।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "কোন বস্তুর গতিশীল অবস্থায় দৈর্ঘ্য ঐ বস্তুর নিশ্চল অবস্থার দৈর্ঘ্যের চেয়ে ছোট হলে তাকে → দৈর্ঘ্য সংকোচন বলে। [DAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_07",
+      "type": "single",
+      "question": "আইনস্টাইনের আপেক্ষিক তত্ত্ব অনুসারে বস্তুর বেগ বাড়লে এর ভর কী হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কমবে",
+        "b": "অপরিবর্তিত থাকবে",
+        "c": "বাড়বে",
+        "d": "শূন্য হবে"
+      },
+      "answer": "c",
+      "explanation": "আইনস্টাইনের আপেক্ষিক তত্ত্ব অনুসারে বস্তুর বেগ বাড়লে এর ভর বাড়বে।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "আইনস্টাইনের আপেক্ষিক তত্ত্ব অনুসারে বস্তুর বেগ বাড়লে এর ভর → বাড়বে। [DAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_08",
+      "type": "single",
+      "question": "আলোর দ্রুতিতে চলমান কোনো কণার ভর কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শূন্য",
+        "b": "নিশ্চল ভরের সমান",
+        "c": "নিশ্চল ভরের দ্বিগুণ",
+        "d": "অসীম"
+      },
+      "answer": "d",
+      "explanation": "আলোর দ্রুতিতে চলমান কোনো কণার ভর অসীম।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "আলোর দ্রুতিতে চলমান কোনো কণার (particle) ভর → অসীম। [MAT: 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_09",
+      "type": "single",
+      "question": "কোন তত্ত্বের মাধ্যমে বস্তুর ভরকে শক্তিতে রূপান্তর করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আইনস্টাইনের আপেক্ষিক তত্ত্ব",
+        "b": "প্ল্যাঙ্কের কোয়ান্টাম তত্ত্ব",
+        "c": "হাইজেনবার্গের অনিশ্চয়তা তত্ত্ব",
+        "d": "ডি ব্রগলির তরঙ্গ তত্ত্ব"
+      },
+      "answer": "a",
+      "explanation": "আইনস্টাইনের আপেক্ষিক তত্ত্ব দ্বারা বস্তুর ভরকে শক্তিতে রূপান্তর করা যায়।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "বস্তুর ভরকে শক্তিতে রূপান্তর করা যায় → আইনস্টাইনের আপেক্ষিক তত্ত্ব (Einstein's Theory of Relativity) দ্বারা। [MAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_10",
+      "type": "single",
+      "question": "আলোর গতি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3 × 10⁶ ms⁻¹",
+        "b": "3 × 10⁸ ms⁻¹",
+        "c": "3 × 10¹⁰ ms⁻¹",
+        "d": "3 × 10⁵ ms⁻¹"
+      },
+      "answer": "b",
+      "explanation": "শূন্যস্থানে আলোর গতি 3 × 10⁸ ms⁻¹।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "আলোর গতি → 3 × 10⁸ms⁻¹. [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_11",
+      "type": "single",
+      "question": "আইনস্টাইনের স্থির ভর-শক্তি সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "E₀ = m₀c",
+        "b": "E₀ = ½m₀c²",
+        "c": "E₀ = m₀c²",
+        "d": "E₀ = m₀/c²"
+      },
+      "answer": "c",
+      "explanation": "আইনস্টাইনের স্থির ভর-শক্তি সমীকরণ হলো E₀ = m₀c²।",
+      "exam_tags": [
+        "MAT: 08-09"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "আইনস্টাইনের স্থির ভর শক্তি সমীকরণ কোনটি → E₀ = m₀c². [MAT: 08-09]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_12",
+      "type": "single",
+      "question": "কাল দীর্ঘায়নের ক্ষেত্রে নিচের কোনটি ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থির কাঠামোতে ঘড়ি ধীরে চলে",
+        "b": "গতিশীল কাঠামোতে ঘড়ি দ্রুত চলে",
+        "c": "উভয় কাঠামোতে ঘড়ি থেমে যায়",
+        "d": "স্থির কাঠামোর তুলনায় গতিশীল কাঠামোতে ঘড়ি ধীরে চলে"
+      },
+      "answer": "d",
+      "explanation": "কাল দীর্ঘায়ন বলতে স্থির কাঠামোর তুলনায় গতিশীল কাঠামোতে ঘড়ি ধীরে চলার ঘটনাকে বোঝায়।",
+      "exam_tags": [
+        "MAT: 08-09"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "স্থির কাঠামোর তুলনায় গতিশীল কাঠামোতে ঘড়ি ধীরে চলে, এ ঘটনাকে বলে → কাল দীর্ঘায়ন। [MAT: 08-09]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_13",
+      "type": "single",
+      "question": "ভর-শক্তি সমীকরণ প্রস্তাবনা করেন কোন বিজ্ঞানী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আইনস্টাইন",
+        "b": "ম্যাক্স প্ল্যাঙ্ক",
+        "c": "হাইজেনবার্গ",
+        "d": "ডি-ব্রগলি"
+      },
+      "answer": "a",
+      "explanation": "ভর-শক্তি সমীকরণ প্রস্তাবনা করেন বিজ্ঞানী আইনস্টাইন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "ভর শক্তি সমীকরণ প্রস্তাবনা করেন → আইনস্টাইন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_14",
+      "type": "single",
+      "question": "কোন শর্তে লরেঞ্জ রূপান্তর গ্যালিলীয় রূপান্তরে পরিণত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "v ≫ c",
+        "b": "v ≪ c",
+        "c": "v = c",
+        "d": "v ≈ c"
+      },
+      "answer": "b",
+      "explanation": "v ≪ c হলে লরেঞ্জ রূপান্তর গ্যালিলীয় রূপান্তরে রূপান্তরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "লরেঞ্জ রূপান্তর-গ্যালিলীয় রূপান্তরে রূপান্তরিত হয় যখন → v ≪ c.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_15",
+      "type": "single",
+      "question": "একটি ইলেকট্রনের স্থির শক্তি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.5 MeV",
+        "b": "2.5 MeV",
+        "c": "0.5 MeV",
+        "d": "5.0 MeV"
+      },
+      "answer": "c",
+      "explanation": "একটি ইলেকট্রনের স্থির শক্তি 0.5 MeV।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "একটি ইলেকট্রনের স্থির শক্তি → 0.5 MeV.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_16",
+      "type": "single",
+      "question": "আপেক্ষিকতার বিশেষ তত্ত্বের মৌলিক স্বীকার্য কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩টি",
+        "b": "৪টি",
+        "c": "৫টি",
+        "d": "২টি"
+      },
+      "answer": "d",
+      "explanation": "আপেক্ষিকতার বিশেষ তত্ত্বের মৌলিক স্বীকার্য ২টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "আপেক্ষিকতার বিশেষ তত্ত্বের মৌলিক স্বীকার্য → ২টি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_17",
+      "type": "multiple_completion",
+      "question": "আপেক্ষিকতার বিশেষ তত্ত্বের ১ম স্বীকার্য অনুযায়ী পদার্থবিজ্ঞানের সূত্রসমূহ অভিন্ন থাকে—",
+      "statements": [
+        "i. জড় কাঠামোতে",
+        "ii. গ্যালিলিও কাঠামোতে",
+        "iii. অজড় কাঠামোতে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "আপেক্ষিকতার বিশেষ তত্ত্বের ১ম স্বীকার্য অনুযায়ী জড় কাঠামোতে বা গ্যালিলিও কাঠামোতে পদার্থবিজ্ঞানের সূত্রসমূহ অভিন্ন থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "জড় কাঠামোতে বা গ্যালিলিও কাঠামোতে পদার্থবিজ্ঞানের সূত্রসমূহ অভিন্ন থাকে- এটি → আপেক্ষিকতার বিশেষ তত্ত্বের ১ম স্বীকার্য।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_18",
+      "type": "single",
+      "question": "আপেক্ষিকতার বিশেষ তত্ত্বের দুটি স্বীকার্যকেই লঙ্ঘন করে নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লরেঞ্জ রূপান্তর",
+        "b": "গ্যালিলিওর রূপান্তর",
+        "c": "প্ল্যাঙ্কের সূত্র",
+        "d": "ভিনের সূত্র"
+      },
+      "answer": "b",
+      "explanation": "গ্যালিলিওর রূপান্তর আপেক্ষিকতার বিশেষ তত্ত্বের দুটি স্বীকার্যকেই লঙ্ঘন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "আপেক্ষিকতার বিশেষ তত্ত্বের দুটি স্বীকার্যকেই লঙ্ঘন করে → গ্যালিলিওর রূপান্তর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_19",
+      "type": "multiple_completion",
+      "question": "দুর্বল নিউক্লীয় বলের কারণে নির্গমন ঘটে—",
+      "statements": [
+        "i. নিউট্রিনো কণার",
+        "ii. বিটা কণার",
+        "iii. আলফা কণার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "দুর্বল নিউক্লীয় বলের কারণে নিউট্রিনো ও বিটা কণার নির্গমন ঘটে।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "নিউট্রিনো ও বিটা কণার নির্গমণ ঘটে → দুর্বল নিউক্লীয় বল এর কারণে। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_20",
+      "type": "single",
+      "question": "তড়িৎ চৌম্বক বল কোনটির বিনিময়ের মাধ্যমে কার্যকর হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিটা কণা",
+        "b": "নিউট্রিনো কণা",
+        "c": "ফোটন কণা",
+        "d": "গেজ বোসন কণা"
+      },
+      "answer": "c",
+      "explanation": "ফোটন কণার বিনিময়ের মাধ্যমে তড়িৎ চৌম্বক বল কার্যকর হয়।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "তড়িৎ চৌম্বক বল কার্যকর হয় → ফোটন কণার বিনিময়ের মাধ্যমে। [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_21",
+      "type": "multiple_completion",
+      "question": "পদার্থবিজ্ঞানী আবদুস সালাম ও স্টিভেন ওয়াইনবার্গ একীভূত করেছিলেন—",
+      "statements": [
+        "i. তাড়িতচৌম্বক বল",
+        "ii. মহাকর্ষ বল",
+        "iii. দুর্বল নিউক্লীয় বল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "পদার্থবিজ্ঞানী আবদুস সালাম ও স্টিভেন ওয়াইনবার্গ তাড়িতচৌম্বক ও দুর্বল নিউক্লীয় বলকে একীভূত করেছিলেন।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "পদার্থবিজ্ঞানী আবদুস সালাম ও স্টিভেন ওয়াইনবার্গ একীভূত করেছিলেন → তাড়িতচৌম্বক ও দুর্বল নিউক্লীয় বল। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_22",
+      "type": "single",
+      "question": "দুর্বল নিউক্লীয় বল নিচের কোনটির জন্য দায়ী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরমাণুর গঠনের জন্য",
+        "b": "আণবিক গঠনের জন্য",
+        "c": "নিউক্লিয়াসের স্থায়িত্বের জন্য",
+        "d": "বিটা ক্ষয়ের জন্য"
+      },
+      "answer": "d",
+      "explanation": "দুর্বল নিউক্লীয় বল বিটা ক্ষয়ের জন্য দায়ী।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "দুর্বল নিউক্লীয় বল দায়ী → বিটা ক্ষয়ের জন্য। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_23",
+      "type": "multiple_completion",
+      "question": "মহাবিশ্বের মৌলিক বলের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. মহাকর্ষ বল",
+        "ii. তড়িৎচৌম্বকীয় বল",
+        "iii. সবল নিউক্লীয় বল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মহাবিশ্বের মৌলিক বল চারটি: মহাকর্ষ বল, তড়িৎচৌম্বকীয় বল, সবল নিউক্লীয় বল ও দুর্বল নিউক্লীয় বল।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "মহাবিশ্বের মৌলিক বলসমূহ → মহাকর্ষ বল, তড়িৎচৌম্বকীয় বল, সবল নিউক্লীয় বল, দুর্বল নিউক্লীয় বল। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_24",
+      "type": "single",
+      "question": "তেজস্ক্রিয় নিউক্লিয়াস থেকে কত ধরনের রশ্মি নির্গত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩ ধরনের",
+        "b": "২ ধরনের",
+        "c": "৪ ধরনের",
+        "d": "৫ ধরনের"
+      },
+      "answer": "a",
+      "explanation": "তেজস্ক্রিয় নিউক্লিয়াস থেকে ৩ ধরনের রশ্মি নির্গত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "তেজস্ক্রিয় নিউক্লিয়াস থেকে নির্গত হয় → ৩ ধরনের রশ্মি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_25",
+      "type": "single",
+      "question": "শক্তির ক্ষুদ্রতম এককের নাম 'কোয়ান্টাম' দেন কোন বিজ্ঞানী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আইনস্টাইন",
+        "b": "ম্যাক্স প্ল্যাঙ্ক",
+        "c": "হাইজেনবার্গ",
+        "d": "ডি-ব্রগলি"
+      },
+      "answer": "b",
+      "explanation": "বিজ্ঞানী ম্যাক্স প্ল্যাঙ্ক শক্তির ক্ষুদ্রতম এককের নাম দেন 'কোয়ান্টাম'।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "বিজ্ঞানী শক্তির ক্ষুদ্রতম এককের নাম দেন 'কোয়ান্টাম' → ম্যাক্স প্ল্যাঙ্ক। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_26",
+      "type": "single",
+      "question": "কৃষ্ণবস্তুর বিকিরণ ব্যাখ্যায় কোন মতবাদ প্রযোজ্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আপেক্ষিক মতবাদ",
+        "b": "তরঙ্গ মতবাদ",
+        "c": "কোয়ান্টাম মতবাদ",
+        "d": "গ্যালিলীয় মতবাদ"
+      },
+      "answer": "c",
+      "explanation": "কৃষ্ণবস্তুর বিকিরণ ব্যাখ্যায় কোয়ান্টাম মতবাদ ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "কৃষ্ণ বস্তুর বিকিরণ ব্যাখ্যায় মতবাদ → কোয়ান্টাম মতবাদ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_27",
+      "type": "multiple_completion",
+      "question": "ফোটনের ভরবেগের সঠিক সমীকরণ হলো—",
+      "statements": [
+        "i. p = h/λ",
+        "ii. p = hν/c",
+        "iii. p = hc/λ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ফোটনের ভরবেগ p = h/λ = hν/c; অন্যদিকে hc/λ হলো ফোটনের শক্তি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "ফোটনের ভরবেগ → p = h/λ = hν/c.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_28",
+      "type": "single",
+      "question": "λ তরঙ্গদৈর্ঘ্যের একটি ফোটনের শক্তি নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "h/λ",
+        "b": "hν/c",
+        "c": "hcλ",
+        "d": "hc/λ"
+      },
+      "answer": "d",
+      "explanation": "λ তরঙ্গদৈর্ঘ্যের একটি ফোটনের শক্তি হলো hc/λ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "λ তরঙ্গদৈর্ঘ্যের একটি ফোটনের শক্তি → hc/λ.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_29",
+      "type": "multiple_completion",
+      "question": "একটি ফোটনের ক্ষেত্রে প্রযোজ্য একক হলো—",
+      "statements": [
+        "i. শক্তির একক MeV",
+        "ii. তরঙ্গদৈর্ঘ্যের একক Hz",
+        "iii. তরঙ্গদৈর্ঘ্যের একক m"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "একটি ফোটনের শক্তির একক MeV এবং তরঙ্গদৈর্ঘ্যের একক m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "একটি ফোটনের শক্তি এবং তরঙ্গদৈর্ঘ্যের একক → MeV ও m.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_30",
+      "type": "single",
+      "question": "কোয়ান্টাম তত্ত্বের জনক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্ল্যাঙ্ক",
+        "b": "আইনস্টাইন",
+        "c": "স্টিফান",
+        "d": "হাইজেনবার্গ"
+      },
+      "answer": "a",
+      "explanation": "বিজ্ঞানী প্ল্যাঙ্ক কোয়ান্টাম তত্ত্বের জনক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "কোয়ান্টাম তত্ত্বের জনক → প্ল্যাঙ্ক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_31",
+      "type": "single",
+      "question": "নিচের কোন কণার ভর নেই কিন্তু ভরবেগ আছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইলেকট্রন",
+        "b": "প্রোটন",
+        "c": "ফোটন",
+        "d": "নিউট্রিনো"
+      },
+      "answer": "c",
+      "explanation": "ফোটন এমন একটি কণা যার ভর নেই কিন্তু ভরবেগ আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "এমন একটি কণা যার ভর নেই কিন্তু ভরবেগ আছে → ফোটন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_32",
+      "type": "single",
+      "question": "হলোগ্রাফি সৃষ্টিতে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এক্স রশ্মি",
+        "b": "ক্যাথোড রশ্মি",
+        "c": "গামা রশ্মি",
+        "d": "লেজার রশ্মি"
+      },
+      "answer": "d",
+      "explanation": "হলোগ্রাফি সৃষ্টিতে লেজার রশ্মি ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "হলোগ্রাফি সৃষ্টিতে ব্যবহৃত হয় → লেজার রশ্মি। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_33",
+      "type": "single",
+      "question": "সূচন কম্পাঙ্কের আলোর জন্য ধাতু থেকে নির্গত ইলেকট্রনের বেগ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলোর বেগের সমান",
+        "b": "শূন্য",
+        "c": "সর্বোচ্চ",
+        "d": "অসীম"
+      },
+      "answer": "b",
+      "explanation": "সূচন কম্পাঙ্কের আলোর জন্য ধাতু থেকে নির্গত ইলেকট্রনের বেগ শূন্য।",
+      "exam_tags": [
+        "MAT: 22-23",
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "সূচন কম্পাঙ্কের আলোর জন্য ধাতু থেকে নির্গত ইলেকট্রনের বেগ → শূন্য [MAT: 22-23, DAT: 22-23]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_34",
+      "type": "multiple_completion",
+      "question": "ফটো ইলেকট্রন নির্গত হয়—",
+      "statements": [
+        "i. Li হতে",
+        "ii. Na হতে",
+        "iii. Cs হতে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "Li, Na, K, Rb, Cs প্রভৃতি ধাতু হতে ফটো ইলেকট্রন নির্গত হয়।",
+      "exam_tags": [
+        "DAT: 22-23",
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "ফটো ইলেকট্রন নির্গত হয় → Li, Na, K, Rb, Cs হতে। [DAT: 22-23, 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_35",
+      "type": "single",
+      "question": "একটি ধাতব পৃষ্ঠে অতিবেগুনি রশ্মি আপতিত হলে কী ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইলেকট্রন নির্গত হয়",
+        "b": "প্রোটন নির্গত হয়",
+        "c": "আলফা কণা নির্গত হয়",
+        "d": "নিউট্রিনো নির্গত হয়"
+      },
+      "answer": "a",
+      "explanation": "একটি ধাতব পৃষ্ঠে অতিবেগুনি রশ্মি আপতিত হলে ইলেকট্রন নির্গত হয়।",
+      "exam_tags": [
+        "MAT: 21-22",
+        "MAT: 14-15"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "একটি ধাতব পৃষ্ঠে অতিবেগুনি রশ্মি আপতিত হলে → ইলেকট্রন নির্গত হয়। [MAT: 21-22, 14-15]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_36",
+      "type": "single",
+      "question": "রঞ্জন রশ্মি নিচের কোনটির দ্বারা তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যানোড রশ্মি",
+        "b": "গামা রশ্মি",
+        "c": "ক্যাথোড রশ্মি",
+        "d": "অতিবেগুনি রশ্মি"
+      },
+      "answer": "c",
+      "explanation": "রঞ্জন রশ্মি তৈরি হয় ক্যাথোড রশ্মি দ্বারা।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "রঞ্জন রশ্মি তৈরি হয় → ক্যাথোড রশ্মি দ্বারা। [DAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_37",
+      "type": "single",
+      "question": "অডিটরিয়ামে কতজন দর্শক ঢুকছেন বা বের হচ্ছেন তা গণনার জন্য স্বয়ংক্রিয় যন্ত্রে কী ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যাস নল",
+        "b": "কুলিজ নল",
+        "c": "বিটাট্রন",
+        "d": "আলোকতড়িৎ কোষ"
+      },
+      "answer": "d",
+      "explanation": "অডিটরিয়ামে দর্শক গণনার স্বয়ংক্রিয় যন্ত্রে আলোকতড়িৎ কোষ ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "অডিটরিয়ামে কতজন দর্শক ঢুকছেন বা বের হচ্ছেন তা গণনার জন্য স্বয়ংক্রিয় যন্ত্রে ব্যবহৃত হয় → আলোকতড়িৎ কোষ। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_38",
+      "type": "single",
+      "question": "নিচের কোনটি জিনের চারিত্রিক গুণাবলীর পরিবর্তন ঘটায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লেজার রশ্মি",
+        "b": "X-ray",
+        "c": "অতিবেগুনি রশ্মি",
+        "d": "অ্যানোড রশ্মি"
+      },
+      "answer": "b",
+      "explanation": "X-ray জিনের চারিত্রিক গুণাবলীর পরিবর্তন ঘটায়।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "জিনের চারিত্রিক গুণাবলীর পরিবর্তন ঘটায় → X-ray. [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_39",
+      "type": "single",
+      "question": "দ্রুত গতিসম্পন্ন ইলেকট্রন কোনো ধাতুকে আঘাত করলে তা থেকে উচ্চ ভেদন ক্ষমতাসম্পন্ন কোন বিকিরণ উৎপন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এক্স রশ্মি",
+        "b": "ক্যাথোড রশ্মি",
+        "c": "অ্যানোড রশ্মি",
+        "d": "অতিবেগুনি রশ্মি"
+      },
+      "answer": "a",
+      "explanation": "দ্রুত গতিসম্পন্ন ইলেকট্রন কোনো ধাতুকে আঘাত করলে উচ্চ ভেদন ক্ষমতাসম্পন্ন এক্স রশ্মি উৎপন্ন হয়।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "দ্রুত গতিসম্পন্ন ইলেকট্রন কোনো ধাতুকে আঘাত করলে, তা থেকে উচ্চ ভেদন ক্ষমতাসম্পন্ন যে এক প্রকার বিকিরণ উৎপন্ন হয় সেটি → এক্স রশ্মি। [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_40",
+      "type": "single",
+      "question": "ক্যাথোড রশ্মি প্রকৃতপক্ষে কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটন",
+        "b": "ফোটন",
+        "c": "ইলেকট্রন",
+        "d": "নিউট্রিনো"
+      },
+      "answer": "c",
+      "explanation": "ক্যাথোড রশ্মি হলো ইলেকট্রন।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "ক্যাথোড রশ্মি → ইলেকট্রন। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_41",
+      "type": "single",
+      "question": "ফোটনের দ্বারা সংঘর্ষের পর একটি ফটো ইলেকট্রন নিঃসরণের সময় প্রায় কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3 × 10⁻⁸ s",
+        "b": "3 × 10⁻¹⁹ s",
+        "c": "3 × 10⁻⁴ s",
+        "d": "3 × 10⁻⁹ s"
+      },
+      "answer": "d",
+      "explanation": "ফোটনের দ্বারা সংঘর্ষের পর একটি ফটো ইলেকট্রন নিঃসরণের সময় প্রায় 3 × 10⁻⁹ s।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "ফোটনের দ্বারা সংঘর্ষের পর একটি ফটো ইলেকট্রন নিঃসরণের সময় প্রায় → 3 × 10⁻⁹s.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_42",
+      "type": "single",
+      "question": "1 eV সমান কত জুল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.6 × 10⁻¹⁹ J",
+        "b": "1.6 × 10⁻¹⁸ J",
+        "c": "1.6 × 10⁻²⁰ J",
+        "d": "1.6 × 10⁻⁹ J"
+      },
+      "answer": "a",
+      "explanation": "1 eV সমান 1.6 × 10⁻¹⁹ J।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "1 eV সমান → 1.6 × 10⁻¹⁹ J.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_43",
+      "type": "single",
+      "question": "ফটো তড়িৎ প্রক্রিয়ায় আলোর প্রাবল্য বাড়ালে কী ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নির্গত ইলেকট্রনের শক্তি বাড়ে",
+        "b": "আপতিত ফোটনের সংখ্যা বাড়ে",
+        "c": "কার্য অপেক্ষক বাড়ে",
+        "d": "নিবৃত্তি বিভব কমে"
+      },
+      "answer": "b",
+      "explanation": "ফটো তড়িৎ প্রক্রিয়ায় আলোর প্রাবল্য বাড়ালে আপতিত ফোটনের সংখ্যা বাড়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "ফটো তড়িৎ প্রক্রিয়ায় আলোর প্রাবল্য বাড়ালে → আপতিত ফোটনের সংখ্যা বাড়ে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_44",
+      "type": "single",
+      "question": "এক্স রশ্মি আবিষ্কার করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাক্স প্ল্যাঙ্ক",
+        "b": "ডব্লিউ স্মিথ",
+        "c": "রন্টজেন",
+        "d": "ডি-ব্রগলি"
+      },
+      "answer": "c",
+      "explanation": "বিজ্ঞানী রন্টজেন এক্স রশ্মি আবিষ্কার করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "এক্স রশ্মি আবিষ্কার করেন → রন্টজেন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_45",
+      "type": "single",
+      "question": "একটি ধাতুর প্রারম্ভ তরঙ্গদৈর্ঘ্য 5200Å। এই ধাতু থেকে ইলেকট্রন নিঃসরণ ঘটাতে হলে কোন উৎস থেকে আলো ফেলতে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "100W লাল উৎস থেকে",
+        "b": "100W অবলোহিত উৎস থেকে",
+        "c": "500W হলুদ উৎস থেকে",
+        "d": "1W অতিবেগুনি উৎস থেকে"
+      },
+      "answer": "d",
+      "explanation": "ধাতুটির প্রারম্ভ তরঙ্গদৈর্ঘ্য 5200Å হওয়ায় ইলেকট্রন নিঃসরণ ঘটাতে হলে 1W অতিবেগুনি উৎস থেকে আলো ফেলতে হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "একটি ধাতুর প্রারম্ভ তরঙ্গদৈর্ঘ্য 5200Å। এই ধাতু থেকে ইলেকট্রন নিঃসরণ ঘটাতে হলে আলো ফেলতে হবে → 1W অতিবেগুনি উৎস থেকে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_46",
+      "type": "single",
+      "question": "আলোক তড়িৎ ক্রিয়ার সূত্রটি ব্যবহার করে নিচের কোনটি নির্ণয় করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্ল্যাঙ্কের ধ্রুবক",
+        "b": "আলোর দ্রুতি",
+        "c": "ইলেকট্রনের ভর",
+        "d": "স্থির তড়িৎ বল"
+      },
+      "answer": "a",
+      "explanation": "আলোক তড়িৎ ক্রিয়ার সূত্রটি ব্যবহার করে প্ল্যাঙ্কের ধ্রুবক নির্ণয় করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "আলোক তড়িৎ ক্রিয়া এর সূত্রটি ব্যবহার করে নির্ণয় করা যায় → প্ল্যাঙ্কের ধ্রুবক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_47",
+      "type": "single",
+      "question": "আলোক তড়িৎ ক্রিয়া কোন সূত্রের ওপর নির্ভর করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভরবেগের নিত্যতা সূত্র",
+        "b": "শক্তির নিত্যতা সূত্র",
+        "c": "আধানের নিত্যতা সূত্র",
+        "d": "স্টিফানের সূত্র"
+      },
+      "answer": "b",
+      "explanation": "আলোক তড়িৎ ক্রিয়া শক্তির নিত্যতা সূত্রের ওপর নির্ভর করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "আলোক তড়িৎ ক্রিয়া নির্ভর করে → শক্তির নিত্যতা সূত্রর উপর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_48",
+      "type": "single",
+      "question": "ক্যাথোড রশ্মি নলে অ্যানোড ও ক্যাথোডের মধ্যে বিভব পার্থক্য V হলে উৎপন্ন ইলেকট্রনের গতিশক্তি কীরূপ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "V এর ব্যস্তানুপাতিক",
+        "b": "V² এর সমানুপাতিক",
+        "c": "V এর সমানুপাতিক",
+        "d": "√V এর সমানুপাতিক"
+      },
+      "answer": "c",
+      "explanation": "ক্যাথোড রশ্মি নলে অ্যানোড ও ক্যাথোডের মধ্যে বিভব পার্থক্য V হলে উৎপন্ন ইলেকট্রনের গতিশক্তি V এর সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "ক্যাথোড রশ্মি নলে অ্যানোড ও ক্যাথোডের মধ্যে বিভব পার্থক্য V। উৎপন্ন ইলেকট্রনের গতিশক্তি → V এর সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_49",
+      "type": "single",
+      "question": "কুলিজ নলে উৎপন্ন এক্স-রশ্মির ন্যূনতম তরঙ্গদৈর্ঘ্য প্রযুক্ত বিভব পার্থক্যের সাথে কীভাবে সম্পর্কিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমানুপাতিক (λ ∝ V)",
+        "b": "বর্গের সমানুপাতিক (λ ∝ V²)",
+        "c": "বর্গমূলের ব্যস্তানুপাতিক (λ ∝ 1/√V)",
+        "d": "ব্যস্তানুপাতিক (λ ∝ 1/V)"
+      },
+      "answer": "d",
+      "explanation": "কুলিজ নলে উৎপন্ন এক্স-রশ্মির ন্যূনতম তরঙ্গদৈর্ঘ্য প্রযুক্ত বিভব পার্থক্যের ব্যস্তানুপাতিক (λ ∝ 1/V)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "কুলিজ নলে উৎপন্ন এক্স-রশ্মির ন্যূনতম তরঙ্গদৈর্ঘ্য প্রযুক্ত বিভব পার্থক্যের → ব্যস্তানুপাতিক (λ ∝ 1/V).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_50",
+      "type": "multiple_completion",
+      "question": "এক্স-রশ্মির বৈশিষ্ট্য হলো এটি—",
+      "statements": [
+        "i. ক্ষুদ্র তরঙ্গদৈর্ঘ্যের",
+        "ii. নিম্ন কম্পাঙ্কের",
+        "iii. উচ্চ কম্পাঙ্কের"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "এক্স-রশ্মি ক্ষুদ্র তরঙ্গদৈর্ঘ্য ও উচ্চ কম্পাঙ্কের তড়িৎচৌম্বকীয় তরঙ্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "এক্স রশ্মি → ক্ষুদ্র তরঙ্গদৈর্ঘ্য ও উচ্চ কম্পাঙ্কের।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_51",
+      "type": "single",
+      "question": "এক্স-রে কত প্রকার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ প্রকার",
+        "b": "৩ প্রকার",
+        "c": "৪ প্রকার",
+        "d": "৫ প্রকার"
+      },
+      "answer": "a",
+      "explanation": "এক্স-রে ২ প্রকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "এক্স-রে এর প্রকারভেদ → ২ প্রকার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_52",
+      "type": "single",
+      "question": "কঠিন এক্স-রের সর্বাধিক ব্যবহার হয় কোন ক্ষেত্রে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হলোগ্রাফি সৃষ্টিতে",
+        "b": "দর্শক গণনায়",
+        "c": "পদার্থের গঠন প্রকৃতি নির্ণয়ে",
+        "d": "ফটো তড়িৎ ক্রিয়ায়"
+      },
+      "answer": "c",
+      "explanation": "কঠিন এক্স-রের সর্বাধিক ব্যবহার হয় পদার্থের গঠন প্রকৃতি নির্ণয়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "কঠিন এক্স-রের সর্বাধিক ব্যবহার → পদার্থের গঠন প্রকৃতি নির্ণয়ে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_53",
+      "type": "multiple_completion",
+      "question": "এক্স-রে উৎপাদনের পদ্ধতি হলো—",
+      "statements": [
+        "i. গ্যাস নল পদ্ধতি",
+        "ii. কুলীজ নল পদ্ধতি",
+        "iii. বিটাট্রন পদ্ধতি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "গ্যাস নল পদ্ধতি, কুলীজ নল পদ্ধতি ও বিটাট্রন পদ্ধতিতে এক্স-রে উৎপাদন করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "এক্স-রে উৎপাদনের পদ্ধতি → গ্যাস নল পদ্ধতি, কুলীজ নল পদ্ধতি, বিটাট্রন পদ্ধতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_54",
+      "type": "single",
+      "question": "এক্স রশ্মির প্রকৃতির সাথে নিচের কোন রশ্মির প্রকৃতি মিলে যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যাথোড রশ্মির প্রকৃতি",
+        "b": "গামা রশ্মির প্রকৃতি",
+        "c": "অ্যানোড রশ্মির প্রকৃতি",
+        "d": "বিটা রশ্মির প্রকৃতি"
+      },
+      "answer": "b",
+      "explanation": "এক্স রশ্মির প্রকৃতির সাথে গামা রশ্মির প্রকৃতি মিলে যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "এক্স রশ্মির প্রকৃতির সাথে মিলে যায় → গামা রশ্মির প্রকৃতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_55",
+      "type": "single",
+      "question": "কোনো ধাতব পৃষ্ঠ হতে শূন্য বেগসম্পন্ন ইলেকট্রন নির্গত করতে যতটুকু শক্তির প্রয়োজন তাকে ঐ ধাতুর কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থির শক্তি",
+        "b": "গতিশক্তি",
+        "c": "নিবৃত্তি বিভব",
+        "d": "কার্য অপেক্ষক"
+      },
+      "answer": "d",
+      "explanation": "কোনো ধাতব পৃষ্ঠ হতে শূন্য বেগসম্পন্ন ইলেকট্রন নির্গত করতে যতটুকু শক্তির প্রয়োজন তাকে ঐ ধাতুর কার্য অপেক্ষক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "কোনো ধাতব পৃষ্ঠ হতে শূন্য বেগ সম্পন্ন ইলেকট্রন নির্গত করতে যতটুকু শক্তির প্রয়োজন তাকে ঐ ধাতুর → কার্য অপেক্ষক বলে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_56",
+      "type": "single",
+      "question": "প্ল্যাঙ্কের কোয়ান্টাম তত্ত্বের সাহায্যে আলোর তড়িৎ ক্রিয়া ব্যাখ্যা করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আইনস্টাইন",
+        "b": "ডব্লিউ স্মিথ",
+        "c": "রন্টজেন",
+        "d": "কম্পটন"
+      },
+      "answer": "a",
+      "explanation": "প্ল্যাঙ্কের কোয়ান্টাম তত্ত্বের সাহায্যে আইনস্টাইন আলোর তড়িৎ ক্রিয়া ব্যাখ্যা করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "প্ল্যাঙ্কের কোয়ান্টাম তত্ত্বের সাহায্যে আলোর তড়িৎ ক্রিয়া ব্যাখ্যা করেন → আইনস্টাইন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_57",
+      "type": "single",
+      "question": "½mv_m² = hν - W₀ সমীকরণে W₀ দ্বারা কী বোঝায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্ল্যাঙ্কের ধ্রুবক",
+        "b": "নিবৃত্তি বিভব",
+        "c": "কার্য অপেক্ষক",
+        "d": "গতিশক্তি"
+      },
+      "answer": "c",
+      "explanation": "½mv_m² = hν - W₀ সমীকরণে W₀ কে কার্য অপেক্ষক বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "1/2 mv_m² = hν - W₀ সমীকরণে W₀ কে বলা হয় → কার্য অপেক্ষক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_58",
+      "type": "single",
+      "question": "আলো যখন কোনো ধাতব তলের দিকে পরিচালিত হয়, তখন নির্গত ইলেকট্রনের শক্তি কিসের সাথে পরিবর্তিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলোর প্রাবল্যের সাথে",
+        "b": "আলোর কম্পাঙ্কের সাথে",
+        "c": "আপতন কোণের সাথে",
+        "d": "নলের চাপের সাথে"
+      },
+      "answer": "b",
+      "explanation": "আলো যখন কোনো ধাতব তলের দিকে পরিচালিত হয়, তখন নির্গত ইলেকট্রনের শক্তি আলোর কম্পাঙ্কের সাথে পরিবর্তিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "আলো যখন কোন ধাতব তলের দিকে পরিচালিত হয়, তখন নির্গত ইলেকট্রনের শক্তি → আলোর কম্পাঙ্কের সাথে পরিবর্তিত হয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_59",
+      "type": "single",
+      "question": "ইলেকট্রনের সাথে ফোটনের তরঙ্গদৈর্ঘ্যের পরিবর্তনকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফটো তড়িৎ ক্রিয়া",
+        "b": "কাল দীর্ঘায়ন",
+        "c": "দৈর্ঘ্য সংকোচন",
+        "d": "কম্পটন প্রভাব"
+      },
+      "answer": "d",
+      "explanation": "ইলেকট্রনের সাথে ফোটনের তরঙ্গদৈর্ঘ্যের পরিবর্তনকে কম্পটন প্রভাব বলা হয়।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "ইলেকট্রনের সাথে ফোটনের তরঙ্গদৈর্ঘ্যের পরিবর্তনকে বলা হয় → কম্পটন প্রভাব। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_60",
+      "type": "single",
+      "question": "একটি ইলেকট্রনের গতিশক্তি E হলে এর সঙ্গে জড়িত ডি ব্রগলি তরঙ্গদৈর্ঘ্য (λ) কীভাবে নির্ভর করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "λ ∝ 1/√E",
+        "b": "λ ∝ √E",
+        "c": "λ ∝ 1/E",
+        "d": "λ ∝ E"
+      },
+      "answer": "a",
+      "explanation": "একটি ইলেকট্রনের গতিশক্তি E হলে এর সঙ্গে জড়িত ডি ব্রগলি তরঙ্গদৈর্ঘ্য λ ∝ 1/√E সম্পর্ক মেনে চলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "একটি ইলেকট্রনের গতিশক্তি E হলে এর সঙ্গে জড়িত ডি ব্রগলি তরঙ্গদৈর্ঘ্য (λ) নির্ভর করে → λ ∝ 1/√E.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_61",
+      "type": "single",
+      "question": "প্রত্যেকের গতিবেগ একই হলে নিচের কোনটির ডি ব্রগলি তরঙ্গদৈর্ঘ্য সবচেয়ে দীর্ঘ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটন",
+        "b": "আলফা কণা",
+        "c": "ইলেকট্রন",
+        "d": "নিউট্রন"
+      },
+      "answer": "c",
+      "explanation": "সমান গতিবেগের কণাসমূহের মধ্যে ইলেকট্রনের ডি ব্রগলি তরঙ্গদৈর্ঘ্য সবচেয়ে দীর্ঘ হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "প্রত্যেকের গতিবেগ একই হলে ডি ব্রগলি তরঙ্গদৈর্ঘ্য সব থেকে দীর্ঘ হবে → ইলেকট্রন এর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_62",
+      "type": "multiple_completion",
+      "question": "ডি ব্রগলির তরঙ্গদৈর্ঘ্যের সঠিক সমীকরণ হলো—",
+      "statements": [
+        "i. λ = h/p",
+        "ii. λ = mv/h",
+        "iii. λ = h/(mv)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ডি ব্রগলির তরঙ্গদৈর্ঘ্যের সমীকরণ হলো λ = h/p = h/(mv)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "ডি ব্রগলির তরঙ্গদৈর্ঘ্যের সমীকরণ → λ = h/p = h/(mv).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_63",
+      "type": "multiple_completion",
+      "question": "হাইজেনবার্গের তত্ত্ব অনুযায়ী কোনো কণার যেসব রাশি একই সাথে জানা অসম্ভব—",
+      "statements": [
+        "i. আধান",
+        "ii. অবস্থান",
+        "iii. ভরবেগ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "হাইজেনবার্গের তত্ত্ব অনুযায়ী একটি কণার অবস্থান ও ভরবেগ একই সাথে জানা অসম্ভব।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "'একটি কণার অবস্থান ও ভরবেগ একই সাথে জানা অসম্ভব'- এটি → হাইজেনবার্গ এর তত্ত্ব।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_64",
+      "type": "single",
+      "question": "'প্রত্যেকটি চলমান পদার্থ কণার সাথে একটি তরঙ্গ যুক্ত থাকে'— এই মতবাদ প্রচার করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইজেনবার্গ",
+        "b": "ম্যাক্স প্ল্যাঙ্ক",
+        "c": "আইনস্টাইন",
+        "d": "ডি-ব্রগলি"
+      },
+      "answer": "d",
+      "explanation": "প্রত্যেকটি চলমান পদার্থ কণার সাথে একটি তরঙ্গ যুক্ত থাকে— এই মতবাদ প্রচার করেন ডি-ব্রগলি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "প্রত্যেকটি চলমান পদার্থ কণার সাথে একটি তরঙ্গ যুক্ত থাকে। এ মতবাদ প্রচার করেন → ডি-ব্রগলি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_65",
+      "type": "single",
+      "question": "ইলেকট্রন নিউক্লিয়াসের অভ্যন্তরে থাকতে হলে একে কত শক্তির অধিকারী হতে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "23.93 MeV",
+        "b": "0.5 MeV",
+        "c": "4 MeV",
+        "d": "1.869 eV"
+      },
+      "answer": "a",
+      "explanation": "ইলেকট্রন নিউক্লিয়াসের অভ্যন্তরে থাকতে হলে একে 23.93 MeV শক্তির অধিকারী হতে হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "ইলেকট্রন নিউক্লিয়াসের অভ্যন্তরে থাকতে হলে একে → 23.93 MeV শক্তির অধিকারী হতে হবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_66",
+      "type": "single",
+      "question": "ইলেকট্রনের শক্তি নিচের কোন সীমার মধ্যে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "> 25 MeV",
+        "b": "≤ 4 MeV",
+        "c": "≥ 10 MeV",
+        "d": "> 50 MeV"
+      },
+      "answer": "b",
+      "explanation": "ইলেকট্রনের শক্তি ≤ 4 MeV।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "ইলেকট্রনের শক্তি → ≤ 4 MeV .",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_67",
+      "type": "single",
+      "question": "একটি প্রোটন ও একটি α-কণার গতিশক্তি সমান হলে এদের ডি ব্রগলি তরঙ্গদৈর্ঘ্যের অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 : 2",
+        "b": "4 : 1",
+        "c": "2 : 1",
+        "d": "1 : 4"
+      },
+      "answer": "c",
+      "explanation": "একটি প্রোটন ও একটি α-কণার গতিশক্তি সমান হলে এদের ডি ব্রগলি তরঙ্গদৈর্ঘ্যের অনুপাত 2 : 1।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "একটি প্রোটনের এবং একটি α- কণার গতিশক্তি সমান। এদের ডি ব্রগলি তরঙ্গদৈর্ঘ্যের অনুপাত → 2 : 1.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_68",
+      "type": "single",
+      "question": "কৃষ্ণবস্তুর বিকিরণ ব্যাখ্যায় ভিনের সূত্র কোন ক্ষেত্রে প্রযোজ্য হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দীর্ঘ তরঙ্গদৈর্ঘ্যের ক্ষেত্রে",
+        "b": "সকল তরঙ্গদৈর্ঘ্যে",
+        "c": "শূন্য তরঙ্গদৈর্ঘ্যে",
+        "d": "ক্ষুদ্র তরঙ্গ দৈর্ঘ্যের ক্ষেত্রে"
+      },
+      "answer": "d",
+      "explanation": "কৃষ্ণবস্তুর বিকিরণ ব্যাখ্যায় ভিনের সূত্র ক্ষুদ্র তরঙ্গ দৈর্ঘ্যের ক্ষেত্রে প্রযোজ্য হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "কৃষ্ণবস্তুর বিকিরণ ব্যাখ্যায় ভিনের সূত্র প্রযোজ্য হয় → ক্ষুদ্র তরঙ্গ দৈর্ঘ্যের ক্ষেত্রে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_69",
+      "type": "single",
+      "question": "কৃষ্ণবস্তুর বিকিরণ ব্যাখ্যায় র‍্যালে-জীনসের সূত্র কোন ক্ষেত্রে প্রযোজ্য হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দীর্ঘ তরঙ্গদৈর্ঘ্যের ক্ষেত্রে",
+        "b": "ক্ষুদ্র তরঙ্গদৈর্ঘ্যের ক্ষেত্রে",
+        "c": "সকল তরঙ্গদৈর্ঘ্যে",
+        "d": "মধ্যম তরঙ্গদৈর্ঘ্যের ক্ষেত্রে"
+      },
+      "answer": "a",
+      "explanation": "কৃষ্ণবস্তুর বিকিরণ ব্যাখ্যায় র‍্যালে-জীনসের সূত্র দীর্ঘ তরঙ্গ দৈর্ঘ্যের ক্ষেত্রে প্রযোজ্য হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "কৃষ্ণবস্তুর বিকিরণ ব্যাখ্যায় র‍্যালে-জীনসের সূত্র প্রযোজ্য হয় → দীর্ঘ তরঙ্গ দৈর্ঘ্যের ক্ষেত্রে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_70",
+      "type": "single",
+      "question": "কৃষ্ণবস্তুর বিকিরণ ব্যাখ্যায় ম্যাক্স প্লাঙ্কের সূত্র কোন ক্ষেত্রে প্রযোজ্য হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শুধু ক্ষুদ্র তরঙ্গদৈর্ঘ্যে",
+        "b": "সকল তরঙ্গদৈর্ঘ্যে",
+        "c": "শুধু দীর্ঘ তরঙ্গদৈর্ঘ্যে",
+        "d": "শুধু অতিবেগুনি অঞ্চলে"
+      },
+      "answer": "b",
+      "explanation": "কৃষ্ণবস্তুর বিকিরণ ব্যাখ্যায় ম্যাক্স প্লাঙ্কের সূত্র সকল তরঙ্গ দৈর্ঘ্যে প্রযোজ্য হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "কৃষ্ণবস্তুর বিকিরণ ব্যাখ্যায় ম্যাক্স প্লাঙ্কের সূত্র প্রযোজ্য হয় → সকল তরঙ্গ দৈর্ঘ্যে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_71",
+      "type": "single",
+      "question": "অ্যানোড রশ্মি কী দ্বারা গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইলেকট্রন",
+        "b": "ফোটন",
+        "c": "প্রোটন",
+        "d": "নিউট্রিনো"
+      },
+      "answer": "c",
+      "explanation": "অ্যানোড রশ্মি হলো প্রোটন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "অ্যানোড রশ্মি হলো → প্রোটন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_72",
+      "type": "single",
+      "question": "এক্স-রে উৎপাদনের গ্যাস নলে বিভব পার্থক্য কত রাখা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "300 - 500 V",
+        "b": "3000 - 5000 V",
+        "c": "1000 - 5000 V",
+        "d": "30000 - 50000 V"
+      },
+      "answer": "d",
+      "explanation": "গ্যাস নলে বিভব পার্থক্য 30000 - 50000 V।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "গ্যাস নলে বিভব পার্থক্য → 30000 - 50000 V.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_73",
+      "type": "single",
+      "question": "কোনো কণার মোট শক্তি নিশ্চলাবস্থার শক্তির দ্বিগুণ হলে কণাটির বেগ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "(√3/2) c",
+        "b": "(1/2) c",
+        "c": "(√2/3) c",
+        "d": "(1/√2) c"
+      },
+      "answer": "a",
+      "explanation": "কোনো কণার মোট শক্তি নিশ্চলাবস্থার শক্তির দ্বিগুণ হলে কণাটির বেগ (√3/2) c।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "কোনো কণার মোট শক্তি নিশ্চলাবস্থার শক্তির দ্বিগুণ হলে কণাটির বেগ → (√3/2) c.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_74",
+      "type": "single",
+      "question": "একটি m₀ স্থির ভরসম্পন্ন বস্তু আলোর বেগে ধাবিত হলে এর ভর কেমন হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "m₀",
+        "b": "অসীম",
+        "c": "2m₀",
+        "d": "শূন্য"
+      },
+      "answer": "b",
+      "explanation": "একটি m₀ স্থির ভরসম্পন্ন বস্তু আলোর বেগে ধাবিত হলে তার ভর অসীম হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "একটি m₀ স্থির ভর সম্পন্ন বস্তু যদি আলোর বেগে ধাবিত হয় তাহলে তার ভর হবে → অসীম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_75",
+      "type": "single",
+      "question": "কৃষ্ণবস্তুর শক্তি বিনিময় সংক্রান্ত তত্ত্ব দেন কোন বিজ্ঞানী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভিন",
+        "b": "স্টিফান",
+        "c": "ম্যাক্স প্ল্যাঙ্ক",
+        "d": "র‍্যালে-জীনস"
+      },
+      "answer": "c",
+      "explanation": "কৃষ্ণবস্তুর শক্তি বিনিময় সংক্রান্ত তত্ত্ব দেন ম্যাক্স প্ল্যাঙ্ক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "কৃষ্ণ বস্তুর শক্তি বিনিময় সংক্রান্ত তত্ত্ব দেন → ম্যাক্স প্ল্যাঙ্ক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_76",
+      "type": "single",
+      "question": "নিচের কোন কণার ভর শূন্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইলেকট্রন কণা",
+        "b": "প্রোটন কণা",
+        "c": "আলফা কণা",
+        "d": "ফোটন কণা"
+      },
+      "answer": "d",
+      "explanation": "ফোটন কণার ভর শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "ভর শূন্য → ফোটন কণার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_77",
+      "type": "single",
+      "question": "প্ল্যাঙ্ক ধ্রুবকের সাথে মাত্রা অভিন্ন এমন রাশি নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কৌণিক ভরবেগ",
+        "b": "রৈখিক ভরবেগ",
+        "c": "গতিশক্তি",
+        "d": "কার্য অপেক্ষক"
+      },
+      "answer": "a",
+      "explanation": "প্ল্যাঙ্ক ধ্রুবকের সঙ্গে মাত্রা অভিন্ন এমন রাশি হলো কৌণিক ভরবেগ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "প্ল্যাঙ্ক ধ্রুবকের সঙ্গে মাত্রা অভিন্ন এমন রাশি → কৌণিক ভরবেগ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_78",
+      "type": "single",
+      "question": "এক্স-রে উৎপাদনের ক্ষেত্রে ক্যাথোড পাত হিসেবে কী ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লাটিনাম",
+        "b": "অ্যালুমিনিয়াম",
+        "c": "লিথিয়াম",
+        "d": "সিজিয়াম"
+      },
+      "answer": "b",
+      "explanation": "এক্স-রে উৎপাদনের ক্ষেত্রে ক্যাথোড পাত হিসেবে অ্যালুমিনিয়াম ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "এক্সরে উৎপাদনের ক্ষেত্রে ক্যাথোড পাত হিসেবে ব্যবহৃত হয় → অ্যালুমিনিয়াম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_79",
+      "type": "single",
+      "question": "আলোক তড়িৎ ক্রিয়ায় ইলেকট্রনের সর্বোচ্চ গতিশক্তি বনাম আপতিত ফোটনের কম্পাঙ্কের লেখচিত্রের ঢাল কী নির্দেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কার্য অপেক্ষক",
+        "b": "নিবৃত্তি বিভব",
+        "c": "প্ল্যাঙ্কের ধ্রুবক",
+        "d": "সূচন কম্পাঙ্ক"
+      },
+      "answer": "c",
+      "explanation": "আলোক তড়িৎ ক্রিয়ার ক্ষেত্রে ইলেকট্রনের সর্বোচ্চ গতিশক্তি বনাম আপতিত ফোটনের কম্পাঙ্কের লেখচিত্রের ঢাল প্ল্যাঙ্কের ধ্রুবক নির্দেশ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "আলোক তড়িৎ ক্রিয়ার ক্ষেত্রে ইলেকট্রনের সর্বোচ্চ গতিশক্তি বনাম আপতিত ফোটনের কম্পাঙ্কের লেখচিত্রের ঢাল নির্দেশ করে → প্ল্যাঙ্কের ধ্রুবক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_80",
+      "type": "single",
+      "question": "আপতিত বিকিরণের কোনটি বৃদ্ধি পেলে ফটোইলেকট্রনের গতিশক্তি বৃদ্ধি পায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তরঙ্গদৈর্ঘ্য বৃদ্ধি পেলে",
+        "b": "প্রাবল্য বৃদ্ধি পেলে",
+        "c": "সময়কাল বৃদ্ধি পেলে",
+        "d": "কম্পাঙ্ক বৃদ্ধি পেলে"
+      },
+      "answer": "d",
+      "explanation": "আপতিত বিকিরণের কম্পাঙ্ক বৃদ্ধি পেলে ফটোইলেকট্রনের গতিশক্তি বৃদ্ধি পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "ফটোইলেকট্রনের গতিশক্তি বৃদ্ধি পায় আপতিত বিকিরণের → কম্পাঙ্ক বৃদ্ধি পেলে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_81",
+      "type": "single",
+      "question": "ফটোতড়িৎ ক্রিয়ার ক্ষেত্রে আপতিত আলোর কম্পাঙ্ক বৃদ্ধি করলে কী ঘটবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিবৃত্তি বিভব বৃদ্ধি পাবে",
+        "b": "নিবৃত্তি বিভব হ্রাস পাবে",
+        "c": "কার্য অপেক্ষক বৃদ্ধি পাবে",
+        "d": "কার্য অপেক্ষক হ্রাস পাবে"
+      },
+      "answer": "a",
+      "explanation": "ফটোতড়িৎ ক্রিয়ার ক্ষেত্রে আপতিত আলোর কম্পাঙ্ক বৃদ্ধি করলে নিবৃত্তি বিভব বৃদ্ধি পাবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "ফটোতড়িৎ ক্রিয়ার ক্ষেত্রে আপতিত আলোর কম্পাঙ্ক বৃদ্ধি করলে → নিবৃত্তি বিভব বৃদ্ধি পাবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_82",
+      "type": "single",
+      "question": "মাইকেলসন-মর্লির পরীক্ষা দ্বারা কোনটি সর্বজনীন ধ্রুবক হিসেবে প্রমাণিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্ল্যাঙ্কের ধ্রুবক",
+        "b": "আলোর দ্রুতি",
+        "c": "ইলেকট্রনের ভর",
+        "d": "ইথারের বেগ"
+      },
+      "answer": "b",
+      "explanation": "মাইকেলসন-মর্লির পরীক্ষা দ্বারা আলোর দ্রুতি সর্বজনীন ধ্রুবক হিসেবে প্রমাণিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "মাইকেলসন-মর্লির পরীক্ষা দ্বারা সর্বজনীন ধ্রুবক হিসেবে প্রমাণিত হয় → আলোর দ্রুতি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_83",
+      "type": "single",
+      "question": "আপেক্ষিক তত্ত্ব কার্যকর হয় এমন বেগের কণার ক্ষেত্রে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেগ বেশি হলে ভর কম হবে",
+        "b": "বেগ বাড়লেও ভর স্থির থাকবে",
+        "c": "বেগ বেশি হলে ভর বেশি হবে",
+        "d": "বেগ কম হলে ভর অসীম হবে"
+      },
+      "answer": "c",
+      "explanation": "আপেক্ষিক তত্ত্ব কার্যকর হয় এমন বেগের কণার ক্ষেত্রে বেগ বেশি হলে ভর বেশি হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "আপেক্ষিক তত্ত্ব কার্যকর হয় এমন বেগের কণার ক্ষেত্রে → বেগ বেশি হলে ভর বেশি হবে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_84",
+      "type": "single",
+      "question": "একটি গতিশীল ইলেকট্রনের ভর m_e হলে নিচের কোন সম্পর্কটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "m_e < 9.11 × 10⁻³¹ kg",
+        "b": "m_e = 9.11 × 10⁻³¹ kg",
+        "c": "m_e ≤ 9.11 × 10⁻³¹ kg",
+        "d": "m_e > 9.11 × 10⁻³¹ kg"
+      },
+      "answer": "d",
+      "explanation": "একটি গতিশীল ইলেকট্রনের ভর m_e হলে m_e > 9.11 × 10⁻³¹ kg।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "একটি গতিশীল ইলেকট্রনের ভর m_e হলে → m_e > 9.11 × 10⁻³¹ kg.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_85",
+      "type": "single",
+      "question": "কোনো একটি বস্তুকণার গতিশক্তি ও নিশ্চল শক্তি সমান হলে এর ভর m ও নিশ্চল ভর m₀-এর সম্পর্ক কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "m = 2m₀",
+        "b": "m = √2 m₀",
+        "c": "m = 3m₀",
+        "d": "m = ½m₀"
+      },
+      "answer": "a",
+      "explanation": "কোনো একটি বস্তুকণার গতিশক্তি ও নিশ্চল শক্তি সমান হলে m = 2m₀ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "কোনো একটি বস্তু কণার গতিশক্তি ও নিশ্চল শক্তি সমান হলে → m = 2m₀.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_86",
+      "type": "single",
+      "question": "আপেক্ষিকতার বিশেষ তত্ত্বের ১ম স্বীকার্য কী নামে পরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলোর দ্রুতির ধ্রুবতার নীতি",
+        "b": "আপেক্ষিকতার নীতি",
+        "c": "শক্তির নিত্যতা নীতি",
+        "d": "অনিশ্চয়তার নীতি"
+      },
+      "answer": "b",
+      "explanation": "আপেক্ষিকতার বিশেষ তত্ত্বের ১ম স্বীকার্য আপেক্ষিকতার নীতি নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "আপেক্ষিকতার বিশেষ তত্ত্বের ১ম স্বীকার্য → আপেক্ষিকতার নীতি নামে পরিচিত।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_87",
+      "type": "single",
+      "question": "'আলোর দ্রুতির ধ্রুবতার নীতি' নিচের কোনটির অপর নাম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আপেক্ষিকতার বিশেষ তত্ত্বের ১ম স্বীকার্য",
+        "b": "গ্যালিলীয় রূপান্তর",
+        "c": "আপেক্ষিকতার বিশেষ তত্ত্বের ২য় স্বীকার্য",
+        "d": "লরেঞ্জ রূপান্তর"
+      },
+      "answer": "c",
+      "explanation": "আলোর দ্রুতির ধ্রুবতার নীতির অপর নাম আপেক্ষিকতার বিশেষ তত্ত্বের ২য় স্বীকার্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "আলোর দ্রুতির ধ্রুবতার নীতির অপর নাম → আপেক্ষিকতার বিশেষ তত্ত্বের ২য় স্বীকার্য।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_88",
+      "type": "single",
+      "question": "আলোর কাছাকাছি দ্রুতিতে চলা একজন মহাশূন্যচারী তার দিকে অগ্রসর হওয়া অন্য একটি মহাশূন্যযানকে কেমন দেখবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বড় দেখবে",
+        "b": "সমান দেখবে",
+        "c": "অসীম দৈর্ঘ্যের দেখবে",
+        "d": "ছোট দেখবে"
+      },
+      "answer": "d",
+      "explanation": "আলোর কাছাকাছি দ্রুতিতে চলা একজন মহাশূন্যচারী তার দিকে অগ্রসর হওয়া অন্য একটি মহাশূন্যযানকে ছোট দেখবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "আলোর কাছাকাছি দ্রুতিতে চলা একজন মহাশূন্যচারী তার দিকে অগ্রসর হওয়া অন্য একটি মহাশূন্যযান → ছোট দেখবে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_89",
+      "type": "single",
+      "question": "হাইড্রোজেন পরমাণুতে ইলেকট্রন ও প্রোটনের মধ্যকার স্থির তড়িৎ বল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "8.2 × 10⁻⁸ N",
+        "b": "8.2 × 10⁻⁹ N",
+        "c": "8.2 × 10⁻¹⁹ N",
+        "d": "8.2 × 10⁻⁴ N"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রোজেন পরমাণুতে ইলেকট্রন ও প্রোটনের মধ্যকার স্থির তড়িৎ বল 8.2 × 10⁻⁸ N।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "হাইড্রোজেন পরমাণুতে ইলেকট্রন ও প্রোটনের মধ্যকার স্থির তড়িৎ বল → 8.2 × 10⁻⁸ N .",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_90",
+      "type": "single",
+      "question": "নিউটন মহাকর্ষ বলের সাথে নিচের কোনটিকে একীভূত করেছেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Electromagnetic force",
+        "b": "Celestial force",
+        "c": "Weak nuclear force",
+        "d": "Strong nuclear force"
+      },
+      "answer": "b",
+      "explanation": "নিউটন মহাকর্ষ বলের সাথে Celestial force সমূহকে একীভূত করেছেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "নিউটন মহাকর্ষ বলের সাথে একীভূত করেছেন → Celestial force সমূহকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_91",
+      "type": "multiple_completion",
+      "question": "W ও Z গেজ বোসন কণা আবিষ্কার করেন—",
+      "statements": [
+        "i. ম্যাক্স প্ল্যাঙ্ক",
+        "ii. কার্লো রুবিয়া",
+        "iii. সাইমন ভ্যান ডার মীর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "W ও Z গেজ বোসন কণা আবিষ্কার করেন কার্লো রুবিয়া ও সাইমন ভ্যান ডার মীর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "W ও Z গেজ বোসন কণা আবিষ্কার করেন কোন → কার্লো রুবিয়া ও সাইমন ভ্যান ডার মীর।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_92",
+      "type": "single",
+      "question": "'শক্তিরও কণা ধর্ম আছে'— এই ধারণার প্রবক্তা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডি-ব্রগলি",
+        "b": "স্টিফান",
+        "c": "হাইজেনবার্গ",
+        "d": "ম্যাক্স প্ল্যাঙ্ক"
+      },
+      "answer": "d",
+      "explanation": "'শক্তিরও কণা ধর্ম আছে'— এই ধারণার প্রবক্তা ম্যাক্স প্ল্যাঙ্ক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "'শক্তিরও কণা ধর্ম আছে'- এই ধারণার প্রবক্তা → ম্যাক্স প্ল্যাঙ্ক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_93",
+      "type": "single",
+      "question": "E_λ ∝ T⁴ সূত্রটি প্রদান করেন কোন বিজ্ঞানী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টিফান",
+        "b": "ভিন",
+        "c": "র‍্যালে",
+        "d": "জীনস"
+      },
+      "answer": "a",
+      "explanation": "E_λ ∝ T⁴ সূত্রটি প্রদান করেন বিজ্ঞানী স্টিফান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "E_λ ∝ T⁴ সূত্রটি প্রদান করেন → স্টিফান।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_94",
+      "type": "single",
+      "question": "X-ray উৎপন্ন করতে ক্ষরণ নলের চাপ কত রাখা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻⁴ mm",
+        "b": "10⁻³ mm",
+        "c": "10⁻⁹ mm",
+        "d": "10⁻² mm"
+      },
+      "answer": "b",
+      "explanation": "X-ray উৎপন্ন করতে ক্ষরণ নলের চাপ 10⁻³ mm রাখা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "X - ray উৎপন্ন করতে ক্ষরণ নলের চাপ → 10⁻³ mm.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_95",
+      "type": "single",
+      "question": "এক রনজেন বায়ুতে কত পরিমাণ আধান উৎপন্ন করতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2.58 × 10⁻³ C",
+        "b": "2.58 × 10⁻⁸ C",
+        "c": "2.58 × 10⁻⁴ C",
+        "d": "2.58 × 10⁻¹⁹ C"
+      },
+      "answer": "c",
+      "explanation": "এক রনজেন বায়ুতে 2.58 × 10⁻⁴ C আধান উৎপন্ন করতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "এক রনজেন বায়ুতে আধান উৎপন্ন করতে পারে → 2.58 × 10⁻⁴C.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_96",
+      "type": "single",
+      "question": "প্লাটিনাম-ব্ল্যাক আপতিত বিকিরণের কত শতাংশ শোষণ করতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "90%",
+        "b": "95%",
+        "c": "99%",
+        "d": "98%"
+      },
+      "answer": "d",
+      "explanation": "প্লাটিনাম-ব্ল্যাক আপতিত বিকিরণের 98% শোষণ করতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "প্লাটিনাম-ব্ল্যাক আপতিত বিকিরণের → 98% শোষণ করতে পারে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_97",
+      "type": "single",
+      "question": "একটি প্রোটন ও একটি ইলেকট্রনের ডি ব্রগলি তরঙ্গদৈর্ঘ্য সমান হলে নিচের কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইলেকট্রনের গতিশক্তি বেশি",
+        "b": "প্রোটনের গতিশক্তি বেশি",
+        "c": "উভয়ের গতিশক্তি সমান",
+        "d": "ইলেকট্রনের ভরবেগ বেশি"
+      },
+      "answer": "a",
+      "explanation": "একটি প্রোটন ও একটি ইলেকট্রনের ডি ব্রগলি তরঙ্গদৈর্ঘ্য সমান হলে ইলেকট্রনের গতিশক্তি বেশি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 60,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "একটি প্রোটন ও একটি ইলেকট্রনের ডি ব্রগলি তরঙ্গদৈর্ঘ্য সমান হলে → ইলেকট্রনের গতিশক্তি বেশি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_98",
+      "type": "single",
+      "question": "একটি কাল্পনিক ট্রেন কত দ্রুতিতে চললে এর চলমান দৈর্ঘ্য নিশ্চল দৈর্ঘ্যের এক-তৃতীয়াংশ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2.67 × 10⁸ ms⁻¹",
+        "b": "2.83 × 10⁸ ms⁻¹",
+        "c": "1.00 × 10⁸ ms⁻¹",
+        "d": "2.45 × 10⁸ ms⁻¹"
+      },
+      "answer": "b",
+      "explanation": "L = L₀√(1 - v²/c²) ⇒ v = √(1 - (1/3)²) × 3 × 10⁸ = √(8/9) × 3 × 10⁸ = (2√2/3) × 3 × 10⁸ = 2.83 × 10⁸ ms⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "একটি কাল্পনিক ট্রেন যত দ্রুতিতে চললে এর চলমান দৈর্ঘ্য নিশ্চল দৈর্ঘ্যের এক-তৃতীয়াংশ হবে → v = √(1 - (1/3)²) × 3 × 10⁸ = √(8/9) × 3 × 10⁸ = (2√2/3) × 3 × 10⁸ = 2.83 × 10⁸ ms⁻¹.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_99",
+      "type": "multiple_completion",
+      "question": "6650 × 10⁻¹⁰ m তরঙ্গদৈর্ঘ্যের একটি ফোটনের শক্তি হলো—",
+      "statements": [
+        "i. 2.99 × 10⁻¹⁹ J",
+        "ii. 1.869 eV",
+        "iii. 8.19 × 10⁻¹¹ J"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "E = h(c/λ) = (6.63 × 10⁻³⁴ × 3 × 10⁸)/(6650 × 10⁻¹⁰) = 2.99 × 10⁻¹⁹ J = 1.869 eV।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "6650 × 10⁻¹⁰m তরঙ্গ দৈর্ঘ্যের ফোটনের শক্তি → E = h(c/λ) = (6.63×10⁻³⁴×3×10⁸)/(6650×10⁻¹⁰) = 2.99 × 10⁻¹⁹J = 1.869 eV",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_100",
+      "type": "single",
+      "question": "একটি বস্তুর ভর 9.1 × 10⁻²⁸ kg। একে শক্তিতে রূপান্তর করলে কী পরিমাণ শক্তি পাওয়া যাবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2.73 × 10⁻¹⁹ J",
+        "b": "4.095 × 10⁻¹¹ J",
+        "c": "8.19 × 10⁻¹² J",
+        "d": "8.19 × 10⁻¹¹ J"
+      },
+      "answer": "d",
+      "explanation": "E = mc² = (9.1 × 10⁻²⁸) × (3 × 10⁸)² = 8.19 × 10⁻¹¹ J।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "একটি বস্তুর ভর 9.1 × 10⁻²⁸ kg। একে শক্তিতে রূপান্তর করলে যে পরিমাণ শক্তি পাওয়া যাবে → E = mc² = (9.1 × 10⁻²⁸) × (3 × 10⁸)² = 8.19 × 10⁻¹¹J.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_T01",
+      "type": "multiple_completion",
+      "question": "ফটো তড়িৎ ক্রিয়া প্রসঙ্গে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. ফটো তড়িৎ ক্রিয়া আবিষ্কার করেন আইনস্টাইন",
+        "ii. ফটো তড়িৎ ক্রিয়া আবিষ্কার করেন ডব্লিউ স্মিথ",
+        "iii. ফটো তড়িৎ ক্রিয়া ব্যাখ্যা করার জন্য আইনস্টাইন নোবেল পুরস্কার পান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "আইনস্টাইন আপেক্ষিকতার তত্ত্বের জন্য বিখ্যাত হলেও নোবেল পুরস্কার পান ফটো তড়িৎ ক্রিয়া ব্যাখ্যা করার জন্য; আর ফটো তড়িৎ ক্রিয়া আবিষ্কার করেন ডব্লিউ স্মিথ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "আইনস্টাইন আপেক্ষিকতার তত্ত্বের জন্য বিখ্যাত হলেও নোবেল পুরষ্কার পান ফটো তড়িৎ ক্রিয়া ব্যাখ্যা করার জন্য। আবার, ফটো তড়িৎ ক্রিয়া আবিষ্কার করেন ডব্লিউ স্মিথ।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_T02",
+      "type": "multiple_completion",
+      "question": "ফটো তড়িৎ ক্রিয়ার ক্ষেত্রে—",
+      "statements": [
+        "i. ফটো ইলেকট্রন নির্গমনের হার আলোর প্রাবল্যের সমানুপাতিক",
+        "ii. ফটো ইলেকট্রনের সর্বোচ্চ গতিশক্তি আলোর কম্পাঙ্কের ওপর নির্ভর করে",
+        "iii. ফটো ইলেকট্রনের সর্বোচ্চ গতিশক্তি ধাতুর কার্যাপেক্ষকের ওপর নির্ভর করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ফটো ইলেকট্রন নির্গমনের হার আপতিত আলোর প্রাবল্যের সমানুপাতিক, কিন্তু ফটো ইলেকট্রনের সর্বোচ্চ গতিশক্তি আলোর কম্পাঙ্ক ও ধাতুর কার্যাপেক্ষকের ওপর নির্ভর করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "ফটো ইলেকট্রন নির্গমনের হার আপতিত আলোকের → প্রাবল্যের সমানুপাতিক। কিন্তু, ফটো ইলেকট্রনের সর্বোচ্চ গতিশক্তি নির্ভর করে → আলোর কম্পাঙ্ক ও ধাতুর কার্যাপেক্ষকের ওপর।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_T03",
+      "type": "multiple_completion",
+      "question": "ফোটন কণা প্রসঙ্গে সঠিক হলো—",
+      "statements": [
+        "i. এর কোনো ভরবেগ নেই",
+        "ii. এটি চার্জহীন ও ভরহীন",
+        "iii. এর ভরবেগ hν/c"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "প্রতিটি ফোটন কণা চার্জহীন ও ভরহীন হলেও এর নির্দিষ্ট ভরবেগ রয়েছে এবং ভরবেগের মান hν/c।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "প্রতিটি ফোটন কণাই চার্জহীন, ভরহীন হলেও নির্দিষ্ট ভরবেগ রয়েছে। এক্ষেত্রে, ভরবেগ → hν/c.",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_T04",
+      "type": "multiple_completion",
+      "question": "মৌলিক বলের ভূমিকা প্রসঙ্গে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. নিউক্লিয়াসের স্থায়িত্ব প্রদান করে সবল নিউক্লীয় বল",
+        "ii. পরমাণুর গঠন ও আণবিক গঠনের জন্য দায়ী তড়িৎ চুম্বকীয় বল",
+        "iii. আণবিক গঠনের জন্য দায়ী দুর্বল নিউক্লীয় বল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "নিউক্লিয়াসের স্থায়িত্ব প্রদান করে সবল নিউক্লীয় বল; কিন্তু পরমাণুর গঠন ও আণবিক গঠনের জন্য দায়ী তড়িৎ চুম্বকীয় বল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "নিউক্লিয়াসের স্থায়িত্ব প্রদান করে → সবল নিউক্লীয় বল; কিন্তু, পরমাণুর গঠন ও আণবিক গঠনের জন্য দায়ী → তড়িৎ চুম্বকীয় বল।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch08_T05",
+      "type": "multiple_completion",
+      "question": "কৃষ্ণবস্তুর বিকিরণ সংক্রান্ত সূত্র অনুসারে—",
+      "statements": [
+        "i. ভীনের মতে ক্ষুদ্র তরঙ্গদৈর্ঘ্যের জন্য E ∝ λ⁻⁴",
+        "ii. ভীনের মতে ক্ষুদ্র তরঙ্গদৈর্ঘ্যের জন্য E ∝ λ⁻⁵",
+        "iii. র‍্যালি-জিনসের মতে দীর্ঘ তরঙ্গদৈর্ঘ্যের ক্ষেত্রে E ∝ λ⁻⁴"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ভীনের মতে ক্ষুদ্র তরঙ্গদৈর্ঘ্যের বিকিরণের জন্য E ∝ λ⁻⁵ এবং র‍্যালি-জিনসের মতে দীর্ঘ তরঙ্গদৈর্ঘ্যের ক্ষেত্রে E ∝ λ⁻⁴।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "ভীনের মতে E ∝ λ⁻⁵ (ক্ষুদ্র তরঙ্গদৈর্ঘ্যের বিকিরণের জন্য), র‍্যালি-জিনস এর মতে, E ∝ λ⁻⁴ (দীর্ঘ তরঙ্গদৈর্ঘ্যের ক্ষেত্রে)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

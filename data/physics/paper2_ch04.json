@@ -1,0 +1,3655 @@
+{
+  "chapter_id": "paper2_ch04",
+  "subject_id": "physics",
+  "subject_name": "পদার্থবিজ্ঞান",
+  "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+  "chapter_no": 4,
+  "chapter_title": "তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব",
+  "reference_book": "ইসহাক স্যার",
+  "questions": [
+    {
+      "id": "physics_paper2_ch04_01",
+      "type": "single",
+      "question": "ফ্লেমিং এর বাম-হস্ত নিয়ম অনুযায়ী বৃদ্ধাঙ্গুলি কী নির্দেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরিবাহীর বিক্ষেপ",
+        "b": "তড়িৎ প্রবাহের দিক",
+        "c": "চৌম্বক ক্ষেত্রের দিক",
+        "d": "আবিষ্ট তড়িচ্চালক বলের দিক"
+      },
+      "answer": "a",
+      "explanation": "ফ্লেমিং এর বাম-হস্ত নিয়ম অনুযায়ী বৃদ্ধাঙ্গুলি পরিবাহীর বিক্ষেপ (গতি) নির্দেশ করে।",
+      "exam_tags": [
+        "MAT: 25-26",
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "'ফ্লেমিং এর বাম-হস্ত নিয়ম' অনুযায়ী বৃদ্ধাঙ্গুলি নির্দেশ করে → পরিবাহীর বিক্ষেপ। [MAT: 25-26; DAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_02",
+      "type": "single",
+      "question": "এক গাউস সমান কত টেসলা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁴ T",
+        "b": "10⁻⁷ T",
+        "c": "10⁻³ T",
+        "d": "10⁻⁴ T"
+      },
+      "answer": "d",
+      "explanation": "এক গাউস = 10⁻⁴ T (Tesla)।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "এক গাউস সমান → 10⁻⁴T (Tesla). [DAT: 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_03",
+      "type": "multiple_completion",
+      "question": "চৌম্বক ক্ষেত্রের একক হলো—",
+      "statements": [
+        "i. T",
+        "ii. Wbm⁻²",
+        "iii. NA⁻¹m⁻¹"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "চৌম্বক ক্ষেত্রের একক T, Wbm⁻², NA⁻¹m⁻¹ ও Nm⁻¹C⁻¹s।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "চৌম্বক ক্ষেত্রের একক → T, Wbm⁻², NA⁻¹m⁻¹, Nm⁻¹C⁻¹s . [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_04",
+      "type": "single",
+      "question": "ফ্লেমিং এর বাম হস্ত নিয়মানুসারে পরিবাহীর বিক্ষেপ নির্দেশ করে কোন আঙুল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃদ্ধাঙ্গুলি",
+        "b": "তর্জনী",
+        "c": "মধ্যমা",
+        "d": "কনিষ্ঠা"
+      },
+      "answer": "a",
+      "explanation": "ফ্লেমিং এর বাম হস্ত নিয়মানুসারে বৃদ্ধাঙ্গুলি পরিবাহীর বিক্ষেপ নির্দেশ করে।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "ফ্লেমিং এর 'বাম হস্ত নিয়মানুসারে' বৃদ্ধাঙ্গুলি নির্দেশ করে → পরিবাহীর বিক্ষেপ। [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_05",
+      "type": "single",
+      "question": "ফ্লেমিং এর বাম হস্ত সূত্রে বাম হাতের মধ্যমা কী নির্দেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চৌম্বক ক্ষেত্র",
+        "b": "পরিবাহীর বিক্ষেপ",
+        "c": "তড়িৎ প্রবাহ",
+        "d": "আবিষ্ট তড়িচ্চালক বল"
+      },
+      "answer": "c",
+      "explanation": "ফ্লেমিং এর বাম হস্ত সূত্রে বাম হাতের মধ্যমা তড়িৎ প্রবাহ নির্দেশ করে।",
+      "exam_tags": [
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "ফ্লেমিং এর বাম হস্ত সূত্রে, বাম হাতের মধ্যমা নির্দেশ করে → তড়িৎ প্রবাহ। [DAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_06",
+      "type": "single",
+      "question": "চৌম্বক বলরেখার বেলায় কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এরা পরস্পরকে লম্বভাবে ছেদ করে",
+        "b": "এরা পরস্পরকে কখনো ছেদ করে না",
+        "c": "এরা মেরুর কাছে পরস্পরকে ছেদ করে",
+        "d": "এরা নিরপেক্ষ বিন্দুতে পরস্পরকে ছেদ করে"
+      },
+      "answer": "b",
+      "explanation": "চৌম্বক বলরেখাগুলো পরস্পরকে কখনো ছেদ করে না।",
+      "exam_tags": [
+        "MAT: 11-12"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "চৌম্বক বলরেখার বেলায় → এরা পরস্পরকে কখনো ছেদ করে না। [MAT: 11-12]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_07",
+      "type": "multiple_completion",
+      "question": "চৌম্বকীয় ফ্লাক্স এর একক—",
+      "statements": [
+        "i. Wb",
+        "ii. Tm²",
+        "iii. NmA⁻¹"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "চৌম্বকীয় ফ্লাক্স এর একক Wb, Tm² ও NmA⁻¹।",
+      "exam_tags": [
+        "MAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "চৌম্বকীয় ফ্লাক্স এর একক → Wb, Tm², NmA⁻¹. [MAT: 09-10]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_08",
+      "type": "single",
+      "question": "1 টেসলা (Tesla) সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 Wbm²",
+        "b": "10⁴ Wbm⁻²",
+        "c": "1 Wbm⁻¹",
+        "d": "1 Wbm⁻²"
+      },
+      "answer": "d",
+      "explanation": "1 টেসলা = 1 Wbm⁻²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "1 টেসলা (Tesla) সমান → 1Wbm⁻².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_09",
+      "type": "single",
+      "question": "কোনো কুণ্ডলী তলকে অতিক্রমকারী চৌম্বক ক্ষেত্ররেখার সংখ্যাকে ঐ কুণ্ডলীর সাথে সংশ্লিষ্ট কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চৌম্বক ফ্লাক্স ঘনত্ব",
+        "b": "চৌম্বক প্রাবল্য",
+        "c": "চৌম্বক ভ্রামক",
+        "d": "চৌম্বক ফ্লাক্স"
+      },
+      "answer": "d",
+      "explanation": "কোনো কুণ্ডলী তলকে অতিক্রমকারী চৌম্বক ক্ষেত্ররেখার সংখ্যাকে ঐ কুণ্ডলীর সাথে সংশ্লিষ্ট চৌম্বক ফ্লাক্স বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "কোনো কুণ্ডলী তলকে অতিক্রমকারী চৌম্বক ক্ষেত্ররেখার সংখ্যাকে বলা হয় ঐ কুণ্ডলীর সাথে সংশ্লিষ্ট → চৌম্বক ফ্লাক্স।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_10",
+      "type": "single",
+      "question": "তড়িৎ প্রবাহের চৌম্বক ক্রিয়া কে আবিষ্কার করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রিশ্চিয়ান ওয়েরস্টেড",
+        "b": "মাইকেল ফ্যারাডে",
+        "c": "আন্দ্রে মেরি অ্যাম্পিয়ার",
+        "d": "উইলিয়াম গিলবার্ট"
+      },
+      "answer": "a",
+      "explanation": "তড়িৎ প্রবাহের চৌম্বক ক্রিয়া আবিষ্কার করেন ক্রিশ্চিয়ান ওয়েরস্টেড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "তড়িৎ প্রবাহের চৌম্বক ক্রিয়া আবিষ্কার করেন → ক্রিশ্চিয়ান ওয়েরস্টেড।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_11",
+      "type": "single",
+      "question": "শূন্যস্থানের চৌম্বক প্রবেশ্যতার একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "TAm⁻¹",
+        "b": "TA⁻¹m⁻¹",
+        "c": "TmA⁻¹",
+        "d": "Am⁻¹"
+      },
+      "answer": "c",
+      "explanation": "শূন্যস্থানের চৌম্বক প্রবেশ্যতা (μ₀) এর একক Tm A⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "শূন্যস্থানের চৌম্বক প্রবেশ্যতার একক → Tm A⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_12",
+      "type": "single",
+      "question": "তড়িৎক্ষেত্র বা চৌম্বকক্ষেত্রের কোনো প্রভাব নেই কোন কণার ওপর?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটন",
+        "b": "ইলেকট্রন",
+        "c": "আলফা কণা",
+        "d": "নিউট্রন"
+      },
+      "answer": "d",
+      "explanation": "নিউট্রন আধানহীন, তাই তড়িৎক্ষেত্র বা চৌম্বকক্ষেত্রের প্রভাব নিউট্রন কণার ওপর নেই।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "তড়িৎক্ষেত্র বা চৌম্বকক্ষেত্রের প্রভাব নেই → নিউট্রন কণার ওপর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_13",
+      "type": "single",
+      "question": "চৌম্বক আবেশ রেখা কী ধরনের রেখা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উন্মুক্ত বক্ররেখা",
+        "b": "সরলরেখা",
+        "c": "পরাবৃত্তাকার রেখা",
+        "d": "বদ্ধ বক্ররেখা"
+      },
+      "answer": "d",
+      "explanation": "চৌম্বক আবেশ রেখা বদ্ধ বক্ররেখা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "চৌম্বক আবেশ রেখা → বদ্ধ বক্ররেখা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_14",
+      "type": "single",
+      "question": "তড়িৎ প্রবাহ I বহনকারী L দৈর্ঘ্যের একটি তারকে বৃত্তাকার করা হলো। বৃত্তের কেন্দ্রে চৌম্বক ক্ষেত্রের মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "μ₀Iπ/L",
+        "b": "μ₀I/(2L)",
+        "c": "2πμ₀I/L",
+        "d": "μ₀I/(2πL)"
+      },
+      "answer": "a",
+      "explanation": "L = 2πr ⇒ r = L/(2π); কেন্দ্রে B = μ₀I/(2r) = μ₀I × 2π/(2L) = μ₀Iπ/L।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "তড়িৎ প্রবাহ I বহন করা L দৈর্ঘ্যের একটি তারকে বৃত্তাকার করা হলো। এই বৃত্তের কেন্দ্রে চৌম্বক ক্ষেত্রের মান → μ₀Iπ/L .",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_15",
+      "type": "single",
+      "question": "পরিবাহী তারের ক্ষুদ্র অংশ dl এর তড়িৎ প্রবাহের জন্য নিকটবর্তী কোনো বিন্দুতে সৃষ্ট চৌম্বক ক্ষেত্র dB প্রবাহমাত্রা I এর—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যস্তানুপাতিক",
+        "b": "সমানুপাতিক",
+        "c": "বর্গের সমানুপাতিক",
+        "d": "বর্গের ব্যস্তানুপাতিক"
+      },
+      "answer": "b",
+      "explanation": "বিয়োঁ-স্যাভাঁর সূত্রানুসারে dB প্রবাহমাত্রা I এর সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "পরিবাহী তারের ক্ষুদ্র অংশের (dl) তড়িৎ প্রবাহের জন্য তারের নিকটে যে কোনো বিন্দুতে সৃষ্ট চৌম্বক ক্ষেত্রের মান dB → প্রবাহমাত্রা I এর সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_16",
+      "type": "single",
+      "question": "e মানের একটি চার্জ r ব্যাসার্ধের বৃত্তাকার পথে v দ্রুতিতে ঘুরছে। বৃত্তের কেন্দ্রে চৌম্বক ক্ষেত্রের মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "μ₀ev/(2πr²)",
+        "b": "μ₀ev/(4πr)",
+        "c": "μ₀ev/(2r)",
+        "d": "μ₀ev/(4πr²)"
+      },
+      "answer": "d",
+      "explanation": "এক্ষেত্রে বৃত্তের কেন্দ্রে চৌম্বক ক্ষেত্রের মান B = μ₀ev/(4πr²)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "e মানের একটি চার্জ, r ব্যাসার্ধের একটি বৃত্তাকার পথে v দ্রুতিতে ঘুরছে। বৃত্তের কেন্দ্রে চৌম্বক ক্ষেত্রের মান হবে → μ₀ev/(4πr²) .",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_17",
+      "type": "single",
+      "question": "দুইটি সমান্তরাল তার দিয়ে একই দিকে বিদ্যুৎ প্রবাহিত হলে তারা কী করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একে অপরকে আকর্ষণ করে",
+        "b": "একে অপরকে বিকর্ষণ করে",
+        "c": "পরস্পরের উপর কোনো বল প্রয়োগ করে না",
+        "d": "প্রথমে আকর্ষণ ও পরে বিকর্ষণ করে"
+      },
+      "answer": "a",
+      "explanation": "দুইটি সমান্তরাল তারে একই দিকে বিদ্যুৎ প্রবাহিত হলে তারা একে অপরকে আকর্ষণ করে।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "দুইটি সমান্তরাল তার দিয়ে একই দিকে বিদ্যুৎ প্রবাহিত হলে → একে অপরকে আকর্ষণ করে। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_18",
+      "type": "single",
+      "question": "তড়িৎবাহী তার কুণ্ডলীতে শক্তি কোথায় সঞ্চিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তড়িৎ ক্ষেত্রে",
+        "b": "চৌম্বক ক্ষেত্রে",
+        "c": "তারের রোধে",
+        "d": "তারের অন্তরক আবরণে"
+      },
+      "answer": "b",
+      "explanation": "তড়িৎবাহী তার কুণ্ডলীতে শক্তি চৌম্বক ক্ষেত্রে সঞ্চিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "তড়িৎবাহী তার কুণ্ডলীতে শক্তি সঞ্চিত থাকে → চৌম্বক ক্ষেত্রে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_19",
+      "type": "single",
+      "question": "দুটি তড়িৎবাহী তারে I₁ এবং I₂ প্রবাহ বিপরীত দিকে প্রবাহিত হলে তারা কী অনুভব করবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরস্পর আকর্ষণ",
+        "b": "কোনো বল অনুভব করবে না",
+        "c": "কেবল ঘূর্ণন টর্ক",
+        "d": "পরস্পর বিকর্ষণ"
+      },
+      "answer": "d",
+      "explanation": "বিপরীতমুখী প্রবাহবাহী দুটি তার পরস্পর বিকর্ষণ অনুভব করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "দুটি তড়িৎবাহী তারে I₁ এবং I₂ প্রবাহ বিপরীত দিকে প্রবাহিত হচ্ছে এরা → পরস্পর বিকর্ষণ অনুভব করবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_20",
+      "type": "single",
+      "question": "লরেঞ্জ বলের রাশিমালা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "q(E⃗ + B⃗ × v⃗)",
+        "b": "qE⃗ + v⃗ × B⃗",
+        "c": "q(E⃗ + v⃗ × B⃗)",
+        "d": "(E⃗ + v⃗ × B⃗)/q"
+      },
+      "answer": "c",
+      "explanation": "লরেঞ্জ বল F⃗ = q(E⃗ + v⃗ × B⃗)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "লরেঞ্জ বল হচ্ছে → q(E⃗ + v⃗ × B⃗).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_21",
+      "type": "single",
+      "question": "চৌম্বক ক্ষেত্র B⃗ তে v⃗ বেগে গতিশীল আধান q এর উপর ক্রিয়াশীল বল F⃗ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "F⃗ = q(v⃗ × B⃗)",
+        "b": "F⃗ = q(B⃗ × v⃗)",
+        "c": "F⃗ = q(v⃗ · B⃗)",
+        "d": "F⃗ = (v⃗ × B⃗)/q"
+      },
+      "answer": "a",
+      "explanation": "চৌম্বক ক্ষেত্রে গতিশীল আধানের উপর বল F⃗ = q(v⃗ × B⃗)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "চৌম্বক ক্ষেত্র B⃗ তে v⃗ বেগে গতিশীল একটি আধান q এর উপর ক্রিয়াশীল বল F⃗ হলে → F⃗ = q(v⃗ × B⃗).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_22",
+      "type": "single",
+      "question": "চৌম্বক ক্ষেত্রের দিকের সাথে কত কোণে গতিশীল হলে একটি চার্জিত কণা সর্বোচ্চ বল অনুভব করবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "90°",
+        "b": "0°",
+        "c": "45°",
+        "d": "60°"
+      },
+      "answer": "a",
+      "explanation": "F = qvBsinθ; θ = 90° হলে sinθ = 1, তাই বল সর্বোচ্চ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "চৌম্বক দিকের সাথে যে কোণে একটি চার্জিত কণা গতিশীল হলে সর্বোচ্চ বল অনুভব করবে → 90°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_23",
+      "type": "single",
+      "question": "B মানের সুষম চৌম্বক ক্ষেত্রের বলরেখার সমান্তরালে অপরিবর্তনীয় বেগ v তে চলমান চার্জ e এর উপর ক্রিয়াশীল বল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "evB",
+        "b": "½evB",
+        "c": "0 N",
+        "d": "evB/√2"
+      },
+      "answer": "c",
+      "explanation": "বলরেখার সমান্তরালে গতিতে θ = 0°, তাই F = evBsin0° = 0 N।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "B মানের একটি সুষম চৌম্বক ক্ষেত্রের বলরেখার সমান্তরালে অপরিবর্তনীয় বেগ v তে চলমান একটি চার্জ e এর উপর ক্রিয়াশীল বল হলো → 0 N.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_24",
+      "type": "single",
+      "question": "একটি কুণ্ডলীর চৌম্বক ভ্রামক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "NIlb",
+        "b": "NIl",
+        "c": "NBIlb",
+        "d": "NI/(lb)"
+      },
+      "answer": "a",
+      "explanation": "N পাক, I প্রবাহ ও lb ক্ষেত্রফলের কুণ্ডলীর চৌম্বক ভ্রামক = NIlb।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "একটি কুণ্ডলীর চৌম্বকভ্রামক → NIlb.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_25",
+      "type": "single",
+      "question": "চৌম্বক ক্ষেত্রে স্থাপিত তড়িৎবাহী তারের উপর ক্রিয়াশীল বলের দিক কিসের উপর নির্ভর করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেবল তড়িৎ প্রবাহের দিকের উপর",
+        "b": "কেবল চৌম্বক ক্ষেত্রের দিকের উপর",
+        "c": "তারের দৈর্ঘ্য ও প্রস্থচ্ছেদের উপর",
+        "d": "তড়িৎ প্রবাহ ও চৌম্বক ক্ষেত্রের দিকের উপর"
+      },
+      "answer": "d",
+      "explanation": "তড়িৎবাহী তারের উপর ক্রিয়াশীল বলের দিক তড়িৎ প্রবাহ ও চৌম্বক ক্ষেত্রের দিকের উপর নির্ভর করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "চৌম্বক ক্ষেত্রে স্থাপিত একটি তড়িৎবাহী তারের উপর ক্রিয়াশীল বলের দিক নির্ভর করে → তড়িৎ প্রবাহ ও চৌম্বক ক্ষেত্রের দিকের উপর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_26",
+      "type": "single",
+      "question": "শুধুমাত্র গতিশীল চার্জের উপর কোন বল অনুভূত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কুলম্ব বল",
+        "b": "মহাকর্ষ বল",
+        "c": "লরেঞ্জ বল",
+        "d": "স্থির তড়িৎ বল"
+      },
+      "answer": "c",
+      "explanation": "লরেঞ্জ বল শুধুমাত্র গতিশীল চার্জের উপর অনুভূত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "শুধুমাত্র গতিশীল চার্জের উপর অনুভূত হয় → লরেঞ্জ বল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_27",
+      "type": "single",
+      "question": "লরেঞ্জ বলের সূত্রানুসারে কখন চার্জের উপর চৌম্বক বল শূন্য হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "θ = 30°",
+        "b": "θ = 45°",
+        "c": "θ = 0°",
+        "d": "θ = 90°"
+      },
+      "answer": "c",
+      "explanation": "F = qvBsinθ; θ = 0° হলে sinθ = 0, তাই চৌম্বক বল শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "লরেঞ্জ বলের সূত্রানুসারে চার্জের উপর চৌম্বক বল শূন্য হবে → যখন θ = 0°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_28",
+      "type": "single",
+      "question": "কোনো বিদ্যুৎবাহী কুণ্ডলীর বিদ্যুৎ প্রবাহ এবং কুণ্ডলীর ক্ষেত্রফল ভেক্টরের গুণফলকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চৌম্বক ফ্লাক্স",
+        "b": "টর্ক",
+        "c": "চৌম্বক ভ্রামক",
+        "d": "মেরুশক্তি"
+      },
+      "answer": "c",
+      "explanation": "বিদ্যুৎ প্রবাহ ও ক্ষেত্রফল ভেক্টরের গুণফল হলো চৌম্বক ভ্রামক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "কোনো বিদ্যুৎবাহী কুণ্ডলীর বিদ্যুৎ প্রবাহ এবং কুণ্ডলীর ক্ষেত্রফল ভেক্টরের গুণফল → চৌম্বক ভ্রামক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_29",
+      "type": "multiple_completion",
+      "question": "কুণ্ডলীর চৌম্বক ভ্রামক নির্ণয়ে প্রযোজ্য—",
+      "statements": [
+        "i. বিদ্যুৎ প্রবাহ",
+        "ii. ক্ষেত্রফল",
+        "iii. পাক সংখ্যা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "কুণ্ডলীর চৌম্বক ভ্রামক নির্ণয়ে বিদ্যুৎ প্রবাহ, ক্ষেত্রফল ও পাক সংখ্যা প্রযোজ্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "কুণ্ডলীর চৌম্বক ভ্রামক নির্ণয়ে প্রযোজ্য → চৌম্বক ক্ষেত্রের মান, বিদ্যুৎ প্রবাহ ক্ষেত্রফল, পাক সংখ্যা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_30",
+      "type": "single",
+      "question": "চৌম্বক ক্ষেত্রে গতিশীল আধানের উপর ক্রিয়াশীল বল চৌম্বক ক্ষেত্রের মানের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যস্তানুপাতিক",
+        "b": "সমানুপাতিক",
+        "c": "বর্গের সমানুপাতিক",
+        "d": "বর্গমূলের সমানুপাতিক"
+      },
+      "answer": "b",
+      "explanation": "F = qvBsinθ, তাই বল চৌম্বক ক্ষেত্রের মানের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "চৌম্বক ক্ষেত্রে গতিশীল আধানের উপর বলের ক্ষেত্রে → চৌম্বক ক্ষেত্রের মানের সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_31",
+      "type": "single",
+      "question": "হল বিভবের জন্য তড়িৎ ক্ষেত্র প্রাবল্যের মান কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "E = V_H/d",
+        "b": "E = V_H d",
+        "c": "E = d/V_H",
+        "d": "E = V_H/d²"
+      },
+      "answer": "a",
+      "explanation": "হল বিভব V_H ও পরিবাহীর প্রস্থ d হলে তড়িৎ ক্ষেত্র প্রাবল্য E = V_H/d।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "হল বিভবের জন্য তড়িৎ ক্ষেত্র প্রাবল্যের মান হলো → E = V_H/d.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_32",
+      "type": "single",
+      "question": "হল ভোল্টেজের রাশিমালা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "V_H = BI/(nq)",
+        "b": "V_H = BIt/(nq)",
+        "c": "V_H = nBI/(tq)",
+        "d": "V_H = BI/(ntq)"
+      },
+      "answer": "d",
+      "explanation": "হল ভোল্টেজ V_H = BI/(ntq)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "হল ভোল্টেজের রাশিমালা → V_H = BI/(ntq) .",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_33",
+      "type": "multiple_completion",
+      "question": "হল ক্রিয়া থেকে জানা সম্ভব—",
+      "statements": [
+        "i. আধানের ভর",
+        "ii. আধানের প্রকৃতি",
+        "iii. একক আয়তনে আধানের সংখ্যা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "হল ক্রিয়া থেকে আধানের প্রকৃতি, হল ভোল্টেজ, একক আয়তনে আধানের সংখ্যা ও অর্ধপরিবাহীর আধানের ঘনত্ব নির্ণয় করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "হল ক্রিয়া থেকে জানা সম্ভব → আধানের প্রকৃতি, হল ভোল্টেজ, একক আয়তনে আধানের সংখ্যা, অর্ধপরিবাহী আধানের ঘনত্ব নির্ণয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_34",
+      "type": "single",
+      "question": "1 বোর ম্যাগনেটন (μ_B) এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "9.27 × 10⁻²³ Am²",
+        "b": "9.27 × 10⁻²⁸ Am²",
+        "c": "5.05 × 10⁻²⁷ Am²",
+        "d": "9.27 × 10⁻²⁴ Am²"
+      },
+      "answer": "d",
+      "explanation": "1 বোর ম্যাগনেটন μ_B = 9.27 × 10⁻²⁴ Am²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "1 বোর ম্যাগনেটন (μ_B) এর মান → 9.27 × 10⁻²⁴Am²",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_35",
+      "type": "single",
+      "question": "ভূ-চুম্বকত্বের মৌলিক উপাদান কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ টি",
+        "b": "৩ টি",
+        "c": "৪ টি",
+        "d": "৫ টি"
+      },
+      "answer": "b",
+      "explanation": "ভূ-চুম্বকত্বের মৌলিক উপাদান ৩ টি।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "ভূ-চুম্বকত্বের মৌলিক উপাদান → ৩ টি। [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_36",
+      "type": "single",
+      "question": "ভূ-চৌম্বক ক্ষেত্রের অনুভূমিক উপাংশের মান কোথায় শূন্য হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চৌম্বক নিরক্ষরেখায়",
+        "b": "কর্কটক্রান্তি রেখায়",
+        "c": "45° অক্ষাংশে",
+        "d": "মেরু অঞ্চলে"
+      },
+      "answer": "d",
+      "explanation": "মেরু অঞ্চলে ভূ-চৌম্বক ক্ষেত্রের অনুভূমিক উপাংশের মান শূন্য হয়।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "ভূ-চৌম্বক ক্ষেত্রের অনুভূমিক উপাংশের মান শূন্য হয় → মেরু অঞ্চলে। [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_37",
+      "type": "single",
+      "question": "পৃথিবীর কোথায় বিনতি কোণ শূন্য হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চৌম্বক মেরুতে",
+        "b": "চৌম্বক নিরক্ষরেখায়",
+        "c": "কর্কটক্রান্তি রেখায়",
+        "d": "মকরক্রান্তি রেখায়"
+      },
+      "answer": "b",
+      "explanation": "চৌম্বক নিরক্ষরেখায় পৃথিবীর বিনতি কোণ শূন্য।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "পৃথিবীর বিনতি কোণ শূন্য হয় → চৌম্বক নিরক্ষরেখায়। [DAT: 22-23]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_38",
+      "type": "single",
+      "question": "ঢাকার (ভূ-চুম্বকত্বের) বিচ্যুতি কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1/2 °W",
+        "b": "1/2 °E",
+        "c": "3/2 °E",
+        "d": "2 °W"
+      },
+      "answer": "b",
+      "explanation": "ঢাকার বিচ্যুতি কোণ 1/2 °E।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "ঢাকার (ভূ-চুম্বকত্বের) বিচ্যুতি কোণ → 1/2 °E. [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_39",
+      "type": "single",
+      "question": "ভূ-পৃষ্ঠের যে স্থানে ভূচৌম্বক প্রাবল্যের অনুভূমিক ও উলম্ব উপাংশ সমান, সেখানে বিনতি কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "30°",
+        "b": "60°",
+        "c": "45°",
+        "d": "90°"
+      },
+      "answer": "c",
+      "explanation": "tanδ = V/H = 1 ⇒ বিনতি কোণ δ = 45°।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "ভূ-পৃষ্ঠের যে স্থানে ভূচৌম্বক প্রাবল্যের অনুভূমিক ও উলম্ব উপাংশ সমান সেখানে → বিনতি কোণ 45°. [DAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_40",
+      "type": "single",
+      "question": "ঢাকা শহরের বিনতি (δ) কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "31°N",
+        "b": "13°N",
+        "c": "45°N",
+        "d": "21°N"
+      },
+      "answer": "a",
+      "explanation": "ঢাকা শহরের বিনতি কোণ 31°N।",
+      "exam_tags": [
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "ঢাকা শহরের বিনতি (δ) কোণ → 31°N. [DAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_41",
+      "type": "single",
+      "question": "ভূ-চৌম্বকের দক্ষিণ মেরু কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যান্টার্কটিকার ভিক্টোরিয়া ল্যান্ডে",
+        "b": "গ্রিনল্যান্ডের দক্ষিণাঞ্চলে",
+        "c": "কানাডার উত্তরাঞ্চলের হাডসন বে এলাকায়",
+        "d": "সাইবেরিয়ার উত্তরাঞ্চলে"
+      },
+      "answer": "c",
+      "explanation": "ভূ-চৌম্বকের দক্ষিণ মেরু কানাডার উত্তরাঞ্চলের হাডসন বে এলাকায় অবস্থিত।",
+      "exam_tags": [
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "ভূ-চৌম্বকের দক্ষিণ মেরু → কানাডার উত্তরাঞ্চলের হাডসন বে এলাকায় অবস্থিত। [MAT: 12-13]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_42",
+      "type": "single",
+      "question": "চৌম্বক মেরুতে বিনতি কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0°",
+        "b": "45°",
+        "c": "90°",
+        "d": "180°"
+      },
+      "answer": "c",
+      "explanation": "চৌম্বক মেরুতে বিনতি কোণ 90°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "চৌম্বক মেরুতে বিনতি কোণ → 90° .",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_43",
+      "type": "single",
+      "question": "কোন স্থানে ভূ-চুম্বকত্বের উল্লম্ব উপাংশ শূন্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চৌম্বক মেরু",
+        "b": "ভৌগোলিক উত্তর মেরু",
+        "c": "চৌম্বক নিরক্ষরেখা",
+        "d": "কর্কটক্রান্তি রেখা"
+      },
+      "answer": "c",
+      "explanation": "চৌম্বক নিরক্ষরেখায় ভূ-চুম্বকত্বের উল্লম্ব উপাংশ শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "কোন স্থানে ভূ-চুম্বকত্বের উল্লম্ব উপাংশ শূন্য → চৌম্বক নিরক্ষরেখা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_44",
+      "type": "single",
+      "question": "চৌম্বক দৈর্ঘ্য জ্যামিতিক দৈর্ঘ্যের কত গুণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.58 গুণ",
+        "b": "1.18 গুণ",
+        "c": "0.5 গুণ",
+        "d": "0.85 গুণ"
+      },
+      "answer": "d",
+      "explanation": "চৌম্বক দৈর্ঘ্য জ্যামিতিক দৈর্ঘ্যের 0.85 গুণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "চৌম্বক দৈর্ঘ্য জ্যামিতিক দৈর্ঘ্যের → 0.85 গুণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_45",
+      "type": "single",
+      "question": "প্রকৃতপক্ষে ভূচুম্বকের দক্ষিণ মেরু ভৌগোলিক উত্তর মেরু হতে কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2500 km পশ্চিমে",
+        "b": "2500 km পূর্বে",
+        "c": "1500 km পশ্চিমে",
+        "d": "5000 km পশ্চিমে"
+      },
+      "answer": "a",
+      "explanation": "ভূচুম্বকের দক্ষিণ মেরু ভৌগোলিক উত্তর মেরু হতে 2500 km পশ্চিমে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "প্রকৃতপক্ষে ভূচুম্বকের দক্ষিণ মেরু → ভৌগোলিক উত্তর মেরু হতে 2500km পশ্চিমে অবস্থিত।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_46",
+      "type": "single",
+      "question": "ভৌগোলিক অক্ষের সাথে ভূচুম্বক অক্ষ কত কোণ করে রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "23.5°",
+        "b": "45°",
+        "c": "18°",
+        "d": "90°"
+      },
+      "answer": "c",
+      "explanation": "ভৌগোলিক অক্ষের সাথে ভূচুম্বক অক্ষ 18° কোণ করে রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "ভৌগোলিক অক্ষের সাথে ভূচুম্বক অক্ষ → 18° কোণ করে রয়েছে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_47",
+      "type": "multiple_completion",
+      "question": "ভূ-চুম্বক সম্পর্কে—",
+      "statements": [
+        "i. ভূ-চুম্বকের উত্তর মেরুকে নীল মেরু বলা হয়",
+        "ii. ভূ-চুম্বকের দক্ষিণ মেরুকে নীল মেরু বলা হয়",
+        "iii. ভূ-চুম্বকের দক্ষিণ মেরু কানাডার হাডসন বে এলাকায় অবস্থিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ভূ-চুম্বকের উত্তর মেরুকে নীল মেরু ও দক্ষিণ মেরুকে লাল মেরু বলে; ভূ-চুম্বকের দক্ষিণ মেরু কানাডার উত্তরাঞ্চলের হাডসন বে এলাকায় অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "ভূ-চুম্বকের উত্তর মেরুকে বলা হয় → নীল মেরু।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_48",
+      "type": "single",
+      "question": "ভূ-চুম্বকের দক্ষিণ মেরুকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নীল মেরু",
+        "b": "লাল মেরু",
+        "c": "সুমেরু",
+        "d": "কুমেরু"
+      },
+      "answer": "b",
+      "explanation": "ভূ-চুম্বকের দক্ষিণ মেরুকে লাল মেরু বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "ভূ-চুম্বকের দক্ষিণ মেরুকে বলে → লাল মেরু।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_49",
+      "type": "single",
+      "question": "কোনো স্থানের ভৌগোলিক মধ্যতল ও চৌম্বক মধ্যতলের মধ্যবর্তী কোণকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিচ্যুতি",
+        "b": "বিনতি",
+        "c": "অক্ষাংশ",
+        "d": "দ্রাঘিমা"
+      },
+      "answer": "a",
+      "explanation": "ভৌগোলিক মধ্যতল ও চৌম্বক মধ্যতলের মধ্যবর্তী কোণকে বিচ্যুতি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "কোন স্থানের ভৌগোলিক মধ্যতল ও চৌম্বক মধ্যতলের মধ্যবর্তী কোণকে বলা হয় → বিচ্যুতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_50",
+      "type": "multiple_completion",
+      "question": "প্যারাচৌম্বক পদার্থ হলো—",
+      "statements": [
+        "i. Fe",
+        "ii. Pt",
+        "iii. তরল O₂"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "Pt, Na, Sb, Mn, তরল O₂, Cr ইত্যাদি প্যারাচৌম্বক পদার্থ; Fe ফেরোচৌম্বক পদার্থ।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "প্যারাচৌম্বক পদার্থ → Pt, Na, Sb, Mn, তরল O₂, Cr, NH₄ [DAT: 24-25]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_51",
+      "type": "multiple_completion",
+      "question": "ফেরোচৌম্বক পদার্থ—",
+      "statements": [
+        "i. Fe",
+        "ii. Co",
+        "iii. Ni"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "Fe, Co ও Ni ফেরোচৌম্বক পদার্থ।",
+      "exam_tags": [
+        "DAT: 21-22",
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "ফেরোচৌম্বক পদার্থ → Fe, Co, Ni. [DAT: 21-22, 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_52",
+      "type": "single",
+      "question": "লৌহ ও নিকেলের লবণের দ্রবণ কোন ধরনের পদার্থ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফেরোচৌম্বক",
+        "b": "ডায়াচৌম্বক",
+        "c": "এন্টিফেরোচৌম্বক",
+        "d": "প্যারাচৌম্বক"
+      },
+      "answer": "d",
+      "explanation": "লৌহ ও নিকেলের লবণের দ্রবণ একটি প্যারাচৌম্বক পদার্থ।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "লৌহ ও নিকেলের লবণের দ্রবণ একটি → প্যারাচৌম্বক পদার্থ। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_53",
+      "type": "single",
+      "question": "কোবাল্টের কুরী বিন্দু প্রায় কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "770°C/1043 K",
+        "b": "358°C/631 K",
+        "c": "1100°C/1400 K",
+        "d": "1400°C/1673 K"
+      },
+      "answer": "c",
+      "explanation": "কোবাল্টের কুরী বিন্দু প্রায় 1100°C বা 1400 K।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "কোবাল্টের কুরী বিন্দু → 1100°C/1400 K প্রায় (তপন স্যার)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_54",
+      "type": "single",
+      "question": "চৌম্বকত্ব পদার্থের কোন ধরনের গুণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভৌত গুণ",
+        "b": "রাসায়নিক গুণ",
+        "c": "যান্ত্রিক গুণ",
+        "d": "নিউক্লীয় গুণ"
+      },
+      "answer": "a",
+      "explanation": "চৌম্বকত্ব পদার্থের একটি ভৌত গুণ।",
+      "exam_tags": [
+        "DAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "চৌম্বকত্ব → পদার্থের ভৌত গুণ। [DAT: 09-10]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_55",
+      "type": "single",
+      "question": "কুরি বিন্দু কোন পদার্থের ক্ষেত্রে প্রযোজ্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারাচৌম্বক",
+        "b": "ফেরোচৌম্বক",
+        "c": "ডায়াচৌম্বক",
+        "d": "এন্টিফেরোচৌম্বক"
+      },
+      "answer": "b",
+      "explanation": "কুরি বিন্দু ফেরোচৌম্বক পদার্থের বেলায় প্রযোজ্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "ফেরোচৌম্বক পদার্থের বেলায় → কুরি বিন্দু।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_56",
+      "type": "single",
+      "question": "কোনো মাধ্যমের চৌম্বক প্রবেশ্যতার একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Am⁻¹",
+        "b": "Wbm⁻²",
+        "c": "NA⁻¹m⁻¹",
+        "d": "TmA⁻¹"
+      },
+      "answer": "d",
+      "explanation": "কোনো মাধ্যমের চৌম্বক প্রবেশ্যতার একক TmA⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "কোনো মাধ্যমের চৌম্বক প্রবেশ্যতার একক → TmA⁻¹ .",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_57",
+      "type": "single",
+      "question": "আপেক্ষিক ভেদ্যতা (μ_r) এবং চৌম্বক প্রবণতার (χ_m) মধ্যে সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "μ_r = 1 − χ_m",
+        "b": "μ_r = χ_m − 1",
+        "c": "μ_r = 1 + χ_m",
+        "d": "χ_m = 1 + μ_r"
+      },
+      "answer": "c",
+      "explanation": "আপেক্ষিক ভেদ্যতা ও চৌম্বক প্রবণতার সম্পর্ক μ_r = 1 + χ_m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "আপেক্ষিক ভেদ্যতা এবং চৌম্বক প্রবণতার মধ্যে সম্পর্ক → μ_r = 1 + χ_m.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_58",
+      "type": "single",
+      "question": "একটি প্যারাচৌম্বক পদার্থের ক্ষেত্রে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "μ < 1 এবং K < 1",
+        "b": "μ > 1 এবং K > 1",
+        "c": "μ = 1 এবং K = 1",
+        "d": "μ < 1 এবং K > 1"
+      },
+      "answer": "b",
+      "explanation": "প্যারাচৌম্বক পদার্থের ক্ষেত্রে μ > 1 এবং K > 1।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "একটি প্যারাচৌম্বক পদার্থের ক্ষেত্রে → μ > 1 এবং K > 1 .",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_59",
+      "type": "single",
+      "question": "লোহার কুরি তাপমাত্রা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1100°C/1400 K",
+        "b": "358°C/631 K",
+        "c": "770°C/1043 K",
+        "d": "1043°C/1316 K"
+      },
+      "answer": "c",
+      "explanation": "লোহার কুরি তাপমাত্রা 770°C বা 1043 K।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "লোহার কুরি তাপমাত্রা → 770°C/1043 K.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_60",
+      "type": "single",
+      "question": "ডায়াচৌম্বক পদার্থের ক্ষেত্রে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "μ > 1",
+        "b": "μ < 1",
+        "c": "μ >> 1",
+        "d": "μ = 1"
+      },
+      "answer": "b",
+      "explanation": "ডায়াচৌম্বক পদার্থের ক্ষেত্রে μ < 1।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "ডায়াচৌম্বক পদার্থের ক্ষেত্রে → μ < 1",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_61",
+      "type": "single",
+      "question": "ফেরোচৌম্বক পদার্থের ক্ষেত্রে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "μr < 1",
+        "b": "μr = 1",
+        "c": "μr = 0",
+        "d": "μr >> 1"
+      },
+      "answer": "d",
+      "explanation": "ফেরোচৌম্বক পদার্থের ক্ষেত্রে μ >> 1 বা μr >> 1।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "ফেরোচৌম্বক পদার্থের ক্ষেত্রে → μ >> 1 বা, μr >> 1",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_62",
+      "type": "single",
+      "question": "চৌম্বক প্রাবল্য কোন ধরনের রাশি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্কেলার রাশি",
+        "b": "ভেক্টর রাশি",
+        "c": "টেনসর রাশি",
+        "d": "মাত্রাহীন রাশি"
+      },
+      "answer": "b",
+      "explanation": "চৌম্বক প্রাবল্য একটি ভেক্টর রাশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "চৌম্বক প্রাবল্য একটি → ভেক্টর রাশি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_63",
+      "type": "multiple_completion",
+      "question": "ভেক্টর রাশি হলো—",
+      "statements": [
+        "i. চৌম্বক ভ্রামক",
+        "ii. চৌম্বক প্রাবল্য",
+        "iii. চৌম্বক ফ্লাক্স"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "চৌম্বক ভ্রামক ও চৌম্বক প্রাবল্য ভেক্টর রাশি; চৌম্বক ফ্লাক্স স্কেলার রাশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "চৌম্বক ভ্রামক একটি → ভেক্টর রাশি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_64",
+      "type": "single",
+      "question": "চৌম্বক ক্ষেত্র (B⃗) ও চৌম্বক তীব্রতার (H⃗) অনুপাতকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চৌম্বক প্রবণতা",
+        "b": "চৌম্বক প্রবেশ্যতা",
+        "c": "চুম্বকায়ন মাত্রা",
+        "d": "চৌম্বক ভ্রামক"
+      },
+      "answer": "b",
+      "explanation": "B/H = μ, অর্থাৎ চৌম্বক ক্ষেত্র ও চৌম্বক তীব্রতার অনুপাত চৌম্বক প্রবেশ্যতা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "চৌম্বক ক্ষেত্র (B⃗) ও চৌম্বক তীব্রতার (H⃗) অনুপাতকে বলে → চৌম্বক প্রবেশ্যতা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_65",
+      "type": "single",
+      "question": "হিসটেরেসিস ধর্ম আছে কোন পদার্থের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারাচৌম্বক",
+        "b": "ফেরোচৌম্বক",
+        "c": "ডায়াচৌম্বক",
+        "d": "এন্টিফেরোচৌম্বক"
+      },
+      "answer": "b",
+      "explanation": "হিসটেরেসিস ধর্ম ফেরোচৌম্বক পদার্থের আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "হিসটেরেসিস ধর্ম আছে → ফেরোচৌম্বক এর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_66",
+      "type": "single",
+      "question": "নীল তাপমাত্রার উপরে তাপমাত্রা বাড়ালে চুম্বকত্বের কী পরিবর্তন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃদ্ধি পায়",
+        "b": "হ্রাস পায়",
+        "c": "অপরিবর্তিত থাকে",
+        "d": "প্রথমে বাড়ে পরে কমে"
+      },
+      "answer": "b",
+      "explanation": "নীল তাপমাত্রার উপরে তাপমাত্রা বাড়ালে চুম্বকত্ব হ্রাস পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "নীল তাপমাত্রার উপরে তাপমাত্রা বাড়ালে → চুম্বকত্ব হ্রাস পায়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_67",
+      "type": "single",
+      "question": "1 ওয়েরস্টেড সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "80 Am⁻¹",
+        "b": "8 Am⁻¹",
+        "c": "800 Am⁻¹",
+        "d": "10⁻⁴ Am⁻¹"
+      },
+      "answer": "a",
+      "explanation": "1 ওয়েরস্টেড = 80 Am⁻¹ (প্রায়)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "1 ওয়েরস্টেড → 80 Am⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_68",
+      "type": "single",
+      "question": "চৌম্বক পদার্থের বিচুম্বকিত হতে অনীহা বা শৈথিল্য প্রদর্শন করাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হিসটেরেসিস",
+        "b": "চৌম্বক প্রবণতা",
+        "c": "চৌম্বক প্রবেশ্যতা",
+        "d": "চৌম্বক আবেশ"
+      },
+      "answer": "a",
+      "explanation": "চৌম্বক পদার্থের বিচুম্বকিত হতে অনীহা বা শৈথিল্যকে হিসটেরেসিস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "চৌম্বক পদার্থের বিচুম্বকিত হতে অনীহা বা শৈথিল্য প্রদর্শন করাকে বলে → হিসটেরেসিস।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_69",
+      "type": "single",
+      "question": "যে সকল পদার্থকে চৌম্বক ক্ষেত্রে রাখলে ক্ষেত্রের দিকে সামান্য চুম্বকত্ব লাভ করে, তাদের কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডায়াচৌম্বক",
+        "b": "ফেরোচৌম্বক",
+        "c": "ফেরিচৌম্বক",
+        "d": "প্যারাচৌম্বক"
+      },
+      "answer": "d",
+      "explanation": "চৌম্বক ক্ষেত্রের দিকে সামান্য চুম্বকত্ব লাভকারী পদার্থকে প্যারাচৌম্বক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "যে সকল পদার্থকে চৌম্বক ক্ষেত্রে রাখলে চুম্বক ক্ষেত্রের দিকে সামান্য চুম্বকত্ব লাভ করে তাদেরকে বলে → প্যারাচৌম্বক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_70",
+      "type": "single",
+      "question": "যে তাপমাত্রায় এন্টিফেরোচৌম্বক পদার্থের চুম্বকত্ব সর্বাধিক হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কুরি তাপমাত্রা",
+        "b": "উৎক্রম তাপমাত্রা",
+        "c": "পরম শূন্য তাপমাত্রা",
+        "d": "নিল তাপমাত্রা"
+      },
+      "answer": "d",
+      "explanation": "এন্টিফেরোচৌম্বক পদার্থের চুম্বকত্ব যে তাপমাত্রায় সর্বাধিক হয় তাকে নিল তাপমাত্রা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "যে তাপমাত্রায় এন্টিফেরো চৌম্বক পদার্থের চুম্বকত্ব সর্বাধিক হয় তাকে বলে → নিল তাপমাত্রা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_71",
+      "type": "single",
+      "question": "ফেরিচৌম্বকত্ব দেখা যায় কোনটিতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফেরাইট (Fe₃O₄)",
+        "b": "ক্রোমিয়াম অক্সাইড (CrO₂)",
+        "c": "নিকেল অক্সাইড (NiO)",
+        "d": "ম্যাঙ্গানিজ ফ্লোরাইড (MnF₂)"
+      },
+      "answer": "a",
+      "explanation": "ফেরিচৌম্বকত্ব দেখা যায় ফেরাইট (Fe₃O₄) এ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "ফেরিচৌম্বকত্ব দেখা যায় → ফেরাইট (Fe₃O₄).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_72",
+      "type": "multiple_completion",
+      "question": "ডায়াচৌম্বক পদার্থের বৈশিষ্ট্য—",
+      "statements": [
+        "i. চৌম্বক ধারকত্ব ধর্ম আছে",
+        "ii. চুম্বক দ্বারা বিকর্ষিত হয়",
+        "iii. চৌম্বকগ্রাহীতা বা প্রবণতা ঋণাত্মক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ডায়াচৌম্বক পদার্থ চুম্বক দ্বারা বিকর্ষিত হয়, এর চৌম্বক প্রবণতা ঋণাত্মক এবং চৌম্বক ধারকত্ব ধর্ম নেই।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "ডায়াচৌম্বক পদার্থের বৈশিষ্ট্য → চুম্বক দ্বারা বিকর্ষিত হয় [MAT: 24-25]; চৌম্বকগ্রাহীতা বা প্রবণতা ঋণাত্মক; চৌম্বক ধারকত্ব ধর্ম নেই।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_73",
+      "type": "single",
+      "question": "নিল তাপমাত্রা কোন পদার্থে পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফেরোচৌম্বক",
+        "b": "প্যারাচৌম্বক",
+        "c": "এন্টিফেরোচৌম্বক",
+        "d": "ডায়াচৌম্বক"
+      },
+      "answer": "c",
+      "explanation": "নিল তাপমাত্রা এন্টিফেরোচৌম্বক পদার্থে পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "নিল তাপমাত্রা পাওয়া যায় → এন্টিফেরোচৌম্বক পদার্থে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_74",
+      "type": "single",
+      "question": "এন্টিফেরোচৌম্বক পদার্থকে নির্দিষ্ট তাপমাত্রার ঊর্ধ্বে উত্তপ্ত করলে কোন পদার্থে পরিণত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডায়াচৌম্বক",
+        "b": "ফেরোচৌম্বক",
+        "c": "প্যারাচৌম্বক",
+        "d": "ফেরিচৌম্বক"
+      },
+      "answer": "c",
+      "explanation": "এন্টিফেরোচৌম্বক পদার্থ নীল তাপমাত্রার ঊর্ধ্বে প্যারাচৌম্বক পদার্থে পরিণত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "এন্টিফেরোচৌম্বক পদার্থ নির্দিষ্ট তাপমাত্রার ঊর্ধ্বে উত্তপ্ত করলে → প্যারাচৌম্বক পদার্থে পরিণত হয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_75",
+      "type": "multiple_completion",
+      "question": "প্যারাচৌম্বক পদার্থের ক্ষেত্রে—",
+      "statements": [
+        "i. চৌম্বক প্রবণতার মান কম ও ধনাত্মক",
+        "ii. আপেক্ষিক চৌম্বক প্রবেশ্যতা 1-এর চেয়ে সামান্য বড়",
+        "iii. চৌম্বক প্রবণতা ঋণাত্মক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "প্যারাচৌম্বক পদার্থের চৌম্বক প্রবণতা কম ও ধনাত্মক এবং আপেক্ষিক প্রবেশ্যতা 1-এর চেয়ে সামান্য বড়; ঋণাত্মক প্রবণতা ডায়াচৌম্বকের বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "প্যারাচৌম্বক পদার্থের চৌম্বক প্রবণতার মান → কম ও ধনাত্মক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_76",
+      "type": "single",
+      "question": "যে সব পদার্থের নিগ্রাহীতা বেশি তাদেরকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নরম চৌম্বক পদার্থ",
+        "b": "প্যারাচৌম্বক পদার্থ",
+        "c": "ডায়াচৌম্বক পদার্থ",
+        "d": "কঠিন চৌম্বক পদার্থ"
+      },
+      "answer": "d",
+      "explanation": "যে সব পদার্থের নিগ্রাহীতা বেশি তাদেরকে কঠিন চৌম্বক পদার্থ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "যে সব পদার্থের নিগ্রাহীতা বেশি তাদেরকে বলে → কঠিন চৌম্বক পদার্থ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_77",
+      "type": "single",
+      "question": "প্যারাচৌম্বক পদার্থ চুম্বক দ্বারা কীভাবে প্রভাবিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্ষীণভাবে বিকর্ষিত হয়",
+        "b": "প্রবলভাবে আকর্ষিত হয়",
+        "c": "প্রবলভাবে বিকর্ষিত হয়",
+        "d": "ক্ষীণভাবে আকর্ষিত হয়"
+      },
+      "answer": "d",
+      "explanation": "প্যারাচৌম্বক পদার্থ চুম্বক দ্বারা ক্ষীণভাবে আকর্ষিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "প্যারাচৌম্বক পদার্থ → চুম্বক দ্বারা ক্ষীণভাবে আকর্ষিত হয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_78",
+      "type": "single",
+      "question": "চৌম্বক প্রবণতা (Magnetic susceptibility) সবচেয়ে বেশি কোনটির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইস্পাত",
+        "b": "নরম লোহা",
+        "c": "নিকেল",
+        "d": "কোবাল্ট"
+      },
+      "answer": "b",
+      "explanation": "চৌম্বক প্রবণতা সবচেয়ে বেশি নরম লোহার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "চৌম্বক প্রবণতা (Magnetic susceptibility) সবচেয়ে বেশি → নরম লোহার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_79",
+      "type": "single",
+      "question": "অসম চৌম্বকক্ষেত্রে স্থাপন করলে কোন ধরনের চৌম্বক পদার্থ সবলতর অঞ্চল থেকে দুর্বলতর অঞ্চলের দিকে ধাবিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারাচৌম্বক",
+        "b": "ফেরোচৌম্বক",
+        "c": "ডায়াচৌম্বক",
+        "d": "ফেরিচৌম্বক"
+      },
+      "answer": "c",
+      "explanation": "ডায়াচৌম্বক পদার্থ অসম চৌম্বকক্ষেত্রে সবলতর অঞ্চল থেকে দুর্বলতর অঞ্চলের দিকে ধাবিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "অসম চৌম্বকক্ষেত্রে স্থাপন করা হলে যে ধরনের চৌম্বক পদার্থ সবলতর অঞ্চল থেকে দুর্বলতর অঞ্চলের দিকে ধাবিত হয় → ডায়াচৌম্বক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_80",
+      "type": "single",
+      "question": "প্যারাচৌম্বক পদার্থের আপেক্ষিক চৌম্বক প্রবেশ্যতার মান কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1-এর চেয়ে সামান্য ছোট",
+        "b": "1-এর চেয়ে অনেক বড়",
+        "c": "1-এর চেয়ে সামান্য বড়",
+        "d": "শূন্য"
+      },
+      "answer": "c",
+      "explanation": "প্যারাচৌম্বক পদার্থের আপেক্ষিক চৌম্বক প্রবেশ্যতা 1-এর চেয়ে সামান্য বড়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "প্যারাচৌম্বক পদার্থের আপেক্ষিক চৌম্বক প্রবেশ্যতার মান → 1-এর চেয়ে সামান্য বড়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_81",
+      "type": "single",
+      "question": "নরম লোহা কী তৈরিতে বেশি উপযোগী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থায়ী চুম্বক",
+        "b": "সিরামিক চুম্বক",
+        "c": "তড়িৎ চুম্বক",
+        "d": "দণ্ড চুম্বক"
+      },
+      "answer": "c",
+      "explanation": "নরম লোহা তড়িৎ চুম্বক তৈরিতে বেশি উপযোগী।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "নরম লোহা তৈরিতে বেশি উপযোগী → তড়িৎ চুম্বক। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_82",
+      "type": "single",
+      "question": "অস্থায়ী চুম্বক ব্যবহার করা হয় কোনটি তৈরিতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাউড স্পিকার",
+        "b": "কম্পিউটারের স্মৃতির ফিতা",
+        "c": "কলিং বেল",
+        "d": "রেডিও এন্টেনা"
+      },
+      "answer": "c",
+      "explanation": "কলিং বেল তৈরিতে অস্থায়ী চুম্বক ব্যবহৃত হয়।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "তৈরিতে অস্থায়ী চুম্বক ব্যবহার করা হয় → কলিং বেল তৈরিতে। [DAT: 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_83",
+      "type": "single",
+      "question": "ভিকালয় চুম্বকের উপাদান কোনগুলো?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লোহা ও নিকেল",
+        "b": "লোহা ও সিলিকন",
+        "c": "আয়রন অক্সাইড ও বেরিয়াম অক্সাইড",
+        "d": "লোহা, কোবাল্ট, ভ্যানাডিয়াম"
+      },
+      "answer": "d",
+      "explanation": "ভিকালয় চুম্বকের উপাদান লোহা, কোবাল্ট ও ভ্যানাডিয়াম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "ভিকালয় চুম্বকের উপাদান → লোহা, কোবাল্ট, ভ্যানাডিয়াম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_84",
+      "type": "single",
+      "question": "সিরামিক চুম্বকের ব্যবহার কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রান্সফর্মারের মজ্জায়",
+        "b": "কলিং বেলে",
+        "c": "বৈদ্যুতিক ক্রেনে",
+        "d": "কম্পিউটারের স্মৃতির ফিতায়"
+      },
+      "answer": "d",
+      "explanation": "সিরামিক চুম্বক কম্পিউটারের স্মৃতির ফিতায় ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "সিরামিক চুম্বকের ব্যবহার → কম্পিউটারের স্মৃতির ফিতায়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_85",
+      "type": "multiple_completion",
+      "question": "অস্থায়ী চুম্বকের ব্যবহার—",
+      "statements": [
+        "i. ট্রান্সফর্মার",
+        "ii. লাউড স্পিকার",
+        "iii. মোটর জেনারেটর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "অস্থায়ী চুম্বক মোটর জেনারেটর, ট্রান্সফর্মার ও কলিংবেলে ব্যবহৃত হয়; লাউড স্পিকারে স্থায়ী চুম্বক (ফিকোনাল) ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "অস্থায়ী চুম্বকের ব্যবহার → মোটর জেনারেটর, ট্রান্সফর্মার, কলিংবেল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_86",
+      "type": "single",
+      "question": "সর্বপ্রথম কে প্রমাণ করেন যে পৃথিবী একটি চুম্বক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ড. গিলবার্ট",
+        "b": "ওয়েরস্টেড",
+        "c": "মাইকেল ফ্যারাডে",
+        "d": "অ্যাম্পিয়ার"
+      },
+      "answer": "a",
+      "explanation": "ড. গিলবার্ট সর্বপ্রথম প্রমাণ করেন যে পৃথিবী একটি চুম্বক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "যিনি সর্বপ্রথম প্রমাণ করেন যে পৃথিবী একটি চুম্বক→ ড. গিলবার্ট।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_87",
+      "type": "single",
+      "question": "পৃথিবীর কোনো স্থানে চৌম্বক মধ্যতল ও ভৌগোলিক মধ্যতলের মধ্যবর্তী কোণের অপর নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিনতি কোণ",
+        "b": "নতি কোণ",
+        "c": "সংক্রমণ কোণ",
+        "d": "সংকট কোণ"
+      },
+      "answer": "c",
+      "explanation": "চৌম্বক মধ্যতল ও ভৌগোলিক মধ্যতলের মধ্যবর্তী কোণকে বিচ্যুতি কোণ বা সংক্রমণ কোণ (Declination) বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "পৃথিবীর যে স্থানে চৌম্বক মধ্যতল ও ভৌগোলিক মধ্যতলের মধ্যবর্তী কোণকে বলা হয়→ বিচ্যুতি কোণ বা সংক্রমণ কোণ (Declination)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_88",
+      "type": "single",
+      "question": "ঢাকার বিচ্যুতি কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.5° পশ্চিম",
+        "b": "0.5° পূর্ব",
+        "c": "5° পূর্ব",
+        "d": "1.5° পশ্চিম"
+      },
+      "answer": "b",
+      "explanation": "ঢাকার বিচ্যুতি কোণ 0.5° পূর্ব বা 1/2 °E।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "ঢাকার বিচ্যুতি কোণ → 0.5° পূর্ব বা, 1/2 °E.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_89",
+      "type": "single",
+      "question": "ঢাকার বিচ্যুতি কোণ ও বিনতি কোণ যথাক্রমে কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.5° পূর্ব ও 31° N",
+        "b": "31° পূর্ব ও 0.5° N",
+        "c": "0.5° পশ্চিম ও 31° N",
+        "d": "0.5° পূর্ব ও 13° N"
+      },
+      "answer": "a",
+      "explanation": "ঢাকার বিচ্যুতি কোণ 0.5° পূর্ব এবং বিনতি কোণ 31° N।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "ঢাকার বিনতি কোণ → 31° N.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_90",
+      "type": "single",
+      "question": "চৌম্বক ভ্রামক ও চৌম্বক দৈর্ঘ্যের অনুপাত কী নির্দেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চুম্বকায়ন মাত্রা",
+        "b": "মেরুশক্তি",
+        "c": "চৌম্বক প্রাবল্য",
+        "d": "চৌম্বক ফ্লাক্স"
+      },
+      "answer": "b",
+      "explanation": "M = m × 2l ⇒ M/(2l) = m, অর্থাৎ অনুপাতটি মেরুশক্তি নির্দেশ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "চৌম্বক ভ্রামক ও চৌম্বক দৈর্ঘ্যের অনুপাত নির্দেশ করে → মেরুশক্তি M = m. 2l ⇒ M/(2l) = m.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_91",
+      "type": "single",
+      "question": "কাঁচা লোহার চৌম্বক প্রবেশ্যতা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "25",
+        "b": "2500",
+        "c": "5000",
+        "d": "250"
+      },
+      "answer": "d",
+      "explanation": "কাঁচা লোহার চৌম্বক প্রবেশ্যতা 250।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "কাঁচা লোহার চৌম্বক প্রবেশ্যতা → 250.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_92",
+      "type": "single",
+      "question": "চুম্বকায়ন মাত্রা বা তীব্রতার একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Am²",
+        "b": "Wbm⁻²",
+        "c": "TmA⁻¹",
+        "d": "Am⁻¹"
+      },
+      "answer": "d",
+      "explanation": "চুম্বকায়ন মাত্রা বা তীব্রতার একক Am⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "চুম্বকায়ন মাত্রা বা তীব্রতার একক → Am⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_93",
+      "type": "multiple_completion",
+      "question": "ফেরোচৌম্বক পদার্থের বৈশিষ্ট্য—",
+      "statements": [
+        "i. চৌম্বক ডোমেইন",
+        "ii. নিগ্রাহীতা",
+        "iii. কুরী বিন্দু"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "চৌম্বক ধারকত্ব, নিগ্রাহীতা, কুরী বিন্দু, চৌম্বক ডোমেইন ও হিসটেরেসিস ফেরোচৌম্বক পদার্থের বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "চৌম্বক ধারকত্ব, নিগ্রাহীতা বা নিগ্রহ-সহনশীলতা, কুরী বিন্দু, চৌম্বক ডোমেইন ও হিসটেরেসিস কোন ধরনের চৌম্বক পদার্থের বৈশিষ্ট্য → ফেরোচৌম্বক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_94",
+      "type": "multiple_completion",
+      "question": "পারম্যালয়ে থাকে—",
+      "statements": [
+        "i. Fe",
+        "ii. Ni",
+        "iii. Si"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "পারম্যালয়ে Fe ও Ni থাকে; Si থাকে স্ট্যালয়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "পারম্যালয়ে থাকে → Fe, Ni.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_95",
+      "type": "single",
+      "question": "স্ট্যালয়ে বা কাঁচা লোহায় কী থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Fe এবং Ni",
+        "b": "Fe এবং 4% Si",
+        "c": "Fe, Co এবং V",
+        "d": "Fe এবং 4% Ni"
+      },
+      "answer": "b",
+      "explanation": "স্ট্যালয়ে বা কাঁচা লোহায় Fe এবং 4% Si থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "স্ট্যালয়ে বা কাঁচা লোহায় থাকে → Fe এবং 4% Si.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_96",
+      "type": "multiple_completion",
+      "question": "অ্যালিনিকোতে থাকে—",
+      "statements": [
+        "i. Al",
+        "ii. Si",
+        "iii. Co"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "অ্যালিনিকোতে Al, Fe, Ni, Cu ও Co থাকে; Si থাকে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "অ্যালিনিকোতে থাকে → Al, Fe, Ni, Cu, Co.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_97",
+      "type": "single",
+      "question": "সর্বপ্রথম স্থায়ী চুম্বক কী দিয়ে বানানো হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নরম লোহা",
+        "b": "অ্যালিনিকো",
+        "c": "Ni/ইস্পাত",
+        "d": "সিরামিক"
+      },
+      "answer": "c",
+      "explanation": "সর্বপ্রথম স্থায়ী চুম্বক Ni/ইস্পাত দিয়ে বানানো হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "সর্বপ্রথম স্থায়ী চুম্বক বানানো হয় → Ni/ ইস্পাত দিয়ে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_98",
+      "type": "single",
+      "question": "সিরামিক চুম্বক কী দিয়ে তৈরি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আয়রন অক্সাইড ও ক্রোমিয়াম অক্সাইড",
+        "b": "আয়রন অক্সাইড ও বেরিয়াম অক্সাইড",
+        "c": "নিকেল অক্সাইড ও ম্যাঙ্গানিজ অক্সাইড",
+        "d": "লোহা ও সিলিকন"
+      },
+      "answer": "b",
+      "explanation": "সিরামিক চুম্বক আয়রন অক্সাইড ও বেরিয়াম অক্সাইড দিয়ে তৈরি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "সিরামিক চুম্বক দিয়ে তৈরি → আয়রন অক্সাইড ও বেরিয়াম অক্সাইড।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_99",
+      "type": "multiple_completion",
+      "question": "টেপরেকর্ডিং এর ফিতা (স্থায়ী চুম্বক) তৈরিতে ব্যবহৃত ভিকালয়ে থাকে—",
+      "statements": [
+        "i. লোহা",
+        "ii. কোবাল্ট",
+        "iii. নিকেল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ভিকালয়ে লোহা, কোবাল্ট ও ভ্যানাডিয়াম থাকে; নিকেল থাকে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "টেপরেকর্ডিং এর ফিতা (স্থায়ী চুম্বক) তৈরিতে ব্যবহৃত ভিকালয়ে থাকে → লোহা, কোবাল্ট ও ভ্যানাডিয়াম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_100",
+      "type": "single",
+      "question": "কম্পিউটারের স্মৃতির ফিতা, রেডিও এন্টেনা সহ বহুল ব্যবহৃত স্থায়ী চুম্বকের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিরামিক চুম্বক",
+        "b": "ফিকোনাল",
+        "c": "পারম্যালয়",
+        "d": "স্ট্যালয়"
+      },
+      "answer": "a",
+      "explanation": "কম্পিউটারের স্মৃতির ফিতা, টেপরেকর্ডারের ফিতা, রেডিও এন্টেনা সহ বহুল ব্যবহৃত স্থায়ী চুম্বক হলো সিরামিক চুম্বক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "কম্পিউটারের স্মৃতির ফিতা, টেপরেকর্ডারের ফিতা, রেডিও এন্টেনা সহ বহুল ব্যবহৃত স্থায়ী চুম্বকের নাম → সিরামিক চুম্বক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_101",
+      "type": "single",
+      "question": "ট্রান্সফরমারের মজ্জা কোন ধরনের চুম্বক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থায়ী চুম্বক",
+        "b": "সিরামিক চুম্বক",
+        "c": "প্রাকৃতিক চুম্বক",
+        "d": "তড়িৎ চুম্বক"
+      },
+      "answer": "d",
+      "explanation": "ট্রান্সফরমারের মজ্জা তড়িৎ চুম্বক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "ট্রান্সফরমারের মজ্জা যে ধরনের চুম্বক → তড়িৎ চুম্বক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_102",
+      "type": "single",
+      "question": "শূন্য স্থানে চুম্বকীয় ব্যাপ্তি যোগ্যতার মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4π × 10⁻⁹ TmA⁻¹",
+        "b": "4π × 10⁻⁷ TmA⁻¹",
+        "c": "4π × 10⁷ TmA⁻¹",
+        "d": "2π × 10⁻⁷ TmA⁻¹"
+      },
+      "answer": "b",
+      "explanation": "শূন্য স্থানে চুম্বকীয় ব্যাপ্তি যোগ্যতা μ₀ = 4π × 10⁻⁷ TmA⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "শূন্য স্থানে চুম্বকীয় ব্যাপ্তি যোগ্যতা → 4π × 10⁻⁷ TmA⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_103",
+      "type": "single",
+      "question": "তড়িৎপ্রবাহের সাথে চৌম্বকক্ষেত্রের সম্পর্ক নির্ণয় করে কোন সূত্র?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্যারাডের সূত্র",
+        "b": "অ্যাম্পিয়ারের সূত্র",
+        "c": "লেঞ্জের সূত্র",
+        "d": "কুলম্বের সূত্র"
+      },
+      "answer": "b",
+      "explanation": "অ্যাম্পিয়ারের সূত্র তড়িৎপ্রবাহের সাথে চৌম্বকক্ষেত্রের সম্পর্ক নির্ণয় করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "তড়িৎপ্রবাহের সাথে চৌম্বকক্ষেত্রের সম্পর্ক নির্ণয় করে → অ্যাম্পিয়ারের সূত্র।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_104",
+      "type": "single",
+      "question": "স্পিনের দরুন ইলেকট্রনের যে চৌম্বক ভ্রামক উৎপন্ন হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কক্ষীয় চৌম্বক দ্বিপোল ভ্রামক",
+        "b": "অক্ষীয় চৌম্বক দ্বিপোল ভ্রামক",
+        "c": "তড়িৎ দ্বিপোল ভ্রামক",
+        "d": "নিউক্লীয় চৌম্বক ভ্রামক"
+      },
+      "answer": "b",
+      "explanation": "স্পিনের দরুন ইলেকট্রনের চৌম্বক ভ্রামককে অক্ষীয় চৌম্বক দ্বিপোল ভ্রামক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "স্পিনের দরুন ইলেকট্রনের একটি চৌম্বক ভ্রামক উৎপন্ন হয় বলে → অক্ষীয় চৌম্বক দ্বিপোল ভ্রামক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_105",
+      "type": "single",
+      "question": "পৃথিবী চুম্বকের চৌম্বক অক্ষ পৃথিবীর ঘূর্ণন অক্ষের সাথে কত কোণে আছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "11.5°",
+        "b": "23.5°",
+        "c": "45°",
+        "d": "31°"
+      },
+      "answer": "a",
+      "explanation": "পৃথিবী চুম্বকের চৌম্বক অক্ষ পৃথিবীর ঘূর্ণন অক্ষের সাথে 11.5° কোণে আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "পৃথিবী চুম্বকের চৌম্বক অক্ষ পৃথিবীর ঘূর্ণন অক্ষের সাথে কত → 11.5°",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_106",
+      "type": "single",
+      "question": "চৌম্বক মোমেন্ট M বিশিষ্ট একটি দণ্ড চুম্বককে (দৈর্ঘ্য বরাবর) সমান দু'ভাগে ভাগ করা হলো। প্রতিটি অংশের চৌম্বক মোমেন্ট কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "M/2",
+        "b": "M",
+        "c": "2M",
+        "d": "M/4"
+      },
+      "answer": "a",
+      "explanation": "মেরুশক্তি অপরিবর্তিত থাকে কিন্তু দৈর্ঘ্য অর্ধেক হয়, তাই প্রতিটি অংশের চৌম্বক মোমেন্ট M/2।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "চৌম্বক মোমেন্ট M বিশিষ্ট একটি দণ্ড চুম্বককে সমান দু'ভাগে ভাগ করা হলো। প্রতিটি অংশের চৌম্বক মোমেন্ট হবে → M/2.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_107",
+      "type": "single",
+      "question": "ফেরোচৌম্বক পদার্থ যে তাপমাত্রায় প্যারাচৌম্বকে পরিণত হয় তাকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নীল তাপমাত্রা",
+        "b": "কুরি তাপমাত্রা",
+        "c": "উৎক্রম তাপমাত্রা",
+        "d": "পরম শূন্য তাপমাত্রা"
+      },
+      "answer": "b",
+      "explanation": "ফেরোচৌম্বক যে তাপমাত্রায় প্যারাচৌম্বকে পরিণত হয় তাকে কুরি তাপমাত্রা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "ফেরোচৌম্বক যে তাপমাত্রায় প্যারাচৌম্বকে পরিণত হয় তাকে বলা হয় → কুরি তাপমাত্রা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_108",
+      "type": "single",
+      "question": "কক্ষপথে ইলেকট্রনের একবার পরিভ্রমণ করতে প্রয়োজনীয় সময়ের রাশিমালা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2πv/r",
+        "b": "πr/v",
+        "c": "2πr/v",
+        "d": "v/(2πr)"
+      },
+      "answer": "c",
+      "explanation": "পর্যায়কাল T = পরিধি/দ্রুতি = 2πr/v।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "কক্ষপথে ইলেকট্রনের একবার পরিভ্রমণ করতে প্রয়োজনীয় সময়ের রাশিমালা → = 2πr/v .",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_109",
+      "type": "single",
+      "question": "বিষুবীয় অঞ্চলে ভূ-চুম্বকত্বের মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3 μT",
+        "b": "60 μT",
+        "c": "300 μT",
+        "d": "30 μT"
+      },
+      "answer": "d",
+      "explanation": "বিষুবীয় অঞ্চলে ভূ-চুম্বকত্বের মান 30 μT।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "বিষুবীয় অঞ্চলে ভূ-চুম্বকত্বের মান → 30 μT.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_110",
+      "type": "single",
+      "question": "পৃথিবীর ঘূর্ণন অক্ষ পৃথিবীর কক্ষতলের অভিলম্বের সাথে কত কোণ তৈরি করে আছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "11.5°",
+        "b": "18°",
+        "c": "23.5°",
+        "d": "66.5°"
+      },
+      "answer": "c",
+      "explanation": "পৃথিবীর ঘূর্ণন অক্ষ কক্ষতলের অভিলম্বের সাথে 23.5° কোণ তৈরি করে আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "পৃথিবীর ঘূর্ণন অক্ষ পৃথিবীর কক্ষতলের অভিলম্বের সাথে → 23.5° কোণ তৈরি করে আছে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_111",
+      "type": "single",
+      "question": "ক্রোমিয়াম অক্সাইড (CrO₂) কোন ধরনের পদার্থ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফেরোচৌম্বক",
+        "b": "প্যারাচৌম্বক",
+        "c": "ডায়াচৌম্বক",
+        "d": "এন্টিফেরোচৌম্বক"
+      },
+      "answer": "a",
+      "explanation": "ক্রোমিয়াম অক্সাইড (CrO₂) ফেরোচৌম্বক পদার্থ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "ক্রোমিয়াম অক্সাইড (CrO₂) যে ধরনের পদার্থ → ফেরোচৌম্বক পদার্থ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_112",
+      "type": "single",
+      "question": "হিসটেরেসিসের ফলে বস্তুর তাপমাত্রার কী পরিবর্তন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হ্রাস পায়",
+        "b": "বৃদ্ধি পায়",
+        "c": "অপরিবর্তিত থাকে",
+        "d": "পরম শূন্যে নেমে আসে"
+      },
+      "answer": "b",
+      "explanation": "হিসটেরেসিসের ফলে শক্তি তাপে রূপান্তরিত হয়, ফলে বস্তুর তাপমাত্রা বৃদ্ধি পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "হিসটেরেসিসের ফলে বস্তুর তাপমাত্রা → বৃদ্ধি পায়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_113",
+      "type": "multiple_completion",
+      "question": "এন্টিফেরোচৌম্বক পদার্থ—",
+      "statements": [
+        "i. NiO",
+        "ii. MnO₂",
+        "iii. Fe₃O₄"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "NiO, MnO₂ ও MnF₂ এন্টিফেরোচৌম্বক পদার্থ; Fe₃O₄ (ফেরাইট) ফেরিচৌম্বক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "এন্টিফেরোচৌম্বক পদার্থ → NiO, MnO₂, MnF₂ .",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_114",
+      "type": "single",
+      "question": "45 cm² ক্ষেত্রফলবিশিষ্ট একটি তল 5 × 10⁻⁵ T সুষম চৌম্বকক্ষেত্রের সাথে 60° কোণ তৈরি করে। তলের মধ্য দিয়ে অতিক্রান্ত ফ্লাক্স কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.9486 × 10⁻⁷ Wb",
+        "b": "1.125 × 10⁻⁷ Wb",
+        "c": "2.25 × 10⁻⁷ Wb",
+        "d": "1.9486 × 10⁻³ Wb"
+      },
+      "answer": "a",
+      "explanation": "A = 45 cm² = 45 × 10⁻⁴ m²; তলের উপর অঙ্কিত লম্ব ও চৌম্বকক্ষেত্রের মধ্যবর্তী কোণ θ = 90° − 60° = 30°। φ = ABcosθ = 45 × 10⁻⁴ × 5 × 10⁻⁵ × cos30° = 2.25 × 10⁻⁷ × 0.866 = 1.9486 × 10⁻⁷ Wb।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "45 cm² ক্ষেত্রফলবিশিষ্ট একটি তল 5 × 10⁻⁵T সুষম চৌম্বকক্ষেত্রের সাথে 60° কোণ তৈরি করে। তলের মধ্য দিয়ে অতিক্রান্ত ফ্লাক্স হবে → φ = ABcosθ = 45 × 10⁻⁴ × 5 × 10⁻⁵ × cos30° = 1.9486 × 10⁻⁷ Wb [এক্ষেত্রে, তলের উপর অঙ্কিত লম্ব ও চৌম্বকক্ষেত্রের মধ্যবর্তী কোণ 30°]।",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_115",
+      "type": "single",
+      "question": "কোনো স্থানে ভূ-চৌম্বকক্ষেত্রের মান 22.5 μT এবং বিনতি কোণ 30°। ভূ-চৌম্বকক্ষেত্রের অনুভূমিক উপাংশের মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "11.25 μT",
+        "b": "26.0 μT",
+        "c": "13.0 μT",
+        "d": "19.5 μT"
+      },
+      "answer": "d",
+      "explanation": "H = B cos δ = 22.5 μT × cos 30° = 22.5 × 0.866 = 19.5 μT।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "কোনো স্থানে ভূ-চৌম্বকক্ষেত্রের মান 22.5 μT এবং বিনতি কোণ 30° ভূ-চৌম্বকক্ষেত্রের অনুভূমিক উপাংশের মান → H = B cos δ = 22.5 μT × cos 30° = 19.5 μT",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_116",
+      "type": "single",
+      "question": "কোনো স্থানের ভূ-চৌম্বক ক্ষেত্রের অনুভূমিক ও উল্লম্ব প্রাবল্যের মান সমান হলে ঐ স্থানের বিনতি কোণ কত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0°",
+        "b": "45°",
+        "c": "30°",
+        "d": "90°"
+      },
+      "answer": "b",
+      "explanation": "V = H হলে tanδ = V/H = 1, তাই বিনতি কোণ 45°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "কোনো স্থানের ভূ-চৌম্বক ক্ষেত্রের অনুভূমিক ও উল্লম্ব প্রাবল্যের মান সমান হলে ঐ স্থানের বিনতি কোন → 45° হয়।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_117",
+      "type": "single",
+      "question": "চৌম্বক ডোমেইনের আকার কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.01 mm",
+        "b": "1 mm",
+        "c": "10 mm",
+        "d": "0.0001 mm"
+      },
+      "answer": "a",
+      "explanation": "চৌম্বক ডোমেইনের আকার 0.01 mm।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "চৌম্বক ডোমেইনের আকার → 0.01mm.",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_118",
+      "type": "multiple_completion",
+      "question": "চৌম্বক আবেশ রেখা—",
+      "statements": [
+        "i. বদ্ধ বক্ররেখা",
+        "ii. পরস্পরকে কখনো ছেদ করে না",
+        "iii. চুম্বকের বাইরে দক্ষিণ মেরু থেকে উত্তর মেরুতে যায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "চৌম্বক আবেশ রেখা বদ্ধ বক্ররেখা এবং পরস্পরকে ছেদ করে না; চুম্বকের বাইরে এরা উত্তর মেরু থেকে বের হয়ে দক্ষিণ মেরুতে প্রবেশ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "চৌম্বক আবেশ রেখা → বদ্ধ বক্ররেখা।",
+        "section": "আপডেট ইনফো (প্রামাণিক স্যার (দ্বাদশ সংস্করণ- জুলাই ২০২৬))",
+        "author": "প্রামাণিক স্যার (দ্বাদশ সংস্করণ- জুলাই ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_119",
+      "type": "single",
+      "question": "চুম্বকের বাইরে চৌম্বক আবেশ রেখা চুম্বকের উত্তর মেরু থেকে বের হয়ে কোথায় যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উত্তর মেরুতেই ফিরে আসে",
+        "b": "চুম্বকের মধ্যবিন্দুতে প্রবেশ করে",
+        "c": "দক্ষিণ মেরুতে প্রবেশ করে",
+        "d": "অসীমে চলে যায়"
+      },
+      "answer": "c",
+      "explanation": "চুম্বকের বাইরে চৌম্বক আবেশ রেখা উত্তর মেরু থেকে বের হয়ে দক্ষিণ মেরুতে প্রবেশ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "চুম্বকের বাইরে চৌম্বক আবেশ রেখা চুম্বকের উত্তর মেরু থেকে বের হয়ে → দক্ষিণ মেরুতে প্রবেশ করে।",
+        "section": "আপডেট ইনফো (প্রামাণিক স্যার (দ্বাদশ সংস্করণ- জুলাই ২০২৬))",
+        "author": "প্রামাণিক স্যার (দ্বাদশ সংস্করণ- জুলাই ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_120",
+      "type": "single",
+      "question": "চুম্বকের ভিতরে চৌম্বক আবেশ রেখা কোন দিকে গমন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উত্তর মেরু থেকে দক্ষিণ মেরুর দিকে",
+        "b": "মধ্যবিন্দু থেকে উভয় মেরুর দিকে",
+        "c": "উভয় মেরু থেকে মধ্যবিন্দুর দিকে",
+        "d": "দক্ষিণ মেরু থেকে উত্তর মেরুর দিকে"
+      },
+      "answer": "d",
+      "explanation": "চুম্বকের ভিতরে চৌম্বক আবেশ রেখা দক্ষিণ মেরু থেকে উত্তর মেরুর দিকে গমন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "চুম্বকের ভিতরে দক্ষিণ মেরু থেকে → উত্তর মেরুর দিকে গমন করে।",
+        "section": "আপডেট ইনফো (প্রামাণিক স্যার (দ্বাদশ সংস্করণ- জুলাই ২০২৬))",
+        "author": "প্রামাণিক স্যার (দ্বাদশ সংস্করণ- জুলাই ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_121",
+      "type": "single",
+      "question": "বিয়োঁ-স্যাভাঁর সূত্র মৌলিক হলেও তড়িৎবাহী পরিবাহীর আশেপাশে চৌম্বক ক্ষেত্র নির্ণয়ে কোন সূত্র বেশি সুবিধাজনক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাম্পিয়ারের সূত্র",
+        "b": "ফ্যারাডের সূত্র",
+        "c": "লেঞ্জের সূত্র",
+        "d": "গাউসের সূত্র"
+      },
+      "answer": "a",
+      "explanation": "চৌম্বক ক্ষেত্র নির্ণয়ে বিয়োঁ-স্যাভাঁর সূত্র মৌলিক হলেও অ্যাম্পিয়ারের সূত্র বেশি সুবিধাজনক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "কোনো পরিবাহীর মধ্য দিয়ে তড়িৎ প্রবাহের জন্য এর আশেপাশে কোনো বিন্দুতে চৌম্বক ক্ষেত্র নির্ণয়ে বিয়োঁ-স্যাভাঁর সূত্র মৌলিক সূত্র হলেও চৌম্বক ক্ষেত্র নির্ণয় সুবিধাজনক → অ্যাম্পিয়ারের সূত্র।",
+        "section": "আপডেট ইনফো (প্রামাণিক স্যার (দ্বাদশ সংস্করণ- জুলাই ২০২৬))",
+        "author": "প্রামাণিক স্যার (দ্বাদশ সংস্করণ- জুলাই ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_122",
+      "type": "single",
+      "question": "আধান বাহকের প্রকৃতি সম্পর্কে জানা যায় কোনটি থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফটোতড়িৎ ক্রিয়া",
+        "b": "হল ক্রিয়া",
+        "c": "সীবেক ক্রিয়া",
+        "d": "পেলশিয়ে ক্রিয়া"
+      },
+      "answer": "b",
+      "explanation": "হল ক্রিয়া থেকে আধান বাহকের প্রকৃতি সম্পর্কে জানা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "আধান বাহকের প্রকৃতি সম্পর্কে জানা যায় → হল ক্রিয়া থেকে।",
+        "section": "আপডেট ইনফো (প্রামাণিক স্যার (দ্বাদশ সংস্করণ- জুলাই ২০২৬))",
+        "author": "প্রামাণিক স্যার (দ্বাদশ সংস্করণ- জুলাই ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_123",
+      "type": "single",
+      "question": "হল ক্রিয়ার মাধ্যমে নিচের কোন রাশিটি জানা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইলেকট্রনের ভর",
+        "b": "কুরি তাপমাত্রা",
+        "c": "চৌম্বক ক্ষেত্র",
+        "d": "রোধের উষ্ণতা সহগ"
+      },
+      "answer": "c",
+      "explanation": "হল ক্রিয়ার মাধ্যমে চৌম্বক ক্ষেত্র জানা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "হল ক্রিয়ার মাধ্যমে যে রাশিটি জানা যায় তা হলো → চৌম্বক ক্ষেত্র।",
+        "section": "আপডেট ইনফো (প্রামাণিক স্যার (দ্বাদশ সংস্করণ- জুলাই ২০২৬))",
+        "author": "প্রামাণিক স্যার (দ্বাদশ সংস্করণ- জুলাই ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_124",
+      "type": "single",
+      "question": "আধান বাহকের ঘনত্ব জানা যায় কোনটি থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এডি প্রবাহ",
+        "b": "হল প্রবাহ",
+        "c": "সরণ প্রবাহ",
+        "d": "থার্মোআয়নিক প্রবাহ"
+      },
+      "answer": "b",
+      "explanation": "আধান বাহকের ঘনত্ব জানা যায় হল প্রবাহ থেকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "আধান বাহকের ঘনত্ব জানা যায় → হল প্রবাহ থেকে।",
+        "section": "আপডেট ইনফো (প্রামাণিক স্যার (দ্বাদশ সংস্করণ- জুলাই ২০২৬))",
+        "author": "প্রামাণিক স্যার (দ্বাদশ সংস্করণ- জুলাই ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_T01",
+      "type": "single",
+      "question": "তড়িৎচৌম্বক আবেশের আবিষ্কারক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইকেল ফ্যারাডে",
+        "b": "ক্রিশ্চিয়ান ওয়েরস্টেড",
+        "c": "আন্দ্রে মেরি অ্যাম্পিয়ার",
+        "d": "হেনরিখ লেঞ্জ"
+      },
+      "answer": "a",
+      "explanation": "তড়িৎ প্রবাহের চৌম্বক ক্রিয়া আবিষ্কার করেন ওয়েরস্টেড, কিন্তু তড়িৎচৌম্বক আবেশের আবিষ্কারক মাইকেল ফ্যারাডে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "তড়িৎ প্রবাহের চৌম্বক ক্রিয়া আবিষ্কার করেন ওয়েরস্টেড, কিন্তু তড়িৎচৌম্বক আবেশের আবিষ্কারক মাইকেল ফ্যারাডে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_T02",
+      "type": "single",
+      "question": "চৌম্বক বল (F) এর দিক নির্ণয়ের সূত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্লেমিং এর বাম হস্ত নিয়ম",
+        "b": "ম্যাক্সওয়েলের কর্ক স্ক্রু সূত্র",
+        "c": "লেঞ্জের সূত্র",
+        "d": "বিয়োঁ-স্যাভাঁর সূত্র"
+      },
+      "answer": "a",
+      "explanation": "চৌম্বকক্ষেত্রের দিক নির্ণয়ের সূত্র ম্যাক্সওয়েলের কর্ক স্ক্রু সূত্র; আর চৌম্বক বল নির্ণয়ের সূত্র ফ্লেমিং এর বাম হস্ত নিয়ম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "চৌম্বকক্ষেত্রের দিক নির্ণয়ের সূত্র → ম্যাক্সওয়েলের কর্ক স্ক্রু সূত্র, ফ্লেমিং এর ডান হস্ত নিয়ম – ০২; আবার, চৌম্বক বল (F) নির্ণয়ের সূত্র → ফ্লেমিং এর বাম হস্ত নিয়ম, ফ্লেমিং ডান হস্ত নিয়ম – ০১।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_T03",
+      "type": "multiple_completion",
+      "question": "চৌম্বক পদার্থের রূপান্তর সম্পর্কে—",
+      "statements": [
+        "i. ফেরোচৌম্বক পদার্থ কুরী বিন্দুতে ডায়াচৌম্বকে পরিণত হয়",
+        "ii. এন্টিফেরোচৌম্বক পদার্থ নীল তাপমাত্রায় প্যারাচৌম্বকে পরিণত হয়",
+        "iii. ফেরোচৌম্বক পদার্থ কুরী বিন্দুতে প্যারাচৌম্বকে পরিণত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ফেরোচৌম্বক কুরীবিন্দুতে প্যারাচৌম্বকে এবং এন্টিফেরোচৌম্বক নীল তাপমাত্রায় প্যারাচৌম্বকে পরিণত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "ফেরোচৌম্বক —(কুরীবিন্দু)→ প্যারাচৌম্বক; এন্টিফেরোচৌম্বক —(নীল তাপমাত্রা)→ প্যারাচৌম্বক।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_T04",
+      "type": "single",
+      "question": "চৌম্বক ডোমেইনের আকৃতি (দৈর্ঘ্য) কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻¹ – 10⁻² m",
+        "b": "10⁻⁷ – 10⁻⁹ m",
+        "c": "10⁻⁴ – 10⁻⁶ m",
+        "d": "10⁻¹⁰ – 10⁻¹² m"
+      },
+      "answer": "c",
+      "explanation": "চৌম্বক ডোমেইনের আকৃতি 10⁻⁴ – 10⁻⁶ m বা 10⁻² cm।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "চৌম্বক ডোমেইনের আকৃতি → 10⁻⁴ – 10⁻⁶m বা 10⁻²cm.",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_T05",
+      "type": "single",
+      "question": "চৌম্বক ডোমেইনের আয়তন কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "(10⁻¹² – 10⁻⁸) m³",
+        "b": "(10⁻⁶ – 10⁻⁴) m³",
+        "c": "(10⁻²⁴ – 10⁻²⁰) m³",
+        "d": "(10⁻¹⁸ – 10⁻¹⁶) m³"
+      },
+      "answer": "a",
+      "explanation": "চৌম্বক ডোমেইনের আয়তন (10⁻¹² – 10⁻⁸) m³।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "চৌম্বক ডোমেইনের আয়তন → (10⁻¹² – 10⁻⁸)m³.",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_T06",
+      "type": "single",
+      "question": "একটি চৌম্বক ডোমেইনে পরমাণুর সংখ্যা প্রায় কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁶ – 10⁹",
+        "b": "10⁹ – 10¹²",
+        "c": "10²³ – 10²⁶",
+        "d": "10¹⁵ – 10¹⁷"
+      },
+      "answer": "d",
+      "explanation": "চৌম্বক ডোমেইনে পরমাণুর সংখ্যা (10¹⁵ – 10¹⁷) বা (10¹⁶ – 10¹⁹)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "চৌম্বক ডোমেইনে পরমাণুর সংখ্যা → (10¹⁵ – 10¹⁷)/(10¹⁶ – 10¹⁹).",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_T07",
+      "type": "multiple_completion",
+      "question": "তড়িৎ চুম্বকের ক্ষেত্রে—",
+      "statements": [
+        "i. নিগ্রহ সহনশীলতা বেশি",
+        "ii. চৌম্বক প্রবেশ্যতা বেশি",
+        "iii. হিস্টেরেসিস লুপের ক্ষেত্রফল কম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "তড়িৎ চুম্বকের চৌম্বক প্রবেশ্যতা ও চৌম্বক গ্রহীতা বেশি; মৃদু চুম্বকায়ন মাত্রা, হিস্টেরেসিস লুপের ক্ষেত্রফল ও নিগ্রহ সহনশীলতা কম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "তড়িৎ চুম্বক → চৌম্বক প্রবেশ্যতা ↑ , মৃদু চুম্বকায়ন মাত্রা ↓ , হিস্টেরেসিস লুপের ক্ষেত্রফল ↓ , চৌম্বক গ্রহীতা ↑ , নিগ্রহ সহনশীলতা ↓",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_T08",
+      "type": "multiple_completion",
+      "question": "স্থায়ী চুম্বকের ক্ষেত্রে—",
+      "statements": [
+        "i. চুম্বক ধারণ ক্ষমতা বেশি",
+        "ii. হিস্টেরেসিস লুপের ক্ষেত্রফল কম",
+        "iii. সহনশীলতা বেশি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "স্থায়ী চুম্বকের চুম্বক ধারণ ক্ষমতা, সহনশীলতা, হিস্টেরেসিস লুপের ক্ষেত্রফল ও চুম্বক ভেদ্যতা বেশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-08",
+        "raw_fact": "স্থায়ী চুম্বক → চুম্বক ধারণ ক্ষমতা ↑ , সহনশীলতা ↑ , হিস্টেরেসিস লুপের ক্ষেত্রফল ↑ , চুম্বক ভেদ্যতা ↑",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_T09",
+      "type": "single",
+      "question": "লাউড স্পিকারে কোন স্থায়ী চুম্বক ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভিকালয়",
+        "b": "ফিকোনাল",
+        "c": "পারম্যালয়",
+        "d": "স্ট্যালয়"
+      },
+      "answer": "b",
+      "explanation": "স্থায়ী চুম্বকের মধ্যে অ্যালিনিকো, ভিকালয় (টেপরেকর্ডিং এর ফিতা) ও ফিকোনাল (লাউড স্পিকার) উল্লেখযোগ্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-09",
+        "raw_fact": "স্থায়ী চুম্বকের ব্যবহার → অ্যালিনিকো, ভিকালয় (টেপরেকর্ডিং এর ফিতা), ফিকোনাল (লাউড স্পিকার)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_T10",
+      "type": "multiple_completion",
+      "question": "অস্থায়ী চুম্বকের ব্যবহার—",
+      "statements": [
+        "i. লাউড স্পিকার",
+        "ii. ক্রেন",
+        "iii. টেলিফোনের ইয়ার পিস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "অস্থায়ী চুম্বক বৈদ্যুতিক ঘণ্টা, ক্রেন, কলিং বেল ও টেলিফোনের ইয়ার পিসে ব্যবহৃত হয়; লাউড স্পিকারে স্থায়ী চুম্বক (ফিকোনাল) ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-10",
+        "raw_fact": "অস্থায়ী চুম্বকের ব্যবহার → বৈদ্যুতিক ঘণ্টা, ক্রেন, কলিং বেল টেলিফোনের ইয়ার পিস।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch04_T11",
+      "type": "multiple_completion",
+      "question": "যে ধর্মগুলো শুধুমাত্র ফেরোচৌম্বক পদার্থের থাকে, প্যারাচৌম্বক ও ডায়াচৌম্বক পদার্থের নেই—",
+      "statements": [
+        "i. চৌম্বক ধারকত্ব",
+        "ii. চুম্বক দ্বারা আকর্ষিত হওয়া",
+        "iii. হিসটেরেসিস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "চৌম্বক ধারকত্ব, কুরী বিন্দু ও হিসটেরেসিস শুধুমাত্র ফেরোচৌম্বক পদার্থের থাকে; চুম্বক দ্বারা আকর্ষিত হওয়া প্যারাচৌম্বকেরও ধর্ম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-11",
+        "raw_fact": "চৌম্বক ধারকত্ব, কুরী বিন্দু, হিসটেরেসিস – এই তিনটি বিশেষ ধর্ম শুধুমাত্র ফেরোচৌম্বক পদার্থের থাকলেও প্যারাচৌম্বক ও ডায়াচৌম্বক পদার্থের নেই।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

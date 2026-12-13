@@ -1,0 +1,3181 @@
+{
+  "chapter_id": "paper1_ch06",
+  "subject_id": "physics",
+  "subject_name": "পদার্থবিজ্ঞান",
+  "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+  "chapter_no": 6,
+  "chapter_title": "মহাকর্ষ ও অভিকর্ষ",
+  "reference_book": "ইসহাক স্যার",
+  "questions": [
+    {
+      "id": "physics_paper1_ch06_01",
+      "type": "single",
+      "question": "একটি গ্রহের কক্ষীয় পর্যায়কাল T এবং সূর্য হতে গ্রহের গড় দূরত্ব r হলে কেপলারের তৃতীয় সূত্র অনুযায়ী কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T³ ∝ r²",
+        "b": "T² ∝ r²",
+        "c": "T ∝ r³",
+        "d": "T² ∝ r³"
+      },
+      "answer": "d",
+      "explanation": "কেপলারের তৃতীয় সূত্রানুসারে গ্রহের পর্যায়কালের বর্গ সূর্য থেকে এর গড় দূরত্বের ঘনফলের সমানুপাতিক, অর্থাৎ T² ∝ r³।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "একটি গ্রহের কক্ষীয় পর্যায়কাল T এবং সূর্য হতে গ্রহের গড় দূরত্ব r হলে কেপলারের তৃতীয় সূত্র → T² ∝ r³. [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_02",
+      "type": "single",
+      "question": "সূর্যের চারদিকে প্রতিটি গ্রহের আবর্তনকালের বর্গ এর কক্ষপথের অর্ধ-পরাক্ষের ঘনফলের—কীরূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বর্গমূলের ব্যস্তানুপাতিক",
+        "b": "ব্যস্তানুপাতিক",
+        "c": "বর্গমূলের সমানুপাতিক",
+        "d": "সমানুপাতিক"
+      },
+      "answer": "d",
+      "explanation": "সূর্যের চারদিকে প্রতিটি গ্রহের আবর্তনকালের বর্গ এর কক্ষপথের অর্ধ-পরাক্ষের ঘনফলের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "সূর্যের চারদিকে প্রতিটি গ্রহের আবর্তনকালের বর্গ এর কক্ষপথের অর্ধ পরাক্ষের ঘনফলের → সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_03",
+      "type": "single",
+      "question": "সূর্য থেকে কোনো গ্রহের গড় দূরত্ব কমে গেলে গ্রহটির পর্যায়কালের কী পরিবর্তন হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেড়ে যাবে",
+        "b": "দ্বিগুণ হবে",
+        "c": "কমে যাবে",
+        "d": "অপরিবর্তিত থাকবে"
+      },
+      "answer": "c",
+      "explanation": "T² ∝ r³ হওয়ায় সূর্য থেকে গ্রহের গড় দূরত্ব কমে গেলে গ্রহটির পর্যায়কাল কমে যাবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "সূর্য থেকে কোনো গ্রহের গড় দূরত্ব কমে গেলে গ্রহটির পর্যায়কাল → কমে যাবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_04",
+      "type": "single",
+      "question": "যদি সূর্য থেকে পৃথিবীর গড় দূরত্ব হ্রাস পায় তবে বছরের দৈর্ঘ্যের কী পরিবর্তন হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হ্রাস পাবে",
+        "b": "অপরিবর্তিত থাকবে",
+        "c": "বৃদ্ধি পাবে",
+        "d": "প্রথমে বাড়বে, পরে কমবে"
+      },
+      "answer": "a",
+      "explanation": "সূর্য থেকে পৃথিবীর গড় দূরত্ব হ্রাস পেলে পর্যায়কাল তথা বছরের দৈর্ঘ্য হ্রাস পাবে।",
+      "exam_tags": [
+        "DAT: 20-21",
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "যদি সূর্য থেকে পৃথিবীর গড় দূরত্ব হ্রাস পায় তবে বছরের দৈর্ঘ্য → হ্রাস পাবে। [DAT: 20-21, 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_05",
+      "type": "single",
+      "question": "“প্রতিটি গ্রহই সূর্যকে একটি ফোকাসে (Focus) রেখে উপবৃত্তাকার পথে ঘুরে”— এই সূত্রটি কে দেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যালিলিও",
+        "b": "টাইকোব্রাহে",
+        "c": "কোপার্নিকাস",
+        "d": "জোহান কেপলার"
+      },
+      "answer": "d",
+      "explanation": "গ্রহের উপবৃত্তাকার কক্ষপথ সংক্রান্ত এই সূত্রটি দেন জোহান কেপলার।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "“প্রতিটি গ্রহই সূর্যকে একটি ফোকাসে (Focus) রেখে উপবৃত্তাকার পথে ঘুরে”- এই সূত্রটি দেন → জোহান কেপলার। [DAT: 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_06",
+      "type": "single",
+      "question": "একই কক্ষপথে আবর্তনরত দুটি উপগ্রহের একটির ভর অন্যটির দ্বিগুণ হলে ভারী উপগ্রহের আবর্তনকাল অপরটির কত গুণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্বিগুণ",
+        "b": "√2 গুণ",
+        "c": "সমান",
+        "d": "অর্ধেক"
+      },
+      "answer": "c",
+      "explanation": "উপগ্রহের আবর্তনকাল এর ভরের উপর নির্ভর করে না, তাই একই কক্ষপথে ভারী উপগ্রহের আবর্তনকাল অপরটির সমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "একটি কক্ষপথে আবর্তনরত দুটি উপগ্রহের একটির ভর অন্যটির দ্বিগুণ হলে ভারী উপগ্রহের আবর্তন কাল অপরটির → সমান।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_07",
+      "type": "single",
+      "question": "গ্যালিলিওর পড়ন্ত বস্তুর সূত্র কোন ক্ষেত্রে প্রযোজ্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিনা বাধায় পড়ন্ত বস্তুর ক্ষেত্রে",
+        "b": "বায়ুর বাধাযুক্ত পড়ন্ত বস্তুর ক্ষেত্রে",
+        "c": "উপবৃত্তাকার পথে আবর্তনরত গ্রহের ক্ষেত্রে",
+        "d": "বৃত্তাকার পথে ঘূর্ণায়মান বস্তুর ক্ষেত্রে"
+      },
+      "answer": "a",
+      "explanation": "গ্যালিলিওর সূত্র বিনা বাধায় পড়ন্ত বস্তুর ক্ষেত্রে প্রযোজ্য হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "গ্যালিলিওর সূত্র প্রযোজ্য হয় → বিনা বাঁধায় পড়ন্ত বস্তুর ক্ষেত্রে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_08",
+      "type": "single",
+      "question": "বাস্তবে ভারী ও হালকা বস্তুর পতনের সময়ের পার্থক্য পাওয়া যায় কেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বায়ুর বাধার জন্য",
+        "b": "পৃথিবীর আহ্নিক গতির জন্য",
+        "c": "অভিকর্ষজ ত্বরণের পার্থক্যের জন্য",
+        "d": "বস্তুর ভরের পার্থক্যের জন্য"
+      },
+      "answer": "a",
+      "explanation": "বাস্তবে বায়ুর বাধার জন্য ভারী ও হালকা বস্তুর পতনের সময়ের পার্থক্য পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "বাস্তবে ভারী ও হালকা বস্তুর পতনের সময়ের পার্থক্য পাওয়া যায় → বায়ুর বাধার জন্য।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_09",
+      "type": "single",
+      "question": "গ্রহ ও সূর্যের সংযোজক সরলরেখা সমান সময়ে কী অতিক্রম করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমান কোণ",
+        "b": "সমান আয়তন",
+        "c": "সমান ক্ষেত্রফল",
+        "d": "সমান দূরত্ব"
+      },
+      "answer": "c",
+      "explanation": "কেপলারের ২য় সূত্রানুসারে গ্রহ ও সূর্যের সংযোজক সরলরেখা সমান সময়ে সমান ক্ষেত্রফল অতিক্রম করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "গ্রহ ও সূর্যের সংযোজক সরলরেখা সমান সময়ে → সমান ক্ষেত্রফল অতিক্রম করে (কেপলারের ২য় সূত্র)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_10",
+      "type": "single",
+      "question": "মহাকর্ষীয় ধ্রুবকের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Nm⁻²kg²",
+        "b": "Nm²kg⁻²",
+        "c": "Nm²kg⁻¹",
+        "d": "Nmkg⁻²"
+      },
+      "answer": "b",
+      "explanation": "F = Gm₁m₂/d² থেকে G = Fd²/(m₁m₂), তাই মহাকর্ষীয় ধ্রুবকের একক Nm²kg⁻²।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "মহাকর্ষীয় ধ্রুবকের একক → Nm²kg⁻². [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_11",
+      "type": "single",
+      "question": "1 kg ভরের দুটি বস্তুকে 1 মিটার দূরত্বের ব্যবধানে স্থাপন করলে এদের মধ্যবর্তী আকর্ষণ বল কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "6.673 × 10⁻¹⁰ N",
+        "b": "6.673 × 10¹¹ N",
+        "c": "9.8 N",
+        "d": "6.673 × 10⁻¹¹ N"
+      },
+      "answer": "d",
+      "explanation": "একক ভরের দুটি বস্তু একক দূরত্বে থাকলে আকর্ষণ বল G এর সাংখ্যিক মানের সমান, অর্থাৎ 6.673 × 10⁻¹¹ N।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "1 kg ভরের দুটি বস্তুকে 1 মিটার দূরত্বের ব্যবধানে স্থাপন করলে এদের মধ্যবর্তী আকর্ষণ বল হবে → 6.673 × 10⁻¹¹N. [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_12",
+      "type": "single",
+      "question": "একক ভরের দুটি বস্তুকণা একক দূরত্বে যে বল দ্বারা পরস্পরকে আকর্ষণ করে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মহাকর্ষীয় প্রাবল্য",
+        "b": "মহাকর্ষীয় ধ্রুবক",
+        "c": "অভিকর্ষজ ত্বরণ",
+        "d": "মহাকর্ষীয় বিভব"
+      },
+      "answer": "b",
+      "explanation": "একক ভরের দুটি বস্তুকণা একক দূরত্বে যে বল দ্বারা পরস্পরকে আকর্ষণ করে সেটিই মহাকর্ষীয় ধ্রুবক।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "একক ভরের দুটি বস্তুকণা একক দূরত্বে যে বল দ্বারা পরস্পরকে আকর্ষণ করে সেটি হলো → মহাকর্ষীয় ধ্রুবক। [MAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_13",
+      "type": "single",
+      "question": "দুটি বস্তুর মধ্যকার দূরত্ব অর্ধেক করলে মহাকর্ষ বলের মান কত গুণ হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্ধেক",
+        "b": "এক-চতুর্থাংশ",
+        "c": "দ্বিগুণ",
+        "d": "চারগুণ"
+      },
+      "answer": "d",
+      "explanation": "F ∝ 1/d² হওয়ায় দূরত্ব অর্ধেক করলে মহাকর্ষ বল চারগুণ হয়।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "দুটি বস্তুর মধ্যকার দূরত্ব অর্ধেক করলে মহাকর্ষ বলের মান → চারগুণ হয়। [DAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_14",
+      "type": "single",
+      "question": "সর্বজনীন মহাকর্ষীয় ধ্রুবক G এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "6.67 × 10⁻¹¹ Nm²kg⁻²",
+        "b": "6.67 × 10⁻¹⁰ Nm²kg⁻²",
+        "c": "6.67 × 10¹¹ Nm²kg⁻²",
+        "d": "6.67 × 10⁻⁹ Nm²kg⁻²"
+      },
+      "answer": "a",
+      "explanation": "সর্বজনীন ধ্রুবক G এর মান 6.67 × 10⁻¹¹ Nm²kg⁻²।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "সর্বজনীন ধ্রুবক G এর মান → 6.67 × 10⁻¹¹Nm²kg⁻². [DAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_15",
+      "type": "single",
+      "question": "দুইটি বস্তুর মধ্যে দূরত্ব চারগুণ করলে এদের মধ্যকার আকর্ষণ বল কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চার ভাগের এক ভাগ",
+        "b": "দুই ভাগের এক ভাগ",
+        "c": "ষোল ভাগের এক ভাগ",
+        "d": "আট ভাগের এক ভাগ"
+      },
+      "answer": "c",
+      "explanation": "F ∝ 1/d² হওয়ায় দূরত্ব চারগুণ করলে বল 1/4² = 1/16 অর্থাৎ ষোল ভাগের এক ভাগ হবে।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "দুইটি বস্তুর মধ্যে দূরত্ব চারগুণ করলে অভিকর্ষ বল হবে → ষোল ভাগের এক ভাগ। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_16",
+      "type": "single",
+      "question": "চন্দ্র ও পৃথিবীর দূরত্ব যদি দ্বিগুণ হয়, তবে তাদের মধ্যে মহাকর্ষ বল পূর্বের তুলনায় কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চারভাগের একভাগ",
+        "b": "চারগুণ",
+        "c": "দুইভাগের একভাগ",
+        "d": "আটভাগের একভাগ"
+      },
+      "answer": "a",
+      "explanation": "F ∝ 1/d² হওয়ায় দূরত্ব দ্বিগুণ হলে মহাকর্ষ বল পূর্বের চারভাগের একভাগ হবে।",
+      "exam_tags": [
+        "MAT: 14-15"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "চন্দ্র ও পৃথিবীর দূরত্ব যদি দ্বিগুণ হয়, তবে তাদের মধ্যে মহাকর্ষ বল পূর্বের তুলনায় → চারভাগের একভাগ হবে। [MAT: 14-15]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_17",
+      "type": "single",
+      "question": "নিউটনের মহাকর্ষ সূত্রের গাণিতিক রূপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "F = Gm₁m₂/d",
+        "b": "F = Gm₁m₂/d²",
+        "c": "F = G(m₁ + m₂)/d²",
+        "d": "F = Gm₁m₂d²"
+      },
+      "answer": "b",
+      "explanation": "নিউটনের মহাকর্ষ সূত্র: F = Gm₁m₂/d²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "নিউটনের মহাকর্ষ সূত্র → F = Gm₁m₂/d².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_18",
+      "type": "single",
+      "question": "গাছের একটি আপেল পৃথিবীকে f বলে আকর্ষণ করছে এবং পৃথিবী আপেলকে F বলে আকর্ষণ করছে। নিচের কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "F > f",
+        "b": "F = 2f",
+        "c": "F = f",
+        "d": "F < f"
+      },
+      "answer": "c",
+      "explanation": "মহাকর্ষ বল পারস্পরিক ও সমান মানের, তাই F = f।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "গাছের একটি আপেল পৃথিবীকে f বলে আকর্ষণ করছে। পৃথিবী আপেলকে F বলে আকর্ষণ করছে। সুতরাং → F = f.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_19",
+      "type": "single",
+      "question": "মহাকর্ষীয় ধ্রুবকের মাত্রা সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "[M⁻²L³T⁻²]",
+        "b": "[ML³T⁻²]",
+        "c": "[M⁻¹L²T⁻²]",
+        "d": "[M⁻¹L³T⁻²]"
+      },
+      "answer": "d",
+      "explanation": "মহাকর্ষীয় ধ্রুবক G এর মাত্রা সমীকরণ [M⁻¹L³T⁻²]।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "মহাকর্ষীয় ধ্রুবকের মাত্রা সমীকরণ → [M⁻¹L³T⁻²].",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_20",
+      "type": "single",
+      "question": "তাত্ত্বিকভাবে মহাকর্ষ ক্ষেত্র কত দূর পর্যন্ত বিস্তৃত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভূ-স্থির উপগ্রহের কক্ষপথ পর্যন্ত",
+        "b": "বায়ুমণ্ডলের সীমা পর্যন্ত",
+        "c": "অসীম পর্যন্ত",
+        "d": "পৃথিবীর ব্যাসার্ধ পর্যন্ত"
+      },
+      "answer": "c",
+      "explanation": "তাত্ত্বিকভাবে মহাকর্ষ ক্ষেত্র অসীম পর্যন্ত বিস্তৃত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "তাত্ত্বিকভাবে মহাকর্ষ ক্ষেত্র বিস্তৃত → অসীম পর্যন্ত।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_21",
+      "type": "multiple_completion",
+      "question": "মহাকর্ষীয় ধ্রুবক G এর মান—",
+      "statements": [
+        "i. সর্বজনীন",
+        "ii. মাধ্যমের প্রকৃতির উপর নির্ভর করে না",
+        "iii. বস্তুদ্বয়ের ভরের উপর নির্ভর করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "G এর মান সর্বজনীন; এটি কোনো কিছুর উপর নির্ভর করে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "G এর মান → এটি সর্বজনীন (কোনো কিছুর উপর নির্ভর করে না)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_22",
+      "type": "single",
+      "question": "স্যার আইজ্যাক নিউটন কত সালে মহাকর্ষ সূত্র আবিষ্কার করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬৬৬ সালে",
+        "b": "১৬০৯ সালে",
+        "c": "১৭২৭ সালে",
+        "d": "১৬৮৭ সালে"
+      },
+      "answer": "d",
+      "explanation": "স্যার আইজ্যাক নিউটন ১৬৮৭ সালে মহাকর্ষ সূত্র আবিষ্কার করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "স্যার আইজ্যাক নিউটন 'মহাকর্ষ সূত্র' আবিষ্কার করেন → ১৬৮৭ সালে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_23",
+      "type": "single",
+      "question": "নিউটনের মহাকর্ষ সূত্রের ভেক্টর রূপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "F⃗₂₁ = -G (m₁m₂/r₁₂²) r̂₁₂",
+        "b": "F⃗₂₁ = -G (m₁m₂/r₁₂) r̂₁₂",
+        "c": "F⃗₂₁ = -G (m₁m₂/r₁₂³) r̂₁₂",
+        "d": "F⃗₂₁ = G (m₁m₂/r₁₂²) r̂₁₂"
+      },
+      "answer": "a",
+      "explanation": "নিউটনের মহাকর্ষ সূত্রের ভেক্টর রূপ F⃗₂₁ = -G (m₁m₂/r₁₂²) r̂₁₂; ঋণাত্মক চিহ্ন বলটি আকর্ষণধর্মী নির্দেশ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "নিউটনের মহাকর্ষ সূত্রের ভেক্টর রূপ হলো → F⃗₂₁ = -G (m₁m₂/r₁₂²) r̂₁₂.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_24",
+      "type": "single",
+      "question": "একটি বস্তুর ভর পৃথিবীতে 75 kg। চাঁদে বস্তুটির ভর কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0 kg",
+        "b": "75 kg",
+        "c": "12.5 kg",
+        "d": "450 kg"
+      },
+      "answer": "b",
+      "explanation": "ভর স্থান নিরপেক্ষ, তাই চাঁদেও বস্তুটির ভর 75 kg।",
+      "exam_tags": [
+        "MAT: 20-21",
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "একটি বস্তুর ভর পৃথিবীতে ৭৫ কেজি। চাঁদে বস্তুটির ভর → 75 kg. [MAT: 20-21; DAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_25",
+      "type": "multiple_completion",
+      "question": "অভিকর্ষজ ত্বরণ g এর মান—",
+      "statements": [
+        "i. 45° অক্ষাংশে সর্বাধিক",
+        "ii. 90° অক্ষাংশে বা মেরু অঞ্চলে সর্বাধিক",
+        "iii. নিরক্ষীয় অঞ্চলে সর্বনিম্ন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "g এর মান মেরু অঞ্চলে (90° অক্ষাংশে) সর্বাধিক এবং নিরক্ষীয় অঞ্চলে সর্বনিম্ন; 45° অক্ষাংশের মানকে আদর্শমান ধরা হয়।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "'জি' (g) এর মান সর্বাধিক → 90° অক্ষাংশে বা মেরু অঞ্চলে। [DAT: 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_26",
+      "type": "single",
+      "question": "g এর মান সর্বনিম্ন কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিরক্ষীয় অঞ্চলে",
+        "b": "45° অক্ষাংশে",
+        "c": "মেরু অঞ্চলে",
+        "d": "30° অক্ষাংশে"
+      },
+      "answer": "a",
+      "explanation": "g এর মান নিরক্ষীয় অঞ্চলে সর্বনিম্ন।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "g এর মান সর্বনিম্ন → নিরক্ষীয় অঞ্চলে। [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_27",
+      "type": "single",
+      "question": "কোন অক্ষাংশে অভিকর্ষজ ত্বরণের মানকে আদর্শমান ধরা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0° অক্ষাংশে",
+        "b": "60° অক্ষাংশে",
+        "c": "90° অক্ষাংশে",
+        "d": "45° অক্ষাংশে"
+      },
+      "answer": "d",
+      "explanation": "45° অক্ষাংশে অভিকর্ষজ ত্বরণের মানকে আদর্শমান ধরা হয়।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "অভিকর্ষজ ত্বরণের মানকে আদর্শমান ধরা হয় → 45° অক্ষাংশে। [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_28",
+      "type": "single",
+      "question": "একজন ব্যক্তি লিফটে দাঁড়িয়ে g ত্বরণে নিচে নামার সময় নিজেকে কেমন মনে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বাভাবিক ওজনের",
+        "b": "ওজনহীন",
+        "c": "অর্ধেক ওজনের",
+        "d": "দ্বিগুণ ওজনের"
+      },
+      "answer": "b",
+      "explanation": "লিফট g ত্বরণে নিচে নামলে আপাত ওজন m(g − g) = 0, তাই ব্যক্তি নিজেকে ওজনহীন মনে করবে।",
+      "exam_tags": [
+        "DAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "একজন ব্যক্তি লিফটে দাঁড়িয়ে \"g\" ত্বরণে নিচে নামার সময় নিজেকে মনে হবে → ওজনহীন। [DAT: 09-10]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_29",
+      "type": "single",
+      "question": "পৃথিবী পৃষ্ঠে, পৃথিবী পৃষ্ঠ থেকে h উচ্চতায় ও h গভীরতায় অভিকর্ষজ ত্বরণ যথাক্রমে g, g_h ও g_bh হলে সঠিক ক্রম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "g_h < g < g_bh",
+        "b": "g < g_h < g_bh",
+        "c": "g_h < g_bh < g",
+        "d": "g_bh < g_h < g"
+      },
+      "answer": "c",
+      "explanation": "ভূপৃষ্ঠে g সর্বাধিক; h উচ্চতায় হ্রাস h গভীরতার চেয়ে বেশি, তাই g_h < g_bh < g।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "পৃথিবী পৃষ্ঠ, পৃথিবী পৃষ্ঠ থেকে h উচ্চতায় ও পৃথিবী পৃষ্ঠ হতে h গভীরতায় অভিকর্ষজ ত্বরণ যথাক্রমে g, g_h ও g_bh হলে → g_h < g_bh < g.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_30",
+      "type": "multiple_completion",
+      "question": "g-এর মানের পরিবর্তন ঘটে—",
+      "statements": [
+        "i. উচ্চতার ক্রিয়ায়",
+        "ii. অক্ষাংশ বা আকৃতি ক্রিয়ায়",
+        "iii. নিক্ষিপ্ত বস্তুর ভরের ক্রিয়ায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "উচ্চতার ক্রিয়া, অক্ষাংশ বা আকৃতি ক্রিয়া এবং পৃথিবীর ঘূর্ণন বা আহ্নিক গতি ক্রিয়ার ফলে g-এর মানের পরিবর্তন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "g-এর মানের পরিবর্তন হয় → উচ্চতার ক্রিয়া, অক্ষাংশ বা আকৃতি ক্রিয়া, পৃথিবীর ঘূর্ণন ক্রিয়া বা আহ্নিক গতি ক্রিয়া।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_31",
+      "type": "single",
+      "question": "পৃথিবীর পৃষ্ঠে ও চাঁদের পৃষ্ঠে অভিকর্ষীয় ত্বরণের অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "9 : 4",
+        "b": "81 : 16",
+        "c": "16 : 81",
+        "d": "81 : 1"
+      },
+      "answer": "b",
+      "explanation": "পৃথিবীর পৃষ্ঠে ও চাঁদের পৃষ্ঠে অভিকর্ষীয় ত্বরণের অনুপাত 81 : 16।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "পৃথিবীর পৃষ্ঠে ও চাঁদের পৃষ্ঠে অভিকর্ষীয় ত্বরণের অনুপাত → 81 : 16.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_32",
+      "type": "single",
+      "question": "পৃথিবীর ভর M এবং ব্যাসার্ধ R হলে পৃথিবী পৃষ্ঠে g/G এর অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "M/R²",
+        "b": "M/R",
+        "c": "MR²",
+        "d": "R²/M"
+      },
+      "answer": "a",
+      "explanation": "g = GM/R² ⇒ g/G = M/R²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "পৃথিবীর ভর M এবং ব্যাসার্ধ R হলে পৃথিবী পৃষ্ঠে g/G এর অনুপাত হবে → M/R².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_33",
+      "type": "single",
+      "question": "পৃথিবীর ঘূর্ণন বন্ধ হলে বিষুব রেখায় g এর মানের কী পরিবর্তন হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হ্রাস পাবে",
+        "b": "শূন্য হবে",
+        "c": "অপরিবর্তিত থাকবে",
+        "d": "বৃদ্ধি পাবে"
+      },
+      "answer": "d",
+      "explanation": "ঘূর্ণনের কারণে বিষুব রেখায় g এর মান ω²R পরিমাণ কমে থাকে; ঘূর্ণন বন্ধ হলে তা বৃদ্ধি পাবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "পৃথিবীর ঘূর্ণন বন্ধ হলে বিষুব রেখায় g এর মান → বৃদ্ধি পাবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_34",
+      "type": "single",
+      "question": "পৃথিবীর কেন্দ্র হতে কোনো বিন্দুর দূরত্ব r হলে (r < R, R = পৃথিবীর ব্যাসার্ধ) অভিকর্ষজ ত্বরণ g এর মান কীসের সমানুপাতিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "g ∝ r²",
+        "b": "g ∝ 1/r²",
+        "c": "g ∝ r",
+        "d": "g ∝ 1/r"
+      },
+      "answer": "c",
+      "explanation": "পৃথিবীর অভ্যন্তরে (r < R) অভিকর্ষজ ত্বরণ g ∝ r।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "পৃথিবীর কেন্দ্র হতে কোনো বিন্দুর দূরত্ব r হলে (r < R), অভিকর্ষজ ত্বরণ (g) এর মান (R = পৃথিবীর ব্যাসার্ধ) → g ∝ r.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_35",
+      "type": "single",
+      "question": "একটি গ্রহের ব্যাসার্ধ পৃথিবীর ব্যাসার্ধের দ্বিগুণ, কিন্তু ভর অর্ধেক। ঐ গ্রহের পৃষ্ঠে অভিকর্ষজ ত্বরণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1/8 g",
+        "b": "1/2 g",
+        "c": "1/4 g",
+        "d": "2 g"
+      },
+      "answer": "a",
+      "explanation": "g' = G(M/2)/(2R)² = (1/8)(GM/R²) = 1/8 g।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "একটি গ্রহের ব্যাসার্ধ পৃথিবীর ব্যাসার্ধের দ্বিগুণ, কিন্তু ভর অর্ধেক। ঐ গ্রহের পৃষ্ঠে অভিকর্ষজ ত্বরণ → 1/8 g.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_36",
+      "type": "single",
+      "question": "মহাকাশযানে ওজন শূন্যতার অনুভূতি হয় কেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মহাকাশযানের ভর শূন্য হওয়ার কারণে",
+        "b": "বায়ুর বাধা না থাকার কারণে",
+        "c": "অভিকর্ষজ ত্বরণহীনতার কারণে",
+        "d": "মহাকর্ষীয় ধ্রুবক শূন্য হওয়ার কারণে"
+      },
+      "answer": "c",
+      "explanation": "মহাকাশযানে অভিকর্ষজ ত্বরণহীনতার কারণে ওজন শূন্যতার অনুভূতি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "মহাকাশযানে ওজন শূন্যতার অনুভূতি → অভিকর্ষজ ত্বরণহীনতার কারণে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_37",
+      "type": "single",
+      "question": "কোনো বস্তুর ওজন সর্বনিম্ন (শূন্য) হবে কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিরক্ষীয় অঞ্চলে",
+        "b": "মেরু অঞ্চলে",
+        "c": "45° অক্ষাংশে",
+        "d": "পৃথিবীর কেন্দ্রে"
+      },
+      "answer": "d",
+      "explanation": "পৃথিবীর কেন্দ্রে g = 0, তাই সেখানে বস্তুর ওজন সর্বনিম্ন অর্থাৎ শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "কোনো বস্তুর ওজন সর্বনিম্ন হবে (ওজন শূন্য) → পৃথিবীর কেন্দ্রে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_38",
+      "type": "multiple_completion",
+      "question": "কোনো বস্তুকে ভূপৃষ্ঠ হতে পৃথিবীর ব্যাসার্ধের দ্বিগুণ উচ্চতায় নেওয়া হলে বস্তুটির—",
+      "statements": [
+        "i. ভর কমবে",
+        "ii. ভর স্থির থাকবে",
+        "iii. ওজন কমবে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "উচ্চতায় g কমে, তাই বস্তুর ভর স্থির থাকবে কিন্তু ওজন কমবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "কোনো বস্তুকে ভূপৃষ্ঠ হতে পৃথিবীর ব্যাসার্ধের দ্বিগুণ উচ্চতায় নেওয়া হলে তখন বস্তুটির → ভর স্থির থাকবে কিন্তু ওজন কমবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_39",
+      "type": "single",
+      "question": "ঢাকায় g এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "9.81 ms⁻²",
+        "b": "9.7835 ms⁻²",
+        "c": "9.7385 ms⁻²",
+        "d": "9.8335 ms⁻²"
+      },
+      "answer": "b",
+      "explanation": "ঢাকায় অভিকর্ষজ ত্বরণ g এর মান 9.7835 ms⁻²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "ঢাকায় g এর মান → 9.7835 ms⁻².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_40",
+      "type": "single",
+      "question": "ভূ-পৃষ্ঠ থেকে যত গভীরে যাওয়া যায় g এর মানের কী পরিবর্তন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাড়ে",
+        "b": "কমে",
+        "c": "অপরিবর্তিত থাকে",
+        "d": "প্রথমে বাড়ে পরে কমে"
+      },
+      "answer": "b",
+      "explanation": "ভূ-পৃষ্ঠ থেকে যত গভীরে যাওয়া যায় g এর মান ততো কমে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "ভূ-পৃষ্ঠ থেকে যত গভীরে যাওয়া যায় g এর মান ততো → কমে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_41",
+      "type": "single",
+      "question": "বস্তু যে বলে পৃথিবীর কেন্দ্রের দিকে আকৃষ্ট হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মহাকর্ষীয় বিভব",
+        "b": "ভর",
+        "c": "মহাকর্ষীয় প্রাবল্য",
+        "d": "ভার"
+      },
+      "answer": "d",
+      "explanation": "বস্তু যে বলে পৃথিবীর কেন্দ্রের দিকে আকৃষ্ট হয় তাকে বস্তুর ভার বা ওজন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "বস্তু যে বলে পৃথিবীর কেন্দ্রের দিকে আকৃষ্ট হয় তাকে বলে → ভার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_42",
+      "type": "single",
+      "question": "অসীম থেকে একক ভরের কোনো বস্তুকে মহাকর্ষীয় ক্ষেত্রের কোনো বিন্দুতে আনতে মহাকর্ষীয় বল দ্বারা সম্পন্ন কাজের পরিমাণকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মহাকর্ষীয় বিভব",
+        "b": "মহাকর্ষীয় ধ্রুবক",
+        "c": "অভিকর্ষজ ত্বরণ",
+        "d": "মহাকর্ষীয় প্রাবল্য"
+      },
+      "answer": "a",
+      "explanation": "অসীম থেকে একক ভরের বস্তুকে মহাকর্ষীয় ক্ষেত্রের কোনো বিন্দুতে আনতে সম্পন্ন কাজই ঐ বিন্দুর মহাকর্ষীয় বিভব।",
+      "exam_tags": [
+        "MAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "অসীম থেকে একক ভরের কোন বস্তুকে মহাকর্ষীয় ক্ষেত্রের কোন বিন্দুতে আনতে মহাকর্ষীয় বল দ্বারা সম্পন্ন কাজের পরিমাণকে বলা হয় → মহাকর্ষীয় বিভব। [MAT: 09-10]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_43",
+      "type": "single",
+      "question": "মহাকর্ষীয় প্রাবল্য E ও মহাকর্ষীয় বিভব V এর মধ্যে সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "E = -dr/dV",
+        "b": "E = dV/dr",
+        "c": "E = -dV/dr",
+        "d": "E = -V/r²"
+      },
+      "answer": "c",
+      "explanation": "মহাকর্ষীয় প্রাবল্য ও বিভবের সম্পর্ক: E = -dV/dr।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "মহাকর্ষীয় প্রাবল্য ও মহাকর্ষীয় বিভবের মধ্যে সম্পর্ক হলো → E = -dV/dr.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_44",
+      "type": "single",
+      "question": "ফাঁপা গোলকের অভ্যন্তরে মহাকর্ষীয় বিভব কেমন থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শূন্য হয়",
+        "b": "স্থির থাকে",
+        "c": "কেন্দ্রের দিকে বাড়ে",
+        "d": "কেন্দ্রের দিকে কমে"
+      },
+      "answer": "b",
+      "explanation": "ফাঁপা গোলকের অভ্যন্তরে মহাকর্ষীয় বিভব স্থির থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "ফাঁপা গোলকের অভ্যন্তরে মহাকর্ষীয় বিভব → বিভব স্থির থাকে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_45",
+      "type": "single",
+      "question": "মহাকর্ষীয় প্রাবল্যের দিক কোন দিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মহাকর্ষ বলের দিকে",
+        "b": "বিভব বৃদ্ধির দিকে",
+        "c": "মহাকর্ষ বলের বিপরীত দিকে",
+        "d": "মহাকর্ষ বলের লম্ব দিকে"
+      },
+      "answer": "a",
+      "explanation": "মহাকর্ষীয় প্রাবল্যের দিক মহাকর্ষ বলের দিকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "মহাকর্ষীয় প্রাবল্যের দিক → মহাকর্ষ বলের দিকে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_46",
+      "type": "single",
+      "question": "মহাকর্ষীয় ক্ষেত্রের প্রাবল্যের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Nm",
+        "b": "Nm²kg⁻²",
+        "c": "ms⁻²",
+        "d": "Jkg⁻¹"
+      },
+      "answer": "c",
+      "explanation": "মহাকর্ষীয় ক্ষেত্রের প্রাবল্যের একক অভিকর্ষজ ত্বরণের এককের মতো ms⁻²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "মহাকর্ষীয় ক্ষেত্রের প্রাবল্যের একক → ms⁻² (অভিকর্ষজ ত্বরণের এককের মতো)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_47",
+      "type": "single",
+      "question": "ভূ-পৃষ্ঠে পৃথিবীর মহাকর্ষীয় ক্ষেত্র প্রাবল্য কীসের সমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "g/2 এর সমান",
+        "b": "শূন্যের সমান",
+        "c": "G এর সমান",
+        "d": "g এর সমান"
+      },
+      "answer": "d",
+      "explanation": "ভূ-পৃষ্ঠে পৃথিবীর ক্ষেত্র প্রাবল্য অভিকর্ষজ ত্বরণ g এর সমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "ভূ-পৃষ্ঠে পৃথিবীর ক্ষেত্র প্রাবল্য → g এর সমান।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_48",
+      "type": "single",
+      "question": "চাঁদে মুক্তিবেগ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2.4 km/sec",
+        "b": "11.2 km/sec",
+        "c": "24 km/sec",
+        "d": "3.08 km/sec"
+      },
+      "answer": "a",
+      "explanation": "চাঁদে মুক্তিবেগ 2.4 km/sec।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "চাঁদে মুক্তি বেগ → 2.4 km/sec. [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_49",
+      "type": "single",
+      "question": "কোনো বস্তুকে যেভাবেই রাখা হোক না কেন, তার ওজন যে বিন্দুর মধ্য দিয়ে সর্বদা ক্রিয়া করে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভরকেন্দ্র",
+        "b": "জ্যামিতিক কেন্দ্র",
+        "c": "ফোকাস",
+        "d": "ভারকেন্দ্র"
+      },
+      "answer": "d",
+      "explanation": "বস্তুর ওজন যে বিন্দুর মধ্য দিয়ে সর্বদা ক্রিয়া করে তাকে ভারকেন্দ্র বলে।",
+      "exam_tags": [
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "কোন বস্তুকে যেভাবেই রাখা হোক না কেন তার ওজন একটি বিন্দুর মধ্য দিয়ে বস্তুর উপর সর্বদা ক্রিয়া করে। এই বিন্দুকে বলে → ভারকেন্দ্র। [DAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_50",
+      "type": "multiple_completion",
+      "question": "মুক্তিবেগের রাশিমালায় অনুপস্থিত—",
+      "statements": [
+        "i. নিক্ষিপ্ত বস্তুর ভর",
+        "ii. গ্রহের ব্যাসার্ধ",
+        "iii. নিক্ষিপ্ত বস্তুর ঘনত্ব"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মুক্তিবেগের রাশিমালায় বস্তুর ঘনত্ব ও বস্তুর ভর অনুপস্থিত; তবে গ্রহের ব্যাসার্ধ উপস্থিত (v_e = √(2gR))।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "মুক্তিবেগের রাশিমালায় অনুপস্থিত → বস্তুর ঘনত্ব, বস্তুর ভর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_51",
+      "type": "single",
+      "question": "কোনো বস্তুকে কত বেগে নিক্ষেপ করলে তা কৃত্রিম উপগ্রহে পরিণত হবে? (v_e = মুক্তিবেগ)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1/2 v_e",
+        "b": "√2 v_e",
+        "c": "1/√2 v_e",
+        "d": "2 v_e"
+      },
+      "answer": "c",
+      "explanation": "কোনো বস্তুকে 1/√2 v_e বেগে নিক্ষেপ করলে তা কৃত্রিম উপগ্রহে পরিণত হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "কোনো বস্তুকে নিক্ষেপ করলে কৃত্রিম উপগ্রহে পরিণত হবে যখন তার বেগ → 1/√2 v_e (v_e-মুক্তিবেগ)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_52",
+      "type": "single",
+      "question": "একটি বস্তুকে সোজা উপরের দিকে v বেগে নিক্ষেপ করলে বস্তুটি পৃথিবীর আকর্ষণ হতে মুক্তি পায়। বস্তুটিকে অনুভূমিকের সাথে 45° কোণে নিক্ষেপ করলে মুক্তিবেগ কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "√2 v",
+        "b": "v",
+        "c": "v/2",
+        "d": "v/√2"
+      },
+      "answer": "b",
+      "explanation": "মুক্তিবেগ নিক্ষেপণ কোণের উপর নির্ভর করে না, তাই 45° কোণে নিক্ষেপ করলেও মুক্তিবেগ v।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "একটি বস্তুকে সোজা উপরের দিকে v বেগে নিক্ষেপ করলে বস্তুটি পৃথিবীর আকর্ষণ হতে মুক্তি পায়। যদি বস্তুটিকে অনুভূমিকের সাথে 45° কোণে নিক্ষেপ করা হয়, তবে মুক্তিবেগ হবে → v.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_53",
+      "type": "single",
+      "question": "সুষম বেলনাকৃতি বস্তুর অভিকর্ষ কেন্দ্র কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্ণদ্বয়ের ছেদবিন্দুতে",
+        "b": "অক্ষের মধ্যবিন্দুতে",
+        "c": "ভূমির কেন্দ্রে",
+        "d": "বক্রতলের যেকোনো বিন্দুতে"
+      },
+      "answer": "b",
+      "explanation": "সুষম বেলনাকৃতি বস্তুর অভিকর্ষ কেন্দ্র এর অক্ষের মধ্যবিন্দুতে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "সুষম বেলনাকৃতি বস্তুর অভিকর্ষ কেন্দ্র → অক্ষের মধ্যবিন্দুতে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_54",
+      "type": "single",
+      "question": "ত্রিভুজাকৃতি পাতের অভিকর্ষ কেন্দ্র কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাহুগুলোর লম্বসমদ্বিখণ্ডকসমূহের ছেদবিন্দু",
+        "b": "অক্ষের মধ্যবিন্দু",
+        "c": "কোণের সমদ্বিখণ্ডকসমূহের ছেদবিন্দু",
+        "d": "কর্ণদ্বয়ের ছেদবিন্দু"
+      },
+      "answer": "c",
+      "explanation": "ত্রিভুজাকৃতি পাতের অভিকর্ষ কেন্দ্র এর কোণের সমদ্বিখণ্ডকসমূহের ছেদবিন্দু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "ত্রিভুজাকৃতি পাতের অভিকর্ষ কেন্দ্র → কোণের সমদ্বিখণ্ডকসমূহের ছেদবিন্দু।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_55",
+      "type": "single",
+      "question": "সুষম আয়তাকার বস্তুর ভারকেন্দ্র কোথায় থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অক্ষের মধ্যবিন্দুতে",
+        "b": "যেকোনো একটি কৌণিক বিন্দুতে",
+        "c": "একটি বাহুর মধ্যবিন্দুতে",
+        "d": "কর্ণদ্বয়ের ছেদবিন্দুতে"
+      },
+      "answer": "d",
+      "explanation": "সুষম আয়তাকার বস্তুর ভারকেন্দ্র এর কর্ণদ্বয়ের ছেদবিন্দুতে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "সুষম আয়তকার বস্তুর ভারকেন্দ্র থাকে → কর্ণদ্বয়ের ছেদ বিন্দুতে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_56",
+      "type": "single",
+      "question": "মুক্তিবেগের মান অভিকর্ষজ ত্বরণের—কীরূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বর্গমূলের সমানুপাতিক",
+        "b": "বর্গের সমানুপাতিক",
+        "c": "বর্গমূলের ব্যস্তানুপাতিক",
+        "d": "সমানুপাতিক"
+      },
+      "answer": "a",
+      "explanation": "v_e = √(2gR) হওয়ায় মুক্তিবেগ অভিকর্ষজ ত্বরণের বর্গমূলের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "মুক্তিবেগের মান অভিকর্ষজ ত্বরণের → বর্গমূলের সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_57",
+      "type": "single",
+      "question": "ঘনত্ব পরিবর্তিত না হলে মুক্তিবেগ গ্রহের ব্যাসার্ধের—কীরূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যস্তানুপাতিক",
+        "b": "বর্গের সমানুপাতিক",
+        "c": "সমানুপাতিক",
+        "d": "বর্গমূলের সমানুপাতিক"
+      },
+      "answer": "c",
+      "explanation": "ঘনত্ব অপরিবর্তিত থাকলে মুক্তিবেগ ব্যাসার্ধের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "ঘনত্ব পরিবর্তিত না হলে মুক্তিবেগ ব্যাসার্ধের → সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_58",
+      "type": "multiple_completion",
+      "question": "কোনো বস্তু চাঁদের মতো উপগ্রহে পরিণত হবে যখন এর উৎক্ষেপণ বেগ—",
+      "statements": [
+        "i. 7.88 kms⁻¹",
+        "ii. 0.707 V_e",
+        "iii. 11.2 kms⁻¹"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "উৎক্ষেপণ বেগ 7.88 kms⁻¹ বা 0.707V_e হলে বস্তু চাঁদের মতো উপগ্রহে পরিণত হবে; 11.2 kms⁻¹ হলো পৃথিবীর মুক্তিবেগ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "বস্তু চাঁদের মত উপগ্রহে পরিণত হবে যখন উৎক্ষেপন বেগ → 7.88 kms⁻¹, 0.707Ve.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_59",
+      "type": "single",
+      "question": "পার্কিং কক্ষপথ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পোলার উপগ্রহের কক্ষপথ",
+        "b": "পৃথিবীর কক্ষপথ",
+        "c": "চাঁদের কক্ষপথ",
+        "d": "ভূ-স্থির উপগ্রহের কক্ষপথ"
+      },
+      "answer": "d",
+      "explanation": "ভূ-স্থির উপগ্রহের কক্ষপথকে পার্কিং কক্ষপথ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "পার্কিং কক্ষপথ হলো → ভূ-স্থির উপগ্রহের কক্ষপথ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_60",
+      "type": "single",
+      "question": "পৃথিবীকে প্রদক্ষিণরত একটি কৃত্রিম উপগ্রহের গতিশক্তি ও স্থিতিশক্তির অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2 : 1",
+        "b": "1 : 2",
+        "c": "1 : 4",
+        "d": "1 : 1"
+      },
+      "answer": "b",
+      "explanation": "পৃথিবীকে প্রদক্ষিণরত কৃত্রিম উপগ্রহের গতিশক্তি ও স্থিতিশক্তির অনুপাত 1 : 2।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "পৃথিবীকে প্রদক্ষিণরত একটি কৃত্রিম উপগ্রহের গতিশক্তি ও স্থিতিশক্তির অনুপাত → 1 : 2.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_61",
+      "type": "single",
+      "question": "দূরবর্তী স্থানসমূহের মধ্যে টেলিফোনে কথোপকথনের ক্ষেত্রে কোনটি অধিক উপযোগী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পোলার স্যাটেলাইট",
+        "b": "স্পুটনিক-১",
+        "c": "চাঁদ",
+        "d": "হাবল স্পেস টেলিস্কোপ"
+      },
+      "answer": "a",
+      "explanation": "দূরবর্তী স্থানসমূহের মধ্যে টেলিফোনে কথোপকথনের ক্ষেত্রে পোলার স্যাটেলাইট অধিক উপযোগী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "দূরবর্তী স্থান-সমূহের মধ্যে টেলিফোনে কথোপকথনের ক্ষেত্রে অধিক উপযোগী হবে → পোলার স্যাটেলাইট।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_62",
+      "type": "single",
+      "question": "ভূ-স্থির উপগ্রহ কোন দিকে আবর্তন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উত্তর থেকে দক্ষিণ দিকে",
+        "b": "পূর্ব থেকে পশ্চিম দিকে",
+        "c": "পশ্চিম থেকে পূর্ব দিকে",
+        "d": "দক্ষিণ থেকে উত্তর দিকে"
+      },
+      "answer": "c",
+      "explanation": "ভূ-স্থির উপগ্রহ পৃথিবীর আবর্তনের দিকে অর্থাৎ পশ্চিম থেকে পূর্ব দিকে আবর্তন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "ভূ-স্থির উপগ্রহ আবর্তন করে → পশ্চিম থেকে পূর্ব দিকে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_63",
+      "type": "multiple_completion",
+      "question": "কৃত্রিম উপগ্রহ ব্যবহৃত হয়—",
+      "statements": [
+        "i. ভূ-জরিপ কাজে",
+        "ii. সমুদ্রের গভীরতা নির্ণয়ে",
+        "iii. গ্রহ-নক্ষত্রের গঠন নিয়ে গবেষণায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ভূ-জরিপ, সমুদ্রের গভীরতা নির্ণয়, গ্রহ-নক্ষত্রের গঠন নিয়ে গবেষণা ও সামরিক কাজে কৃত্রিম উপগ্রহ ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "কৃত্রিম উপগ্রহের ব্যবহার → ভূ জরিপ কাজে, সমুদ্রের গভীরতা নির্ণয়, গ্রহ-নক্ষত্রের গঠন নিয়ে গবেষণা, সামরিক ব্যবহার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_64",
+      "type": "multiple_completion",
+      "question": "পার্কিং কক্ষপথ—",
+      "statements": [
+        "i. ভূ-স্থির উপগ্রহের কক্ষপথ",
+        "ii. ভূপৃষ্ঠ থেকে 36 × 10³ km উচ্চতায় অবস্থিত",
+        "iii. নিরক্ষীয় মধ্যতলে অবস্থিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "পার্কিং কক্ষপথ হলো ভূ-স্থির উপগ্রহের কক্ষপথ, যার উচ্চতা 36 × 10³ km এবং যা নিরক্ষীয় মধ্যতলে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "পার্কিং কক্ষপথের উচ্চতা → 36 × 10³km.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_65",
+      "type": "multiple_completion",
+      "question": "মহাকর্ষ বলের মান নির্ভর করে না—",
+      "statements": [
+        "i. বস্তু দুটির আকৃতির উপর",
+        "ii. বস্তু দুটির প্রকৃতির উপর",
+        "iii. বস্তু দুটির মধ্যবর্তী দূরত্বের উপর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "মহাকর্ষ বলের মান বস্তু দুটির আকৃতি ও প্রকৃতির ওপর নির্ভর করে না, তবে F ∝ 1/d² হওয়ায় দূরত্বের উপর নির্ভর করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "মহাকর্ষ বলের মান → বস্তু দুটির আকৃতি ও প্রকৃতির ওপর নির্ভর করে না।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_66",
+      "type": "single",
+      "question": "কোনো বস্তুকে বিষুবীয় অঞ্চল থেকে মেরু অঞ্চলের দিকে নিয়ে গেলে এর ওজনের কী পরিবর্তন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রথমে বাড়ে পরে কমে",
+        "b": "বাড়তে থাকে",
+        "c": "অপরিবর্তিত থাকে",
+        "d": "কমতে থাকে"
+      },
+      "answer": "b",
+      "explanation": "বিষুবীয় অঞ্চল থেকে মেরুর দিকে g বাড়ে, তাই বস্তুর ওজন বাড়তে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "কোনো বস্তুকে বিষুবীয় অঞ্চল থেকে মেরু অঞ্চলের দিকে নিয়ে গেলে এর ওজন → বাড়তে থাকে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_67",
+      "type": "multiple_completion",
+      "question": "মহাকর্ষীয় বিভবের একক—",
+      "statements": [
+        "i. Jkg⁻¹",
+        "ii. Nkg⁻¹",
+        "iii. Nmkg⁻¹"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মহাকর্ষীয় বিভবের একক Jkg⁻¹ বা Nmkg⁻¹; Nkg⁻¹ মহাকর্ষীয় প্রাবল্যের একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "মহাকর্ষীয় বিভবের একক → Jkg⁻¹ বা Nmkg⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_68",
+      "type": "single",
+      "question": "মহাকর্ষীয় বিভবের মাত্রা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "M⁰L²T⁻²",
+        "b": "M⁻¹L³T⁻²",
+        "c": "ML²T⁻²",
+        "d": "M⁰LT⁻²"
+      },
+      "answer": "a",
+      "explanation": "মহাকর্ষীয় বিভব = কাজ/ভর, তাই এর মাত্রা M⁰L²T⁻²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "মহাকর্ষীয় বিভবের মাত্রা → M⁰L²T⁻².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_69",
+      "type": "single",
+      "question": "যে সর্বনিম্ন বেগে ভূ-পৃষ্ঠ হতে m ভরের একটি বস্তুকে উপরের দিকে নিক্ষেপ করলে তা আর কখনো ফিরে আসবে না, তার মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "√(gR/2)",
+        "b": "2gR",
+        "c": "√(gR)",
+        "d": "√(2gR)"
+      },
+      "answer": "d",
+      "explanation": "ভূ-পৃষ্ঠ থেকে মুক্তিবেগ v_e = √(2gR); এ বেগে নিক্ষিপ্ত বস্তু আর ফিরে আসে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "যে সর্বনিম্ন বেগে ভূ-পৃষ্ঠ হতে m ভরের একটি বস্তুকে উপরের দিকে নিক্ষেপ করলে তা আর কখনো ফিরে আসবে না → √(2gR).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_70",
+      "type": "single",
+      "question": "সুষম সিলিন্ডারের অভিকর্ষ কেন্দ্র কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এক প্রান্ততলের কেন্দ্রে",
+        "b": "কর্ণদ্বয়ের ছেদবিন্দুতে",
+        "c": "অক্ষের মধ্যবিন্দুতে",
+        "d": "কোণের সমদ্বিখণ্ডকসমূহের ছেদবিন্দুতে"
+      },
+      "answer": "c",
+      "explanation": "সুষম সিলিন্ডারের অভিকর্ষ কেন্দ্র এর অক্ষের মধ্যবিন্দুতে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "সুষম সিলিন্ডার এর অভিকর্ষ কেন্দ্র → অক্ষের মধ্যবিন্দুতে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_71",
+      "type": "multiple_completion",
+      "question": "একই বৃত্তাকার কক্ষপথে আবর্তনরত দুটি উপগ্রহের অবশ্যই সমান হবে—",
+      "statements": [
+        "i. দ্রুতি",
+        "ii. আবর্তনকাল",
+        "iii. গতিশক্তি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "একই বৃত্তাকার কক্ষপথে আবর্তনরত উপগ্রহের দ্রুতি ও আবর্তনকাল ভরের উপর নির্ভর করে না, তাই অবশ্যই সমান; কিন্তু ভর ভিন্ন হলে গতিশক্তি ভিন্ন হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "দুটি উপগ্রহ একই বৃত্তাকার কক্ষপথে আবর্তনরত। অবশ্যই তাদের → দ্রুতি সমান।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_72",
+      "type": "single",
+      "question": "কেপলারের সূত্র কোন সূত্র থেকে প্রতিপাদন করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টলেমির তত্ত্ব থেকে",
+        "b": "গ্যালিলিওর সূত্র থেকে",
+        "c": "কোপার্নিকাসের তত্ত্ব থেকে",
+        "d": "নিউটনের সূত্র থেকে"
+      },
+      "answer": "d",
+      "explanation": "কেপলারের সূত্র নিউটনের সূত্র থেকে প্রতিপাদন করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "কেপলারের সূত্র প্রতিপাদন করা যায় → নিউটনের সূত্র থেকে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_73",
+      "type": "single",
+      "question": "নিউটনের মহাকর্ষ সূত্র থেকে নিচের কোনটি প্রমাণ করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেপলারের তৃতীয় সূত্র",
+        "b": "নিউটনের তৃতীয় গতিসূত্র",
+        "c": "টলেমির ভূকেন্দ্রিক তত্ত্ব",
+        "d": "নিউটনের প্রথম গতিসূত্র"
+      },
+      "answer": "a",
+      "explanation": "নিউটনের মহাকর্ষ সূত্র থেকে কেপলারের তৃতীয় সূত্র (T² ∝ r³) প্রমাণ করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "নিউটনের মহাকর্ষ সূত্র থেকে প্রমাণ করা যায় → কেপলারের তৃতীয় সূত্র।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_74",
+      "type": "single",
+      "question": "মহাকর্ষীয় বিভব সর্বোচ্চ হয় কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পৃথিবীর কেন্দ্রে",
+        "b": "অসীমে",
+        "c": "ভূপৃষ্ঠে",
+        "d": "ফাঁপা গোলকের অভ্যন্তরে"
+      },
+      "answer": "b",
+      "explanation": "মহাকর্ষীয় বিভব সর্বদা ঋণাত্মক; এর সর্বোচ্চ মান 0 J/kg, যা অসীমে পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "সর্বোচ্চ মহাকর্ষীয় বিভব এর মান → 0 J/kg (অসীমে)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_75",
+      "type": "single",
+      "question": "ভূ-পৃষ্ঠে g = 9.81 ms⁻² এবং পৃথিবীর ব্যাসার্ধ 6400 km হলে পৃথিবীর গড় ঘনত্ব কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.1 × 10⁴ kgm⁻³",
+        "b": "5.5 × 10³ kgm⁻³",
+        "c": "5.5 × 10⁶ kgm⁻³",
+        "d": "2.75 × 10³ kgm⁻³"
+      },
+      "answer": "b",
+      "explanation": "ρ = 3g/(4πGR) = (3 × 9.81)/(4π × 6.67 × 10⁻¹¹ × 6.4 × 10⁶) ≈ 5.5 × 10³ kgm⁻³।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "ভূ-পৃষ্ঠে g = 9.81 ms⁻² এবং পৃথিবীর ব্যাসার্ধ 6400 km হলে পৃথিবীর গড় ঘনত্ব → 5.5 × 10³ kgm⁻³.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_76",
+      "type": "single",
+      "question": "সূর্যের ভরের রাশিমালা কোনটি? (r = গ্রহের কক্ষপথের ব্যাসার্ধ, T = পর্যায়কাল)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4π²r³/(GT²)",
+        "b": "GT²/(4π²r³)",
+        "c": "4π²r²/(GT²)",
+        "d": "4π²r³/(GT)"
+      },
+      "answer": "a",
+      "explanation": "GMm/r² = m(4π²/T²)r থেকে সূর্যের ভর M = 4π²r³/(GT²)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "সূর্যের ভরের রাশিমালা → 4π²r³/(GT²)",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_77",
+      "type": "single",
+      "question": "মঙ্গলগ্রহের গতিবিধির তথ্য সংগ্রহ করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টলেমি",
+        "b": "গ্যালিলিও",
+        "c": "কোপার্নিকাস",
+        "d": "টাইকোব্রাহে"
+      },
+      "answer": "d",
+      "explanation": "মঙ্গলগ্রহের গতিবিধির তথ্য সংগ্রহ করেন টাইকোব্রাহে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "মঙ্গলগ্রহের গতিবিধির তথ্য সংগ্রহ করেন → টাইকোব্রাহে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_78",
+      "type": "single",
+      "question": "মহাকর্ষীয় ধ্রুবক G কোন ধরনের রাশি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভেক্টর রাশি",
+        "b": "টেনসর রাশি",
+        "c": "স্কেলার রাশি",
+        "d": "মাত্রাহীন রাশি"
+      },
+      "answer": "c",
+      "explanation": "G রাশিটি একটি স্কেলার রাশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "G রাশিটি → স্কেলার রাশি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_79",
+      "type": "multiple_completion",
+      "question": "কর্ণদ্বয়ের ছেদবিন্দুতে ভরকেন্দ্র (ভারকেন্দ্র) অবস্থান করে—",
+      "statements": [
+        "i. সুষম বেলনাকৃতি বস্তুর",
+        "ii. সুষম আয়তাকার বস্তুর",
+        "iii. সামান্তরিকের"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সুষম আয়তাকার বস্তু ও সামান্তরিকের ভরকেন্দ্র কর্ণদ্বয়ের ছেদবিন্দুতে; সুষম বেলনাকৃতি বস্তুর অভিকর্ষ কেন্দ্র অক্ষের মধ্যবিন্দুতে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "সামান্তরিকের ক্ষেত্রে ভরকেন্দ্র অবস্থান করে → কর্ণদ্বয়ের ছেদবিন্দুতে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_80",
+      "type": "multiple_completion",
+      "question": "পৃথিবীর মুক্তিবেগ—",
+      "statements": [
+        "i. 11.2 km/s",
+        "ii. 7 mile s⁻¹",
+        "iii. 25000 miles/hour"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "পৃথিবীর মুক্তিবেগ 11.2 km/s = 7 mile s⁻¹ = 25000 miles/hour।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "পৃথিবীর মুক্তিবেগ → 11.2 km/s [MAT: 25-26] = 7 mile s⁻¹ = 25000 miles/hour.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_81",
+      "type": "multiple_completion",
+      "question": "পোলার উপগ্রহ—",
+      "statements": [
+        "i. ভূপৃষ্ঠ থেকে 36 × 10³ km উচ্চতায় অবস্থিত",
+        "ii. ভূপৃষ্ঠ থেকে 500 km – 800 km উচ্চতায় অবস্থিত",
+        "iii. মেরু মধ্যতলে অবস্থিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "পোলার উপগ্রহের উচ্চতা 500 km – 800 km এবং এটি মেরু মধ্যতলে অবস্থিত; 36 × 10³ km হলো পার্কিং কক্ষপথের উচ্চতা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "পোলার উপগ্রহের উচ্চতা → (500 Km – 800 Km)/(700-800 km)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_82",
+      "type": "single",
+      "question": "মেরু অঞ্চল অপেক্ষা বিষুবীয় অঞ্চলে অভিকর্ষজ ত্বরণ কত কম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ωR",
+        "b": "ω²R",
+        "c": "ω²R²",
+        "d": "ωR²"
+      },
+      "answer": "b",
+      "explanation": "পৃথিবীর ঘূর্ণনের কারণে মেরু অঞ্চল অপেক্ষা বিষুবীয় অঞ্চলে অভিকর্ষজ ত্বরণ ω²R কম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "মেরু অঞ্চল অপেক্ষা বিষুবীয় অঞ্চলে অভিকর্ষজ ত্বরণ → ω²R কম",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_83",
+      "type": "single",
+      "question": "m ভরের একটি উপগ্রহ R ব্যাসার্ধের বৃত্তাকার কক্ষপথে M ভরের একটি গ্রহকে প্রদক্ষিণ করে। একটি পূর্ণ ঘূর্ণনের জন্য প্রয়োজনীয় সময় কীসের সমানুপাতিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "R^(2/3)",
+        "b": "R^(1/2)",
+        "c": "R^(3/2)",
+        "d": "R²"
+      },
+      "answer": "c",
+      "explanation": "T² ∝ R³ হওয়ায় একটি পূর্ণ ঘূর্ণনের সময় T ∝ R^(3/2)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "m ভরের একটি উপগ্রহ R ব্যাসার্ধের একটি বৃত্তাকার কক্ষপথে M ভরের একটি গ্রহকে প্রদক্ষিণ করে। একটি পূর্ণ ঘূর্ণনের জন্য প্রয়োজনীয় সময় → R^(3/2) এর সমানুপাতিক ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_84",
+      "type": "single",
+      "question": "স্যাটেলাইটের গতিশক্তির সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "E_k = GMm/(2(R+h))",
+        "b": "E_k = GMm/(2(R+h)²)",
+        "c": "E_k = GMm/(R+h)",
+        "d": "E_k = -GMm/(2(R+h))"
+      },
+      "answer": "a",
+      "explanation": "R+h ব্যাসার্ধের কক্ষপথে স্যাটেলাইটের গতিশক্তি E_k = GMm/(2(R+h))।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "স্যাটেলাইটের গতিশক্তির সমীকরণ → E_k = GMm/(2(R+h)).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_85",
+      "type": "single",
+      "question": "2.0 × 10⁻¹⁰ m দূরত্বে অবস্থিত দুটি ইলেকট্রনের মধ্যে মহাকর্ষ বল ও তড়িৎ বল উভয়ই ক্রিয়া করে। অভিকর্ষ বলের মান তড়িৎ বলের তুলনায় কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10²⁴ গুণ কম শক্তিশালী",
+        "b": "10⁴² গুণ বেশি শক্তিশালী",
+        "c": "10³⁹ গুণ কম শক্তিশালী",
+        "d": "10⁴² গুণ কম শক্তিশালী"
+      },
+      "answer": "d",
+      "explanation": "দুটি ইলেকট্রনের মধ্যে অভিকর্ষ বলের মান তড়িৎ বলের চেয়ে 10⁴² গুণ কম শক্তিশালী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "2.0 × 10⁻¹⁰m দূরত্বে অবস্থিত দুটি ইলেকট্রনের মধ্যে মহাকর্ষ বল এবং তড়িৎ বল উভয়ই ক্রিয়া করে। অভিকর্ষ বলের মান তড়িৎ বলের চেয়ে → 10⁴² গুণ কম শক্তিশালী।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_86",
+      "type": "single",
+      "question": "ভূ-পৃষ্ঠে একজন লোক 3 m লাফাতে পারে। চন্দ্রপৃষ্ঠে সে কত উঁচুতে লাফাতে পারবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "9 m",
+        "b": "18 m",
+        "c": "0.5 m",
+        "d": "3 m"
+      },
+      "answer": "b",
+      "explanation": "চন্দ্রপৃষ্ঠে g পৃথিবীর 1/6 গুণ এবং লাফের উচ্চতা h ∝ 1/g, তাই h = 3 × 6 = 18 m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "ভূ-পৃষ্ঠে একজন লোক 3 m লাফাতে পারে। চন্দ্রপৃষ্ঠে লাফাতে পারবে → 18 m উঁচুতে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_87",
+      "type": "single",
+      "question": "ক্রান্তীয় অঞ্চলে g এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "9.81 ms⁻²",
+        "b": "9.97818 ms⁻²",
+        "c": "9.78918 ms⁻²",
+        "d": "9.87918 ms⁻²"
+      },
+      "answer": "c",
+      "explanation": "ক্রান্তীয় অঞ্চলে অভিকর্ষজ ত্বরণ g এর মান 9.78918 ms⁻²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "ক্রান্তীয় অঞ্চলে g এর মান → 9.78918 ms⁻².",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_88",
+      "type": "single",
+      "question": "একটি উপগ্রহ পৃথিবীকে কেন্দ্র করে বৃত্তাকার পথে ঘুরছে। হঠাৎ অভিকর্ষীয় বল বিলুপ্ত হয়ে গেলে উপগ্রহটি কী করবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যাসার্ধ বরাবর বাইরের দিকে চলতে থাকবে",
+        "b": "একই দ্রুতিতে আদি কক্ষপথেই ঘুরতে থাকবে",
+        "c": "পৃথিবীর কেন্দ্রের দিকে সোজা পড়ে যেতে থাকবে",
+        "d": "একই দ্রুতিতে আদি কক্ষপথের স্পর্শক বরাবর চলতে থাকবে"
+      },
+      "answer": "d",
+      "explanation": "অভিকর্ষীয় বল (কেন্দ্রমুখী বল) বিলুপ্ত হলে উপগ্রহটি একই দ্রুতিতে আদি কক্ষপথের স্পর্শক বরাবর চলতে থাকবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "একটি উপগ্রহ পৃথিবীকে কেন্দ্র করে বৃত্তাকার পথে ঘুরছে। হঠাৎ করে অভিকর্ষীয় বল যদি বিলুপ্ত হয়ে যায় তাহলে উপগ্রহটি → একই দ্রুতিতে আদি কক্ষপথের স্পর্শক বরাবর চলতে থাকবে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_89",
+      "type": "single",
+      "question": "অনুভূমিক বরাবর অভিকর্ষজ ত্বরণের মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শূন্য",
+        "b": "g",
+        "c": "g/√2",
+        "d": "g/2"
+      },
+      "answer": "a",
+      "explanation": "অভিকর্ষজ ত্বরণ উল্লম্বভাবে নিচের দিকে ক্রিয়া করে, তাই অনুভূমিক বরাবর এর মান শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "অনুভূমিক বরাবর অভিকর্ষজ ত্বরণের মান → শূন্য।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_90",
+      "type": "single",
+      "question": "একটি স্যাটেলাইটের ঘূর্ণনের পর্যায়কাল T হলে এর গতিশক্তি কীসের সমানুপাতিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T^(2/3)",
+        "b": "1/T^(3/2)",
+        "c": "1/T²",
+        "d": "1/T^(2/3)"
+      },
+      "answer": "d",
+      "explanation": "একটি স্যাটেলাইটের পর্যায়কাল T হলে এর গতিশক্তি 1/T^(2/3) এর সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "একটি স্যাটেলাইটের ঘূর্ণনের সময়কাল হলো T। এর গতিশক্তি সমানুপাতিক হলো → 1/T^(2/3).",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_91",
+      "type": "single",
+      "question": "ভূ-স্থির উপগ্রহের বেগ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "11.2 km s⁻¹",
+        "b": "2.4 km s⁻¹",
+        "c": "3.08 km s⁻¹",
+        "d": "30.8 km s⁻¹"
+      },
+      "answer": "c",
+      "explanation": "ভূ-স্থির উপগ্রহের বেগ 3.08 km s⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "ভূস্থির উপগ্রহের বেগ → 3.08 km s⁻¹",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_92",
+      "type": "single",
+      "question": "চন্দ্রপৃষ্ঠে অভিকর্ষজ ত্বরণের মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.63 ms⁻²",
+        "b": "9.8 ms⁻²",
+        "c": "0.163 ms⁻²",
+        "d": "16.3 ms⁻²"
+      },
+      "answer": "a",
+      "explanation": "চন্দ্রপৃষ্ঠে অভিকর্ষজ ত্বরণের মান 1.63 ms⁻²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "চন্দ্র পৃষ্ঠে অভিকর্ষজ ত্বরণের মান → 1.63 ms⁻².",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_93",
+      "type": "multiple_completion",
+      "question": "গ্রাভিমিটার—",
+      "statements": [
+        "i. অভিকর্ষজ ত্বরণ পরিমাপের যন্ত্র",
+        "ii. মহাকর্ষীয় ধ্রুবক G পরিমাপের যন্ত্র",
+        "iii. দ্বারা অভিকর্ষজ ত্বরণের মানের পার্থক্য 1/10⁹ পর্যন্ত নির্ণয় করা যায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "গ্রাভিমিটার হলো অভিকর্ষজ ত্বরণ পরিমাপের যন্ত্র, যার সাহায্যে g এর মানের পার্থক্য 1/10⁹ পর্যন্ত নির্ণয় করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "অভিকর্ষজ ত্বরণ পরিমাপের যন্ত্র এর নাম → গ্রাভিমিটার।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_94",
+      "type": "single",
+      "question": "গ্রাভিমিটারের সাহায্যে অভিকর্ষজ ত্বরণের মানের পার্থক্য কত পর্যন্ত নির্ণয় করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1/10¹² পর্যন্ত",
+        "b": "1/10⁹ পর্যন্ত",
+        "c": "1/10³ পর্যন্ত",
+        "d": "1/10⁶ পর্যন্ত"
+      },
+      "answer": "b",
+      "explanation": "গ্রাভিমিটারের সাহায্যে অভিকর্ষজ ত্বরণের মানের পার্থক্য 1/10⁹ পর্যন্ত নির্ণয় করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "গ্রাভিমিটারের সাহায্যে অভিকর্ষজ ত্বরণের মানের পার্থক্য নির্ণয় করা যায় → 1/10⁹ পর্যন্ত।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_95",
+      "type": "single",
+      "question": "মহাশূন্যে পাঠানো প্রথম কৃত্রিম উপগ্রহের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এক্সপ্লোরার-১",
+        "b": "স্পুটনিক-১",
+        "c": "স্পুটনিক-২",
+        "d": "ভ্যানগার্ড-১"
+      },
+      "answer": "b",
+      "explanation": "মহাশূন্যে পাঠানো প্রথম কৃত্রিম উপগ্রহ স্পুটনিক-১।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "মহাশূন্যে পাঠানো প্রথম কৃত্রিম উপগ্রহের নাম → স্পুটনিক-১।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_96",
+      "type": "single",
+      "question": "সর্বপ্রথম মহাশূন্যে কৃত্রিম উপগ্রহ পাঠায় কোন দেশ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোভিয়েত ইউনিয়ন",
+        "b": "ফ্রান্স",
+        "c": "যুক্তরাজ্য",
+        "d": "যুক্তরাষ্ট্র"
+      },
+      "answer": "a",
+      "explanation": "সোভিয়েত ইউনিয়ন সর্বপ্রথম মহাশূন্যে কৃত্রিম উপগ্রহ (স্পুটনিক-১) পাঠায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "সর্বপ্রথম মহাশূন্যে কৃত্রিম উপগ্রহ পাঠায় → সোভিয়েত ইউনিয়ন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_97",
+      "type": "single",
+      "question": "পৃথিবীর ব্যাসার্ধের সমান উচ্চতা থেকে পড়ন্ত বস্তু ভূপৃষ্ঠে কত বেগে পৌঁছাবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "11.2 kms⁻¹",
+        "b": "16 kms⁻¹",
+        "c": "8 kms⁻¹",
+        "d": "5.6 kms⁻¹"
+      },
+      "answer": "c",
+      "explanation": "পৃথিবীর ব্যাসার্ধের সমান উচ্চতা থেকে পড়ন্ত বস্তুর গতিবেগ 8 kms⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "পৃথিবীর ব্যাসার্ধের সমান উচ্চতা থেকে পড়ন্ত বস্তুর গতিবেগ → 8 kms⁻¹.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_98",
+      "type": "single",
+      "question": "কোনো বস্তুর উৎক্ষেপণ বেগ মুক্তিবেগের চেয়ে বেশি হলে বস্তুটি কোন পথে চলবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উপবৃত্তাকার পথে পৃথিবীকে প্রদক্ষিণ করবে",
+        "b": "বৃত্তাকার পথে পৃথিবীকে প্রদক্ষিণ করবে",
+        "c": "পরাবৃত্তাকার পথে ভূপৃষ্ঠে ফিরে আসবে",
+        "d": "অধিবৃত্তাকার পথে পৃথিবী ছেড়ে যাবে"
+      },
+      "answer": "d",
+      "explanation": "উৎক্ষেপণ বেগ মুক্তিবেগের চেয়ে বেশি হলে বস্তুটি অধিবৃত্তাকার পথে পৃথিবী ছেড়ে চলে যাবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "কোন বস্তুর উৎক্ষেপণ বেগ মুক্তিবেগের চেয়ে বেশি হলে বস্তুটি → অধিবৃত্তাকার পথে পৃথিবী ছেড়ে যাবে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_99",
+      "type": "single",
+      "question": "কৃত্রিম উপগ্রহে পরিণত হওয়ার জন্য একটি বস্তুকে ভূপৃষ্ঠ হতে কত বেগে ছুঁড়তে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "11.2 kms⁻¹",
+        "b": "7.9 kms⁻¹",
+        "c": "3.08 kms⁻¹",
+        "d": "2.4 kms⁻¹"
+      },
+      "answer": "b",
+      "explanation": "কৃত্রিম উপগ্রহে পরিণত হওয়ার জন্য বস্তুকে ভূপৃষ্ঠ হতে 7.9 kms⁻¹ বেগে ছুঁড়তে হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "কৃত্রিম উপগ্রহে পরিণত হওয়ার জন্য একটি বস্তুকে ভূপৃষ্ঠ হতে ছুঁড়তে হবে → 7.9kms⁻¹ বেগে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_100",
+      "type": "single",
+      "question": "R ও 4R ব্যাসার্ধের বৃত্তাকার কক্ষপথে প্রদক্ষিণরত দুটি কৃত্রিম উপগ্রহের পর্যায়কালের অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 : 4",
+        "b": "1 : 64",
+        "c": "1 : 16",
+        "d": "1 : 8"
+      },
+      "answer": "d",
+      "explanation": "T² ∝ R³ ⇒ T₁/T₂ = √(R₁³/R₂³) = √(R³/(4R)³) = √(1/64) = 1/8 ⇒ T₁ : T₂ = 1 : 8।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "R ও 4R ব্যাসার্ধের বৃত্তাকার কক্ষপথে প্রদক্ষিণরত দুটি কৃত্রিম উপগ্রহের পর্যায়কালের অনুপাত হবে → T₁/T₂ = √(R₁³/R₂³) = √(R³/(4R)³) = √(1/64) = 1/8 ⇒ T₁ : T₂ = 1 : 8.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_101",
+      "type": "single",
+      "question": "ভূ-পৃষ্ঠে এক ব্যক্তির ওজন 50 kg। ভূপৃষ্ঠ থেকে কত উচ্চতায় তার ওজন অর্ধেক হবে? (R = 6400 km)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2650 km",
+        "b": "3200 km",
+        "c": "1600 km",
+        "d": "6400 km"
+      },
+      "answer": "a",
+      "explanation": "h উচ্চতায় g এর মান 1/n গুণ হলে h = (√n − 1)R; এখানে n = 2 ⇒ h = (√2 − 1)R = 0.41 × 6400 ≈ 2650 km।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "ভূ-পৃষ্ঠে এক ব্যক্তির ওজন 50kg । তার ওজন অর্ধেক হবে → Sort trick: যদি h উচ্চতায় g এর মান 1/n গুণ হয় তবে h = (√n - 1)R ∴ g = 1/2 গুণ হবে, h = (√2 - 1)R = 0.41 × 6400 = 2650km. [DAT: 22-23]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_102",
+      "type": "single",
+      "question": "2 kg ভরের কোনো বস্তু হতে 2 m দূরে কোনো বিন্দুর মহাকর্ষীয় বিভব কত? (G = 6.673 × 10⁻¹¹ Nm²kg⁻²)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "6.673 × 10⁻¹¹ Jkg⁻¹",
+        "b": "-1.335 × 10⁻¹⁰ Jkg⁻¹",
+        "c": "-6.673 × 10⁻¹¹ Jkg⁻¹",
+        "d": "-3.336 × 10⁻¹¹ Jkg⁻¹"
+      },
+      "answer": "c",
+      "explanation": "V = -GM/r = -(6.673 × 10⁻¹¹ × 2)/2 = -6.673 × 10⁻¹¹ Jkg⁻¹।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "2 kg ভরের কোনো বস্তু হতে 2 m দূরে কোনো বিন্দুর মহাকর্ষীয় বিভব → -6.673 × 10⁻¹¹ Jkg⁻¹. [MAT: 16-17]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_103",
+      "type": "single",
+      "question": "ভূপৃষ্ঠ থেকে কত উচ্চতায় অভিকর্ষজ ত্বরণের মান ভূপৃষ্ঠের মানের 25% হবে? (R = 6400 km)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3200 km",
+        "b": "12800 km",
+        "c": "6400 km",
+        "d": "19200 km"
+      },
+      "answer": "c",
+      "explanation": "g' = g (R/(R+h))² ⇒ 1/4 = (R/(R+h))² ⇒ R/(R+h) = 1/2 ⇒ 2R = R + h ⇒ h = R = 6400 km।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "অভিকর্ষজ ত্বরণের মান ভূপৃষ্ঠের মানের 25% হওয়ার জন্য ভূপৃষ্ঠ থেকে উচ্চতা হবে → g' = g (R/(R+h))² ⇒ R/(R+h) = 1/2 ⇒ 2R = R + h ⇒ h = R = 6400 km.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_104",
+      "type": "single",
+      "question": "চন্দ্রের অভিকর্ষজ ত্বরণ পৃথিবীর 1/6 গুণ। পৃথিবী পৃষ্ঠে 30 kg ভরের একটি বস্তুর চন্দ্রপৃষ্ঠে ওজন কত? (g = 9.8 ms⁻²)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "49 N",
+        "b": "1764 N",
+        "c": "5 N",
+        "d": "294 N"
+      },
+      "answer": "a",
+      "explanation": "W_M = mg_M = 30 × 9.8/6 = 49 N।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "চন্দ্রের অভিকর্ষজ ত্বরণ পৃথিবীর 1/6 গুণ। পৃথিবী পৃষ্ঠে 30 kg ভরের একটি বস্তুর ওজন চন্দ্রপৃষ্ঠে → W_M = mg_M = (30 × 9.8/6) = 49 N.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_105",
+      "type": "multiple_completion",
+      "question": "ভূপৃষ্ঠ থেকে h উচ্চতায় প্রদক্ষিণরত কৃত্রিম উপগ্রহের রৈখিক বেগ v হলে—",
+      "statements": [
+        "i. v = √(GM/(R+h))",
+        "ii. v = √(2gR)",
+        "iii. v = R√(g/(R+h))"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কৃত্রিম উপগ্রহের রৈখিক বেগ v = √(GM/(R+h)) = √(gR²/(R+h)) = R√(g/(R+h)); √(2gR) হলো মুক্তিবেগ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "কৃত্রিম উপগ্রহের রৈখিক বেগের ক্ষেত্রে সঠিক → v = √(GM/(R+h)) = √(gR²/(R+h)) = R√(g/(R+h)).",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_106",
+      "type": "single",
+      "question": "সূর্য ও গ্রহের গড় দূরত্ব দ্বিগুণ করা হলে গ্রহের কক্ষীয় বেগ কত গুণ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "√2 গুণ",
+        "b": "1/4 গুণ",
+        "c": "1/2 গুণ",
+        "d": "1/√2 গুণ"
+      },
+      "answer": "d",
+      "explanation": "v = √(GM/r) ⇒ v₁/v₂ = √(r₂/r₁) = √2 ⇒ v₂ = v₁/√2, অর্থাৎ 1/√2 গুণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "সূর্য ও গ্রহের গড় দূরত্ব দ্বিগুণ করা হলে গ্রহের গতি হবে → 1/√2 গুণ; v = √(GM/r) ⇒ v₁/v₂ = √(r₂/r₁) ⇒ v₂ = v₁/√2.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_107",
+      "type": "single",
+      "question": "কোনো গ্রহের ব্যাসার্ধ পৃথিবীর ব্যাসার্ধের অর্ধেক কিন্তু এর পৃষ্ঠের অভিকর্ষজ ত্বরণ পৃথিবীর চারগুণ। উক্ত গ্রহের মুক্তিবেগ পৃথিবীর মুক্তিবেগের কত গুণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2 গুণ",
+        "b": "√2 গুণ",
+        "c": "1/√2 গুণ",
+        "d": "4 গুণ"
+      },
+      "answer": "b",
+      "explanation": "V_e = √(2g'R') = √(2 × 4g × R/2) = √2 × √(2gR), অর্থাৎ পৃথিবীর মুক্তিবেগের √2 গুণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "কোনো একটি গ্রহের ব্যাসার্ধ পৃথিবীর ব্যাসার্ধের অর্ধেক কিন্তু গ্রহের পৃষ্ঠের অভিকর্ষজ ত্বরণ পৃথিবীর অভিকর্ষের ত্বরণের চারগুণ। উক্ত গ্রহের মুক্তিবেগ পৃথিবীর মুক্তিবেগের → V_e = √(2g'R') = √(2 × 4g × R/2) = √2 × √(2gR) = √2 গুণ।",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_108",
+      "type": "single",
+      "question": "একই রকম ও সমবণ্টিত কোনো বস্তুর ভরকেন্দ্র ও ভারকেন্দ্র কোথায় অবস্থান করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভিন্ন ভিন্ন বিন্দুতে",
+        "b": "একই বিন্দুতে",
+        "c": "বস্তুর বাইরে",
+        "d": "পৃথিবীর কেন্দ্রে"
+      },
+      "answer": "b",
+      "explanation": "একই রকম ও সমবণ্টিত বস্তুর ভরকেন্দ্র ও ভারকেন্দ্র একই বিন্দুতে অবস্থান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "একই রকম ও সমবণ্টিত কোনো বস্তুর ভরকেন্দ্র ও ভারকেন্দ্র → একই বিন্দুতে অবস্থান করে।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_109",
+      "type": "single",
+      "question": "পৃথিবীর কেন্দ্রে পৃথিবীর ভারকেন্দ্র ও ভরকেন্দ্রের অবস্থান সম্পর্কে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উভয় অবস্থান করে",
+        "b": "কেবল ভরকেন্দ্র অবস্থান করে",
+        "c": "উভয় অবস্থান করে না",
+        "d": "কেবল ভারকেন্দ্র অবস্থান করে"
+      },
+      "answer": "c",
+      "explanation": "পৃথিবীর কেন্দ্রে এর ভারকেন্দ্র ও ভরকেন্দ্র উভয়ই অবস্থান করে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "পৃথিবীর কেন্দ্রে → এর ভারকেন্দ্র ও ভরকেন্দ্র উভয় অবস্থান করে না।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_110",
+      "type": "multiple_completion",
+      "question": "মুক্তিবেগ—",
+      "statements": [
+        "i. ভর ধ্রুব থাকলে গ্রহের ব্যাসার্ধের বর্গমূলের ব্যস্তানুপাতিক",
+        "ii. নিক্ষিপ্ত বস্তুর ভরের সমানুপাতিক",
+        "iii. অভিকর্ষজ ত্বরণের বর্গমূলের সমানুপাতিক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "v_e = √(2GM/R) = √(2gR); ভর ধ্রুব থাকলে মুক্তিবেগ ব্যাসার্ধের বর্গমূলের ব্যস্তানুপাতিক এবং g এর বর্গমূলের সমানুপাতিক; নিক্ষিপ্ত বস্তুর ভরের উপর নির্ভর করে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "ভর ধ্রুব থাকলে মুক্তিবেগ গ্রহের ব্যাসার্ধের বর্গমূলের → ব্যস্তানুপাতিক।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_111",
+      "type": "single",
+      "question": "উপবৃত্তাকার কক্ষপথে থাকা একটি গ্রহের ফোকাস দূরত্ব r এবং গ্রহটি dt সময়ে dθ কোণ তৈরি করলে এর ক্ষেত্রিয় দ্রুতি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1/2 r² dθ/dt",
+        "b": "1/2 r² dt/dθ",
+        "c": "r² dθ/dt",
+        "d": "1/2 r dθ/dt"
+      },
+      "answer": "a",
+      "explanation": "গ্রহের ক্ষেত্রিয় দ্রুতি = 1/2 r² dθ/dt।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "উপবৃত্তাকার কক্ষপথে থাকা একটি গ্রহের ফোকাস দূরত্ব r হলে এবং গ্রহটি dt সময়ে dθ কোণ তৈরি করলে এর ক্ষেত্রিয় দ্রুতি হবে → 1/2 r² dθ/dt.",
+        "section": "আপডেট ইনফো (প্রামাণিক স্যার (ত্রয়োদশ সংস্করণ- জুলাই ২০২৬))",
+        "author": "প্রামাণিক স্যার (ত্রয়োদশ সংস্করণ- জুলাই ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_112",
+      "type": "single",
+      "question": "পৃথিবীর অভ্যন্তরে কত গভীরতায় অভিকর্ষীয় ত্বরণের মান g এর অর্ধেক হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3R/4 গভীরতায়",
+        "b": "R গভীরতায়",
+        "c": "R/4 গভীরতায়",
+        "d": "R/2 গভীরতায়"
+      },
+      "answer": "d",
+      "explanation": "g' = (1 − h/R)g; g' = g/2 হলে h = R/2।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "পৃথিবীর অভ্যন্তরে অভিকর্ষীয় ত্বরণের মান g এর অর্ধেক হবে → R/2 গভীরতায়।",
+        "section": "আপডেট ইনফো (প্রামাণিক স্যার (ত্রয়োদশ সংস্করণ- জুলাই ২০২৬))",
+        "author": "প্রামাণিক স্যার (ত্রয়োদশ সংস্করণ- জুলাই ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_T01",
+      "type": "multiple_completion",
+      "question": "সৌরজগতের তত্ত্ব সম্পর্কে—",
+      "statements": [
+        "i. ভূকেন্দ্রিক (Geocentric) তত্ত্ব দেন টলেমি",
+        "ii. ভূকেন্দ্রিক (Geocentric) তত্ত্ব দেন কোপার্নিকাস",
+        "iii. সৌরকেন্দ্রিক (Heliocentric) তত্ত্ব দেন কোপার্নিকাস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "পৃথিবীকেন্দ্রিক (Geocentric) তত্ত্ব দেন টলেমি; কিন্তু সৌরকেন্দ্রিক (Heliocentric) তত্ত্ব দেন কোপার্নিকাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "পৃথিবীকেন্দ্রিক (Geocentric) তত্ত্ব দেন → টলেমি; তবে সৌরকেন্দ্রিক (Heliocentric) তত্ত্ব দেন → কোপার্নিকাস।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_T02",
+      "type": "multiple_completion",
+      "question": "পৃথিবীর ব্যাসার্ধ R হলে অভিকর্ষজ ত্বরণ g' এর রাশিমালা—",
+      "statements": [
+        "i. h গভীরতায় g' = (1 - 2h/R)g",
+        "ii. h উচ্চতায় g' = (1 - 2h/R)g",
+        "iii. h গভীরতায় g' = (1 - h/R)g"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "h উচ্চতায় g' = (1 - 2h/R)g; কিন্তু h গভীরতায় g' = (1 - h/R)g।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "h উচ্চতায়, g' = (1 - 2h/R)g তবে, h গভীরতায়, g' = (1 - h/R) g.",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_T03",
+      "type": "multiple_completion",
+      "question": "ভর ও ভার সম্পর্কে—",
+      "statements": [
+        "i. ভর মৌলিক রাশি ও স্থান নিরপেক্ষ",
+        "ii. ভার মৌলিক রাশি ও স্থান নিরপেক্ষ",
+        "iii. ভার লব্ধ রাশি ও স্থান নিরপেক্ষ নয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ভর মৌলিক রাশি ও স্থান নিরপেক্ষ; কিন্তু ভার লব্ধ রাশি ও স্থান নিরপেক্ষ নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "ভর বস্তুর মৌলিক রাশি ও স্থান নিরপেক্ষ এবং ভার লব্ধ রাশি ও স্থান নিরপেক্ষ নয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_T04",
+      "type": "single",
+      "question": "আকর্ষণ বলের অভিমুখে সরণ হলে মহাকর্ষীয় বিভব পার্থক্য কেমন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধনাত্মক",
+        "b": "শূন্য",
+        "c": "ঋণাত্মক",
+        "d": "অসীম"
+      },
+      "answer": "c",
+      "explanation": "আকর্ষণ বলের অভিমুখে সরণ হলে মহাকর্ষীয় বিভব পার্থক্য ঋণাত্মক হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "আকর্ষণ বলের অভিমুখে সরণ হলে মহাকর্ষীয় বিভব পার্থক্য → ঋণাত্মক।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch06_T05",
+      "type": "multiple_completion",
+      "question": "কৃত্রিম উপগ্রহ সম্পর্কে—",
+      "statements": [
+        "i. ভূ-স্থির উপগ্রহের কক্ষপথ নিরক্ষীয় মধ্যতলে অবস্থিত",
+        "ii. পোলার উপগ্রহ মেরু মধ্যতলে অবস্থিত",
+        "iii. ভূ-স্থির উপগ্রহ পশ্চিম থেকে পূর্ব দিকে আবর্তন করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ভূ-স্থির উপগ্রহের কক্ষপথ নিরক্ষীয় মধ্যতলে এবং পোলার উপগ্রহ মেরু মধ্যতলে অবস্থিত; ভূ-স্থির উপগ্রহ পশ্চিম থেকে পূর্ব দিকে আবর্তন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "ভূ-স্থির উপগ্রহের কক্ষপথের অবস্থান → নিরক্ষীয় মধ্যতলে; তবে পোলার উপগ্রহের অবস্থান → মেরু মধ্যতলে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

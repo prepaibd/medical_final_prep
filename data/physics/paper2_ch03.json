@@ -1,0 +1,3205 @@
+{
+  "chapter_id": "paper2_ch03",
+  "subject_id": "physics",
+  "subject_name": "পদার্থবিজ্ঞান",
+  "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+  "chapter_no": 3,
+  "chapter_title": "চল তড়িৎ",
+  "reference_book": "ইসহাক স্যার",
+  "questions": [
+    {
+      "id": "physics_paper2_ch03_01",
+      "type": "single",
+      "question": "চার্জ প্রবাহের হার পরিমাপের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কুলম্ব",
+        "b": "ভোল্ট",
+        "c": "অ্যাম্পিয়ার",
+        "d": "ওহম"
+      },
+      "answer": "c",
+      "explanation": "চার্জ প্রবাহের হার হলো তড়িৎ প্রবাহ, যার একক অ্যাম্পিয়ার।",
+      "exam_tags": [
+        "MAT: 22-23",
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "চার্জ প্রবাহের হার পরিমাপের একক → অ্যাম্পিয়ার। [MAT: 22-23; DAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_02",
+      "type": "single",
+      "question": "গ্যালভানোমিটার যন্ত্রের সাহায্যে কোনো বর্তনীর তড়িৎ প্রবাহের কী নির্ণয় করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিভব পার্থক্য",
+        "b": "অস্তিত্ব",
+        "c": "রোধ",
+        "d": "ক্ষমতা"
+      },
+      "answer": "b",
+      "explanation": "গ্যালভানোমিটারের সাহায্যে কোনো বর্তনীতে তড়িৎ প্রবাহের অস্তিত্ব নির্ণয় করা যায়।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "গ্যালভানোমিটার যন্ত্রের সাহায্যে কোনো বর্তনীর তড়িৎ প্রবাহের → অস্তিত্ব নির্ণয় করা যায়। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_03",
+      "type": "single",
+      "question": "দুটি সমান্তরাল তার বরাবর বিপরীত দিকে তড়িৎ প্রবাহিত হলে তার দুটি কী করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরস্পরকে আকর্ষণ করে",
+        "b": "পরস্পরের উপর বল শূন্য হয়",
+        "c": "পরস্পরকে লম্বভাবে ঘোরায়",
+        "d": "পরস্পরকে বিকর্ষণ করে"
+      },
+      "answer": "d",
+      "explanation": "দুটি সমান্তরাল তারে বিপরীত দিকে তড়িৎ প্রবাহিত হলে তারা পরস্পরকে বিকর্ষণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "দুটি সমান্তরাল তার বরাবর বিপরীত দিকে তড়িৎ প্রবাহিত হলে → পরস্পরকে বিকর্ষণ করে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_04",
+      "type": "single",
+      "question": "অ্যাম্পিয়ার-ঘণ্টা কোন রাশির একক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তড়িৎ শক্তি",
+        "b": "তড়িৎ আধান",
+        "c": "তড়িৎ ক্ষমতা",
+        "d": "তড়িৎ প্রবাহ"
+      },
+      "answer": "b",
+      "explanation": "অ্যাম্পিয়ার-ঘণ্টা (প্রবাহ × সময়) তড়িৎ আধানের একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "অ্যাম্পিয়ার-ঘণ্টা → তড়িৎ আধানের একক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_05",
+      "type": "single",
+      "question": "ও'মের সূত্র অনুযায়ী রোধের রাশিমালা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "R = V/I",
+        "b": "R = I/V",
+        "c": "R = VI",
+        "d": "R = V/I²"
+      },
+      "answer": "a",
+      "explanation": "ও'মের সূত্রানুসারে R = V/I।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "ও'মের সূত্র → R = V/I",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_06",
+      "type": "single",
+      "question": "ও'মের সূত্রানুসারে কোন রাশিটি স্থির থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তড়িৎ প্রবাহ",
+        "b": "বিভব পার্থক্য",
+        "c": "তাপমাত্রা",
+        "d": "তড়িৎ আধান"
+      },
+      "answer": "c",
+      "explanation": "ও'মের সূত্র প্রযোজ্য হতে হলে পরিবাহীর তাপমাত্রা স্থির থাকতে হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "ও'মের সূত্রানুসারে যে রাশিটি স্থির থাকে → তাপমাত্রা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_07",
+      "type": "single",
+      "question": "কোনো পরিবাহীর মধ্য দিয়ে প্রতি সেকেন্ডে 1 কুলম্ব চার্জ প্রবাহিত হলে প্রবাহের মানকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 অ্যাম্পিয়ার",
+        "b": "1 ভোল্ট",
+        "c": "1 ওয়াট",
+        "d": "1 ওহম"
+      },
+      "answer": "a",
+      "explanation": "প্রতি সেকেন্ডে 1 কুলম্ব চার্জ প্রবাহিত হলে তাকে 1 অ্যাম্পিয়ার বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "কোনো পরিবাহীর মধ্য দিয়ে যদি প্রতি সেকেন্ডে 1 কুলম্ব চার্জ প্রবাহিত হয় তবে তাকে বলে → অ্যাম্পিয়ার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_08",
+      "type": "single",
+      "question": "একই দৈর্ঘ্যের দুইটি ভিন্ন আপেক্ষিক রোধের তারের রোধ একই হওয়া—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সম্ভব, প্রস্থচ্ছেদ সমান হলে",
+        "b": "সম্ভব, তাপমাত্রা সমান হলে",
+        "c": "কোনো অবস্থাতেই সম্ভব নয়",
+        "d": "সম্ভব, প্রস্থচ্ছেদ অসমান হলে"
+      },
+      "answer": "d",
+      "explanation": "R = ρL/A হওয়ায় একই দৈর্ঘ্যের ভিন্ন আপেক্ষিক রোধের দুটি তারের রোধ সমান হওয়া সম্ভব, যদি প্রস্থচ্ছেদ অসমান হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "একই দৈর্ঘ্যের দুইটি ভিন্ন আপেক্ষিক রোধের তারের রোধ একই হওয়া → সম্ভব, প্রস্থচ্ছেদ অসমান হলে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_09",
+      "type": "single",
+      "question": "ও'মের সূত্রের সাহায্যে কী নির্ণয় করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জটিল বর্তনীর রোধ",
+        "b": "পরিবাহীর তাপমাত্রা",
+        "c": "তাপের যান্ত্রিক তুল্যাঙ্ক",
+        "d": "সরল বর্তনীর রোধ"
+      },
+      "answer": "d",
+      "explanation": "ও'মের সূত্রের সাহায্যে সরল বর্তনীর রোধ নির্ণয় করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "ও'মের সূত্রের সাহায্যে নির্ণয় করা যায় → সরল বর্তনীর রোধ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_10",
+      "type": "single",
+      "question": "চার্জ প্রবাহের হারকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তড়িৎ বিভব",
+        "b": "তড়িৎ প্রবাহ",
+        "c": "তড়িৎ ক্ষমতা",
+        "d": "প্রবাহ ঘনত্ব"
+      },
+      "answer": "b",
+      "explanation": "চার্জ প্রবাহের হারকে তড়িৎ প্রবাহ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "চার্জ প্রবাহের হারকে বলা হয় → তড়িৎ প্রবাহ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_11",
+      "type": "single",
+      "question": "তড়িৎ বিভব ও তড়িৎ প্রবাহের মধ্যে সম্পর্ক আবিষ্কার করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কির্শফ",
+        "b": "ভোল্টা",
+        "c": "জুল",
+        "d": "ওহম"
+      },
+      "answer": "d",
+      "explanation": "তড়িৎ বিভব ও তড়িৎ প্রবাহের সম্পর্ক (ও'মের সূত্র) আবিষ্কার করেন ওহম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "তড়িৎ বিভব ও তড়িৎ প্রবাহের মধ্যে সম্পর্ক আবিষ্কার করেন → ওহম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_12",
+      "type": "single",
+      "question": "তাপমাত্রা বাড়লে নিচের কোনটির রোধ কমে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তামা",
+        "b": "জার্মেনিয়াম",
+        "c": "টাংস্টেন",
+        "d": "অ্যালুমিনিয়াম"
+      },
+      "answer": "b",
+      "explanation": "তাপমাত্রা বাড়লে জার্মেনিয়ামের মতো অর্ধপরিবাহীর রোধ কমে।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "তাপমাত্রা বাড়লে রোধ কমে → জার্মেনিয়ামের /অর্ধপরিবাহীর [মূলত অর্ধপরিবাহীর রোধ কমে]। [DAT: 24-25]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_13",
+      "type": "single",
+      "question": "কোনটির রোধের উষ্ণতা সহগ ঋণাত্মক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রূপা",
+        "b": "তামা",
+        "c": "টাংস্টেন",
+        "d": "সিলিকন"
+      },
+      "answer": "d",
+      "explanation": "সিলিকনের মতো অর্ধপরিবাহীর রোধের উষ্ণতা সহগ ঋণাত্মক।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "রোধের উষ্ণতা সহগ ঋণাত্মক → সিলিকন/অর্ধপরিবাহীর। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_14",
+      "type": "single",
+      "question": "কোনো তারের প্রস্থচ্ছেদের ক্ষেত্রফল দ্বিগুণ করা হলে রোধের পরিমাণ কী হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্বিগুণ হবে",
+        "b": "অর্ধেক হবে",
+        "c": "চারগুণ হবে",
+        "d": "এক-চতুর্থাংশ হবে"
+      },
+      "answer": "b",
+      "explanation": "R ∝ 1/A, তাই প্রস্থচ্ছেদের ক্ষেত্রফল দ্বিগুণ করলে রোধ অর্ধেক হবে।",
+      "exam_tags": [
+        "MAT: 23-24",
+        "MAT: 14-15"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "প্রস্থচ্ছেদের ক্ষেত্রফল দ্বিগুণ করা হলে রোধের পরিমাণ → অর্ধেক হবে। [MAT: 23-24, 14-15]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_15",
+      "type": "multiple_completion",
+      "question": "পরিবাহীর রোধ নির্ভর করে—",
+      "statements": [
+        "i. প্রবাহিত তড়িৎ প্রবাহের মানের উপর",
+        "ii. পরিবাহীর দৈর্ঘ্যের উপর",
+        "iii. পরিবাহীর তাপমাত্রার উপর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "রোধ নির্ভর করে পরিবাহীর দৈর্ঘ্য, প্রস্থচ্ছেদের ক্ষেত্রফল, উপাদান ও তাপমাত্রার উপর; প্রবাহের মানের উপর নয়।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "রোধ নির্ভর করে → পরিবাহীর দৈর্ঘ্য, প্রস্থচ্ছেদের ক্ষেত্রফল, উপাদান ও তাপমাত্রার উপর। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_16",
+      "type": "single",
+      "question": "তাপমাত্রা বৃদ্ধির সঙ্গে পরিবাহীর আপেক্ষিক রোধের কী পরিবর্তন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কমে",
+        "b": "অপরিবর্তিত থাকে",
+        "c": "বাড়ে",
+        "d": "শূন্য হয়ে যায়"
+      },
+      "answer": "c",
+      "explanation": "তাপমাত্রা বৃদ্ধির সঙ্গে পরিবাহীর আপেক্ষিক রোধ বাড়ে।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "পরিবাহীর আপেক্ষিক রোধ বাড়ে → তাপমাত্রার বৃদ্ধির সঙ্গে। [DAT: 22-23]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_17",
+      "type": "single",
+      "question": "কোন ক্ষেত্রে একটি তারের রোধ বৃদ্ধি পায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উষ্ণতা হ্রাস পেলে",
+        "b": "প্রস্থচ্ছেদ বৃদ্ধি পেলে",
+        "c": "দৈর্ঘ্য হ্রাস পেলে",
+        "d": "উষ্ণতা বৃদ্ধি পেলে"
+      },
+      "answer": "d",
+      "explanation": "উষ্ণতা বৃদ্ধি পেলে তারের রোধ বৃদ্ধি পায়।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "তারের রোধ বৃদ্ধি পায় → উষ্ণতা বৃদ্ধি পেলে। [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_18",
+      "type": "single",
+      "question": "একটি তারের দৈর্ঘ্য দ্বিগুণ করা হলে (প্রস্থচ্ছেদ অপরিবর্তিত রেখে) রোধ কী হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্ধেক হবে",
+        "b": "চারগুণ হবে",
+        "c": "দ্বিগুণ হবে",
+        "d": "অপরিবর্তিত থাকবে"
+      },
+      "answer": "c",
+      "explanation": "R ∝ L, তাই দৈর্ঘ্য দ্বিগুণ করলে রোধ দ্বিগুণ হবে।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "একটি তারের দৈর্ঘ্য দ্বিগুণ করা হলে রোধ → দ্বিগুণ হবে। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_19",
+      "type": "single",
+      "question": "একটি তারকে নির্দিষ্ট বিভব পার্থক্যে সংযোগ করে তারের পুরুত্ব বৃদ্ধি করলে বিদ্যুৎ প্রবাহের কী পরিবর্তন হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃদ্ধি পাবে",
+        "b": "হ্রাস পাবে",
+        "c": "অপরিবর্তিত থাকবে",
+        "d": "শূন্য হবে"
+      },
+      "answer": "a",
+      "explanation": "পুরুত্ব বাড়লে প্রস্থচ্ছেদ বাড়ে ও রোধ কমে; ফলে নির্দিষ্ট বিভব পার্থক্যে বিদ্যুৎ প্রবাহ বৃদ্ধি পায়।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "একটি তারকে নির্দিষ্ট বিভব পার্থক্যে সংযোগ করা হলো। তারের পুরুত্ব বৃদ্ধি করলে → বিদ্যুৎ প্রবাহ বৃদ্ধি পাবে। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_20",
+      "type": "multiple_completion",
+      "question": "কোষের অভ্যন্তরীণ রোধ নির্ভর করে—",
+      "statements": [
+        "i. তড়িৎদ্বারের কার্যকর ক্ষেত্রফলের উপর",
+        "ii. বহিঃবর্তনীর রোধের উপর",
+        "iii. ব্যবহৃত তরলের উপর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কোষের অভ্যন্তরীণ রোধ তড়িৎদ্বারের কার্যকর ক্ষেত্রফল, মধ্যবর্তী দূরত্ব ও ব্যবহৃত তরলের উপর নির্ভর করে; বহিঃবর্তনীর রোধের উপর নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "কোষের অভ্যন্তরীণ রোধ নির্ভর করে → তড়িৎদ্বারের কার্যকর ক্ষেত্রফলের উপর, মধ্যবর্তী দূরত্বের উপর, ব্যবহৃত তরলের উপর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_21",
+      "type": "single",
+      "question": "রোধের তাপমাত্রা গুণাঙ্কের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "K",
+        "b": "Ω K⁻¹",
+        "c": "K⁻¹",
+        "d": "Ω m"
+      },
+      "answer": "c",
+      "explanation": "রোধের তাপমাত্রা গুণাঙ্কের একক K⁻¹ বা °C⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "রোধের তাপমাত্রা গুণাঙ্কের একক → K⁻¹/°C⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_22",
+      "type": "single",
+      "question": "অ্যালুমিনিয়ামের রোধের তাপমাত্রা গুণাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3.9 × 10⁻³ (°C)⁻¹",
+        "b": "4.3 × 10⁻³ (°C)⁻¹",
+        "c": "4.5 × 10⁻³ (°C)⁻¹",
+        "d": "3.9 × 10⁻² (°C)⁻¹"
+      },
+      "answer": "a",
+      "explanation": "অ্যালুমিনিয়ামের রোধের তাপমাত্রা গুণাঙ্ক 3.9 × 10⁻³ (°C)⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "অ্যালুমিনিয়ামের রোধের তাপমাত্রা গুণাঙ্ক → 3.9 × 10⁻³(°C)⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_23",
+      "type": "single",
+      "question": "যেসব পদার্থের রোধের উষ্ণতা সহগ ঋণাত্মক, তাপমাত্রা বৃদ্ধিতে সেসব পদার্থের রোধের কী পরিবর্তন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃদ্ধি পায়",
+        "b": "অপরিবর্তিত থাকে",
+        "c": "প্রথমে বাড়ে পরে কমে",
+        "d": "হ্রাস পায়"
+      },
+      "answer": "d",
+      "explanation": "রোধের উষ্ণতা সহগ ঋণাত্মক হলে তাপমাত্রা বৃদ্ধিতে রোধ হ্রাস পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "যে সব পদার্থের রোধের উষ্ণতা সহগ ঋণাত্মক, তাপমাত্রা বৃদ্ধিতে সেসব পদার্থের রোধ → হ্রাস পায়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_24",
+      "type": "single",
+      "question": "অর্ধপরিবাহীর রোধ পরিবর্তনের দ্বারা তাপমাত্রা পরিবর্তন পরিমাপ করার পদ্ধতির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থার্মোকাপল",
+        "b": "পাইরোমিটার",
+        "c": "থার্মিস্টর",
+        "d": "প্লাটিনাম রোধ থার্মোমিটার"
+      },
+      "answer": "c",
+      "explanation": "অর্ধপরিবাহীর রোধ পরিবর্তনের মাধ্যমে তাপমাত্রা পরিমাপের পদ্ধতিকে থার্মিস্টর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "অর্ধপরিবাহীর রোধ পরিবর্তনের দ্বারা তাপমাত্রা পরিবর্তনের পরিমাপ করার পদ্ধতির নাম → থার্মিস্টর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_25",
+      "type": "single",
+      "question": "অর্ধপরিবাহীর রোধের তাপমাত্রা গুণাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "-6 × 10⁻² °C⁻¹",
+        "b": "6 × 10⁻² °C⁻¹",
+        "c": "-6 × 10⁻³ °C⁻¹",
+        "d": "-4.3 × 10⁻³ °C⁻¹"
+      },
+      "answer": "a",
+      "explanation": "অর্ধপরিবাহীর রোধের তাপমাত্রা গুণাঙ্ক -6 × 10⁻² °C⁻¹ (ঋণাত্মক)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "অর্ধপরিবাহীর রোধের তাপমাত্রা গুণাঙ্ক → -6 × 10⁻² °C⁻¹",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_26",
+      "type": "single",
+      "question": "টাংস্টেনের রোধের উষ্ণতা সহগ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4.3 × 10⁻³ °C⁻¹",
+        "b": "4.5 × 10⁻³ °C⁻¹",
+        "c": "3.9 × 10⁻³ °C⁻¹",
+        "d": "4.5 × 10⁻² °C⁻¹"
+      },
+      "answer": "b",
+      "explanation": "টাংস্টেনের রোধের উষ্ণতা সহগ 4.5 × 10⁻³ °C⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "টাংস্টেনের রোধের উষ্ণতা সহগ → 4.5 × 10⁻³ °C⁻¹",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_27",
+      "type": "single",
+      "question": "পরিবাহীর রোধ উপাদানের আপেক্ষিক রোধের সাথে কীরূপ সম্পর্কযুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যস্তানুপাতিক",
+        "b": "বর্গের সমানুপাতিক",
+        "c": "বর্গমূলের সমানুপাতিক",
+        "d": "সমানুপাতিক"
+      },
+      "answer": "d",
+      "explanation": "R = ρL/A, তাই পরিবাহীর রোধ উপাদানের আপেক্ষিক রোধের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "পরিবাহীর রোধ উপাদানের আপেক্ষিক রোধের → সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_28",
+      "type": "single",
+      "question": "অতি নিম্ন তাপমাত্রায় যেসব পদার্থের রোধ শূন্যে নেমে আসে, তাদের কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অতি পরিবাহী",
+        "b": "অর্ধপরিবাহী",
+        "c": "অন্তরক",
+        "d": "থার্মিস্টর"
+      },
+      "answer": "a",
+      "explanation": "অতি নিম্ন তাপমাত্রায় যেসব পদার্থের রোধ শূন্য হয়ে যায়, তাদের অতি পরিবাহী বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "অতি নিম্ন তাপমাত্রায় যে সকল পদার্থের রোধ শূন্যে নেমে আসে, তাদেরকে বলে → অতি পরিবাহী।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_29",
+      "type": "single",
+      "question": "পরিবাহীর রোধ নিচের কোনটির ব্যস্তানুপাতিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দৈর্ঘ্য",
+        "b": "আপেক্ষিক রোধ",
+        "c": "দৈর্ঘ্যের বর্গ",
+        "d": "প্রস্থচ্ছেদের ক্ষেত্রফল"
+      },
+      "answer": "d",
+      "explanation": "R = ρL/A, তাই পরিবাহীর রোধ প্রস্থচ্ছেদের ক্ষেত্রফলের ব্যস্তানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "পরিবাহীর রোধ ব্যস্তানুপাতিক → প্রস্থচ্ছেদের ক্ষেত্রফলের সাথে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_30",
+      "type": "single",
+      "question": "তারের আপেক্ষিক রোধ নিচের কোনটির উপর নির্ভর করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তারের দৈর্ঘ্য",
+        "b": "উপাদানের তাপমাত্রা",
+        "c": "প্রস্থচ্ছেদের ক্ষেত্রফল",
+        "d": "তড়িৎ প্রবাহের মান"
+      },
+      "answer": "b",
+      "explanation": "তারের আপেক্ষিক রোধ উপাদানের তাপমাত্রার উপর নির্ভর করে; দৈর্ঘ্য বা প্রস্থচ্ছেদের উপর নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "তারের আপেক্ষিক রোধ নির্ভর করে → উপাদানের তাপমাত্রার উপর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_31",
+      "type": "single",
+      "question": "1 জুল সমান কত ক্যালরি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4.2 ক্যালরি",
+        "b": "0.42 ক্যালরি",
+        "c": "2.4 ক্যালরি",
+        "d": "0.24 ক্যালরি"
+      },
+      "answer": "d",
+      "explanation": "1 জুল = 0.24 ক্যালরি।",
+      "exam_tags": [
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "1 জুল → 0.24 ক্যালরি। [MAT: 12-13]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_32",
+      "type": "multiple_completion",
+      "question": "R ohm রোধের পরিবাহীর মধ্য দিয়ে I amp বিদ্যুৎ t সময় ধরে প্রবাহিত হলে উৎপন্ন তাপ—",
+      "statements": [
+        "i. H = 4.2 I²Rt ক্যালরি",
+        "ii. H = I²Rt জুল",
+        "iii. H = 0.24 I²Rt ক্যালরি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "উৎপন্ন তাপ H = I²Rt জুল বা H = 0.24 I²Rt ক্যালরি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "R ohm রোধবিশিষ্ট কোনো পরিবাহীর মধ্য দিয়ে I amp বিদ্যুৎ t সময় ধরে প্রবাহিত হলে উৎপন্ন তাপ হবে → H = 0.24 I²Rt ক্যালরি বা, H = I²Rt জুল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_33",
+      "type": "single",
+      "question": "কোনো পরিবাহীর প্রবাহমাত্রা ও প্রবাহকাল অপরিবর্তিত রেখে রোধ দ্বিগুণ করলে উৎপন্ন তাপ পূর্বের কত গুণ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2 গুণ",
+        "b": "4 গুণ",
+        "c": "1/2 গুণ",
+        "d": "1/4 গুণ"
+      },
+      "answer": "a",
+      "explanation": "H = I²Rt; I ও t স্থির থাকলে H ∝ R, তাই রোধ দ্বিগুণ করলে তাপ 2 গুণ হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "কোনো পরিবাহীর প্রবাহমাত্রা ও প্রবাহকাল অপরিবর্তিত রেখে রোধ দ্বিগুণ করলে উৎপন্ন তাপ পূর্বের → 2 গুণ হবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_34",
+      "type": "single",
+      "question": "একক তাপ উৎপন্ন করতে যে পরিমাণ কাজ করতে হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আপেক্ষিক তাপ",
+        "b": "তাপধারণ ক্ষমতা",
+        "c": "সুপ্ত তাপ",
+        "d": "তাপের যান্ত্রিক তুল্যাঙ্ক"
+      },
+      "answer": "d",
+      "explanation": "একক তাপ উৎপন্ন করতে যে পরিমাণ কাজ করতে হয় তাকে তাপের যান্ত্রিক তুল্যাঙ্ক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "একক তাপ উৎপন্ন করতে যে পরিমাণ কাজ করতে হয় তাকে বলে → তাপের যান্ত্রিক তুল্যাঙ্ক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_35",
+      "type": "single",
+      "question": "সাধারণ টর্চে ব্যবহৃত প্রতিটি কোষের তড়িচ্চালক বল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.5 V",
+        "b": "1.08 V",
+        "c": "2.0 V",
+        "d": "3.0 V"
+      },
+      "answer": "a",
+      "explanation": "সাধারণ টর্চে ব্যবহৃত প্রতিটি কোষের তড়িচ্চালক বল 1.5 V।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "সাধারণ টর্চে ব্যবহৃত প্রতিটি কোষের তড়িচ্চালক বল → 1.5 V.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_36",
+      "type": "single",
+      "question": "তাপের যান্ত্রিক সমতার সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "J = H/VIt",
+        "b": "J = VItH",
+        "c": "J = VI/Ht",
+        "d": "J = VIt/H"
+      },
+      "answer": "d",
+      "explanation": "তাপের যান্ত্রিক সমতার সমীকরণ J = VIt/H।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "তাপের যান্ত্রিক সমতার সমীকরণ → J = VIt/H.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_37",
+      "type": "single",
+      "question": "তাপের যান্ত্রিক তুল্যাঙ্ক নির্ণয়ের পদ্ধতি কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২টি",
+        "b": "১টি",
+        "c": "৩টি",
+        "d": "৪টি"
+      },
+      "answer": "a",
+      "explanation": "তাপের যান্ত্রিক তুল্যাঙ্ক নির্ণয়ের পদ্ধতি ২টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "তাপের যান্ত্রিক তুল্যাঙ্ক নির্ণয়ের পদ্ধতি আছে → ২ টি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_38",
+      "type": "single",
+      "question": "আপেক্ষিক তাপের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "cal °C⁻¹",
+        "b": "cal g⁻¹°C⁻¹",
+        "c": "cal g⁻¹",
+        "d": "cal g °C⁻¹"
+      },
+      "answer": "b",
+      "explanation": "আপেক্ষিক তাপের একক cal g⁻¹°C⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "আপেক্ষিক তাপের একক → cal g⁻¹°C⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_39",
+      "type": "single",
+      "question": "একটি অজানা রোধের সঙ্গে একটি 3Ω রোধ সমান্তরালে যুক্ত করলে তুল্য রোধ কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3Ω এর কম",
+        "b": "3Ω এর বেশি",
+        "c": "ঠিক 3Ω",
+        "d": "ঠিক 6Ω"
+      },
+      "answer": "a",
+      "explanation": "সমান্তরাল সমবায়ে তুল্য রোধ ক্ষুদ্রতম রোধের চেয়েও কম হয়, তাই তুল্য রোধ 3Ω এর কম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "একটি অজানা রোধের সঙ্গে একটি 3Ω রোধ সমান্তরালে যুক্ত করলে তুল্য রোধ হবে → 3Ω এর কম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_40",
+      "type": "single",
+      "question": "কিলোওয়াট-ঘণ্টার সাথে জুলের সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 kWh = 3.6 × 10³ J",
+        "b": "1 kWh = 3.6 × 10⁵ J",
+        "c": "1 kWh = 3.6 × 10⁶ J",
+        "d": "1 kWh = 3.6 × 10⁷ J"
+      },
+      "answer": "c",
+      "explanation": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "কিলোওয়াট-ঘন্টার সাথে জুলের সম্পর্ক → 1 kWh = 3.6 × 10⁶ J. [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_41",
+      "type": "multiple_completion",
+      "question": "ফিউজ তারের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. নিম্ন রোধ",
+        "ii. উচ্চ রোধ",
+        "iii. কম গলনাঙ্ক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ফিউজ তারের বৈশিষ্ট্য উচ্চ রোধ এবং কম গলনাঙ্ক।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "ফিউজ তারের বৈশিষ্ট্য → উচ্চ রোধ এবং কম গলনাঙ্ক। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_42",
+      "type": "single",
+      "question": "Kilo-Watt Hour (kWh) কোন রাশির একক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্ষমতা",
+        "b": "তড়িৎ আধান",
+        "c": "তড়িৎ প্রবাহ",
+        "d": "শক্তি"
+      },
+      "answer": "d",
+      "explanation": "kWh শক্তির একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "Kilo-Watt Hour (kWh) → শক্তির একক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_43",
+      "type": "multiple_completion",
+      "question": "Watt এর সমতুল্য—",
+      "statements": [
+        "i. J/sec",
+        "ii. (Volt)² × ohm",
+        "iii. (Ampere)² × ohm"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "Watt এর সমতুল্য J/sec, Ampere × Volt ও (Ampere)² × ohm; (Volt)² × ohm নয় (P = V²/R)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "Watt এর সমতুল্য → J/sec, Ampere × Volt, (Ampere)² × ohm.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_44",
+      "type": "single",
+      "question": "রেগুলেটরের মাধ্যমে একটি ইলেকট্রিক পাখার দ্রুতি কমানো হলে শক্তির কী পরিবর্তন হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃদ্ধি পাবে",
+        "b": "অপরিবর্তিত থাকবে",
+        "c": "শূন্য হবে",
+        "d": "হ্রাস পাবে"
+      },
+      "answer": "d",
+      "explanation": "রেগুলেটরের মাধ্যমে পাখার দ্রুতি কমালে শক্তি হ্রাস পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "রেগুলেটরের মাধ্যমে একটি ইলেকট্রিক পাখার দ্রুতি কমানো হলে → শক্তি হ্রাস পাবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_45",
+      "type": "multiple_completion",
+      "question": "তড়িচ্চালক শক্তির একক—",
+      "statements": [
+        "i. ভোল্ট",
+        "ii. JC⁻¹",
+        "iii. CJ⁻¹"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "তড়িচ্চালক শক্তির একক ভোল্ট বা JC⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "তড়িচ্চালক শক্তির একক হলো → ভোল্ট বা JC⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_46",
+      "type": "single",
+      "question": "ভোল্টের সমতুল্য একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "JA⁻¹s⁻¹",
+        "b": "JAs⁻¹",
+        "c": "JA⁻¹s",
+        "d": "J⁻¹As"
+      },
+      "answer": "a",
+      "explanation": "V = W/Q = W/(It), তাই ভোল্টের সমতুল্য JA⁻¹s⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "ভোল্টের সমতুল্য → JA⁻¹s⁻¹",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_47",
+      "type": "single",
+      "question": "কোষের দুই প্রান্তের বিভব পার্থক্য তড়িচ্চালক শক্তির তুলনায় কেমন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেশি",
+        "b": "সমান",
+        "c": "কম",
+        "d": "দ্বিগুণ"
+      },
+      "answer": "c",
+      "explanation": "অভ্যন্তরীণ রোধে কিছু ভোল্ট নষ্ট হয় বলে কোষের দুই প্রান্তের বিভব পার্থক্য তড়িচ্চালক শক্তির চেয়ে কম হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "কোষের দুই প্রান্তের বিভব পার্থক্য → তড়িচ্চালক শক্তির চেয়ে কম হয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_48",
+      "type": "single",
+      "question": "নষ্ট ভোল্ট (Ir)-এর মান কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ir = E + V",
+        "b": "Ir = V − E",
+        "c": "Ir = E − V",
+        "d": "Ir = E/V"
+      },
+      "answer": "c",
+      "explanation": "নষ্ট ভোল্ট Ir = E − V।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "নষ্ট ভোল্ট (Ir)-এর মান → Ir = E - V.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_49",
+      "type": "single",
+      "question": "n সংখ্যক কোষের শ্রেণি সমবায়ে প্রবাহের সূত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "i_s = nE/(r + nR)",
+        "b": "i_s = E/(nr + R)",
+        "c": "i_s = nE/(nr + R)",
+        "d": "i_s = nE/(r + R)"
+      },
+      "answer": "c",
+      "explanation": "n সংখ্যক কোষের শ্রেণি সমবায়ে মোট তড়িচ্চালক শক্তি nE ও অভ্যন্তরীণ রোধ nr, তাই i_s = nE/(nr + R)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "n সংখ্যক কোষের শ্রেণি সমবায় সূত্র হলো → i_s = nE/(nr+R).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_50",
+      "type": "single",
+      "question": "সচল যন্ত্রাংশযুক্ত তড়িৎ কোষ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডায়নামো",
+        "b": "শুষ্ক কোষ",
+        "c": "ভোল্টার কোষ",
+        "d": "লেকল্যান্স কোষ"
+      },
+      "answer": "a",
+      "explanation": "ডায়নামো সচল যন্ত্রাংশযুক্ত তড়িৎ কোষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "সচল যন্ত্রাংশযুক্ত তড়িৎ কোষ → ডায়নামো।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_51",
+      "type": "multiple_completion",
+      "question": "মৌলিক তড়িৎ কোষ হলো—",
+      "statements": [
+        "i. শুষ্ক কোষ",
+        "ii. ভোল্টার কোষ",
+        "iii. সীসা-এসিড সঞ্চায়ক কোষ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "শুষ্ক কোষ, ভোল্টার কোষ ও লেকল্যান্স কোষ মৌলিক তড়িৎ কোষ; সীসা-এসিড সঞ্চায়ক কোষ মৌলিক কোষ নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "মৌলিক তড়িৎ কোষ → শুষ্ক কোষ, ভোল্টার কোষ, লেকল্যান্স কোষ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_52",
+      "type": "single",
+      "question": "সমান্তরালে সংযুক্ত দুটি রেজিস্টরের মান 3 : 1 হলে, তাদের মধ্যে পাওয়ারের অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3 : 1",
+        "b": "1 : 3",
+        "c": "1 : 9",
+        "d": "9 : 1"
+      },
+      "answer": "b",
+      "explanation": "সমান্তরালে V সমান, P = V²/R ⇒ P ∝ 1/R; তাই পাওয়ারের অনুপাত 1 : 3।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "সমান্তরালে সংযুক্ত দুইটি রেজিস্টর এর মান 3 : 1 হলে, তাদের মধ্যে পাওয়ারের অনুপাত → 1 : 3.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_53",
+      "type": "single",
+      "question": "একটি ব্যাটারিতে E তড়িচ্চালক শক্তির চারটি কোষ সমান্তরালে যুক্ত করা হলো। ব্যাটারির তুল্য তড়িচ্চালক শক্তি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4E",
+        "b": "E/4",
+        "c": "E",
+        "d": "2E"
+      },
+      "answer": "c",
+      "explanation": "সমান্তরাল সমবায়ে একই রকম কোষের তুল্য তড়িচ্চালক শক্তি একটি কোষের সমান, অর্থাৎ E।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "একটি ব্যাটারিতে 'E' e.m.f বিশিষ্ট চারটি কোষ সমান্তরালে যুক্ত করা হল। ব্যাটারির তুল্য e.m.f. → E.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_54",
+      "type": "single",
+      "question": "ব্যাটারির অভ্যন্তরীণ রোধ বহিঃবর্তনীর রোধ অপেক্ষা খুব বেশি হলে সমান্তরাল সমবায়ে প্রবাহমাত্রার কী পরিবর্তন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃদ্ধি পায়",
+        "b": "হ্রাস পায়",
+        "c": "অপরিবর্তিত থাকে",
+        "d": "শূন্য হয়"
+      },
+      "answer": "a",
+      "explanation": "অভ্যন্তরীণ রোধ বহিঃবর্তনীর রোধ অপেক্ষা খুব বেশি হলে সমান্তরাল সমবায়ে প্রবাহমাত্রা বৃদ্ধি পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "যখন ব্যাটারির অভ্যন্তরীণ রোধ বহিঃবর্তনীর রোধ অপেক্ষা খুব বেশি হয় তবে সমান্তরাল সমবায়ে প্রবাহমাত্রা → বৃদ্ধি পায়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_55",
+      "type": "single",
+      "question": "কির্শফ (Kirchhoff)-এর দ্বিতীয় সূত্র কোন নীতি নির্দেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চার্জ সংরক্ষণ",
+        "b": "ভরবেগ সংরক্ষণ",
+        "c": "ভর সংরক্ষণ",
+        "d": "শক্তি সংরক্ষণ"
+      },
+      "answer": "d",
+      "explanation": "কির্শফের দ্বিতীয় সূত্র শক্তি সংরক্ষণ নীতি নির্দেশ করে; প্রথম সূত্র চার্জ সংরক্ষণ নীতি।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "কির্শফ (Kirchhoff) -এর দ্বিতীয় সূত্র যা নির্দেশ করে → শক্তি সংরক্ষণ। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_56",
+      "type": "single",
+      "question": "মিটার ব্রিজ কোন নীতির ভিত্তিতে কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পোটেনশিওমিটার নীতি",
+        "b": "হুইটস্টোন ব্রিজ নীতি",
+        "c": "তড়িৎ চৌম্বক আবেশ",
+        "d": "তড়িৎ প্রবাহের তাপীয় ক্রিয়া"
+      },
+      "answer": "b",
+      "explanation": "মিটার ব্রিজ হুইটস্টোন ব্রিজ নীতির ভিত্তিতে কাজ করে।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "মিটার ব্রিজ কাজ করে → হুইটস্টোন ব্রিজ নীতির ভিত্তিতে। [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_57",
+      "type": "single",
+      "question": "যে যন্ত্রের সাহায্যে বিভব পার্থক্য ও তড়িৎ চালক শক্তি নির্ণয় করা যায় তার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিটার ব্রিজ",
+        "b": "পোস্ট-অফিস বক্স",
+        "c": "অ্যামিটার",
+        "d": "পোটেনশিওমিটার"
+      },
+      "answer": "d",
+      "explanation": "পোটেনশিওমিটারের সাহায্যে বিভব পার্থক্য ও তড়িৎ চালক শক্তি নির্ণয় করা যায়।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "যে যন্ত্রের সাহায্যে বিভব পার্থক্য ও তড়িৎ চালক শক্তি নির্ণয় করা যায় → পোটেনশিওমিটার। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_58",
+      "type": "single",
+      "question": "হুইটস্টোন ব্রিজ (Wheatstone Bridge)-এর সাহায্যে কী পরিমাপ করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তড়িচ্চালক শক্তি",
+        "b": "তড়িৎ প্রবাহ",
+        "c": "তড়িৎ ক্ষমতা",
+        "d": "রোধ"
+      },
+      "answer": "d",
+      "explanation": "হুইটস্টোন ব্রিজের সাহায্যে রোধ পরিমাপ করা হয়।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "হুইটস্টোন ব্রিজের (Wheatstone Bridge) সাহায্যে পরিমাপ করা হয় → রোধ। [DAT: 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_59",
+      "type": "single",
+      "question": "যে যন্ত্রের সাহায্যে ছোট মানের রোধ ও বিদ্যুচ্চালক শক্তি নির্ণয় করা যায় তার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিটার ব্রিজ",
+        "b": "পোটেনশিওমিটার",
+        "c": "পোস্ট-অফিস বক্স",
+        "d": "গ্যালভানোমিটার"
+      },
+      "answer": "b",
+      "explanation": "পোটেনশিওমিটারের সাহায্যে ছোট মানের রোধ ও বিদ্যুচ্চালক শক্তি নির্ণয় করা যায়।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "যে যন্ত্রের সাহায্যে ছোটমানের রোধ ও বিদ্যুচ্চালক শক্তি নির্ণয় করা যায় → পোটেনশিওমিটার। [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_60",
+      "type": "single",
+      "question": "তারের আপেক্ষিক রোধ নির্ণয়ে কোন যন্ত্র ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পোটেনশিওমিটার",
+        "b": "মিটার ব্রিজ",
+        "c": "গ্যালভানোমিটার",
+        "d": "অ্যামিটার"
+      },
+      "answer": "b",
+      "explanation": "তারের আপেক্ষিক রোধ নির্ণয়ে মিটার ব্রিজ ব্যবহৃত হয়।",
+      "exam_tags": [
+        "DAT: 17-18",
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "তারের আপেক্ষিক রোধ নির্ণয়ে ব্যবহৃত হয় → মিটার ব্রিজ। [DAT: 17-18, MAT: 15-16]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_61",
+      "type": "single",
+      "question": "কোনো বর্তনীর অজানা রোধ নির্ণয়ে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রিওস্ট্যাট",
+        "b": "অ্যামিটার",
+        "c": "গ্যালভানোমিটার",
+        "d": "পোস্ট-অফিস বক্স"
+      },
+      "answer": "d",
+      "explanation": "কোনো বর্তনীর অজানা রোধ নির্ণয়ে পোস্ট-অফিস বক্স ব্যবহৃত হয়।",
+      "exam_tags": [
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "কোন বর্তনীর অজানা রোধ নির্ণয়ে ব্যবহৃত হয় → পোস্ট-অফিস বক্স। [DAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_62",
+      "type": "single",
+      "question": "হুইটস্টোন ব্রিজে কয়টি রোধ ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩টি",
+        "b": "২টি",
+        "c": "৪টি",
+        "d": "৫টি"
+      },
+      "answer": "c",
+      "explanation": "হুইটস্টোন ব্রিজে ৪টি রোধ ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 47,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "হুইটস্টোন ব্রিজে রোধ ব্যবহার করা হয় → ৪ টি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_63",
+      "type": "single",
+      "question": "যে অবস্থায় হুইটস্টোন ব্রিজের গ্যালভানোমিটারে কোনো বিদ্যুৎ প্রবাহিত হয় না তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পন্দন অবস্থা",
+        "b": "সংকট অবস্থা",
+        "c": "অনুনাদ অবস্থা",
+        "d": "নিষ্পন্দ অবস্থা"
+      },
+      "answer": "d",
+      "explanation": "যে অবস্থায় হুইটস্টোন ব্রিজে কোনো বিদ্যুৎ প্রবাহিত হয় না তাকে নিষ্পন্দ অবস্থা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "যে অবস্থায় হুইটস্টোন ব্রিজে কোন বিদ্যুৎ প্রবাহিত হয় না তাকে বলে → নিষ্পন্দ অবস্থা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_64",
+      "type": "single",
+      "question": "পোটেনশিওমিটার বা মিটার ব্রিজে কোন পদার্থের তার ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তামা",
+        "b": "নাইক্রোম",
+        "c": "ম্যাঙ্গানিন",
+        "d": "টাংস্টেন"
+      },
+      "answer": "c",
+      "explanation": "পোটেনশিওমিটার/মিটার ব্রিজে ম্যাঙ্গানিনের তার ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "পোটেনশিওমিটার/ মিটার ব্রীজে যে পদার্থের তার ব্যবহৃত হয় → ম্যাঙ্গানিন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_65",
+      "type": "single",
+      "question": "আপেক্ষিক রোধ নির্ণয়ের সূত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ρ = RL/πr²",
+        "b": "ρ = Rπr/L",
+        "c": "ρ = Rπr²/L",
+        "d": "ρ = Rπr²L"
+      },
+      "answer": "c",
+      "explanation": "R = ρL/A এবং A = πr², তাই ρ = Rπr²/L।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "আপেক্ষিক রোধ নির্ণয়ের সূত্র → ρ = Rπr²/L.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_66",
+      "type": "single",
+      "question": "মিটার ব্রিজের পাটাতনের উপর কয়টি তামার বা পিতলের পাত বসানো থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩টি",
+        "b": "২টি",
+        "c": "৪টি",
+        "d": "১০টি"
+      },
+      "answer": "a",
+      "explanation": "মিটার ব্রিজের পাটাতনের উপর ৩টি তামার বা পিতলের পাত বসানো থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "মিটার ব্রিজের পাটাতনের উপর কয়টি তামার বা পিতলের পাত বসানো থাকে → ৩ টি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_67",
+      "type": "single",
+      "question": "পোটেনশিওমিটারে শ্রেণি সংযোগে কয়টি ধাতব তার যুক্ত করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "5টি",
+        "b": "10টি",
+        "c": "8টি",
+        "d": "12টি"
+      },
+      "answer": "b",
+      "explanation": "পোটেনশিওমিটারে শ্রেণি সংযোগে 10টি ধাতব তার যুক্ত করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "পোটেনশিওমিটারের শ্রেণি সংযোগে যুক্ত করা হয় → 10 টি ধাতব তার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_68",
+      "type": "single",
+      "question": "পোটেনশিওমিটারে ব্যবহৃত জকি কিসের তৈরি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তামা",
+        "b": "ম্যাঙ্গানিন",
+        "c": "পিতল",
+        "d": "ইস্পাত"
+      },
+      "answer": "c",
+      "explanation": "পোটেনশিওমিটারে ব্যবহৃত জকি পিতলের তৈরি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "পোটেনশিওমিটারে ব্যবহৃত জকি → পিতলের তৈরি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_69",
+      "type": "single",
+      "question": "গ্যালভানোমিটারের তড়িৎ বর্তনীতে শান্ট ব্যবহারের উদ্দেশ্য কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিদ্যুৎ প্রবাহ কমানো",
+        "b": "বিভব পার্থক্য বাড়ানো",
+        "c": "বর্তনীর রোধ বাড়ানো",
+        "d": "তড়িচ্চালক শক্তি বাড়ানো"
+      },
+      "answer": "a",
+      "explanation": "গ্যালভানোমিটারের মধ্য দিয়ে বিদ্যুৎ প্রবাহ কমানোর জন্য শান্ট ব্যবহার করা হয়।",
+      "exam_tags": [
+        "MAT: 24-25",
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "গ্যালভানোমিটারের তড়িৎ বর্তনীতে শান্ট ব্যবহারের উদ্দেশ্য → বিদ্যুৎ প্রবাহ কমানো। [MAT: 24-25; 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_70",
+      "type": "multiple_completion",
+      "question": "ভোল্টমিটারের ক্ষেত্রে—",
+      "statements": [
+        "i. উচ্চ রোধ ব্যবহৃত হয়",
+        "ii. বর্তনীর মূল প্রবাহের প্রায় কোনো পরিবর্তন হয় না",
+        "iii. সমান্তরালে নিম্নমানের শান্ট যুক্ত থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ভোল্টমিটারে উচ্চ রোধ ব্যবহৃত হয়, ফলে বর্তনীর মূল প্রবাহের প্রায় কোনো পরিবর্তন হয় না; নিম্নমানের শান্ট ব্যবহৃত হয় অ্যামিটারে।",
+      "exam_tags": [
+        "MAT: 10-11"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "ভোল্টমিটারে → উচ্চ রোধ ব্যবহৃত হয়, বর্তনীর মূল প্রবাহের প্রায় কোনো পরিবর্তন হয় না। [MAT: 10-11]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_71",
+      "type": "single",
+      "question": "গ্যালভানোমিটারের সাথে সংযুক্ত শান্টের কোন মানের জন্য গ্যালভানোমিটারের প্রবাহ শূন্য হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "S = ∞ Ω",
+        "b": "S = G",
+        "c": "S = 0 Ω",
+        "d": "S = G/2"
+      },
+      "answer": "c",
+      "explanation": "শান্টের রোধ S = 0 Ω হলে সমস্ত প্রবাহ শান্ট দিয়ে যায় এবং গ্যালভানোমিটারের প্রবাহ শূন্য হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "গ্যালভানোমিটারের প্রবাহ শূন্য হয় যখন → S = 0 Ω.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_72",
+      "type": "single",
+      "question": "শান্ট হলো যন্ত্রের সাথে—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শ্রেণিতে যুক্ত নিম্নমানের রোধ",
+        "b": "সমান্তরালে যুক্ত নিম্নমানের রোধ",
+        "c": "সমান্তরালে যুক্ত উচ্চমানের রোধ",
+        "d": "শ্রেণিতে যুক্ত উচ্চমানের রোধ"
+      },
+      "answer": "b",
+      "explanation": "শান্ট হলো যন্ত্রের সাথে সমান্তরালে যুক্ত নিম্নমানের রোধ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "শান্ট হলো যন্ত্রের সাথে → সমান্তরালে যুক্ত নিম্নমানের রোধ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_73",
+      "type": "single",
+      "question": "অ্যামিটারের পাল্লা n গুণ বৃদ্ধির জন্য শান্টের সমীকরণ কোনটি? (r = অ্যামিটারের রোধ)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "S = r/(n + 1)",
+        "b": "S = r/(n − 1)",
+        "c": "S = (n − 1)r",
+        "d": "S = r/n"
+      },
+      "answer": "b",
+      "explanation": "অ্যামিটারের পাল্লা বৃদ্ধির সমীকরণ S = r/(n − 1)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "অ্যামিটারের পাল্লা বৃদ্ধির সমীকরণ → S = r/(n-1).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_74",
+      "type": "single",
+      "question": "অ্যামিটারকে বর্তনীর সাথে কোন সমবায়ে যুক্ত করতে হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমান্তরাল সমবায়ে",
+        "b": "মিশ্র সমবায়ে",
+        "c": "শ্রেণি সমবায়ে",
+        "d": "শান্টের সাথে শ্রেণিতে"
+      },
+      "answer": "c",
+      "explanation": "অ্যামিটারকে বর্তনীর সাথে শ্রেণি সমবায়ে যুক্ত করতে হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "অ্যামিটারকে বর্তনীর সাথে যে সমবায়ে যুক্ত করতে হয় → শ্রেণি সমবায়ে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_75",
+      "type": "single",
+      "question": "শান্টের রোধ অসীম হলে শান্টের মধ্য দিয়ে প্রবাহ কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অসীম",
+        "b": "শূন্য",
+        "c": "মূল প্রবাহের সমান",
+        "d": "মূল প্রবাহের অর্ধেক"
+      },
+      "answer": "b",
+      "explanation": "শান্টের রোধ অসীম হলে শান্টের মধ্য দিয়ে প্রবাহ শূন্য হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "শান্টের রোধ অসীম হলে → শান্টের প্রবাহ শূন্য হবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_76",
+      "type": "single",
+      "question": "অ্যামিটারের পাল্লা বাড়াতে হলে কোন ধরনের শান্ট সংযুক্ত করতে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উচ্চ রোধ, সমান্তরালে",
+        "b": "স্বল্প রোধ, সমান্তরালে",
+        "c": "স্বল্প রোধ, শ্রেণিতে",
+        "d": "উচ্চ রোধ, শ্রেণিতে"
+      },
+      "answer": "b",
+      "explanation": "অ্যামিটারের পাল্লা বাড়াতে স্বল্প রোধের শান্ট সমান্তরালে সংযুক্ত করতে হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "অ্যামিটারের পাল্লা বাড়াতে হলে যে ধরনের শান্ট সংযুক্ত করতে হবে → স্বল্প রোধ সমান্তরালে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_77",
+      "type": "single",
+      "question": "পরিবাহীর প্রস্থচ্ছেদের একক ক্ষেত্রফলের মধ্য দিয়ে প্রবাহিত তড়িৎ প্রবাহকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রবাহ ঘনত্ব",
+        "b": "তড়িৎ প্রবাহ",
+        "c": "পরিবাহীতা",
+        "d": "আপেক্ষিক রোধ"
+      },
+      "answer": "a",
+      "explanation": "প্রস্থচ্ছেদের একক ক্ষেত্রফলের মধ্য দিয়ে প্রবাহিত তড়িৎ প্রবাহকে প্রবাহ ঘনত্ব বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "পরিবাহীর প্রস্থচ্ছেদের একক ক্ষেত্রফলের মধ্যদিয়ে প্রবাহিত তড়িৎ প্রবাহকে বলে → প্রবাহ ঘনত্ব।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_78",
+      "type": "single",
+      "question": "তড়িৎকোষের সমান্তরাল সমবায়ে nR >> r হলে বর্তনীর প্রবাহ I_p কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "nE/R",
+        "b": "E/R",
+        "c": "E/r",
+        "d": "nE/r"
+      },
+      "answer": "b",
+      "explanation": "সমান্তরাল সমবায়ে nR >> r হলে বর্তনীর প্রবাহ I_p ≈ E/R।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "তড়িৎকোষের সমান্তরাল সমবায়ে nR>>r হলে বর্তনীর প্রবাহ, I_p → E/R.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_79",
+      "type": "single",
+      "question": "তামার রোধের তাপমাত্রা গুণাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4.3 × 10⁻³ °C⁻¹",
+        "b": "3.9 × 10⁻³ °C⁻¹",
+        "c": "4.5 × 10⁻³ °C⁻¹",
+        "d": "4.3 × 10⁻² °C⁻¹"
+      },
+      "answer": "a",
+      "explanation": "তামার রোধের তাপমাত্রা গুণাঙ্ক 4.3 × 10⁻³ °C⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "তামার রোধের তাপমাত্রা গুণাঙ্ক → 4.3 × 10⁻³ °C⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_80",
+      "type": "multiple_completion",
+      "question": "বিদ্যুৎ কোষের অভ্যন্তরীণ রোধ নির্ভর করে—",
+      "statements": [
+        "i. কোষের পাতদ্বয়ের মধ্যবর্তী দূরত্বের উপর",
+        "ii. কোষের অভ্যন্তরের তাপমাত্রার উপর",
+        "iii. সক্রিয় রাসায়নিক বস্তুর প্রকৃতির উপর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "কোষের অভ্যন্তরীণ রোধ সক্রিয় রাসায়নিক বস্তুর প্রকৃতি, পাতদ্বয়ের মধ্যবর্তী দূরত্ব, পাতদ্বয়ের আকার ও কোষের অভ্যন্তরের তাপমাত্রার উপর নির্ভর করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "বিদ্যুৎ কোষের অভ্যন্তরীণ রোধ যে বিষয়গুলোর উপর নির্ভর করে→ (১) সক্রিয় রাসায়নিক বস্তুর প্রকৃতি, (২) কোষের পাতদ্বয়ের মধ্যবর্তী দূরত্ব, (৩) পাতদ্বয়ের আকার (৪) কোষের অভ্যন্তরের তাপমাত্রা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_81",
+      "type": "multiple_completion",
+      "question": "AVO মিটার বা মাল্টিমিটার দিয়ে পরিমাপ করা যায়—",
+      "statements": [
+        "i. প্রবাহ",
+        "ii. বিভব পার্থক্য",
+        "iii. রোধ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "AVO মিটার বা মাল্টিমিটার প্রবাহ, বিভব পার্থক্য ও রোধ পরিমাপে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "AVO মিটার বা মাল্টিমিটার যেগুলো পরিমাপের জন্য ব্যবহৃত হয় → প্রবাহ, বিভব পার্থক্য, রোধ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_82",
+      "type": "single",
+      "question": "আদর্শ অ্যামিটারের রোধ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অসীম",
+        "b": "শূন্য",
+        "c": "1 Ω",
+        "d": "গ্যালভানোমিটারের রোধের সমান"
+      },
+      "answer": "b",
+      "explanation": "আদর্শ অ্যামিটারের রোধ শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "আদর্শ অ্যামিটারের রোধ → শূন্য।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_83",
+      "type": "single",
+      "question": "আদর্শ ভোল্টমিটারের রোধ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অসীম",
+        "b": "শূন্য",
+        "c": "1 Ω",
+        "d": "গ্যালভানোমিটারের রোধের সমান"
+      },
+      "answer": "a",
+      "explanation": "আদর্শ ভোল্টমিটারের রোধ অসীম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "আদর্শ ভোল্টমিটারের রোধ → অসীম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_84",
+      "type": "single",
+      "question": "শান্টের ব্যবহারিক প্রয়োগ দেখা যায় কোন যন্ত্রে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভোল্টমিটার",
+        "b": "পোটেনশিওমিটার",
+        "c": "মিটার ব্রিজ",
+        "d": "অ্যামিটার"
+      },
+      "answer": "d",
+      "explanation": "শান্টের ব্যবহারিক প্রয়োগ দেখা যায় অ্যামিটারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "শান্ট এর ব্যবহারিক প্রয়োগ দেখা যায় → অ্যামিটারে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_85",
+      "type": "single",
+      "question": "পোস্ট অফিস বক্সে কোন মানের তিনটি রোধ শ্রেণি সমবায়ে যুক্ত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1, 10, 100",
+        "b": "100, 1000, 10000",
+        "c": "10, 100, 1000",
+        "d": "10, 20, 50"
+      },
+      "answer": "c",
+      "explanation": "পোস্ট অফিস বক্সে 10, 100, 1000 মানের তিনটি রোধ শ্রেণি সমবায়ে যুক্ত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "পোস্ট অফিস বক্সে যে মানের তিনটি রোধ শ্রেণি সমবায়ে যুক্ত থাকে → 10, 100, 1000 মানের।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_86",
+      "type": "single",
+      "question": "শান্টের রোধ সম্পর্কে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সর্বদা শূন্য হয়",
+        "b": "সর্বদা অসীম হয়",
+        "c": "শূন্য বা অসীম হয় না",
+        "d": "গ্যালভানোমিটারের রোধের চেয়ে বেশি হয়"
+      },
+      "answer": "c",
+      "explanation": "শান্টের রোধ শূন্য বা অসীম হয় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "শান্টের রোধ → শূন্য বা অসীম হয় না।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_87",
+      "type": "single",
+      "question": "একই রকম দুটি কোষের সমান্তরাল সমবায়ের ক্ষেত্রে বর্তনীতে প্রবাহমাত্রার সূত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "I' = 2E/(R + 2r)",
+        "b": "I' = E/(2R + r)",
+        "c": "I' = 2E/(R + r)",
+        "d": "I' = 2E/(2R + r)"
+      },
+      "answer": "d",
+      "explanation": "দুটি কোষের সমান্তরাল সমবায়ে প্রবাহমাত্রা I' = 2E/(2R + r)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "একই রকম দুটি কোষের সমান্তরাল সমবায়ের ক্ষেত্রে বর্তনীতে প্রবাহমাত্রার সূত্র → I' = 2E/(2R+r).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_88",
+      "type": "single",
+      "question": "গ্যালভানোমিটারের ভেতর দিয়ে প্রবাহিত তড়িৎ শূন্য হবে, যখন এর সাথে সংযুক্ত শান্ট (S)-এর মান—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "S = ∞ Ω",
+        "b": "S = 1 Ω",
+        "c": "S = 0 Ω",
+        "d": "S = G"
+      },
+      "answer": "c",
+      "explanation": "শান্ট S = 0 Ω হলে গ্যালভানোমিটারের ভেতর দিয়ে প্রবাহিত তড়িৎ শূন্য হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "গ্যালভানোমিটারের ভেতরে দিয়ে প্রবাহিত তড়িৎ শূন্য হবে, যখন এর সাথে সংযুক্ত শান্ট (S)-এর মান → S = 0 Ω.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_89",
+      "type": "single",
+      "question": "ফিউজের গলনাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রায় 100°C",
+        "b": "প্রায় 600°C",
+        "c": "প্রায় 300°C",
+        "d": "প্রায় 1000°C"
+      },
+      "answer": "c",
+      "explanation": "ফিউজের গলনাঙ্ক প্রায় 300°C।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "ফিউজের গলনাঙ্ক → প্রায় 300°C.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_90",
+      "type": "single",
+      "question": "কোন ধাতুর তড়িৎ পরিবাহিতা সর্বোচ্চ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তামা",
+        "b": "সোনা",
+        "c": "অ্যালুমিনিয়াম",
+        "d": "রূপা"
+      },
+      "answer": "d",
+      "explanation": "রূপার তড়িৎ পরিবাহিতা সর্বোচ্চ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "যে ধাতুর তড়িৎ পরিবাহিতা সর্বোচ্চ → রূপা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_91",
+      "type": "single",
+      "question": "পারদ কোন তাপমাত্রার নিচে অতি পরিবাহিতা প্রদর্শন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4.2 K",
+        "b": "42 K",
+        "c": "77 K",
+        "d": "1.2 K"
+      },
+      "answer": "a",
+      "explanation": "পারদ 4.2 K তাপমাত্রার নিচে অতি পরিবাহিতা প্রদর্শন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "পারদ অতি পরিবাহিতা প্রদর্শন করে → 4.2 K তাপমাত্রার নিচে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_92",
+      "type": "single",
+      "question": "রিওস্ট্যাট হলো—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরিবর্তনশীল রোধ",
+        "b": "স্থির মানের রোধ",
+        "c": "পরিবর্তনশীল ধারক",
+        "d": "নিম্নমানের শান্ট রোধ"
+      },
+      "answer": "a",
+      "explanation": "রিওস্ট্যাট হলো পরিবর্তনশীল রোধ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "রিওস্ট্যাট হলো → পরিবর্তনশীল রোধ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_93",
+      "type": "multiple_completion",
+      "question": "জুলের ক্যালরিমিটারে ব্যবহৃত জার্মান সিলভারের তারের কুণ্ডলীতে থাকে—",
+      "statements": [
+        "i. জিংক",
+        "ii. নিকেল",
+        "iii. তামা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "জার্মান সিলভারে তামার সাথে জিংক ও নিকেল ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "জুলের ক্যালরিমিটারে ব্যবহৃত জার্মান সিলভারের তৈরি তারের কুণ্ডলীতে তামার সাথে ব্যবহার করা হয় → জিংক ও নিকেল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_94",
+      "type": "single",
+      "question": "কোন সূত্র ব্যবহার করে হুইটস্টোন ব্রিজ নীতি প্রতিপাদন করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জুলের সূত্র",
+        "b": "কুলম্বের সূত্র",
+        "c": "কির্শফের সূত্র",
+        "d": "ফ্যারাডের সূত্র"
+      },
+      "answer": "c",
+      "explanation": "কির্শফের সূত্র ব্যবহার করে হুইটস্টোন ব্রিজ নীতি প্রতিপাদন করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "যে সূত্র ব্যবহার করে হুইটস্টোন ব্রিজ নীতি প্রতিপাদন করা যায় → কির্শফের সূত্র।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_95",
+      "type": "single",
+      "question": "ভোল্টমিটার মূলত একটি উচ্চরোধবিশিষ্ট—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পোটেনশিওমিটার",
+        "b": "রিওস্ট্যাট",
+        "c": "মিটার ব্রিজ",
+        "d": "গ্যালভানোমিটার"
+      },
+      "answer": "d",
+      "explanation": "ভোল্টমিটার একটি উচ্চরোধবিশিষ্ট গ্যালভানোমিটার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "ভোল্টমিটার একটি উচ্চরোধবিশিষ্ট → গ্যালভানোমিটার।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_96",
+      "type": "single",
+      "question": "1 B.O.T Unit সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3.6 × 10³ J",
+        "b": "3.6 × 10⁶ J",
+        "c": "3.6 × 10⁵ J",
+        "d": "3.6 × 10⁷ J"
+      },
+      "answer": "b",
+      "explanation": "1 B.O.T Unit = 3.6 × 10⁶ J।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "1 B.O.T Unit সমান → 3.6 × 10⁶ J.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_97",
+      "type": "single",
+      "question": "কোন মতবাদের সাহায্যে বর্তনীতে উৎপন্ন তাপের ব্যাখ্যা করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইলেকট্রনীয় মতবাদ",
+        "b": "আণবিক গতিতত্ত্ব",
+        "c": "কোয়ান্টাম মতবাদ",
+        "d": "তরঙ্গ মতবাদ"
+      },
+      "answer": "a",
+      "explanation": "ইলেকট্রনীয় মতবাদের সাহায্যে বর্তনীতে উৎপন্ন তাপের ব্যাখ্যা করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "যে মতবাদের সাহায্যে বর্তনীতে উৎপন্ন তাপের ব্যাখ্যা করা যায় → ইলেকট্রনীয় মতবাদ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_98",
+      "type": "single",
+      "question": "CGS পদ্ধতিতে পরিবাহীতার একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ω",
+        "b": "Ω m",
+        "c": "Ω⁻¹",
+        "d": "Ω cm"
+      },
+      "answer": "c",
+      "explanation": "CGS পদ্ধতিতে পরিবাহীতার একক Ω⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "CGS পদ্ধতিতে পরিবাহীতার একক → Ω⁻¹.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_99",
+      "type": "single",
+      "question": "ফিউজ তারে সীসা ও টিনের অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "25 : 75",
+        "b": "75 : 25",
+        "c": "50 : 50",
+        "d": "60 : 40"
+      },
+      "answer": "b",
+      "explanation": "ফিউজ তারে সীসা ও টিনের অনুপাত 75 : 25।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "ফিউজ তারে সীসা ও টিনের অনুপাত → 75:25.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_100",
+      "type": "single",
+      "question": "বহিঃবর্তনীতে তড়িৎ প্রবাহের প্রচলিত অভিমুখ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উচ্চ বিভব হতে নিম্ন বিভবের দিকে",
+        "b": "নিম্ন বিভব হতে উচ্চ বিভবের দিকে",
+        "c": "ঋণাত্মক প্রান্ত হতে ধনাত্মক প্রান্তে",
+        "d": "সমবিভব রেখা বরাবর"
+      },
+      "answer": "a",
+      "explanation": "বহিঃবর্তনীতে তড়িৎ প্রবাহের প্রচলিত অভিমুখ উচ্চ বিভব হতে নিম্ন বিভবের দিকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "বহিঃবর্তনীতে তড়িৎ প্রবাহের প্রচলিত অভিমুখ হলো → উচ্চ বিভব হতে নিম্ন বিভবের দিকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_101",
+      "type": "single",
+      "question": "সর্বপ্রথম তড়িৎকোষ আবিষ্কার করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভোল্টা",
+        "b": "গ্যালভানি",
+        "c": "ফ্যারাডে",
+        "d": "ওহম"
+      },
+      "answer": "a",
+      "explanation": "সর্বপ্রথম তড়িৎকোষ আবিষ্কার করেন ভোল্টা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "সর্বপ্রথম তড়িৎকোষ আবিষ্কার করেন → ভোল্টা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_102",
+      "type": "single",
+      "question": "একটি আদর্শ ব্যাটারির অভ্যন্তরীণ রোধ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অসীম",
+        "b": "শূন্য",
+        "c": "1 Ω",
+        "d": "বহিঃবর্তনীর রোধের সমান"
+      },
+      "answer": "b",
+      "explanation": "একটি আদর্শ ব্যাটারির অভ্যন্তরীণ রোধ শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "একটি আদর্শ ব্যাটারীর অভ্যন্তরীণ রোধ → শূন্য।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_103",
+      "type": "single",
+      "question": "রোধের বিপরীত রাশি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আপেক্ষিক রোধ",
+        "b": "প্রবাহ ঘনত্ব",
+        "c": "পরিবাহীতা",
+        "d": "তড়িৎ প্রবাহ"
+      },
+      "answer": "c",
+      "explanation": "রোধের বিপরীত রাশি হলো পরিবাহীতা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "রোধের বিপরীত রাশি → পরিবাহীতা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_104",
+      "type": "single",
+      "question": "জটিল বর্তনীর ক্ষেত্রে কোন সূত্র প্রযোজ্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ও'মের সূত্র",
+        "b": "কির্শফের সূত্র",
+        "c": "জুলের সূত্র",
+        "d": "কুলম্বের সূত্র"
+      },
+      "answer": "b",
+      "explanation": "জটিল বর্তনীর ক্ষেত্রে কির্শফের সূত্র প্রযোজ্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "জটিল বর্তনীর ক্ষেত্রে প্রযোজ্য → কির্শফের সূত্র।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_105",
+      "type": "single",
+      "question": "একটি 100 W বাল্ব দিনে 5 ঘণ্টা করে 30 দিন জ্বালানো হলে ব্যবহৃত বৈদ্যুতিক শক্তির পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.5 kWh",
+        "b": "150 kWh",
+        "c": "15 kWh",
+        "d": "0.5 kWh"
+      },
+      "answer": "c",
+      "explanation": "t = 5 × 30 = 150 hr; W = Pt = 100 W × 150 h = 15000 Wh = 15 kWh।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "একটি 100 W বাল্ব দিনে ৫ ঘণ্টা করে ৩০ দিন জ্বালানো হলে, ব্যবহৃত বৈদ্যুতিক শক্তির পরিমাণ হয় → W = Pt = 100 × 150 = 15000 Wh = 15 kWh [∵ t = 5 × 30 = 150 hr]. [MAT: 25-26]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_106",
+      "type": "single",
+      "question": "কোনো পরিবাহীর রোধ 25 Ω। এর মধ্য দিয়ে 1 A প্রবাহ 2.5 মিনিটকাল প্রবাহিত হলে উৎপন্ন তাপ কত ক্যালরি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3750 cal",
+        "b": "900 cal",
+        "c": "15 cal",
+        "d": "9000 cal"
+      },
+      "answer": "b",
+      "explanation": "t = 2.5 × 60 = 150 s; H = 0.24 I²Rt = 0.24 × (1 A)² × 25 Ω × 150 s = 900 cal।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "কোনো পরিবাহীর রোধ 25 Ω । এর মধ্য দিয়ে 1 A প্রবাহ 2.5 মিনিটকাল প্রবাহিত হলে তাপ উৎপন্ন হবে → H = 0.24 I²Rt = 0.24 × (1A)² × 25 Ω × 150 s = 900 cal.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_107",
+      "type": "single",
+      "question": "100 ওয়াটের একটি বাল্ব প্রতিদিন 5 ঘণ্টা করে 30 দিন জ্বালানো হলে ব্যবহৃত বৈদ্যুতিক শক্তি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3 kWh",
+        "b": "15000 kWh",
+        "c": "1.5 kWh",
+        "d": "15 kWh"
+      },
+      "answer": "d",
+      "explanation": "P = 100 W = 0.1 kW; W = Pt = 0.1 × 5 × 30 = 15 kWh।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "যদি 100 ওয়াটের একটি বাল্ব প্রতিদিন 5 ঘণ্টা করে 30 দিন জ্বালানো হলে, বৈদ্যুতিক শক্তি ব্যবহৃত হয় → W = Pt = 0.1 × 5 × 30 = 15 kWh. [DAT: 20-21]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_108",
+      "type": "single",
+      "question": "5 Ω, 10 Ω ও 15 Ω রোধত্রয়কে শ্রেণি ও সমান্তরালে সাজালে তুল্যরোধ যথাক্রমে কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "30 Ω ও 2.727 Ω",
+        "b": "30 Ω ও 0.367 Ω",
+        "c": "2.727 Ω ও 30 Ω",
+        "d": "30 Ω ও 10 Ω"
+      },
+      "answer": "a",
+      "explanation": "R_s = 5 + 10 + 15 = 30 Ω; 1/R_p = 1/5 + 1/10 + 1/15 = 11/30 ⇒ R_p = 30/11 = 2.727 Ω।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "5 Ω, 10 Ω, 15 Ω রোধত্রয়কে শ্রেণি ও সমান্তরালে সাজালে তুল্যরোধ হবে → R_s = R₁ + R₂ + R₃ = (5 + 10 + 15) Ω = 30 Ω; 1/R_p = 1/R₁ + 1/R₂ + 1/R₃ ⇒ 1/R_P = 1/5 + 1/10 + 1/15; ∴ R_p = 2.727 Ω.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_109",
+      "type": "single",
+      "question": "একটি ধাতব রোধের উষ্ণতা 10°C হতে 100°C পর্যন্ত বৃদ্ধি পেলে এর রোধ 10% বাড়ে। ধাতুটির রোধের উষ্ণতা গুণাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.001°C⁻¹",
+        "b": "0.01°C⁻¹",
+        "c": "0.1°C⁻¹",
+        "d": "0.0001°C⁻¹"
+      },
+      "answer": "a",
+      "explanation": "R_θ = R₀(1 + αΔθ); রোধ 10% বাড়ে ⇒ R_θ = 1.1 R₀ ⇒ 1.1 = 1 + α(100 − 10) ⇒ 90α = 0.1 ∴ α ≈ 0.001°C⁻¹।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "একটি ধাতব রোধের উষ্ণতা 10°C হতে 100°C পর্যন্ত বৃদ্ধি পেলে এর রোধ 10% বাড়ে। ধাতুটির রোধের উষ্ণতা গুণাঙ্ক → R_θ = R₀(1 + αΔθ) রোধ 10% বাড়ে, R_θ = R₀ + R₀ × 10/100 = 1.1 R₀ ∴ 1.1 R₀ = R₀(1 + αΔθ) ⇒ 1.1 = 1 + α(100 - 10) ⇒ 90α = 0.1 ∴ α = 0.001°C⁻¹ [MAT: 16-17]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_110",
+      "type": "single",
+      "question": "6 Ω রোধের একটি তারকে টেনে তিনগুণ লম্বা করা হলে তারটির বর্তমান রোধ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "18 Ω",
+        "b": "54 Ω",
+        "c": "2 Ω",
+        "d": "162 Ω"
+      },
+      "answer": "b",
+      "explanation": "টেনে n গুণ লম্বা করলে আয়তন স্থির থাকায় R' = n²R = 3² × 6 = 54 Ω।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "6 Ω রোধের একটি তারকে টেনে তিনগুণ লম্বা করা হলে তারটির বর্তমান রোধ → R' = n²R [এখানে, n = যতগুণ লম্বা করা হয়] = 3² × 6 = 54 Ω.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_111",
+      "type": "single",
+      "question": "যখন কোষের অভ্যন্তরীণ রোধের তুলনায় বাইরের রোধ অনেক বেশি হয়, তখন কোষটি কী হিসেবে কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরিবর্তী কারেন্ট (AC) উৎস",
+        "b": "শান্ট রোধ",
+        "c": "ধারক",
+        "d": "ধ্রুব কারেন্ট উৎস"
+      },
+      "answer": "d",
+      "explanation": "কোষের অভ্যন্তরীণ রোধের তুলনায় বাইরের রোধ অনেক বেশি হলে কোষটি ধ্রুব কারেন্ট উৎস হিসেবে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "যখন কোষের অভ্যন্তরীণ রোধের তুলনায় বাইরের রোধ অনেক বেশি হয়, তখন কোষটি কাজ করে → ধ্রুব কারেন্ট উৎস হিসেবে।",
+        "section": "আপডেট ইনফো (তপন স্যার (একাদশ সংস্করণ- ২০২৬))",
+        "author": "তপন স্যার (একাদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_T01",
+      "type": "multiple_completion",
+      "question": "রোধ ও আপেক্ষিক রোধের নির্ভরশীলতা প্রসঙ্গে—",
+      "statements": [
+        "i. পরিবাহীর রোধ ৪টি বিষয়ের উপর নির্ভর করে",
+        "ii. আপেক্ষিক রোধ ২টি বিষয়ের উপর নির্ভর করে",
+        "iii. আপেক্ষিক রোধ তাপমাত্রা ও উপাদানের উপর নির্ভর করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "পরিবাহীর রোধ দৈর্ঘ্য, প্রস্থচ্ছেদের ক্ষেত্রফল, তাপমাত্রা ও উপাদান—এই ৪টি বিষয়ের উপর নির্ভর করে; আপেক্ষিক রোধ নির্ভর করে কেবল তাপমাত্রা ও উপাদান—এই ২টি বিষয়ের উপর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "পরিবাহীর রোধ নির্ভর করে ৪টি বিষয় (দৈর্ঘ্য, প্রস্থচ্ছেদের ক্ষেত্রফল, তাপমাত্রা, উপাদান) এর উপর, তবে আপেক্ষিক রোধ নির্ভর করে ২টি বিষয় (তাপমাত্রা, উপাদান) এর উপর।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_T02",
+      "type": "multiple_completion",
+      "question": "তাপমাত্রা বৃদ্ধি করলে—",
+      "statements": [
+        "i. পরিবাহীর পরিবাহিতা হ্রাস পায়",
+        "ii. অর্ধপরিবাহীর রোধ বৃদ্ধি পায়",
+        "iii. অর্ধপরিবাহীর পরিবাহিতা বৃদ্ধি পায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "তাপমাত্রা বৃদ্ধিতে পরিবাহীর রোধ বাড়ে ও পরিবাহিতা কমে; অর্ধপরিবাহীর রোধ কমে ও পরিবাহিতা বাড়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "তাপমাত্রা বৃদ্ধি করলে, পরিবাহীর রোধ বৃদ্ধি (↑) পায়, পরিবাহিতা হ্রাস (↓) পায়, অর্ধপরিবাহীর রোধ হ্রাস (↓) পায়, পরিবাহিতা বৃদ্ধি (↑) পায়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_T03",
+      "type": "multiple_completion",
+      "question": "তারের দৈর্ঘ্য বা প্রস্থচ্ছেদের ক্ষেত্রফল পরিবর্তন করলে—",
+      "statements": [
+        "i. তারের রোধ পরিবর্তিত হয়",
+        "ii. তারের আপেক্ষিক রোধ পরিবর্তিত হয়",
+        "iii. তারের আপেক্ষিক রোধ একই থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "দৈর্ঘ্য বা প্রস্থচ্ছেদের ক্ষেত্রফল পরিবর্তনে রোধ পরিবর্তিত হয়; কিন্তু আপেক্ষিক রোধ একই থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "তারের দৈর্ঘ্য বা প্রস্থচ্ছেদের ক্ষেত্রফল পরিবর্তন করলে রোধ পরিবর্তিত হয়; কিন্তু আপেক্ষিক রোধ একই থাকে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_T04",
+      "type": "multiple_completion",
+      "question": "কির্শফের সূত্র প্রসঙ্গে—",
+      "statements": [
+        "i. ১ম সূত্র চার্জের নিত্যতা নীতি মেনে চলে",
+        "ii. ২য় সূত্রকে জাংশন উপপাদ্য বলে",
+        "iii. ২য় সূত্রকে লুপ উপপাদ্য বলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কির্শফের ১ম সূত্র (কারেন্ট সূত্র/জাংশন উপপাদ্য) চার্জের নিত্যতা মানে; ২য় সূত্র (ভোল্টেজ সূত্র/লুপ উপপাদ্য) শক্তির নিত্যতা মানে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "কির্শফের ১ম সূত্র → চার্জের নিত্যতা নীতি মেনে চলে; ১ম সূত্র → কারেন্ট সূত্র বা জাংশন উপপাদ্য বা সংযোগ বিন্দু সূত্র। আর, কির্শফের ২য় সূত্র → শক্তির নিত্যতা নীতি মেনে চলে; ২য় সূত্র → বর্তনি সূত্র বা ভোল্টেজ সূত্র বা লুপ উপপাদ্য।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_T05",
+      "type": "multiple_completion",
+      "question": "বিভিন্ন পরিমাপক যন্ত্রের ব্যবহার প্রসঙ্গে—",
+      "statements": [
+        "i. মিটার ব্রিজ দ্বারা ছোট মানের বিদ্যুৎচালক শক্তি নির্ণয় করা হয়",
+        "ii. পোটেনশিওমিটার দ্বারা ছোট মানের বিভব পার্থক্য নির্ণয় করা হয়",
+        "iii. পোস্ট অফিস বক্স দ্বারা নিম্ন ও উচ্চ উভয় মানের অজানা রোধ নির্ণয় করা হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মিটার ব্রিজ → আপেক্ষিক রোধ নির্ণয়; পোটেনশিওমিটার → ছোট মানের বিভব পার্থক্য ও বিদ্যুৎচালক শক্তি নির্ণয়; পোস্ট অফিস বক্স → নিম্ন ও উচ্চ উভয় মানের অজানা রোধ নির্ণয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "মিটার ব্রিজ → আপেক্ষিক রোধ নির্ণয়; পোটেনশিওমিটার → ছোট মানের বিভব পার্থক্য ও বিদ্যুৎচালক শক্তি নির্ণয়; পোস্ট অফিস বক্স → নিম্ন ও উচ্চ উভয় মানের অজানা রোধ নির্ণয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_T06",
+      "type": "multiple_completion",
+      "question": "পোটেনশিওমিটার ও মিটার ব্রিজ প্রসঙ্গে—",
+      "statements": [
+        "i. পোটেনশিওমিটারে ম্যাঙ্গানিন বা কন্সট্যান্টানের ১০টি তার ব্যবহৃত হয়",
+        "ii. পোটেনশিওমিটারে ব্যবহৃত জকি পিতলের তৈরি",
+        "iii. মিটার ব্রিজে ব্যবহৃত পাত অ্যালুমিনিয়ামের তৈরি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "পোটেনশিওমিটারে ম্যাঙ্গানিন বা কন্সট্যান্টানের ১০টি তার ও পিতলের জকি ব্যবহৃত হয়; মিটার ব্রিজে তামার পাত ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "পোটেনশিওমিটারে ব্যবহৃত তার → ম্যাঙ্গানিন বা কন্সট্যান্টানের (১০টি), ব্যবহৃত জকি → পিতলের তৈরি; মিটার ব্রিজে ব্যবহৃত পাত → তামার পাত।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch03_T07",
+      "type": "multiple_completion",
+      "question": "40W ও 60W এর দুটি বাল্বের ক্ষেত্রে—",
+      "statements": [
+        "i. শ্রেণিতে যুক্ত করলে 60W এর বাল্ব বেশি উজ্জ্বল হয়",
+        "ii. সমান্তরালে যুক্ত করলে 60W এর বাল্ব বেশি উজ্জ্বল হয়",
+        "iii. শ্রেণিতে যুক্ত করলে 40W এর বাল্ব বেশি উজ্জ্বল হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সমান্তরালে যুক্ত করলে 60W এর বাল্বের উজ্জ্বলতা বেশি হয়, কিন্তু শ্রেণিতে যুক্ত করলে 40W এর বাল্ব (বেশি রোধ) বেশি উজ্জ্বল আলো দেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "40W ও 60W এর দুটি বাল্ব সমান্তরালে যুক্ত করলে 60W এর বাল্বের উজ্জ্বলতা বেশি হয় কিন্তু শ্রেণিতে যুক্ত করলে 40W এর বাল্ব বেশি উজ্জ্বল আলো দিবে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

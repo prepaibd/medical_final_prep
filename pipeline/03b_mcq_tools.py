@@ -128,7 +128,7 @@ ASCII_FORMULA_RE = re.compile(
     r"(?:[A-Za-z\)\]]_[0-9]|10\^[\(\-\+]?[0-9]|[A-Za-z0-9\)]\^[0-9\+\-])"
 )
 AUTHOR_IN_STEM_RE = re.compile(
-    r"(?:স্যারের\s*মতে|হাজারী\s*স্যার|কবীর\s*স্যার|গুহ\s*স্যার|লিংকন\s*স্যার|হাসান\s*স্যার|আজমল\s*স্যার|ইসহাক\s*স্যার|তপন\s*স্যার)"
+    r"(?:স্যারের\s*মতে|হাজারী\s*স্যার|কবীর\s*স্যার|গুহ\s*স্যার|লিংকন\s*স্যার|হাসান\s*স্যার|আজমল\s*স্যার|ইসহাক\s*স্যার|তপন\s*স্যার|প্রামাণিক\s*স্যার)"
 )
 NUM_TOKEN_RE = re.compile(r"[-–−]?\d+(?:\.\d+)?(?:\s*[×x]\s*10[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻]+)?")
 
@@ -143,26 +143,55 @@ def norm_strict(text: str) -> str:
 
 
 def norm_match(text: str) -> str:
-    """Chemistry-friendly normalizer for KEY? / DISTRACTOR? substring matching."""
+    """Chemistry/Physics-friendly normalizer for KEY? / DISTRACTOR? substring matching."""
     t = unicodedata.normalize("NFC", text or "").translate(BN_TO_ASCII)
     t = t.replace("–", "-").replace("−", "-").replace("×", "x").replace("·", ".")
     t = t.lower()
-    # Normalize common chemistry unit synonyms before stripping whitespace
+    # Normalize common chemistry & physics unit synonyms before stripping whitespace
     unit_subs = [
         (r"\bmol\s*/\s*l\b", "moll⁻¹"),
-        (r"\bmol\s*dm⁻³\b", "moll⁻¹"),
-        (r"\bmol\s*/\s*dm³\b", "moll⁻¹"),
-        (r"\bmol\s*l⁻¹\b", "moll⁻¹"),
+        (r"\bmol\s*dm⁻³", "moll⁻¹"),
+        (r"\bmol\s*/\s*dm³", "moll⁻¹"),
+        (r"\bmol\s*l⁻¹", "moll⁻¹"),
         (r"\bg\s*/\s*l\b", "gl⁻¹"),
-        (r"\bg\s*dm⁻³\b", "gl⁻¹"),
-        (r"\bg\s*l⁻¹\b", "gl⁻¹"),
+        (r"\bg\s*dm⁻³", "gl⁻¹"),
+        (r"\bg\s*l⁻¹", "gl⁻¹"),
         (r"\bg\s*/\s*mol\b", "gmol⁻¹"),
-        (r"\bg\.?\s*mol⁻¹\b", "gmol⁻¹"),
+        (r"\bg\.?\s*mol⁻¹", "gmol⁻¹"),
         (r"\bmolar\b", "m"),
         (r"মোলার", "m"),
         (r"\bgm\b", "g"),
-        (r"\bcm³\b", "ml"),
+        (r"\bcm³", "ml"),
         (r"মিঃ?\s*লিঃ?", "ml"),
+        (r"\bm\s*/\s*s²", "ms⁻²"),
+        (r"\bm\s*/\s*s\b", "ms⁻¹"),
+        (r"\bkm\s*/\s*h\b", "kmh⁻¹"),
+        (r"\brad\s*/\s*s\b", "rads⁻¹"),
+        (r"\bkg\s*/\s*m³", "kgm⁻³"),
+        (r"\bn\s*/\s*m²", "nm⁻²"),
+        (r"\bn\s*/\s*m\b", "nm⁻¹"),
+        (r"\bw\s*/\s*m²", "wm⁻²"),
+        (r"\bv\s*/\s*m\b", "vm⁻¹"),
+        (r"\ba\s*/\s*m\b", "am⁻¹"),
+        (r"\bj\s*/\s*s\b", "js⁻¹"),
+        (r"\bj\s*/\s*c\b", "jc⁻¹"),
+        (r"\bn\s*/\s*c\b", "nc⁻¹"),
+        (r"\bc\s*/\s*s\b", "cs⁻¹"),
+        (r"\bsec⁻¹", "s⁻¹"),
+        (r"\bsec\b", "s"),
+        (r"সেঃ?\s*মিঃ?|সে\.মি\.|সেমি", "cm"),
+        (r"(?<=\d)\s*মিটার\b|(?<=\d)\s*মিঃ", "m"),
+        (r"(?<=\d)\s*সেকেন্ড\b|(?<=\d)\s*সেঃ", "s"),
+        (r"(?<=\d)\s*কেজি\b", "kg"),
+        (r"(?<=\d)\s*জুল\b", "j"),
+        (r"(?<=\d)\s*নিউটন\b", "n"),
+        (r"(?<=\d)\s*ওয়াট\b", "w"),
+        (r"(?<=\d)\s*হার্জ\b", "hz"),
+        (r"(?<=\d)\s*ওহম\b", "ω"),
+        (r"(?<=\d)\s*ভোল্ট\b", "v"),
+        (r"(?<=\d)\s*অ্যাম্পিয়ার\b", "a"),
+        (r"(?<=\d)\s*কুলম্ব\b", "c"),
+        (r"(?<=\d)\s*প্যাসকেল\b", "pa"),
     ]
     for pat, rep in unit_subs:
         t = re.sub(pat, rep, t)

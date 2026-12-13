@@ -1,0 +1,3534 @@
+{
+  "chapter_id": "paper2_ch07",
+  "subject_id": "physics",
+  "subject_name": "পদার্থবিজ্ঞান",
+  "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+  "chapter_no": 7,
+  "chapter_title": "ভৌত আলোকবিজ্ঞান",
+  "reference_book": "ইসহাক স্যার",
+  "questions": [
+    {
+      "id": "physics_paper2_ch07_01",
+      "type": "single",
+      "question": "আলোর বর্ণের ভিন্নতা কোন রাশির পার্থক্যের কারণে ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তরঙ্গদৈর্ঘ্য",
+        "b": "বিস্তার",
+        "c": "দশা",
+        "d": "তীব্রতা"
+      },
+      "answer": "a",
+      "explanation": "তরঙ্গদৈর্ঘ্যের পার্থক্যের কারণেই আলোর বর্ণের ভিন্নতা দেখা যায়।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "আলোর বর্ণের ভিন্নতা যে পার্থক্যের কারণে ঘটে, তা হলো → তরঙ্গদৈর্ঘ্য। [MAT: 25-26]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_02",
+      "type": "single",
+      "question": "একটি শব্দ তরঙ্গ এক মাধ্যম হতে অন্য মাধ্যমে প্রবেশ করলে কোনগুলো পরিবর্তিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কম্পাঙ্ক ও বেগ",
+        "b": "তরঙ্গদৈর্ঘ্য ও বেগ",
+        "c": "কম্পাঙ্ক ও তরঙ্গদৈর্ঘ্য",
+        "d": "বিস্তার ও কম্পাঙ্ক"
+      },
+      "answer": "b",
+      "explanation": "শব্দ তরঙ্গ এক মাধ্যম থেকে অন্য মাধ্যমে প্রবেশ করলে এর তরঙ্গদৈর্ঘ্য ও বেগ পরিবর্তিত হয়, তবে কম্পাঙ্ক অপরিবর্তিত থাকে।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "একটি শব্দ তরঙ্গ এক মাধ্যম হতে অন্য মাধ্যমে প্রবেশ করলে পরিবর্তিত হয় → তরঙ্গ দৈর্ঘ্য ও বেগ। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_03",
+      "type": "single",
+      "question": "চিড়ের মধ্য দিয়ে আলো বেঁকে যাওয়ার ঘটনা কোন তত্ত্বের সাহায্যে ব্যাখ্যা করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কণিকা তত্ত্ব",
+        "b": "কোয়ান্টাম তত্ত্ব",
+        "c": "তরঙ্গ তত্ত্ব",
+        "d": "আপেক্ষিকতা তত্ত্ব"
+      },
+      "answer": "c",
+      "explanation": "চিড়ের মধ্য দিয়ে আলোর বেঁকে যাওয়া (অপবর্তন) আলোর তরঙ্গ তত্ত্ব দ্বারা ব্যাখ্যা করা যায়।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "চিড়ের মধ্য দিয়ে আলো বেঁকে যাওয়ার ঘটনা ব্যাখ্যা করা যায় → তরঙ্গ তত্ত্ব দ্বারা। [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_04",
+      "type": "multiple_completion",
+      "question": "তড়িৎ চুম্বকীয় তরঙ্গের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. মাইক্রোওয়েভ",
+        "ii. গামা রশ্মি",
+        "iii. শব্দ তরঙ্গ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "বেতার, মাইক্রোওয়েভ, IR, দৃশ্যমান আলো, UV, X-ray, γ-ray ও মহাজাগতিক রশ্মি হলো তড়িৎ চুম্বকীয় তরঙ্গ; শব্দ তরঙ্গ তড়িৎ চুম্বকীয় তরঙ্গ নয়।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "তড়িৎ চুম্বকীয় তরঙ্গ → বেতার, মাইক্রোওয়েভ, IR, দৃশ্যমান আলো, UV, X-ray, γ-ray, মহাজাগতিক রশ্মি। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_05",
+      "type": "single",
+      "question": "দৃশ্যমান আলোর মধ্যে কোন বর্ণের আলোর তরঙ্গদৈর্ঘ্য সবচেয়ে কম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাল",
+        "b": "সবুজ",
+        "c": "হলুদ",
+        "d": "বেগুনি"
+      },
+      "answer": "d",
+      "explanation": "দৃশ্যমান আলোর বর্ণালির মধ্যে বেগুনি আলোর তরঙ্গদৈর্ঘ্য সবচেয়ে কম।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "দৃশ্যমান আলোর মধ্যে তরঙ্গদৈর্ঘ্য সবচেয়ে কম → বেগুনি আলোর। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_06",
+      "type": "multiple_completion",
+      "question": "মাইক্রোওয়েভ ব্যবহৃত হয়—",
+      "statements": [
+        "i. রাডারে",
+        "ii. নৌ ও বিমান চালনায়",
+        "iii. জীবাণুমুক্তকরণে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "মাইক্রোওয়েভ রাডারে, নৌ ও বিমান চালনায় এবং রেডিও যোগাযোগে ব্যবহৃত হয়।",
+      "exam_tags": [
+        "DAT: 21-22",
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "মাইক্রোওয়েভ ব্যবহৃত হয় → রাডারে, নৌ ও বিমান চালনায়, রেডিও যোগাযোগ। [DAT: 21-22; MAT: 15-16]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_07",
+      "type": "single",
+      "question": "অন্ধকারে ছবি তোলার জন্য ক্যামেরায় কোন রশ্মি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অতিবেগুনি রশ্মি",
+        "b": "ইনফ্রারেড রশ্মি",
+        "c": "এক্স-রে",
+        "d": "গামা রশ্মি"
+      },
+      "answer": "b",
+      "explanation": "অন্ধকারে ছবি তোলার জন্য ক্যামেরায় ইনফ্রারেড রশ্মি ব্যবহৃত হয়।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "অন্ধকারে ছবি তোলার জন্য ক্যামেরায় রশ্মি ব্যবহৃত হয় → ইনফ্রারেড রশ্মি। [DAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_08",
+      "type": "single",
+      "question": "'LASER'-এর পূর্ণরূপ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Light Amplification by Spontaneous Emission of Radiation",
+        "b": "Light Absorption by Stimulated Emission of Radiation",
+        "c": "Light Amplification by Stimulated Emission of Radiation",
+        "d": "Light Amplification by Simulated Emission of Radiation"
+      },
+      "answer": "c",
+      "explanation": "LASER-এর পূর্ণরূপ হলো Light Amplification by Stimulated Emission of Radiation।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "'LASER' এর পূর্ণ রূপ → Light Amplification by Stimulated Emission of Radiation. [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_09",
+      "type": "single",
+      "question": "শূন্যে আলোর বেগ কত meter/second?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "299 792 485",
+        "b": "299 729 458",
+        "c": "298 792 458",
+        "d": "299 792 458"
+      },
+      "answer": "d",
+      "explanation": "শূন্য মাধ্যমে আলোর বেগ 299 792 458 meter/second।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "শূন্যে আলোর গতি হচ্ছে ______ meter/second. → 299 792 458. [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_10",
+      "type": "single",
+      "question": "এক আলোকবর্ষ সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "9.4 × 10¹² km",
+        "b": "9.4 × 10¹² m",
+        "c": "9.4 × 10¹⁵ km",
+        "d": "9.4 × 10¹⁰ km"
+      },
+      "answer": "a",
+      "explanation": "এক আলোকবর্ষের মান হলো 9.4 × 10¹² km।",
+      "exam_tags": [
+        "DAT: 19-20",
+        "MAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "এক আলোকবর্ষ → 9.4 × 10¹²km. [DAT: 19-20; MAT: 09-10]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_11",
+      "type": "single",
+      "question": "'আলোর তরঙ্গ তত্ত্ব' কে প্রদান করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউটন",
+        "b": "ক্রিশ্চিয়ান্‌স হাইগেন্‌স",
+        "c": "ম্যাক্সওয়েল",
+        "d": "ম্যাক্স প্ল্যাঙ্ক"
+      },
+      "answer": "b",
+      "explanation": "বিজ্ঞানী ক্রিশ্চিয়ান্‌স হাইগেন্‌স আলোর তরঙ্গ তত্ত্ব প্রদান করেন।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "'আলোর তরঙ্গ তত্ত্ব' প্রদান করেন → ক্রিশ্চিয়ান্‌স হাইগেন্‌স। [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_12",
+      "type": "single",
+      "question": "শরীরের ব্যথা-বেদনা উপশমে কোন রশ্মি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অতিবেগুনি রশ্মি",
+        "b": "গামা রশ্মি",
+        "c": "অবলোহিত রশ্মি",
+        "d": "এক্স-রে"
+      },
+      "answer": "c",
+      "explanation": "শরীরের ব্যথা-বেদনা উপশমে অবলোহিত রশ্মি ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "শরীরের ব্যথা-বেদনা উপশমে ব্যবহৃত হয় → অবলোহিত রশ্মি। [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_13",
+      "type": "multiple_completion",
+      "question": "অবলোহিত রশ্মি ব্যবহৃত হয়—",
+      "statements": [
+        "i. মাংসপেশির ব্যথা ও টানের চিকিৎসায়",
+        "ii. নাইট গগলস ও কুয়াশায় ছবি তুলতে",
+        "iii. সৌরচুল্লি ও সৌর হিটারে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "অবলোহিত রশ্মি মাংসপেশির ব্যথা ও টানের চিকিৎসায়, নাইট গগলস, অন্ধকার/কুয়াশায় ছবি তুলতে, আবহাওয়ার পূর্বাভাস দিতে এবং সৌরচুল্লি ও সৌর হিটারে ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "অবলোহিত রশ্মির ব্যবহার → মাংসপেশির ব্যথা ও টানের চিকিৎসায়, নাইট গগলস, অন্ধকার/ কুয়াশায় ছবি তুলতে, আবহাওয়ার পূর্বাভাস দিতে, সৌরচুল্লি ও সৌর হিটারে। [MAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_14",
+      "type": "single",
+      "question": "ইনফ্রারেড আলোর তরঙ্গদৈর্ঘ্যের পাল্লা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻³ m - 4 × 10⁻⁷ m",
+        "b": "10⁻¹ m - 10⁻³ m",
+        "c": "10⁻⁷ m - 10⁻¹⁰ m",
+        "d": "10⁻¹⁰ m - 10⁻¹⁴ m"
+      },
+      "answer": "a",
+      "explanation": "ইনফ্রারেড আলোর তরঙ্গদৈর্ঘ্য 10⁻³ m থেকে 4 × 10⁻⁷ m পর্যন্ত।",
+      "exam_tags": [
+        "MAT: 14-15"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "ইনফ্রারেড আলোর তরঙ্গদৈর্ঘ্য → 10⁻³m - 4 × 10⁻⁷m. [MAT: 14-15]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_15",
+      "type": "single",
+      "question": "বেতার তরঙ্গের তরঙ্গদৈর্ঘ্যের বিস্তৃতি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻⁸ থেকে 10⁻¹¹ m",
+        "b": "10⁻⁴ থেকে 5 × 10⁴ m",
+        "c": "4 × 10⁻⁷ থেকে 7 × 10⁻⁷ m",
+        "d": "10⁻¹¹ থেকে 10⁻¹⁴ m"
+      },
+      "answer": "b",
+      "explanation": "বেতার তরঙ্গের দৈর্ঘ্য 10⁻⁴ থেকে 5 × 10⁴ m পর্যন্ত বিস্তৃত।",
+      "exam_tags": [
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "বেতার তরঙ্গের দৈর্ঘ্য → 10⁻⁴ থেকে 5 × 10⁴m . [DAT: 10-11]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_16",
+      "type": "single",
+      "question": "আলোর বেগ (v) এবং মাধ্যমের পরাবৈদ্যুতিক ধ্রুবকের (ε) মধ্যকার সঠিক সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "v_a/v_b = √(ε_a)/√(ε_b)",
+        "b": "v_a/v_b = ε_b/ε_a",
+        "c": "v_a/v_b = √(ε_b)/√(ε_a)",
+        "d": "v_a/v_b = (ε_b)²/(ε_a)²"
+      },
+      "answer": "c",
+      "explanation": "a ও b মাধ্যমে আলোর বেগ ও পরাবৈদ্যুতিক ধ্রুবকের মধ্যকার সম্পর্ক হলো v_a/v_b = √(ε_b)/√(ε_a)।",
+      "exam_tags": [
+        "MAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "আলোর বেগ এবং একটি মাধ্যমের পরাবৈদ্যুতিক ধ্রুবকের মধ্যকার সম্পর্ক → v_a/v_b = √(ε_b)/√(ε_a). [MAT: 09-10]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_17",
+      "type": "single",
+      "question": "10⁻¹ m থেকে 10⁻³ m কোন তরঙ্গের তরঙ্গদৈর্ঘ্যের পাল্লা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অতিবেগুনি রশ্মির",
+        "b": "গামা রশ্মির",
+        "c": "এক্স-রের",
+        "d": "মাইক্রোওয়েভ তরঙ্গের"
+      },
+      "answer": "d",
+      "explanation": "10⁻¹ m থেকে 10⁻³ m হলো মাইক্রোওয়েভ তরঙ্গের তরঙ্গদৈর্ঘ্য।",
+      "exam_tags": [
+        "DAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "তরঙ্গ দৈর্ঘ্য 10⁻¹ থেকে 10⁻³m → মাইক্রোওয়েভ তরঙ্গের। [DAT: 09-10]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_18",
+      "type": "single",
+      "question": "একটি তরঙ্গমুখে কণাগুলোর মধ্যে দশা পার্থক্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0°",
+        "b": "90°",
+        "c": "180°",
+        "d": "360°"
+      },
+      "answer": "a",
+      "explanation": "একটি তরঙ্গমুখে অবস্থিত প্রতিটি কণার দশা একই থাকে, তাই কণাগুলোর মধ্যে দশা পার্থক্য 0°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "একটি তরঙ্গমুখে কণাগুলোর মধ্যে দশা পার্থক্য → 0°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_19",
+      "type": "single",
+      "question": "পয়েন্টিং ভেক্টর S⃗ নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "H⃗ × E⃗",
+        "b": "E⃗ × H⃗",
+        "c": "E⃗ ⋅ H⃗",
+        "d": "E⃗ / H⃗"
+      },
+      "answer": "b",
+      "explanation": "পয়েন্টিং ভেক্টর S⃗ হলো তড়িৎক্ষেত্র E⃗ ও চুম্বকীয় তীব্রতা H⃗-এর ভেক্টর গুণফল, অর্থাৎ S⃗ = E⃗ × H⃗।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "পয়েন্টিং ভেক্টর S⃗ হলো → E⃗ × H⃗.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_20",
+      "type": "single",
+      "question": "E⃗ এবং H⃗ প্রত্যেকের সাথে তাড়িতচৌম্বক তরঙ্গের বেগ কত কোণে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0°",
+        "b": "45°",
+        "c": "90°",
+        "d": "180°"
+      },
+      "answer": "c",
+      "explanation": "তাড়িতচৌম্বক তরঙ্গের বেগ E⃗ এবং H⃗ উভয়ের সাথেই লম্বভাবে অর্থাৎ 90° কোণে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "E⃗ এবং H⃗ প্রত্যেকের সাথে তাড়িতচৌম্বক তরঙ্গের বেগ → 90° কোণে থাকে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_21",
+      "type": "single",
+      "question": "আলোক তরঙ্গ প্রবাহের জন্য নিচের কোন শর্তটি প্রযোজ্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কঠিন মাধ্যম প্রয়োজন হয়",
+        "b": "তরল মাধ্যম প্রয়োজন হয়",
+        "c": "বায়বীয় মাধ্যম প্রয়োজন হয়",
+        "d": "মাধ্যম প্রয়োজন হয় না"
+      },
+      "answer": "d",
+      "explanation": "আলোক তরঙ্গ একটি তড়িৎ চুম্বকীয় তরঙ্গ হওয়ায় এর প্রবাহের জন্য কোনো মাধ্যম প্রয়োজন হয় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "আলোক তরঙ্গ প্রবাহের জন্য → মাধ্যম প্রয়োজন হয় না।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_22",
+      "type": "single",
+      "question": "আলোর কোয়ান্টার নাম কে দেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাক্স প্ল্যাঙ্ক",
+        "b": "নিউটন",
+        "c": "হাইগেনস",
+        "d": "ম্যাক্সওয়েল"
+      },
+      "answer": "a",
+      "explanation": "বিজ্ঞানী ম্যাক্স প্ল্যাঙ্ক আলোর কোয়ান্টার নাম দেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "আলোর কোয়ান্টার নাম দেন → ম্যাক্স প্ল্যাঙ্ক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_23",
+      "type": "multiple_completion",
+      "question": "√(μ₀ ε₀) সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. এর মাত্রা [L⁻¹T]",
+        "ii. এর মাত্রা [LT⁻¹]",
+        "iii. এর একক m⁻¹s"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "√(μ₀ ε₀) = 1/c হওয়ায় এর মাত্রা [L⁻¹T] এবং একক m⁻¹s।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "√(μ₀ ε₀) এর মাত্রা → [L⁻¹T], একক → m⁻¹s.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_24",
+      "type": "single",
+      "question": "শূন্য মাধ্যমে আলোর বেগ c হলে কোন সম্পর্কটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "c = √(ε₀μ₀)",
+        "b": "c = 1/(ε₀μ₀)",
+        "c": "c = 1/√(ε₀μ₀)",
+        "d": "c = √(μ₀/ε₀)"
+      },
+      "answer": "c",
+      "explanation": "শূন্য মাধ্যমে আলোর বেগ c = 1/√(ε₀μ₀)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "শূন্য মাধ্যমের আলোর বেগ c হলে, → c = 1/√(ε₀μ₀).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_25",
+      "type": "single",
+      "question": "আলোর কণিকা তত্ত্বের প্রবর্তক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইগেনস",
+        "b": "ম্যাক্সওয়েল",
+        "c": "টমাস ইয়ং",
+        "d": "নিউটন"
+      },
+      "answer": "d",
+      "explanation": "বিজ্ঞানী নিউটন আলোর কণিকা তত্ত্বের প্রবর্তক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "আলোর কণিকা তত্ত্বের প্রবর্তক → নিউটন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_26",
+      "type": "single",
+      "question": "দৃশ্যমান বর্ণালির তরঙ্গদৈর্ঘ্যের বিস্তৃতি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4000 Å হতে 8000 Å",
+        "b": "1000 Å হতে 4000 Å",
+        "c": "8000 Å হতে 12000 Å",
+        "d": "2000 Å হতে 6000 Å"
+      },
+      "answer": "a",
+      "explanation": "দৃশ্যমান বর্ণালির তরঙ্গদৈর্ঘ্যের বিস্তৃতি 4000 Å হতে 8000 Å পর্যন্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "দৃশ্যমান বর্ণালীর তরঙ্গদৈর্ঘ্যের বিস্তৃতি → 4000 Å হতে 8000 Å পর্যন্ত।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_27",
+      "type": "single",
+      "question": "ওজোন (Ozone) স্তর কোন বিকিরণ শোষণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেতার তরঙ্গ",
+        "b": "অতিবেগুনি তরঙ্গ",
+        "c": "মাইক্রোওয়েভ তরঙ্গ",
+        "d": "অবলোহিত তরঙ্গ"
+      },
+      "answer": "b",
+      "explanation": "বায়ুমণ্ডলের ওজোন স্তর সূর্য থেকে আগত ক্ষতিকর অতিবেগুনি তরঙ্গ শোষণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "ওজোন (Ozone) স্তর যে বিকিরণ শোষণ করে → অতিবেগুনি তরঙ্গ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_28",
+      "type": "single",
+      "question": "একটি একবর্ণী রশ্মিগুচ্ছ ঘন মাধ্যম থেকে লঘু মাধ্যমে গেলে আলোর ক্ষেত্রে কী ঘটবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেগ কমবে",
+        "b": "বেগ অপরিবর্তিত থাকবে",
+        "c": "বেগ বাড়বে",
+        "d": "কম্পাঙ্ক বাড়বে"
+      },
+      "answer": "c",
+      "explanation": "আলোক রশ্মি ঘন মাধ্যম থেকে লঘু মাধ্যমে প্রবেশ করলে এর বেগ বেড়ে যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "একটি একবর্ণী রশ্মিগুচ্ছ ঘন মাধ্যম থেকে লঘু মাধ্যমে গেল। ফলে আলোর → বেগ বাড়বে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_29",
+      "type": "single",
+      "question": "পৃথিবীর চারপাশে বায়ুমণ্ডল না থাকলে পৃথিবী থেকে আকাশের রং কেমন দেখাত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নীল",
+        "b": "সাদা",
+        "c": "বেগুনি",
+        "d": "কালো"
+      },
+      "answer": "d",
+      "explanation": "বায়ুমণ্ডল না থাকলে আলোর বিক্ষেপণ হতো না, ফলে আকাশের রং কালো দেখা যেত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "পৃথিবীর চারপাশে যদি বায়ুমণ্ডল না থাকতো, তাহলে পৃথিবী থেকে আকাশের রং → কালো দেখা যেতো।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_30",
+      "type": "single",
+      "question": "বৃষ্টির দিনে পানির ওপর তেলের পাতলা ফিল্ম সুন্দর রং দেখায় কোন ঘটনার কারণে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যতিচার",
+        "b": "সমবর্তন",
+        "c": "বিচ্ছুরণ",
+        "d": "বিক্ষেপণ"
+      },
+      "answer": "a",
+      "explanation": "পানির ওপর তেলের পাতলা ফিল্মে আলোর ব্যতিচারের কারণে বিভিন্ন সুন্দর রং দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "বৃষ্টির দিনে পানির ওপর তেলের পাতলা ফিল্ম সুন্দর সুন্দর রং দেখায়। এর কারণ → ব্যতিচার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_31",
+      "type": "single",
+      "question": "বিজ্ঞানী ম্যাক্সওয়েল কোন তত্ত্ব প্রদান করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কণিকা তত্ত্ব",
+        "b": "তড়িৎ চুম্বকীয় তত্ত্ব",
+        "c": "তরঙ্গ তত্ত্ব",
+        "d": "কোয়ান্টাম তত্ত্ব"
+      },
+      "answer": "b",
+      "explanation": "ম্যাক্সওয়েল আলোর তড়িৎ চুম্বকীয় তত্ত্ব প্রদান করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "ম্যাক্সওয়েল প্রদান করেন → তড়িৎ চুম্বকীয় তত্ত্ব।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_32",
+      "type": "single",
+      "question": "আলোর তরঙ্গমুখ উৎসের কাছাকাছি হলে তরঙ্গমুখের প্রকৃতি কীরূপ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমতল",
+        "b": "বেলনাকার",
+        "c": "গোলকীয়",
+        "d": "উপবৃত্তাকার"
+      },
+      "answer": "c",
+      "explanation": "বিন্দু উৎসের কাছাকাছি অবস্থানে আলোর তরঙ্গমুখ গোলকীয় প্রকৃতির হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "আলোর তরঙ্গমুখ উৎসের কাছাকাছি হলে তরঙ্গমুখের প্রকৃতি হবে → গোলকীয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_33",
+      "type": "single",
+      "question": "বহু দূরের উৎস থেকে আগত তরঙ্গমুখ কীরূপ হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গোলকীয়",
+        "b": "বেলনাকার",
+        "c": "অপসারী",
+        "d": "সমতল"
+      },
+      "answer": "d",
+      "explanation": "বহু দূরের উৎস থেকে আগত তরঙ্গমুখের বক্রতা নগণ্য হওয়ায় তা সমতল হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "বহু দূরের উৎস থেকে আগত তরঙ্গমুখ হবে → সমতল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_34",
+      "type": "single",
+      "question": "কোন নীতি অনুসারে তরঙ্গমুখের প্রতিটি বিন্দুকে গোলকীয় তরঙ্গের উৎস হিসেবে গণ্য করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইগেনস এর নীতি",
+        "b": "ব্রুস্টারের সূত্র",
+        "c": "ম্যালাসের সূত্র",
+        "d": "ফার্মাটের নীতি"
+      },
+      "answer": "a",
+      "explanation": "হাইগেনস-এর নীতি অনুসারে তরঙ্গমুখের প্রতিটি বিন্দুকে নতুন গোলকীয় গৌণ তরঙ্গের উৎস হিসেবে গণ্য করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "তরঙ্গমুখের প্রতিটি বিন্দুকে গোলকীয় তরঙ্গের উৎস হিসেবে গণ্য করা যায় → হাইগেনস এর নীতি অনুসারে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_35",
+      "type": "single",
+      "question": "নিচের কোন ঘটনাটি আলোর তরঙ্গ বৈশিষ্ট্য দ্বারা ব্যাখ্যা করা যায় না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যতিচার",
+        "b": "ফটোতড়িৎ ক্রিয়া",
+        "c": "অপবর্তন",
+        "d": "প্রতিফলন"
+      },
+      "answer": "b",
+      "explanation": "ফটোতড়িৎ ক্রিয়া আলোর তরঙ্গ বৈশিষ্ট্য দ্বারা ব্যাখ্যা করা যায় না; এটি কণিকা বা কোয়ান্টাম তত্ত্ব দ্বারা ব্যাখ্যা করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "আলোর তরঙ্গ বৈশিষ্ট্য দ্বারা ব্যাখ্যা করা যায় না → ফটোতড়িৎ ক্রিয়া।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_36",
+      "type": "single",
+      "question": "পয়েন্টিং ভেক্টরের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "W m⁻¹",
+        "b": "J m⁻²",
+        "c": "W m⁻²",
+        "d": "N m⁻²"
+      },
+      "answer": "c",
+      "explanation": "পয়েন্টিং ভেক্টরের একক হলো W m⁻²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "পয়েন্টিং ভেক্টরের একক → Wm⁻².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_37",
+      "type": "single",
+      "question": "তড়িৎচুম্বকীয় বিকিরণের তীব্রতা (E) ও দূরত্বের (r) মধ্যে সঠিক সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "E ∝ r²",
+        "b": "E ∝ 1/r",
+        "c": "E ∝ r",
+        "d": "E ∝ 1/r²"
+      },
+      "answer": "d",
+      "explanation": "তড়িৎচুম্বকীয় বিকিরণের তীব্রতা দূরত্বের বর্গের ব্যস্তানুপাতিক, অর্থাৎ E ∝ 1/r²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "তড়িৎচুম্বকীয় বিকিরণের তীব্রতা ও দূরত্বের মধ্যে সম্পর্ক → E ∝ 1/r².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_38",
+      "type": "single",
+      "question": "আলোক তড়িৎ ক্রিয়া কোন তত্ত্ব দ্বারা ব্যাখ্যা করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কনিকা তত্ত্ব",
+        "b": "তরঙ্গ তত্ত্ব",
+        "c": "হাইগেনসের নীতি",
+        "d": "তড়িৎ চুম্বকীয় তত্ত্ব"
+      },
+      "answer": "a",
+      "explanation": "আলোক তড়িৎ ক্রিয়া আলোর কনিকা তত্ত্ব দ্বারা ব্যাখ্যা করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "আলোক তড়িৎ ক্রিয়া ব্যাখ্যা করা যায় → কনিকা তত্ত্ব দ্বারা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_39",
+      "type": "multiple_completion",
+      "question": "তেজস্ক্রিয় বস্তু হতে নিঃসৃত হয়—",
+      "statements": [
+        "i. α রশ্মি",
+        "ii. β রশ্মি",
+        "iii. γ রশ্মি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "তেজস্ক্রিয় বস্তু হতে α, β ও γ রশ্মি নিঃসৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "তেজস্ক্রিয় বস্তু হতে নিঃসৃত হয় → α, β ও γ রশ্মি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_40",
+      "type": "single",
+      "question": "তড়িৎ চুম্বকীয় তরঙ্গের কম্পাঙ্কের পাল্লা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁴ - 10²³ Hz",
+        "b": "10² - 10¹⁰ Hz",
+        "c": "10¹⁰ - 10¹⁶ Hz",
+        "d": "10¹⁴ - 10²⁵ Hz"
+      },
+      "answer": "a",
+      "explanation": "তড়িৎ চুম্বকীয় তরঙ্গের কম্পাঙ্কের পাল্লা 10⁴ - 10²³ Hz।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "তড়িৎ চুম্বকীয় তরঙ্গের কম্পাঙ্কের পাল্লা → 10⁴ - 10²³ Hz.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_41",
+      "type": "single",
+      "question": "এক্স-রশ্মির নিঃসরণকারী উৎস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাগনেট্রন ভাল্ব",
+        "b": "এক্স-রে টিউব",
+        "c": "ক্লাইস্ট্রন ভাল্ব",
+        "d": "থার্মোপাইল"
+      },
+      "answer": "b",
+      "explanation": "এক্স-রে টিউব হলো এক্স-রশ্মি নিঃসরণকারী উৎস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "এক্স-রশ্মির নিঃসরণকারী উৎস → এক্স-রে টিউব।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_42",
+      "type": "single",
+      "question": "শরীরে ভিটামিন D তৈরির কাজে কোন রশ্মি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অবলোহিত রশ্মি",
+        "b": "গামা রশ্মি",
+        "c": "অতিবেগুনি রশ্মি",
+        "d": "মাইক্রোওয়েভ"
+      },
+      "answer": "c",
+      "explanation": "শরীরে ভিটামিন D তৈরির কাজে অতিবেগুনি রশ্মি ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "শরীরে ভিটামিন D তৈরির কাজে ব্যবহৃত হয় → অতিবেগুনি রশ্মি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_43",
+      "type": "single",
+      "question": "আলোর ব্যতিচার এক ধরনের কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রতিফলন",
+        "b": "প্রতিসরণ",
+        "c": "সমবর্তন",
+        "d": "উপরিপাতন"
+      },
+      "answer": "d",
+      "explanation": "ব্যতিচার হলো এক ধরনের তরঙ্গের উপরিপাতন।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "ব্যতিচার এক ধরনের → উপরিপাতন। [DAT: 22-23]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_44",
+      "type": "single",
+      "question": "কোন ঘটনার কারণে আলোর অপবর্তন ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যতিচার",
+        "b": "প্রতিফলন",
+        "c": "প্রতিসরণ",
+        "d": "সমবর্তন"
+      },
+      "answer": "a",
+      "explanation": "আলোর অপবর্তন ঘটে ব্যতিচারের কারণে।",
+      "exam_tags": [
+        "MAT: 21-22",
+        "MAT: 08-09"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "আলোর অপবর্তন ঘটে → ব্যতিচার এর কারণে। [MAT: 21-22, 08-09]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_45",
+      "type": "single",
+      "question": "টমাস ইয়ং দ্বি-চিড় পরীক্ষার মাধ্যমে নিচের কোনটি প্রদর্শন করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলোর সমবর্তন",
+        "b": "আলোর ব্যতিচার",
+        "c": "আলোর অপবর্তন",
+        "d": "ফটোতড়িৎ ক্রিয়া"
+      },
+      "answer": "b",
+      "explanation": "বিজ্ঞানী টমাস ইয়ং দ্বি-চিড় পরীক্ষার মাধ্যমে আলোর ব্যতিচার প্রদর্শন করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "টমাস ইয়ং দ্বি-চিড় পরীক্ষার মাধ্যমে → আলোর ব্যতিচার প্রদর্শন করেন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_46",
+      "type": "single",
+      "question": "দুটি সুসঙ্গত একবর্ণী আলো গঠনমূলক ব্যতিচার সৃষ্টি করে যখন তাদের দশা পার্থক্য হয়—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "π/2",
+        "b": "π",
+        "c": "2π",
+        "d": "3π/2"
+      },
+      "answer": "c",
+      "explanation": "দুটি সুসঙ্গত একবর্ণী আলোর দশা পার্থক্য 2π (বা 2π-এর পূর্ণ গুণিতক) হলে গঠনমূলক ব্যতিচার সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "দুটি সুসঙ্গত একবর্ণী আলো গঠনমূলক ব্যতিচার সৃষ্টি করে যখন তাদের দশা পার্থক্য হয় → 2π.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_47",
+      "type": "single",
+      "question": "ইয়ং-এর দ্বি-চিড় পরীক্ষায় দুটি পাশাপাশি উজ্জ্বল ঝালরের মধ্যে পথ পার্থক্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "λ/4",
+        "b": "λ/2",
+        "c": "2λ",
+        "d": "λ"
+      },
+      "answer": "d",
+      "explanation": "ইয়ং-এর দ্বি-চিড় পরীক্ষায় পরপর দুটি উজ্জ্বল ঝালরের মধ্যে পথ পার্থক্য λ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "ইয়ং-এর দ্বি-চিড় পরীক্ষায় দুটি পাশাপাশি উজ্জ্বল ঝালর-এর মধ্যে পথ পার্থক্য → λ.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_48",
+      "type": "single",
+      "question": "দুটি উৎস হতে সমদশায় একই তরঙ্গদৈর্ঘ্যের দুটি আলোক তরঙ্গ নিঃসৃত হলে তাদের কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুসঙ্গত উৎস",
+        "b": "গৌণ উৎস",
+        "c": "বিন্দু উৎস",
+        "d": "তাড়িতচৌম্বক উৎস"
+      },
+      "answer": "a",
+      "explanation": "দুটি উৎস হতে সমদশায় বা স্থির দশা পার্থক্যে একই তরঙ্গদৈর্ঘ্যের আলোক তরঙ্গ নিঃসৃত হলে তাদের সুসঙ্গত উৎস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "দুটি উৎস হতে সমদশায় একই তরঙ্গদৈর্ঘ্যের দুটি আলোক তরঙ্গ নিঃসৃত হলে তাকে বলে → সুসঙ্গত উৎস।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_49",
+      "type": "single",
+      "question": "ইয়ং-এর দ্বি-চিড় পরীক্ষায় সমান বেধের রেখাচিড় নেওয়ার পরিবর্তে একটির বেধ অপরটির দ্বিগুণ করা হলে ব্যতিচার সজ্জায় কী ঘটবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সর্বোচ্চ ও সর্বনিম্ন উভয় তীব্রতাই হ্রাস পাবে",
+        "b": "সর্বোচ্চ ও সর্বনিম্ন উভয় তীব্রতাই বৃদ্ধি পাবে",
+        "c": "সর্বোচ্চ তীব্রতা বাড়বে ও সর্বনিম্ন তীব্রতা কমবে",
+        "d": "উভয় তীব্রতাই অপরিবর্তিত থাকবে"
+      },
+      "answer": "b",
+      "explanation": "একটি চিড়ের বেধ অপরটির দ্বিগুণ করা হলে ব্যতিচার সজ্জায় সর্বোচ্চ ও সর্বনিম্ন উভয় তীব্রতাই বৃদ্ধি পাবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "ইয়ং-এর দ্বি-চিড় পরীক্ষায় সমান বেধের রেখাচিড় নেওয়ার পরিবর্তে একটির বেধ অপরটির দ্বিগুণ করা হলে ব্যতিচার সজ্জায় → সর্বোচ্চ ও সর্বনিম্ন উভয় তীব্রতাই বৃদ্ধি পাবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_50",
+      "type": "single",
+      "question": "ইয়ং-এর দ্বি-চিড় পরীক্ষায় আলোর কোন বর্ণের জন্য ঝালরের বেধ ন্যূনতম হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাল",
+        "b": "হলুদ",
+        "c": "বেগুনি",
+        "d": "সবুজ"
+      },
+      "answer": "c",
+      "explanation": "ঝালরের বেধ তরঙ্গদৈর্ঘ্যের সমানুপাতিক; বেগুনি আলোর তরঙ্গদৈর্ঘ্য সবচেয়ে কম হওয়ায় এর জন্য ঝালরের বেধ ন্যূনতম হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "ইয়ং-এর দ্বি-চিড় পরীক্ষায় আলোর যে বর্ণের জন্য ঝালরের বেধ ন্যূনতম হয় তা হলো → বেগুনি (তরঙ্গদৈর্ঘ্য ↓, বেধ ↓)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_51",
+      "type": "single",
+      "question": "ইয়ং-এর দ্বি-চিড় পরীক্ষা বায়ুর পরিবর্তে পানির মধ্যে করা হলে পট্টির বেধ কেমন হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাড়বে",
+        "b": "অপরিবর্তিত থাকবে",
+        "c": "দ্বিগুণ হবে",
+        "d": "কমবে"
+      },
+      "answer": "d",
+      "explanation": "পানিতে আলোর তরঙ্গদৈর্ঘ্য কমে যাওয়ায় ইয়ং-এর দ্বি-চিড় পরীক্ষা পানির মধ্যে করলে পট্টির বেধ কমবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "ইয়ং-এর দ্বি-চিড় পরীক্ষা পানির মধ্যে করা হলে পট্টির বেধ → কমবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_52",
+      "type": "multiple_completion",
+      "question": "ফ্রনহফার শ্রেণির অপবর্তনের ক্ষেত্রে—",
+      "statements": [
+        "i. আলোক রশ্মিসমূহ সমান্তরাল হয়",
+        "ii. তরঙ্গমুখ গোলীয় হয়",
+        "iii. তরঙ্গমুখ সমতল হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ফ্রনহফার শ্রেণির অপবর্তনে আলোক রশ্মিসমূহ সমান্তরাল এবং তরঙ্গমুখ সমতল হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "ফ্রনহফার শ্রেণির অপবর্তনে আলোক রশ্মিসমূহ ও তরঙ্গমুখ যথাক্রমে → সমান্তরাল ও সমতল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_53",
+      "type": "single",
+      "question": "কিনারা বা প্রান্ত দিয়ে আলোর বেঁকে যাওয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপবর্তন",
+        "b": "ব্যতিচার",
+        "c": "সমবর্তন",
+        "d": "প্রতিসরণ"
+      },
+      "answer": "a",
+      "explanation": "কোনো প্রতিবন্ধকের কিনারা বা প্রান্ত দিয়ে আলোর বেঁকে যাওয়ার ঘটনাকে অপবর্তন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "কিনারা বা প্রান্ত দিয়ে আলোর বেঁকে যাওয়াকে বলা হয় → অপবর্তন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_54",
+      "type": "single",
+      "question": "কোন তরঙ্গের অপবর্তন সবচেয়ে বেশি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গামা রশ্মির",
+        "b": "রেডিও তরঙ্গের",
+        "c": "এক্স-রের",
+        "d": "অতিবেগুনি রশ্মির"
+      },
+      "answer": "b",
+      "explanation": "রেডিও তরঙ্গের তরঙ্গদৈর্ঘ্য সবচেয়ে বড় হওয়ায় এর অপবর্তন সবচেয়ে বেশি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "অপবর্তন সবচেয়ে বেশি হয় → রেডিও তরঙ্গের।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_55",
+      "type": "single",
+      "question": "কেলাসের গঠন নির্ণয়ের ক্ষেত্রে আলোর কোন ধর্ম ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যতিচার",
+        "b": "অপবর্তন",
+        "c": "সমবর্তন ধর্ম",
+        "d": "প্রতিসরণ"
+      },
+      "answer": "c",
+      "explanation": "কেলাসের গঠন নির্ণয়ের ক্ষেত্রে আলোর সমবর্তন ধর্ম ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "কেলাসের গঠন নির্ণয়ের ক্ষেত্রে ব্যবহার করা হয় আলোর → সমবর্তন ধর্ম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_56",
+      "type": "single",
+      "question": "ইয়ং-এর দ্বি-চিড় পরীক্ষায় একটি চিড় বাদ দিলে কোন ঘটনাটি ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যতিচার",
+        "b": "সমবর্তন",
+        "c": "প্রতিসরণ",
+        "d": "অপবর্তন"
+      },
+      "answer": "d",
+      "explanation": "ইয়ং-এর দ্বি-চিড় পরীক্ষায় একটি চিড় বাদ দিলে একক চিড়ের মধ্য দিয়ে আলোর অপবর্তন ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "ইয়ং এর দ্বি-চিড় পরীক্ষায় একটি চিড় বাদ দিলে → অপবর্তন ঘটে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_57",
+      "type": "single",
+      "question": "অপবর্তনের দ্বারা আলোর কোন ধর্মটি প্রমাণিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তরঙ্গরূপ",
+        "b": "কণারূপ",
+        "c": "আড় ধর্ম",
+        "d": "সরলরৈখিক গতি"
+      },
+      "answer": "a",
+      "explanation": "অপবর্তনের মাধ্যমে আলোর তরঙ্গরূপ প্রমাণিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "অপবর্তনের দ্বারা আলোর যে ধর্মটি প্রমাণিত হয় → তরঙ্গরূপ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_58",
+      "type": "single",
+      "question": "ইয়ং-এর পরীক্ষায় কোন ধরনের আলোর উৎস ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অবলোহিত আলোর উৎস",
+        "b": "সাদা আলোর উৎস",
+        "c": "অতিবেগুনি আলোর উৎস",
+        "d": "এক্স-রে উৎস"
+      },
+      "answer": "b",
+      "explanation": "ইয়ং-এর পরীক্ষায় সাদা আলোর উৎস ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "ইয়ং-এর পরীক্ষায় ব্যবহৃত হয় → সাদা আলোর উৎস।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_59",
+      "type": "single",
+      "question": "ইয়ং-এর দ্বি-চিড় পরীক্ষা আলোর কোন তত্ত্বকে সমর্থন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কণিকা তত্ত্ব",
+        "b": "কোয়ান্টাম তত্ত্ব",
+        "c": "তরঙ্গ তত্ত্ব",
+        "d": "দ্বৈত তত্ত্ব"
+      },
+      "answer": "c",
+      "explanation": "ইয়ং-এর দ্বি-চিড় পরীক্ষা আলোর তরঙ্গ তত্ত্বকে সমর্থন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "ইয়ং-এর দ্বি-চিড় পরীক্ষা সমর্থন করে → তরঙ্গ তত্ত্ব-কে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_60",
+      "type": "single",
+      "question": "কোনো স্থানে দুই বা ততোধিক আলোক তরঙ্গের উপরিপাতনের ফলে আলোর তীব্রতা পরিবর্তনের ঘটনাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলোর অপবর্তন",
+        "b": "আলোর সমবর্তন",
+        "c": "আলোর বিচ্ছুরণ",
+        "d": "আলোর ব্যতিচার"
+      },
+      "answer": "d",
+      "explanation": "দুই বা ততোধিক আলোক তরঙ্গের উপরিপাতনের ফলে আলোর তীব্রতার পরিবর্তনের ঘটনাকে আলোর ব্যতিচার বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "কোনো স্থানে দুই বা ততোধিক আলোক তরঙ্গের উপরিপাতনের ফলে আলোর তীব্রতা পরিবর্তনের ঘটনাকে বলে → আলোর ব্যতিচার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_61",
+      "type": "single",
+      "question": "কোনো চিড়ের শেষ প্রান্ত থেকে পরবর্তী চিড়ের শেষ প্রান্তের দূরত্বকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রেটিং ধ্রুবক",
+        "b": "ঝালরের বেধ",
+        "c": "পথ পার্থক্য",
+        "d": "তরঙ্গদৈর্ঘ্য"
+      },
+      "answer": "a",
+      "explanation": "অপবর্তন গ্রেটিংয়ে একটি চিড়ের শেষ প্রান্ত থেকে পরবর্তী চিড়ের শেষ প্রান্ত পর্যন্ত দূরত্বকে গ্রেটিং ধ্রুবক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "কোন চিড়ের শেষ প্রান্ত থেকে পরবর্তী চিড়ের শেষ প্রান্তের দূরত্বকে বলে → গ্রেটিং ধ্রুবক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_62",
+      "type": "single",
+      "question": "উৎস এবং পর্দা মধ্যবর্তী বাধা হতে অল্প দূরত্বে অবস্থান করলে যে অপবর্তন সৃষ্টি হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্রনহফার শ্রেণির অপবর্তন",
+        "b": "ফ্রেনেল শ্রেণি অপবর্তন",
+        "c": "নিঃসরণ অপবর্তন",
+        "d": "প্রতিফলন অপবর্তন"
+      },
+      "answer": "b",
+      "explanation": "উৎস ও পর্দা উভয়েই বাধা থেকে সসীম বা অল্প দূরত্বে থাকলে তাকে ফ্রেনেল শ্রেণি অপবর্তন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "যখন উৎস এবং পর্দা তাদের মধ্যবর্তী বাধা হতে অল্প দূরত্বের মধ্যে অবস্থান করে তখন যে অপবর্তন সৃষ্টি হয় তাকে বলে → ফ্রেনেল শ্রেণি অপবর্তন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_63",
+      "type": "multiple_completion",
+      "question": "ফ্রেনেল শ্রেণির অপবর্তন ঘটে—",
+      "statements": [
+        "i. খাড়া ধারে",
+        "ii. গ্রেটিংয়ে",
+        "iii. সরু তারে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ফ্রেনেল শ্রেণির অপবর্তন খাড়া ধারে, সরু তারে এবং বদ্ধ পরিসরের ছিদ্রে ঘটে; গ্রেটিংয়ে ফ্রনহফার শ্রেণির অপবর্তন ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "ফ্রেনেল শ্রেণির অপবর্তন ঘটে → খাড়া ধারে, সরু তারে, বদ্ধ পরিসরের ছিদ্রে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_64",
+      "type": "multiple_completion",
+      "question": "ফ্রনহফার শ্রেণির অপবর্তন ঘটে—",
+      "statements": [
+        "i. একক রেখা ছিদ্র বা চিড়ে",
+        "ii. যুগ্ম রেখা ছিদ্রে",
+        "iii. গ্রেটিং বা ঝালরে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "একক রেখা ছিদ্র বা চিড়ে, যুগ্ম রেখা ছিদ্রে এবং গ্রেটিং বা ঝালরে ফ্রনহফার শ্রেণির অপবর্তন ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "ফ্রনহফার শ্রেণি অপবর্তন ঘটে → একক রেখা ছিদ্র বা চিড়ে, যুগ্ম রেখা ছিদ্র, গ্রেটিং বা ঝালর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_65",
+      "type": "single",
+      "question": "ফ্রনহফার শ্রেণির অপবর্তনের ক্ষেত্রে উৎস এবং পর্দার মধ্যবর্তী দূরত্ব কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শূন্য",
+        "b": "অসীম",
+        "c": "অল্প দূরত্ব",
+        "d": "গ্রেটিং ধ্রুবকের সমান"
+      },
+      "answer": "b",
+      "explanation": "ফ্রনহফার শ্রেণির অপবর্তনে উৎস এবং পর্দার মধ্যবর্তী কার্যকর দূরত্ব অসীম হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "ফ্রনহফার শ্রেণি অপবর্তনের ক্ষেত্রে উৎস এবং পর্দার মধ্যবর্তী দূরত্ব হবে → অসীম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_66",
+      "type": "single",
+      "question": "ফ্রনহফার শ্রেণির অপবর্তন সৃষ্টিতে উৎসের সম্মুখে কী ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অবতল লেন্স",
+        "b": "অবতল দর্পণ",
+        "c": "উত্তল লেন্স",
+        "d": "সমতল দর্পণ"
+      },
+      "answer": "c",
+      "explanation": "ফ্রনহফার শ্রেণির অপবর্তনে রশ্মিগুলোকে সমান্তরাল করতে উৎসের সম্মুখে উত্তল লেন্স ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "ফ্রনহফার শ্রেণি অপবর্তন সৃষ্টিতে উৎসের সম্মুখে ব্যবহৃত হয় → উত্তল লেন্স।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_67",
+      "type": "single",
+      "question": "কাঁচ নির্মিত গ্রেটিংকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রতিফলন গ্রেটিং",
+        "b": "প্রতিসরণ গ্রেটিং",
+        "c": "বিক্ষেপণ গ্রেটিং",
+        "d": "নিঃসরণ গ্রেটিং"
+      },
+      "answer": "d",
+      "explanation": "কাঁচ নির্মিত স্বচ্ছ গ্রেটিংকে নিঃসরণ গ্রেটিং বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "কাঁচ নির্মিত গ্রেটিংকে বলে → নিঃসরণ গ্রেটিং।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_68",
+      "type": "single",
+      "question": "শব্দ তরঙ্গকে বায়ুতে সমবর্তন করা যায় না কারণ এটি কোন ধরনের তরঙ্গ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনুদৈর্ঘ্য",
+        "b": "অনুপ্রস্থ",
+        "c": "তাড়িতচৌম্বক",
+        "d": "স্থানু"
+      },
+      "answer": "a",
+      "explanation": "শব্দ একটি অনুদৈর্ঘ্য তরঙ্গ হওয়ায় বায়ুতে একে সমবর্তন করা যায় না।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "শব্দ তরঙ্গকে বায়ুতে সমবর্তন করা যায় না কারণ এ ধরনের তরঙ্গ → অনুদৈর্ঘ্য। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_69",
+      "type": "single",
+      "question": "আলো যে একটি আড় তরঙ্গ, তা কোন ঘটনার দ্বারা প্রকাশিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যতিচার",
+        "b": "সমবর্তন",
+        "c": "অপবর্তন",
+        "d": "প্রতিসরণ"
+      },
+      "answer": "b",
+      "explanation": "আলোর সমবর্তন ধর্ম দ্বারা প্রমাণিত হয় যে আলো একটি আড় (অনুপ্রস্থ) তরঙ্গ।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "আলোর আড় তরঙ্গ প্রকাশিত হয় → সমবর্তন দ্বারা। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_70",
+      "type": "single",
+      "question": "আলোক তরঙ্গ নিচের কোন ধরনের তরঙ্গ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনুদৈর্ঘ্য তরঙ্গ",
+        "b": "স্থানু তরঙ্গ",
+        "c": "আড় তরঙ্গ",
+        "d": "যান্ত্রিক তরঙ্গ"
+      },
+      "answer": "c",
+      "explanation": "আলোক তরঙ্গ একটি আড় তরঙ্গ।",
+      "exam_tags": [
+        "MAT: 11-12"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "আলোক তরঙ্গ একটি → আড় তরঙ্গ। [MAT: 11-12]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_71",
+      "type": "single",
+      "question": "নিচের কোনটি একটি দ্বৈত প্রতিসারক কেলাস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাচ",
+        "b": "খাদ্যলবণ",
+        "c": "হীরক",
+        "d": "কোয়ার্টজ"
+      },
+      "answer": "d",
+      "explanation": "কোয়ার্টজ একটি দ্বৈত প্রতিসারক কেলাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "দ্বৈত প্রতিসারক কেলাস → কোয়ার্টজ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_72",
+      "type": "single",
+      "question": "কম্পন তল ও সমবর্তিত আলোর সমবর্তন তলের মধ্যবর্তী কোণের মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "π/2",
+        "b": "0",
+        "c": "π/4",
+        "d": "π"
+      },
+      "answer": "a",
+      "explanation": "কম্পন তল ও সমবর্তিত আলোর সমবর্তন তল পরস্পর লম্ব অর্থাৎ এদের মধ্যবর্তী কোণের মান π/2।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "কম্পন তল ও সমবর্তিত আলোর সমবর্তন তলের মধ্যবর্তী কোণের মান হলো → π/2.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_73",
+      "type": "single",
+      "question": "আলোর কম্পনকে একটি নির্দিষ্ট তলে সীমাবদ্ধ করার প্রক্রিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যতিচার",
+        "b": "সমবর্তন",
+        "c": "অপবর্তন",
+        "d": "বিচ্ছুরণ"
+      },
+      "answer": "b",
+      "explanation": "আলোর কম্পনকে একটি নির্দিষ্ট তলে সীমাবদ্ধ করার প্রক্রিয়াকে আলোর সমবর্তন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "আলোর কম্পনের একটি নির্দিষ্ট তলে সীমাবদ্ধ করার প্রক্রিয়াকে বলে আলোর → সমবর্তন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_74",
+      "type": "single",
+      "question": "আলোর সমবর্তন কে আবিষ্কার করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাক্সওয়েল",
+        "b": "টমাস ইয়ং",
+        "c": "হাইগেনস",
+        "d": "ব্রুস্টার"
+      },
+      "answer": "c",
+      "explanation": "বিজ্ঞানী হাইগেনস আলোর সমবর্তন আবিষ্কার করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "আলোর সমবর্তন আবিষ্কার করেন → হাইগেনস।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_75",
+      "type": "single",
+      "question": "টুর্ম্যালিন কেলাসের সর্বাপেক্ষা বড় কর্ণটির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রধান অক্ষ",
+        "b": "সমবর্তন তল",
+        "c": "কম্পন তল",
+        "d": "সরলাক্ষ"
+      },
+      "answer": "d",
+      "explanation": "টুর্ম্যালিন কেলাসের সর্বাপেক্ষা বড় কর্ণটিকে সরলাক্ষ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "টুর্ম্যালিন কেলাসের সর্বাপেক্ষা বড় কর্ণটির নাম → সরলাক্ষ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_76",
+      "type": "single",
+      "question": "\"সমবর্তন কোণের ট্যানজেন্ট প্রতিফলক মাধ্যমের প্রতিসরণাঙ্কের সমান\"—এটি কোন সূত্র?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রুস্টার এর সূত্র",
+        "b": "ম্যালাসের সূত্র",
+        "c": "হাইগেনস-এর নীতি",
+        "d": "স্নেলের সূত্র"
+      },
+      "answer": "a",
+      "explanation": "সমবর্তন কোণের ট্যানজেন্ট প্রতিফলক মাধ্যমের প্রতিসরণাঙ্কের সমান—এটি ব্রুস্টারের সূত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "\"সমবর্তন কোণের ট্যানজেন্ট প্রতিফলক মাধ্যমের প্রতিসরণাঙ্কের সমান\"-এটি → ব্রুস্টার এর সূত্র।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_77",
+      "type": "multiple_completion",
+      "question": "আলোর তরঙ্গ তত্ত্ব দিয়ে ব্যাখ্যা করা যায়—",
+      "statements": [
+        "i. আলোর সমবর্তন",
+        "ii. আলোর ব্যতিচার",
+        "iii. আলোর অপবর্তন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "আলোর তরঙ্গ তত্ত্ব দিয়ে প্রতিফলন, প্রতিসরণ, ব্যতিচার ও অপবর্তন ব্যাখ্যা করা যায়; সমবর্তন ব্যাখ্যা করা যায় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "আলোর তরঙ্গ তত্ত্ব দিয়ে ব্যাখ্যা করা যায় → আলোর প্রতিফলন, প্রতিসরণ, ব্যতিচার, অপবর্তন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_78",
+      "type": "multiple_completion",
+      "question": "আলোর তরঙ্গ তত্ত্ব দিয়ে ব্যাখ্যা করা যায় না—",
+      "statements": [
+        "i. আলোর সমবর্তন",
+        "ii. ফটো তড়িৎ ক্রিয়া",
+        "iii. আলোর প্রতিফলন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "আলোর তরঙ্গ তত্ত্ব দিয়ে আলোর সমবর্তন এবং ফটো তড়িৎ ক্রিয়া ব্যাখ্যা করা যায় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "আলোর তরঙ্গ তত্ত্ব দিয়ে ব্যাখ্যা করা যায় না → আলোর সমবর্তন এবং ফটো তড়িৎ ক্রিয়া।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_79",
+      "type": "multiple_completion",
+      "question": "নিউটনের কণিকা তত্ত্ব দিয়ে ব্যাখ্যা করা যায়—",
+      "statements": [
+        "i. ঋজুগতি প্রতিফলন",
+        "ii. প্রতিসরণ",
+        "iii. ব্যতিচার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "নিউটনের কণিকা তত্ত্ব দিয়ে আলোর ঋজুগতি প্রতিফলন ও প্রতিসরণ ব্যাখ্যা করা যায়, ব্যতিচার ব্যাখ্যা করা যায় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "নিউটনের কণিকা তত্ত্ব দিয়ে ব্যাখ্যা করা যায় → ঋজুগতি প্রতিফলন, প্রতিসরণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_80",
+      "type": "multiple_completion",
+      "question": "নিউটনের কণিকা তত্ত্ব দিয়ে ব্যাখ্যা করা যায় না—",
+      "statements": [
+        "i. প্রতিসরণ",
+        "ii. ব্যতিচার",
+        "iii. অপবর্তন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "নিউটনের কণিকা তত্ত্ব দিয়ে ব্যতিচার, অপবর্তন, সমবর্তন ও বিচ্ছুরণ ব্যাখ্যা করা যায় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "নিউটনের কণিকা তত্ত্ব দিয়ে ব্যাখ্যা করা যায় না → ব্যতিচার, অপবর্তন, সমাবর্তন, বিচ্ছুরণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_81",
+      "type": "multiple_completion",
+      "question": "মাইক্রোওয়েভ নিঃসরণকারী উৎস হলো—",
+      "statements": [
+        "i. ক্লাইস্ট্রন ও ম্যাগনেট্রন ভাল্ব",
+        "ii. এক্স-রে টিউব",
+        "iii. মেসার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ক্লাইস্ট্রন ও ম্যাগনেট্রন নামক বিশেষ ধরনের ভাল্ব এবং মেসার হলো মাইক্রোওয়েভ নিঃসরণকারী উৎস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "মাইক্রোওয়েভ নিঃসরণকারী উৎস → ক্লাইস্ট্রন ও ম্যাগনেট্রেন নামক বিশেষ ধরনের ভাল্ব, মেসার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_82",
+      "type": "multiple_completion",
+      "question": "অতিবেগুনি রশ্মি ব্যবহৃত হয়—",
+      "statements": [
+        "i. আলোক তড়িৎ ক্রিয়া সংগঠনে",
+        "ii. অণুবীক্ষণ যন্ত্রের বিশ্লেষণ ক্ষমতা বৃদ্ধিতে",
+        "iii. জাল টাকা ও নোট শনাক্তকরণে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "অতিবেগুনি রশ্মি আলোক তড়িৎ ক্রিয়া সংগঠনে, ভিটামিন ডি তৈরিতে, অণুবীক্ষণ যন্ত্রের বিশ্লেষণ ক্ষমতা বৃদ্ধিতে এবং জাল টাকা ও নোট শনাক্তকরণে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "অতিবেগুনি রশ্মির ব্যবহার → আলোক তড়িৎ ক্রিয়া সংগঠনে, ভিটামিন ডি তৈরির কাজে, অণুবীক্ষণ যন্ত্রের বিশ্লেষণ ক্ষমতা বৃদ্ধির কাজে এবং জাল টাকা ও নোট শনাক্তকরণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_83",
+      "type": "multiple_completion",
+      "question": "গামা রশ্মির ব্যবহার হলো—",
+      "statements": [
+        "i. ধাতব পদার্থের খুঁত নির্ণয়ে",
+        "ii. মানবদেহের ক্যান্সার আক্রান্ত কোষ ধ্বংসে",
+        "iii. রেডিওথেরাপিতে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "গামা রশ্মি ধাতব পদার্থের খুঁত নির্ণয়, মানবদেহের ক্যান্সার আক্রান্ত কোষ ধ্বংসের কাজে এবং রেডিওথেরাপিতে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "গামা রশ্মির ব্যবহার → ধাতব পদার্থের খুঁত নির্ণয়, মানব দেহের ক্যান্সার আক্রান্ত কোষ কে ধ্বংসের কাজে, রেডিওথেরাপিতে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_84",
+      "type": "single",
+      "question": "কেরোসিনের প্রতিসরাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.33",
+        "b": "1.44",
+        "c": "1.47",
+        "d": "1.52"
+      },
+      "answer": "b",
+      "explanation": "কেরোসিনের প্রতিসরাঙ্ক 1.44।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "কেরোসিনের প্রতিসরাঙ্ক → 1.44.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_85",
+      "type": "single",
+      "question": "গ্লিসারিনের প্রতিসরণাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.44",
+        "b": "1.52",
+        "c": "1.47",
+        "d": "1.33"
+      },
+      "answer": "c",
+      "explanation": "গ্লিসারিনের প্রতিসরণাঙ্ক 1.47।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "গ্লিসারিনের প্রতিসরণাঙ্ক → 1.47.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_86",
+      "type": "single",
+      "question": "ব্যতিচার ঝালরে সাধারণত পট্টিগুলোর বেধ কেমন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রমান্বয়ে বাড়ে",
+        "b": "ক্রমান্বয়ে কমে",
+        "c": "কেন্দ্রের দিকে বেশি হয়",
+        "d": "সমান হয়"
+      },
+      "answer": "d",
+      "explanation": "ব্যতিচার ঝালরে সাধারণত উজ্জ্বল ও অন্ধকার পট্টিগুলোর বেধ সমান হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "ব্যতিচার ঝালরে সাধারণত পট্টিগুলোর বেধ → সমান হয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_87",
+      "type": "single",
+      "question": "কোনো বিন্দুতে দুটি তরঙ্গ কীভাবে মিলিত হলে বিন্দুটির লব্ধি বিস্তার শূন্য হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিপরীত দশায় আপতিত হলে",
+        "b": "সমদশায় আপতিত হলে",
+        "c": "90° দশা পার্থক্যে আপতিত হলে",
+        "d": "2π দশা পার্থক্যে আপতিত হলে"
+      },
+      "answer": "a",
+      "explanation": "দুটি সমবিস্তারের তরঙ্গ বিপরীত দশায় আপতিত হলে ধ্বংসাত্মক ব্যতিচার ঘটে এবং বিন্দুটির লব্ধি বিস্তার শূন্য হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "কোনো বিন্দুতে তরঙ্গ কোন দশায় মিলিত হলে বিন্দুটির লব্ধি বিস্তার শূন্য → দুটি বিপরীত দশায় আপতিত হলে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_88",
+      "type": "multiple_completion",
+      "question": "অপবর্তন গ্রেটিং সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. এটি দুই প্রকার",
+        "ii. নিঃসরণ গ্রেটিং এর একটি প্রকার",
+        "iii. প্রতিসরণ গ্রেটিং এর একটি প্রকার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "অপবর্তন গ্রেটিং দুই প্রকার—নিঃসরণ (বা নির্গমন) গ্রেটিং ও প্রতিফলন গ্রেটিং; প্রতিসরণ গ্রেটিং বলে কিছু নেই।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "অপবর্তন গ্রেটিং → দুই প্রকার; যথা: (i) নিঃসরণ বা নির্গমন গ্রেটিং (transmission grating), (ii) প্রতিফলন গ্রেটিং (reflection grating)। উল্লেখ্য, প্রতিসরণ গ্রেটিং বলে কিছু নেই।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_89",
+      "type": "single",
+      "question": "গ্রেটিংয়ে একটি চিরের প্রস্থ সাধারণত কত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻² cm",
+        "b": "10⁻⁴ cm",
+        "c": "10⁻⁶ cm",
+        "d": "10⁻⁸ cm"
+      },
+      "answer": "b",
+      "explanation": "অপবর্তন গ্রেটিংয়ে একটি চিরের প্রস্থ 10⁻⁴ cm।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "গ্রেটিং এ একটি চিরের প্রস্থ → 10⁻⁴ cm.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_90",
+      "type": "single",
+      "question": "বিশুদ্ধ পানির ক্ষেত্রে সমবর্তন কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "56.65°",
+        "b": "57°",
+        "c": "53°",
+        "d": "60°"
+      },
+      "answer": "c",
+      "explanation": "বিশুদ্ধ পানির ক্ষেত্রে সমবর্তন কোণ হলো 53°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "বিশুদ্ধ পানির ক্ষেত্রে সমবর্তন কোণ → 53°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_91",
+      "type": "single",
+      "question": "\"নিঃসৃত আলোর তীব্রতা, সমবর্তন অক্ষদ্বয়ের মধ্যবর্তী কোণের কোসাইনের বর্গের সমানুপাতি\"—এটি কোন সূত্র?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রুস্টারের সূত্র",
+        "b": "হাইগেনসের নীতি",
+        "c": "স্নেলের সূত্র",
+        "d": "ম্যালাসের সূত্র"
+      },
+      "answer": "d",
+      "explanation": "নিঃসৃত আলোর তীব্রতা সমবর্তন অক্ষদ্বয়ের মধ্যবর্তী কোণের কোসাইনের বর্গের সমানুপাতিক—এটি ম্যালাসের সূত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "\"নিঃসৃত আলোর তীব্রতা, সমবর্তন অক্ষদ্বয়ের মধ্যবর্তী কোণের কোসাইনের বর্গের সমানুপাতি\"- এটা → ম্যালাসের সূত্র।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_92",
+      "type": "single",
+      "question": "নাইট্রোসেলুলোজের পাতে দৃঢ়ভাবে প্রোথিত কুইনাইন আয়ডোসালফেট কেলাসকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পোলারয়েড",
+        "b": "গ্রেটিং",
+        "c": "কোয়ার্টজ",
+        "d": "আইসল্যান্ড স্পার"
+      },
+      "answer": "a",
+      "explanation": "নাইট্রোসেলুলোজের পাতে দৃঢ়ভাবে প্রোথিত কুইনাইন আয়ডোসালফেট কেলাসই হলো পোলারয়েড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "নাইট্রোসেলুলোজের পাতে দৃঢ়ভাবে প্রোথিত কুইনাইন আয়ডোসালফেট কেলাস → পোলারয়েড।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_93",
+      "type": "single",
+      "question": "আইসল্যান্ড স্পার নিচের কোন ধরনের কেলাস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমদৈশিক কেলাস",
+        "b": "দ্বৈত প্রতিসারক কেলাস",
+        "c": "নিঃসরণ গ্রেটিং",
+        "d": "অস্বচ্ছ কেলাস"
+      },
+      "answer": "b",
+      "explanation": "আইসল্যান্ড স্পার একটি দ্বৈত প্রতিসারক কেলাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "আইসল্যান্ড স্পার → দ্বৈত প্রতিসারক কেলাস।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_94",
+      "type": "single",
+      "question": "বিন্দু উৎস অনেক দূরে থাকলে তরঙ্গমুখের আকৃতি কীরূপ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গোলকীয়",
+        "b": "বেলনাকার",
+        "c": "সমতল",
+        "d": "অপসারী"
+      },
+      "answer": "c",
+      "explanation": "বিন্দু উৎস অনেক দূরে থাকলে আগত তরঙ্গমুখের আকৃতি সমতল হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "বিন্দু উৎস দূরে থাকলে তরঙ্গ মুখের আকৃতি হবে → সমতল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_95",
+      "type": "single",
+      "question": "তড়িৎ চৌম্বকীয় তত্ত্বানুসারে পরিবর্তিত তড়িৎক্ষেত্র ও পরিবর্তিত চুম্বকক্ষেত্রের অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1/c",
+        "b": "c²",
+        "c": "1/c²",
+        "d": "c"
+      },
+      "answer": "d",
+      "explanation": "তড়িৎ চৌম্বকীয় তত্ত্বানুসারে পরিবর্তিত তড়িৎক্ষেত্র ও পরিবর্তিত চুম্বকক্ষেত্রের অনুপাত শূন্য মাধ্যমে আলোর বেগ c-এর সমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "তড়িৎ চৌম্বকীয় তত্ত্বানুসারে পরিবর্তিত তড়িৎক্ষেত্র ও পরিবর্তিত চুম্বকক্ষেত্রের অনুপাত → c.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_96",
+      "type": "multiple_completion",
+      "question": "ফ্রেনেল শ্রেণির অপবর্তনে—",
+      "statements": [
+        "i. আলোকরশ্মিসমূহ সমান্তরাল হয়",
+        "ii. আলোকরশ্মিসমূহ অপসারী হয়",
+        "iii. তরঙ্গমুখ গোলীয় হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ফ্রেনেল শ্রেণির অপবর্তনে আলোকরশ্মিসমূহ অপসারী ও তরঙ্গমুখ গোলীয় হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "ফ্রেনেল শ্রেণির অপবর্তনে আলোকরশ্মিসমূহ ও তরঙ্গ-মুখ → অপসারী ও গোলীয় হয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_97",
+      "type": "single",
+      "question": "অনুদৈর্ঘ্য ও অনুপ্রস্থ তরঙ্গকে নিচের কোনটির সাহায্যে পৃথক করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমবর্তন",
+        "b": "ব্যতিচার",
+        "c": "অপবর্তন",
+        "d": "প্রতিফলন"
+      },
+      "answer": "a",
+      "explanation": "কেবল অনুপ্রস্থ তরঙ্গেরই সমবর্তন হয়, অনুদৈর্ঘ্য তরঙ্গের হয় না; তাই সমবর্তন দ্বারা এদের পৃথক করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "অনুদৈর্ঘ্য ও অনুপ্রস্থ তরঙ্গকে পৃথক করা যায় → সমবর্তন দ্বারা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_98",
+      "type": "single",
+      "question": "কোনো মাধ্যমের সমবর্তন কোণ 60° হলে ওই মাধ্যমের প্রতিসরাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1/√3",
+        "b": "√3",
+        "c": "√2",
+        "d": "2"
+      },
+      "answer": "b",
+      "explanation": "সমবর্তন কোণ i_p হলে, μ = tan i_p = tan 60° = √3।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "সমবর্তন কোণ 60° হলে ওই মাধ্যমের প্রতিসরাঙ্ক → সমবর্তন কোণ i_p হলে, μ = tan i_p = tan 60° = √3.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_99",
+      "type": "single",
+      "question": "অতিবেগুনি রশ্মির তরঙ্গদৈর্ঘ্যের পাল্লা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "(400 - 800) nm",
+        "b": "(10 - 100) nm",
+        "c": "(1 - 400) nm",
+        "d": "(700 - 1000) nm"
+      },
+      "answer": "c",
+      "explanation": "অতিবেগুনি রশ্মির তরঙ্গদৈর্ঘ্যের পাল্লা (1 - 400) nm।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "অতিবেগুনি রশ্মির তরঙ্গদৈর্ঘ্যের পাল্লা → (1 - 400) nm.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_100",
+      "type": "single",
+      "question": "আলোর সমবর্তন কোন তত্ত্ব দ্বারা ব্যাখ্যা করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কণিকা তত্ত্ব",
+        "b": "কোয়ান্টাম তত্ত্ব",
+        "c": "হাইগেনসের নীতি",
+        "d": "তড়িৎ চুম্বকীয় তত্ত্ব"
+      },
+      "answer": "d",
+      "explanation": "আলোর সমবর্তন তড়িৎ চুম্বকীয় তত্ত্ব দ্বারা ব্যাখ্যা করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "আলোর সমবর্তন ব্যাখ্যা করা যায় → তড়িৎ চুম্বকীয় তত্ত্ব দ্বারা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_101",
+      "type": "single",
+      "question": "এক্স-রশ্মি কীসের মাধ্যমে উদঘাটন করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফটোগ্রাফিক প্লেট",
+        "b": "থার্মোপাইল",
+        "c": "গাইগার মুলার কাউন্টার",
+        "d": "পোলারয়েড"
+      },
+      "answer": "a",
+      "explanation": "এক্স-রশ্মি ফটোগ্রাফিক প্লেট দ্বারা উদঘাটন করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "এক্স-রশ্মি উদঘাটন করা যায় → ফটোগ্রাফিক প্লেট দ্বারা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_102",
+      "type": "single",
+      "question": "অবলোহিত বিকিরণ শনাক্ত করা যায় কীসের সাহায্যে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফটোগ্রাফিক প্লেট",
+        "b": "থার্মোপাইল",
+        "c": "গাইগার মুলার কাউন্টার",
+        "d": "নিঃসরণ গ্রেটিং"
+      },
+      "answer": "b",
+      "explanation": "অবলোহিত বিকিরণ থার্মোপাইল দ্বারা শনাক্ত করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "অবলোহিত বিকিরণ শনাক্ত করা যায় → থার্মোপাইল দ্বারা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_103",
+      "type": "single",
+      "question": "স্বয়ংক্রিয়ভাবে দরজা খোলার যন্ত্রে কোন রশ্মি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অবলোহিত রশ্মি",
+        "b": "মাইক্রোওয়েভ",
+        "c": "অতিবেগুনি রশ্মি",
+        "d": "গামা রশ্মি"
+      },
+      "answer": "c",
+      "explanation": "স্বয়ংক্রিয়ভাবে দরজা খোলার যন্ত্রে অতিবেগুনি রশ্মি ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "স্বয়ংক্রিয়ভাবে দরজা খোলার যন্ত্রে ব্যবহৃত হয় → অতিবেগুনি রশ্মি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_104",
+      "type": "single",
+      "question": "গামা রশ্মি উদঘাটন করা হয় কীসের দ্বারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থার্মোপাইল",
+        "b": "ফটোগ্রাফিক প্লেট",
+        "c": "পোলারয়েড",
+        "d": "গাইগার মুলার কাউন্টার"
+      },
+      "answer": "d",
+      "explanation": "গামা রশ্মি গাইগার মুলার কাউন্টার দ্বারা উদঘাটন করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "গামা রশ্মি উদঘাটন করা হয় → গাইগার মুলার কাউন্টার দ্বারা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_105",
+      "type": "single",
+      "question": "শল্য চিকিৎসার যন্ত্রপাতি জীবাণুমুক্ত করতে কোন রশ্মি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অতিবেগুনি রশ্মি",
+        "b": "এক্স-রে",
+        "c": "অবলোহিত রশ্মি",
+        "d": "মাইক্রোওয়েভ"
+      },
+      "answer": "a",
+      "explanation": "শল্য চিকিৎসার যন্ত্রপাতি জীবাণুমুক্ত করতে অতিবেগুনি রশ্মি ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "শল্য চিকিৎসার যন্ত্রপাতি জীবাণুমুক্ত করতে ব্যবহৃত হয় → অতিবেগুনি রশ্মি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_106",
+      "type": "single",
+      "question": "চুরি নিরোধক অ্যালার্মে কোন রশ্মি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এক্স-রে",
+        "b": "অতিবেগুনি রশ্মি",
+        "c": "গামা রশ্মি",
+        "d": "অবলোহিত রশ্মি"
+      },
+      "answer": "b",
+      "explanation": "চুরি নিরোধক অ্যালার্মে অতিবেগুনি রশ্মি ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "চুরি নিরোধক অ্যালার্ম এ ব্যবহৃত হয় → অতিবেগুনি রশ্মি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_107",
+      "type": "single",
+      "question": "ভাঙ্গা হাড় ও দেহের অভ্যন্তরস্থ অঙ্গ-প্রত্যঙ্গের ছবি তুলতে কোন রশ্মি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অতিবেগুনি রশ্মি",
+        "b": "গামা রশ্মি",
+        "c": "এক্স-রে",
+        "d": "মাইক্রোওয়েভ"
+      },
+      "answer": "c",
+      "explanation": "ভাঙ্গা হাড় ও দেহের অভ্যন্তরস্থ অঙ্গ-প্রত্যঙ্গের ছবি তুলতে এক্স-রে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "ভাঙ্গা হাড় ও দেহের অভ্যন্তরস্থ কোনো অঙ্গ প্রত্যঙ্গের ছবি তুলতে ব্যবহৃত হয় → এক্স-রে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_108",
+      "type": "single",
+      "question": "কাচের প্রতিসরাঙ্ক 1.52 হলে বায়ু সাপেক্ষে কাচের সমবর্তন কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "53°",
+        "b": "60°",
+        "c": "45°",
+        "d": "56.65°"
+      },
+      "answer": "d",
+      "explanation": "কাচের প্রতিসরাঙ্ক 1.52 হলে বায়ু সাপেক্ষে কাচের সমবর্তন কোণ 56.65°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "কাচের প্রতিসরাঙ্ক 1.52। বায়ু সাপেক্ষে কাচের সমবর্তন কোণ → 56.65°.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_109",
+      "type": "single",
+      "question": "টাকার জলছাপের সঠিকতা নিরূপণে কোন রশ্মি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অতিবেগুনি রশ্মি",
+        "b": "অবলোহিত রশ্মি",
+        "c": "এক্স-রে",
+        "d": "বেতার তরঙ্গ"
+      },
+      "answer": "a",
+      "explanation": "টাকার জলছাপের সঠিকতা নিরূপণে অতিবেগুনি রশ্মি ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "টাকার জল ছাপের সঠিকতা নিরূপণে ব্যবহৃত হয় → অতিবেগুনি রশ্মি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_110",
+      "type": "single",
+      "question": "মোমবাতি থেকে নির্গত আলো কোনো কাচ পাতের ওপর 57° কোণে আপতিত হলে প্রতিফলিত আলোকরশ্মি কীরূপ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অসমবর্তিত",
+        "b": "সমতল সমবর্তিত",
+        "c": "বৃত্তাকার সমবর্তিত",
+        "d": "উপবৃত্তাকার সমবর্তিত"
+      },
+      "answer": "b",
+      "explanation": "কাচ পাতের ওপর 57° সমবর্তন কোণে আলো আপতিত হলে প্রতিফলিত রশ্মি সমতল সমবর্তিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "মোমবাতি থেকে নির্গত আলো যদি কোনো কাচ পাতের ওপর 57° কোণে আপতিত হয় তখন কাচপাত হতে যে আলোকরশ্মি প্রতিফলিত হয় তা → সমতল সমবর্তিত।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_111",
+      "type": "single",
+      "question": "দেহে অবাঞ্ছিত পদার্থের উপস্থিতি নির্ণয়ে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "UV-ray",
+        "b": "IR-ray",
+        "c": "X-ray",
+        "d": "γ-ray"
+      },
+      "answer": "c",
+      "explanation": "দেহে অবাঞ্ছিত পদার্থের উপস্থিতি নির্ণয়ে X-ray ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "দেহে অবাঞ্ছিত পদার্থের উপস্থিতি নির্ণয়ে ব্যবহৃত হয় → X-ray দ্বারা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_112",
+      "type": "single",
+      "question": "দ্বি-প্রতিসরণের ক্ষেত্রে কয়টি রশ্মি আলোর প্রতিসরণের সূত্রাবলি মেনে চলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২টি রশ্মি",
+        "b": "৩টি রশ্মি",
+        "c": "কোনো রশ্মিই নয়",
+        "d": "১টি রশ্মি"
+      },
+      "answer": "d",
+      "explanation": "দ্বি-প্রতিসরণের ক্ষেত্রে দুটি প্রতিসরিত রশ্মির মধ্যে কেবল ১টি রশ্মি (সাধারণ রশ্মি) আলোর প্রতিসরণের সূত্রাবলি মেনে চলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "দ্বি-প্রতিসরণের ক্ষেত্রে আলোর প্রতিসরণের সূত্রাবলি মেনে চলে → ১টি রশ্মি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_113",
+      "type": "multiple_completion",
+      "question": "ক্যালসাইট কেলাসের ক্ষেত্রে প্রযোজ্য হলো—",
+      "statements": [
+        "i. এর রাসায়নিক সংকেত CaCO₃",
+        "ii. এটি একটি দ্বৈত প্রতিসারক কেলাস",
+        "iii. এটি সমদৈশিক কেলাস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ক্যালসাইট হলো CaCO₃, যা একটি দ্বৈত প্রতিসারক কেলাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "ক্যালসাইট হলো → CaCO₃ যা একটি দ্বৈত প্রতিসারক কেলাস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_114",
+      "type": "single",
+      "question": "ব্রুস্টার কোণে আলোকরশ্মি আপতিত হলে কী ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রতিসরিত রশ্মি সম্পূর্ণরূপে সমবর্তিত হয়",
+        "b": "প্রতিফলিত রশ্মি সম্পূর্ণরূপে সমবর্তিত হয়",
+        "c": "কোনো রশ্মিই প্রতিফলিত হয় না",
+        "d": "প্রতিফলিত রশ্মি আংশিক সমবর্তিত হয়"
+      },
+      "answer": "b",
+      "explanation": "ব্রুস্টার কোণে আলোকরশ্মি আপতিত হলে প্রতিফলিত রশ্মি সম্পূর্ণরূপে সমবর্তিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "ব্রুস্টার কোণে আলোকরশ্মি আপতিত হলে → প্রতিফলিত রশ্মি সম্পূর্ণরূপে সমবর্তিত হয়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_115",
+      "type": "single",
+      "question": "আলোর তরঙ্গ তত্ত্বের সাহায্যে নিচের কোনটি ব্যাখ্যা করা যায় না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যতিচার",
+        "b": "অপবর্তন",
+        "c": "সমবর্তন ধর্ম",
+        "d": "প্রতিসরণ"
+      },
+      "answer": "c",
+      "explanation": "আলোর তরঙ্গ তত্ত্বের সাহায্যে সমবর্তন ধর্ম ব্যাখ্যা করা যায় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "আলোর তরঙ্গ তত্ত্বের সাহায্যে ব্যাখ্যা করা যায় না → সমবর্তন ধর্ম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_116",
+      "type": "single",
+      "question": "পয়েন্টিং ভেক্টরের মাত্রা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "MLT⁻³",
+        "b": "MT⁻²",
+        "c": "ML²T⁻³",
+        "d": "MT⁻³"
+      },
+      "answer": "d",
+      "explanation": "পয়েন্টিং ভেক্টরের মাত্রা হলো MT⁻³।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "পয়েন্টিং ভেক্টর এর মাত্রা → MT⁻³.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_117",
+      "type": "single",
+      "question": "একটি কার্বন-ডাইঅক্সাইড লেজার X-অভিমুখে শূন্যস্থানে সাইন সদৃশ তাড়িতচৌম্বক তরঙ্গ নিঃসরণ করছে। তরঙ্গটির সর্বোচ্চ তড়িৎ ক্ষেত্র E₀ = 1.5 MV m⁻¹ হলে এর সর্বোচ্চ চৌম্বকক্ষেত্র B₀ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "5 × 10⁻³ T",
+        "b": "5 × 10⁻⁶ T",
+        "c": "5 × 10⁻² T",
+        "d": "2 × 10² T"
+      },
+      "answer": "a",
+      "explanation": "এখানে, E₀ = 1.5 MV m⁻¹ = 1.5 × 10⁶ V m⁻¹ এবং c = 3 × 10⁸ m s⁻¹। সুতরাং সর্বোচ্চ চৌম্বকক্ষেত্র, B₀ = E₀/c = (1.5 × 10⁶)/(3 × 10⁸) = 5 × 10⁻³ T।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "একটি কার্বন-ডাইঅক্সাইড লেজার X-অভিমুখে শূন্যস্থানে সাইন সদৃশ তাড়িতচৌম্বক তরঙ্গ নিঃসরণ করছে। একই তরঙ্গের সর্বোচ্চ তড়িৎ ক্ষেত্র E₀ হলো 1.5 MV m⁻¹। এর সর্বোচ্চ চৌম্বকক্ষেত্র → B₀ = E₀/c = (1.5×10⁶)/(3×10⁸) = 5 × 10⁻³T E₀ = 1.5 MVm⁻¹ = 1.5 × 10⁶Vm⁻¹; c = 3 × 10⁸ms⁻¹.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_118",
+      "type": "single",
+      "question": "একটি তরঙ্গের দুটি বিন্দুর মধ্যবর্তী পথ পার্থক্য 3λ/4 হলে, ঐ বিন্দুদ্বয়ের মধ্যকার দশা পার্থক্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "(2/3)π",
+        "b": "(3/2)π",
+        "c": "(3/4)π",
+        "d": "3π"
+      },
+      "answer": "b",
+      "explanation": "দশা পার্থক্য = (2π/λ) × পথ পার্থক্য = (2π/λ) × (3λ/4) = (3/2)π।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "একটি তরঙ্গের দুটি বিন্দুর মধ্যবর্তী পথ পার্থক্য 3λ/4 হলে, ঐ বিন্দুর মধ্যকার দশা পার্থক্য → দশা পার্থক্য = (2π/λ) × পথ পার্থক্য = (2π/λ) × (3λ/4) = (3/2)π.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_119",
+      "type": "single",
+      "question": "ইয়ং-এর দ্বি-চিড় পরীক্ষায় চিড়গুলোর দূরত্ব অর্ধেক এবং চিড় ও পর্দার দূরত্ব দ্বিগুণ করলে ডোরা প্রস্থের কী পরিবর্তন হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্বিগুণ হবে",
+        "b": "অর্ধেক হবে",
+        "c": "চারগুণ হবে",
+        "d": "আটগুণ হবে"
+      },
+      "answer": "c",
+      "explanation": "ডোরা প্রস্থ δ_x = λD/(2a)। এখানে, D₁ = 2D এবং a₁ = a/2। ∴ δ_x₁ = 2Dλ/(2 × (a/2)) = 2Dλ/a = 4 × (Dλ/(2a)) = 4δ_x। সুতরাং ডোরা প্রস্থ চারগুণ হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "ইয়ং এর দ্বি-চিড় পরীক্ষায় চিড়গুলোর দূরত্ব অর্ধেক এবং চিড় ও পর্দার দূরত্ব দ্বিগুণ করলে ডোরা প্রস্থের → δ_x = λD/(2a) এখানে, D₁ = 2D; a₁ = a/2; ∴ δ_x₁ = 2Dλ/(2.(a/2)) = 2Dλ/a = 4 × (Dλ/(2a)) = 4δ_x ∴ ডোরা প্রস্থের চারগুণ হবে।",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_T01",
+      "type": "multiple_completion",
+      "question": "তরঙ্গ এক মাধ্যম হতে অন্য মাধ্যমে প্রবেশ করলে—",
+      "statements": [
+        "i. তরঙ্গের বেগ পরিবর্তিত হয়",
+        "ii. তরঙ্গদৈর্ঘ্য পরিবর্তিত হয়",
+        "iii. কম্পাঙ্ক অপরিবর্তিত থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "তরঙ্গ এক মাধ্যম হতে অন্য মাধ্যমে প্রবেশ করলে এর বেগ ও তরঙ্গদৈর্ঘ্য পরিবর্তিত হয়, কিন্তু কম্পাঙ্ক অপরিবর্তিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "তরঙ্গ এক মাধ্যম হতে অন্য মাধ্যমে প্রবেশ করলে → তরঙ্গের বেগ ও তরঙ্গদৈর্ঘ্য পরিবর্তিত হয়। কিন্তু কম্পাঙ্ক → অপরিবর্তিত থাকে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_T02",
+      "type": "single",
+      "question": "আলোকবর্ষ নিচের কোন রাশির একক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সময়",
+        "b": "বেগ",
+        "c": "কম্পাঙ্ক",
+        "d": "দূরত্ব"
+      },
+      "answer": "d",
+      "explanation": "আলোকবর্ষ দূরত্বের একক; এটি সময়ের একক নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "আলোকবর্ষ → দূরত্বের একক (সময়ের একক নয়)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_T03",
+      "type": "single",
+      "question": "আলোক তরঙ্গের সমবর্তন হলেও শব্দ তরঙ্গের সমবর্তন হয় না, কারণ শব্দ হলো—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনুদৈর্ঘ্য তরঙ্গ",
+        "b": "অনুপ্রস্থ তরঙ্গ",
+        "c": "তড়িৎ চুম্বকীয় তরঙ্গ",
+        "d": "স্থানু তরঙ্গ"
+      },
+      "answer": "a",
+      "explanation": "আলোক তরঙ্গের সমবর্তন হয় কিন্তু শব্দ তরঙ্গের সমবর্তন হয় না; কারণ, শব্দ অনুদৈর্ঘ্য তরঙ্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "আলোক তরঙ্গের সমবর্তন হয় কিন্তু শব্দ তরঙ্গের সমবর্তন হয় না। কারণ, শব্দ অনুদৈর্ঘ্য তরঙ্গ।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_T04",
+      "type": "multiple_completion",
+      "question": "ব্যতিচারের শর্ত অনুযায়ী—",
+      "statements": [
+        "i. ধ্বংসাত্মক ব্যতিচার λ/2-এর অযুগ্ম গুণিতক",
+        "ii. গঠনমূলক ব্যতিচার λ/2-এর অযুগ্ম গুণিতক",
+        "iii. গঠনমূলক ব্যতিচার λ/2-এর যুগ্ম গুণিতক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ধ্বংসাত্মক ব্যতিচার λ/2-এর অযুগ্ম গুণিতক এবং গঠনমূলক ব্যতিচার λ/2-এর যুগ্ম গুণিতক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "ধ্বংসাত্মক ব্যতিচার λ/2 এর অযুগ্ম গুণিতক; গঠনমূলক ব্যতিচার λ/2 এর যুগ্ম গুণিতক।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_T05",
+      "type": "multiple_completion",
+      "question": "ব্যতিচার ও অপবর্তন সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. উভয়ই একধরনের তরঙ্গের উপরিপাতন",
+        "ii. গৌণ তরঙ্গসমূহের ব্যতিচারের ফলে সমবর্তন সৃষ্টি হয়",
+        "iii. গৌণ তরঙ্গসমূহের ব্যতিচারের ফলে অপবর্তন সৃষ্টি হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ব্যতিচার ও অপবর্তন হলো একধরনের তরঙ্গের উপরিপাতন এবং গৌণ তরঙ্গসমূহের ব্যতিচারের ফলে অপবর্তন সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "ব্যতিচার ও অপবর্তন হলো একধরনের তরঙ্গের → উপরিপাতন। আর, গৌণ তরঙ্গসমূহের ব্যতিচারের ফলে → অপবর্তন সৃষ্টি হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_T06",
+      "type": "single",
+      "question": "ধাতব যন্ত্রের ফাটল শনাক্তকরণে কোন রশ্মি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "γ-ray",
+        "b": "X-ray",
+        "c": "অবলোহিত রশ্মি",
+        "d": "মাইক্রোওয়েভ"
+      },
+      "answer": "b",
+      "explanation": "ধাতব যন্ত্রের ফাটল শনাক্তকরণে X-ray ব্যবহৃত হয়, আর ধাতব পদার্থের খুঁত নির্ণয়ে γ-ray ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "ব্যবহারঃ ধাতব যন্ত্রের ফাটল শণাক্তকরণ → X-ray; ধাতব পদার্থের খুঁত নির্ণয়ে → γ-ray.",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_T07",
+      "type": "multiple_completion",
+      "question": "চিকিৎসাক্ষেত্রে রশ্মির ব্যবহার সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. ভাঙ্গা হাড়ের ছবি তুলতে γ-ray ব্যবহৃত হয়",
+        "ii. টিউমার সেল ধ্বংস করতে X-ray ব্যবহৃত হয়",
+        "iii. ক্যান্সার আক্রান্ত কোষকে ধ্বংস করতে γ-ray ব্যবহৃত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ভাঙ্গা হাড়ের ছবি তুলতে ও টিউমার সেল ধ্বংস করতে X-ray এবং বিভিন্ন রোগ নির্ণয়ে ও মানবদেহের ক্যান্সার আক্রান্ত কোষকে ধ্বংস করতে γ-ray ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "ভাঙ্গা হাড়ের ছবি তুলতে, টিউমার সেল ধ্বংস করতে → X-ray; বিভিন্ন রোগ নির্ণয়ে, মানবদেহের ক্যান্সার আক্রান্ত কোষকে ধ্বংস করতে → γ-ray.",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_T08",
+      "type": "multiple_completion",
+      "question": "আলোর ব্যতিচার সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. ব্যতিচার আবিষ্কার করেন হাইগেনস",
+        "ii. হাইগেনসের তরঙ্গতত্ত্ব দিয়ে ব্যতিচার ব্যাখ্যা করা যায়",
+        "iii. ব্যতিচার আবিষ্কার করেন ইয়ং"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "হাইগেনসের প্রদান করা তরঙ্গতত্ত্ব দিয়ে ব্যতিচার ব্যাখ্যা করা যায়, কিন্তু ব্যতিচার আবিষ্কার করেন ইয়ং।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-08",
+        "raw_fact": "হাইগেনসের প্রদান করা তরঙ্গতত্ত্ব দিয়ে ব্যতিচার ব্যাখ্যা করা যায়; কিন্তু ব্যতিচার আবিষ্কার করেন ইয়ং।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_T09",
+      "type": "single",
+      "question": "তড়িৎ চুম্বকীয় তরঙ্গ তত্ত্ব পরীক্ষামূলকভাবে প্রমাণ বা সুপ্রতিষ্ঠিত করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাক্সওয়েল",
+        "b": "ক্রিশ্চিয়ান্‌স হাইগেন্‌স",
+        "c": "টমাস ইয়ং",
+        "d": "হেনরিখ হার্জ"
+      },
+      "answer": "d",
+      "explanation": "তড়িৎ চুম্বকীয় তরঙ্গ তত্ত্ব প্রদান করেন ম্যাক্সওয়েল, কিন্তু এই তত্ত্ব পরীক্ষামূলকভাবে প্রমাণ বা সুপ্রতিষ্ঠিত করেন হেনরিখ হার্জ (১৮৮৭ সালে)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-09",
+        "raw_fact": "তড়িৎ চুম্বকীয় তরঙ্গ তত্ত্ব প্রদান করেন ম্যাক্সওয়েল; কিন্তু এই তত্ত্ব পরীক্ষামূলকভাবে প্রমাণ করেন বা সুপ্রতিষ্ঠিত করেন হেনরিখ হার্জ (১৮৮৭ সালে)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_T10",
+      "type": "multiple_completion",
+      "question": "আলোর সমবর্তন সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. সমবর্তন আবিষ্কার করেন ম্যাক্সওয়েল",
+        "ii. তড়িৎ চুম্বকীয় তরঙ্গ তত্ত্ব দিয়ে সমবর্তন ব্যাখ্যা করা যায়",
+        "iii. সমবর্তন আবিষ্কার করেন হাইগেনস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ম্যাক্সওয়েলের প্রদান করা তড়িৎ চুম্বকীয় তরঙ্গ তত্ত্ব দিয়ে সমবর্তন ব্যাখ্যা করা যায়, কিন্তু সমবর্তন আবিষ্কার করেন হাইগেনস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-10",
+        "raw_fact": "ম্যাক্সওয়েলের প্রদান করা তড়িৎ চুম্বকীয় তরঙ্গ তত্ত্ব দিয়ে সমবর্তন ব্যাখ্যা করা যায়; কিন্তু সমবর্তন আবিষ্কার করেন হাইগেনস।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch07_T11",
+      "type": "single",
+      "question": "কোয়ান্টাম তত্ত্বের ধারণাকে সম্প্রসারিত করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আইনস্টাইন",
+        "b": "ম্যাক্স প্ল্যাঙ্ক",
+        "c": "নিউটন",
+        "d": "হেনরিখ হার্জ"
+      },
+      "answer": "a",
+      "explanation": "কোয়ান্টাম তত্ত্ব প্রদান করেন ম্যাক্স প্ল্যাঙ্ক, কিন্তু কোয়ান্টাম তত্ত্বের ধারণাকে সম্প্রসারিত করেন আইনস্টাইন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-11",
+        "raw_fact": "কোয়ান্টাম তত্ত্ব প্রদান করেন ম্যাক্স প্লাঙ্ক; কিন্তু কোয়ান্টাম তত্ত্বের ধারণাকে সম্প্রসারিত করেন আইনস্টাইন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

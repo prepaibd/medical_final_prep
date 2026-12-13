@@ -1,0 +1,3797 @@
+{
+  "chapter_id": "paper2_ch09",
+  "subject_id": "physics",
+  "subject_name": "পদার্থবিজ্ঞান",
+  "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+  "chapter_no": 9,
+  "chapter_title": "পরমাণু মডেল এবং নিউক্লিয়ার পদার্থবিজ্ঞান",
+  "reference_book": "ইসহাক স্যার",
+  "questions": [
+    {
+      "id": "physics_paper2_ch09_01",
+      "type": "single",
+      "question": "ইলেকট্রন নিম্ন কক্ষপথ থেকে উচ্চ কক্ষপথে প্রবেশ করলে কী ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শক্তির বিকিরণ ঘটে",
+        "b": "শক্তির শোষণ ঘটে",
+        "c": "শক্তির হ্রাস বৃদ্ধি ঘটে না",
+        "d": "পরমাণু আয়নিত হয়"
+      },
+      "answer": "b",
+      "explanation": "ইলেকট্রন নিম্ন শক্তির কক্ষপথ থেকে উচ্চ শক্তির কক্ষপথে প্রবেশ করলে শক্তির শোষণ ঘটে।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "ইলেকট্রন নিম্ন কক্ষপথ থেকে উচ্চ কক্ষপথে প্রবেশ করলে → শক্তির শোষণ ঘটে। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_02",
+      "type": "single",
+      "question": "বোরের স্বীকার্য অনুসারে অনুমোদিত কক্ষপথে ইলেকট্রনের কৌণিক ভরবেগের সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "L = nh/π",
+        "b": "L = 2πnh",
+        "c": "L = nh/(2π)",
+        "d": "L = n²h/(2π)"
+      },
+      "answer": "c",
+      "explanation": "বোরের স্বীকার্য অনুসারে অনুমোদিত কক্ষপথে আবর্তনশীল ইলেকট্রনের কৌণিক ভরবেগ L = nh/(2π)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "বোরের স্বীকার্য অনুসারে অনুমোদিত কক্ষপথে ইলেকট্রনের কৌণিক ভরবেগ → L = nh/(2π).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_03",
+      "type": "multiple_completion",
+      "question": "হাইড্রোজেন পরমাণুর বোর কক্ষপথে ইলেকট্রনের পর্যায়কালের ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. পর্যায়কাল প্রধান কোয়ান্টাম সংখ্যার ঘনের সমানুপাতিক (T ∝ n³)",
+        "ii. প্রথম তিনটি কক্ষপথে পর্যায়কালের অনুপাত 1 : 4 : 9",
+        "iii. প্রথম তিনটি কক্ষপথে পর্যায়কালের অনুপাত 1 : 8 : 27"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "হাইড্রোজেন পরমাণুর বোর কক্ষপথগুলোতে ইলেকট্রনের পর্যায়কাল T ∝ n³। তাই প্রথম তিনটি কক্ষপথে পর্যায়কালের অনুপাত 1 : 8 : 27; অপরদিকে 1 : 4 : 9 হলো ব্যাসার্ধের অনুপাত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "হাইড্রোজেন পরমাণুর বোর কক্ষপথগুলোতে ইলেকট্রনের পর্যায়কালের অনুপাত → 1 : 8 : 27; [∵ T ∝ n³].",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_04",
+      "type": "single",
+      "question": "আলফা কণা বিক্ষেপণ পরীক্ষা কে করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বোর",
+        "b": "ডাল্টন",
+        "c": "থমসন",
+        "d": "রাদারফোর্ড"
+      },
+      "answer": "d",
+      "explanation": "বিজ্ঞানী রাদারফোর্ড আলফা কণা বিক্ষেপণ পরীক্ষা করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "আলফা কণা বিক্ষেপণ পরীক্ষা করেন → রাদারফোর্ড।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_05",
+      "type": "single",
+      "question": "হাইড্রোজেন পরমাণুর ভূমিস্তরের শক্তি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "-13.6 eV",
+        "b": "13.6 eV",
+        "c": "-3.4 eV",
+        "d": "-27.2 eV"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রোজেন পরমাণুর প্রথম কক্ষপথ বা ভূমিস্তরের শক্তি -13.6 eV।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "হাইড্রোজেন পরমাণুর ভূমিস্তরের শক্তি → -13.6 eV.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_06",
+      "type": "single",
+      "question": "বোরের স্বীকার্য অনুযায়ী ইলেকট্রনের কোন রাশিটি কোয়ান্টায়িত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রৈখিক ভরবেগ",
+        "b": "কৌণিক ভরবেগ",
+        "c": "রৈখিক বেগ",
+        "d": "কৌণিক ত্বরণ"
+      },
+      "answer": "b",
+      "explanation": "বোরের স্বীকার্য অনুযায়ী অনুমোদিত কক্ষপথে ইলেকট্রনের কোয়ান্টায়িত রাশি হলো কৌণিক ভরবেগ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "বোরের স্বীকার্য অনুযায়ী ইলেকট্রনের কোয়ান্টায়িত রাশি হলো → কৌণিক ভরবেগ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_07",
+      "type": "single",
+      "question": "ইলেকট্রন অনুমোদিত কক্ষপথে আবর্তনকালে শক্তির কীরূপ পরিবর্তন ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রমাগত শোষণ ঘটে",
+        "b": "ক্রমাগত বিকিরণ ঘটে",
+        "c": "হ্রাস বৃদ্ধি ঘটে না",
+        "d": "দ্বিগুণ হয়"
+      },
+      "answer": "c",
+      "explanation": "ইলেকট্রন স্থায়ী কক্ষপথে আবর্তনকালে শক্তির কোনো হ্রাস-বৃদ্ধি ঘটে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "ইলেকট্রন কক্ষপথে আবর্তনকালে শক্তির → হ্রাস বৃদ্ধি ঘটে না।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_08",
+      "type": "single",
+      "question": "হাইড্রোজেন পরমাণু থেকে ইলেকট্রন মুক্ত করতে কত শক্তি প্রয়োজন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "-13.6 eV",
+        "b": "3.4 eV",
+        "c": "27.2 eV",
+        "d": "13.6 eV"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রোজেন পরমাণুর ভূমিস্তরের শক্তি -13.6 eV হওয়ায় ইলেকট্রন মুক্ত করতে 13.6 eV শক্তি প্রয়োজন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "হাইড্রোজেন পরমাণু থেকে ইলেকট্রন মুক্ত করতে → 13.6 eV শক্তি প্রয়োজন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_09",
+      "type": "single",
+      "question": "He⁺ ও H-এর প্রথম বোর কক্ষপথের ব্যাসের অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 : 2",
+        "b": "2 : 1",
+        "c": "1 : 4",
+        "d": "4 : 1"
+      },
+      "answer": "a",
+      "explanation": "He⁺ (Z = 2) ও H (Z = 1)-এর প্রথম বোর কক্ষপথের ব্যাসের অনুপাত 1 : 2।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "He⁺ ও H-এর প্রথম বোর কক্ষপথের ব্যাসের অনুপাত → 1 : 2",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_10",
+      "type": "single",
+      "question": "হাইড্রোজেন পরমাণুর ১ম উত্তেজিত ও ২য় উত্তেজিত কক্ষপথের ব্যাসার্ধের অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 : 4",
+        "b": "4 : 9",
+        "c": "2 : 3",
+        "d": "9 : 4"
+      },
+      "answer": "b",
+      "explanation": "বোর কক্ষপথের ব্যাসার্ধ r ∝ n²। ১ম উত্তেজিত স্তর (n = 2) ও ২য় উত্তেজিত স্তরের (n = 3) ব্যাসার্ধের অনুপাত 2² : 3² = 4 : 9।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "হাইড্রোজেন পরমাণুর ১ম উত্তেজিত ও ২য় উত্তেজিত কক্ষপথের ব্যাসার্ধের অনুপাত → 4 : 9.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_11",
+      "type": "single",
+      "question": "He আয়নের n কোয়ান্টাম স্তরের শক্তি হাইড্রোজেন পরমাণুর ভূমিস্তরের শক্তির সমান হলে n-এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1",
+        "b": "3",
+        "c": "2",
+        "d": "4"
+      },
+      "answer": "c",
+      "explanation": "He আয়নের (Z = 2) n = 2 কোয়ান্টাম স্তরের শক্তি হাইড্রোজেন পরমাণুর (Z = 1, n = 1) ভূমিস্তরের শক্তির সমান হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "He আয়নের n কোয়ান্টাম স্তরের শক্তি হাইড্রোজেন পরমাণুর ভূমিস্তরের শক্তির সমান হবে যদি → n = 2.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_12",
+      "type": "single",
+      "question": "প্রথম তিনটি বোর কক্ষপথের ব্যাসার্ধের অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 : 2 : 3",
+        "b": "1 : 8 : 27",
+        "c": "1 : 3 : 9",
+        "d": "1: 4: 9"
+      },
+      "answer": "d",
+      "explanation": "বোর কক্ষপথের ব্যাসার্ধ r ∝ n² হওয়ায় প্রথম তিনটি কক্ষপথের ব্যাসার্ধের অনুপাত 1: 4: 9।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "প্রথম তিনটি বোর কক্ষপথের ব্যাসার্ধের অনুপাত হচ্ছে → 1: 4: 9.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_13",
+      "type": "single",
+      "question": "স্থায়ী কক্ষপথে আবর্তনশীল ইলেকট্রনের মোট শক্তির পরিমাণ প্রধান কোয়ান্টাম সংখ্যার সাথে কীরূপ সম্পর্কযুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বর্গের ব্যস্তানুপাতিক",
+        "b": "বর্গের সমানুপাতিক",
+        "c": "ঘনের সমানুপাতিক",
+        "d": "সরল সমানুপাতিক"
+      },
+      "answer": "a",
+      "explanation": "স্থায়ী কক্ষপথে আবর্তনশীল ইলেকট্রনের মোট শক্তি প্রধান কোয়ান্টাম সংখ্যার বর্গের ব্যস্তানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "স্থায়ী কক্ষপথে আবর্তনশীল ইলেকট্রনের মোট শক্তির পরিমাণের প্রধান কোয়ান্টাম সংখ্যার সাথে হলো সম্পর্ক → বর্গের ব্যস্তানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_14",
+      "type": "single",
+      "question": "প্রথম বোর কক্ষপথের ব্যাসার্ধ r₁ হলে n-তম কক্ষপথের ব্যাসার্ধ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "nr₁",
+        "b": "n²r₁",
+        "c": "r₁/n²",
+        "d": "n³r₁"
+      },
+      "answer": "b",
+      "explanation": "প্রথম বোর কক্ষপথের ব্যাসার্ধ r₁ হলে n-তম কক্ষপথের ব্যাসার্ধ n²r₁।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "প্রথম বোর কক্ষপথের ব্যাসার্ধ r₁ হলে n-তম কক্ষপথের ব্যাসার্ধ → n²r₁.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_15",
+      "type": "single",
+      "question": "প্রথম বোর কক্ষপথের ব্যাসার্ধ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.06Å",
+        "b": "4.77Å",
+        "c": "0.53Å",
+        "d": "0.265Å"
+      },
+      "answer": "c",
+      "explanation": "হাইড্রোজেন পরমাণুর প্রথম বোর কক্ষপথের ব্যাসার্ধ 0.53Å।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "প্রথম বোর কক্ষপথের ব্যাসার্ধ → 0.53Å.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_16",
+      "type": "single",
+      "question": "পরমাণুর অবিভাজ্যতা সংক্রান্ত ধারণার প্রবর্তক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাদারফোর্ড",
+        "b": "বোর",
+        "c": "থমসন",
+        "d": "ডাল্টন"
+      },
+      "answer": "d",
+      "explanation": "পরমাণুর অবিভাজ্যতা সংক্রান্ত ধারণার প্রবর্তক হলেন ডাল্টন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "পরমাণুর অবিভাজ্যতা সংক্রান্ত ধারণার প্রবর্তক → ডাল্টন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_17",
+      "type": "single",
+      "question": "রাদারফোর্ডের আলফা কণা বিক্ষেপণ পরীক্ষায় নির্গত আলফা কণার গতিশক্তি কত ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "7.68 MeV",
+        "b": "13.6 eV",
+        "c": "17.6 MeV",
+        "d": "200 MeV"
+      },
+      "answer": "a",
+      "explanation": "রাদারফোর্ডের আলফা কণা বিক্ষেপণ পরীক্ষায় নির্গত আলফা কণার গতিশক্তি ছিল 7.68 MeV।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "রাদারফোর্ডের আলফা কণা বিক্ষেপণ পরীক্ষায় নির্গত আলফা কণার গতিশক্তি ছিল → 7.68 MeV.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_18",
+      "type": "single",
+      "question": "আলফা কণা ইলেকট্রনের চেয়ে কত গুণ ভারী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1836 গুণ",
+        "b": "7000 গুণ",
+        "c": "4000 গুণ",
+        "d": "700 গুণ"
+      },
+      "answer": "b",
+      "explanation": "আলফা কণা ইলেকট্রনের চেয়ে প্রায় 7000 গুণ ভারী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "আলফা কণা ইলেকট্রনের চেয়ে → 7000 গুণ ভারী।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_19",
+      "type": "single",
+      "question": "রাদারফোর্ডের আলফা কণা পরীক্ষায় কোন তেজস্ক্রিয় পদার্থ নেওয়া হয়েছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "U",
+        "b": "Ra",
+        "c": "Po",
+        "d": "Ca"
+      },
+      "answer": "c",
+      "explanation": "রাদারফোর্ডের আলফা কণা পরীক্ষায় Po তেজস্ক্রিয় পদার্থ নেওয়া হয়েছিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "রাদারফোর্ডের আলফা কণা পরীক্ষায় → Po তেজস্ক্রিয় পদার্থ নিয়েছিলেন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_20",
+      "type": "single",
+      "question": "হাইড্রোজেন পরমাণুর ব্যাস কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻¹⁵m",
+        "b": "10⁻⁷m",
+        "c": "10⁻⁸m",
+        "d": "10⁻¹⁰m"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রোজেন পরমাণুর ব্যাস 10⁻¹⁰m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "হাইড্রোজেন পরমাণুর ব্যাস → 10⁻¹⁰m.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_21",
+      "type": "multiple_completion",
+      "question": "বোরের পরমাণু মডেলের ক্ষেত্রে সঠিক—",
+      "statements": [
+        "i. রাদারফোর্ডের পরমাণু মডেলে কোয়ান্টাম তত্ত্ব প্রয়োগ করা হয়",
+        "ii. এর মাধ্যমে পরমাণুর বর্ণালি ব্যাখ্যা করা হয়",
+        "iii. এর মাধ্যমে নিউক্লীয় ফিশন ব্যাখ্যা করা হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "বোর রাদারফোর্ডের পরমাণু মডেলে কোয়ান্টাম তত্ত্ব প্রয়োগ করে পরমাণুর বর্ণালি ব্যাখ্যা করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "বোর রাদারফোর্ডের পরমাণু মডেলে কোয়ান্টাম তত্ত্ব প্রয়োগ করে → পরমাণুর বর্ণালি ব্যাখ্যা করেন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_22",
+      "type": "single",
+      "question": "পজিট্রনের ভর নিচের কোন কণার ভরের সমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটন",
+        "b": "ইলেকট্রন",
+        "c": "নিউট্রন",
+        "d": "আলফা কণা"
+      },
+      "answer": "b",
+      "explanation": "পজিট্রনের ভর ইলেকট্রনের ভরের সমান।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "পজিট্রনের ভরের সমান → ইলেকট্রন এর ভর। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_23",
+      "type": "multiple_completion",
+      "question": "আইসোবারের ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. এদের পারমাণবিক সংখ্যা একই হয়",
+        "ii. এদের ভরসংখ্যা বা পারমাণবিক ওজন একই হয়",
+        "iii. এদের পারমাণবিক সংখ্যা ভিন্ন হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "যে সমস্ত পরমাণুর ভরসংখ্যা বা পারমাণবিক ওজন একই কিন্তু পারমাণবিক সংখ্যা ভিন্ন, তাদের আইসোবার বলে।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "যে সমস্ত পরমাণুর ভরসংখ্যা বা পারমাণবিক ওজন একই কিন্তু পারমাণবিক সংখ্যা ভিন্ন, তাদের বলে → আইসোবার। [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_24",
+      "type": "single",
+      "question": "নিচের কোন মৌলের মাত্র একটি আইসোটোপ রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "C",
+        "b": "O",
+        "c": "Ca",
+        "d": "Na"
+      },
+      "answer": "d",
+      "explanation": "সোডিয়ামের (Na) আইসোটোপ সংখ্যা একটি।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "আইসোটোপ একটি → Na এর। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_25",
+      "type": "single",
+      "question": "গ্রাম এককে ইলেকট্রনের ভর কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "9.1 × 10⁻²⁸g",
+        "b": "9.1 × 10⁻³¹g",
+        "c": "9.1 × 10⁻²⁴g",
+        "d": "1.6 × 10⁻²⁴g"
+      },
+      "answer": "a",
+      "explanation": "ইলেকট্রনের ভর 9.1 × 10⁻²⁸g (বা 9.1 × 10⁻³¹ kg)।",
+      "exam_tags": [
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "ইলেকট্রনের ভর → 9.1 × 10⁻²⁸g. [MAT: 12-13]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_26",
+      "type": "single",
+      "question": "নিচের কোন মৌলের নিউক্লিয়াসে নিউট্রন ও প্রোটনের সংখ্যা সমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইড্রোজেন",
+        "b": "হিলিয়াম",
+        "c": "সোডিয়াম",
+        "d": "ইউরেনিয়াম"
+      },
+      "answer": "b",
+      "explanation": "হিলিয়াম নিউক্লিয়াসে ২টি প্রোটন ও ২টি নিউট্রন থাকে, অর্থাৎ নিউট্রন ও প্রোটনের সংখ্যা সমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "নিউক্লিয়াসে নিউট্রন ও প্রোটনের সংখ্যা সমান → হিলিয়াম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_27",
+      "type": "single",
+      "question": "একটি প্রোটনের আধান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.6 × 10⁻¹⁶C",
+        "b": "9.1 × 10⁻³¹C",
+        "c": "1.6 × 10⁻¹⁹C",
+        "d": "3.2 × 10⁻¹⁹C"
+      },
+      "answer": "c",
+      "explanation": "প্রোটনের আধানের পরিমাণ 1.6 × 10⁻¹⁹C।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "প্রোটনের আধান → 1.6 × 10⁻¹⁹C.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_28",
+      "type": "single",
+      "question": "নিচের কোনটি একটি স্থায়ী মূল কণিকা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেসন",
+        "b": "পজিট্রন",
+        "c": "আলফা কণা",
+        "d": "নিউট্রন"
+      },
+      "answer": "d",
+      "explanation": "নিউট্রন হলো একটি স্থায়ী মূল কণিকা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "নিউট্রন হলো → স্থায়ী মূল কনিকা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_29",
+      "type": "single",
+      "question": "²³₁₁Na পরমাণুতে কতটি নিউক্লিয়ন আছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "23 টি",
+        "b": "11 টি",
+        "c": "12 টি",
+        "d": "34 টি"
+      },
+      "answer": "a",
+      "explanation": "ভরসংখ্যা মোট নিউক্লিয়ন সংখ্যা নির্দেশ করে; তাই ²³₁₁Na পরমাণুতে 23 টি নিউক্লিয়ন আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "²³₁₁Na পরমাণুতে নিউক্লিয়ন আছে → 23 টি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_30",
+      "type": "multiple_completion",
+      "question": "⁴⁰₂₀Ca এবং ³⁹₁₉K পরমাণুদ্বয়ের ক্ষেত্রে সঠিক—",
+      "statements": [
+        "i. এরা পরস্পরের আইসোটোন",
+        "ii. উভয়ের নিউক্লিয়াসে সমান সংখ্যক (20টি) নিউট্রন রয়েছে",
+        "iii. এরা পরস্পরের আইসোবার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "⁴⁰₂₀Ca (40 − 20 = 20 নিউট্রন) এবং ³⁹₁₉K (39 − 19 = 20 নিউট্রন) উভয়ের নিউট্রন সংখ্যা সমান হওয়ায় এরা পরস্পরের আইসোটোন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "⁴⁰₂₀Ca এবং ³⁹₁₉K হচ্ছে → আইসোটোন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_31",
+      "type": "single",
+      "question": "অ্যালুমিনিয়ামের নিউক্লিয়াসের সংকেত ²⁷₁₃Al হলে এর প্রোটন সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "27",
+        "b": "13",
+        "c": "14",
+        "d": "40"
+      },
+      "answer": "b",
+      "explanation": "²⁷₁₃Al-এর পারমাণবিক সংখ্যা 13 হওয়ায় এর প্রোটন সংখ্যা 13।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "অ্যালুমিনিয়ামের নিউক্লিয়াসের সংকেত ²⁷₁₃Al হলে, প্রোটন সংখ্যা → 13.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_32",
+      "type": "single",
+      "question": "প্রোটনের সঠিক সংকেত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "²₁H",
+        "b": "¹₀n",
+        "c": "₁H¹",
+        "d": "⁴₂He"
+      },
+      "answer": "c",
+      "explanation": "প্রোটনের সংকেত হলো ₁H¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "প্রোটনের সংকেত হলো → ₁H¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_33",
+      "type": "single",
+      "question": "ডিওটেরনের সঠিক সংকেত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "³₁H",
+        "b": "⁴₂He",
+        "c": "¹₀n",
+        "d": "²₁H"
+      },
+      "answer": "d",
+      "explanation": "ডিওটেরনের সংকেত হলো ²₁H।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "ডিওটেরনের সংকেত → ²₁H.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_34",
+      "type": "single",
+      "question": "হাইড্রোজেন মৌলের নিউক্লিয়াসে নিচের কোনটি থাকে না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউট্রন",
+        "b": "প্রোটন",
+        "c": "নিউক্লিয়ন",
+        "d": "ধনাত্মক আধান"
+      },
+      "answer": "a",
+      "explanation": "সাধারণ হাইড্রোজেন মৌলের নিউক্লিয়াসে কোনো নিউট্রন থাকে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "হাইড্রোজেন মৌলের নিউক্লিয়াসে থাকে না → নিউট্রন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_35",
+      "type": "single",
+      "question": "প্ল্যাঙ্কের ধ্রুবকের মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "6.63 × 10⁻³¹Js",
+        "b": "6.63 × 10⁻³⁴Js",
+        "c": "6.63 × 10⁻²⁷Js",
+        "d": "9.1 × 10⁻³⁴Js"
+      },
+      "answer": "b",
+      "explanation": "প্ল্যাঙ্কের ধ্রুবকের মান 6.63 × 10⁻³⁴Js।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "প্ল্যাঙ্কের ধ্রুবক এর মান → 6.63 × 10⁻³⁴Js.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_36",
+      "type": "single",
+      "question": "নিউক্লিয়াসের নিউট্রন কে আবিষ্কার করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাদারফোর্ড",
+        "b": "থমসন",
+        "c": "চ্যাডউইক",
+        "d": "বোর"
+      },
+      "answer": "c",
+      "explanation": "বিজ্ঞানী চ্যাডউইক পরমাণুর নিউক্লিয়াসের নিউট্রন আবিষ্কার করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 61,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "নিউক্লিয়াসের নিউট্রন আবিষ্কার করেন → চ্যাডউইক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_37",
+      "type": "single",
+      "question": "বিজ্ঞানী ইউকাওয়া কোন তত্ত্বের সাহায্যে নিউক্লীয় বলের অস্তিত্ব প্রতিষ্ঠা করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোয়ান্টাম তত্ত্ব",
+        "b": "আপেক্ষিক তত্ত্ব",
+        "c": "অবক্ষয় তত্ত্ব",
+        "d": "মেসন তত্ত্ব"
+      },
+      "answer": "d",
+      "explanation": "বিজ্ঞানী ইউকাওয়া মেসন তত্ত্বের সাহায্যে নিউক্লীয় বলের অস্তিত্ব প্রতিষ্ঠা করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "বিজ্ঞানী ইউকাওয়া কোন তত্ত্বের সাহায্যে নিউক্লীয় বলের অস্তিত্ব প্রতিষ্ঠা করেন → মেসন তত্ত্বের সাহায্যে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_38",
+      "type": "single",
+      "question": "তেজস্ক্রিয়তার SI একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেকেরেল",
+        "b": "কুরি",
+        "c": "রাদারফোর্ড",
+        "d": "ইলেকট্রন-ভোল্ট"
+      },
+      "answer": "a",
+      "explanation": "তেজস্ক্রিয়তার SI একক হলো বেকেরেল।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "তেজস্ক্রিয়তার SI unit → বেকেরেল। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_39",
+      "type": "single",
+      "question": "ইউরেনিয়ামের পারমাণবিক সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "84",
+        "b": "92",
+        "c": "86",
+        "d": "94"
+      },
+      "answer": "b",
+      "explanation": "ইউরেনিয়ামের পারমাণবিক সংখ্যা 92।",
+      "exam_tags": [
+        "DAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "ইউরেনিয়ামের পারমাণবিক সংখ্যা → 92. [DAT: 09-10]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_40",
+      "type": "multiple_completion",
+      "question": "¹⁴C-এর ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. এটি একটি তেজস্ক্রিয় আইসোটোপ",
+        "ii. এটি নিউক্লীয় চুল্লির জ্বালানি হিসেবে ব্যবহৃত হয়",
+        "iii. এটি বয়স নির্ধারণে ব্যবহৃত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "তেজস্ক্রিয় আইসোটোপ ¹⁴C বয়স নির্ধারণে ব্যবহার করা হয়।",
+      "exam_tags": [
+        "DAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "তেজস্ক্রিয় আইসোটোপ → ¹⁴C বয়স নির্ধারণে ব্যবহার হয়। [DAT: 09-10]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_41",
+      "type": "single",
+      "question": "প্রাকৃতিক তেজস্ক্রিয়তা কে আবিষ্কার করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাদারফোর্ড",
+        "b": "চ্যাডউইক",
+        "c": "হেনরি বেকেরেল",
+        "d": "অটো হান"
+      },
+      "answer": "c",
+      "explanation": "বিজ্ঞানী হেনরি বেকেরেল প্রাকৃতিক তেজস্ক্রিয়তা আবিষ্কার করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "প্রাকৃতিক তেজস্ক্রিয়তা আবিষ্কার করেন → হেনরি বেকেরেল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_42",
+      "type": "single",
+      "question": "1 কুরি দ্বারা কত decay s⁻¹ নির্দেশ করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3.7 × 10⁶ decay s⁻¹",
+        "b": "10⁶ decay s⁻¹",
+        "c": "2.7 × 10⁻¹¹ decay s⁻¹",
+        "d": "3.7 × 10¹⁰ decay s⁻¹"
+      },
+      "answer": "d",
+      "explanation": "1 কুরি নির্দেশ করে প্রতি সেকেন্ডে 3.7 × 10¹⁰ decay s⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "1 কুরি নির্দেশ করে → 3.7 × 10¹⁰ decay s⁻¹",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_43",
+      "type": "single",
+      "question": "নিচের কোনটি তেজস্ক্রিয়তার একটি একক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কুরি",
+        "b": "ইলেকট্রন-ভোল্ট",
+        "c": "আংস্ট্রম",
+        "d": "জুল-সেকেন্ড"
+      },
+      "answer": "a",
+      "explanation": "তেজস্ক্রিয়তার একটি প্রচলিত একক হলো কুরি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "তেজস্ক্রিয়তার একক → কুরি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_44",
+      "type": "single",
+      "question": "প্রকৃতিতে সর্বোচ্চ সংখ্যক প্রোটন সমৃদ্ধ স্থায়ী নিউক্লিয়াস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরেনিয়াম",
+        "b": "বিসমাথ",
+        "c": "রেডিয়াম",
+        "d": "পোলোনিয়াম"
+      },
+      "answer": "b",
+      "explanation": "প্রকৃতিতে সর্বোচ্চ সংখ্যক প্রোটন সমৃদ্ধ স্থায়ী নিউক্লিয়াস হলো বিসমাথ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "প্রকৃতিতে সর্বোচ্চ সংখ্যক প্রোটন সমৃদ্ধ স্থায়ী নিউক্লিয়াস → বিসমাথ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_45",
+      "type": "single",
+      "question": "হেনরি বেকেরেল কোন মৌল থেকে তেজস্ক্রিয়তা আবিষ্কার করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পোলোনিয়াম",
+        "b": "রেডিয়াম",
+        "c": "ইউরেনিয়াম",
+        "d": "বিসমাথ"
+      },
+      "answer": "c",
+      "explanation": "হেনরি বেকেরেল ইউরেনিয়াম থেকে তেজস্ক্রিয়তা আবিষ্কার করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "হেনরি বেকেরেল তেজস্ক্রিয়তা আবিষ্কার করেন → ইউরেনিয়াম থেকে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_46",
+      "type": "single",
+      "question": "তেজস্ক্রিয়তার ক্ষয় প্রথম কে লক্ষ্য করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেকেরেল",
+        "b": "সডি",
+        "c": "ফাজানস",
+        "d": "এলস্টার"
+      },
+      "answer": "d",
+      "explanation": "তেজস্ক্রিয়তার ক্ষয় প্রথম লক্ষ্য করেন এলস্টার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "তেজস্ক্রিয়তার ক্ষয় প্রথম লক্ষ্য করেন → এলস্টার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_47",
+      "type": "multiple_completion",
+      "question": "তেজস্ক্রিয়তার ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. এটি পরমাণুর নিউক্লিয়াসে সংঘটিত হয়",
+        "ii. এটি ইলেকট্রনের কক্ষপথ পরিবর্তনের ঘটনা",
+        "iii. এটি নিউক্লিয়াসের স্বতঃস্ফূর্ত ভাঙ্গন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "তেজস্ক্রিয়তা হলো পরমাণুর নিউক্লিয়াসের স্বতঃস্ফূর্ত ভাঙ্গন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "তেজস্ক্রিয়তা হল → পরমাণুর নিউক্লিয়াসের স্বতঃস্ফূর্ত ভাঙ্গন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_48",
+      "type": "single",
+      "question": "নিচের কোন রশ্মিটি সবচেয়ে কম ভেদনযোগ্যতা সম্পন্ন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলফা রশ্মি",
+        "b": "বিটা রশ্মি",
+        "c": "গামা রশ্মি",
+        "d": "এক্স-রশ্মি"
+      },
+      "answer": "a",
+      "explanation": "তেজস্ক্রিয় রশ্মিগুলোর মধ্যে সবচেয়ে কম ভেদনযোগ্যতা সম্পন্ন রশ্মি হলো আলফা রশ্মি।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "সবচেয়ে কম ভেদনযোগ্যতা সম্পন্ন রশ্মি → আলফা রশ্মি। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_49",
+      "type": "single",
+      "question": "বিটা ক্ষয়ের সময় কোন কণা নির্গত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউট্রন",
+        "b": "নিউট্রিনো",
+        "c": "প্রোটন",
+        "d": "আলফা কণা"
+      },
+      "answer": "b",
+      "explanation": "বিটা ক্ষয়ের সময় নিউট্রিনো নির্গত হয়।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "বিটা ক্ষয়ের সময় → নিউট্রিনো নির্গত হয়। [DAT: 22-23]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_50",
+      "type": "single",
+      "question": "নিচের কোনটির অনুপ্রবেশ ক্ষমতা সর্বাধিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Alpha ray",
+        "b": "Beta ray",
+        "c": "Gamma ray",
+        "d": "Ultraviolet ray"
+      },
+      "answer": "c",
+      "explanation": "সর্বাধিক অনুপ্রবেশ ক্ষমতা রয়েছে Gamma ray-এর।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "সর্বাধিক অনুপ্রবেশ ক্ষমতা রয়েছে → Gamma ray. [MAT: 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_51",
+      "type": "single",
+      "question": "তেজস্ক্রিয় মৌলগুলো কীসে সংরক্ষণ করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যালুমিনিয়ামের পাত্রে",
+        "b": "ক্যাডমিয়ামের পাত্রে",
+        "c": "গ্রাফাইটের বাক্সে",
+        "d": "সিসা ধাতুর প্যাকেটে"
+      },
+      "answer": "d",
+      "explanation": "তেজস্ক্রিয় মৌলগুলো সিসা ধাতুর প্যাকেটে সংরক্ষণ করা হয়।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "তেজস্ক্রিয় মৌলগুলো সংরক্ষণ করা হয় → সিসা ধাতুর প্যাকেটে। [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_52",
+      "type": "multiple_completion",
+      "question": "তেজস্ক্রিয় রশ্মির উদাহরণ হলো—",
+      "statements": [
+        "i. আলফা রশ্মি",
+        "ii. বিটা রশ্মি",
+        "iii. গামা রশ্মি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "আলফা, বিটা ও গামা রশ্মি হলো তেজস্ক্রিয় রশ্মির উদাহরণ।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "তেজস্ক্রিয় রশ্মি উদাহরণ → আলফা, বিটা ও গামা রশ্মি। [DAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_53",
+      "type": "single",
+      "question": "20 সেন্টিমিটার পুরু স্টিল ভেদ করে যেতে পারে কোন রশ্মি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "γ-রশ্মি",
+        "b": "α-রশ্মি",
+        "c": "β-রশ্মি",
+        "d": "অতিবেগুনি রশ্মি"
+      },
+      "answer": "a",
+      "explanation": "অত্যধিক ভেদন ক্ষমতার কারণে γ-রশ্মি 20 সেন্টিমিটার পুরু স্টিল ভেদ করে যেতে পারে।",
+      "exam_tags": [
+        "MAT: 14-15"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "20 সেন্টিমিটার পুরু স্টিল ভেদ করে যেতে পারে → γ-রশ্মি। [MAT: 14-15]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_54",
+      "type": "multiple_completion",
+      "question": "লেজার রশ্মির বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. এটি এক বর্ণের আলো এবং এর তীব্রতা খুব বেশি",
+        "ii. এটি নিখুঁতভাবে সমান্তরাল হয়",
+        "iii. এটি ব্যবহার করে পৃথিবী থেকে চাঁদের দূরত্ব সঠিকভাবে মাপা যায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "লেজার রশ্মি এক বর্ণের আলো, এর তীব্রতা খুব বেশি, এটি নিখুঁতভাবে সমান্তরাল হয় এবং এটি ব্যবহার করে পৃথিবী থেকে চাঁদের দূরত্ব সঠিকভাবে মাপা যায়।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "লেজার রশ্মির বৈশিষ্ট্য → (i) এক বর্ণের আলো, (ii) তীব্রতা খুব বেশি, (iii) নিখুঁতভাবে সমান্তরাল হয়, (iv) এটি ব্যবহার করে পৃথিবী থেকে চাঁদের দূরত্ব সঠিকভাবে মাপা যায়। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_55",
+      "type": "single",
+      "question": "নিচের কোন রশ্মিটি চার্জ নিরপেক্ষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলফা",
+        "b": "গামা",
+        "c": "বিটা",
+        "d": "পজিট্রন"
+      },
+      "answer": "b",
+      "explanation": "গামা রশ্মি একটি চার্জ নিরপেক্ষ রশ্মি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "চার্জ নিরপেক্ষ রশ্মি → গামা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_56",
+      "type": "single",
+      "question": "সবচেয়ে শক্তিশালী নন-আয়োনাইজিং রেডিয়েশন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গামা রশ্মি",
+        "b": "আলফা রশ্মি",
+        "c": "অতিবেগুনি রশ্মি",
+        "d": "বিটা রশ্মি"
+      },
+      "answer": "c",
+      "explanation": "সবচেয়ে শক্তিশালী নন-আয়োনাইজিং রেডিয়েশন হলো অতিবেগুনি রশ্মি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "সবচেয়ে শক্তিশালী নন আয়োনাইজিং রেডিয়েশন হলো → অতিবেগুনি রশ্মি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_57",
+      "type": "single",
+      "question": "তেজস্ক্রিয় কণা বা রশ্মিগুলোর মধ্যে কোনটির গতিশক্তি সবচেয়ে বেশি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "β-কণা",
+        "b": "γ-রশ্মি",
+        "c": "পজিট্রন",
+        "d": "α-কণা"
+      },
+      "answer": "d",
+      "explanation": "গতিশক্তি সবচেয়ে বেশি α-কণার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "গতিশক্তি সবচেয়ে বেশি → α-কণা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_58",
+      "type": "single",
+      "question": "চৌম্বক ক্ষেত্রে নিচের কোনটির বিক্ষেপ সবচেয়ে বেশি হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "β-কণা",
+        "b": "α-কণা",
+        "c": "γ-রশ্মি",
+        "d": "X-রশ্মি"
+      },
+      "answer": "a",
+      "explanation": "চৌম্বক ক্ষেত্রে সবচেয়ে বেশি বিক্ষেপ হবে β-কণার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "চৌম্বক ক্ষেত্রে সবচেয়ে বেশি বিক্ষেপ হবে → β-কণা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_59",
+      "type": "single",
+      "question": "ক্যান্সার আক্রান্ত কোষ ধ্বংস করতে কোনটি ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Alpha ray",
+        "b": "Gamma ray",
+        "c": "Beta ray",
+        "d": "Ultraviolet ray"
+      },
+      "answer": "b",
+      "explanation": "ক্যান্সার আক্রান্ত সেল ধ্বংস করতে Gamma ray ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "ক্যান্সার আক্রান্ত সেল ধ্বংস করতে ব্যবহার করা হয় → Gamma ray.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_60",
+      "type": "multiple_completion",
+      "question": "দুর্বল নিউক্লীয় বলের কারণে নির্গমন ঘটে—",
+      "statements": [
+        "i. আলফা কণা",
+        "ii. বিটা কণা",
+        "iii. নিউট্রিনো"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "দুর্বল নিউক্লীয় বলের কারণে নিউট্রিনো ও বিটা কণার নির্গমন ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "নিউট্রিনো ও বিটা কণার নির্গমন ঘটে → দুর্বল নিউক্লীয় বল এর কারণে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_61",
+      "type": "single",
+      "question": "তেজস্ক্রিয় কণা বা রশ্মিগুলোর ভেদন ক্ষমতার সঠিক ক্রম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "α-কণা > β-কণা > γ-রশ্মি",
+        "b": "β-কণা > γ-রশ্মি > α-কণা",
+        "c": "γ-রশ্মি > β-কণা > α-কণা",
+        "d": "γ-রশ্মি > α-কণা > β-কণা"
+      },
+      "answer": "c",
+      "explanation": "তেজস্ক্রিয় কণা বা রশ্মিগুলোর ভেদন ক্ষমতার সঠিক ক্রম হলো γ-রশ্মি > β-কণা > α-কণা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "তেজস্ক্রিয় কণা বা রশ্মিগুলোর ভেদন ক্ষমতা → γ-রশ্মি > β-কণা > α-কণা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_62",
+      "type": "single",
+      "question": "গামা রশ্মির ক্ষেত্রে নিচের কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধনাত্মক আধানযুক্ত",
+        "b": "ঋণাত্মক আধানযুক্ত",
+        "c": "আয়নায়ন ক্ষমতা সর্বাধিক",
+        "d": "ভর নেই"
+      },
+      "answer": "d",
+      "explanation": "গামা রশ্মির কোনো ভর নেই।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "গামা রশ্মি → ভর নেই।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_63",
+      "type": "multiple_completion",
+      "question": "α-কণার ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. এটি একটি হিলিয়াম নিউক্লিয়াস",
+        "ii. এটি চার্জ নিরপেক্ষ কণা",
+        "iii. এর সংকেত ⁴₂He²⁺"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "α-কণা হলো হিলিয়াম নিউক্লিয়াস, যার সংকেত ⁴₂He²⁺।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "α-কণা হলো → হিলিয়াম নিউক্লিয়াস ⁴₂He²⁺.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_64",
+      "type": "single",
+      "question": "α, β ও γ কণার ভেদন ক্ষমতার অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 : 100 : 1000",
+        "b": "1000 : 100 : 1",
+        "c": "1 : 10 : 100",
+        "d": "1 : 100 : 10000"
+      },
+      "answer": "a",
+      "explanation": "α, β ও γ কণার ভেদন ক্ষমতার অনুপাত 1 : 100 : 1000।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "α, β ও γ কণার ভেদন ক্ষমতার অনুপাত → 1 : 100 : 1000",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_65",
+      "type": "single",
+      "question": "নিচের কোনটি একটি বিদ্যুৎ চুম্বকীয় তরঙ্গ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "α-রশ্মি",
+        "b": "γ-রশ্মি",
+        "c": "β-রশ্মি",
+        "d": "পজিট্রন"
+      },
+      "answer": "b",
+      "explanation": "γ-রশ্মি হলো বিদ্যুৎ চুম্বকীয় তরঙ্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "বিদ্যুৎ চুম্বকীয় তরঙ্গ → γ-রশ্মি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_66",
+      "type": "single",
+      "question": "নিচের কোন রশ্মির আয়নায়ন ক্ষমতা সবচেয়ে বেশি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "β-রশ্মির",
+        "b": "γ-রশ্মির",
+        "c": "α-রশ্মির",
+        "d": "X-রশ্মির"
+      },
+      "answer": "c",
+      "explanation": "তেজস্ক্রিয় রশ্মিগুলোর মধ্যে আয়নায়ন ক্ষমতা সবচেয়ে বেশি α-রশ্মির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "আয়নায়ন ক্ষমতা সবচেয়ে বেশি → α-রশ্মির।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_67",
+      "type": "single",
+      "question": "উন্নত প্রজাতির বীজ তৈরিতে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লেজার রশ্মি",
+        "b": "ক্যাডমিয়াম দণ্ড",
+        "c": "ভারী পানি",
+        "d": "রেডিও আইসোটোপ"
+      },
+      "answer": "d",
+      "explanation": "উন্নত প্রজাতির বীজ তৈরিতে রেডিও আইসোটোপ ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "উন্নত প্রজাতির বীজ তৈরিতে ব্যবহৃত হয় → রেডিও আইসোটোপের। [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_68",
+      "type": "single",
+      "question": "অর্ধ জীবন (Half-life)-এর প্রতীক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T_½",
+        "b": "τ",
+        "c": "λ",
+        "d": "N₀"
+      },
+      "answer": "a",
+      "explanation": "অর্ধ জীবন (Half-life)-এর প্রতীক হলো T_½।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "অর্ধ জীবন (Half-life) এর প্রতীক → T_½ [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_69",
+      "type": "single",
+      "question": "ইউরেনিয়ামের অর্ধায়ু কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬০০ বছর",
+        "b": "৪৫০ কোটি বছর",
+        "c": "১৪০ দিন",
+        "d": "৪৫ কোটি বছর"
+      },
+      "answer": "b",
+      "explanation": "ইউরেনিয়ামের অর্ধায়ু ৪৫০ কোটি বছর।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "ইউরেনিয়ামের অর্ধায়ু → ৪৫০ কোটি বছর। [DAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_70",
+      "type": "single",
+      "question": "তেজস্ক্রিয় মৌলের অর্ধায়ু নিচের কোনটির ওপর নির্ভর করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তাপমাত্রার উপর",
+        "b": "চাপের উপর",
+        "c": "মৌলের প্রকৃতির উপর",
+        "d": "পরিমাণের উপর"
+      },
+      "answer": "c",
+      "explanation": "তেজস্ক্রিয় মৌলের অর্ধায়ু নির্ভর করে মৌলের প্রকৃতির উপর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "তেজস্ক্রিয় মৌলের অর্ধায়ু নির্ভর করে → মৌলের প্রকৃতির উপর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_71",
+      "type": "single",
+      "question": "কোনো তেজস্ক্রিয় মৌলের অর্ধায়ু (T_½) ও গড় আয়ুর (τ) মধ্যে সম্পর্কযুক্ত সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T_½ = τ / 0.693",
+        "b": "T_½ = 0.693 + τ",
+        "c": "T_½ = 1 / τ",
+        "d": "T_½ = 0.693 τ"
+      },
+      "answer": "d",
+      "explanation": "কোনো তেজস্ক্রিয় মৌলের অর্ধায়ু ও গড় আয়ুর মধ্যে সম্পর্কযুক্ত সমীকরণ হলো T_½ = 0.693 τ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "কোনো তেজস্ক্রিয় মৌলের অর্ধায়ু ও গড় আয়ুর মধ্যে সম্পর্কযুক্ত সমীকরণ → T_½ = 0.693 τ.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_72",
+      "type": "multiple_completion",
+      "question": "তেজস্ক্রিয় নিউক্লিয়াস থেকে আলফা কণা নির্গত হলে—",
+      "statements": [
+        "i. আধানের পরিমাণ 2 একক কমে যায়",
+        "ii. ভর 4 একক কমে যায়",
+        "iii. পারমাণবিক সংখ্যা 1 বেড়ে যায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "তেজস্ক্রিয় নিউক্লিয়াস থেকে আলফা কণা নির্গত হলে আধানের পরিমাণ 2 একক এবং ভর 4 একক কমে যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "তেজস্ক্রিয় কণার নিউক্লিয়াস থেকে যে কণা নির্গত হলে আধানের পরিমাণ 2 একক এবং ভর 4 একক কমে যায় তা হলো → আলফা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_73",
+      "type": "single",
+      "question": "যখন একটি পরমাণুর নিউক্লিয়াস থেকে একটি বিটা কণা নির্গত হয় তখন কী ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পারমাণবিক সংখ্যা এক বেড়ে যায়",
+        "b": "পারমাণবিক সংখ্যা এক কমে যায়",
+        "c": "ভরসংখ্যা চার কমে যায়",
+        "d": "পারমাণবিক সংখ্যা অপরিবর্তিত থাকে"
+      },
+      "answer": "a",
+      "explanation": "পরমাণুর নিউক্লিয়াস থেকে একটি বিটা কণা নির্গত হলে পারমাণবিক সংখ্যা এক বেড়ে যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "যখন একটি পরমাণুর নিউক্লিয়াস থেকে একটি বিটা কণা নির্গত হয় তখন → পারমাণবিক সংখ্যা এক বেড়ে যায়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_74",
+      "type": "single",
+      "question": "তেজস্ক্রিয় পদার্থ থেকে β-রশ্মির নিঃসরণের ক্ষেত্রে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটন নিঃসরণ",
+        "b": "ইলেকট্রন নিঃসরণ",
+        "c": "নিউট্রন নিঃসরণ",
+        "d": "ফোটন নিঃসরণ"
+      },
+      "answer": "b",
+      "explanation": "তেজস্ক্রিয় পদার্থ থেকে β-রশ্মির নিঃসরণের ক্ষেত্রে সঠিক তথ্য হলো ইলেকট্রন নিঃসরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "তেজস্ক্রিয় পদার্থ থেকে β রশ্মির নিঃসরণের ক্ষেত্রে সঠিক → ইলেকট্রন নিঃসরণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_75",
+      "type": "single",
+      "question": "কোনো নিউক্লিয়াসের গড় বন্ধন শক্তি কিসের ওপর নির্ভরশীল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পারমাণবিক ব্যাসার্ধের উপর",
+        "b": "তাপমাত্রার উপর",
+        "c": "ভর সংখ্যার উপর",
+        "d": "চুম্বক ক্ষেত্রের উপর"
+      },
+      "answer": "c",
+      "explanation": "কোনো নিউক্লিয়াসের গড় বন্ধন শক্তি ভর সংখ্যার উপর নির্ভরশীল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "কোনো নিউক্লিয়াসের গড় বন্ধন শক্তি → ভর সংখ্যার উপর নির্ভরশীল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_76",
+      "type": "single",
+      "question": "প্রোটন নিউট্রনে রূপান্তরিত হলে নিচের কোনটি নির্গত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইলেকট্রন",
+        "b": "আলফা কণা",
+        "c": "ফোটন",
+        "d": "পজিট্রন"
+      },
+      "answer": "d",
+      "explanation": "প্রোটন নিউট্রনে রূপান্তরিত হলে পজিট্রন নির্গত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "প্রোটন নিউট্রনে রূপান্তরিত হলে নির্গত হয় → পজিট্রন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_77",
+      "type": "single",
+      "question": "সব পরমাণু ভাঙার জন্য কোনো তেজস্ক্রিয় পদার্থের কত সময় লাগে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অসীম",
+        "b": "এক অর্ধায়ু",
+        "c": "দুই অর্ধায়ু",
+        "d": "এক গড় আয়ু"
+      },
+      "answer": "a",
+      "explanation": "সম্পূর্ণ পরমাণু ভাঙার জন্য কোনো তেজস্ক্রিয় পদার্থের অসীম সময় লাগে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "পরমাণু ভাঙ্গার জন্য কোনো তেজস্ক্রিয় পদার্থের সময় লাগে → অসীম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_78",
+      "type": "multiple_completion",
+      "question": "অবক্ষয় ধ্রুবকের একক হলো—",
+      "statements": [
+        "i. s⁻¹",
+        "ii. day⁻¹",
+        "iii. yr⁻¹"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "অবক্ষয় ধ্রুবকের একক s⁻¹, day⁻¹ অথবা yr⁻¹ হতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "অবক্ষয় ধ্রুবকের একক → s⁻¹, day⁻¹, yr⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_79",
+      "type": "multiple_completion",
+      "question": "তেজস্ক্রিয় অবক্ষয় সূত্র আবিষ্কার করেন—",
+      "statements": [
+        "i. সডি",
+        "ii. ফাজানস",
+        "iii. চ্যাডউইক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "তেজস্ক্রিয় অবক্ষয় সূত্র আবিষ্কার করেন সডি ও ফাজানস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "তেজস্ক্রিয় অবক্ষয় সূত্র আবিষ্কার করেন → সডি ও ফাজানস।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_80",
+      "type": "single",
+      "question": "কোনো তেজস্ক্রিয় মৌলের ক্ষয় ধ্রুবকের বিপরীত সংখ্যাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্ধ জীবন",
+        "b": "গড় জীবন",
+        "c": "বন্ধন শক্তি",
+        "d": "ভর সংখ্যা"
+      },
+      "answer": "b",
+      "explanation": "কোনো তেজস্ক্রিয় মৌলের ক্ষয় ধ্রুবকের বিপরীত সংখ্যাকে গড় জীবন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "কোনো তেজস্ক্রিয় মৌলের ক্ষয় ধ্রুবক বিপরীত সংখ্যা বলে → গড় জীবন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_81",
+      "type": "single",
+      "question": "নিউক্লিয় চুল্লিতে ক্যাডমিয়াম দণ্ড ব্যবহার করা হয় কেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউট্রনের গতি বৃদ্ধির জন্য",
+        "b": "ফিউশন শুরু করার জন্য",
+        "c": "কিছু নিউট্রন শোষণের জন্য",
+        "d": "তাপমাত্রা বৃদ্ধির জন্য"
+      },
+      "answer": "c",
+      "explanation": "নিউক্লিয় চুল্লিতে ক্যাডমিয়াম দণ্ড ব্যবহার করা হয় কিছু নিউট্রন শোষণের জন্য।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "নিউক্লিয় চুল্লিতে ক্যাডমিয়াম দণ্ড ব্যবহার করা হয় → কিছু নিউট্রন শোষণের জন্য। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_82",
+      "type": "single",
+      "question": "নিউক্লীয় চুল্লিতে মন্দক হিসেবে নিচের কোনটি ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যাডমিয়াম",
+        "b": "ইউরেনিয়াম",
+        "c": "সিসা",
+        "d": "ভারী পানি"
+      },
+      "answer": "d",
+      "explanation": "নিউক্লীয় চুল্লিতে মন্দক হিসেবে ভারী পানি ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "নিউক্লীয় চুল্লিতে মন্দক হিসেবে ব্যবহার করা হয় → ভারী পানি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_83",
+      "type": "single",
+      "question": "নক্ষত্রে শক্তি উৎপন্ন হয় কোন বিক্রিয়ার কারণে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফিউশন বিক্রিয়া",
+        "b": "ফিশন বিক্রিয়া",
+        "c": "শৃঙ্খল বিক্রিয়া",
+        "d": "বিটা ক্ষয়"
+      },
+      "answer": "a",
+      "explanation": "নক্ষত্রে শক্তি উৎপন্ন হয় ফিউশন বিক্রিয়ার কারণে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "নক্ষত্রে শক্তি উৎপন্ন হয় → ফিউশন বিক্রিয়ার কারণে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_84",
+      "type": "single",
+      "question": "যে বিক্রিয়া একবার শুরু হলে তা চালানোর জন্য অন্য কোনো শক্তির প্রয়োজন হয় না, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফিউশন বিক্রিয়া",
+        "b": "শৃঙ্খল বিক্রিয়া",
+        "c": "আলফা ক্ষয়",
+        "d": "বিটা ক্ষয়"
+      },
+      "answer": "b",
+      "explanation": "যে বিক্রিয়া একবার শুরু হলে তা চালানোর জন্য অন্য কোনো শক্তির প্রয়োজন হয় না, তাকে শৃঙ্খল বিক্রিয়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "যে বিক্রিয়া একবার শুরু হলে তা চালানোর জন্য অন্য কোনো শক্তির প্রয়োজন হয় না → শৃঙ্খল বিক্রিয়া বলে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_85",
+      "type": "single",
+      "question": "তাপ নিউক্লীয় বিক্রিয়ায় তাপমাত্রার মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁴ °C",
+        "b": "10⁶ °C",
+        "c": "10⁸ °C",
+        "d": "10¹² °C"
+      },
+      "answer": "c",
+      "explanation": "তাপ নিউক্লীয় বিক্রিয়ায় তাপমাত্রার মান 10⁸ °C।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "তাপ নিউক্লীয় বিক্রিয়ায় তাপমাত্রার মান → 10⁸ °C.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_86",
+      "type": "single",
+      "question": "নিউক্লিয়ার ফিশন বিক্রিয়ায় নির্গত শক্তি আসলে কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইলেকট্রনের গতিশক্তি",
+        "b": "পরমাণুর আয়নায়ন শক্তি",
+        "c": "প্রোটনের স্থিতিশক্তি",
+        "d": "তেজস্ক্রিয় নিউক্লিয়াসের বন্ধনশক্তি"
+      },
+      "answer": "d",
+      "explanation": "নিউক্লিয়ার ফিশন বিক্রিয়ায় নির্গত শক্তি হলো তেজস্ক্রিয় নিউক্লিয়াসের বন্ধনশক্তি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "নিউক্লিয়ার ফিশন বিক্রিয়ায় নির্গত শক্তি হলো → তেজস্ক্রিয় নিউক্লিয়াসের বন্ধনশক্তি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_87",
+      "type": "single",
+      "question": "রেডনের অর্ধায়ু 4 দিন হলে এর গড় আয়ু কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "5.77 দিন",
+        "b": "2.77 দিন",
+        "c": "8.00 দিন",
+        "d": "1.44 দিন"
+      },
+      "answer": "a",
+      "explanation": "গড় আয়ু τ = T_½ / 0.693 = 4 / 0.693 ≈ 5.77 দিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "রেডনের অর্ধায়ু 4 দিন। এর গড় আয়ু হলো → 5.77 দিন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_88",
+      "type": "single",
+      "question": "কোনো তেজস্ক্রিয় মৌলের গড় আয়ু ও অর্ধায়ুর মধ্যে সঠিক সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "τ = 0.693 × T_½",
+        "b": "τ = T_½/0.693",
+        "c": "τ = 0.693/T_½",
+        "d": "τ = 2T_½"
+      },
+      "answer": "b",
+      "explanation": "কোনো তেজস্ক্রিয় মৌলের গড় আয়ু ও অর্ধায়ুর মধ্যে সম্পর্ক হলো τ = T_½/0.693।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "কোনো তেজস্ক্রিয় মৌলের গড় আয়ু ও অর্ধায়ুর মধ্যে সম্পর্ক → τ = T_½/0.693.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_89",
+      "type": "single",
+      "question": "হাইড্রোজেনের n-তম কক্ষপথের ব্যাসার্ধের সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "r_n = n × 0.53Å",
+        "b": "r_n = 0.53Å / n²",
+        "c": "r_n = n² × 0.53Å",
+        "d": "r_n = n³ × 0.53Å"
+      },
+      "answer": "c",
+      "explanation": "হাইড্রোজেনের n তম কক্ষপথের ব্যাসার্ধের সমীকরণ r_n = n² × 0.53Å।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "হাইড্রোজেনের n তম কক্ষপথের ব্যাসার্ধের সমীকরণ → r_n = n² × 0.53Å.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_90",
+      "type": "single",
+      "question": "একক সময়ে একটি মৌলের ক্ষয়ের সম্ভাব্যতাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্ধায়ু",
+        "b": "গড় আয়ু",
+        "c": "বন্ধন শক্তি",
+        "d": "ক্ষয় ধ্রুবক"
+      },
+      "answer": "d",
+      "explanation": "একক সময়ে একটি মৌলের ক্ষয়ের সম্ভাব্যতাকে ক্ষয় ধ্রুবক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "একক সময়ে একটি মৌলের ক্ষয়ের সম্ভাব্যতা বলে → ক্ষয় ধ্রুবক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_91",
+      "type": "single",
+      "question": "α-কণা পরীক্ষায় ব্যবহৃত স্বর্ণপাতের পুরুত্ব কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "6 × 10⁻⁷m",
+        "b": "6 × 10⁻¹⁰m",
+        "c": "6 × 10⁻⁴m",
+        "d": "6 × 10⁻⁵m"
+      },
+      "answer": "a",
+      "explanation": "α-কণা পরীক্ষায় ব্যবহৃত স্বর্ণপাতের পুরুত্ব 6 × 10⁻⁷m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "α- কণা পরীক্ষায় ব্যবহৃত স্বর্ণপাতের পুরুত্ব → 6 × 10⁻⁷m.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_92",
+      "type": "multiple_completion",
+      "question": "প্রথম বোর কক্ষে ইলেকট্রনের বেগের ক্ষেত্রে সঠিক—",
+      "statements": [
+        "i. এটি শূন্যস্থানে আলোর বেগের 1/137 অংশ",
+        "ii. এই অনুপাতটি সমারফিল্ড ধ্রুবক নামে পরিচিত",
+        "iii. এটি শূন্যস্থানে আলোর বেগের সমান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "প্রথম বোর কক্ষে ইলেকট্রনের বেগ শূন্যস্থানে আলোর বেগের 1/137 অংশ, যা সমারফিল্ড ধ্রুবক নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "প্রথম বোর কক্ষে ইলেকট্রনের বেগ শূন্যস্থানে আলোর বেগের → 1/137 অংশ (সমারফিল্ড ধ্রুবক)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_93",
+      "type": "single",
+      "question": "নিউক্লীয় আকর্ষণ বলের আরেক নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কুলম্ব বল",
+        "b": "ইউকাওয়া বল",
+        "c": "মহাকর্ষ বল",
+        "d": "তড়িৎ চুম্বকীয় বল"
+      },
+      "answer": "b",
+      "explanation": "নিউক্লীয় আকর্ষণ বলের আরেক নাম ইউকাওয়া বল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "নিউক্লীয় আকর্ষণ বলের আরেক নাম → ইউকাওয়া বল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_94",
+      "type": "single",
+      "question": "α-রশ্মির বেগের পরিসর কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.9 × 10⁸ ms⁻¹ − 2.9 × 10⁸ ms⁻¹",
+        "b": "1.4 × 10⁵ ms⁻¹ − 1.9 × 10⁵ ms⁻¹",
+        "c": "1.4 × 10⁷ ms⁻¹ − 1.9 × 10⁷ ms⁻¹",
+        "d": "3.0 × 10⁸ ms⁻¹ − 3.9 × 10⁸ ms⁻¹"
+      },
+      "answer": "c",
+      "explanation": "α-রশ্মির বেগ 1.4 × 10⁷ ms⁻¹ − 1.9 × 10⁷ ms⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "α-রশ্মির বেগ → 1.4 × 10⁷ ms⁻¹ − 1.9 × 10⁷ ms⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_95",
+      "type": "single",
+      "question": "কিলোগ্রাম এককে β-রশ্মির ভর কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "9.1 × 10⁻²⁸ kg",
+        "b": "9.1 × 10⁻²⁹ kg",
+        "c": "9.1 × 10⁻³⁴ kg",
+        "d": "9.1 × 10⁻³¹ kg"
+      },
+      "answer": "d",
+      "explanation": "β-রশ্মির ভর 9.1 × 10⁻³¹ kg।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "β-রশ্মির ভর → 9.1 × 10⁻³¹ kg.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_96",
+      "type": "single",
+      "question": "β-রশ্মির বেগের পরিসর কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.9 × 10⁸ ms⁻¹ − 2.9 × 10⁸ ms⁻¹",
+        "b": "1.4 × 10⁷ ms⁻¹ − 1.9 × 10⁷ ms⁻¹",
+        "c": "0.9 × 10⁶ ms⁻¹ − 2.9 × 10⁶ ms⁻¹",
+        "d": "3.0 × 10⁸ ms⁻¹ − 3.9 × 10⁸ ms⁻¹"
+      },
+      "answer": "a",
+      "explanation": "β-রশ্মির বেগ 0.9 × 10⁸ ms⁻¹ − 2.9 × 10⁸ ms⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "β-রশ্মির বেগ → 0.9 × 10⁸ ms⁻¹ − 2.9 × 10⁸ ms⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_97",
+      "type": "single",
+      "question": "রেডিয়ামের অর্ধায়ু কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "140 yr",
+        "b": "1600 yr",
+        "c": "6400 yr",
+        "d": "800 yr"
+      },
+      "answer": "b",
+      "explanation": "রেডিয়ামের অর্ধায়ু 1600 yr।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "রেডিয়ামের অর্ধায়ু → 1600 yr.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_98",
+      "type": "single",
+      "question": "পোলোনিয়াম-210 এর অর্ধায়ু কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4 দিন",
+        "b": "15 দিন",
+        "c": "140 দিন",
+        "d": "2.70 দিন"
+      },
+      "answer": "c",
+      "explanation": "পোলোনিয়াম-210 এর অর্ধায়ু 140 দিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "পোলোনিয়াম-210 এর অর্ধায়ু → 140 দিন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_99",
+      "type": "single",
+      "question": "1 amu এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "200 MeV/c²",
+        "b": "17.6 MeV/c²",
+        "c": "931 eV/c²",
+        "d": "931 MeV/c²"
+      },
+      "answer": "d",
+      "explanation": "1 amu এর মান 931 MeV/c²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "1 amu এর মান → 931 MeV/c².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_100",
+      "type": "multiple_completion",
+      "question": "নিউক্লীয় ফিশন প্রক্রিয়ার আবিষ্কারক হলেন—",
+      "statements": [
+        "i. অটো হান",
+        "ii. স্ট্রাসম্যান",
+        "iii. মাইট্‌নার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ফিশন প্রক্রিয়ার আবিষ্কারক হলেন অটো হান, স্ট্রাসম্যান ও মাইট্‌নার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "ফিশন প্রক্রিয়ার আবিষ্কারক → অটো হান, স্ট্রাসম্যান, মাইট্‌নার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_101",
+      "type": "single",
+      "question": "পারমাণবিক চুল্লিতে দ্রুতগতিসম্পন্ন নিউট্রনকে মন্দীভূত করার জন্য কী ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মডারেটর",
+        "b": "নিয়ন্ত্রক দণ্ড",
+        "c": "জ্বালানি",
+        "d": "কুল্যান্ট"
+      },
+      "answer": "a",
+      "explanation": "পারমাণবিক চুল্লিতে দ্রুতগতিসম্পন্ন নিউট্রনকে মন্দীভূত করার জন্য মডারেটর ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "পারমাণবিক চুল্লিতে দ্রুতগতিসম্পন্ন নিউট্রনকে মন্দীভূত করার জন্য যা ব্যবহার করা হয় → মডারেটর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_102",
+      "type": "single",
+      "question": "ফিশন প্রক্রিয়ায় একটি ইউরেনিয়াম নিউক্লিয়াস থেকে কত শক্তি নির্গত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "17.6 MeV",
+        "b": "200 MeV",
+        "c": "7.68 MeV",
+        "d": "931 MeV"
+      },
+      "answer": "b",
+      "explanation": "ফিশন প্রক্রিয়ায় একটি ইউরেনিয়াম নিউক্লিয়াস থেকে 200 MeV শক্তি নির্গত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "ফিশন প্রক্রিয়ায় একটি ইউরেনিয়াম নিউক্লিয়াস থেকে শক্তি নির্গত হয় → 200 MeV.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_103",
+      "type": "single",
+      "question": "রেডিয়ামের অর্ধায়ু এবং গড় আয়ুর অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.443",
+        "b": "0.346",
+        "c": "0.693",
+        "d": "1.386"
+      },
+      "answer": "c",
+      "explanation": "রেডিয়ামের অর্ধায়ু এবং গড় আয়ুর অনুপাত (T_½ / τ) হলো 0.693।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "রেডিয়ামের অর্ধায়ু এবং গড় আয়ুর অনুপাত → 0.693.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_104",
+      "type": "single",
+      "question": "নিউট্রিনোর ভর কীরূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইলেকট্রনের ভরের সমান",
+        "b": "প্রোটনের ভরের সমান",
+        "c": "আলফা কণার ভরের সমান",
+        "d": "ভরহীন"
+      },
+      "answer": "d",
+      "explanation": "ইসহাক স্যারের মতে নিউট্রিনো ভরহীন (তবে তপন স্যারের মতে এর ভর 1.78 × 10⁻³⁷ kg)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "নিউট্রিনোর ভর → ভরহীন (ইসহাক স্যার)/ 1.78 × 10⁻³⁷ kg (তপন স্যার)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_105",
+      "type": "single",
+      "question": "কার্বনের আইসোটোপ সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3",
+        "b": "1",
+        "c": "2",
+        "d": "4"
+      },
+      "answer": "a",
+      "explanation": "কার্বনের আইসোটোপ সংখ্যা 3।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "কার্বনের আইসোটোপ সংখ্যা → 3.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_106",
+      "type": "single",
+      "question": "অক্সিজেনের আইসোটোপ সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1",
+        "b": "3",
+        "c": "2",
+        "d": "5"
+      },
+      "answer": "b",
+      "explanation": "অক্সিজেনের আইসোটোপ সংখ্যা 3।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "অক্সিজেনের আইসোটোপ সংখ্যা → 3.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_107",
+      "type": "multiple_completion",
+      "question": "1 বেকেরেল (1 Bq) নির্দেশ করে—",
+      "statements": [
+        "i. 3.7 × 10¹⁰ decay s⁻¹",
+        "ii. 1 decay s⁻¹",
+        "iii. 2.7 × 10⁻¹¹ Ci"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "1 Bq = 1 decay s⁻¹ এবং 1 Bq = 2.7 × 10⁻¹¹ Ci; অপরদিকে 3.7 × 10¹⁰ decay s⁻¹ হলো 1 কুরি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "1 Bq → 1 decay s⁻¹ এবং 1 Bq → 2.7 × 10⁻¹¹Ci.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_108",
+      "type": "multiple_completion",
+      "question": "তড়িৎ চৌম্বক ক্ষেত্রের প্রভাবে বিচ্যুত হয় না—",
+      "statements": [
+        "i. α-রশ্মি",
+        "ii. γ-রশ্মি",
+        "iii. X-রশ্মি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "তড়িৎ চৌম্বক ক্ষেত্রের প্রভাবে α ও β রশ্মি বিচ্যুত হয়, কিন্তু γ ও X-রশ্মি বিচ্যুত হয় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "তড়িৎ চৌম্বক ক্ষেত্রের প্রভাবে বিচ্যুত হয় → α ও β রশ্মি, বিচ্যুত হয় না → γ ও X-রশ্মি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_109",
+      "type": "single",
+      "question": "রেডিয়ামের অর্ধায়ু 1600 বছর হলে 6400 বছর পরে প্রাথমিক পরিমাণের কত অংশ অক্ষত থাকবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1/4 অংশ",
+        "b": "1/8 অংশ",
+        "c": "1/16 অংশ",
+        "d": "1/32 অংশ"
+      },
+      "answer": "c",
+      "explanation": "অর্ধায়ুর সংখ্যা n = 6400 / 1600 = 4। তাই 6400 বছর পরে প্রাথমিক পরিমাণের (1/2)⁴ = 1/16 অংশ অক্ষত থাকবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "রেডিয়ামের অর্ধায়ু 1600 বছর। 6400 বছর পরে প্রাথমিক পরিমাণের অক্ষত থাকবে → 1/16 অংশ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_110",
+      "type": "single",
+      "question": "²⁷₁₃Al + ⁴₂He → X + ¹₀n বিক্রিয়ায় X মৌলটি কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিলিকন",
+        "b": "সালফার",
+        "c": "অ্যালুমিনিয়াম",
+        "d": "ফসফরাস"
+      },
+      "answer": "d",
+      "explanation": "বিক্রিয়াটিতে X-এর পারমাণবিক সংখ্যা 13 + 2 − 0 = 15 ও ভরসংখ্যা 27 + 4 − 1 = 30 হওয়ায় X মৌলটি ফসফরাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 62,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "²⁷₁₃Al + ⁴₂He → X + ¹₀n বিক্রিয়ায় X মৌলটি → ফসফরাস।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_111",
+      "type": "single",
+      "question": "পরমাণুর কিশমিশ পুডিং মডেলের প্রস্তাবক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থমসন",
+        "b": "রাদারফোর্ড",
+        "c": "বোর",
+        "d": "ডাল্টন"
+      },
+      "answer": "a",
+      "explanation": "বিজ্ঞানী থমসন পরমাণুর কিশমিশ পুডিং মডেলের প্রস্তাব করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "পরমাণুর কিশমিশ পুডিং মডেলের প্রস্তাবক → থমসন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_112",
+      "type": "single",
+      "question": "1 রাদারফোর্ড (Rd) সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁴decay/s",
+        "b": "10⁶decay/s",
+        "c": "10¹⁰decay/s",
+        "d": "3.7 × 10¹⁰decay/s"
+      },
+      "answer": "b",
+      "explanation": "1 রাদারফোর্ড (Rd) = 10⁶decay/s।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "1 রাদারফোর্ড Rd → 10⁶decay/s.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_113",
+      "type": "single",
+      "question": "নিউক্লীয় চুল্লিতে কোন প্রক্রিয়ায় শক্তি উৎপাদন করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনিয়ন্ত্রিত শৃঙ্খল বিক্রিয়া",
+        "b": "ফিউশন বিক্রিয়া",
+        "c": "নিয়ন্ত্রিত শৃঙ্খল বিক্রিয়া",
+        "d": "স্বতঃস্ফূর্ত আলফা ক্ষয়"
+      },
+      "answer": "c",
+      "explanation": "নিউক্লীয় চুল্লিতে নিয়ন্ত্রিত শৃঙ্খল বিক্রিয়ার মাধ্যমে শক্তি উৎপাদন করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "নিউক্লীয় চুল্লিতে শক্তি উৎপাদন করা হয় → নিয়ন্ত্রিত শৃঙ্খল বিক্রিয়া।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_114",
+      "type": "single",
+      "question": "সূর্যের মধ্যে ফিউশন বিক্রিয়ায় হাইড্রোজেন থেকে কী তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Uranium",
+        "b": "Carbon",
+        "c": "Bismuth",
+        "d": "Helium"
+      },
+      "answer": "d",
+      "explanation": "সূর্যের মধ্যে ফিউশন বিক্রিয়ায় হাইড্রোজেন থেকে Helium তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "সূর্যের মধ্যে ফিউশন বিক্রিয়ায় হাইড্রোজেন থেকে তৈরি হয় → Helium.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_115",
+      "type": "single",
+      "question": "ফিউশন বিক্রিয়ায় অংশগ্রহণকারী পরমাণুগুলো কোন অবস্থায় থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লাজমা অবস্থায়",
+        "b": "কঠিন অবস্থায়",
+        "c": "তরল অবস্থায়",
+        "d": "সাধারণ গ্যাসীয় অবস্থায়"
+      },
+      "answer": "a",
+      "explanation": "ফিউশন বিক্রিয়ায় অংশগ্রহণকারী পরমাণুগুলো প্লাজমা অবস্থায় থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "ফিউশন বিক্রিয়ায় অংশগ্রহণকারী পরমাণুগুলো থাকে → প্লাজমা অবস্থায়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_116",
+      "type": "single",
+      "question": "পরমাণুর সম্পূর্ণ আয়নিত অবস্থাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভূমিস্তর অবস্থা",
+        "b": "প্লাজমা অবস্থা",
+        "c": "উত্তেজিত অবস্থা",
+        "d": "সুস্থিত অবস্থা"
+      },
+      "answer": "b",
+      "explanation": "পরমাণুর সম্পূর্ণ আয়নিত অবস্থাকে প্লাজমা অবস্থা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "পরমাণুর সম্পূর্ণ আয়নিত অবস্থা বলে → প্লাজমা অবস্থা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_117",
+      "type": "single",
+      "question": "একটি ²³⁸₉₂U নিউক্লিয়াস দুই ধাপে যথাক্রমে আলফা ও বিটা রশ্মি নির্গমন করলে কোন নিউক্লিয়াস তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "²³⁴₉₀Th",
+        "b": "²³⁴₉₂U",
+        "c": "²³⁴₉₁Pa",
+        "d": "²³⁸₉₁Pa"
+      },
+      "answer": "c",
+      "explanation": "আলফা কণা নির্গমনে ভরসংখ্যা 4 ও পারমাণবিক সংখ্যা 2 কমে ²³⁴₉₀Th হয় এবং পরবর্তীতে বিটা রশ্মি নির্গমনে পারমাণবিক সংখ্যা 1 বেড়ে ²³⁴₉₁Pa তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "একটি ²³⁸₉₂U নিউক্লিয়াস দুই ধাপে যথাক্রমে আলফা ও বিটা রশ্মি নির্গমন করে তৈরি করে → ²³⁴₉₁Pa.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_118",
+      "type": "single",
+      "question": "নিউক্লীয় চুল্লিতে জ্বালানি হিসেবে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cd",
+        "b": "Bi",
+        "c": "Po",
+        "d": "Pu"
+      },
+      "answer": "d",
+      "explanation": "নিউক্লীয় চুল্লিতে ব্যবহৃত জ্বালানি হলো Pu (প্লুটোনিয়াম)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "নিউক্লীয় চুল্লীতে ব্যবহৃত জ্বালানি → Pu.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_119",
+      "type": "single",
+      "question": "Isotope শব্দে 'tope'-এর অর্থ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থান",
+        "b": "ভর",
+        "c": "সমান",
+        "d": "কণা"
+      },
+      "answer": "a",
+      "explanation": "Isotope শব্দটিতে 'tope' এর অর্থ স্থান।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "Isotope এ 'tope' এর অর্থ → স্থান। [DAT: 24-25]",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_120",
+      "type": "single",
+      "question": "একটি স্থির ইলেকট্রন কত শক্তি সংরক্ষণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "8.19 × 10⁻¹¹ J",
+        "b": "8.19 × 10⁻¹⁴ J",
+        "c": "6.63 × 10⁻³⁴ J",
+        "d": "1.6 × 10⁻¹⁹ J"
+      },
+      "answer": "b",
+      "explanation": "একটি স্থির ইলেকট্রন 8.19 × 10⁻¹⁴ J শক্তি সংরক্ষণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "একটি স্থির ইলেকট্রন শক্তি সংরক্ষণ করে → 8.19 × 10⁻¹⁴ J.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_121",
+      "type": "single",
+      "question": "প্রথম বোর কক্ষের ব্যাসার্ধ 0.53Å হলে হাইড্রোজেন পরমাণুর তৃতীয় বোর কক্ষের ব্যাসার্ধ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.59Å",
+        "b": "2.12Å",
+        "c": "4.77Å",
+        "d": "8.48Å"
+      },
+      "answer": "c",
+      "explanation": "r_n = n²r₁ = (3)² × 0.53Å = 9 × 0.53Å = 4.77Å।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "হাইড্রোজেন পরমাণুর তৃতীয় বোর কক্ষের ব্যাসার্ধ → r_n = n²r₁ = (3)² × 0.53Å = 4.77Å .",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_122",
+      "type": "single",
+      "question": "হাইড্রোজেন পরমাণুতে প্রথম ও দ্বিতীয় উত্তেজিত স্তরের শক্তির অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4 : 9",
+        "b": "3 : 2",
+        "c": "1 : 4",
+        "d": "9 : 4"
+      },
+      "answer": "d",
+      "explanation": "E_n ∝ 1/n²। এখানে, ১ম উত্তেজিত স্তরে n₁ = 2 এবং ২য় উত্তেজিত স্তরে n₂ = 3। ∴ E₁/E₂ = (n₂/n₁)² = (3/2)² = 9/4; ∴ E₁ : E₂ = 9 : 4।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "হাইড্রোজেন পরমাণুতে প্রথম ও দ্বিতীয় উত্তেজিত স্তরের শক্তির অনুপাত → E_n ∝ 1/n² এখানে, ১ম উত্তেজিত স্তরে, n₁ = 2 ২য় উত্তেজিত স্তরে, n₂ = 3 ∴ E₁/E₂ = (n₂/n₁)² = (3/2)² = 9/4 ∴ E₁ : E₂ = 9 : 4 . [DAT: 23-24]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_123",
+      "type": "single",
+      "question": "একটি তেজস্ক্রিয় পদার্থের অর্ধায়ু 15 দিন। 2.5 g ওজনের ঐ পদার্থের কত গ্রাম 60 দিন পর্যন্ত থাকবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.156 g",
+        "b": "0.3125 g",
+        "c": "0.625 g",
+        "d": "0.078 g"
+      },
+      "answer": "a",
+      "explanation": "অর্ধায়ু 15 দিন; অতএব, 15 দিন পর থাকবে 2.5/2 = 1.25 g; 30 দিন পর থাকবে 1.25/2 = 0.625 g; 45 দিন পর থাকবে 0.625/2 = 0.3125 g; 60 দিন পর থাকবে 0.3125/2 = 0.156 g।",
+      "exam_tags": [
+        "DAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "একটি তেজস্ক্রিয় পদার্থের অর্ধায়ু 15 দিন। 2.5 g ওজনে ঐ পদার্থের নিম্নের যত গ্রাম (g) 60 দিন পর্যন্ত থাকবে → অর্ধায়ু 15 দিন; অতএব, 15 দিন পর থাকবে 2.5/2 = 1.25 g; 30 দিন পর থাকবে 1.25/2 = 0.625 g; 45 দিন পর থাকবে 0.625/2 = 0.3125 g; 60 দিন পর থাকবে 0.3125/2 = 0.156 g. [DAT: 09-10]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_124",
+      "type": "single",
+      "question": "¹⁹⁸Au-এর অর্ধজীবন 2.70 দিন হলে এর ক্ষয়ধ্রুবক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.370d⁻¹",
+        "b": "0.257d⁻¹",
+        "c": "1.871d⁻¹",
+        "d": "0.514d⁻¹"
+      },
+      "answer": "b",
+      "explanation": "λ = 0.693/T_½ = 0.693/2.70 = 0.257d⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "¹⁹⁸Au এর অর্ধজীবন 2.70 দিন। ক্ষয়ধ্রুবক → λ = 0.693/T_½ = 0.693/2.70 = 0.257d⁻¹.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_125",
+      "type": "single",
+      "question": "কোনো প্রথম ক্রম বিক্রিয়ার অর্ধায়ু 15 মিনিট হলে বিক্রিয়াটির হার ধ্রুবক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "6.67 × 10⁻²min⁻¹",
+        "b": "4.62 × 10⁻¹min⁻¹",
+        "c": "4.62 × 10⁻²min⁻¹",
+        "d": "10.395min⁻¹"
+      },
+      "answer": "c",
+      "explanation": "T_½ = 0.693/λ ⇒ λ = 0.693/T_½ = 0.693/15min = 0.0462 = 4.62 × 10⁻²min⁻¹।",
+      "exam_tags": [
+        "DAT: 08-09"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "কোনো প্রথম ক্রম বিক্রিয়ার অর্ধায়ু 15 মিনিট হলে বিক্রিয়াটির হার ধ্রুবক → T_½ = 0.693/λ ⇒ λ = 0.693/T_½ = 0.693/15min = 0.0462 = 4.62 × 10⁻²min⁻¹. [DAT: 08-09]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_126",
+      "type": "single",
+      "question": "²²²₈₆A → ²¹⁰₈₄B বিক্রিয়াটিতে যথাক্রমে কতটি α ও β কণা নিঃসৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3টি ও 2টি",
+        "b": "4টি ও 3টি",
+        "c": "3টি ও 6টি",
+        "d": "3টি ও 4টি"
+      },
+      "answer": "d",
+      "explanation": "এখানে, α = (222 − 210)/4 = 12/4 = 3; এবং β কণার সংখ্যা = নতুন মৌলের প্রোটন − পূর্বের মৌলের প্রোটন + α কণার প্রোটন = 84 − 86 + (3 × 2) = 4। অর্থাৎ যথাক্রমে 3টি α ও 4টি β কণা নিঃসৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "²²²₈₆A → ²¹⁰₈₄B বিক্রিয়াটিতে যতটি α ও β কণা নিঃসৃত হয় → β কণার সংখ্যা = নতুন মৌলের প্রোটন − পূর্বের মৌলের প্রোটন + α কণার প্রোটন এখানে, α = (222−210)/4 = 12/4 = 3; β = 84 − 86 + (3 × 2) = 4.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_127",
+      "type": "single",
+      "question": "অর্ধায়ু গড় আয়ুর কত গুণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.693 গুণ",
+        "b": "1.443 গুণ",
+        "c": "0.346 গুণ",
+        "d": "1.386 গুণ"
+      },
+      "answer": "a",
+      "explanation": "T_½ = 0.693/λ = 0.693 × 1/λ = 0.693 τ; অর্থাৎ অর্ধায়ু গড় আয়ুর 0.693 গুণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "অর্ধায়ু গড় আয়ুর → T_½ = 0.693/λ = 0.693 × 1/λ = 0.693 গুণ।",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_128",
+      "type": "single",
+      "question": "স্থায়ী কক্ষপথে ইলেকট্রনের মোট শক্তি ও বিভবশক্তির অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2:1",
+        "b": "1:2",
+        "c": "1:4",
+        "d": "4:1"
+      },
+      "answer": "b",
+      "explanation": "ইলেকট্রনের মোট শক্তি ও বিভবশক্তির অনুপাত 1:2।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "ইলেকট্রনের মোট শক্তি ও বিভবশক্তি অনুপাত → 1:2.",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_129",
+      "type": "single",
+      "question": "তেজস্ক্রিয় ক্ষয়ে নিচের কোনটি নিঃসৃত হতে পারে না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলফা কণা",
+        "b": "বিটা কণা",
+        "c": "প্রোটন",
+        "d": "পজিট্রন"
+      },
+      "answer": "c",
+      "explanation": "তেজস্ক্রিয় ক্ষয়ে প্রোটন নিঃসৃত হতে পারে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "তেজস্ক্রিয় ক্ষয়ে নিঃসৃত হতে পারে না → প্রোটন।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_130",
+      "type": "multiple_completion",
+      "question": "কোনো পরমাণু থেকে ফোটন নিঃসৃত হলে—",
+      "statements": [
+        "i. পারমাণবিক সংখ্যা অপরিবর্তিত থাকে",
+        "ii. ভর সংখ্যা 4 একক কমে যায়",
+        "iii. ভর সংখ্যা অপরিবর্তিত থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "যখন ফোটন নিঃসৃত হয়, তখন কোনো পরমাণুর পারমাণবিক সংখ্যা এবং ভর সংখ্যা অপরিবর্তিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "কোনো পরমাণুর পারমাণবিক সংখ্যা এবং ভর সংখ্যা অপরিবর্তিত থাকে → যখন ফোটন নিঃসৃত হয়।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_131",
+      "type": "single",
+      "question": "পারমাণবিক চুল্লিতে কোন ধরনের বিক্রিয়া সংঘটিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনিয়ন্ত্রিত চেইন বিক্রিয়া",
+        "b": "ফিউশন বিক্রিয়া",
+        "c": "আলফা ক্ষয় বিক্রিয়া",
+        "d": "নিয়ন্ত্রিত চেইন বিক্রিয়া"
+      },
+      "answer": "d",
+      "explanation": "পারমাণবিক চুল্লিতে নিয়ন্ত্রিত চেইন বিক্রিয়া সংঘটিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "পারমাণবিক চুল্লিতে → নিয়ন্ত্রিত চেইন বিক্রিয়া সংঘটিত হয়।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_132",
+      "type": "single",
+      "question": "পারমাণবিক বোমাতে কোন ধরনের বিক্রিয়া সংঘটিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিয়ন্ত্রিত চেইন বিক্রিয়া",
+        "b": "অনিয়ন্ত্রিত চেইন বিক্রিয়া",
+        "c": "ফিউশন বিক্রিয়া",
+        "d": "বিটা ক্ষয় বিক্রিয়া"
+      },
+      "answer": "b",
+      "explanation": "পারমাণবিক বোমাতে অনিয়ন্ত্রিত চেইন বিক্রিয়া সংঘটিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "পারমাণবিক বোমাতে → অনিয়ন্ত্রিত চেইন বিক্রিয়া সংঘটিত হয়।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_133",
+      "type": "single",
+      "question": "নিউক্লীয় চুল্লিতে জ্বালানি হিসেবে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যাডমিয়াম",
+        "b": "গ্রাফাইট",
+        "c": "ইউরেনিয়াম",
+        "d": "বিসমাথ"
+      },
+      "answer": "c",
+      "explanation": "নিউক্লীয় চুল্লিতে জ্বালানি হিসেবে ইউরেনিয়াম ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "নিউক্লীয় চুল্লিতে জ্বালানি হিসেবে ব্যবহৃত হয় → ইউরেনিয়াম।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_134",
+      "type": "multiple_completion",
+      "question": "নিউক্লীয় চুল্লিতে শৃঙ্খল বিক্রিয়ার গতি মন্থর করতে ব্যবহৃত হয়—",
+      "statements": [
+        "i. ভারী পানি",
+        "ii. গ্রাফাইট",
+        "iii. ক্যাডমিয়াম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "নিউক্লীয় চুল্লিতে শৃঙ্খল বিক্রিয়ার গতি মন্থর করতে ভারী পানি ও গ্রাফাইট ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১৩৪",
+        "raw_fact": "নিউক্লীয় চুল্লিতে শৃঙ্খল বিক্রিয়ার গতি মন্থর করতে ব্যবহৃত হয় → ভারী পানি ও গ্রাফাইট।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (দ্বাদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_135",
+      "type": "multiple_completion",
+      "question": "হাইড্রোজেন বোমার ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. এতে ফিশন বিক্রিয়া ঘটে",
+        "ii. একে থার্মোনিউক্লিয়ার বোমা বলা হয়",
+        "iii. এতে ফিউশন বিক্রিয়া ঘটে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "হাইড্রোজেন বোমা বা থার্মোনিউক্লিয়ার বোমায় ফিউশন বিক্রিয়ার মাধ্যমে নিউক্লিয়ার বিক্রিয়া ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "১৩৫",
+        "raw_fact": "হাইড্রোজেন বোমা বা থার্মোনিউক্লিয়ার বোমায় নিউক্লিয়ার বিক্রিয়া ঘটে → ফিউশন বিক্রিয়ার মাধ্যমে।",
+        "section": "আপডেট ইনফো (তপন স্যার (একাদশ সংস্করণ- ২০২৬))",
+        "author": "তপন স্যার (একাদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_T01",
+      "type": "multiple_completion",
+      "question": "আইসোটোপ, আইসোটোন ও আইসোবার সম্পর্কিত সঠিক তথ্য হলো—",
+      "statements": [
+        "i. আইসোটোপে পারমাণবিক সংখ্যা সমান কিন্তু ভরসংখ্যা ভিন্ন হয়",
+        "ii. আইসোটোনে ভরসংখ্যা সমান কিন্তু পারমাণবিক সংখ্যা ভিন্ন হয়",
+        "iii. আইসোটোনে সমান সংখ্যক নিউট্রন থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "আইসোটোপে পারমাণবিক সংখ্যা সমান কিন্তু ভর সংখ্যা ভিন্ন (Na ও Au ব্যতীত সকল মৌলের আইসোটোপ আছে), আইসোটোনে সমান সংখ্যক নিউট্রন থাকে এবং আইসোবারে ভর সংখ্যা সমান কিন্তু পারমাণবিক সংখ্যা ভিন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "আইসোটোপ → পারমাণবিক সংখ্যা সমান কিন্তু প্রোটন ভর সংখ্যা ভিন্ন (Na ও Au ব্যতীত সকল মৌলের আইসোটোপ আছে)। আইসোটোন → সমান সংখ্যক নিউট্রন থাকে। আইসোবার → ভর সংখ্যা সমান কিন্তু পারমাণবিক সংখ্যা ভিন্ন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_T02",
+      "type": "multiple_completion",
+      "question": "নিউক্লীয় বোমা তৈরির বিক্রিয়ার ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. হাইড্রোজেন বোমা ফিশন বিক্রিয়ায় তৈরি হয়",
+        "ii. হাইড্রোজেন বোমা ফিউশন বিক্রিয়ায় তৈরি হয়",
+        "iii. পারমাণবিক বোমা ফিশন বিক্রিয়ায় তৈরি হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "হাইড্রোজেন বোমা ফিউশন বিক্রিয়ায় এবং পারমাণবিক বোমা ফিশন বিক্রিয়ায় তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "হাইড্রোজেন বোমা তৈরি → ফিউশন বিক্রিয়া; পারমাণবিক বোমা তৈরি → ফিশন বিক্রিয়া।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_T03",
+      "type": "multiple_completion",
+      "question": "নিউক্লীয় চুল্লির উপাদানের ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. মডারেটরে গ্রাফাইট থাকে",
+        "ii. নিয়ন্ত্রক দণ্ডে ক্যাডমিয়াম থাকে",
+        "iii. নিয়ন্ত্রক দণ্ডে গ্রাফাইট থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "নিউক্লীয় চুল্লির মডারেটরে গ্রাফাইট কিন্তু নিয়ন্ত্রক দণ্ডে ক্যাডমিয়াম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "নিউক্লিয় চুল্লির মডারেটরে গ্রাফাইট কিন্তু নিয়ন্ত্রক দণ্ডে ক্যাডমিয়াম থাকে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_T04",
+      "type": "multiple_completion",
+      "question": "নিউক্লিয়নের রূপান্তর প্রক্রিয়ায় প্রযোজ্য হলো—",
+      "statements": [
+        "i. নিউট্রন প্রোটনে পরিণত হলে ইলেকট্রন নির্গত হয়",
+        "ii. প্রোটন নিউট্রনে পরিণত হলে পজিট্রন নির্গত হয়",
+        "iii. প্রক্রিয়া দুটি হলো যথাক্রমে (n → p⁺ + e⁻) ও (p⁺ → n + e⁺)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "নিউট্রন রূপান্তরিত হয়ে প্রোটনে পরিণত হওয়ার সময় ইলেকট্রন নির্গত হয় (n → p⁺ + e⁻) এবং প্রোটন রূপান্তরিত হয়ে নিউট্রনে পরিণত হওয়ার সময় পজিট্রন নির্গত হয় (p⁺ → n + e⁺)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "নিউট্রন রূপান্তরিত হয়ে প্রোটনে পরিণত হওয়ার সময় ইলেক্ট্রন নির্গত হয় (n → p⁺ + e⁻) এবং প্রোটন রূপান্তরিত হয়ে নিউট্রনে পরিণত হওয়ার সময় পজিট্রন নির্গত হয়। (p⁺ → n + e⁺)",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper2_ch09_T05",
+      "type": "multiple_completion",
+      "question": "নিউক্লীয় বিক্রিয়ার বিমুক্ত শক্তির ক্ষেত্রে সঠিক—",
+      "statements": [
+        "i. ফিউশন বিক্রিয়ার বিমুক্ত শক্তি 17.6 MeV",
+        "ii. ফিশন বিক্রিয়ার বিমুক্ত শক্তি 200 MeV",
+        "iii. ফিশন বিক্রিয়ার বিমুক্ত শক্তি ফিউশন বিক্রিয়ার চেয়ে বেশি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ফিউশন বিক্রিয়ার বিমুক্ত শক্তি 17.6 MeV হলেও ফিশন বিক্রিয়ার ক্ষেত্রে বিমুক্ত শক্তি 200 MeV হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 63,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "ফিউশন বিক্রিয়ার বিমুক্ত শক্তি 17.6 MeV হলেও ফিশন বিক্রিয়ার ক্ষেত্রে 200 MeV হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

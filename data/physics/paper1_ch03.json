@@ -1,0 +1,2302 @@
+{
+  "chapter_id": "paper1_ch03",
+  "subject_id": "physics",
+  "subject_name": "পদার্থবিজ্ঞান",
+  "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+  "chapter_no": 3,
+  "chapter_title": "গতিবিদ্যা",
+  "reference_book": "ইসহাক স্যার",
+  "questions": [
+    {
+      "id": "physics_paper1_ch03_01",
+      "type": "single",
+      "question": "সময় ব্যবধান শূন্যের কাছাকাছি হলে সময়ের সাথে বস্তুর সরণের হারকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গড় বেগ",
+        "b": "তাৎক্ষণিক ত্বরণ",
+        "c": "আপেক্ষিক বেগ",
+        "d": "তাৎক্ষণিক বেগ"
+      },
+      "answer": "d",
+      "explanation": "সময় ব্যবধান শূন্যের কাছাকাছি হলে সময়ের সাথে বস্তুর সরণের হারকে তাৎক্ষণিক বেগ বলে।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "সময় ব্যবধান শূন্যের কাছাকাছি হলে সময়ের সাথে বস্তুর সরণের হার → তাৎক্ষণিক বেগ। [DAT: 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_02",
+      "type": "single",
+      "question": "দুটি গতিশীল বস্তুর একটির সাপেক্ষে আরেকটির গতিকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জটিল গতি",
+        "b": "পর্যাবৃত্ত গতি",
+        "c": "ঘূর্ণন গতি",
+        "d": "আপেক্ষিক গতি"
+      },
+      "answer": "d",
+      "explanation": "দুটি গতিশীল বস্তুর একটির সাপেক্ষে আরেকটির গতিকে আপেক্ষিক গতি বলে।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "দুটি গতিশীল বস্তুর একটির সাপেক্ষে আরেকটির গতি → আপেক্ষিক গতি। [DAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_03",
+      "type": "single",
+      "question": "একটি কার ও একটি মোটর সাইকেল একই দিকে যথাক্রমে v_c ও v_m বেগে গতিশীল হলে কারের সাপেক্ষে মোটর সাইকেলের আপেক্ষিক বেগ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "v_c − v_m",
+        "b": "v_m + v_c",
+        "c": "(v_m + v_c)/2",
+        "d": "v_m − v_c"
+      },
+      "answer": "d",
+      "explanation": "একই দিকে গতিশীল হলে কারের সাপেক্ষে মোটর সাইকেলের আপেক্ষিক বেগ = v_m − v_c।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "একটি কার ও একটি মোটর সাইকেল একই দিকে যথাক্রমে v_c ও v_m বেগে গতিশীল হলে কারের সাপেক্ষে মোটর সাইকেলের আপেক্ষিক বেগ → v_m - v_c.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_04",
+      "type": "multiple_completion",
+      "question": "ঘড়ির কাঁটার গতি হলো—",
+      "statements": [
+        "i. চলন গতি",
+        "ii. ঘূর্ণন গতি",
+        "iii. পর্যাবৃত্ত গতি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ঘড়ির কাঁটার গতি একই সাথে ঘূর্ণন গতি ও পর্যাবৃত্ত গতি।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "ঘড়ির কাঁটার গতি → ঘূর্ণন গতি, পর্যাবৃত্ত গতি। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_05",
+      "type": "single",
+      "question": "কৌণিক বেগের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ms⁻²",
+        "b": "ms⁻¹",
+        "c": "rads⁻²",
+        "d": "rads⁻¹"
+      },
+      "answer": "d",
+      "explanation": "কৌণিক বেগের একক rads⁻¹।",
+      "exam_tags": [
+        "MAT: 11-12"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "কৌণিক বেগের একক → rads⁻¹. [MAT: 11-12]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_06",
+      "type": "multiple_completion",
+      "question": "দ্বিমাত্রিক বস্তুর উদাহরণ হলো—",
+      "statements": [
+        "i. সরু সুতা",
+        "ii. পাতলা কাগজ",
+        "iii. পাতলা টিনের পাত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "পাতলা কাগজ, পাতলা টিনের পাত প্রভৃতি দ্বিমাত্রিক বস্তু; সরু সুতা এক মাত্রিক বস্তু।",
+      "exam_tags": [
+        "MAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "দ্বিমাত্রিক বস্তু → পাতলা কাগজ, পাতলা টিনের পাত প্রভৃতি। [MAT: 09-10]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_07",
+      "type": "single",
+      "question": "নিচের কোনটি এক মাত্রিক বস্তুর উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাতলা কাগজ",
+        "b": "ঝুলন্ত সুতা",
+        "c": "পাতলা টিনের পাত",
+        "d": "ফুটবল"
+      },
+      "answer": "b",
+      "explanation": "ঝুলন্ত সুতা, সরু দণ্ড, সরু সুতা প্রভৃতি এক মাত্রিক বস্তুর উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "এক মাত্রিক বস্তুর উদাহরণ → ঝুলন্ত সুতা, সরুদন্ড, সরু সুতা প্রভৃতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_08",
+      "type": "single",
+      "question": "বস্তুর মোট সরণকে সময় ব্যবধান দিয়ে ভাগ করলে কী পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গড় ত্বরণ",
+        "b": "তাৎক্ষণিক বেগ",
+        "c": "গড় বেগ",
+        "d": "আপেক্ষিক বেগ"
+      },
+      "answer": "c",
+      "explanation": "বস্তুর মোট সরণকে সময় ব্যবধান দিয়ে ভাগ করলে গড় বেগ পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "বস্তুর মোট সরণকে সময় ব্যবধান দিয়ে ভাগ করলে পাওয়া যায় → গড় বেগ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_09",
+      "type": "single",
+      "question": "নিচের কোনটি অসম ত্বরণের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যানবাহনের ত্বরণ",
+        "b": "প্রাসের ত্বরণ",
+        "c": "মুক্তভাবে পড়ন্ত বস্তুর ত্বরণ",
+        "d": "খাড়া উপরে নিক্ষিপ্ত বস্তুর ত্বরণ"
+      },
+      "answer": "a",
+      "explanation": "যানবাহনের ত্বরণ অসম ত্বরণের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "অসম ত্বরণের উদাহরণ → যানবাহনের ত্বরণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_10",
+      "type": "single",
+      "question": "ত্বরণ-সময় লেখচিত্র দ্বারা আবদ্ধ ক্ষেত্রফল কণার কোন রাশি নির্দেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অতিক্রান্ত দূরত্ব",
+        "b": "সরণ",
+        "c": "ত্বরণ",
+        "d": "বেগের পরিবর্তন"
+      },
+      "answer": "d",
+      "explanation": "ত্বরণ-সময় লেখচিত্র দ্বারা আবদ্ধ ক্ষেত্রফল কণার বেগের পরিবর্তন নির্দেশ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "ত্বরণ-সময় লেখচিত্র দ্বারা আবদ্ধ ক্ষেত্রফল হলো কণার → বেগের পরিবর্তন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_11",
+      "type": "single",
+      "question": "জড়তার সূত্র কোন প্রসঙ্গ কাঠামোতে পালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ত্বরণশীল প্রসঙ্গ কাঠামোতে",
+        "b": "ঘূর্ণায়মান প্রসঙ্গ কাঠামোতে",
+        "c": "জড় প্রসঙ্গ কাঠামোতে",
+        "d": "অজড় প্রসঙ্গ কাঠামোতে"
+      },
+      "answer": "c",
+      "explanation": "জড়তার সূত্র জড় প্রসঙ্গ কাঠামোতে পালিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "জড়তার সূত্র পালিত হয় → জড় প্রসঙ্গ কাঠামোতে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_12",
+      "type": "single",
+      "question": "জড় প্রসঙ্গ কাঠামোর ক্ষেত্রে বাহ্যিক বল—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সর্বদা ক্রিয়াশীল থাকে",
+        "b": "থাকে না",
+        "c": "ধ্রুব মানে ক্রিয়াশীল থাকে",
+        "d": "পরিবর্তনশীল মানে ক্রিয়াশীল থাকে"
+      },
+      "answer": "b",
+      "explanation": "জড় প্রসঙ্গ কাঠামোর ক্ষেত্রে কোনো বাহ্যিক বল থাকে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "জড় প্রসঙ্গ কাঠামোর ক্ষেত্রে বাহ্যিক বল → থাকে না।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_13",
+      "type": "single",
+      "question": "s = v₀t + ½at² সমীকরণের ক্ষেত্রে s বনাম t লেখচিত্র কেমন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরাবৃত্ত",
+        "b": "অনুভূমিক সরলরেখা",
+        "c": "মূলবিন্দুগামী সরলরেখা",
+        "d": "আয়তাকার অধিবৃত্ত"
+      },
+      "answer": "a",
+      "explanation": "s = v₀t + ½at² এর ক্ষেত্রে s বনাম t লেখচিত্র পরাবৃত্ত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "s = v₀t + (1/2) at²-এর ক্ষেত্রে s বনাম t লেখচিত্র → পরাবৃত্ত।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_14",
+      "type": "single",
+      "question": "শেষবেগ, ত্বরণ ও গতিকালের সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "v² = v₀² + 2as",
+        "b": "v = v₀ + at²",
+        "c": "v = v₀ + ½at",
+        "d": "v = v₀ + at"
+      },
+      "answer": "d",
+      "explanation": "শেষবেগ, ত্বরণ ও গতিকালের সম্পর্ক হলো v = v₀ + at।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "শেষবেগ, ত্বরণ ও গতিকালের সম্পর্ক → v = v₀ + at.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_15",
+      "type": "single",
+      "question": "সমত্বরণের ক্ষেত্রে সরণ (s) ও সময় (t)-এর সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "s ∝ t²",
+        "b": "s ∝ √t",
+        "c": "s ∝ t",
+        "d": "s ∝ t³"
+      },
+      "answer": "a",
+      "explanation": "সমত্বরণের ক্ষেত্রে s ∝ t²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "সমত্বরণের ক্ষেত্রে → s ∝ t²।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_16",
+      "type": "single",
+      "question": "অবস্থান-সময় লেখচিত্রের ঢাল কী নির্দেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ত্বরণ",
+        "b": "বেগের পরিবর্তন",
+        "c": "বেগ",
+        "d": "সরণ"
+      },
+      "answer": "c",
+      "explanation": "অবস্থান-সময় লেখচিত্রের ঢাল বেগ নির্দেশ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "অবস্থান-সময় লেখচিত্রের ঢাল নির্দেশ করে → বেগ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_17",
+      "type": "multiple_completion",
+      "question": "গতির সমীকরণগুলো প্রযোজ্য—",
+      "statements": [
+        "i. সমত্বরণে গতিশীল বস্তুর ক্ষেত্রে",
+        "ii. অসম ত্বরণে গতিশীল বস্তুর ক্ষেত্রে",
+        "iii. সমবেগে গতিশীল বস্তুর ক্ষেত্রে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "গতির সমীকরণগুলো সমদ্রুতিতে, সমবেগে ও সমত্বরণে গতিশীল বস্তুর ক্ষেত্রে প্রযোজ্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "গতির সমীকরণগুলো প্রযোজ্য → সমদ্রুতিতে গতিশীল, সমবেগে গতিশীল, সমত্বরণে গতিশীল বস্তুর ক্ষেত্রে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_18",
+      "type": "single",
+      "question": "অনুভূমিকের সাথে 45° কোণে একটি বস্তুকে নিক্ষেপ করা হলে বস্তুটির অতিক্রান্ত অনুভূমিক দূরত্ব হবে খাড়া উচ্চতার—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্বিগুণ",
+        "b": "চারগুণ",
+        "c": "সমান",
+        "d": "অর্ধেক"
+      },
+      "answer": "b",
+      "explanation": "45° কোণে নিক্ষিপ্ত বস্তুর অনুভূমিক দূরত্ব (পাল্লা) খাড়া উচ্চতার চারগুণ।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "অনুভূমিকের সাথে 45° কোণে একটি বস্তুকে নিক্ষেপ করা হলো, বস্তুটি অনুভূমিক দূরত্ব অতিক্রম করবে → খাড়া উচ্চতার চারগুণ। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_19",
+      "type": "single",
+      "question": "অনুভূমিক বরাবর নিক্ষিপ্ত বস্তুর গতিপথ কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃত্তাকার",
+        "b": "সরলরৈখিক",
+        "c": "উপবৃত্তাকার",
+        "d": "পরাবৃত্তাকার"
+      },
+      "answer": "d",
+      "explanation": "অনুভূমিক বরাবর নিক্ষিপ্ত বস্তুর গতিপথ পরাবৃত্তাকার।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "অনুভূমিক বরাবর নিক্ষিপ্ত বস্তুর গতিপথ → পরাবৃত্তাকার। [DAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_20",
+      "type": "single",
+      "question": "অনুভূমিক পাল্লার সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "R = (u²sinα)/g",
+        "b": "R = (u²sin2α)/g",
+        "c": "R = (u²sin2α)/(2g)",
+        "d": "R = (u²sin²α)/(2g)"
+      },
+      "answer": "b",
+      "explanation": "প্রাসের অনুভূমিক পাল্লা R = (u²sin2α)/g।",
+      "exam_tags": [
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "অনুভূমিক পাল্লার সমীকরণ → R = (u²sin2α)/g. [MAT: 12-13]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_21",
+      "type": "single",
+      "question": "প্রাসের গতিপথের যেকোনো বিন্দুতে ত্বরণের অনুভূমিক উপাংশ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "g",
+        "b": "g sinθ",
+        "c": "শূন্য",
+        "d": "g cosθ"
+      },
+      "answer": "c",
+      "explanation": "প্রাসের গতিপথের যেকোনো বিন্দুতে ত্বরণের অনুভূমিক উপাংশ শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "প্রাসের গতিপথের যেকোনো বিন্দুতে ত্বরণের অনুভূমিক উপাংশ → শূন্য।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_22",
+      "type": "single",
+      "question": "ভূমির সাথে 60° আনত একটি প্রক্ষেপকের অনুভূমিক পাল্লা ও সর্বোচ্চ উচ্চতার অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4 : √3",
+        "b": "4 : 1",
+        "c": "4√3 : 1",
+        "d": "√3 : 4"
+      },
+      "answer": "a",
+      "explanation": "60° আনত প্রক্ষেপকের অনুভূমিক পাল্লা ও সর্বোচ্চ উচ্চতার অনুপাত 4 : √3।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "ভূমির সাথে 60° আনত একটি প্রক্ষেপকের অনুভূমিক পাল্লা ও সর্বোচ্চ উচ্চতার অনুপাত → 4 : √3.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_23",
+      "type": "single",
+      "question": "প্রাসের নিক্ষেপণ বিন্দু ও পতন বিন্দুর মধ্যবর্তী দূরত্বকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সর্বোচ্চ উচ্চতায় পৌঁছানো পর্যন্ত অনুভূমিক দূরত্ব",
+        "b": "সর্বোচ্চ উচ্চতা",
+        "c": "গতিপথের দৈর্ঘ্য",
+        "d": "পাল্লা"
+      },
+      "answer": "d",
+      "explanation": "প্রাসের নিক্ষেপণ বিন্দু ও পতন বিন্দুর মধ্যবর্তী দূরত্বকে পাল্লা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "প্রাসের নিক্ষেপণ বিন্দু ও পতন বিন্দুর মধ্যবর্তী দূরত্ব হলো → পাল্লা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_24",
+      "type": "single",
+      "question": "একটি প্রাসের গতির সর্বোচ্চ বিন্দুতে এর বেগ ও ত্বরণের অভিমুখ কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরস্পরের সাথে 45° কোণে",
+        "b": "একই দিকে",
+        "c": "পরস্পরের সমকোণে",
+        "d": "পরস্পরের বিপরীত দিকে"
+      },
+      "answer": "c",
+      "explanation": "প্রাসের গতির সর্বোচ্চ বিন্দুতে বেগ (অনুভূমিক) ও ত্বরণ (উলম্ব) পরস্পরের সমকোণে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "একটি প্রাসের গতির সর্বোচ্চ বিন্দুতে এর বেগ এবং ত্বরণের অভিমুখ → পরস্পরের সমকোণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_25",
+      "type": "single",
+      "question": "সর্বাধিক পাল্লার জন্য প্রাসকে অনুভূমিকের সাথে কত কোণে নিক্ষেপ করতে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "60°",
+        "b": "45°",
+        "c": "90°",
+        "d": "30°"
+      },
+      "answer": "b",
+      "explanation": "সর্বাধিক পাল্লার জন্য প্রাসকে অনুভূমিকের সাথে 45° কোণে নিক্ষেপ করতে হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "সর্বাধিক পাল্লার জন্য প্রাসকে অনুভূমিকের সাথে নিক্ষেপ করতে হবে → 45° কোণে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_26",
+      "type": "single",
+      "question": "প্রক্ষেপকের বিচরণকালের সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T = (2v₀sinθ₀)/g",
+        "b": "T = (2v₀²sinθ₀)/g",
+        "c": "T = (v₀sinθ₀)/g",
+        "d": "T = (2v₀cosθ₀)/g"
+      },
+      "answer": "a",
+      "explanation": "প্রক্ষেপকের বিচরণকাল T = (2v₀sinθ₀)/g।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "প্রক্ষেপকের বিচরণকালের সমীকরণ → T = (2v₀sinθ₀)/g.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_27",
+      "type": "single",
+      "question": "প্রাসের গতিপথের সর্বোচ্চ উচ্চতায় বেগ ও ত্বরণের ডট গুণফল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "−v₀g sinθ₀",
+        "b": "v₀g cosθ₀",
+        "c": "v₀g",
+        "d": "0"
+      },
+      "answer": "d",
+      "explanation": "সর্বোচ্চ উচ্চতায় বেগ ও ত্বরণ পরস্পর লম্ব, তাই এদের ডট গুণফল 0।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "প্রাসের গতিপথের সর্বোচ্চ উচ্চতায় বেগ ও ত্বরণের ডট গুণফল → 0.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_28",
+      "type": "single",
+      "question": "তির্যকভাবে প্রক্ষিপ্ত বস্তুর গতি কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্বিমাত্রিক সমত্বরণ সম্পন্ন",
+        "b": "একমাত্রিক সমত্বরণ সম্পন্ন",
+        "c": "দ্বিমাত্রিক অসম ত্বরণ সম্পন্ন",
+        "d": "ত্রিমাত্রিক সমত্বরণ সম্পন্ন"
+      },
+      "answer": "a",
+      "explanation": "তির্যকভাবে প্রক্ষিপ্ত বস্তুর গতি দ্বিমাত্রিক সমত্বরণ সম্পন্ন গতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "তির্যকভাবে প্রক্ষিপ্ত বস্তুর গতি → দ্বিমাত্রিক সমত্বরণ সম্পন্ন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_29",
+      "type": "single",
+      "question": "কোনো প্রাসের সর্বাধিক অনুভূমিক পাল্লা R হলে তার আরোহিত সর্বোচ্চ উচ্চতা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "R/2",
+        "b": "R",
+        "c": "R/4",
+        "d": "R/8"
+      },
+      "answer": "c",
+      "explanation": "সর্বাধিক অনুভূমিক পাল্লা R হলে প্রাসের আরোহিত সর্বোচ্চ উচ্চতা R/4।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "যদি কোনো প্রাসের সর্বাধিক অনুভূমিক পাল্লা R হয়, তবে তার আরোহিত সর্বোচ্চ উচ্চতা হবে → R/4.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_30",
+      "type": "single",
+      "question": "সর্বাধিক উচ্চতায় প্রাসের গতি কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জটিল/মিশ্র",
+        "b": "এক মাত্রিক",
+        "c": "দ্বিমাত্রিক",
+        "d": "ত্রিমাত্রিক"
+      },
+      "answer": "b",
+      "explanation": "সর্বাধিক উচ্চতায় প্রাসের গতি এক মাত্রিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "সর্বাধিক উচ্চতায় প্রাসের গতি → এক মাত্রিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_31",
+      "type": "single",
+      "question": "প্রক্ষেপকের গতিপথ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃত্ত",
+        "b": "হাইপারবোলা",
+        "c": "উপবৃত্ত",
+        "d": "প্যারাবোলা"
+      },
+      "answer": "d",
+      "explanation": "প্রক্ষেপকের গতিপথ প্যারাবোলা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "প্রক্ষেপকের গতিপথ → প্যারাবোলা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_32",
+      "type": "single",
+      "question": "একটি বস্তুকে খাড়া উপরের দিকে নিক্ষেপ করলে সর্বোচ্চ উচ্চতায় এর বেগ কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আদিবেগের অর্ধেক",
+        "b": "শূন্য",
+        "c": "আদিবেগের সমান",
+        "d": "সর্বাধিক"
+      },
+      "answer": "b",
+      "explanation": "খাড়া উপরের দিকে নিক্ষিপ্ত বস্তুর সর্বোচ্চ উচ্চতায় বেগ শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "একটি বস্তুকে খাড়া উপরের দিকে নিক্ষেপ করলে সর্বোচ্চ উচ্চতায় এর বেগ হবে → শূন্য।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_33",
+      "type": "single",
+      "question": "একটি প্রাসকে θ অথবা 2θ যেকোনো কোণে নিক্ষেপ করলে তার প্রক্ষেপণ সীমা (পাল্লা) একই থাকে। θ এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "15°",
+        "b": "45°",
+        "c": "30°",
+        "d": "60°"
+      },
+      "answer": "c",
+      "explanation": "θ = 30° হলে 2θ = 60° এবং 30° ও 60° পরস্পর পূরক বলে উভয় কোণে পাল্লা একই থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "একটি প্রাসকে θ অথবা 2θ যে কোনো কোণে নিক্ষেপ করলে তার প্রক্ষেপণ সীমা একই থাকে। θ এর মান হবে → 30°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_34",
+      "type": "single",
+      "question": "পড়ন্ত বস্তুর ক্ষেত্রে গ্যালিলিওর ২য় সূত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "v ∝ t",
+        "b": "v ∝ t²",
+        "c": "h ∝ t²",
+        "d": "v ∝ √t"
+      },
+      "answer": "a",
+      "explanation": "পড়ন্ত বস্তুর ২য় সূত্র: v ∝ t; ৩য় সূত্র: h ∝ t²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "পড়ন্ত বস্তুর ক্ষেত্রে গ্যালিলিও এর ২য় সূত্র → v ∝ t.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_35",
+      "type": "single",
+      "question": "h উচ্চতা থেকে ভূমিতে পড়ার ক্ষেত্রে শেষ বেগ v হলে প্রয়োজনীয় সময় কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "g/v",
+        "b": "2v/g",
+        "c": "v/(2g)",
+        "d": "v/g"
+      },
+      "answer": "d",
+      "explanation": "v = gt থেকে, প্রয়োজনীয় সময় t = v/g।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "h উচ্চতা থেকে ভূমিতে পড়ার ক্ষেত্রে শেষ v বেগ হলে প্রয়োজনীয় সময় → v/g.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_36",
+      "type": "single",
+      "question": "পড়ন্ত বস্তুর ৩য় সূত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "h ∝ t",
+        "b": "h ∝ √t",
+        "c": "h ∝ t²",
+        "d": "v ∝ t"
+      },
+      "answer": "c",
+      "explanation": "পড়ন্ত বস্তুর ৩য় সূত্র: h ∝ t²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "পড়ন্ত বস্তুর ৩য় সূত্র → h ∝ t².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_37",
+      "type": "single",
+      "question": "গিনি ও পালক পরীক্ষার সাহায্যে বিজ্ঞানী নিউটন পড়ন্ত বস্তুর কোন সূত্র প্রমাণ করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২য় ও ৩য় সূত্র",
+        "b": "১ম সূত্র",
+        "c": "৩য় সূত্র",
+        "d": "২য় সূত্র"
+      },
+      "answer": "b",
+      "explanation": "গিনি ও পালক পরীক্ষার সাহায্যে নিউটন পড়ন্ত বস্তুর ১ম সূত্র প্রমাণ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "গিনি ও পালক পরীক্ষার সাহায্যে বিজ্ঞানী নিউটন পড়ন্ত বস্তুর যে সূত্র প্রমাণ করেন → ১ম সূত্র।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_38",
+      "type": "single",
+      "question": "খাড়া উপরের দিকে নিক্ষিপ্ত একটি বস্তুর উত্থানকাল পতনকালের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমান",
+        "b": "দ্বিগুণ",
+        "c": "চারগুণ",
+        "d": "অর্ধেক"
+      },
+      "answer": "a",
+      "explanation": "খাড়া উপরের দিকে নিক্ষিপ্ত বস্তুর উত্থানকাল পতনকালের সমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "খাড়া উপরের দিকে কোনো নিক্ষিপ্ত একটি বস্তুর উত্থানকাল পতনকালের → সমান।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_39",
+      "type": "single",
+      "question": "উপরের দিকে নিক্ষিপ্ত বস্তুর সর্বাধিক উচ্চতা বস্তুর আদিবেগের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বর্গমূলের সমানুপাতিক",
+        "b": "সমানুপাতিক",
+        "c": "ব্যস্তানুপাতিক",
+        "d": "বর্গের সমানুপাতিক"
+      },
+      "answer": "d",
+      "explanation": "উপরের দিকে নিক্ষিপ্ত বস্তুর সর্বাধিক উচ্চতা আদিবেগের বর্গের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "উপরের দিকে নিক্ষিপ্ত বস্তুর সর্বাধিক উচ্চতা বস্তুর আদি বেগের → বর্গের সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_40",
+      "type": "single",
+      "question": "একটি হাতঘড়ির মিনিটের কাঁটার কৌণিক বেগ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "(π/1800) rads⁻¹",
+        "b": "(π/30) rads⁻¹",
+        "c": "(π/3600) rads⁻¹",
+        "d": "(π/21600) rads⁻¹"
+      },
+      "answer": "a",
+      "explanation": "মিনিটের কাঁটা 3600 s এ 2π rad ঘোরে, তাই ω = 2π/3600 = (π/1800) rads⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "একটি হাতঘড়ির মিনিটের কাঁটার কৌণিক বেগ → (π/1800) rads⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_41",
+      "type": "single",
+      "question": "একটি ঘড়ির মিনিটের কাঁটার কম্পাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.67 × 10⁻² Hz",
+        "b": "2.31 × 10⁻⁵ Hz",
+        "c": "2.78 × 10⁻⁴ Hz",
+        "d": "2.78 × 10⁻³ Hz"
+      },
+      "answer": "c",
+      "explanation": "মিনিটের কাঁটার পর্যায়কাল 3600 s, তাই কম্পাঙ্ক = 1/3600 = 2.78 × 10⁻⁴ Hz।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "একটি ঘড়ির মিনিটের কাঁটার কম্পাঙ্ক → 2.78 × 10⁻⁴ Hz.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_42",
+      "type": "single",
+      "question": "1 rps সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "120π rads⁻¹",
+        "b": "2π rads⁻¹",
+        "c": "π rads⁻¹",
+        "d": "(π/30) rads⁻¹"
+      },
+      "answer": "b",
+      "explanation": "1 rps = প্রতি সেকেন্ডে 1 বার ঘূর্ণন = 2π rads⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "1 rps → 2π rads⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_43",
+      "type": "single",
+      "question": "একটি ঘড়ির সেকেন্ডের কাঁটার কৌণিক কম্পাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.0167 rads⁻¹",
+        "b": "0.00174 rads⁻¹",
+        "c": "6.28 rads⁻¹",
+        "d": "0.104 rads⁻¹"
+      },
+      "answer": "d",
+      "explanation": "সেকেন্ডের কাঁটা 60 s এ 2π rad ঘোরে, তাই কৌণিক কম্পাঙ্ক = 2π/60 = 0.104 rads⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "একটি ঘড়ির সেকেন্ডের কাঁটার কৌণিক কম্পাঙ্ক → 0.104 rads⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_44",
+      "type": "single",
+      "question": "বৃত্তাকার পথের কোনো বিন্দুতে রৈখিক বেগের দিক কোন বরাবর?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যাসার্ধ বরাবর কেন্দ্রের দিকে",
+        "b": "বৃত্তের স্পর্শক বরাবর",
+        "c": "ব্যাসার্ধ বরাবর কেন্দ্রের বিপরীত দিকে",
+        "d": "বৃত্তের তলের লম্ব বরাবর"
+      },
+      "answer": "b",
+      "explanation": "বৃত্তাকার পথের কোনো বিন্দুতে রৈখিক বেগের দিক বৃত্তের স্পর্শক বরাবর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "বৃত্তাকার পথের কোন বিন্দুতে রৈখিক বেগের দিক বৃত্তের → স্পর্শক বরাবর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_45",
+      "type": "single",
+      "question": "x ms⁻¹ ও y ms⁻¹ বেগে একই দিকে ও বিপরীত দিকে চলমান দুটি বস্তুর আপেক্ষিক বেগ যথাক্রমে—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "x + y, x ~ y",
+        "b": "x + y, x + y",
+        "c": "x ~ y, x + y",
+        "d": "x ~ y, x ~ y"
+      },
+      "answer": "c",
+      "explanation": "একই দিকে চললে আপেক্ষিক বেগ x ~ y এবং বিপরীত দিকে চললে x + y।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "x ms⁻¹ ও y ms⁻¹ বেগে একই দিকে ও বিপরীত দিকে চলমান দুটি বস্তুর আপেক্ষিক বেগ যথাক্রমে → x~y, x + y.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_46",
+      "type": "multiple_completion",
+      "question": "পর্যাবৃত্ত গতির উদাহরণ—",
+      "statements": [
+        "i. সূর্যের চারদিকে পৃথিবীর গতি",
+        "ii. ইঞ্জিনের সিলিন্ডারে পিস্টনের গতি",
+        "iii. গড়িয়ে চলা ফুটবলের গতি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সূর্যের চারদিকে পৃথিবীর গতি, ঘড়ির কাঁটার গতি, ইঞ্জিনের সিলিন্ডারে পিস্টনের গতি পর্যাবৃত্ত গতি; গড়িয়ে চলা ফুটবলের গতি জটিল/মিশ্র গতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "সূর্যের চারদিকে পৃথিবীর গতি → পর্যাবৃত্ত গতি (আরও উদাহরণ- ঘড়ির কাটার গতি, ইঞ্জিনের সিলিন্ডারে পিস্টনের গতি, Fan এর গতি)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_47",
+      "type": "multiple_completion",
+      "question": "জটিল/মিশ্র গতির উদাহরণ—",
+      "statements": [
+        "i. গড়িয়ে চলা ফুটবলের গতি",
+        "ii. ঘড়ির কাঁটার গতি",
+        "iii. গাড়ির চাকার গতি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "গড়িয়ে চলা ফুটবলের গতি ও গাড়ির চাকার গতি জটিল/মিশ্র গতি; ঘড়ির কাঁটার গতি ঘূর্ণন ও পর্যাবৃত্ত গতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "জটিল/মিশ্র গতির ২টি উদাহরণ → গড়িয়ে চলা ফুটবলের গতি, গাড়ির চাকার গতি প্রভৃতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_48",
+      "type": "single",
+      "question": "স্থির বস্তুর ক্ষেত্রে সরণ-সময় লেখচিত্র কেমন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনুভূমিক সরলরেখা",
+        "b": "উল্লম্ব সরলরেখা",
+        "c": "প্যারাবোলা",
+        "d": "মূলবিন্দুগামী সরলরেখা"
+      },
+      "answer": "a",
+      "explanation": "স্থির বস্তুর ক্ষেত্রে সরণ-সময় লেখচিত্র অনুভূমিক সরলরেখা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "স্থির বস্তুর ক্ষেত্রে সরণ-সময় Graph → অনুভূমিক সরলরেখা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_49",
+      "type": "single",
+      "question": "সমবেগের ক্ষেত্রে সরণ-সময় লেখচিত্র কেমন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনুভূমিক সরলরেখা",
+        "b": "প্যারাবোলা",
+        "c": "আয়তাকার অধিবৃত্ত",
+        "d": "মূলবিন্দুগামী সরলরেখা"
+      },
+      "answer": "d",
+      "explanation": "সমবেগের ক্ষেত্রে সরণ-সময় লেখচিত্র মূলবিন্দুগামী সরলরেখা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "সমবেগের ক্ষেত্রে সরণ-সময় Graph → মূলবিন্দুগামী সরলরেখা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_50",
+      "type": "single",
+      "question": "সমত্বরণের ক্ষেত্রে সরণ-সময় লেখচিত্র কেমন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আয়তাকার অধিবৃত্ত",
+        "b": "মূলবিন্দুগামী সরলরেখা",
+        "c": "প্যারাবোলা বা পরাবৃত্ত",
+        "d": "অনুভূমিক সরলরেখা"
+      },
+      "answer": "c",
+      "explanation": "সমত্বরণের ক্ষেত্রে সরণ-সময় লেখচিত্র প্যারাবোলা বা পরাবৃত্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "সমত্বরণের ক্ষেত্রে সরণ-সময় Graph → প্যারাবোলা বা পরাবৃত্ত।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_51",
+      "type": "multiple_completion",
+      "question": "প্রাসের সর্বোচ্চ উচ্চতায়—",
+      "statements": [
+        "i. বেগ শূন্য হয়",
+        "ii. বেগের উলম্ব উপাংশ শূন্য হয়",
+        "iii. বেগের শুধুমাত্র অনুভূমিক উপাংশ ক্রিয়া করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "প্রাসের সর্বোচ্চ উচ্চতায় বেগের শুধুমাত্র অনুভূমিক উপাংশ কাজ করে এবং উলম্ব উপাংশ = 0; তাই বেগ শূন্য নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "প্রাস এর ক্ষেত্রে সর্বোচ্চ উচ্চতায় বেগের → শুধুমাত্র অনুভূমিক উপাংশ কাজ করে, উলম্ব উপাংশ = 0.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_52",
+      "type": "multiple_completion",
+      "question": "পড়ন্ত বস্তুর সূত্র সম্পর্কে—",
+      "statements": [
+        "i. সূত্রগুলো প্রদান করেন নিউটন",
+        "ii. পড়ন্ত বস্তুর সূত্র ৩টি",
+        "iii. সূত্রগুলো প্রদান করেন গ্যালিলিও"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "পড়ন্ত বস্তুর সূত্র ৩টি এবং সূত্রগুলো প্রদান করেন গ্যালিলিও।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "পড়ন্ত বস্তুর সূত্র → ৩টি, সূত্রসমূহ প্রদান করেন → গ্যালিলিও।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_53",
+      "type": "multiple_completion",
+      "question": "সুষম বেগের উদাহরণ—",
+      "statements": [
+        "i. আলোর বেগ",
+        "ii. শব্দের বেগ",
+        "iii. মুক্তভাবে পড়ন্ত বস্তুর বেগ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "আলোর বেগ ও শব্দের বেগ সুষম বেগের উদাহরণ; মুক্তভাবে পড়ন্ত বস্তুর গতি সমত্বরণের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "সুষম বেগের উদাহরণ → আলোর বেগ ও শব্দের বেগ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_54",
+      "type": "single",
+      "question": "নিচের কোনটি সমত্বরণের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বায়ুতে শব্দের গতি",
+        "b": "ছাদ থেকে মুক্তভাবে পড়ন্ত বস্তুর গতি",
+        "c": "রাস্তায় চলমান যানবাহনের গতি",
+        "d": "বায়ুতে আলোর গতি"
+      },
+      "answer": "b",
+      "explanation": "ছাদ থেকে অভিকর্ষের প্রভাবে মুক্তভাবে পড়ন্ত বস্তুর গতি সমত্বরণের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "সমত্বরণের উদাহরণ → ছাদ থেকে অভিকর্ষের প্রভাবে মুক্তভাবে পড়ন্ত বস্তুর গতি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_55",
+      "type": "multiple_completion",
+      "question": "পরস্পরের সাপেক্ষে ধ্রুব বেগে গতিশীল যে প্রসঙ্গ কাঠামোতে নিউটনের গতিসূত্রগুলো অর্জন করা যায় তা হলো—",
+      "statements": [
+        "i. গ্যালিলীয় প্রসঙ্গ কাঠামো",
+        "ii. নিউটনীয় প্রসঙ্গ কাঠামো",
+        "iii. জড় প্রসঙ্গ কাঠামো"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "এরূপ প্রসঙ্গ কাঠামোকে গ্যালিলীয় প্রসঙ্গ কাঠামো, নিউটনীয় প্রসঙ্গ কাঠামো বা জড় প্রসঙ্গ কাঠামো বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "পরস্পরের সাপেক্ষে ধ্রুব বেগে গতিশীল যে প্রসঙ্গ কাঠামোতে নিউটনের গতিসূত্রগুলো অর্জন করা যায় → গ্যালিলীয় প্রসঙ্গ কাঠামো, নিউটনীয় প্রসঙ্গ কাঠামো, জড় প্রসঙ্গ কাঠামো।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_56",
+      "type": "single",
+      "question": "সময়ের সাথে বস্তুর অবস্থান ভেক্টরের অন্তরক কোন রাশি নির্দেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেগ",
+        "b": "কৌণিক বেগ",
+        "c": "ত্বরণ",
+        "d": "সরণ"
+      },
+      "answer": "a",
+      "explanation": "সময়ের সাথে বস্তুর অবস্থান ভেক্টরের অন্তরক হলো বেগ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "সময়ের সাথে বস্তুর অবস্থান ভেক্টরের অন্তরক → বেগ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_57",
+      "type": "single",
+      "question": "দূরত্ব বনাম সময় লেখচিত্রের ঢাল কী নির্দেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ত্বরণ",
+        "b": "সরণ",
+        "c": "বেগের পরিবর্তন",
+        "d": "দ্রুতি"
+      },
+      "answer": "d",
+      "explanation": "দূরত্ব বনাম সময় লেখচিত্রের ঢাল দ্রুতি নির্দেশ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "দূরত্ব বনাম সময় লেখচিত্রের ঢাল → দ্রুতি নির্দেশ করে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_58",
+      "type": "single",
+      "question": "v₀ বেগে নিক্ষিপ্ত একটি প্রাসের সর্বাধিক অনুভূমিক পাল্লা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "v₀²/g",
+        "b": "2v₀²/g",
+        "c": "v₀²/(2g)",
+        "d": "v₀²/(4g)"
+      },
+      "answer": "a",
+      "explanation": "v₀ বেগে নিক্ষিপ্ত প্রাসের সর্বাধিক অনুভূমিক পাল্লা v₀²/g।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "v₀ বেগে নিক্ষিপ্ত একটি প্রাসের সর্বাধিক অনুভূমিক পাল্লা → v₀²/g.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_59",
+      "type": "single",
+      "question": "এক রেডিয়ান সমান কত ডিগ্রি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "45°",
+        "b": "60°",
+        "c": "57.3°",
+        "d": "180°"
+      },
+      "answer": "c",
+      "explanation": "এক রেডিয়ান = 57.3°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "এক রেডিয়ান → 57.3°.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_60",
+      "type": "single",
+      "question": "একটি ঘড়ির সেকেন্ডের কাঁটার কৌণিক বেগ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2π rads⁻¹",
+        "b": "(π/30) rads⁻¹",
+        "c": "(π/1800) rads⁻¹",
+        "d": "(π/60) rads⁻¹"
+      },
+      "answer": "b",
+      "explanation": "সেকেন্ডের কাঁটা 60 s এ 2π rad ঘোরে, তাই ω = 2π/60 = (π/30) rads⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "একটি ঘড়ির সেকেন্ডের কাঁটার কৌণিক বেগ → (π/30) rads⁻¹.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_61",
+      "type": "single",
+      "question": "ঘড়ির ঘণ্টার কাঁটার কৌণিক বেগ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "(π/21600) rad min⁻¹",
+        "b": "(π/720) rad min⁻¹",
+        "c": "(π/30) rad min⁻¹",
+        "d": "(π/360) rad min⁻¹"
+      },
+      "answer": "d",
+      "explanation": "ঘণ্টার কাঁটা 12 ঘণ্টায় (720 min) 2π rad ঘোরে, তাই ω = 2π/720 = (π/360) rad min⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "ঘড়ির ঘণ্টার কাঁটার কৌণিক বেগ → (π/360) rad min⁻¹.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_62",
+      "type": "single",
+      "question": "কোনো বস্তু সম্পূর্ণ বৃত্তাকার পথে একবার ঘুরে আসলে কেন্দ্রে উৎপন্ন কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "π/2 radian",
+        "b": "2π radian",
+        "c": "π radian",
+        "d": "4π radian"
+      },
+      "answer": "b",
+      "explanation": "সম্পূর্ণ বৃত্তাকার পথে একবার ঘুরে আসলে কেন্দ্রে 2π radian কোণ উৎপন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "কোন বস্তু সম্পূর্ণ বৃত্তাকার পথে একবার ঘুরে আসলে কেন্দ্রে উৎপন্ন কোণ → 2π radian.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_63",
+      "type": "single",
+      "question": "1 rpm সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "(2π rad)/(1 s)",
+        "b": "(π rad)/(1800 s)",
+        "c": "(π rad)/(30 s)",
+        "d": "(π rad)/(60 s)"
+      },
+      "answer": "c",
+      "explanation": "1 rpm = 2π rad/60 s = (π rad)/(30 s)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "1 rpm → (π rad)/(30s).",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_64",
+      "type": "single",
+      "question": "1 rev সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2π rad",
+        "b": "π/2 rad",
+        "c": "π rad",
+        "d": "360 rad"
+      },
+      "answer": "a",
+      "explanation": "1 rev = 2π rad।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "1 rev → 2π rad.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_65",
+      "type": "single",
+      "question": "1 ডিগ্রি সমান কত রেডিয়ান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "57.3 রেডিয়ান",
+        "b": "1.74 রেডিয়ান",
+        "c": "0.174 রেডিয়ান",
+        "d": "0.0174 রেডিয়ান"
+      },
+      "answer": "d",
+      "explanation": "1 ডিগ্রি = 0.0174 রেডিয়ান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "1 ডিগ্রি → 0.0174 রেডিয়ান।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_66",
+      "type": "single",
+      "question": "কৌণিক বেগের দিক ঘূর্ণনশীল বস্তুর তলের কোন বরাবর হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পর্শক বরাবর",
+        "b": "ব্যাসার্ধ বরাবর",
+        "c": "উল্লম্ব বরাবর",
+        "d": "সমান্তরাল বরাবর"
+      },
+      "answer": "c",
+      "explanation": "কৌণিক বেগের দিক ঘূর্ণনশীল বস্তুর তলের উল্লম্ব বরাবর হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "কৌণিক বেগের দিক, ঘূর্ণনশীল বস্তুর তলের → উল্লম্ব বরাবর হয়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_67",
+      "type": "single",
+      "question": "নিচের কোনটি ত্রিমাত্রিক গতির উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তির্যকভাবে প্রক্ষিপ্ত বস্তুর গতি",
+        "b": "উড়ে বেড়ানো একটি প্রজাপতির গতি",
+        "c": "ঘড়ির কাঁটার প্রান্তবিন্দুর গতি",
+        "d": "মুক্তভাবে পড়ন্ত বস্তুর গতি"
+      },
+      "answer": "b",
+      "explanation": "উড়ে বেড়ানো একটি প্রজাপতির গতি ত্রিমাত্রিক গতির উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "ত্রিমাত্রিক গতির উদাহরণ → উড়ে বেড়ানো একটি প্রজাপতির গতি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_68",
+      "type": "single",
+      "question": "রৈখিক গতির ক্ষেত্রে ব্যবহৃত প্রসঙ্গ কাঠামো কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একমাত্রিক",
+        "b": "ত্রিমাত্রিক",
+        "c": "দ্বিমাত্রিক",
+        "d": "ঘূর্ণায়মান"
+      },
+      "answer": "a",
+      "explanation": "রৈখিক গতির ক্ষেত্রে ব্যবহৃত প্রসঙ্গ কাঠামো একমাত্রিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "রৈখিক গতির ক্ষেত্রে ব্যবহৃত প্রসঙ্গ কাঠামো হলো → একমাত্রিক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_69",
+      "type": "single",
+      "question": "শূন্য আদিবেগে সমত্বরণে গতিশীল কোনো কণার বেগ-সময় লেখচিত্রের বৈশিষ্ট্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেগ অক্ষকে ধনাত্মক বিন্দুতে ছেদকারী সরলরেখা",
+        "b": "মূলবিন্দু দিয়ে গমনকারী পরাবৃত্ত",
+        "c": "সময় অক্ষের সমান্তরাল সরলরেখা",
+        "d": "মূলবিন্দু দিয়ে গমনকারী সরলরেখা"
+      },
+      "answer": "d",
+      "explanation": "শূন্য আদিবেগে সমত্বরণে গতিশীল কণার বেগ-সময় লেখচিত্র মূলবিন্দু দিয়ে গমনকারী সরলরেখা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "শূন্য আদিবেগে সমত্বরণে গতিশীল কোনো কণার বেগ-সময় লেখটি সরলরেখা হবে। লেখটির বৈশিষ্ট্য হলো → মূলবিন্দু দিয়ে গমনকারী।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_70",
+      "type": "single",
+      "question": "প্রাসের ত্বরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "a⃗ = −gĵ",
+        "b": "a⃗ = gî",
+        "c": "a⃗ = gĵ",
+        "d": "a⃗ = −gî"
+      },
+      "answer": "a",
+      "explanation": "প্রাসের ত্বরণ a⃗ = −gĵ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "প্রাসের ত্বরণ → a⃗ = -gĵ.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_71",
+      "type": "multiple_completion",
+      "question": "ঘড়ির মিনিটের কাঁটার দৈর্ঘ্য কমলে—",
+      "statements": [
+        "i. রৈখিক বেগ কমে",
+        "ii. কৌণিক বেগ স্থির থাকে",
+        "iii. কৌণিক বেগ কমে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ঘড়ির মিনিটের কাঁটার দৈর্ঘ্য কমলে রৈখিক বেগ কমে (v = ωr) কিন্তু কৌণিক বেগ স্থির থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "ঘড়ির মিনিটের কাঁটার দৈর্ঘ্য কমলে → রৈখিক বেগ কমে, কৌণিক বেগ স্থির থাকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_72",
+      "type": "single",
+      "question": "স্থিতিশীল অবস্থা থেকে যাত্রা শুরু করে একটি বস্তু 5 সেকেন্ডে 187.5 মিটার পথ অতিক্রম করলে বস্তুটির ত্বরণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "37.5 ms⁻²",
+        "b": "7.5 ms⁻²",
+        "c": "15 ms⁻²",
+        "d": "75 ms⁻²"
+      },
+      "answer": "c",
+      "explanation": "S = v₀t + ½at²; v₀ = 0 ⇒ ½at² = 187.5 ⇒ at² = 375 ⇒ a = 375/25 = 15 ms⁻²।",
+      "exam_tags": [
+        "MAT: 24-25",
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "স্থিতিশীল অবস্থা থেকে যাত্রা শুরু করে একটি বস্তু 5 সেকেন্ডে 187.5 মিটার পথ অতিক্রম করলে বস্তুটির ত্বরণ হবে → S = v₀t + (1/2)at² ⇒ (1/2)at² = 187.5 ⇒ at² = 375 ⇒ a = 375/25 = 15 ms⁻². [MAT: 24-25, 17-18]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_73",
+      "type": "single",
+      "question": "একটি বন্দুকের গুলি কোনো কাঠের তক্তার মধ্যে 0.56 m প্রবেশের পর এর অর্ধেক বেগ হারায়। গুলিটি তক্তার মধ্যে আরও কত দূর প্রবেশ করতে পারবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.28 m",
+        "b": "0.187 m",
+        "c": "0.56 m",
+        "d": "0.747 m"
+      },
+      "answer": "b",
+      "explanation": "অর্ধেক বেগ হারানোর পর আরও প্রবেশ করবে S = S₁/3 = 0.56/3 = 0.187 মিটার।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "একটি বন্দুকের গুলি কোনো কাঠের তক্তার মধ্যে 0.56 m প্রবেশের পর এর অর্ধেক বেগ হারায়, গুলিটি তক্তার মধ্যে আরও প্রবেশ করতে পারবে → S = S₁/3 = 0.56/3 = 0.187 মিটার। [MAT: 18-19]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_74",
+      "type": "single",
+      "question": "একটি বস্তু 4.9 ms⁻¹ বেগে খাড়া উপরের দিকে নিক্ষিপ্ত হলে এটি কত সময় শূন্যে অবস্থান করবে? (g = 9.8 ms⁻²)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2 s",
+        "b": "0.25 s",
+        "c": "0.5 s",
+        "d": "1 s"
+      },
+      "answer": "d",
+      "explanation": "T = (2v₀)/g = (2 × 4.9)/9.8 = 1 s।",
+      "exam_tags": [
+        "MAT: 24-25",
+        "MAT: 15-16",
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "একটি বস্তু 4.9 ms⁻¹ বেগে খাড়া উপরের দিকে নিক্ষিপ্ত হলে এটি শূন্যে অবস্থান করবে → T = (2v₀)/g = (2×4.9)/9.8 = 1 sec. [MAT: 24-25, 15-16; DAT: 24-25]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_75",
+      "type": "single",
+      "question": "একটি চাকার ব্যাস 1 মিটার। এটি প্রতি মিনিটে 30 বার ঘুরলে এর প্রান্তের রৈখিক বেগ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "30π ms⁻¹",
+        "b": "(π/2) ms⁻¹",
+        "c": "π ms⁻¹",
+        "d": "(π/4) ms⁻¹"
+      },
+      "answer": "b",
+      "explanation": "v = ωr = (2πN/t) × r = (2π × 30/60) × ½ = (π/2) ms⁻¹।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "একটি চাকার ব্যাস 1 মিটার। এটি প্রতি মিনিটে 30 বার ঘুরলে এর প্রান্তের রৈখিক বেগ হবে → v = ωr = (2πN)/t × r = (2π×30)/60 × 1/2 = (π/2) ms⁻¹. [DAT: 19-20]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_76",
+      "type": "single",
+      "question": "1 m লম্বা একটি সুতার এক প্রান্ত একটি স্ট্যান্ডে আটকানো এবং অপর প্রান্তে 100 gm ভর ঝুলানো আছে। সুতাটি প্রতি সেকেন্ডে লম্ব অক্ষের সাপেক্ষে 2/π বার ঘূর্ণন সম্পন্ন করলে ভরটির রৈখিক বেগ কত? (g = 9.8 ms⁻²)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "(2/π) ms⁻¹",
+        "b": "8 ms⁻¹",
+        "c": "4 ms⁻¹",
+        "d": "2 ms⁻¹"
+      },
+      "answer": "c",
+      "explanation": "v = ωr = (2πN/T) × r = (2π × 2/π)/1 × 1 = 4 ms⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "1 m লম্বা একটি সুতার এক প্রান্ত একটি স্ট্যান্ডে আটকানো আছে এবং অপর প্রান্তে 100 gm এর একটি ভর ঝুলানো আছে। সুতাটি প্রতি সেকেন্ডে অপর প্রান্তের লম্ব অক্ষের সাপেক্ষে 2/π বার ঘূর্ণন সম্পন্ন করে। ভরটির রৈখিক বেগ (g = 9.8 ms⁻²) → v = ωr = (2πN)/T × r = (2π × (2/π))/1 × 1 = 4 ms⁻¹.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_77",
+      "type": "single",
+      "question": "বৃত্তাকার পথে 72 kmh⁻¹ সমদ্রুতিতে চলমান কোনো গাড়ির কেন্দ্রমুখী ত্বরণ 4 ms⁻² হলে বৃত্তাকার পথের ব্যাসার্ধ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "100 m",
+        "b": "5 m",
+        "c": "50 m",
+        "d": "1296 m"
+      },
+      "answer": "a",
+      "explanation": "v = (72 × 1000)/3600 = 20 ms⁻¹; a = v²/r ⇒ r = v²/a = (20)²/4 = 100 m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "বৃত্তাকার পথে 72 kmh⁻¹ সমদ্রুতিতে চলমান কোনো গাড়ির কেন্দ্রমুখী ত্বরণ 4 ms⁻² হলে বৃত্তাকার পথের ব্যাসার্ধ → r = v²/a = (20)²/4 = 100 m. (v = (72×1000)/3600 = 20 ms⁻¹; a = v²/r).",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_78",
+      "type": "single",
+      "question": "একটি বস্তুকে অনুভূমিকের সাথে 45° কোণে 9.8 ms⁻¹ বেগে নিক্ষেপ করলে এটির অতিক্রান্ত অনুভূমিক দূরত্ব কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "96.04 m",
+        "b": "19.6 m",
+        "c": "4.9 m",
+        "d": "9.8 m"
+      },
+      "answer": "d",
+      "explanation": "R = (v₀²sin2θ)/g = ((9.8)² × sin90°)/9.8 = 9.8 মিটার।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "একটি বস্তুকে আনুভূমিকের সাথে 45° কোণে 9.8 ms⁻¹ বেগে নিক্ষেপ করলে এটির অতিক্রান্ত দূরত্ব হবে → R = (v₀²sin2θ)/g = ((9.8)²×sin2×45°)/9.8 = 9.8 মিটার। [MAT: 16-17]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_79",
+      "type": "single",
+      "question": "মুক্তভাবে পড়ন্ত কোনো বস্তুর 1 s, 2 s ও 3 s-এ অতিক্রান্ত দূরত্বের অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 : 2 : 3",
+        "b": "1 : 3 : 5",
+        "c": "1 : 4 : 9",
+        "d": "1 : 8 : 27"
+      },
+      "answer": "c",
+      "explanation": "গ্যালিলিওর ৩য় সূত্রানুযায়ী S ∝ t² ∴ S₁ : S₂ : S₃ = (1)² : (2)² : (3)² = 1 : 4 : 9।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "মুক্তভাবে পড়ন্ত কোনো বস্তুর 1s, 2s, 3s -এ অতিক্রান্ত দূরত্বের অনুপাত → গ্যালিলিও ৩য় সূত্রানুযায়ী, S ∝ t² ∴ S₁:S₂:S₃ = (1)²:(2)²:(3)² = 1:4:9.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_80",
+      "type": "single",
+      "question": "একটি বুলেট সোজা উপরে নিক্ষেপ হওয়ার 10 s পর তার প্রারম্ভিক বিন্দুতে ফিরে আসে। বায়ুর বাধা উপেক্ষা করলে বুলেটের প্রারম্ভিক বেগ কত? (g = 9.8 ms⁻²)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "9.8 ms⁻¹",
+        "b": "49 ms⁻¹",
+        "c": "24.5 ms⁻¹",
+        "d": "98 ms⁻¹"
+      },
+      "answer": "b",
+      "explanation": "T = (2u)/g ⇒ 10 = (2 × u)/9.8 ⇒ u = 49 ms⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "একটি বুলেট সোজা উপরে নিক্ষেপ হওয়ার 10 s পর তার প্রারম্ভিক বিন্দুতে ফিরে আসে। বায়ুর বাধা উপেক্ষা করলে বুলেটের প্রারম্ভিক গতি → T = (2u)/g ⇒ 10 = (2×u)/9.8 ⇒ u = 49 ms⁻¹.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_T01",
+      "type": "single",
+      "question": "কোনো বস্তুর গড় বেগ শূন্য হলে—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গড় দ্রুতি শূন্য নাও হতে পারে",
+        "b": "অতিক্রান্ত দূরত্ব অবশ্যই শূন্য হবে",
+        "c": "গড় দ্রুতি অবশ্যই শূন্য হবে",
+        "d": "গড় দ্রুতি অবশ্যই ঋণাত্মক হবে"
+      },
+      "answer": "a",
+      "explanation": "কোনো বস্তুর গড় বেগ শূন্য হলেও গড় দ্রুতি শূন্য নাও হতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "কোনো বস্তুর গড় বেগ শূন্য হলেও গড়দ্রুতি শূন্য নাও হতে পারে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_T02",
+      "type": "multiple_completion",
+      "question": "প্রাসের গতিপথের সর্বোচ্চ বিন্দুতে—",
+      "statements": [
+        "i. স্থিতিশক্তি সর্বাধিক হয়",
+        "ii. বেগ সর্বাধিক হয়",
+        "iii. গতিশক্তি সর্বনিম্ন হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "প্রাসের গতিপথের সর্বোচ্চ বিন্দুতে স্থিতিশক্তি সর্বাধিক হয়, কিন্তু গতিশক্তি ও বেগ সর্বনিম্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "প্রাসের ক্ষেত্রে, গতিপথের সর্বোচ্চ বিন্দুতে প্রাসের স্থিতিশক্তি সর্বাধিক হয়, কিন্তু গতিশক্তি ও বেগ সর্বনিম্ন হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_T03",
+      "type": "multiple_completion",
+      "question": "কৌণিক বেগের প্রচলিত একক—",
+      "statements": [
+        "i. rads⁻¹",
+        "ii. rpm",
+        "iii. rads⁻²"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "কৌণিক বেগের প্রচলিত একক rads⁻¹; কিন্তু যন্ত্রবিদ্যা বা ইঞ্জিনিয়ারিং বিদ্যায় প্রচলিত একক rev/min বা rpm। rads⁻² কৌণিক ত্বরণের একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "কৌণিক বেগের প্রচলিত একক rads⁻¹; কিন্তু, যন্ত্রবিদ্যা বা ইঞ্জিনিয়ারিং বিদ্যায় প্রচলিত একক rev/min বা rpm.",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_T04",
+      "type": "multiple_completion",
+      "question": "সুষম বৃত্তীয় গতির ক্ষেত্রে—",
+      "statements": [
+        "i. কৌণিক ত্বরণ শূন্য",
+        "ii. কেন্দ্রমুখী ত্বরণ শূন্য",
+        "iii. কেন্দ্রমুখী ত্বরণ দ্বারা কৃতকাজ শূন্য"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সুষম বৃত্তীয় গতিতে সমদ্রুতি, সমকৌণিক বেগ ও কেন্দ্রমুখী ত্বরণ বিদ্যমান; কিন্তু কৌণিক ত্বরণ শূন্য ও কেন্দ্রমুখী ত্বরণ দ্বারা কৃতকাজ শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "সুষম বৃত্তীয় গতির ক্ষেত্রে, সমদ্রুতি ও সমকৌণিক বেগ বিদ্যমান; কেন্দ্রমুখী ত্বরণ রয়েছে। কিন্তু, কৌণিক ত্বরণ → শূন্য ও কেন্দ্রমুখী ত্বরণ দ্বারা কৃতকাজ → শূন্য।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch03_T05",
+      "type": "single",
+      "question": "খাড়াভাবে নিক্ষিপ্ত বস্তুর গতিপথ কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উপবৃত্তাকার",
+        "b": "বৃত্তাকার",
+        "c": "Parabolic",
+        "d": "সরলরৈখিক"
+      },
+      "answer": "d",
+      "explanation": "খাড়াভাবে নিক্ষিপ্ত বস্তুর গতিপথ সরলরৈখিক হলেও অনুভূমিকভাবে নিক্ষিপ্ত বস্তু প্রক্ষেপকের গতিপথ Parabolic।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 8,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "খাড়াভাবে নিক্ষিপ্ত বস্তুর গতিপথ সরলরৈখিক হলেও অনুভূমিকভাবে নিক্ষিপ্ত বস্তু প্রক্ষেপকের গতিপথ Parabolic.",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

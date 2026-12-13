@@ -1,0 +1,3211 @@
+{
+  "chapter_id": "paper1_ch08",
+  "subject_id": "physics",
+  "subject_name": "পদার্থবিজ্ঞান",
+  "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+  "chapter_no": 8,
+  "chapter_title": "পর্যাবৃত্ত গতি",
+  "reference_book": "ইসহাক স্যার",
+  "questions": [
+    {
+      "id": "physics_paper1_ch08_01",
+      "type": "multiple_completion",
+      "question": "সরল দোলকের সাহায্যে নির্ণয় করা যায়—",
+      "statements": [
+        "i. অভিকর্ষজ ত্বরণ",
+        "ii. পাহাড়ের উচ্চতা",
+        "iii. সময়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "সরল দোলকের সাহায্যে অভিকর্ষজ ত্বরণ, পাহাড়ের উচ্চতা ও সময় নির্ণয় করা যায়।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "সরল দোলকের সাহায্যে নির্ণয় করা যায় → অভিকর্ষজ ত্বরণ, পাহাড়ের উচ্চতা, সময়। [MAT: 25-26]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_02",
+      "type": "single",
+      "question": "পর্যায়ক্রম প্রধানত কত ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তিন ধরনের",
+        "b": "পাঁচ ধরনের",
+        "c": "দুই ধরনের",
+        "d": "চার ধরনের"
+      },
+      "answer": "c",
+      "explanation": "পর্যায়ক্রম প্রধানত দুই ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "পর্যায়ক্রম প্রধানত → দুই ধরনের।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_03",
+      "type": "single",
+      "question": "গ্রহ-উপগ্রহের গতি কোন ধরনের গতি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পর্যাবৃত্ত গতি",
+        "b": "স্পন্দন গতি",
+        "c": "সরলরৈখিক গতি",
+        "d": "সরল ছন্দিত গতি"
+      },
+      "answer": "a",
+      "explanation": "গ্রহ-উপগ্রহের গতি পর্যাবৃত্ত গতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "গ্রহ-উপগ্রহের গতি → পর্যাবৃত্ত গতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_04",
+      "type": "single",
+      "question": "কম্পমান সুরশলাকার গতি কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃত্তাকার",
+        "b": "সরলরৈখিক",
+        "c": "উপবৃত্তাকার",
+        "d": "পরাবৃত্তাকার"
+      },
+      "answer": "b",
+      "explanation": "কম্পমান সুরশলাকার গতি সরলরৈখিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "কম্পমান সুর শলাকার গতি → সরলরৈখিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_05",
+      "type": "single",
+      "question": "পৃথিবীর বার্ষিক গতি কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সরলরৈখিক",
+        "b": "উপবৃত্তাকার",
+        "c": "বৃত্তাকার",
+        "d": "পরাবৃত্তাকার"
+      },
+      "answer": "b",
+      "explanation": "পৃথিবীর বার্ষিক গতি উপবৃত্তাকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "পৃথিবীর বার্ষিক গতি → উপবৃত্তাকার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_06",
+      "type": "single",
+      "question": "নিচের কোনটি দোলন গতির উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঘড়ির কাঁটার গতি",
+        "b": "পৃথিবীর বার্ষিক গতি",
+        "c": "গ্রহ-উপগ্রহের গতি",
+        "d": "সুরশলাকার গতি"
+      },
+      "answer": "d",
+      "explanation": "সুরশলাকার গতি দোলন গতির উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "দোলন গতি → সুরশলাকার গতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_07",
+      "type": "single",
+      "question": "আমাদের দেশে AC বিদ্যুৎ প্রবাহ কত সময় পরপর একই মান গ্রহণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.02 s",
+        "b": "0.2 s",
+        "c": "0.01 s",
+        "d": "0.05 s"
+      },
+      "answer": "a",
+      "explanation": "আমাদের দেশে AC বিদ্যুৎ প্রবাহ প্রতি 0.02 s পরপর একই মান গ্রহণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "AC বিদ্যুৎ প্রবাহ আমাদের দেশে একই মান গ্রহণ করে প্রতি → 0.02 s. পরপর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_08",
+      "type": "single",
+      "question": "একটি ঘড়ির সেকেন্ডের কাঁটার কৌণিক কম্পাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.17 rev/s",
+        "b": "0.0017 rev/s",
+        "c": "0.017 rev/s",
+        "d": "0.5 rev/s"
+      },
+      "answer": "c",
+      "explanation": "ঘড়ির সেকেন্ডের কাঁটার কৌণিক কম্পাঙ্ক 0.017 rev/s।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "একটি ঘড়ির সেকেন্ডের কাঁটার কৌণিক কম্পাঙ্ক → 0.017 rev/s.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_09",
+      "type": "single",
+      "question": "সময় বা কাল ব্যবধানে যে পুনরাবৃত্তি ঘটে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কালিক পর্যায়ক্রম",
+        "b": "স্পন্দন গতি",
+        "c": "সরল ছন্দিত গতি",
+        "d": "স্থানিক পর্যায়ক্রম"
+      },
+      "answer": "a",
+      "explanation": "সময় বা কাল ব্যবধানে যে পুনরাবৃত্তি ঘটে তাকে কালিক পর্যায়ক্রম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "সময় বা কাল ব্যবধানে যে পুনরাবৃত্তি ঘটে → কালিক পর্যায়ক্রম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_10",
+      "type": "single",
+      "question": "সরল দোলকের সাম্যাবস্থায় কোনটি সর্বোচ্চ হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থিতিশক্তি",
+        "b": "ত্বরণ",
+        "c": "সরণ",
+        "d": "বেগ"
+      },
+      "answer": "d",
+      "explanation": "সরল দোলকের সাম্যাবস্থায় বেগ সর্বোচ্চ হয়।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "সরল দোলকের সাম্যবস্থায় সর্বোচ্চ হয় → বেগ। [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_11",
+      "type": "single",
+      "question": "পর্যায়কাল (T) ও বল ধ্রুবকের (K) মধ্যে সম্পর্ক সূচক সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T ∝ K",
+        "b": "T ∝ 1/√K",
+        "c": "T ∝ √K",
+        "d": "T ∝ 1/K"
+      },
+      "answer": "b",
+      "explanation": "পর্যায়কাল বল ধ্রুবকের বর্গমূলের ব্যস্তানুপাতিক, অর্থাৎ T ∝ 1/√K।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "পর্যায়কাল ও বল ধ্রুবকের মধ্যে সম্পর্ক সূচক সমীকরণ → T ∝ 1/√K. [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_12",
+      "type": "multiple_completion",
+      "question": "সরল ছন্দিত গতির বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. গতি পর্যাবৃত্ত হবে",
+        "ii. বল সর্বদা সাম্যাবস্থার দিকে ক্রিয়া করে",
+        "iii. ত্বরণ সরণের ব্যস্তানুপাতিক হবে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সরল ছন্দিত গতি পর্যাবৃত্ত ও দোলনগতি এবং বল সর্বদা সাম্যাবস্থার দিকে ক্রিয়া করে; ত্বরণ সরণের সমানুপাতিক, ব্যস্তানুপাতিক নয়।",
+      "exam_tags": [
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "সরল ছন্দিত গতির বৈশিষ্ট্য → গতি পর্যাবৃত্ত হবে; বল সর্বদা সাম্যাবস্থার দিকে ক্রিয়া করে; গতি দোলনগতি হবে। [MAT: 12-13]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_13",
+      "type": "single",
+      "question": "সরল ছন্দিত গতির প্রত্যায়নী বলের ক্ষেত্রে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সরণের বর্গের সমানুপাতিক হয়",
+        "b": "সরণের ব্যস্তানুপাতিক হয়",
+        "c": "নিউটনের গতিসূত্র মেনে চলে",
+        "d": "সাম্যাবস্থা থেকে দূরে ক্রিয়া করে"
+      },
+      "answer": "c",
+      "explanation": "সরল ছন্দিত গতির প্রত্যায়নী বল নিউটনের গতিসূত্র মেনে চলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "সরল ছন্দিত গতির প্রত্যায়নী বলের ক্ষেত্রে সঠিক → নিউটনের গতিসূত্র মেনে চলে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_14",
+      "type": "single",
+      "question": "সরল ছন্দিত গতিসম্পন্ন কোনো কণার ত্বরণ কোন রাশির সমানুপাতিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেগ",
+        "b": "সময়",
+        "c": "ভর",
+        "d": "সরণ"
+      },
+      "answer": "d",
+      "explanation": "সরল ছন্দিত গতিসম্পন্ন কণার ত্বরণ সরণের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "সরল ছন্দিত গতিসম্পন্ন কোনো কণার ত্বরণ যে রাশিটির সমানুপাতিক → সরণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_15",
+      "type": "multiple_completion",
+      "question": "সরল ছন্দিত গতিসম্পন্ন কোনো কণার ক্ষেত্রে—",
+      "statements": [
+        "i. ত্বরণ সরণের বর্গের সমানুপাতিক",
+        "ii. ত্বরণ সরণের সমানুপাতিক",
+        "iii. x = 0 অবস্থানে ত্বরণ সর্বনিম্ন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সরল ছন্দিত গতিসম্পন্ন কণার ত্বরণ ও সরণের সম্পর্ক সমানুপাতিক এবং x = 0 অবস্থানে ত্বরণ সর্বনিম্ন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "সরল ছন্দিত গতি সম্পন্ন কোনো কণার ত্বরণ ও এর সরণের মধ্যে সম্পর্ক হলো → সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_16",
+      "type": "single",
+      "question": "সরল ছন্দিত গতির ক্ষেত্রে ত্বরণের সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "a = Aω² cos ωt",
+        "b": "a = -Aω² sin ωt",
+        "c": "a = -Aω sin ωt",
+        "d": "a = Aω cos ωt"
+      },
+      "answer": "b",
+      "explanation": "সরল ছন্দিত গতির ত্বরণ a = -Aω² sin ωt।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "সরল ছন্দিত গতির ক্ষেত্রে ত্বরণের সমীকরণ → a = -Aω² sin ωt.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_17",
+      "type": "single",
+      "question": "ভর m ও বল ধ্রুবক k হলে সরল ছন্দিত স্পন্দনের পর্যায়কাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T = 2π√(k/m)",
+        "b": "T = π√(m/k)",
+        "c": "T = 2π(m/k)",
+        "d": "T = 2π√(m/k)"
+      },
+      "answer": "d",
+      "explanation": "T = 2π√(m/k); অর্থাৎ পর্যায়কাল বল ধ্রুবকের বর্গমূলের ব্যস্তানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "পর্যায়কাল ও বল ধ্রুবকের জন্য → T = 2π√(m/k) অর্থাৎ পর্যায়কাল বল ধ্রুবকের বর্গমূলের ব্যস্তানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_18",
+      "type": "multiple_completion",
+      "question": "দশা বলতে বুঝায় কণার—",
+      "statements": [
+        "i. অবস্থান",
+        "ii. ভর",
+        "iii. ত্বরণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "দশা বলতে কণার অবস্থান, বেগ ও ত্বরণ বুঝায়; ভর নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "দশা বলতে বুঝায় → অবস্থান, বেগ, ত্বরণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_19",
+      "type": "single",
+      "question": "সরল ছন্দিত স্পন্দনশীল কণার সর্বোচ্চ অবস্থান ও সাম্যাবস্থার মধ্যে দশা পার্থক্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "π/2",
+        "b": "2π",
+        "c": "3π/2",
+        "d": "π"
+      },
+      "answer": "a",
+      "explanation": "সর্বোচ্চ অবস্থান ও সাম্যাবস্থার মধ্যে দশা পার্থক্য π/2।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "সরল ছন্দিত স্পন্দনশীল কণার সর্বোচ্চ অবস্থান ও সাম্যাবস্থার মধ্যে দশা পার্থক্য → π/2.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_20",
+      "type": "single",
+      "question": "সরল ছন্দিত কণার সর্বনিম্ন অবস্থান এবং সাম্যাবস্থার দশা পার্থক্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "π/2",
+        "b": "2π",
+        "c": "3π/2",
+        "d": "π"
+      },
+      "answer": "c",
+      "explanation": "সর্বনিম্ন অবস্থান এবং সাম্যাবস্থার দশা পার্থক্য 3π/2।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "সরল ছন্দিত কণার সর্বনিম্ন অবস্থান এবং সাম্যাবস্থার দশা পার্থক্য হচ্ছে → 3π/2 .",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_21",
+      "type": "single",
+      "question": "শূন্য দশার সমতুল্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3π/2",
+        "b": "π",
+        "c": "2π",
+        "d": "π/2"
+      },
+      "answer": "c",
+      "explanation": "শূন্য দশার সমতুল্য দশা 2π।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "শূন্য দশার সমতুল্য → 2π.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_22",
+      "type": "single",
+      "question": "সরল ছন্দিত স্পন্দনরত কোনো কণার গতি সরণের সর্বোচ্চ অবস্থান থেকে শুরু হলে আদি দশা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3π/2",
+        "b": "0",
+        "c": "π",
+        "d": "π/2"
+      },
+      "answer": "d",
+      "explanation": "গতি সরণের সর্বোচ্চ অবস্থান থেকে শুরু হলে আদি দশা π/2।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "সরল ছন্দিত স্পন্দনরত কোনো কণার গতি সরণের সর্বোচ্চ অবস্থান থেকে শুরু হলে, আদি দশা → π/2.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_23",
+      "type": "single",
+      "question": "সরল দোলগতিসম্পন্ন কোনো বস্তুর সর্বোচ্চ গতিশক্তির সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "E_max = (1/2) mω²a²",
+        "b": "E_max = (1/2) mωa²",
+        "c": "E_max = mω²a²",
+        "d": "E_max = (1/2) mω²a"
+      },
+      "answer": "a",
+      "explanation": "সর্বোচ্চ গতিশক্তি E_max = (1/2) mω²a²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "সরল দোলগতিসম্পন্ন কোনো বস্তুর সর্বোচ্চ গতিশক্তির সমীকরণ → E_max = 1/2 mω²a².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_24",
+      "type": "single",
+      "question": "একটি সরল দোলগতিসম্পন্ন বস্তুকণার ভর m এবং কৌণিক কম্পাঙ্ক ω হলে বল ধ্রুবক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "mω",
+        "b": "mω²",
+        "c": "ω²/m",
+        "d": "m/ω²"
+      },
+      "answer": "b",
+      "explanation": "বল ধ্রুবক k = mω²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "একটি সরল দোলগতিসম্পন্ন বস্তুকণার ভর m এবং কম্পাঙ্ক ω হলে বল ধ্রুবকটি হবে → mω².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_25",
+      "type": "multiple_completion",
+      "question": "স্পন্দন গতি বা দোলন গতির উদাহরণ—",
+      "statements": [
+        "i. সুরশলাকার গতি",
+        "ii. গিটারের তারের গতি",
+        "iii. পৃথিবীর বার্ষিক গতি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সুরশলাকার গতি, শব্দ সঞ্চালনে বায়ু কণার স্পন্দন, সরল দোলকের গতি ও গিটারের তারের গতি স্পন্দন গতির উদাহরণ; পৃথিবীর বার্ষিক গতি উপবৃত্তাকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "স্পন্দন গতি/দোলন গতির উদাহরণ → সুরশলাকার গতি, শব্দ সঞ্চালনের সময় বায়ু কণার স্পন্দন, সরল দোলকের গতি, গিটারের তারের গতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_26",
+      "type": "single",
+      "question": "সরল ছন্দিত স্পন্দনরত বস্তুকণার বিস্তার A ও সরণ x হলে কোন অবস্থানে ত্বরণ সর্বনিম্ন হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "x = A/√2",
+        "b": "x = 0",
+        "c": "x = A",
+        "d": "x = A/2"
+      },
+      "answer": "b",
+      "explanation": "x = 0 অর্থাৎ সাম্যাবস্থানে ত্বরণ সর্বনিম্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "সরল ছন্দিত স্পন্দনরত বস্তুকণার বিস্তার A ও সরণ x হলে ত্বরণ সর্বনিম্ন হবে → x = 0 অবস্থানে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_27",
+      "type": "single",
+      "question": "ছন্দিত গতি একটি বিশেষ ধরনের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃত্তাকার গতি",
+        "b": "ঘূর্ণন গতি",
+        "c": "চলন গতি",
+        "d": "দোলনগতি"
+      },
+      "answer": "d",
+      "explanation": "ছন্দিত গতি একটি বিশেষ ধরনের দোলনগতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "ছন্দিত গতি একটি বিশেষ ধরনের → দোলনগতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_28",
+      "type": "multiple_completion",
+      "question": "সরল ছন্দিত স্পন্দনের ক্ষেত্রে সরণের উপর নির্ভর করে—",
+      "statements": [
+        "i. বেগ",
+        "ii. ভর",
+        "iii. ত্বরণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সরল ছন্দিত স্পন্দনের ক্ষেত্রে বেগ ও ত্বরণ সরণের উপর নির্ভর করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "সরল ছন্দিত স্পন্দনের ক্ষেত্রে বেগ ও ত্বরণ নির্ভর করে → সরণের উপর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_29",
+      "type": "single",
+      "question": "একটি সরল দোলনসম্পন্ন কণার সমীকরণ x = A sin ωt হলে কণার প্রাথমিক অবস্থান কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিস্তারের অর্ধেক দূরত্বে",
+        "b": "ঋণাত্মক সর্বোচ্চ অবস্থানে",
+        "c": "মধ্যবিন্দুতে",
+        "d": "ধনাত্মক সর্বোচ্চ অবস্থানে"
+      },
+      "answer": "c",
+      "explanation": "t = 0 হলে x = 0, অর্থাৎ কণাটি প্রাথমিকভাবে মধ্যবিন্দুতে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "একটি সরল দোলনসম্পন্ন কণার সমীকরণ x = A sin ωt হলে, কণার প্রাথমিক অবস্থান → মধ্যবিন্দুতে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_30",
+      "type": "multiple_completion",
+      "question": "সরল ছন্দিত স্পন্দনের ক্ষেত্রে কণার সরণ বৃদ্ধির সাথে সাথে—",
+      "statements": [
+        "i. বেগ বাড়তে থাকে",
+        "ii. বেগ কমতে থাকে",
+        "iii. ত্বরণ বাড়তে থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সরণ বৃদ্ধির সাথে সাথে বেগ কমতে থাকে; ত্বরণ সরণের সমানুপাতিক বলে ত্বরণ বাড়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "সরল ছন্দিত স্পন্দনের ক্ষেত্রে কণার সরণ বৃদ্ধির সাথে সাথে বেগ → কমতে থাকে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_31",
+      "type": "single",
+      "question": "কম্পাঙ্ক n হলে পর্যায়কাল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2π/n",
+        "b": "2πn",
+        "c": "n",
+        "d": "1/n"
+      },
+      "answer": "d",
+      "explanation": "পর্যায়কাল T = 1/n।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "কম্পাঙ্ক n হলে পর্যায়কাল → 1/n.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_32",
+      "type": "single",
+      "question": "কোনো কম্পমান বস্তু একক সময়ে যতগুলো পূর্ণ দোলন দেয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কম্পাঙ্ক",
+        "b": "পর্যায়কাল",
+        "c": "দশা",
+        "d": "বিস্তার"
+      },
+      "answer": "a",
+      "explanation": "একক সময়ে সম্পন্ন পূর্ণ দোলন সংখ্যাকে কম্পাঙ্ক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "কোনো কম্পমান বস্তু একক সময়ে যতগুলো পূর্ণ দোলন দেয় তাকে বলে → কম্পাঙ্ক",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_33",
+      "type": "single",
+      "question": "কৌণিক কম্পাঙ্ককে কোন প্রতীক দ্বারা প্রকাশ করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "δ",
+        "b": "ω",
+        "c": "T",
+        "d": "n"
+      },
+      "answer": "b",
+      "explanation": "কৌণিক কম্পাঙ্ককে ω দ্বারা প্রকাশ করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "কৌণিক কম্পাঙ্ককে প্রকাশ করা হয় → ω দ্বারা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_34",
+      "type": "single",
+      "question": "কৌণিক কম্পাঙ্কের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Nm⁻¹",
+        "b": "rad",
+        "c": "s",
+        "d": "rads⁻¹"
+      },
+      "answer": "d",
+      "explanation": "কৌণিক কম্পাঙ্কের একক rads⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "কৌণিক কম্পাঙ্কের একক → rads⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_35",
+      "type": "single",
+      "question": "সরল দোলন গতিসম্পন্ন বস্তুকণার সরণ x হলে স্থিতিশক্তির সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "P.E = (1/2) mω²A²",
+        "b": "P.E = mω²x²",
+        "c": "P.E = (1/2) mω²x²",
+        "d": "P.E = (1/2) mωx²"
+      },
+      "answer": "c",
+      "explanation": "স্থিতিশক্তি P.E = (1/2) mω²x²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "সরল দোলন গতি সম্পন্ন বস্তুকণার স্থিতিশক্তির সমীকরণ → P. E = 1/2 mω²x².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_36",
+      "type": "single",
+      "question": "সরল ছন্দিত স্পন্দনে m ভরের বস্তু ঝুলালে স্প্রিংয়ের দৈর্ঘ্য l বৃদ্ধি পেলে স্প্রিং ধ্রুবক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "k = mg/l",
+        "b": "k = l/(mg)",
+        "c": "k = mgl",
+        "d": "k = mg/l²"
+      },
+      "answer": "a",
+      "explanation": "স্প্রিং ধ্রুবক k = mg/l।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "সরল ছন্দিত গতি বা স্পন্দন এর ক্ষেত্রে স্প্রিং এর ধ্রুবক → k = mg/l.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_37",
+      "type": "single",
+      "question": "সরল ছন্দিত স্পন্দনের কম্পাঙ্কের রাশিমালা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "n = 2π √(m/K)",
+        "b": "n = 1/(2π) √(K/m)",
+        "c": "n = 2π √(K/m)",
+        "d": "n = 1/(2π) √(m/K)"
+      },
+      "answer": "b",
+      "explanation": "সরল ছন্দিত স্পন্দনের কম্পাঙ্ক n = 1/(2π) √(K/m)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "সরল ছন্দিত স্পন্দনের কম্পাঙ্কের রাশিমালা হলো → n = 1/(2π) √(K/m).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_38",
+      "type": "single",
+      "question": "স্প্রিং ধ্রুবকের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Nm⁻¹",
+        "b": "N",
+        "c": "Nm",
+        "d": "Nm⁻²"
+      },
+      "answer": "a",
+      "explanation": "স্প্রিং ধ্রুবকের একক Nm⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "স্প্রিং ধ্রুবকের একক → Nm⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_39",
+      "type": "single",
+      "question": "k₁ ও k₂ বল ধ্রুবকের দুটি স্প্রিংকে সমান্তরাল সমবায়ে সংযুক্ত করে m ভর ঝুলালে দোলনকাল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2π√(m(k₁+k₂)/(k₁k₂))",
+        "b": "2π√((k₁+k₂)/m)",
+        "c": "π√(m/(k₁+k₂))",
+        "d": "2π√(m/(k₁+k₂))"
+      },
+      "answer": "d",
+      "explanation": "সমান্তরাল সমবায়ে তুল্য বল ধ্রুবক k₁+k₂, তাই দোলনকাল 2π√(m/(k₁+k₂))।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "দুটি স্প্রিংকে সমান্তরাল সমবায়ে সংযুক্ত করলে এটির দোলনকাল → 2π√(m/(k₁+k₂)).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_40",
+      "type": "single",
+      "question": "কৌণিক কম্পাঙ্ক রৈখিক কম্পাঙ্কের কত গুণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4π গুণ",
+        "b": "1/(2π) গুণ",
+        "c": "2π গুণ",
+        "d": "π গুণ"
+      },
+      "answer": "c",
+      "explanation": "কৌণিক কম্পাঙ্ক রৈখিক কম্পাঙ্কের 2π গুণ (ω = 2πn)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "কৌণিক কম্পাঙ্ক রৈখিক কম্পাঙ্কের → 2π গুণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_41",
+      "type": "single",
+      "question": "সরল দোলন গতিতে কত সময় ব্যবধানে সরণের মান একই হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2π√(k/m)",
+        "b": "π√(m/k)",
+        "c": "2π√(m/k)",
+        "d": "√(m/k)"
+      },
+      "answer": "c",
+      "explanation": "সরল দোলন গতিতে 2π√(m/k) সময় পরপর সরণের মান একই হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "সরল দোলন গতিতে যে সময়ের ব্যবধানে সরণের মান একই হয় → 2π√(m/k).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_42",
+      "type": "single",
+      "question": "সরল দোলন গতিসম্পন্ন কণার কম্পাঙ্ক বল ধ্রুবকের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমানুপাতিক",
+        "b": "বর্গমূলের সমানুপাতিক",
+        "c": "বর্গমূলের ব্যস্তানুপাতিক",
+        "d": "বর্গের সমানুপাতিক"
+      },
+      "answer": "b",
+      "explanation": "ω = √(k/m), তাই কম্পাঙ্ক বল ধ্রুবকের বর্গমূলের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "সরল দোলন গতিসম্পন্ন কণার কম্পাঙ্ক-এর (কম্পাঙ্ক ও বল ধ্রুবকের জন্য, ω = √(k/m)) বল ধ্রুবকের → বর্গমূলের সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_43",
+      "type": "multiple_completion",
+      "question": "সরল দোলন গতিসম্পন্ন কোনো কণা যখন সাম্যাবস্থা অতিক্রম করে তখন এর—",
+      "statements": [
+        "i. ত্বরণ সর্বোচ্চ",
+        "ii. গতিশক্তি সর্বোচ্চ",
+        "iii. বিভব শক্তি সর্বনিম্ন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সাম্যাবস্থা অতিক্রমকালে গতিশক্তি সর্বোচ্চ এবং বিভব শক্তি সর্বনিম্ন; ত্বরণ তখন সর্বনিম্ন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "সরল দোলন গতিসম্পন্ন কোন কণা যখন সাম্যাবস্থা অতিক্রম করে তখন এর → গতিশক্তি সর্বোচ্চ এবং বিভব শক্তি সর্বনিম্ন",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_44",
+      "type": "single",
+      "question": "একটি পূর্ণ কম্পনে T সময়ে দশার পরিবর্তন 2π হলে কৌণিক কম্পাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ω = π/T",
+        "b": "ω = T/(2π)",
+        "c": "ω = 2πT",
+        "d": "ω = 2π/T"
+      },
+      "answer": "d",
+      "explanation": "কৌণিক কম্পাঙ্ক ω = 2π/T।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "একটি পূর্ণ কম্পনে T সময়ে দশার পরিবর্তন 2π হলে কৌণিক কম্পাঙ্ক → ω = 2π/T.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_45",
+      "type": "single",
+      "question": "সরল ছন্দিত কণার সরণ কত সময় পরপর পুনরাবৃত্তি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2π/ω",
+        "b": "π/ω",
+        "c": "ω/(2π)",
+        "d": "2πω"
+      },
+      "answer": "a",
+      "explanation": "সরল ছন্দিত কণার সরণ 2π/ω সময় পর পুনরাবৃত্তি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "সরল ছন্দিত কণার সরণ পুনরাবৃত্তি হয় → 2π/ω সময় পর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_46",
+      "type": "single",
+      "question": "সরল দোলন গতিসম্পন্ন বস্তুর কোন রাশিটি সময়ের সাথে অপরিবর্তনীয় থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইপক",
+        "b": "বেগ",
+        "c": "ত্বরণ",
+        "d": "সরণ"
+      },
+      "answer": "a",
+      "explanation": "সরল দোলন গতিসম্পন্ন বস্তুর ইপক সময়ের সাথে অপরিবর্তনীয় থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "সরল দোলন গতিসম্পন্ন বস্তুর যে রাশিটি সময়ের সাথে অপরিবর্তনীয় থাকে → ইপক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_47",
+      "type": "multiple_completion",
+      "question": "সরল দোলকের দোলনকাল অসীম হয়—",
+      "statements": [
+        "i. পৃথিবীর কেন্দ্রে নিলে",
+        "ii. মহাশূন্যে নিলে",
+        "iii. চন্দ্রপৃষ্ঠে নিলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "পৃথিবীর কেন্দ্রে ও মহাশূন্যে নীট g = 0 বলে দোলনকাল অসীম; চন্দ্রপৃষ্ঠে দোলনকাল কেবল বাড়ে।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "একটি সরল দোলককে পৃথিবীর কেন্দ্রে নিয়ে গেলে এর দোলনকাল → অসীম হবে। [DAT: 22-23]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_48",
+      "type": "single",
+      "question": "একটি সরল দোলকের সময়কাল দ্বিগুণ করতে হলে এর দৈর্ঘ্য কত গুণ করতে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "16 গুণ",
+        "b": "√2 গুণ",
+        "c": "2 গুণ",
+        "d": "4 গুণ"
+      },
+      "answer": "d",
+      "explanation": "T ∝ √L, তাই সময়কাল দ্বিগুণ করতে দৈর্ঘ্য 4 গুণ করতে হবে।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "একটি সরল দোলকের সময়কাল দ্বিগুণ করতে হলে এর দৈর্ঘ্য অবশ্যই → ৪ গুণ বাড়াতে হবে। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_49",
+      "type": "single",
+      "question": "সরল দোলকের গতি সরল ছন্দিত হতে হলে কৌণিক স্থানচ্যুতি সর্বোচ্চ কত হতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "15°",
+        "b": "4°",
+        "c": "8°",
+        "d": "2°"
+      },
+      "answer": "b",
+      "explanation": "সাধারণ সুরেলা দোলনের জন্য কৌণিক স্থানচ্যুতি 4° এর বেশি হতে পারে না।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "একটি সাধারণ সুরেলা দোলনের (simple harmonic oscillation) জন্য, কৌণিক স্থানচ্যুতি (angular displacement) → 4° এর বেশি হতে পারে না। [MAT: 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_50",
+      "type": "multiple_completion",
+      "question": "সরল দোলক দ্রুত চলে—",
+      "statements": [
+        "i. খনিতে নিলে",
+        "ii. দোলকপিণ্ডের ব্যাস কমালে",
+        "iii. বিষুব থেকে মেরু অঞ্চলে নিলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "দোলকপিণ্ডের ব্যাস কমালে এবং বিষুব থেকে মেরু অঞ্চলে নিলে দোলক দ্রুত চলে; খনিতে নিলে g কমে বলে ধীরে চলে।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "কোনো দোলক পিণ্ডের ব্যাস কমানো হলে → দোলক দ্রুত চলবে। [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_51",
+      "type": "single",
+      "question": "একটি দোলায়মান সেকেন্ড দোলকের ফাঁপা দোলক পিণ্ডকে পারদ দ্বারা অর্ধপূর্ণ করলে দোলকটি—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থেমে যাবে",
+        "b": "ধীরে চলবে",
+        "c": "দ্রুত চলবে",
+        "d": "একই হারে চলবে"
+      },
+      "answer": "b",
+      "explanation": "ফাঁপা পিণ্ড পারদ দ্বারা অর্ধপূর্ণ করলে দোলকটি ধীরে চলবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "একটি দোলায়মান সেকেন্ড দোলকের ফাঁপা দোলক পিণ্ডকে পারদ দ্বারা অর্ধপূর্ণ করলে দোলকটি → ধীরে চলবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_52",
+      "type": "single",
+      "question": "একটি সেকেন্ড দোলকের কার্যকর দৈর্ঘ্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.0993 m",
+        "b": "1.986 m",
+        "c": "9.93 m",
+        "d": "0.993 m"
+      },
+      "answer": "d",
+      "explanation": "সেকেন্ড দোলকের কার্যকর দৈর্ঘ্য 0.993 m।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "একটি সেকেন্ড দোলকের কার্যকর দৈর্ঘ্য → 0.993 m. [DAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_53",
+      "type": "single",
+      "question": "গ্রীষ্মকালে দোলক ঘড়ির ক্ষেত্রে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঘড়ি দ্রুত চলে ও দোলনকাল কমে",
+        "b": "ঘড়ি দ্রুত চলে ও দোলনকাল বাড়ে",
+        "c": "ঘড়ি ধীরে চলে ও দোলনকাল বাড়ে",
+        "d": "ঘড়ি ধীরে চলে ও দোলনকাল কমে"
+      },
+      "answer": "c",
+      "explanation": "গ্রীষ্মকালে তাপমাত্রা বৃদ্ধিতে দোলনকাল বাড়ে, তাই ঘড়ি ধীরে চলে।",
+      "exam_tags": [
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "দোলক ঘড়ির ক্ষেত্রে গ্রীষ্মকালের জন্য সঠিক → ঘড়ি ধীরে চলে অর্থাৎ তাপমাত্রা বৃদ্ধি করলে দোলনকাল বাড়ে। [DAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_54",
+      "type": "single",
+      "question": "সেকেন্ড দোলকের দৈর্ঘ্য L হলে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "L = g/(4π²)",
+        "b": "L = g/π²",
+        "c": "L = π²/g",
+        "d": "L = 4π²g"
+      },
+      "answer": "b",
+      "explanation": "T = 2 s বসিয়ে T = 2π√(L/g) থেকে পাই L = g/π²।",
+      "exam_tags": [
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "সেকেন্ড দোলকের জন্য → L = g/π². [DAT: 10-11]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_55",
+      "type": "single",
+      "question": "সরল দোলকের পর্যায়কালের সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T = 2π√(g/L)",
+        "b": "T = 2π(L/g)",
+        "c": "T = π√(L/g)",
+        "d": "T = 2π√(L/g)"
+      },
+      "answer": "d",
+      "explanation": "সরল দোলকের পর্যায়কাল T = 2π√(L/g)।",
+      "exam_tags": [
+        "MAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "সরল দোলকের পর্যায়কালের সমীকরণ → T = 2π√(L/g) [MAT: 09-10]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_56",
+      "type": "single",
+      "question": "সেকেন্ড দোলকের দৈর্ঘ্য অভিকর্ষজ ত্বরণ g এর—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমানুপাতিক",
+        "b": "ব্যস্তানুপাতিক",
+        "c": "বর্গমূলের সমানুপাতিক",
+        "d": "বর্গের সমানুপাতিক"
+      },
+      "answer": "a",
+      "explanation": "L = g/π², তাই সেকেন্ড দোলকের দৈর্ঘ্য g এর সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "সেকেন্ড দোলকের দৈর্ঘ্য অভিকর্ষজ ত্বরণ 'g' এর → সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_57",
+      "type": "single",
+      "question": "একটি সেকেন্ড দোলক একটি অর্ধদোলন সম্পন্ন করতে কত সময় নেয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 s",
+        "b": "2 s",
+        "c": "4 s",
+        "d": "0.5 s"
+      },
+      "answer": "a",
+      "explanation": "সেকেন্ড দোলকের এক প্রান্ত থেকে অন্য প্রান্তে যেতে অর্থাৎ অর্ধদোলনে 1 s সময় লাগে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "একটি সেকেন্ড দোলকের এক প্রান্ত থেকে অন্য প্রান্তে যেতে /একটি সেকেন্ড দোলক একটি অর্ধদোলন সম্পন্ন করতে সময় লাগে → 1 s.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_58",
+      "type": "single",
+      "question": "সরল দোলকের ববের ভর বাড়ালে দোলনকাল—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কমবে",
+        "b": "দ্বিগুণ হবে",
+        "c": "বাড়বে",
+        "d": "অপরিবর্তিত থাকবে"
+      },
+      "answer": "d",
+      "explanation": "সরল দোলকের দোলনকাল ববের ভরের উপর নির্ভর করে না, তাই অপরিবর্তিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "সরল দোলকের ববের ভর বাড়ালে, দোলনকাল → অপরিবর্তিত থাকবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_59",
+      "type": "single",
+      "question": "নিচের কোনটি সরল দোলকের সাহায্যে নির্ণয় করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ববের ভর",
+        "b": "স্প্রিং ধ্রুবক",
+        "c": "পাহাড়ের উচ্চতা",
+        "d": "বায়ুর আর্দ্রতা"
+      },
+      "answer": "c",
+      "explanation": "সরল দোলকের সাহায্যে পাহাড়ের উচ্চতা নির্ণয় করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "সরল দোলকের সাহায্যে নির্ণয় করা যায় → পাহাড়ের উচ্চতা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_60",
+      "type": "single",
+      "question": "T = 2π√((R+h)³/GM) হলে T কোন ধরনের রাশি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থানিক পর্যাবৃত্ত রাশি",
+        "b": "কালিক পর্যাবৃত্ত রাশি",
+        "c": "ভেক্টর রাশি",
+        "d": "মাত্রাহীন রাশি"
+      },
+      "answer": "b",
+      "explanation": "T = 2π√((R+h)³/GM) হলে T কালিক পর্যাবৃত্ত রাশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "T = 2π√((R+h)³/GM) হলে → T কালিক পর্যাবৃত্ত রাশি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_61",
+      "type": "single",
+      "question": "সরল দোলকের সাহায্যে পাহাড়ের উচ্চতা নির্ণয়ের সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "h = (√(g/g') + 1)R",
+        "b": "h = (√(g/g') - 1)R",
+        "c": "h = (g/g' - 1)R",
+        "d": "h = (√(g'/g) - 1)R"
+      },
+      "answer": "b",
+      "explanation": "উচ্চতা নির্ণয়ের সমীকরণ h = (√(g/g') - 1)R।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "সরল দোলকের সাহায্যে উচ্চতা নির্ণয়ের সমীকরণটি হলো → h = (√(g/g') - 1)R.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_62",
+      "type": "single",
+      "question": "একটি সরল দোলকের দৈর্ঘ্য 4 গুণ করলে পর্যায়কাল কত গুণ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2 গুণ",
+        "b": "16 গুণ",
+        "c": "1/2 গুণ",
+        "d": "4 গুণ"
+      },
+      "answer": "a",
+      "explanation": "T ∝ √L, তাই পর্যায়কাল দ্বিগুণ করতে দৈর্ঘ্য 4 গুণ করতে হয়; অর্থাৎ দৈর্ঘ্য 4 গুণ করলে পর্যায়কাল 2 গুণ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "পর্যায়কাল দ্বিগুণ করতে সরল দোলকের দৈর্ঘ্য → 4 গুণ করতে হবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_63",
+      "type": "single",
+      "question": "একটি দোলক সরল দোলগতি সম্পন্ন করছে যার কম্পাঙ্ক ω। এর গতিশক্তির পরিবর্তনের কম্পাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ω/2",
+        "b": "4ω",
+        "c": "ω",
+        "d": "2ω"
+      },
+      "answer": "d",
+      "explanation": "গতিশক্তির পরিবর্তনের কম্পাঙ্ক দোলনের কম্পাঙ্কের দ্বিগুণ অর্থাৎ 2ω।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "একটি দোলক ঘড়ি সরল দোলগতি সম্পন্ন করছে যার কম্পাঙ্ক ω । এর গতিশক্তির পরিবর্তনের কম্পাঙ্ক → 2ω.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_64",
+      "type": "single",
+      "question": "একটি সরল দোলকের পর্যায়কাল 2 s হলে এর কম্পাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.25 Hz",
+        "b": "1 Hz",
+        "c": "0.5 Hz",
+        "d": "2 Hz"
+      },
+      "answer": "c",
+      "explanation": "n = 1/T = 1/2 = 0.5 Hz; সেকেন্ড দোলকের কম্পাঙ্কও 0.5 Hz।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "সেকেন্ড দোলকের কম্পাঙ্ক/একটি সরল দোলকের পর্যায়কাল 2 s হলে এর কম্পাঙ্ক → 0.5 Hz.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_65",
+      "type": "single",
+      "question": "মাটির নিচে g এর মান ভূপৃষ্ঠের তুলনায়—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমান",
+        "b": "দ্বিগুণ",
+        "c": "বেশি",
+        "d": "কম"
+      },
+      "answer": "d",
+      "explanation": "মাটির নিচে g এর মান ভূপৃষ্ঠের তুলনায় কম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "মাটির নিচে g এর মান ভূপৃষ্ঠের তুলনায় → কম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_66",
+      "type": "multiple_completion",
+      "question": "ভূপৃষ্ঠের তুলনায় g (বা কার্যকর g) এর মান কম—",
+      "statements": [
+        "i. মাটির নিচে",
+        "ii. সমত্বরণে উপরে উঠা লিফটে",
+        "iii. উঁচু পাহাড়ের উপর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মাটির নিচে ও উঁচু পাহাড়ের উপর g এর মান ভূপৃষ্ঠের তুলনায় কম; সমত্বরণে উপরে উঠা লিফটে কার্যকর g = g + a বেড়ে যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "উঁচু পাহাড়ের উপর g এর মান ভূপৃষ্ঠের তুলনায় → কম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_67",
+      "type": "multiple_completion",
+      "question": "সরল দোলকের দোলনকাল বেশি হয়—",
+      "statements": [
+        "i. পাহাড়ের উপরে নিলে",
+        "ii. চন্দ্রপৃষ্ঠে নিলে",
+        "iii. মেরু থেকে বিষুব অঞ্চলে নিলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "পাহাড়ে, চন্দ্রপৃষ্ঠে এবং মেরু থেকে বিষুব অঞ্চলে নিলে g কমে, তাই দোলনকাল বেশি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "পাহাড়ের উপরে দোলকের দোলনকাল → বেশি হয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_68",
+      "type": "single",
+      "question": "সেকেন্ড দোলকের দোলনকাল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.5 sec",
+        "b": "4 sec",
+        "c": "2 sec",
+        "d": "1 sec"
+      },
+      "answer": "c",
+      "explanation": "সেকেন্ড দোলক বা আদর্শ দোলক ঘড়ির দোলনকাল 2 sec।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "সেকেন্ড দোলক/আদর্শ দোলক ঘড়ির দোলনকাল → 2 sec.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_69",
+      "type": "single",
+      "question": "স্প্রিং এর প্রত্যায়ন বল স্প্রিংয়ের প্রসারণ বা সংকোচনের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমানুপাতিক",
+        "b": "ব্যস্তানুপাতিক",
+        "c": "বর্গমূলের সমানুপাতিক",
+        "d": "বর্গের সমানুপাতিক"
+      },
+      "answer": "a",
+      "explanation": "স্প্রিংয়ের প্রত্যায়ন বল প্রসারণ বা সংকোচনের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "স্প্রিং এর প্রত্যায়ন বল স্প্রিংয়ের প্রসারণ বা সংকোচনের → সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_70",
+      "type": "single",
+      "question": "সরল দোলগতি সম্পন্ন একটি বস্তুর গতিশক্তি তার বিস্তারের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বর্গমূলের সমানুপাতিক",
+        "b": "বর্গের সমানুপাতিক",
+        "c": "সমানুপাতিক",
+        "d": "বর্গের ব্যস্তানুপাতিক"
+      },
+      "answer": "b",
+      "explanation": "সরল দোলগতি সম্পন্ন বস্তুর গতিশক্তি বিস্তারের বর্গের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "সরল দোলগতি সম্পন্ন একটি বস্তুর গতিশক্তি তার বিস্তারের → বর্গের সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_71",
+      "type": "single",
+      "question": "সরল দোলন গতির বিস্তার সংশ্লিষ্ট বৃত্তের ব্যাসার্ধের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমান",
+        "b": "অর্ধেক",
+        "c": "π গুণ",
+        "d": "দ্বিগুণ"
+      },
+      "answer": "a",
+      "explanation": "সরল দোলন গতির বিস্তার বৃত্তের ব্যাসার্ধের সমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "সরল দোলন গতির বিস্তার বৃত্তের ব্যাসার্ধের → সমান।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_72",
+      "type": "single",
+      "question": "সরল দোলকের গতির ক্ষেত্রে এর মোট যান্ত্রিক শক্তি বিস্তারের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বর্গমূলের সমানুপাতিক",
+        "b": "সমানুপাতিক",
+        "c": "বর্গের সমানুপাতিক",
+        "d": "বর্গের ব্যস্তানুপাতিক"
+      },
+      "answer": "c",
+      "explanation": "সরল দোলকের মোট যান্ত্রিক শক্তি বিস্তারের বর্গের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "সরল দোলকের গতির ক্ষেত্রে এর মোট যান্ত্রিক শক্তি বিস্তারের → বর্গের সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_73",
+      "type": "single",
+      "question": "সরল দোলকের সূত্র কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চারটি",
+        "b": "তিনটি",
+        "c": "পাঁচটি",
+        "d": "দুটি"
+      },
+      "answer": "a",
+      "explanation": "সরল দোলকের সূত্র চারটি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "সরল দোলকের সূত্র → চারটি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_74",
+      "type": "single",
+      "question": "সরল দোলকের ১ম সূত্রটি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভরের সূত্র",
+        "b": "সমকাল সূত্র",
+        "c": "ত্বরণের সূত্র",
+        "d": "দৈর্ঘ্যের সূত্র"
+      },
+      "answer": "b",
+      "explanation": "সরল দোলকের ১ম সূত্রটি সমকাল সূত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "সরল দোলকের ১ম সূত্রটি → সমকাল সূত্র।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_75",
+      "type": "single",
+      "question": "সরল দোলকের গতিপথ কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরাবৃত্তাকার",
+        "b": "উপবৃত্তাকার",
+        "c": "অধিবৃত্তাকার",
+        "d": "সরলরৈখিক"
+      },
+      "answer": "d",
+      "explanation": "সরল দোলকের গতিপথ সরলরৈখিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "সরল দোলকের গতিপথ → সরলরৈখিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_76",
+      "type": "single",
+      "question": "একটি সরল দোলকের কার্যকরী দৈর্ঘ্য বনাম পর্যায়কালের বর্গ (L-T²) লেখচিত্র কেমন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আয়তাকার অধিবৃত্ত",
+        "b": "উপবৃত্ত",
+        "c": "সরলরৈখিক",
+        "d": "প্যারাবোলা"
+      },
+      "answer": "c",
+      "explanation": "L ∝ T², তাই কার্যকরী দৈর্ঘ্য ও পর্যায়কালের বর্গের লেখচিত্র সরলরৈখিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "একটি সরল দোলকের কার্যকরী দৈর্ঘ্য ও পর্যায়কালের বর্গের লেখচিত্র → সরলরৈখিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_77",
+      "type": "single",
+      "question": "কৌণিক বিস্তার ক্ষুদ্র ও কার্যকরী দৈর্ঘ্য অপরিবর্তিত থাকলে সরল দোলকের দোলনকাল অভিকর্ষজ ত্বরণের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যস্তানুপাতিক",
+        "b": "বর্গমূলের ব্যস্তানুপাতিক",
+        "c": "বর্গের ব্যস্তানুপাতিক",
+        "d": "বর্গমূলের সমানুপাতিক"
+      },
+      "answer": "b",
+      "explanation": "T ∝ 1/√g, অর্থাৎ দোলনকাল অভিকর্ষজ ত্বরণের বর্গমূলের ব্যস্তানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "কৌণিক বিস্তার ক্ষুদ্র হলে এবং সরল দোলকের কার্যকরী দৈর্ঘ্য অপরিবর্তিত থাকলে এর দোলনকাল অভিকর্ষজ ত্বরণের → বর্গমূলের ব্যস্তানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_78",
+      "type": "single",
+      "question": "একটি সরল দোলকের গোলাকৃতি ফাঁপা পিণ্ড পানি দ্বারা পূর্ণ। দোলনরত অবস্থায় একটি ছিদ্র দিয়ে ফোঁটায় ফোঁটায় পানি বেরোতে থাকলে দোলনকাল—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রথমে হ্রাস পায় ও পরে বাড়ে",
+        "b": "অপরিবর্তিত থাকে",
+        "c": "ক্রমাগত বাড়তে থাকে",
+        "d": "প্রথমে বাড়ে ও পরে হ্রাস পায়"
+      },
+      "answer": "d",
+      "explanation": "পানি বেরোতে থাকলে দোলকটির দোলনকাল প্রথমে বাড়ে ও পরে হ্রাস পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "একটি সরল দোলকের গোলাকৃতি ফাঁপা পিণ্ড পানি দ্বারা পূর্ণ। দোলনরত অবস্থায় একটি ছিদ্র দিয়ে ফোঁটায় ফোঁটায় পানি বেরোতে থাকলে দোলকটির দোলনকাল → প্রথমে বাড়ে ও পরে হ্রাস পায়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_79",
+      "type": "single",
+      "question": "সরল দোলকের সাহায্যে অভিকর্ষজ ত্বরণ নির্ণয়ের সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "g = 4π² L/T²",
+        "b": "g = 2π L/T²",
+        "c": "g = 4π² T²/L",
+        "d": "g = 4π² L/T"
+      },
+      "answer": "a",
+      "explanation": "T = 2π√(L/g) থেকে g = 4π² L/T²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "সরল দোলন গতির পর্যায়কালের সমীকরণ → g = 4π² L/T².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_80",
+      "type": "single",
+      "question": "সরল দোলকের দ্বিতীয় সূত্রটি কোন সম্পর্ক প্রকাশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T ∝ L",
+        "b": "T ∝ L²",
+        "c": "T ∝ √L",
+        "d": "T ∝ 1/√L"
+      },
+      "answer": "c",
+      "explanation": "সরল দোলকের দ্বিতীয় সূত্রটি দৈর্ঘ্য সংক্রান্ত: T ∝ √L।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "সরল দোলকের দ্বিতীয় সূত্রটি → দৈর্ঘ্য [T ∝ √L] সংক্রান্ত।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_81",
+      "type": "single",
+      "question": "সরল দোলকের তৃতীয় সূত্রটি কোন সম্পর্ক প্রকাশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T ∝ 1/g",
+        "b": "T ∝ g²",
+        "c": "T ∝ √g",
+        "d": "T ∝ 1/√g"
+      },
+      "answer": "d",
+      "explanation": "সরল দোলকের তৃতীয় সূত্রটি ত্বরণ সংক্রান্ত: T ∝ 1/√g।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "সরল দোলকের তৃতীয় সূত্রটি → ত্বরণ [T ∝ 1/√g] সংক্রান্ত।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_82",
+      "type": "single",
+      "question": "সরল দোলকের চতুর্থ সূত্রটি কোন রাশি সংক্রান্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অভিকর্ষজ ত্বরণ",
+        "b": "ভর",
+        "c": "দৈর্ঘ্য",
+        "d": "বিস্তার"
+      },
+      "answer": "b",
+      "explanation": "সরল দোলকের চতুর্থ সূত্রটি ভর সংক্রান্ত: দোলনকাল ভরের উপর নির্ভর করে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "সরল দোলকের চতুর্থ সূত্রটি → ভর [দোলনকাল ভরের উপর নির্ভর করে না] ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_83",
+      "type": "single",
+      "question": "সেকেন্ড দোলক সময় লাভ করলে তার দোলনকাল ___, কম্পাঙ্ক ___; সময় হারালে তার দোলনকাল ___, কম্পাঙ্ক ___। শূন্যস্থানগুলো যথাক্রমে—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাড়ে, কমে, কমে, বাড়ে",
+        "b": "কমে, কমে, বাড়ে, বাড়ে",
+        "c": "কমে, বাড়ে, বাড়ে, কমে",
+        "d": "বাড়ে, বাড়ে, কমে, কমে"
+      },
+      "answer": "c",
+      "explanation": "সময় লাভ করলে দোলনকাল কমে ও কম্পাঙ্ক বাড়ে; সময় হারালে দোলনকাল বাড়ে ও কম্পাঙ্ক কমে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "সেকেন্ড দোলক সময় লাভ করলে তার দোলনকাল ___, কম্পাঙ্ক ___, সময় হারালে তার দোলনকাল ___, সময় হারালে তার কম্পাঙ্ক ___ → কমে, বাড়ে, বাড়ে, কমে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_84",
+      "type": "multiple_completion",
+      "question": "শীতকালে সেকেন্ড দোলকের ক্ষেত্রে ঘটে—",
+      "statements": [
+        "i. সময় লাভ",
+        "ii. দোলনকাল বৃদ্ধি",
+        "iii. কম্পাঙ্ক বৃদ্ধি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "শীতকালে সেকেন্ড দোলক সময় লাভ করে, দোলনকাল হ্রাস পায় ও কম্পাঙ্ক বৃদ্ধি পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "শীতকালে সেকেন্ড দোলকের ক্ষেত্রে ঘটে → সময় লাভ, দোলনকাল হ্রাস, কম্পাঙ্ক বৃদ্ধি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_85",
+      "type": "multiple_completion",
+      "question": "গ্রীষ্মকালে সেকেন্ড দোলকের ক্ষেত্রে ঘটে—",
+      "statements": [
+        "i. সময় লাভ",
+        "ii. দোলনকাল বৃদ্ধি",
+        "iii. কম্পাঙ্ক হ্রাস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "গ্রীষ্মকালে সেকেন্ড দোলক সময় হারায়, দোলনকাল বৃদ্ধি পায় ও কম্পাঙ্ক হ্রাস পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "গ্রীষ্মকালে সেকেন্ড দোলকের ক্ষেত্রে ঘটে → সময় হারানো, দোলনকাল বৃদ্ধি, কম্পাঙ্ক হ্রাস।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_86",
+      "type": "single",
+      "question": "সেকেন্ড দোলক দিনে কতটি দোলন দেয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "43200 টি",
+        "b": "86400 টি",
+        "c": "21600 টি",
+        "d": "3600 টি"
+      },
+      "answer": "a",
+      "explanation": "সেকেন্ড দোলকের দোলনকাল 2 s, তাই দিনে 86400/2 = 43200 টি দোলন দেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "সেকেন্ড দোলক দিনে কতটি দোলন দেয় → 43200 টি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_87",
+      "type": "single",
+      "question": "মহাকাশে সেকেন্ড দোলকের দোলনকাল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অসীম",
+        "b": "1 sec",
+        "c": "শূন্য",
+        "d": "2 sec"
+      },
+      "answer": "a",
+      "explanation": "মহাকাশে g = 0 বলে সেকেন্ড দোলকের দোলনকাল অসীম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "মহাকাশে সেকেন্ড দোলকের দোলনকাল → অসীম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_88",
+      "type": "single",
+      "question": "প্রতি এক বছর পরপর আমাদের জাতীয় বিজয় দিবস ১৬ ডিসেম্বর আসে— এটি কোন ধরনের পর্যাবৃত্তির উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থানিক পর্যাবৃত্তি",
+        "b": "স্পন্দন গতি",
+        "c": "সরল ছন্দিত গতি",
+        "d": "কালিক পর্যাবৃত্তি"
+      },
+      "answer": "d",
+      "explanation": "নির্দিষ্ট সময় পরপর পুনরাবৃত্তি ঘটে বলে এটি কালিক পর্যাবৃত্তির উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "প্রতি এক বছর পর পর আমাদের জাতীয় বিজয় দিবস ১৬ ডিসেম্বর আসে, এটি যে পর্যাবৃত্তির উদাহরণ → কালিক পর্যাবৃত্তি",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_89",
+      "type": "multiple_completion",
+      "question": "কালিক পর্যায়বৃত্তির উদাহরণ—",
+      "statements": [
+        "i. মেট্রোরেলের পিলার",
+        "ii. AC প্রবাহ",
+        "iii. প্রতি বছর ১৬ ডিসেম্বর বিজয় দিবস আসা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "AC প্রবাহ ও প্রতি বছর বিজয় দিবস আসা কালিক পর্যায়বৃত্তি; মেট্রোরেলের পিলার স্থানিক পর্যায়বৃত্তি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "AC প্রবাহ → কালিক পর্যায়বৃত্তি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_90",
+      "type": "multiple_completion",
+      "question": "স্থানিক পর্যায়বৃত্তির উদাহরণ—",
+      "statements": [
+        "i. ডোরাকাটা ম্যাট",
+        "ii. AC প্রবাহ",
+        "iii. আলোর ব্যতিচার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ডোরাকাটা ম্যাট, মেট্রোরেলের পিলার ও আলোর ব্যতিচার স্থানিক পর্যায়বৃত্তি; AC প্রবাহ কালিক পর্যায়বৃত্তি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "ডোরাকাটা ম্যাট, মেট্রোরেলের পিলার, আলোর ব্যাতিচার → স্থানিক পর্যায়বৃত্তি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_91",
+      "type": "single",
+      "question": "সরল ছন্দিত গতির সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "y = a cos(ωt + δ)",
+        "b": "y = aω² cos(ωt + δ)",
+        "c": "y = a cos²(ωt + δ)",
+        "d": "y = a tan(ωt + δ)"
+      },
+      "answer": "a",
+      "explanation": "সরল ছন্দিত গতির সমীকরণ y = a cos(ωt + δ)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "সরল ছন্দিত গতির সমীকরণ → y = a cos(ωt + δ).",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_92",
+      "type": "single",
+      "question": "সরল ছন্দিত স্পন্দনরত কোনো বস্তুর সরণ ও বেগের মধ্যে দশা পার্থক্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "π/4",
+        "b": "0",
+        "c": "π",
+        "d": "π/2"
+      },
+      "answer": "d",
+      "explanation": "সরল ছন্দিত স্পন্দনে সরণ ও বেগের মধ্যে দশা পার্থক্য π/2।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "সরল ছন্দিত স্পন্দনরত কোনো বস্তুর সরণ ও বেগের মধ্যে দশা পার্থক্য হবে → π/2",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_93",
+      "type": "single",
+      "question": "সরল দোলন গতিসম্পন্ন কোনো কণার বিস্তার A। সরণ কত হলে মোট শক্তির অর্ধেক গতিশক্তি এবং অর্ধেক বিভবশক্তি হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "A/2",
+        "b": "A/√2",
+        "c": "A/4",
+        "d": "(√3/2)A"
+      },
+      "answer": "b",
+      "explanation": "সরণ A/√2 হলে মোট শক্তির অর্ধেক গতিশক্তি ও অর্ধেক বিভবশক্তি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "সরল দোলন গতিসম্পন্ন কোনো কণার বিস্তার A। যদি সরণ হয় শক্তির অর্ধেক গতিশক্তি এবং অর্ধেক বিভবশক্তি হবে → A/√2",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_94",
+      "type": "single",
+      "question": "t = 0 সময়ে সরল দোলন গতিসম্পন্ন কোনো বস্তুর দশাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আদি দশা",
+        "b": "বিস্তার",
+        "c": "দশা পার্থক্য",
+        "d": "কৌণিক কম্পাঙ্ক"
+      },
+      "answer": "a",
+      "explanation": "t = 0 সময়ে বস্তুর দশাকে আদি দশা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "t = 0 সময়ে সরলদোলন গতিসম্পন্ন কোনো বস্তুর দশাকে বলা হবে → আদি দশা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_95",
+      "type": "single",
+      "question": "সমান বল ধ্রুবকের দুটি স্প্রিংকে শ্রেণি সমবায়ে সংযুক্ত করলে কার্যকর বল ধ্রুবকের মান—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্বিগুণ হবে",
+        "b": "অপরিবর্তিত থাকবে",
+        "c": "অর্ধেক হবে",
+        "d": "চারগুণ হবে"
+      },
+      "answer": "c",
+      "explanation": "শ্রেণি সমবায়ে সমান বল ধ্রুবকের দুটি স্প্রিংয়ের কার্যকর বল ধ্রুবক অর্ধেক হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "সমান বল ধ্রুবকের দুটি স্প্রিংকে শ্রেণি সমবায়ে সংযুক্ত করলে কার্যকর বল ধ্রুবকের মান → অর্ধেক হবে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_96",
+      "type": "single",
+      "question": "সরল দোলকের কার্যকরী দৈর্ঘ্য বনাম পর্যায়কাল (L-T) লেখচিত্র কেমন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উপবৃত্ত",
+        "b": "সরলরৈখিক",
+        "c": "আয়তাকার অধিবৃত্ত",
+        "d": "প্যারাবোলা"
+      },
+      "answer": "d",
+      "explanation": "L ∝ T², তাই কার্যকরী দৈর্ঘ্য বনাম পর্যায়কাল লেখচিত্রটি প্যারাবোলা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "সরল দোলকের কার্যকরী দৈর্ঘ্য বনাম পর্যায়কাল লেখচিত্রটি → প্যারাবোলা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_97",
+      "type": "single",
+      "question": "একজন বালিকা একটি দোলনায় বসে দোল খাচ্ছে। বালিকাটি উঠে দাঁড়ালে দোলনকালের কী পরিবর্তন হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপরিবর্তিত থাকবে",
+        "b": "অসীম হবে",
+        "c": "বৃদ্ধি পাবে",
+        "d": "হ্রাস পাবে"
+      },
+      "answer": "d",
+      "explanation": "বালিকাটি উঠে দাঁড়ালে কার্যকর দৈর্ঘ্য কমে, তাই দোলনকাল হ্রাস পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "একজন বালিকা একটি দোলনায় বসে দোল খাচ্ছে। বালিকাটি ওঠে দাঁড়ালে দোলনকালের পরিবর্তন → হ্রাস পাবে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_98",
+      "type": "single",
+      "question": "একটি সরল দোলককে পৃথিবীর ব্যাসার্ধের সমান উচ্চতায় নেওয়া হলে দোলনকাল কত গুণ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1/2 গুণ",
+        "b": "2 গুণ",
+        "c": "√2 গুণ",
+        "d": "4 গুণ"
+      },
+      "answer": "b",
+      "explanation": "h = R উচ্চতায় g' = g/4 এবং T ∝ 1/√g, তাই দোলনকাল 2 গুণ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "একটি সরল দোলককে পৃথিবীর ব্যাসার্ধের সমান উচ্চতায় নেওয়া হলে দোলনকাল হবে → 2 গুণ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_99",
+      "type": "single",
+      "question": "সরল ছন্দিত কণার মোট শক্তি নির্ভর করে—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিস্তারের উপর",
+        "b": "আদি দশার উপর",
+        "c": "সময়ের উপর",
+        "d": "সরণের উপর"
+      },
+      "answer": "a",
+      "explanation": "সরল ছন্দিত কণার মোট শক্তি বিস্তারের উপর নির্ভর করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "সরল ছন্দিত কণার মোট শক্তি নির্ভর করে → বিস্তারের উপর।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_100",
+      "type": "single",
+      "question": "কালিক পর্যায়ক্রম প্রকাশক সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "y = sinθ(x)",
+        "b": "y = sinθ(x, t)",
+        "c": "y = sinθ(t)",
+        "d": "y = cosθ(x)"
+      },
+      "answer": "c",
+      "explanation": "কালিক পর্যায়ক্রমের ক্ষেত্রে y = sinθ(t), অর্থাৎ পর্যায়ক্রম কেবল সময় t-এর অপেক্ষক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "কালিক পর্যায়ক্রমের ক্ষেত্রে → y = sinθ(t).",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_101",
+      "type": "single",
+      "question": "স্প্রিং এ সংযুক্ত কোনো কণার সরণ বিস্তারের অর্ধেক হলে বেগ কত হবে? (v_max = সর্বোচ্চ বেগ)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "(1/2) v_max",
+        "b": "(√3/2) v_max",
+        "c": "(3/4) v_max",
+        "d": "(1/√2) v_max"
+      },
+      "answer": "b",
+      "explanation": "v = ω√(A² - x²); x = A/2 হলে v = (√3/2) ωA = (√3/2) v_max।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "স্প্রিং এ সংযুক্ত কোনো কণার সরণ বিস্তারের অর্ধেক হলে সেক্ষেত্রে বেগ হবে (v_max = সর্বোচ্চ বেগ) → (√3/2) v_max.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_102",
+      "type": "single",
+      "question": "সাম্যাবস্থান থেকে একটি সরল দোলগতি সম্পন্ন কণার কত সরণ হলে কণাটির বেগ সর্বোচ্চ বেগের অর্ধেক হবে? (বিস্তার A)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "±(1/√2)A",
+        "b": "±(3/4)A",
+        "c": "±(√3/2)A",
+        "d": "±(1/2)A"
+      },
+      "answer": "c",
+      "explanation": "v = ω√(A² - x²) = ωA/2 হলে A² - x² = A²/4, তাই x = ±(√3/2)A।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "সাম্যাবস্থান থেকে একটি সরল দোলগতি সম্পন্ন কণার যে পরিমাণ সরণ হলে কণাটির বেগ সর্বোচ্চ বেগের অর্ধেক হবে → ±(√3/2)A.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_103",
+      "type": "single",
+      "question": "2(d²x/dt²) + 32x = 0 সমীকরণ দ্বারা বর্ণিত সরল দোলন গতির কৌণিক কম্পাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4 rads⁻¹",
+        "b": "5.66 rads⁻¹",
+        "c": "8 rads⁻¹",
+        "d": "16 rads⁻¹"
+      },
+      "answer": "a",
+      "explanation": "2 দিয়ে ভাগ করে (d²x/dt²) + 16x = 0; ∴ ω² = 16; ∴ ω = 4 rads⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "2(d²x/dt²) + 32x = 0 সমীকরণ দ্বারা বর্ণিত সরল দোলন গতির কৌণিক কম্পাঙ্ক → (d²x/dt²) + 16x = 0 ∴ ω² = 16. ∴ ω = 4 rads⁻¹.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_104",
+      "type": "single",
+      "question": "সরল ছন্দিত স্পন্দনে গতিশীল একটি বস্তুর দোলনকাল 2 s। এর কৌণিক কম্পাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "6.28 rads⁻¹",
+        "b": "1.57 rads⁻¹",
+        "c": "12.56 rads⁻¹",
+        "d": "3.14 rads⁻¹"
+      },
+      "answer": "d",
+      "explanation": "ω = 2π/T = 2π/2 = π rads⁻¹ = 3.14 rads⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "সরল ছন্দিত স্পন্দনে গতিশীল একটি বস্তুর দোলনকাল 2 s। এর কৌণিক কম্পাঙ্ক → ω = 2π/T ; T = 2s ∴ ω = 2π/2 = π rads⁻¹ = 3.14 rads⁻¹.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_105",
+      "type": "single",
+      "question": "একটি সরল দোলকের স্বাভাবিক দোলনকাল T। দোলকটি g/5 ত্বরণে নিচে নামা লিফটে থাকলে দোলনকাল কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T × √(5/6)",
+        "b": "T × 2/√5",
+        "c": "T × √5",
+        "d": "T × √5/2"
+      },
+      "answer": "d",
+      "explanation": "কার্যকর ত্বরণ a = g - g/5 = 4g/5; T' = T√(g/(4g/5)) = T × √5/2।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "যদি স্বাভাবিক দোলনকাল T হয় তবে g/5 ত্বরণে নিচে নামা লিফটে দোলনকাল হবে → T' = T × √5/2 [a = g - g/5 = 4g/5].",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_106",
+      "type": "single",
+      "question": "কোনো সরল ছন্দিত স্পন্দন গতিসম্পন্ন কণার বিস্তার 3 cm এবং সর্বোচ্চ বেগ 6.24 cms⁻¹ হলে কণাটির পর্যায়কাল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "6.04 সেকেন্ড",
+        "b": "3.02 সেকেন্ড",
+        "c": "0.48 সেকেন্ড",
+        "d": "1.51 সেকেন্ড"
+      },
+      "answer": "b",
+      "explanation": "v_max = ωA ⇒ ω = v_max/A = 6.24/3 = 2.08 rads⁻¹; ∴ T = 2π/ω = (2 × 3.1416)/2.08 = 3.02 সেকেন্ড।",
+      "exam_tags": [
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "কোনো সরল ছন্দিত স্পন্দন গতিসম্পন্ন কণার বিস্তার 3 cm এবং সর্বোচ্চ বেগ 6.24 cms⁻¹ হলে, কণাটির পর্যায়কাল → v_max = ωA ⇒ ω = v_max/A = 6.24/3 = 2.08 rads⁻¹ . ∴ T = 2π/ω = (2×3.1416)/2.08 = 3.02 সেকেন্ড। [DAT: 10-11]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_107",
+      "type": "single",
+      "question": "একটি সেকেন্ড দোলকের দৈর্ঘ্য দ্বিগুণ করা হলে এর দোলনকাল কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2√2 sec",
+        "b": "4 sec",
+        "c": "√2 sec",
+        "d": "2 sec"
+      },
+      "answer": "a",
+      "explanation": "T₂/T₁ = √(L₂/L₁) ⇒ T₂ = √(2x/x) × 2 = 2√2 sec।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "একটি সেকেন্ড দোলকের দৈর্ঘ্য দ্বিগুণ করা হলে এর দোলনকাল হবে → T₂/T₁ = √(L₂/L₁) ⇒ T₂ = √(L₂/L₁) T₁ = √(2x/x) × 2 = 2√2 sec.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_108",
+      "type": "single",
+      "question": "একটি সরল দোলকের দোলনকাল 50% বাড়াতে হলে কার্যকর দৈর্ঘ্য কত শতাংশ বাড়াতে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "100%",
+        "b": "225%",
+        "c": "125%",
+        "d": "50%"
+      },
+      "answer": "c",
+      "explanation": "T ∝ √L; দোলনকাল 1.5 গুণ করতে দৈর্ঘ্য (1.5)² = 2.25 গুণ করতে হয়, অর্থাৎ 125% বাড়াতে হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "একটি সরল দোলকের দোলন কাল 50% বাড়াতে হলে কার্যকর দৈর্ঘ্য → 125% বাড়াতে হবে।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_109",
+      "type": "multiple_completion",
+      "question": "মহাকাশে সেকেন্ড দোলকের—",
+      "statements": [
+        "i. দোলনকাল শূন্য",
+        "ii. দোলনকাল অসীম",
+        "iii. কম্পাঙ্ক শূন্য"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মহাকাশে g = 0 বলে সেকেন্ড দোলকের দোলনকাল অসীম এবং কম্পাঙ্ক শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "মহাকাশে সেকেন্ড দোলকের কম্পাঙ্ক হবে → শূন্য।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_110",
+      "type": "single",
+      "question": "বল ধ্রুবক K-বিশিষ্ট একটি স্প্রিংয়ে T ওজন ঝুলানোর ফলে এর দৈর্ঘ্য x পরিমাণ বৃদ্ধি পায়। স্প্রিংয়ে সঞ্চিত শক্তি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T/(2K)",
+        "b": "T²/K",
+        "c": "2T²/K",
+        "d": "T²/(2K)"
+      },
+      "answer": "d",
+      "explanation": "স্প্রিংয়ে সঞ্চিত শক্তি T²/(2K)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "ওজন ঝুলানোর জন্য যদি কোনো একটি স্প্রিং বল ধ্রুবক (K) এর দৈর্ঘ্য x পরিমাণ বৃদ্ধি পায় তবে স্প্রিংয়ে সঞ্চিত শক্তি হবে → T²/(2K).",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_111",
+      "type": "single",
+      "question": "L দৈর্ঘ্য ও K স্প্রিং ধ্রুবকবিশিষ্ট একটি স্প্রিংকে কেটে সমান চার টুকরা করা হলে প্রতিটি টুকরার স্প্রিং ধ্রুবক কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "16K",
+        "b": "4K",
+        "c": "2K",
+        "d": "K/4"
+      },
+      "answer": "b",
+      "explanation": "স্প্রিংকে সমান চার টুকরা করলে প্রতিটি টুকরার স্প্রিং ধ্রুবক 4K হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "L দৈর্ঘ্য ও K স্প্রিং ধ্রুবকবিশিষ্ট একটি স্প্রিংকে কেটে সমান চার টুকরা করা হলে, প্রতিটি টুকরার স্প্রিং ধ্রুবক হবে → 4K.",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_112",
+      "type": "single",
+      "question": "নিচের কোনটিকে সরল ছন্দিত গতি বলা যায় না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পৃথিবীর গতি",
+        "b": "স্প্রিংয়ে ঝুলানো বস্তুর স্পন্দন",
+        "c": "ক্ষুদ্র বিস্তারে সরল দোলকের গতি",
+        "d": "কম্পমান সুরশলাকার গতি"
+      },
+      "answer": "a",
+      "explanation": "পৃথিবীর গতিকে সরল ছন্দিত গতি বলা যায় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "পৃথিবীর গতিকে → সরল ছন্দিত গতি বলা যায় না।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_113",
+      "type": "single",
+      "question": "উল্লম্ব তলে কম্পিত কোনো স্প্রিংয়ের দোলনকাল পৃথিবীর তুলনায় চন্দ্রপৃষ্ঠে—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অসীম হবে",
+        "b": "বেশি হবে",
+        "c": "একই হবে",
+        "d": "কম হবে"
+      },
+      "answer": "c",
+      "explanation": "স্প্রিংয়ের দোলনকাল g এর উপর নির্ভর করে না, তাই পৃথিবী ও চন্দ্রপৃষ্ঠে একই হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "উল্লম্ব তলে কম্পিত কোনো স্প্রিংয়ের দোলনকাল → পৃথিবী ও চন্দ্রপৃষ্ঠে একই হবে।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_114",
+      "type": "multiple_completion",
+      "question": "সরল দোলন গতিসম্পন্ন বস্তুর বিস্তারের বর্গের সমানুপাতিক—",
+      "statements": [
+        "i. বিভবশক্তি",
+        "ii. যান্ত্রিকশক্তি",
+        "iii. গতিশক্তি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "সরল দোলন গতিসম্পন্ন বস্তুর বিভবশক্তি, যান্ত্রিকশক্তি এবং গতিশক্তি বিস্তারের বর্গের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "সরল দোলন গতিসম্পন্ন বস্তুর বিভবশক্তি, যান্ত্রিকশক্তি এবং গতিশক্তি বিস্তারের বর্গের → সমানুপাতিক।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_115",
+      "type": "single",
+      "question": "সরল দোলগতি সম্পন্ন কোনো বস্তুর বেগ বনাম সরণের লেখচিত্রটি কেমন হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মূলবিন্দুগামী সরলরেখা",
+        "b": "উপবৃত্ত",
+        "c": "আয়তাকার অধিবৃত্ত",
+        "d": "প্যারাবোলা"
+      },
+      "answer": "b",
+      "explanation": "সরল দোলগতি সম্পন্ন বস্তুর বেগ বনাম সরণের লেখচিত্র উপবৃত্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "সরল দোল গতি সম্পন্ন কোন বস্তুর বেগ বনাম সরণের লেখচিত্রটি হবে → উপবৃত্ত।",
+        "section": "আপডেট ইনফো (প্রামাণিক স্যার (ত্রয়োদশ সংস্করণ- জুলাই ২০২৬))",
+        "author": "প্রামাণিক স্যার (ত্রয়োদশ সংস্করণ- জুলাই ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_116",
+      "type": "single",
+      "question": "সরল ছন্দিত স্পন্দনে সর্বোচ্চ ত্বরণ a_max ও সর্বোচ্চ বেগ v_max হলে সর্বোচ্চ কৌণিক কম্পাঙ্ক ω_max কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "a_max/v_max",
+        "b": "v_max/a_max",
+        "c": "a_max × v_max",
+        "d": "√(a_max/v_max)"
+      },
+      "answer": "a",
+      "explanation": "a_max = ω²A ও v_max = ωA, তাই ω_max = a_max/v_max।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "সর্বোচ্চ কৌণিক কম্পাঙ্ক হবে → ω_max = a_max/v_max.",
+        "section": "আপডেট ইনফো (প্রামাণিক স্যার (ত্রয়োদশ সংস্করণ- জুলাই ২০২৬))",
+        "author": "প্রামাণিক স্যার (ত্রয়োদশ সংস্করণ- জুলাই ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_T01",
+      "type": "multiple_completion",
+      "question": "সরল দোলকের সর্বোচ্চ অবস্থানে (x = A)—",
+      "statements": [
+        "i. বেগ শূন্য",
+        "ii. ত্বরণ সর্বোচ্চ",
+        "iii. গতিশক্তি সর্বোচ্চ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সর্বোচ্চ অবস্থানে V = 0, ত্বরণ সর্বোচ্চ (-ω²A), গতিশক্তি শূন্য ও স্থিতিশক্তি (1/2)kA² সর্বোচ্চ; সাম্যাবস্থানে বেগ ও গতিশক্তি সর্বোচ্চ এবং ত্বরণ শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "সরল দোলকের অবস্থানঃ সর্বোচ্চ অবস্থান: x = A, বিস্তার সর্বোচ্চ; V = 0, বেগ সর্বনিম্ন; a_max = -ω²A, ত্বরণ সর্বোচ্চ; E_k = 0, গতিশক্তি সর্বনিম্ন; E_p = (1/2)kA² স্থিতিশক্তি সর্বোচ্চ | সাম্যাবস্থান: x = 0, সরণ সর্বনিম্ন; V_max = ωA, বেগ সর্বোচ্চ; a = 0, ত্বরণ সর্বনিম্ন; E_k = (1/2)kA², গতিশক্তি সর্বোচ্চ; E_p = 0, স্থিতিশক্তি সর্বনিম্ন",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_T02",
+      "type": "single",
+      "question": "নিচের কোন ক্ষেত্রে সরল দোলকের দোলনকাল কমে যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চন্দ্রপৃষ্ঠে নিলে",
+        "b": "সমত্বরণে লিফট নিচে নামলে",
+        "c": "সমত্বরণে লিফট উপরে উঠলে",
+        "d": "মেরু থেকে বিষুব অঞ্চলে নিলে"
+      },
+      "answer": "c",
+      "explanation": "লিফট সমত্বরণে উপরে উঠলে কার্যকর g = g + a বাড়ে, তাই দোলনকাল কমে; নিচে নামলে (g - a), বিষুব অঞ্চলে বা চন্দ্রপৃষ্ঠে g কমে বলে দোলনকাল বাড়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "দোলনকালের পরিবর্তনঃ দোলনকাল বাড়ে/ধীরে চলে: {i. খনিতে বা পাহাড়ে নিলে; ii. চন্দ্রপৃষ্ঠে নিলে; iii. মেরু → বিষুব অঞ্চলে নিলে; iv. সমত্বরণে লিফট নিচে নামলে (g - a)} g ↓; v. গ্রীষ্মকালে বা তাপমাত্রা বাড়লে; vi. দৈর্ঘ্য বাড়লে | দোলনকাল অসীম: {i. পৃথিবীর কেন্দ্রে; ii. মহাশূন্যে; iii. g ত্বরণে লিফট অবাধে নিচে নামলে (g - g)} নীট g = 0 | দোলনকাল কমে/দ্রুত চলে: {i. বিষুব → মেরু অঞ্চলে নিলে; ii. সমত্বরণে লিফট উপরে উঠলে (g + a)} g ↑; iii. শীতকালে বা তাপমাত্রা কমলে; iv. দৈর্ঘ্য কমলে; v. দোলকপিন্ডের ব্যাস কমলে",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch08_T03",
+      "type": "multiple_completion",
+      "question": "একটি সরল দোলকের ধাতব ফাঁপা পিণ্ড পানি দ্বারা পূর্ণ করে একটি ছিদ্র দিয়ে পানি পড়তে দিলে দেখা যাবে—",
+      "statements": [
+        "i. দোলনকাল প্রথমে বৃদ্ধি পায়",
+        "ii. দোলনকাল পরে কমে যায়",
+        "iii. দোলনকাল সর্বদা অপরিবর্তিত থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "পানি পড়তে থাকলে দোলনকাল প্রথমে বৃদ্ধি পায়, পরে কমে যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "একটি সরল দোলকের ধাতব ফাঁপা পিন্ডটি পানি দ্বারা পূর্ণ করলে এবং একটি ছিদ্র দিয়ে ঐ পানি পড়তে থাকলে দেখা যাবে দোলনকাল প্রথমে বৃদ্ধি পাচ্ছে, পরে কমে যাচ্ছে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

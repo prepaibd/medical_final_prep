@@ -297,20 +297,472 @@
           "file": "physics/paper1_ch01.json",
           "paper": "পদার্থবিজ্ঞান ১ম পত্র",
           "chapter_no": 1,
-          "chapter_title": "ভৌত জগত ও পরিমাপ",
+          "chapter_title": "ভৌত জগৎ ও পরিমাপ",
           "reference_book": "ইসহাক স্যার",
-          "question_count": 8,
-          "single_count": 5,
-          "multiple_completion_count": 3,
-          "exam_tagged_count": 5,
+          "question_count": 151,
+          "single_count": 124,
+          "multiple_completion_count": 27,
+          "exam_tagged_count": 19,
+          "exam_type_counts": {
+            "MAT": 16,
+            "DAT": 4
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 109,
+            "তপন স্যার": 15,
+            "প্রামাণিক স্যার": 14
+          }
+        },
+        {
+          "chapter_id": "paper1_ch02",
+          "file": "physics/paper1_ch02.json",
+          "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+          "chapter_no": 2,
+          "chapter_title": "ভেক্টর",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 108,
+          "single_count": 93,
+          "multiple_completion_count": 15,
+          "exam_tagged_count": 9,
           "exam_type_counts": {
             "MAT": 5,
-            "DAT": 1
+            "DAT": 4
           },
+          "author_counts": {
+            "ইসহাক স্যার": 76,
+            "তপন স্যার": 8,
+            "প্রামাণিক স্যার": 4
+          }
+        },
+        {
+          "chapter_id": "paper1_ch03",
+          "file": "physics/paper1_ch03.json",
+          "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+          "chapter_no": 3,
+          "chapter_title": "গতিবিদ্যা",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 85,
+          "single_count": 72,
+          "multiple_completion_count": 13,
+          "exam_tagged_count": 13,
+          "exam_type_counts": {
+            "MAT": 8,
+            "DAT": 6
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 52,
+            "তপন স্যার": 14,
+            "প্রামাণিক স্যার": 5
+          }
+        },
+        {
+          "chapter_id": "paper1_ch04",
+          "file": "physics/paper1_ch04.json",
+          "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+          "chapter_no": 4,
+          "chapter_title": "নিউটনিয়ান বলবিদ্যা",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 129,
+          "single_count": 109,
+          "multiple_completion_count": 20,
+          "exam_tagged_count": 20,
+          "exam_type_counts": {
+            "MAT": 12,
+            "DAT": 11
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 98,
+            "তপন স্যার": 8,
+            "প্রামাণিক স্যার": 5
+          }
+        },
+        {
+          "chapter_id": "paper1_ch05",
+          "file": "physics/paper1_ch05.json",
+          "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+          "chapter_no": 5,
+          "chapter_title": "কাজ, শক্তি ও ক্ষমতা",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 111,
+          "single_count": 94,
+          "multiple_completion_count": 17,
+          "exam_tagged_count": 30,
+          "exam_type_counts": {
+            "MAT": 22,
+            "DAT": 11
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 84,
+            "তপন স্যার": 10,
+            "প্রামাণিক স্যার": 2
+          }
+        },
+        {
+          "chapter_id": "paper1_ch06",
+          "file": "physics/paper1_ch06.json",
+          "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+          "chapter_no": 6,
+          "chapter_title": "মহাকর্ষ ও অভিকর্ষ",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 117,
+          "single_count": 96,
+          "multiple_completion_count": 21,
+          "exam_tagged_count": 21,
+          "exam_type_counts": {
+            "MAT": 10,
+            "DAT": 12
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 87,
+            "প্রামাণিক স্যার": 10,
+            "তপন স্যার": 7
+          }
+        },
+        {
+          "chapter_id": "paper1_ch07",
+          "file": "physics/paper1_ch07.json",
+          "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+          "chapter_no": 7,
+          "chapter_title": "পদার্থের গাঠনিক ধর্ম",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 149,
+          "single_count": 125,
+          "multiple_completion_count": 24,
+          "exam_tagged_count": 24,
+          "exam_type_counts": {
+            "MAT": 14,
+            "DAT": 10
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 117,
+            "তপন স্যার": 11,
+            "প্রামাণিক স্যার": 8
+          }
+        },
+        {
+          "chapter_id": "paper1_ch08",
+          "file": "physics/paper1_ch08.json",
+          "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+          "chapter_no": 8,
+          "chapter_title": "পর্যাবৃত্ত গতি",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 119,
+          "single_count": 99,
+          "multiple_completion_count": 20,
+          "exam_tagged_count": 13,
+          "exam_type_counts": {
+            "MAT": 7,
+            "DAT": 6
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 94,
+            "তপন স্যার": 11,
+            "প্রামাণিক স্যার": 6
+          }
+        },
+        {
+          "chapter_id": "paper1_ch09",
+          "file": "physics/paper1_ch09.json",
+          "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+          "chapter_no": 9,
+          "chapter_title": "তরঙ্গ",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 133,
+          "single_count": 112,
+          "multiple_completion_count": 21,
+          "exam_tagged_count": 25,
+          "exam_type_counts": {
+            "MAT": 18,
+            "DAT": 10
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 102,
+            "তপন স্যার": 14,
+            "প্রামাণিক স্যার": 9
+          }
+        },
+        {
+          "chapter_id": "paper1_ch10",
+          "file": "physics/paper1_ch10.json",
+          "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+          "chapter_no": 10,
+          "chapter_title": "আদর্শ গ্যাস ও গ্যাসের গতিতত্ত্ব",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 157,
+          "single_count": 132,
+          "multiple_completion_count": 25,
+          "exam_tagged_count": 25,
+          "exam_type_counts": {
+            "MAT": 16,
+            "DAT": 10
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 114,
+            "প্রামাণিক স্যার": 14,
+            "তপন স্যার": 13
+          }
+        },
+        {
+          "chapter_id": "paper1_rapid_review",
+          "file": "physics/paper1_rapid_review.json",
+          "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+          "chapter_no": 91,
+          "chapter_title": "Rapid Review",
+          "reference_book": "",
+          "question_count": 533,
+          "single_count": 430,
+          "multiple_completion_count": 103,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "paper2_ch01",
+          "file": "physics/paper2_ch01.json",
+          "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+          "chapter_no": 1,
+          "chapter_title": "তাপগতিবিদ্যা",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 115,
+          "single_count": 97,
+          "multiple_completion_count": 18,
+          "exam_tagged_count": 29,
+          "exam_type_counts": {
+            "MAT": 21,
+            "DAT": 10
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 77,
+            "তপন স্যার": 18,
+            "প্রামাণিক স্যার": 9
+          }
+        },
+        {
+          "chapter_id": "paper2_ch02",
+          "file": "physics/paper2_ch02.json",
+          "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+          "chapter_no": 2,
+          "chapter_title": "স্থির তড়িৎ",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 117,
+          "single_count": 99,
+          "multiple_completion_count": 18,
+          "exam_tagged_count": 13,
+          "exam_type_counts": {
+            "MAT": 9,
+            "DAT": 4
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 88,
+            "তপন স্যার": 11,
+            "প্রামাণিক স্যার": 6
+          }
+        },
+        {
+          "chapter_id": "paper2_ch03",
+          "file": "physics/paper2_ch03.json",
+          "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+          "chapter_no": 3,
+          "chapter_title": "চল তড়িৎ",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 118,
+          "single_count": 100,
+          "multiple_completion_count": 18,
+          "exam_tagged_count": 25,
+          "exam_type_counts": {
+            "MAT": 18,
+            "DAT": 9
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 89,
+            "তপন স্যার": 8,
+            "প্রামাণিক স্যার": 8
+          }
+        },
+        {
+          "chapter_id": "paper2_ch04",
+          "file": "physics/paper2_ch04.json",
+          "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+          "chapter_no": 4,
+          "chapter_title": "তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 135,
+          "single_count": 113,
+          "multiple_completion_count": 22,
+          "exam_tagged_count": 22,
+          "exam_type_counts": {
+            "MAT": 11,
+            "DAT": 12
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 104,
+            "প্রামাণিক স্যার": 13,
+            "তপন স্যার": 5
+          }
+        },
+        {
+          "chapter_id": "paper2_ch05",
+          "file": "physics/paper2_ch05.json",
+          "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+          "chapter_no": 5,
+          "chapter_title": "তড়িৎ চৌম্বক আবেশ ও পরিবর্তী প্রবাহ",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 74,
+          "single_count": 60,
+          "multiple_completion_count": 14,
+          "exam_tagged_count": 6,
+          "exam_type_counts": {
+            "MAT": 3,
+            "DAT": 4
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 61,
+            "তপন স্যার": 3,
+            "প্রামাণিক স্যার": 3
+          }
+        },
+        {
+          "chapter_id": "paper2_ch06",
+          "file": "physics/paper2_ch06.json",
+          "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+          "chapter_no": 6,
+          "chapter_title": "জ্যামিতিক আলোকবিজ্ঞান",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 140,
+          "single_count": 115,
+          "multiple_completion_count": 25,
+          "exam_tagged_count": 23,
+          "exam_type_counts": {
+            "MAT": 12,
+            "DAT": 13
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 101,
+            "তপন স্যার": 17,
+            "প্রামাণিক স্যার": 9
+          }
+        },
+        {
+          "chapter_id": "paper2_ch07",
+          "file": "physics/paper2_ch07.json",
+          "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+          "chapter_no": 7,
+          "chapter_title": "ভৌত আলোকবিজ্ঞান",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 130,
+          "single_count": 106,
+          "multiple_completion_count": 24,
+          "exam_tagged_count": 22,
+          "exam_type_counts": {
+            "MAT": 16,
+            "DAT": 8
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 98,
+            "তপন স্যার": 12,
+            "প্রামাণিক স্যার": 6
+          }
+        },
+        {
+          "chapter_id": "paper2_ch08",
+          "file": "physics/paper2_ch08.json",
+          "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+          "chapter_no": 8,
+          "chapter_title": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 105,
+          "single_count": 87,
+          "multiple_completion_count": 18,
+          "exam_tagged_count": 25,
+          "exam_type_counts": {
+            "MAT": 18,
+            "DAT": 8
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 81,
+            "তপন স্যার": 14,
+            "প্রামাণিক স্যার": 2
+          }
+        },
+        {
+          "chapter_id": "paper2_ch09",
+          "file": "physics/paper2_ch09.json",
+          "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+          "chapter_no": 9,
+          "chapter_title": "পরমাণু মডেল এবং নিউক্লিয়ার পদার্থবিজ্ঞান",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 140,
+          "single_count": 115,
+          "multiple_completion_count": 25,
+          "exam_tagged_count": 23,
+          "exam_type_counts": {
+            "MAT": 10,
+            "DAT": 13
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 117,
+            "তপন স্যার": 6,
+            "প্রামাণিক স্যার": 5
+          }
+        },
+        {
+          "chapter_id": "paper2_ch10",
+          "file": "physics/paper2_ch10.json",
+          "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+          "chapter_no": 10,
+          "chapter_title": "সেমিকন্ডাক্টর ও ইলেকট্রনিক্স",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 122,
+          "single_count": 101,
+          "multiple_completion_count": 21,
+          "exam_tagged_count": 12,
+          "exam_type_counts": {
+            "MAT": 6,
+            "DAT": 6
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 94,
+            "তপন স্যার": 10,
+            "প্রামাণিক স্যার": 5
+          }
+        },
+        {
+          "chapter_id": "paper2_ch11",
+          "file": "physics/paper2_ch11.json",
+          "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+          "chapter_no": 11,
+          "chapter_title": "জ্যোতির্বিদ্যা",
+          "reference_book": "ইসহাক স্যার",
+          "question_count": 142,
+          "single_count": 120,
+          "multiple_completion_count": 22,
+          "exam_tagged_count": 15,
+          "exam_type_counts": {
+            "MAT": 10,
+            "DAT": 5
+          },
+          "author_counts": {
+            "ইসহাক স্যার": 88,
+            "প্রামাণিক স্যার": 27,
+            "তপন স্যার": 18
+          }
+        },
+        {
+          "chapter_id": "paper2_rapid_review",
+          "file": "physics/paper2_rapid_review.json",
+          "paper": "পদার্থবিজ্ঞান ২য় পত্র",
+          "chapter_no": 91,
+          "chapter_title": "Rapid Review",
+          "reference_book": "",
+          "question_count": 497,
+          "single_count": 394,
+          "multiple_completion_count": 103,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
           "author_counts": {}
         }
       ],
-      "total_questions": 8
+      "total_questions": 3627
     },
     {
       "id": "english",
@@ -982,6 +1434,6 @@
       "total_questions": 0
     }
   ],
-  "total_questions": 7282,
-  "total_chapters": 53
+  "total_questions": 10901,
+  "total_chapters": 75
 }

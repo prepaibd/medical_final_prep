@@ -4,11 +4,11 @@
   "subject_name": "পদার্থবিজ্ঞান",
   "paper": "পদার্থবিজ্ঞান ১ম পত্র",
   "chapter_no": 1,
-  "chapter_title": "ভৌত জগত ও পরিমাপ",
+  "chapter_title": "ভৌত জগৎ ও পরিমাপ",
   "reference_book": "ইসহাক স্যার",
   "questions": [
     {
-      "id": "phy_1_01_001",
+      "id": "physics_paper1_ch01_01",
       "type": "single",
       "question": "রক্তচাপ মাপার যন্ত্রের নাম কী?",
       "statements": [],
@@ -16,97 +16,33 @@
       "options": {
         "a": "হাইগ্রোমিটার",
         "b": "স্ফিগমোম্যানোমিটার",
-        "c": "ব্যারোমিটার",
-        "d": "স্টেথোস্কোপ"
+        "c": "টনোমিটার",
+        "d": "স্পিডোমিটার"
       },
       "answer": "b",
-      "explanation": "রক্তচাপ পরিমাপের জন্য স্ফিগমোম্যানোমিটার ব্যবহৃত হয়; জলীয় বাষ্প মাপতে হাইগ্রোমিটার ব্যবহৃত হয়।",
-      "exam_tags": ["MAT: 25-26"],
-      "source": {
-        "pdf": "MEDI Physic .pdf",
-        "page": 2,
-        "fact_no": "০১",
-        "raw_fact": "রক্তচাপ মাপার যন্ত্রের নাম → স্ফিগমোম্যানোমিটার। [MAT: 25-26]"
-      }
-    },
-    {
-      "id": "phy_1_01_002",
-      "type": "single",
-      "question": "কাজ বা শক্তির মাত্রা সমীকরণ কোনটি?",
-      "statements": [],
-      "question_footer": null,
-      "options": {
-        "a": "MLT⁻²",
-        "b": "ML²T⁻³",
-        "c": "ML²T⁻²",
-        "d": "MLT⁻¹"
-      },
-      "answer": "c",
-      "explanation": "কাজ বা শক্তির মাত্রা হলো [ML²T⁻²]। (ক্ষমতার মাত্রা [ML²T⁻³] এবং বলের ঘাত/রৈখিক ভরবেগের মাত্রা [MLT⁻¹]।)",
-      "exam_tags": ["MAT: 10-11"],
-      "source": {
-        "pdf": "MEDI Physic .pdf",
-        "page": 2,
-        "fact_no": "০৪",
-        "raw_fact": "কাজ/শক্তির মাত্রা → ML²T⁻² [MAT: 10-11]"
-      }
-    },
-    {
-      "id": "phy_1_01_003",
-      "type": "multiple_completion",
-      "question": "ভৌত জগতের মৌলিক উপাদান হলো—",
-      "statements": [
-        "i. ভর ও শক্তি",
-        "ii. স্থান ও কাল",
-        "iii. ত্বরণ ও বল"
+      "explanation": "রক্তচাপ পরিমাপের জন্য স্ফিগমোম্যানোমিটার নামক যন্ত্র ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 25-26"
       ],
-      "question_footer": "নিচের কোনটি সঠিক?",
-      "options": {
-        "a": "i ও ii",
-        "b": "i ও iii",
-        "c": "ii ও iii",
-        "d": "i, ii ও iii"
-      },
-      "answer": "a",
-      "explanation": "ভৌত জগতের উপাদান চারটি— ভর, স্থান, কাল ও শক্তি।",
-      "exam_tags": [],
       "source": {
         "pdf": "MEDI Physic .pdf",
         "page": 2,
-        "fact_no": "০৫",
-        "raw_fact": "ভৌত জগতের উপাদান চারটি → ভর, স্থান, কাল ও শক্তি।"
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "রক্তচাপ মাপার যন্ত্রের নাম → স্ফিগমোম্যানোমিটার। [MAT: 25-26]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
       }
     },
     {
-      "id": "phy_1_01_004",
-      "type": "single",
-      "question": "এক আলোকবর্ষ সমান কত মিটার?",
-      "statements": [],
-      "question_footer": null,
-      "options": {
-        "a": "9.4 × 10¹² m",
-        "b": "9.4 × 10¹⁵ m",
-        "c": "3.26 × 10¹⁵ m",
-        "d": "9.4 × 10¹⁸ m"
-      },
-      "answer": "b",
-      "explanation": "এক আলোকবর্ষ = 9.4 × 10¹⁵ m বা 9.4 × 10¹² km।",
-      "exam_tags": ["MAT: 24-25", "DAT: 20-21"],
-      "source": {
-        "pdf": "MEDI Physic .pdf",
-        "page": 2,
-        "fact_no": "১৮",
-        "raw_fact": "এক আলোকবর্ষ সমান → 9.4 × 10¹⁵ m বা 9.4 × 10¹² km। [MAT: 24-25; DAT: 20-21]"
-      }
-    },
-    {
-      "id": "phy_1_01_005",
+      "id": "physics_paper1_ch01_02",
       "type": "multiple_completion",
-      "question": "নিউটনীয় বা চিরায়ত বলবিদ্যায় অপরিবর্তনীয় ধরা হয়—",
+      "question": "পদার্থবিজ্ঞানের আওতাভুক্ত বিষয় হলো—",
       "statements": [
-        "i. স্থান",
-        "ii. কাল",
-        "iii. ভর"
+        "i. Astronomy",
+        "ii. Electromagnetism",
+        "iii. Thermodynamics"
       ],
       "question_footer": "নিচের কোনটি সঠিক?",
       "options": {
@@ -116,67 +52,85 @@
         "d": "i, ii ও iii"
       },
       "answer": "d",
-      "explanation": "নিউটনীয় বা চিরায়ত বলবিদ্যায় স্থান, কাল ও ভর তিনটিকেই অপরিবর্তনীয় হিসেবে ধরা হয়।",
-      "exam_tags": ["MAT: 22-23"],
+      "explanation": "Astronomy, Electromagnetism এবং Thermodynamics প্রভৃতি পদার্থবিজ্ঞানের আওতাভুক্ত।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
       "source": {
         "pdf": "MEDI Physic .pdf",
         "page": 2,
-        "fact_no": "২০",
-        "raw_fact": "নিউটনীয় বা চিরায়ত বলবিদ্যায় অপরিবর্তনীয় → স্থান, কাল, ভর। [MAT: 22-23]"
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "পদার্থবিজ্ঞানের আওতাভুক্ত → Astronomy, Electromagnetism, Thermodynamics প্রভৃতি। [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
       }
     },
     {
-      "id": "phy_1_01_006",
+      "id": "physics_paper1_ch01_03",
       "type": "single",
-      "question": "চাপের SI একক কোনটি?",
+      "question": "পদার্থবিদ্যা লব্ধ জ্ঞান নিচের কোন চিকিৎসা পদ্ধতিতে প্রয়োগ করা হয়?",
       "statements": [],
       "question_footer": null,
       "options": {
-        "a": "Nm⁻¹",
-        "b": "Nm⁻²",
-        "c": "Nm",
-        "d": "kgms⁻²"
-      },
-      "answer": "b",
-      "explanation": "চাপের SI একক হলো Pascal বা Nm⁻²। (স্প্রিং ধ্রুবকের একক Nm⁻¹ এবং কাজের একক Nm।)",
-      "exam_tags": ["MAT: 19-20"],
-      "source": {
-        "pdf": "MEDI Physic .pdf",
-        "page": 2,
-        "fact_no": "২২",
-        "raw_fact": "চাপের SI একক → Pascal বা Nm⁻²। [MAT: 19-20]"
-      }
-    },
-    {
-      "id": "phy_1_01_007",
-      "type": "single",
-      "question": "দূরত্ব পরিমাপের সবচেয়ে বড় একক কোনটি?",
-      "statements": [],
-      "question_footer": null,
-      "options": {
-        "a": "আলোকবর্ষ",
-        "b": "মেগামিটার",
-        "c": "পারসেক",
-        "d": "অ্যাংস্ট্রম"
+        "a": "Astronomy",
+        "b": "Thermodynamics",
+        "c": "Endoscopy",
+        "d": "Electromagnetism"
       },
       "answer": "c",
-      "explanation": "দূরত্বের সবচেয়ে বড় একক পারসেক (১ পারসেক = ৩.২৬ আলোকবর্ষ)। ক্রম: পারসেক > আলোকবর্ষ > মেগামিটার > অ্যাংস্ট্রম।",
-      "exam_tags": [],
+      "explanation": "X-Ray, Ultrasound, CT Scan, MRI, ECG, Endoscopy, Radiotherapy, ETT এবং Angiography প্রভৃতি ক্ষেত্রে পদার্থবিদ্যা লব্ধ জ্ঞান চিকিৎসা বিদ্যায় প্রয়োগ করা হয়।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
       "source": {
         "pdf": "MEDI Physic .pdf",
         "page": 2,
-        "fact_no": "৩৩",
-        "raw_fact": "দূরত্বের সবচেয়ে বড় একক → পারসেক।"
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "পদার্থবিদ্যা লব্ধ জ্ঞান চিকিৎসা বিদ্যায় যেখানে প্রয়োগ করা হয় → X-Ray, Ultrasound, CT Scan, MRI, ECG, Endoscopy, Radiotherapy, ETT, Angiography প্রভৃতি। [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
       }
     },
     {
-      "id": "phy_1_01_008",
+      "id": "physics_paper1_ch01_04",
+      "type": "single",
+      "question": "কাজ বা শক্তির মাত্রা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ML²T⁻²",
+        "b": "MLT⁻²",
+        "c": "ML²T⁻³",
+        "d": "ML⁻¹T⁻²"
+      },
+      "answer": "a",
+      "explanation": "কাজ বা শক্তির মাত্রা হলো ML²T⁻²।",
+      "exam_tags": [
+        "MAT: 10-11"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "কাজ/শক্তির মাত্রা → ML²T⁻² [MAT: 10-11]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_05",
       "type": "multiple_completion",
-      "question": "নিচের কোন রাশিগুলো মাত্রাহীন?",
+      "question": "ভৌত জগতের উপাদান হলো—",
       "statements": [
-        "i. কোণ ও ঘনকোণ",
-        "ii. বিকৃতি ও পয়সনের অনুপাত",
-        "iii. রৈখিক ভরবেগ ও বলের ঘাত"
+        "i. ভর ও স্থান",
+        "ii. কাল ও শক্তি",
+        "iii. বেগ ও ত্বরণ"
       ],
       "question_footer": "নিচের কোনটি সঠিক?",
       "options": {
@@ -186,13 +140,3944 @@
         "d": "i, ii ও iii"
       },
       "answer": "a",
-      "explanation": "কোণ, ঘনকোণ, বিকৃতি ও পয়সনের অনুপাত মাত্রাহীন রাশি। বলের ঘাত ও রৈখিক ভরবেগের মাত্রা [MLT⁻¹]।",
+      "explanation": "ভৌত জগতের উপাদান চারটি, যথা— ভর, স্থান, কাল ও শক্তি।",
       "exam_tags": [],
       "source": {
         "pdf": "MEDI Physic .pdf",
         "page": 2,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "ভৌত জগতের উপাদান চারটি → ভর, স্থান, কাল ও শক্তি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_06",
+      "type": "multiple_completion",
+      "question": "পদার্থের সাধারণ ধর্ম হলো—",
+      "statements": [
+        "i. ওজন",
+        "ii. সান্দ্রতা",
+        "iii. বিকৃতি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ওজন, বিকৃতি ও রোধ হলো পদার্থের সাধারণ ধর্ম; অপরদিকে সান্দ্রতা তরল পদার্থের বিশেষ ধর্ম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "পদার্থের সাধারণ ধর্ম → ওজন, বিকৃতি, রোধ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_07",
+      "type": "single",
+      "question": "নিচের কোনটি তরল পদার্থের বিশেষ ধর্ম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ওজন",
+        "b": "বিকৃতি",
+        "c": "রোধ",
+        "d": "সান্দ্রতা"
+      },
+      "answer": "d",
+      "explanation": "সান্দ্রতা হলো তরল পদার্থের বিশেষ ধর্ম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "তরল পদার্থের বিশেষ ধর্ম → সান্দ্রতা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_08",
+      "type": "single",
+      "question": "জলীয় বাষ্প মাপার যন্ত্রের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইড্রোমিটার",
+        "b": "টনোমিটার",
+        "c": "হাইগ্রোমিটার",
+        "d": "স্ফিগমোম্যানোমিটার"
+      },
+      "answer": "c",
+      "explanation": "জলীয় বাষ্প মাপার যন্ত্র হলো হাইগ্রোমিটার; অপরদিকে তরলের ঘনত্ব মাপার যন্ত্র হলো হাইড্রোমিটার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "জলীয় বাষ্প মাপার যন্ত্র → হাইগ্রোমিটার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_09",
+      "type": "single",
+      "question": "স্প্রিং ধ্রুবকের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Nm⁻¹",
+        "b": "Nm",
+        "c": "Nm⁻²",
+        "d": "kgm²"
+      },
+      "answer": "a",
+      "explanation": "স্প্রিং ধ্রুবকের একক হলো Nm⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "স্প্রিং ধ্রুবকের একক → Nm⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_10",
+      "type": "single",
+      "question": "কাজের এককের সমতুল্য একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Nm⁻¹",
+        "b": "Nm",
+        "c": "Nm⁻²",
+        "d": "kgm²"
+      },
+      "answer": "b",
+      "explanation": "কাজের এককের সমতুল্য একক হলো Nm।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "কাজের এককের সমতুল্য → Nm.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_11",
+      "type": "single",
+      "question": "বিনা প্রমাণে কোনো কিছু মেনে নেওয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনুকল্প",
+        "b": "তত্ত্ব",
+        "c": "নীতি",
+        "d": "স্বীকার্য"
+      },
+      "answer": "d",
+      "explanation": "বিনা প্রমাণে কোনো কিছু মেনে নেওয়াকে স্বীকার্য বলে।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "বিনা প্রমাণে কোনো কিছু মেনে নেওয়াকে বলে → স্বীকার্য। [DAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_12",
+      "type": "single",
+      "question": "স্বতঃসিদ্ধ বা স্বীকার্য বলতে কী বোঝায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোনো সূত্র বা নীতি",
+        "b": "কোনো অনুকল্প বা সূত্র",
+        "c": "কোনো ধারণা বা তত্ত্ব",
+        "d": "কোনো পরীক্ষণ বা নীতি"
+      },
+      "answer": "c",
+      "explanation": "স্বতঃসিদ্ধ বা স্বীকার্য হলো কোনো ধারণা বা তত্ত্ব।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "স্বতঃসিদ্ধ বা স্বীকার্য → কোনো ধারণা বা তত্ত্ব।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_13",
+      "type": "single",
+      "question": "অনুকল্পের উপর ভিত্তি করে কী গড়ে ওঠে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তত্ত্ব",
+        "b": "স্বীকার্য",
+        "c": "নীতি",
+        "d": "ধারণা"
+      },
+      "answer": "a",
+      "explanation": "অনুকল্পের উপর ভিত্তি করে তত্ত্ব গড়ে ওঠে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "অনুকল্পের উপর ভিত্তি করে গড়ে উঠে → তত্ত্ব।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_14",
+      "type": "single",
+      "question": "একটি আদর্শ বা যুক্তিপূর্ণ আচরণের ভিত্তি, যার সাপেক্ষে অন্যান্য বিষয় তুলনা, বিচার-বিশ্লেষণ ও পরিমাপ করা হয়, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বীকার্য",
+        "b": "নীতি",
+        "c": "অনুকল্প",
+        "d": "ধারণা"
+      },
+      "answer": "b",
+      "explanation": "যে আদর্শ বা যুক্তিপূর্ণ আচরণের ভিত্তির সাপেক্ষে অন্যান্য বিষয় তুলনা, বিচার-বিশ্লেষণ ও পরিমাপ করা হয়, তা হলো নীতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "একটি আদর্শ বা যুক্তিপূর্ণ আচরণের ভিত্তি যার সাপেক্ষে অন্যান্য বিষয় তুলনা, বিচার বিশ্লেষণ ও পরিমাপ করা হয় তা হলো → নীতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_15",
+      "type": "single",
+      "question": "পরীক্ষা দ্বারা প্রমাণিত অনুকল্পকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বীকার্য",
+        "b": "নীতি",
+        "c": "ধারণা",
+        "d": "তত্ত্ব"
+      },
+      "answer": "d",
+      "explanation": "পরীক্ষা দ্বারা প্রমাণিত অনুকল্পকে তত্ত্ব বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "পরীক্ষা দ্বারা প্রমাণিত অনুকল্পকে বলে → তত্ত্ব।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_16",
+      "type": "single",
+      "question": "পদার্থবিজ্ঞানের ভিত্তির সাধারণ সূত্রগুলোকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তত্ত্ব",
+        "b": "অনুকল্প",
+        "c": "নীতি",
+        "d": "স্বীকার্য"
+      },
+      "answer": "c",
+      "explanation": "পদার্থবিজ্ঞানের ভিত্তির সাধারণ সূত্রগুলোকে নীতি বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "পদার্থবিজ্ঞানের ভিত্তির সাধারণ সূত্রগুলোকে বলা হয় → নীতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_17",
+      "type": "single",
+      "question": "“তাপ এক প্রকার শক্তি”—পদার্থবিজ্ঞানে এটি নিচের কোনটির উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধারণা",
+        "b": "নীতি",
+        "c": "স্বীকার্য",
+        "d": "অনুকল্প"
+      },
+      "answer": "a",
+      "explanation": "“তাপ এক প্রকার শক্তি”—এটি একটি ধারণা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "“তাপ এক প্রকার শক্তি” -এটি একটি → ধারণা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_18",
+      "type": "single",
+      "question": "এক আলোকবর্ষ সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "9.4 × 10¹²m",
+        "b": "9.4 × 10¹⁵m",
+        "c": "9.4 × 10¹⁶m",
+        "d": "9.4 × 10¹⁸m"
+      },
+      "answer": "b",
+      "explanation": "এক আলোকবর্ষ সমান 9.4 × 10¹⁵m বা 9.4 × 10¹²km।",
+      "exam_tags": [
+        "MAT: 24-25",
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "এক আলোকবর্ষ সমান → 9.4 × 10¹⁵m বা 9.4 × 10¹²km. [MAT: 24-25; DAT: 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_19",
+      "type": "single",
+      "question": "1 অ্যাটো-মিটার সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻¹²m",
+        "b": "10⁻¹⁵m",
+        "c": "10⁻²¹m",
+        "d": "10⁻¹⁸m"
+      },
+      "answer": "d",
+      "explanation": "1 অ্যাটো-মিটার সমান 10⁻¹⁸m।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "1 অ্যাটো-মিটার = 10⁻¹⁸m. [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_20",
+      "type": "multiple_completion",
+      "question": "নিউটনীয় বা চিরায়ত বলবিদ্যায় অপরিবর্তনীয় থাকে—",
+      "statements": [
+        "i. বেগ",
+        "ii. স্থান ও কাল",
+        "iii. ভর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "নিউটনীয় বা চিরায়ত বলবিদ্যায় স্থান, কাল ও ভর অপরিবর্তনীয় থাকে।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "নিউটনীয় বা চিরায়ত বলবিদ্যায় অপরিবর্তনীয় → স্থান, কাল, ভর। [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_21",
+      "type": "multiple_completion",
+      "question": "এস.আই. (SI) এককের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. কিলোগ্রাম ও মিটার",
+        "ii. সেন্টিমিটার ও গ্রাম",
+        "iii. কেলভিন ও রেডিয়ান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কিলোগ্রাম, কেলভিন, মিটার, রেডিয়ান ও সেকেন্ড ইত্যাদি এস.আই. (SI) একক; অপরদিকে সেন্টিমিটার ও গ্রাম C.G.S. একক।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "এস আই একক হলো → কিলোগ্রাম, কেলভিন, মিটার, রেডিয়ান ও সেকেন্ড ইত্যাদি। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_22",
+      "type": "single",
+      "question": "চাপের SI একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Nm⁻²",
+        "b": "Nm⁻¹",
+        "c": "Nm",
+        "d": "kgms⁻²"
+      },
+      "answer": "a",
+      "explanation": "চাপের SI একক হলো Pascal বা Nm⁻²।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "চাপের SI একক → Pascal বা Nm⁻². [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_23",
+      "type": "single",
+      "question": "১ কিউসেক পানির ঘনফল কত লিটার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "28.137 লিটার",
+        "b": "23.817 লিটার",
+        "c": "28.317 লিটার",
+        "d": "18.317 লিটার"
+      },
+      "answer": "c",
+      "explanation": "১ (এক) কিউসেক পানির ঘনফল হলো 28.317 লিটার।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "১ (এক) কিউসেক পানির ঘনফল → 28.317 লিটার। [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_24",
+      "type": "single",
+      "question": "1 মাইল ও 1 কিলোমিটার দূরত্বের মধ্যে পার্থক্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "600 m",
+        "b": "619 m",
+        "c": "509 m",
+        "d": "609 m"
+      },
+      "answer": "d",
+      "explanation": "1 মাইল ও 1 কিলোমিটার দূরত্বের মধ্যে পার্থক্য হলো 609 m।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "1 মাইল ও 1 কিলোমিটার দূরত্বের মধ্যে পার্থক্য → 609 m. [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_25",
+      "type": "single",
+      "question": "পদার্থের পরিমাণের এস.আই. (SI) একক কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মোল",
+        "b": "কেলভিন",
+        "c": "কিলোগ্রাম",
+        "d": "অ্যাম্পিয়ার"
+      },
+      "answer": "a",
+      "explanation": "পদার্থের পরিমাণের এস.আই. একক হলো মোল।",
+      "exam_tags": [
+        "MAT: 10-11"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "পদার্থের পরিমাণের এস.আই. একক হলো → মোল। [MAT: 10-11]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_26",
+      "type": "multiple_completion",
+      "question": "ভৌত পরিমাপে লব্ধ রাশি হলো—",
+      "statements": [
+        "i. কম্পাঙ্ক ও বেগ",
+        "ii. দৈর্ঘ্য ও ভর",
+        "iii. ত্বরণ ও বল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কম্পাঙ্ক, বেগ, ত্বরণ, শক্তি ও বল প্রভৃতি লব্ধ রাশি; অপরদিকে দৈর্ঘ্য ও ভর মৌলিক রাশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "লব্ধ রাশি → কম্পাঙ্ক, বেগ, ত্বরণ, শক্তি ও বল প্রভৃতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_27",
+      "type": "multiple_completion",
+      "question": "ভৌত রাশির মধ্যে মৌলিক রাশি হলো—",
+      "statements": [
+        "i. বেগ ও বল",
+        "ii. দৈর্ঘ্য ও ভর",
+        "iii. বিদ্যুৎ প্রবাহ ও পদার্থের পরিমাণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "দৈর্ঘ্য, ভর, সময়, বিদ্যুৎ প্রবাহ ও পদার্থের পরিমাণ মৌলিক রাশি; অপরদিকে বেগ ও বল লব্ধ রাশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "মৌলিক রাশি → দৈর্ঘ্য, ভর, সময়, বিদ্যুৎ প্রবাহ ও পদার্থের পরিমাণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_28",
+      "type": "single",
+      "question": "1 পিকোমিটার সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻⁶m",
+        "b": "10⁻¹⁵m",
+        "c": "10⁻¹⁸m",
+        "d": "10⁻¹²m"
+      },
+      "answer": "d",
+      "explanation": "1 পিকোমিটার (p) সমান 10⁻¹²m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "1 পিকোমিটার (p) → 10⁻¹²m.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_29",
+      "type": "single",
+      "question": "1 ফেমটোমিটার (fm) সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻¹⁵ m",
+        "b": "10⁻¹² m",
+        "c": "10⁻¹⁸ m",
+        "d": "10⁻¹⁰ m"
+      },
+      "answer": "a",
+      "explanation": "1 ফেমটোমিটার (fm) সমান 10⁻¹⁵ m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "1 ফেমটোমিটার (fm) → 10⁻¹⁵ m.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_30",
+      "type": "single",
+      "question": "দৈর্ঘ্যের এককের মান অনুযায়ী বড় থেকে ছোট সঠিক ক্রম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলোক বছর > পারসেক > মেগামিটার > অ্যাংস্ট্রম",
+        "b": "পারসেক > আলোক বছর > মেগামিটার > অ্যাংস্ট্রম",
+        "c": "পারসেক > মেগামিটার > আলোক বছর > অ্যাংস্ট্রম",
+        "d": "মেগামিটার > পারসেক > আলোক বছর > অ্যাংস্ট্রম"
+      },
+      "answer": "b",
+      "explanation": "দৈর্ঘ্যের এককের সঠিক ক্রম হলো পারসেক > আলোক বছর > মেগামিটার > অ্যাংস্ট্রম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "এককের সঠিক ক্রম → পারসেক > আলোক বছর > মেগামিটার > অ্যাংস্ট্রম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_31",
+      "type": "single",
+      "question": "C.G.S. এককে বোলজম্যান ধ্রুবকের মান S.I. এককের মান অপেক্ষা কত গুণ বেশি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10³ গুণ",
+        "b": "10⁵ গুণ",
+        "c": "10⁷ গুণ",
+        "d": "10¹⁰ গুণ"
+      },
+      "answer": "c",
+      "explanation": "C.G.S. এককে বোলজম্যান ধ্রুবকের মান S.I. এককের মান অপেক্ষা 10⁷ গুণ বেশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "C.G.S. এককে বোলজম্যান ধ্রুবকের মান S.I. এককের মান অপেক্ষা → 10⁷ গুণ বেশি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_32",
+      "type": "single",
+      "question": "Ampere-sec নিচের কোন রাশির একক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিদ্যুৎ প্রবাহ",
+        "b": "ক্ষমতা",
+        "c": "শক্তি",
+        "d": "আধান"
+      },
+      "answer": "d",
+      "explanation": "Ampere-sec হলো আধানের একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "Ampere-sec → আধান এর একক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_33",
+      "type": "single",
+      "question": "দূরত্বের সবচেয়ে বড় একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পারসেক",
+        "b": "আলোকবর্ষ",
+        "c": "মেগামিটার",
+        "d": "টেরামিটার"
+      },
+      "answer": "a",
+      "explanation": "দূরত্বের সবচেয়ে বড় একক হলো পারসেক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "দূরত্বের সবচেয়ে বড় একক → পারসেক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_34",
+      "type": "single",
+      "question": "একটি ফোটনের শক্তি E ও কম্পাঙ্ক ν-এর মধ্যে সম্পর্ক E = hν হলে, এখানে h-এর মাত্রা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ML²T⁻²",
+        "b": "ML²T⁻¹",
+        "c": "ML²T⁻³",
+        "d": "MLT⁻¹"
+      },
+      "answer": "b",
+      "explanation": "E = hν সম্পর্কে h-এর মাত্রা হলো ML²T⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "একটি ফোটনের শক্তি E ও কম্পাঙ্ক ν-এর মধ্যে সম্পর্ক হলো E = hν, এখানে h-এর মাত্রা → ML²T⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_35",
+      "type": "multiple_completion",
+      "question": "বল ধ্রুবকের মাত্রার সমান মাত্রাবিশিষ্ট রাশি হলো—",
+      "statements": [
+        "i. পৃষ্ঠটান",
+        "ii. পৃষ্ঠশক্তি",
+        "iii. রৈখিক ভরবেগ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "বল ধ্রুবকের মাত্রা পৃষ্ঠটান ও পৃষ্ঠশক্তির মাত্রার সমান; অপরদিকে রৈখিক ভরবেগের মাত্রা [MLT⁻¹]।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "বল ধ্রুবকের মাত্রা → পৃষ্ঠটানের ও পৃষ্ঠশক্তির মাত্রার সমান।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_36",
+      "type": "single",
+      "question": "বল ও সরণ উভয়ের একক দ্বিগুণ করলে গতিশক্তির একক কত গুণ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2 গুণ",
+        "b": "8 গুণ",
+        "c": "4 গুণ",
+        "d": "16 গুণ"
+      },
+      "answer": "c",
+      "explanation": "বল ও সরণ উভয়ের একক দ্বিগুণ করলে গতিশক্তির একক 4 গুণ হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "বল ও সরণ উভয়ের একক দ্বিগুণ করলে গতিশক্তির একক হবে → 4 গুণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_37",
+      "type": "single",
+      "question": "এক পারসেক সমান কত আলোকবর্ষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3.62 আলোকবর্ষ",
+        "b": "2.36 আলোকবর্ষ",
+        "c": "6.23 আলোকবর্ষ",
+        "d": "3.26 আলোকবর্ষ"
+      },
+      "answer": "d",
+      "explanation": "এক পারসেক সমান 3.26 আলোকবর্ষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "এক পারসেক → 3.26 আলোকবর্ষ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_38",
+      "type": "single",
+      "question": "চিরায়ত বলবিদ্যার মৌলিক রাশি তিনটি গতির সাথে পরিবর্তিত হয়—এটি কে প্রমাণ করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউটন",
+        "b": "আইনস্টাইন",
+        "c": "গ্যালিলিও",
+        "d": "ম্যাক্স প্ল্যাঙ্ক"
+      },
+      "answer": "b",
+      "explanation": "চিরায়ত বলবিদ্যার মৌলিক রাশি তিনটি গতির সাথে পরিবর্তিত হয়—এটি বিজ্ঞানী আইনস্টাইন প্রমাণ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "চিরায়ত বলবিদ্যার মৌলিক রাশি তিনটি গতির সাথে পরিবর্তিত হয়। এটা প্রমাণ করেন → আইনস্টাইন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_39",
+      "type": "single",
+      "question": "মেট্রিক পদ্ধতির বেলায় তাপমাত্রার একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেলসিয়াস",
+        "b": "ফারেনহাইট",
+        "c": "কেলভিন",
+        "d": "র‍্যাংকিন"
+      },
+      "answer": "c",
+      "explanation": "মেট্রিক পদ্ধতির বেলায় তাপমাত্রার একক হলো কেলভিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "মেট্রিক পদ্ধতির বেলায় তাপমাত্রার একক → কেলভিন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_40",
+      "type": "single",
+      "question": "S.I. পদ্ধতিতে মোট মৌলিক রাশির সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "5",
+        "b": "6",
+        "c": "8",
+        "d": "9"
+      },
+      "answer": "d",
+      "explanation": "S.I. পদ্ধতিতে মোট মৌলিক রাশি 9টি (৭টি মৌলিক ও ২টি সম্পূরক)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "S. I পদ্ধতিতে মোট মৌলিক রাশি → 9.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_41",
+      "type": "multiple_completion",
+      "question": "কোণের একক সংক্রান্ত সঠিক তথ্য হলো—",
+      "statements": [
+        "i. ত্রিমাত্রিক কোণের একক sr",
+        "ii. দ্বিমাত্রিক কোণের একক rad",
+        "iii. দ্বিমাত্রিক কোণের একক cd"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ত্রিমাত্রিক কোণের একক sr এবং দ্বিমাত্রিক কোণের একক rad; অপরদিকে cd হলো দীপন তীব্রতার একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "কোণ (ত্রিমাত্রিক) → sr, কোণ (দ্বিমাত্রিক) → rad.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_42",
+      "type": "single",
+      "question": "দশমিক পদ্ধতিতে দৈর্ঘ্যের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিটার",
+        "b": "সেন্টিমিটার",
+        "c": "মিলিমিটার",
+        "d": "কিলোমিটার"
+      },
+      "answer": "b",
+      "explanation": "দশমিক পদ্ধতিতে দৈর্ঘ্যের একক হলো সেন্টিমিটার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "দশমিক পদ্ধতিতে দৈর্ঘ্যের একক → সেন্টিমিটার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_43",
+      "type": "single",
+      "question": "আপেক্ষিক তাপের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Jkg⁻¹K",
+        "b": "JK⁻¹",
+        "c": "Jkg⁻¹K⁻¹",
+        "d": "Wm⁻²K⁻⁴"
+      },
+      "answer": "c",
+      "explanation": "আপেক্ষিক তাপের একক হলো Jkg⁻¹K⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "আপেক্ষিক তাপের একক → Jkg⁻¹K⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_44",
+      "type": "single",
+      "question": "1 মাইক্রন সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻⁹ m",
+        "b": "10⁻¹⁰ m",
+        "c": "10⁻¹² m",
+        "d": "10⁻⁶ m"
+      },
+      "answer": "d",
+      "explanation": "1 মাইক্রন সমান 10⁻⁶ m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "1 মাইক্রন → 10⁻⁶ m.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_45",
+      "type": "single",
+      "question": "1 Å (অ্যাংস্ট্রম) সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻¹⁰ m",
+        "b": "10⁻⁶ m",
+        "c": "10⁻¹² m",
+        "d": "10⁻¹⁵ m"
+      },
+      "answer": "a",
+      "explanation": "1 Å সমান 10⁻¹⁰ m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "1Å → 10⁻¹⁰ m.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_46",
+      "type": "single",
+      "question": "বলের লব্ধ একককে মৌলিক এককে পরিণত করলে কোনটি হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "kgm²s⁻²",
+        "b": "kgms⁻²",
+        "c": "kgms⁻¹",
+        "d": "kgm⁻¹s⁻²"
+      },
+      "answer": "b",
+      "explanation": "বলের লব্ধ একককে মৌলিক এককে পরিণত করলে kgms⁻² হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "বলের লব্ধ একককে মৌলিক এককে পরিণত করলে হবে → kgms⁻².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_47",
+      "type": "single",
+      "question": "দশমিক পদ্ধতি নিচের কোনটির অপর নাম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "M.K.S পদ্ধতি",
+        "b": "F.P.S পদ্ধতি",
+        "c": "ফ্রেঞ্চ বা C.G.S পদ্ধতি",
+        "d": "S.I পদ্ধতি"
+      },
+      "answer": "c",
+      "explanation": "দশমিক পদ্ধতি হলো ফ্রেঞ্চ বা C.G.S পদ্ধতির অপর নাম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "দশমিক পদ্ধতি → ফ্রেঞ্চ বা C.G.S পদ্ধতি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_48",
+      "type": "single",
+      "question": "M.K.S.A. পদ্ধতিতে বিদ্যুৎ প্রবাহমাত্রার একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেলভিন",
+        "b": "ক্যান্ডেলা",
+        "c": "মোল",
+        "d": "অ্যাম্পিয়ার"
+      },
+      "answer": "d",
+      "explanation": "M.K.S.A. পদ্ধতিতে বিদ্যুৎ প্রবাহমাত্রার একক হলো অ্যাম্পিয়ার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "M. K. S. A পদ্ধতিতে বিদ্যুৎ প্রবাহমাত্রার একক → অ্যাম্পিয়ার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_49",
+      "type": "single",
+      "question": "আন্তর্জাতিক মিটারের দণ্ডটি কত তাপমাত্রায় সংরক্ষণ করা আছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0°C",
+        "b": "4°C",
+        "c": "20°C",
+        "d": "25°C"
+      },
+      "answer": "a",
+      "explanation": "আন্তর্জাতিক মিটারের দণ্ডটি 0°C তাপমাত্রায় সংরক্ষণ করা আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "আন্তর্জাতিক মিটারের দণ্ডটি যে তাপমাত্রায় সংরক্ষণ করা আছে → 0°C.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_50",
+      "type": "single",
+      "question": "বলের ঘাত ও রৈখিক ভরবেগের মাত্রা সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "[MLT⁻²]",
+        "b": "[MLT⁻¹]",
+        "c": "[ML²T⁻²]",
+        "d": "[ML²T⁻¹]"
+      },
+      "answer": "b",
+      "explanation": "বলের ঘাত ও রৈখিক ভরবেগের মাত্রা সমীকরণ হলো [MLT⁻¹]।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "বলের ঘাত ও রৈখিক ভরবেগ এর মাত্রা সমীকরণ → [MLT⁻¹].",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_51",
+      "type": "multiple_completion",
+      "question": "মাত্রাহীন ভৌত রাশি হলো—",
+      "statements": [
+        "i. কোণ ও ঘনকোণ",
+        "ii. বিকৃতি ও পয়সনের অনুপাত",
+        "iii. পীড়ন ও চাপ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "কোণ, ঘনকোণ, বিকৃতি ও পয়সনের অনুপাত মাত্রাহীন রাশি; অপরদিকে পীড়ন ও চাপের মাত্রা ML⁻¹T⁻²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
         "fact_no": "৫১",
-        "raw_fact": "মাত্রাহীন রাশি → কোণ, ঘনকোণ, বিকৃতি, পয়সনের অনুপাত।"
+        "raw_fact": "মাত্রাহীন রাশি → কোণ, ঘনকোণ, বিকৃতি, পয়সনের অনুপাত।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_52",
+      "type": "single",
+      "question": "‘watt-hour’ নিচের কোন রাশির একক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্ষমতা",
+        "b": "বল",
+        "c": "শক্তি",
+        "d": "কম্পাঙ্ক"
+      },
+      "answer": "c",
+      "explanation": "‘watt-hour’ হলো শক্তির একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "‘watt-hour’ হলো → শক্তির একক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_53",
+      "type": "single",
+      "question": "ক্ষমতার মাত্রা সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "[ML²T⁻²]",
+        "b": "[ML²T⁻¹]",
+        "c": "[MLT⁻²]",
+        "d": "[ML²T⁻³]"
+      },
+      "answer": "d",
+      "explanation": "ক্ষমতার মাত্রা সমীকরণ হলো [ML²T⁻³]।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "ক্ষমতার মাত্রা সমীকরণ → [ML²T⁻³].",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_54",
+      "type": "single",
+      "question": "জড়তার ভ্রামকের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "kgm²s⁻²",
+        "b": "kgm²",
+        "c": "kgms⁻²",
+        "d": "kgm⁻¹"
+      },
+      "answer": "b",
+      "explanation": "জড়তার ভ্রামকের একক হলো kgm²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "জড়তার ভ্রামকের একক → kgm².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_55",
+      "type": "single",
+      "question": "“গ্রহগুলোর গতিপথ উপবৃত্তাকার”—তত্ত্বটি কে আবিষ্কার করেছেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোপার্নিকাস",
+        "b": "গ্যালিলিও",
+        "c": "কেপলার",
+        "d": "নিউটন"
+      },
+      "answer": "c",
+      "explanation": "“গ্রহগুলোর গতিপথ উপবৃত্তাকার”—তত্ত্বটি আবিষ্কার করেছেন বিজ্ঞানী কেপলার।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "“গ্রহ গুলির গতিপথ উপবৃত্তাকার”-তত্ত্বটি আবিষ্কার করেছেন → কেপলার। [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_56",
+      "type": "single",
+      "question": "সর্বপ্রথম সূর্যকেন্দ্রিক সৌরজগতের ধারণা প্রদান করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেপলার",
+        "b": "গ্যালিলিও",
+        "c": "থেলিস",
+        "d": "কোপার্নিকাস"
+      },
+      "answer": "d",
+      "explanation": "সর্বপ্রথম সূর্যকেন্দ্রিক সৌরজগতের ধারণা প্রদান করেন কোপার্নিকাস।",
+      "exam_tags": [
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "সর্বপ্রথম সূর্যকেন্দ্রিক সৌরজগতের ধারণা প্রদান করেন → কোপার্নিকাস। [DAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_57",
+      "type": "single",
+      "question": "“পরমাণুর সমস্ত ধন আধান এবং ভর এর কেন্দ্রে অবস্থিত”—এই তত্ত্ব কে উপস্থাপন করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাদারফোর্ড",
+        "b": "হাইজেনবার্গ",
+        "c": "ম্যাক্স প্ল্যাঙ্ক",
+        "d": "আইনস্টাইন"
+      },
+      "answer": "a",
+      "explanation": "“পরমাণুর সমস্ত ধন আধান এবং ভর এর কেন্দ্রে অবস্থিত”—এই তত্ত্ব উপস্থাপন করেন বিজ্ঞানী রাদারফোর্ড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "“পরমাণুর সমস্ত ধন আধান এবং ভর এর কেন্দ্রে অবস্থিত।” – এই তত্ত্ব উপস্থাপন করেন → রাদারফোর্ড।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_58",
+      "type": "single",
+      "question": "তড়িৎ চুম্বকীয় তরঙ্গ তত্ত্ব কে আবিষ্কার করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইগেনস",
+        "b": "ম্যাক্সওয়েল",
+        "c": "মাইকেল ফ্যারাডে",
+        "d": "হাইজেনবার্গ"
+      },
+      "answer": "b",
+      "explanation": "তড়িৎ চুম্বকীয় তরঙ্গ তত্ত্ব আবিষ্কার করেন বিজ্ঞানী ম্যাক্সওয়েল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "তড়িৎ চুম্বকীয় তরঙ্গ তত্ত্ব আবিষ্কার করেন → ম্যাক্সওয়েল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_59",
+      "type": "single",
+      "question": "ক্যালকুলাস কে আবিষ্কার করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যালিলিও",
+        "b": "ম্যাক্সওয়েল",
+        "c": "নিউটন",
+        "d": "কেপলার"
+      },
+      "answer": "c",
+      "explanation": "ক্যালকুলাস আবিষ্কার করেন বিজ্ঞানী নিউটন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "ক্যালকুলাস আবিষ্কার করেন → নিউটন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_60",
+      "type": "single",
+      "question": "“ভর ও শক্তি সমতুল্য”—এটি কোন বিজ্ঞানীর অভিমত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাক্স প্ল্যাঙ্ক",
+        "b": "নিউটন",
+        "c": "রাদারফোর্ড",
+        "d": "আইনস্টাইন"
+      },
+      "answer": "d",
+      "explanation": "“ভর ও শক্তি সমতুল্য”—এটি আইনস্টাইনের অভিমত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "“ভর ও শক্তি সমতুল্য” → আইনস্টাইন এর অভিমত।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_61",
+      "type": "single",
+      "question": "কোয়ান্টাম তত্ত্বের জনক বা “কোনো বস্তু হতে শক্তির বিকিরণ নিরবচ্ছিন্নভাবে ঘটে না”—এই তত্ত্বের প্রবক্তা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাক্স প্ল্যাঙ্ক",
+        "b": "আলবার্ট আইনস্টাইন",
+        "c": "হাইজেনবার্গ",
+        "d": "ম্যাক্সওয়েল"
+      },
+      "answer": "a",
+      "explanation": "“কোনো বস্তু হতে শক্তির বিকিরণ নিরবচ্ছিন্নভাবে ঘটে না”—এই তত্ত্বের প্রবক্তা ও কোয়ান্টাম তত্ত্বের জনক হলেন ম্যাক্স প্ল্যাঙ্ক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "“কোনো বস্তু হতে শক্তির বিকিরণ নিরবিচ্ছিন্নভাবে ঘটে না”– এই তত্ত্বের প্রবক্তা/ কোয়ান্টাম তত্ত্বের জনক → ম্যাক্স প্ল্যাঙ্ক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_62",
+      "type": "single",
+      "question": "কোয়ান্টাম তত্ত্বের ধারণাকে কে সম্প্রসারিত করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাক্স প্ল্যাঙ্ক",
+        "b": "আলবার্ট আইনস্টাইন",
+        "c": "হাইজেনবার্গ",
+        "d": "রাদারফোর্ড"
+      },
+      "answer": "b",
+      "explanation": "কোয়ান্টাম তত্ত্বের ধারণাকে সম্প্রসারিত করেন আলবার্ট আইনস্টাইন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "কোয়ান্টাম তত্ত্বের ধারণাকে সম্প্রসারিত করেন → আলবার্ট আইনস্টাইন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_63",
+      "type": "single",
+      "question": "সূর্যগ্রহণ সম্পর্কিত ভবিষ্যদ্বাণীর জন্য বিখ্যাত বিজ্ঞানী কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোপার্নিকাস",
+        "b": "কেপলার",
+        "c": "থেলিস",
+        "d": "আর্কিমিডিস"
+      },
+      "answer": "c",
+      "explanation": "সূর্যগ্রহণ সম্পর্কিত ভবিষ্যদ্বাণীর জন্য বিখ্যাত বিজ্ঞানী হলেন থেলিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "সূর্যগ্রহণ সম্পর্কিত ভবিষ্যদ্বাণীর জন্য বিখ্যাত → থেলিস।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_64",
+      "type": "multiple_completion",
+      "question": "বিজ্ঞানী গ্যালিলিও আবিষ্কার করেন—",
+      "statements": [
+        "i. পড়ন্ত বস্তুর সূত্র",
+        "ii. যৌগিক অণুবীক্ষণ যন্ত্র",
+        "iii. Telescope"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "পড়ন্ত বস্তুর সূত্র, যৌগিক অণুবীক্ষণ যন্ত্র এবং Telescope—এই তিনটিই বিজ্ঞানী গ্যালিলিও আবিষ্কার করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "পড়ন্ত বস্তুর সূত্র আবিষ্কার করেন / যৌগিক অণুবীক্ষণ যন্ত্রের আবিষ্কারক/Telescope এর আবিষ্কারক → গ্যালিলিও।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_65",
+      "type": "single",
+      "question": "নিউটন আলোর কোন ধর্ম ব্যাখ্যা করেননি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যতিচার",
+        "b": "প্রতিফলন",
+        "c": "প্রতিসরণ",
+        "d": "বিচ্ছুরণ"
+      },
+      "answer": "a",
+      "explanation": "নিউটন আলোর যে ধর্ম ব্যাখ্যা করেননি তা হলো ব্যতিচার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "নিউটন আলোর যে ধর্ম ব্যাখ্যা করেননি → ব্যতিচার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_66",
+      "type": "single",
+      "question": "আলোর তরঙ্গ তত্ত্ব কে প্রদান করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউটন",
+        "b": "হাইগেনস",
+        "c": "ম্যাক্সওয়েল",
+        "d": "ম্যাক্স প্ল্যাঙ্ক"
+      },
+      "answer": "b",
+      "explanation": "আলোর তরঙ্গ তত্ত্ব প্রদান করেন বিজ্ঞানী হাইগেনস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "আলোর তরঙ্গ তত্ত্ব প্রদান করেন → হাইগেনস।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_67",
+      "type": "multiple_completion",
+      "question": "তড়িৎ চৌম্বক আবেশের প্রয়োগ দেখা যায়—",
+      "statements": [
+        "i. জেনারেটরে",
+        "ii. ট্রান্সফর্মারে",
+        "iii. বৈদ্যুতিক মোটরে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "জেনারেটর, ট্রান্সফর্মার এবং বৈদ্যুতিক মোটর তৈরিতে তড়িৎ চৌম্বক আবেশের প্রয়োগ রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "তড়িৎ চৌম্বক আবেশের প্রয়োগ → জেনারেটর, ট্রান্সফর্মার, বৈদ্যুতিক মোটর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_68",
+      "type": "multiple_completion",
+      "question": "আপেক্ষিক তত্ত্বের আবিষ্কারক হলেন—",
+      "statements": [
+        "i. আইনস্টাইন",
+        "ii. ম্যাক্সওয়েল",
+        "iii. লিবনিজ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "আপেক্ষিক তত্ত্বের আবিষ্কারক হলেন আইনস্টাইন ও লিবনিজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "আপেক্ষিক তত্ত্বের আবিষ্কারক → আইনস্টাইন ও লিবনিজ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_69",
+      "type": "single",
+      "question": "তেজকণাবাদ কে আবিষ্কার করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাদারফোর্ড",
+        "b": "ম্যাক্সওয়েল",
+        "c": "প্ল্যাঙ্ক",
+        "d": "হাইজেনবার্গ"
+      },
+      "answer": "c",
+      "explanation": "তেজকণাবাদ আবিষ্কার করেন বিজ্ঞানী প্ল্যাঙ্ক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "তেজকণাবাদ আবিষ্কার করেন → প্ল্যাঙ্ক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_70",
+      "type": "single",
+      "question": "প্রতিফলক টেলিস্কোপের আবিষ্কারক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যালিলিও",
+        "b": "কেপলার",
+        "c": "হাইগেনস",
+        "d": "নিউটন"
+      },
+      "answer": "d",
+      "explanation": "প্রতিফলক টেলিস্কোপের আবিষ্কারক হলেন বিজ্ঞানী নিউটন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "প্রতিফলক টেলিস্কোপের আবিষ্কারক → নিউটন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_71",
+      "type": "single",
+      "question": "লেন্সের সূত্র কে প্রবর্তন করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউটন",
+        "b": "গ্যালিলিও",
+        "c": "হাইগেনস",
+        "d": "কেপলার"
+      },
+      "answer": "a",
+      "explanation": "লেন্সের সূত্র প্রবর্তন করেন বিজ্ঞানী নিউটন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "লেন্সের সূত্র প্রবর্তন করেন → নিউটন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_72",
+      "type": "single",
+      "question": "‘আপেক্ষিক আবেশিক ধারকত্ব’ কে আবিষ্কার করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাক্সওয়েল",
+        "b": "আইনস্টাইন",
+        "c": "মাইকেল ফ্যারাডে",
+        "d": "ম্যাক্স প্ল্যাঙ্ক"
+      },
+      "answer": "c",
+      "explanation": "‘আপেক্ষিক আবেশিক ধারকত্ব’ আবিষ্কার করেন মাইকেল ফ্যারাডে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "‘আপেক্ষিক আবেশিক ধারকত্ব’ আবিষ্কার করেন → মাইকেল ফ্যারাডে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_73",
+      "type": "single",
+      "question": "তরল পদার্থে নিমজ্জিত বস্তুর উপর ক্রিয়াশীল ঊর্ধ্বমুখী বলের সূত্র কে প্রদান করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যালিলিও",
+        "b": "নিউটন",
+        "c": "কেপলার",
+        "d": "আর্কিমিডিস"
+      },
+      "answer": "d",
+      "explanation": "তরল পদার্থে নিমজ্জিত বস্তুর উপর ক্রিয়াশীল ঊর্ধ্বমুখী বলের সূত্র প্রদান করেন আর্কিমিডিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "তরল পদার্থে নিমজ্জিত বস্তুর উপর ক্রিয়াশীল ঊর্ধ্বমুখী বলের সূত্র প্রদান করেন → আর্কিমিডিস।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_74",
+      "type": "multiple_completion",
+      "question": "যান্ত্রিক ত্রুটির অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. লম্বন ত্রুটি",
+        "ii. লেভেল ত্রুটি",
+        "iii. পিছট ত্রুটি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "শূন্য ত্রুটি, লেভেল ত্রুটি ও পিছট ত্রুটি হলো যান্ত্রিক ত্রুটি; অপরদিকে লম্বন ত্রুটি হলো পর্যবেক্ষণজনিত ত্রুটি।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "যান্ত্রিক ত্রুটি → শূন্য ত্রুটি, লেভেল ত্রুটি ও পিছট ত্রুটি। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_75",
+      "type": "single",
+      "question": "ভার্নিয়ার স্কেল দিয়ে সর্বনিম্ন কোন একক পর্যন্ত মাপা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেন্টিমিটার",
+        "b": "মিলিমিটার",
+        "c": "মিটার",
+        "d": "মাইক্রোমিটার"
+      },
+      "answer": "b",
+      "explanation": "ভার্নিয়ার স্কেল দিয়ে সর্বনিম্ন মিলিমিটার একক পর্যন্ত মাপা যায়।",
+      "exam_tags": [
+        "MAT: 11-12"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "ভার্নিয়ার স্কেল দিয়ে সর্বনিম্ন মাপা যায় → মিলিমিটার একক পর্যন্ত। [MAT: 11-12]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_76",
+      "type": "multiple_completion",
+      "question": "অনিয়মিত (random) ত্রুটি ঘটে—",
+      "statements": [
+        "i. পর্যবেক্ষকের পর্যবেক্ষণ ত্রুটির কারণে",
+        "ii. পরীক্ষাকালে যন্ত্রের অবস্থান পরিবর্তনের কারণে",
+        "iii. স্ক্রু গেজের পিছট ত্রুটির কারণে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "পর্যবেক্ষকের পর্যবেক্ষণ ত্রুটি ও পরীক্ষাকালে যন্ত্রের অবস্থান পরিবর্তন হলো অনিয়মিত (random) ত্রুটি; অপরদিকে পিছট ত্রুটি হলো যান্ত্রিক ত্রুটি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "অনিয়মিত (random) ত্রুটি → পর্যবেক্ষকের পর্যবেক্ষণ ত্রুটি, পরীক্ষাকালে যন্ত্রের অবস্থান পরিবর্তন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_77",
+      "type": "single",
+      "question": "নিচের কোনটি পুনরাবৃত্তিক ত্রুটির উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্ক্রু গেজের শূন্য ত্রুটি",
+        "b": "লম্বন ত্রুটি",
+        "c": "পরিবেশগত ত্রুটি",
+        "d": "প্রান্ত দাগ ত্রুটি"
+      },
+      "answer": "a",
+      "explanation": "স্ক্রু গেজের শূন্য ত্রুটি হলো এক ধরনের পুনরাবৃত্তিক ত্রুটি; অপরদিকে লম্বন ত্রুটি, পরিবেশগত ত্রুটি ও প্রান্ত দাগ ত্রুটি পর্যবেক্ষণজনিত ত্রুটি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "পুনরাবৃত্তিক ত্রুটি → স্ক্রু গেজের শূন্য ত্রুটি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_78",
+      "type": "single",
+      "question": "পর্যবেক্ষকের কারণে পাঠে যে ত্রুটি হয়, তার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শূন্য ত্রুটি",
+        "b": "লম্বন ত্রুটি",
+        "c": "লেভেল ত্রুটি",
+        "d": "পিছট ত্রুটি"
+      },
+      "answer": "b",
+      "explanation": "পর্যবেক্ষকের কারণে পাঠে যে ত্রুটি হয় তাকে লম্বন ত্রুটি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "পর্যবেক্ষকের কারণে পাঠে যে ত্রুটি হয় → লম্বন ত্রুটি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_79",
+      "type": "multiple_completion",
+      "question": "যেসব যন্ত্রে লেভেল ত্রুটি পরিহার করা যায় তা হলো—",
+      "statements": [
+        "i. স্পিডোমিটার",
+        "ii. বিক্ষেপ চৌম্বকমান যন্ত্র",
+        "iii. ট্যানজেন্ট গ্যালভানোমিটার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "নিক্তি, বিক্ষেপ চৌম্বকমান যন্ত্র এবং ট্যানজেন্ট গ্যালভানোমিটার যন্ত্রে লেভেল ত্রুটি পরিহার করা যায়; স্পিডোমিটার গতি পরিমাপের যন্ত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "যে যন্ত্রে লেভেল ত্রুটি পরিহার করা যায় → নিক্তি, বিক্ষেপ চৌম্বকমান যন্ত্র, ট্যানজেন্ট গ্যালভানোমিটার যন্ত্রে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_80",
+      "type": "single",
+      "question": "শুধু স্ক্রু জাতীয় যন্ত্রে নিচের কোন ত্রুটি থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লম্বন ত্রুটি",
+        "b": "লেভেল ত্রুটি",
+        "c": "পিছট ত্রুটি",
+        "d": "শূন্য ত্রুটি"
+      },
+      "answer": "c",
+      "explanation": "পিছট ত্রুটি কেবল স্ক্রু জাতীয় যন্ত্রেই দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "শুধু স্ক্রু জাতীয় যন্ত্রে থাকে → পিছট ত্রুটি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_81",
+      "type": "single",
+      "question": "একটি রাশির প্রকৃত মান ও পরিমাপ্য মানের পার্থক্যকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আপেক্ষিক ত্রুটি",
+        "b": "শতকরা ত্রুটি",
+        "c": "পদ্ধতিগত ত্রুটি",
+        "d": "পরম ত্রুটি"
+      },
+      "answer": "d",
+      "explanation": "কোনো রাশির প্রকৃত মান ও পরিমাপ্য মানের পার্থক্যকে পরম ত্রুটি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "একটি রাশির প্রকৃত মান ও পরিমাপ্য মানের পার্থক্যকে বলে → পরম ত্রুটি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_82",
+      "type": "single",
+      "question": "আপেক্ষিক ত্রুটি ও শতকরা ত্রুটির মধ্যে সঠিক সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শতকরা ত্রুটি = আপেক্ষিক ত্রুটি × 100%",
+        "b": "শতকরা ত্রুটি = আপেক্ষিক ত্রুটি ÷ 100%",
+        "c": "আপেক্ষিক ত্রুটি = শতকরা ত্রুটি × 100%",
+        "d": "শতকরা ত্রুটি = পরম ত্রুটি × 100%"
+      },
+      "answer": "a",
+      "explanation": "আপেক্ষিক ত্রুটি ও শতকরা ত্রুটির মধ্যকার সম্পর্ক হলো: শতকরা ত্রুটি = আপেক্ষিক ত্রুটি × 100%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "আপেক্ষিক ত্রুটি ও শতকরা ত্রুটির মধ্যে সম্পর্ক → শতকরা ত্রুটি = আপেক্ষিক ত্রুটি × 100%।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_83",
+      "type": "single",
+      "question": "লেভেল ত্রুটি নিচের কোন যন্ত্রে পরিমাপের জন্য প্রযোজ্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভার্নিয়ার স্কেল",
+        "b": "রাসায়নিক নিক্তি বা তুলাযন্ত্র",
+        "c": "স্ক্রু গেজ",
+        "d": "স্লাইড ক্যালিপার্স"
+      },
+      "answer": "b",
+      "explanation": "লেভেল ত্রুটি রাসায়নিক নিক্তি বা তুলাযন্ত্রে পরিমাপের জন্য প্রযোজ্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "লেভেল ত্রুটি → রাসায়নিক নিক্তি বা তুলাযন্ত্রে পরিমাপের জন্য প্রযোজ্য।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_84",
+      "type": "single",
+      "question": "কোন ধরনের ত্রুটি কোনোভাবেই দূর করা যায় না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনিয়মিত",
+        "b": "যান্ত্রিক",
+        "c": "পদ্ধতিগত",
+        "d": "পর্যবেক্ষণজনিত"
+      },
+      "answer": "c",
+      "explanation": "পদ্ধতিগত ত্রুটি কোনোভাবেই সম্পূর্ণরূপে দূর করা যায় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "যে ত্রুটি কোনোভাবেই দূর করা যায় না → পদ্ধতিগত।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_85",
+      "type": "single",
+      "question": "প্রধান স্কেল পাঠ M, ভার্নিয়ার পাঠ V এবং ভার্নিয়ার ধ্রুবক V_C হলে, দৈর্ঘ্য L নির্ণয়ের সূত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "L = M - V × V_C",
+        "b": "L = M + (V ÷ V_C)",
+        "c": "L = V + M × V_C",
+        "d": "L = M + V × V_C"
+      },
+      "answer": "d",
+      "explanation": "প্রধান স্কেল পাঠ M, ভার্নিয়ার পাঠ V এবং ভার্নিয়ার ধ্রুবক V_C হলে দৈর্ঘ্য নির্ণয়ের সূত্র L = M + V × V_C।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "প্রধান স্কেল পাঠ M, ভার্নিয়ার পাঠ V এবং ভার্নিয়ার ধ্রুবক V_C হলে, দৈর্ঘ্য L নির্ণয়ের সূত্র → L = M + V × V_C.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_86",
+      "type": "single",
+      "question": "একটি লোহার গোলককে উত্তপ্ত করলে সর্বাপেক্ষা বেশি শতকরা পরিবর্তন দেখা যাবে কিসে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আয়তনে",
+        "b": "ব্যাসার্ধে",
+        "c": "ক্ষেত্রফলে",
+        "d": "পরিধিতে"
+      },
+      "answer": "a",
+      "explanation": "একটি লোহার গোলককে উত্তপ্ত করলে দৈর্ঘ্য ও ক্ষেত্রফলের তুলনায় এর আয়তনে সর্বাপেক্ষা বেশি শতকরা পরিবর্তন দেখা যাবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "একটি লোহার গোলককে উত্তপ্ত করলে সর্বাপেক্ষা বেশি শতকরা পরিবর্তন দেখা যাবে → আয়তনে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_87",
+      "type": "single",
+      "question": "পরিমাপের মূলনীতি অনুযায়ী নিচের কোন সম্পর্কটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাশির মাপ = সংখ্যা ÷ একক",
+        "b": "রাশির মাপ = সংখ্যা × একক",
+        "c": "রাশির মাপ = একক ÷ সংখ্যা",
+        "d": "রাশির মাপ = সংখ্যা + একক"
+      },
+      "answer": "b",
+      "explanation": "পরিমাপের মূলনীতি অনুযায়ী কোনো রাশির মাপ = সংখ্যা × একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "পরিমাপের মূলনীতি → রাশির মাপ = সংখ্যা × একক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_88",
+      "type": "single",
+      "question": "স্ক্রু গেজের সাহায্যে কত ক্ষুদ্র দৈর্ঘ্য পর্যন্ত সঠিকভাবে মাপা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.1 cm",
+        "b": "0.01 cm",
+        "c": "0.001 cm",
+        "d": "0.0001 cm"
+      },
+      "answer": "c",
+      "explanation": "স্ক্রু গেজের সাহায্যে সর্বনিম্ন 0.001 cm ক্ষুদ্র দৈর্ঘ্য পর্যন্ত সঠিকভাবে পরিমাপ করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "স্ক্রু গেজের সাহায্যে কত ক্ষুদ্র দৈর্ঘ্য পর্যন্ত সঠিকভাবে মাপা যায় → 0.001 cm.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_89",
+      "type": "multiple_completion",
+      "question": "পর্যবেক্ষণজনিত ত্রুটির অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. প্রান্ত দাগ ত্রুটি",
+        "ii. লম্বন ত্রুটি",
+        "iii. পরিবেশগত ত্রুটি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "প্রান্ত দাগ ত্রুটি, লম্বন ত্রুটি, সূচক ত্রুটি এবং পরিবেশগত ত্রুটি হলো পর্যবেক্ষণজনিত ত্রুটি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "পর্যবেক্ষণজনিত ত্রুটি → প্রান্ত দাগ ত্রুটি, লম্বন ত্রুটি, সূচক ত্রুটি, পরিবেশগত ত্রুটি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_90",
+      "type": "multiple_completion",
+      "question": "যেসব যন্ত্রে শূন্য ত্রুটি দেখা যায় তা হলো—",
+      "statements": [
+        "i. স্লাইড ক্যালিপার্স",
+        "ii. স্ক্রু গেজ",
+        "iii. স্ফেরোমিটার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "স্লাইড ক্যালিপার্স, ভার্নিয়ার স্কেল, স্ক্রু গেজ এবং স্ফেরোমিটারে শূন্য ত্রুটি দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "যে যন্ত্রে শূন্য ত্রুটি দেখা যায় → স্লাইড ক্যালিপার্স, ভার্নিয়ার স্কেলে, স্ক্রু গেজ ও স্ফেরোমিটার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_91",
+      "type": "single",
+      "question": "একটি গোলীয় তলের ব্যাসার্ধ পরিমাপ করা যায় কোন যন্ত্রের সাহায্যে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইগ্রোমিটার",
+        "b": "ব্যারোমিটার",
+        "c": "স্পিডোমিটার",
+        "d": "স্ফেরোমিটার"
+      },
+      "answer": "d",
+      "explanation": "স্ফেরোমিটারের সাহায্যে একটি গোলীয় তলের ব্যাসার্ধ পরিমাপ করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "একটি গোলীয় তলের ব্যাসার্ধ পরিমাপ করা যায় → স্ফেরোমিটার দ্বারা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_92",
+      "type": "single",
+      "question": "0.0001 mm, 0.001 mm, 0.01 mm ও 0.1 mm লঘিষ্ঠ ধ্রুবকের মানবিশিষ্ট যথাক্রমে ১ম, ২য়, ৩য় ও ৪র্থ চারটি স্ফেরোমিটার ব্যবহার করলে কোনটি দ্বারা কোনো গোলীয় তলের ব্যাসার্ধ বেশি নির্ভুলভাবে মাপা যাবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ম টি দ্বারা",
+        "b": "২য় টি দ্বারা",
+        "c": "৩য় টি দ্বারা",
+        "d": "৪র্থ টি দ্বারা"
+      },
+      "answer": "a",
+      "explanation": "যন্ত্রের লঘিষ্ঠ ধ্রুবকের মান যত কম হয় পরিমাপ তত বেশি নির্ভুল হয়; তাই সবচেয়ে কম লঘিষ্ঠ ধ্রুবক (0.0001 mm) বিশিষ্ট ১ম টি দ্বারা বেশি নির্ভুলভাবে মাপা যাবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "0.0001 mm, 0.001 mm, 0.01 mm ও 0.1 mm লঘিষ্ঠ ধ্রুবকের মানবিশিষ্ট যথাক্রমে ১ম, ২য়, ৩য় ও ৪র্থ চারটি স্ফেরোমিটার ব্যবহার করলে কোনো গোলীয় তলের ব্যাসার্ধ বেশি নির্ভুলভাবে মাপা যাবে → ১ম টি দ্বারা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_93",
+      "type": "single",
+      "question": "তারের ব্যাস d হলে প্রস্থচ্ছেদের ক্ষেত্রফল A নির্ণয়ের সূত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "A = πd² m²",
+        "b": "A = π(d/2)² m²",
+        "c": "A = 2π(d/2)² m²",
+        "d": "A = ½π(d/2)² m²"
+      },
+      "answer": "b",
+      "explanation": "তারের ব্যাস d হলে প্রস্থচ্ছেদের ক্ষেত্রফল নির্ণয়ের সূত্র A = π(d/2)² m²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "তারের প্রস্থচ্ছেদের ক্ষেত্রফল নির্ণয়ের সূত্র → A = π(d/2)² m².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_94",
+      "type": "single",
+      "question": "মহাবিশ্বে অদৃশ্য শক্তি, অদৃশ্য ভর ও সাধারণ বস্তুর আনুমানিক শতকরা পরিমাণ যথাক্রমে কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "70%, 26%, 4%",
+        "b": "22%, 74%, 4%",
+        "c": "74%, 22%, 4%",
+        "d": "74%, 4%, 22%"
+      },
+      "answer": "c",
+      "explanation": "মহাবিশ্বে অদৃশ্য শক্তি, অদৃশ্য ভর ও সাধারণ বস্তুর আনুমানিক শতকরা পরিমাণ যথাক্রমে 74%, 22% ও 4%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "মহাবিশ্বে অদৃশ্য শক্তি, অদৃশ্য ভর ও সাধারণ বস্তুর আনুমানিক শতকরা পরিমাণ যথাক্রমে → 74%, 22%, 4%.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_95",
+      "type": "multiple_completion",
+      "question": "বলবিদ্যার প্রধান দুটি ভাগ হলো—",
+      "statements": [
+        "i. স্থিতিবিদ্যা (Statics)",
+        "ii. তাপগতিবিদ্যা (Thermodynamics)",
+        "iii. গতিবিদ্যা (Dynamics)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "বলবিদ্যাকে দুই ভাগে ভাগ করা যায়— স্থিতিবিদ্যা (Statics) ও গতিবিদ্যা (Dynamics)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "বলবিদ্যাকে ভাগে ভাগ করা যায় → দুই ভাগে [স্থিতিবিদ্যা (statics) ও গতিবিদ্যা (Dynamics)]।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_96",
+      "type": "multiple_completion",
+      "question": "পদার্থের ধর্মের দুটি প্রকারভেদ হলো—",
+      "statements": [
+        "i. সাধারণ ধর্ম",
+        "ii. বিশেষ ধর্ম",
+        "iii. মৌলিক ধর্ম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "পদার্থের ধর্ম দুই প্রকার— সাধারণ ধর্ম ও বিশেষ ধর্ম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "পদার্থের ধর্মের প্রকারভেদ → দুই প্রকার (সাধারণ ধর্ম ও বিশেষ ধর্ম)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_97",
+      "type": "single",
+      "question": "চোখের ভেতর তরল পদার্থের চাপ নির্ণয় করার যন্ত্রের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্ফিগমোম্যানোমিটার",
+        "b": "ব্যারোমিটার",
+        "c": "হাইগ্রোমিটার",
+        "d": "টনোমিটার"
+      },
+      "answer": "d",
+      "explanation": "চোখের ভেতর তরল পদার্থের চাপ নির্ণয় করার যন্ত্রের নাম টনোমিটার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "চোখের ভেতর তরল পদার্থের চাপ নির্ণয় করার যন্ত্রের নাম → টনোমিটার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_98",
+      "type": "single",
+      "question": "গতি মাপার জন্য ব্যবহৃত যন্ত্রের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পিডোমিটার",
+        "b": "স্ফেরোমিটার",
+        "c": "হাইড্রোমিটার",
+        "d": "টনোমিটার"
+      },
+      "answer": "a",
+      "explanation": "গতি মাপার জন্য ব্যবহৃত যন্ত্রের নাম স্পিডোমিটার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "গতি মাপার জন্য ব্যবহৃত যন্ত্রের নাম → স্পিডোমিটার।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_99",
+      "type": "single",
+      "question": "প্রাকৃতিক সত্য সুস্পষ্টভাবে প্রমাণ করা যায় কিসের দ্বারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Hypothesis",
+        "b": "Principle",
+        "c": "Postulate",
+        "d": "Concept"
+      },
+      "answer": "b",
+      "explanation": "প্রাকৃতিক সত্য সুস্পষ্টভাবে প্রমাণ করা যায় Principle দ্বারা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "প্রাকৃতিক সত্য সুস্পষ্টভাবে প্রমাণ করা যায় → Principle দ্বারা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_100",
+      "type": "single",
+      "question": "আন্তর্জাতিক মিটার দণ্ডে ব্যবহৃত সংকর ধাতুতে কী কী উপাদান থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৯০ ভাগ ইরিডিয়াম ও ১০ ভাগ প্লাটিনাম",
+        "b": "৮০ ভাগ প্লাটিনাম ও ২০ ভাগ ইরিডিয়াম",
+        "c": "৯০ ভাগ প্লাটিনাম ও ১০ ভাগ ইরিডিয়াম",
+        "d": "৭০ ভাগ প্লাটিনাম ও ৩০ ভাগ ইরিডিয়াম"
+      },
+      "answer": "c",
+      "explanation": "আন্তর্জাতিক মিটার (international prototype metre)-এ সংকর ধাতু হিসেবে ৯০ ভাগ প্লাটিনাম ও ১০ ভাগ ইরিডিয়াম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "আন্তর্জাতিক মিটার (international prototype metre) এ সংকর ধাতু হিসেবে থাকে → ৯০ ভাগ প্লাটিনাম ও ১০ ভাগ ইরিডিয়াম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_101",
+      "type": "single",
+      "question": "1 কুইন্টাল সমান কত কিলোগ্রাম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10 kg",
+        "b": "50 kg",
+        "c": "1000 kg",
+        "d": "100 kg"
+      },
+      "answer": "d",
+      "explanation": "1 কুইন্টাল সমান 100 kg।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "1 কুইন্টাল কেজিতে → 100 kg।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_102",
+      "type": "single",
+      "question": "স্টিফান ধ্রুবকের সঠিক রাশিমালা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিকীর্ণ তাপ / (ক্ষেত্রফল × সময় × (উষ্ণতা)⁴)",
+        "b": "বিকীর্ণ তাপ / (ক্ষেত্রফল × সময় × (উষ্ণতা)²)",
+        "c": "বিকীর্ণ তাপ / (আয়তন × সময় × (উষ্ণতা)⁴)",
+        "d": "বিকীর্ণ তাপ / (ক্ষেত্রফল × (উষ্ণতা)⁴)"
+      },
+      "answer": "a",
+      "explanation": "স্টিফান ধ্রুবক = বিকীর্ণ তাপ / (ক্ষেত্রফল × সময় × (উষ্ণতা)⁴)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "স্টিফান ধ্রুবক → বিকীর্ণ তাপ / (ক্ষেত্রফল × সময় × (উষ্ণতা)⁴)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_103",
+      "type": "single",
+      "question": "স্টিফান ধ্রুবকের একক কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Wm⁻²K⁻¹",
+        "b": "Wm⁻²K⁻⁴",
+        "c": "Wm⁻¹K⁻⁴",
+        "d": "Jm⁻²K⁻⁴"
+      },
+      "answer": "b",
+      "explanation": "স্টিফান ধ্রুবকের একক হলো Wm⁻²K⁻⁴।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "স্টিফান ধ্রুবক এর একক → Wm⁻²K⁻⁴.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_104",
+      "type": "single",
+      "question": "কৃষ্ণবস্তুর বিকিরণ ও আলোক তড়িৎ ক্রিয়া আলোর কোন তত্ত্বের মাধ্যমে ব্যাখ্যা করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তরঙ্গ তত্ত্ব",
+        "b": "কণা তত্ত্ব",
+        "c": "কোয়ান্টাম তত্ত্ব",
+        "d": "তড়িৎ চুম্বকীয় তত্ত্ব"
+      },
+      "answer": "c",
+      "explanation": "কৃষ্ণবস্তুর বিকিরণ ও আলোক তড়িৎ ক্রিয়া আলোর কোয়ান্টাম তত্ত্বের মাধ্যমে ব্যাখ্যা করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "কৃষ্ণবস্তুর বিকিরণ ও আলোক তড়িৎ ক্রিয়া আলোর যে তত্ত্বের মাধ্যমে ব্যাখ্যা করা যায় → কোয়ান্টাম তত্ত্ব।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_105",
+      "type": "single",
+      "question": "সাধারণভাবে কোনো নির্দিষ্ট শর্তে সব সময় কী ঘটবে তার বর্ণনাকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধারণা",
+        "b": "অনুকল্প",
+        "c": "স্বীকার্য",
+        "d": "সূত্র"
+      },
+      "answer": "d",
+      "explanation": "সাধারণভাবে কোনো নির্দিষ্ট শর্তে সব সময় কী ঘটবে তার বর্ণনাকে সূত্র বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "সাধারণভাবে কোনো নির্দিষ্ট শর্তে সব সময় কী ঘটবে তার বর্ণনাকে বলা হয় → সূত্র।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_106",
+      "type": "single",
+      "question": "কোনো কিছু সম্পর্কে সঠিক উপলব্ধি বা বোধগম্যতাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধারণা",
+        "b": "সূত্র",
+        "c": "তত্ত্ব",
+        "d": "স্বীকার্য"
+      },
+      "answer": "a",
+      "explanation": "কোনো কিছু সম্পর্কে সঠিক উপলব্ধি বা বোধগম্যতাকে ধারণা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "কোনো কিছু সম্পর্কে সঠিক উপলব্ধি বা বোধগম্যতা হলো → ধারণা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_107",
+      "type": "single",
+      "question": "কোনো কিছু ব্যাখ্যার জন্য যে আনুষ্ঠানিক চিন্তাধারা গড়ে ওঠে, তা কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধারণা",
+        "b": "তত্ত্ব",
+        "c": "অনুকল্প",
+        "d": "স্বীকার্য"
+      },
+      "answer": "b",
+      "explanation": "কোনো কিছু ব্যাখ্যার জন্য যে আনুষ্ঠানিক চিন্তা ধারা গড়ে ওঠে তাকে তত্ত্ব বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "কোনো কিছু ব্যাখ্যার জন্য যে আনুষ্ঠানিক চিন্তা ধারা → তত্ত্ব।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_108",
+      "type": "single",
+      "question": "নিচের কোনটি তত্ত্বের ভিত্তি প্রদান করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সূত্র",
+        "b": "নীতি",
+        "c": "স্বীকার্য",
+        "d": "ধারণা"
+      },
+      "answer": "c",
+      "explanation": "স্বীকার্য হলো তত্ত্বের ভিত্তি প্রদানকারী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "তত্ত্বের ভিত্তি প্রদানকারী → স্বীকার্য।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_109",
+      "type": "single",
+      "question": "পর্যবেক্ষিত ঘটনার প্রাথমিক ব্যাখ্যা প্রদান করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সূত্র",
+        "b": "নীতি",
+        "c": "স্বীকার্য",
+        "d": "অনুকল্প"
+      },
+      "answer": "d",
+      "explanation": "পর্যবেক্ষিত ঘটনার প্রাথমিক ব্যাখ্যা প্রদান করে অনুকল্প।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "পর্যবেক্ষিত ঘটনার প্রাথমিক ব্যাখ্যা প্রদান করে → অনুকল্প।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_110",
+      "type": "single",
+      "question": "গ্যাসের অণুসমূহের গতি সম্পর্কে কিছু ধারণাকে সত্য হিসেবে ধরে নিয়ে গ্যাসের আচরণ ব্যাখ্যা করাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বীকার্য",
+        "b": "অনুকল্প",
+        "c": "নীতি",
+        "d": "সূত্র"
+      },
+      "answer": "a",
+      "explanation": "গ্যাসের অণুসমূহের গতি সম্পর্কে কিছু ধারণাকে সত্য হিসেবে ধরে নিয়ে গ্যাসের আচরণ ব্যাখ্যা করাকে স্বীকার্য বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "গ্যাসের অণুসমূহের গতি সম্পর্কে কিছু ধারণাকে সত্য হিসেবে ধরে নিয়ে গ্যাসের আচরণ ব্যাখ্যা করাকে → স্বীকার্য বলে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_111",
+      "type": "single",
+      "question": "প্রকৃতিকে সবচেয়ে সার্থকভাবে ব্যাখ্যা করা যায় নিচের কোনটির দ্বারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Hypothesis",
+        "b": "Theory",
+        "c": "Postulate",
+        "d": "Concept"
+      },
+      "answer": "b",
+      "explanation": "প্রকৃতিকে সবচেয়ে স্বার্থকভাবে ব্যাখ্যা করা যায় Theory দ্বারা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "প্রকৃতিকে সবচেয়ে স্বার্থকভাবে ব্যাখ্যা করা যায় → Theory দ্বারা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_112",
+      "type": "single",
+      "question": "1 এক্সা সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10¹²",
+        "b": "10¹⁵",
+        "c": "10¹⁸",
+        "d": "10⁻¹⁸"
+      },
+      "answer": "c",
+      "explanation": "1 এক্সা = 10¹⁸।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "1 এক্সা → 10¹⁸.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_113",
+      "type": "single",
+      "question": "1 টেরামিটার (Tm) সমান কত মিটার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁹ m",
+        "b": "10¹⁵ m",
+        "c": "10⁻¹² m",
+        "d": "10¹² m"
+      },
+      "answer": "d",
+      "explanation": "1 টেরামিটার (Tm) = 10¹² m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "1 টেরামিটার (Tm) → 10¹² m.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_114",
+      "type": "single",
+      "question": "1 জেপটো সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻²¹",
+        "b": "10⁻¹⁸",
+        "c": "10⁻¹⁵",
+        "d": "10⁻²⁴"
+      },
+      "answer": "a",
+      "explanation": "1 জেপটো = 10⁻²¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "1 জেপটো → 10⁻²¹.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_115",
+      "type": "single",
+      "question": "লেন্সের ক্ষমতার একক কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লুমেন (lm)",
+        "b": "ডায়াপ্টার (D)",
+        "c": "ক্যান্ডেলা (cd)",
+        "d": "স্টেরেডিয়ান (sr)"
+      },
+      "answer": "b",
+      "explanation": "লেন্সের ক্ষমতার একক হলো ডায়াপ্টার (D)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "লেন্সের ক্ষমতার একক → ডায়াপ্টার (D).",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_116",
+      "type": "single",
+      "question": "দীপন ফ্লাক্সের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডায়াপ্টার (D)",
+        "b": "ক্যান্ডেলা (cd)",
+        "c": "লুমেন (lm)",
+        "d": "লাক্স (lx)"
+      },
+      "answer": "c",
+      "explanation": "দীপন ফ্লাক্সের একক হলো লুমেন (lm)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "দীপন ফ্লাক্সের একক → লুমেন (lm).",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_117",
+      "type": "single",
+      "question": "পরমাণুর অভ্যন্তরীণ গঠন সম্পর্কে প্রথম নির্ভুল বর্ণনা দেন কোন বিজ্ঞানী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাক্স প্ল্যাঙ্ক",
+        "b": "হাইজেনবার্গ",
+        "c": "ম্যাক্সওয়েল",
+        "d": "রাদারফোর্ড"
+      },
+      "answer": "d",
+      "explanation": "বিজ্ঞানী রাদারফোর্ড পরমাণুর অভ্যন্তরীণ গঠন সম্পর্কে প্রথম নির্ভুল বর্ণনা দেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "পরমাণুর অভ্যন্তরীণ গঠন সম্পর্কে প্রথম নির্ভুল বর্ণনা দেন → রাদারফোর্ড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_118",
+      "type": "single",
+      "question": "নিক্তি অনুভূমিক না থাকলে কোন ধরনের ত্রুটি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লেভেল ত্রুটি",
+        "b": "শূন্য ত্রুটি",
+        "c": "পিছট ত্রুটি",
+        "d": "লম্বন ত্রুটি"
+      },
+      "answer": "a",
+      "explanation": "নিক্তি অনুভূমিক না থাকলে যে ত্রুটি সৃষ্টি হয় তাকে লেভেল ত্রুটি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "নিক্তি অনুভূমিক না থাকলে যে ত্রুটি হয় → লেভেল ত্রুটি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_119",
+      "type": "single",
+      "question": "একটি স্লাইড ক্যালিপার্সের মূল স্কেলের 99 ভাগ ভার্নিয়ার স্কেলের 100 ভাগের সমান হলে ভার্নিয়ার ধ্রুবকের মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.1",
+        "b": "0.01",
+        "c": "0.001",
+        "d": "1.01"
+      },
+      "answer": "b",
+      "explanation": "মূল স্কেলের 99 ভাগ ভার্নিয়ার স্কেলের 100 ভাগের সমান হলে ভার্নিয়ার ধ্রুবকের মান 0.01 হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "একটি স্লাইড ক্যালিপার্সের মূল স্কেলের 99 ভাগ ভার্নিয়ার স্কেলের 100 ভাগের সমান। ভার্নিয়ার ধ্রুবকের মান → 0.01.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_120",
+      "type": "single",
+      "question": "বৈজ্ঞানিক ঘটনার অনুমিত ব্যাখ্যা যা এখনো প্রমাণিত হয়নি, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তত্ত্ব",
+        "b": "সূত্র",
+        "c": "অনুকল্প",
+        "d": "নীতি"
+      },
+      "answer": "c",
+      "explanation": "বৈজ্ঞানিক ঘটনার যে অনুমিত ব্যাখ্যা এখনো প্রমাণিত হয়নি তাকে অনুকল্প বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "বৈজ্ঞানিক ঘটনার অনুমিত ব্যাখ্যা যা এখনো প্রমাণিত হয়নি → অনুকল্প।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_121",
+      "type": "single",
+      "question": "মূল্যের বার কোড পাঠের জন্য নিচের কোনটি ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এক্স-রে",
+        "b": "অবলোহিত রশ্মি",
+        "c": "অতিবেগুনি রশ্মি",
+        "d": "লেজার রশ্মি"
+      },
+      "answer": "d",
+      "explanation": "মূল্যের বার কোড পাঠের জন্য লেজার রশ্মি ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "মূল্যের বার কোড পাঠের জন্য ব্যবহার করা হয় → লেজার রশ্মি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_122",
+      "type": "single",
+      "question": "এক ক্যান্ডেলা দীপন তীব্রতার আলোক উৎসের মান প্রতি স্টেরেডিয়ান ঘনকোণে কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1/683 W",
+        "b": "1/540 W",
+        "c": "683 W",
+        "d": "1/386 W"
+      },
+      "answer": "a",
+      "explanation": "এক ক্যান্ডেলা দীপন তীব্রতার আলোক উৎসের মান প্রতি স্টেরেডিয়ান ঘনকোণে 1/683 W।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "এক ক্যান্ডেলা দীপন তীব্রতার আলোক উৎসের মান প্রতি স্টেরেডিয়ান ঘনকোণে → 1/683 W.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_123",
+      "type": "single",
+      "question": "শূন্যে আলোর গতি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "299, 792, 548 meter/second",
+        "b": "299, 792, 458 meter/second",
+        "c": "299, 729, 458 meter/second",
+        "d": "298, 792, 458 meter/second"
+      },
+      "answer": "b",
+      "explanation": "শূন্যে আলোর গতি হলো 299, 792, 458 meter/second।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "শূন্যে আলোর গতি → 299, 792, 458 meter/second.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_124",
+      "type": "single",
+      "question": "π-এর মান সর্বপ্রথম নির্ণয় করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আর্কিমিডিস",
+        "b": "অ্যারিস্টার্কাস",
+        "c": "ভাস্করাচার্য",
+        "d": "গ্যালিলিও"
+      },
+      "answer": "c",
+      "explanation": "π-এর মান সর্বপ্রথম নির্ণয় করেন ভাস্করাচার্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "π এর মান সর্বপ্রথম নির্ণয় করেন → ভাস্করাচার্য।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_125",
+      "type": "single",
+      "question": "অনিশ্চয়তার তত্ত্ব প্রদান করেন কোন বিজ্ঞানী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাক্স প্ল্যাঙ্ক",
+        "b": "ম্যাক্সওয়েল",
+        "c": "আইনস্টাইন",
+        "d": "হাইজেনবার্গ"
+      },
+      "answer": "d",
+      "explanation": "অনিশ্চয়তার তত্ত্ব প্রদান করেন বিজ্ঞানী হাইজেনবার্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "অনিশ্চয়তার তত্ত্ব প্রদান করেন বিজ্ঞানী → হাইজেনবার্গ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_126",
+      "type": "single",
+      "question": "আইনস্টাইনের আপেক্ষিকতার বিশেষ তত্ত্বের স্বীকার্য কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২টি",
+        "b": "৩টি",
+        "c": "৪টি",
+        "d": "৫টি"
+      },
+      "answer": "a",
+      "explanation": "আইনস্টাইনের আপেক্ষিকতার বিশেষ তত্ত্বের স্বীকার্য ২টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "আইনস্টাইনের আপেক্ষিকতার বিশেষ তত্ত্বের স্বীকার্য → ২টি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_127",
+      "type": "single",
+      "question": "“A Brief History of Time” গ্রন্থটির রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলবার্ট আইনস্টাইন",
+        "b": "স্টিফেন হকিং",
+        "c": "ম্যাক্স প্ল্যাঙ্ক",
+        "d": "হাইজেনবার্গ"
+      },
+      "answer": "b",
+      "explanation": "“A Brief History of Time” গ্রন্থটির রচয়িতা স্টিফেন হকিং।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "“A Brief History of Time” গ্রন্থটির রচয়িতা → স্টিফেন হকিং।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_128",
+      "type": "single",
+      "question": "আল-মাসুদী নিচের কোনটির ধারণা দেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রতিফলক টেলিস্কোপের",
+        "b": "যৌগিক অণুবীক্ষণ যন্ত্রের",
+        "c": "বায়ুকলের",
+        "d": "সীজইঞ্জিনের"
+      },
+      "answer": "c",
+      "explanation": "আল-মাসুদী বায়ুকলের ধারণা দেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "আল-মাসুদী ধারণা দেন → বায়ুকলের।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_129",
+      "type": "single",
+      "question": "সর্বপ্রথম আণবিক বেগ বণ্টন সম্পর্কে তত্ত্ব দেন কোন বিজ্ঞানী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইগেনস",
+        "b": "ম্যাক্স প্ল্যাঙ্ক",
+        "c": "রাদারফোর্ড",
+        "d": "ম্যাক্সওয়েল"
+      },
+      "answer": "d",
+      "explanation": "সর্বপ্রথম আণবিক বেগ বণ্টন সম্পর্কে তত্ত্ব দেন বিজ্ঞানী ম্যাক্সওয়েল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "সর্বপ্রথম আণবিক বেগ বণ্টন সম্পর্কে তত্ত্ব দেন → ম্যাক্সওয়েল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_130",
+      "type": "single",
+      "question": "গ্রহের গতি সংক্রান্ত সঠিক ধারণা সর্বপ্রথম দেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যারিস্টার্কাস",
+        "b": "ভাস্করাচার্য",
+        "c": "হাইগেনস",
+        "d": "গ্যালিলিও"
+      },
+      "answer": "a",
+      "explanation": "গ্রহের গতি সংক্রান্ত সঠিক ধারণা সর্বপ্রথম দেন অ্যারিস্টার্কাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "গ্রহের গতি সংক্রান্ত সঠিক ধারণা সর্বপ্রথম দেন → অ্যারিস্টার্কাস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_131",
+      "type": "single",
+      "question": "ব্যাস d বিশিষ্ট কোনো গোলকের আয়তন নির্ণয়ের সূত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1/3 πd³",
+        "b": "1/6 πd³",
+        "c": "4/3 πd³",
+        "d": "1/4 πd³"
+      },
+      "answer": "b",
+      "explanation": "ব্যাস d-এর মাধ্যমে গোলকের আয়তন নির্ণয়ের সূত্র হলো 1/6 πd³।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "গোলকের আয়তন নির্ণয়ের সূত্র → 1/6 πd³.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_132",
+      "type": "single",
+      "question": "যদি f = x² হয়, তবে f-এর আপেক্ষিক ত্রুটি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Δx/x",
+        "b": "(Δx/x)²",
+        "c": "2Δx/x",
+        "d": "Δx/(2x)"
+      },
+      "answer": "c",
+      "explanation": "যদি f = x² হয়, তবে f-এর আপেক্ষিক ত্রুটি হবে 2Δx/x।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "যদি f = x² হয়, তবে f এর আপেক্ষিক ত্রুটি → 2Δx/x.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_133",
+      "type": "single",
+      "question": "একটি গোলকের ব্যাসার্ধ r = 10 ± 0.1 cm হলে এর আয়তনের শতকরা ত্রুটি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1%",
+        "b": "2%",
+        "c": "0.3%",
+        "d": "3%"
+      },
+      "answer": "d",
+      "explanation": "গোলকের আয়তন V = (4/3)πr³। সুতরাং আয়তনের শতকরা ত্রুটি = 3 (Δr/r) × 100% = 3 × (0.1/10) × 100% = 3%।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "একটি গোলকের ব্যাসার্ধ r =১০±০.১ সেঃ মিঃ হলে এর আয়তনের শতকরা ত্রুটি → 3 (Δr/r) × 100% = 3 × (0.1/10) × 100% = 3%. [MAT: 24-25]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_134",
+      "type": "single",
+      "question": "একটি দণ্ডের পরিমাপকৃত দৈর্ঘ্য 10 cm ও প্রকৃত মান 10.40 cm হলে, পরিমাপের শতকরা ত্রুটি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3.84%",
+        "b": "4%",
+        "c": "0.40%",
+        "d": "3.48%"
+      },
+      "answer": "a",
+      "explanation": "পরিমাপের শতকরা ত্রুটি = ((প্রকৃত মান - পরিমাপকৃত মান) / প্রকৃত মান) × 100% = ((10.40 - 10) / 10.40) × 100% = 3.84%।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩৪",
+        "raw_fact": "একটি দণ্ডের পরিমাপকৃত দৈর্ঘ্য 10 cm ও প্রকৃতমান 10.40 cm হলে, পরিমাপের শতকরা ত্রুটি → ((10.40-10)/10.40) × 100% = 3.84%.[MAT: 18-19]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_135",
+      "type": "single",
+      "question": "কোনো গোলকের ভর পরিমাপে ত্রুটি 3% এবং ব্যাসার্ধ পরিমাপে ত্রুটি 1% হলে এর ঘনত্ব পরিমাপে শতকরা ত্রুটি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4%",
+        "b": "6%",
+        "c": "5%",
+        "d": "2%"
+      },
+      "answer": "b",
+      "explanation": "গোলকের ঘনত্ব ρ = M/V = M/((4/3)πr³)। সুতরাং ঘনত্ব পরিমাপে শতকরা ত্রুটি = (ΔM/M + 3 × Δr/r) × 100% = (3 + 1 × 3)% = 6%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩৫",
+        "raw_fact": "কোনো গোলকের ভর পরিমাপে ত্রুটি 3% এবং ব্যাসার্ধ পরিমাপে ত্রুটি 1% হলে এর ঘনত্ব পরিমাপে শতকরা ত্রুটি → ρ = M/V = M/((4/3)πr³) ∴ ত্রুটি = (3 + 1 × 3)% = 6%.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_136",
+      "type": "single",
+      "question": "স্ক্রুগজের পিচ 0.05 cm এবং বৃত্তাকার স্কেলের ভাগ সংখ্যা 50 হলে, লঘিষ্ঠ গণনের মান (mm এককে) কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.001mm",
+        "b": "0.1mm",
+        "c": "0.01mm",
+        "d": "0.05mm"
+      },
+      "answer": "c",
+      "explanation": "স্ক্রুগজের পিচ = 0.05 cm = 0.05 × 10 mm = 0.5 mm। অতএব, লঘিষ্ঠ গণন = (0.05 × 10)/50 = 0.01mm।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩৬",
+        "raw_fact": "স্ক্রুগজের পিচ 0.05 cm এবং বৃত্তাকার স্কেলের ভাগ সংখ্যা 50 হলে, লঘিষ্ঠ গণনের মান → লঘিষ্ঠ গণন = (0.05×10)/50 = 0.01mm.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_137",
+      "type": "single",
+      "question": "কৃষ্ণ বস্তুর বিকিরণ ব্যাখ্যা করে কোন তত্ত্ব?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আপেক্ষিক তত্ত্ব",
+        "b": "তরঙ্গ তত্ত্ব",
+        "c": "তড়িৎ চুম্বকীয় তত্ত্ব",
+        "d": "কোয়ান্টাম তত্ত্ব"
+      },
+      "answer": "d",
+      "explanation": "কৃষ্ণ বস্তুর বিকিরণ কোয়ান্টাম তত্ত্বের মাধ্যমে ব্যাখ্যা করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩৭",
+        "raw_fact": "কৃষ্ণ বস্তুর বিকিরণ ব্যাখ্যা করে → কোয়ান্টাম তত্ত্ব।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_138",
+      "type": "single",
+      "question": "আধুনিক জ্যোতির্বিজ্ঞানের জনক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যালিলিও",
+        "b": "কোপার্নিকাস",
+        "c": "কেপলার",
+        "d": "নিউটন"
+      },
+      "answer": "a",
+      "explanation": "আধুনিক জ্যোতির্বিজ্ঞানের জনক হলেন গ্যালিলিও।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩৮",
+        "raw_fact": "আধুনিক জ্যোতির্বিজ্ঞানের জনক → গ্যালিলিও।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_139",
+      "type": "single",
+      "question": "সীজইঞ্জিন আবিষ্কার করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যালিলিও",
+        "b": "আর্কিমিডিস",
+        "c": "নিউটন",
+        "d": "ম্যাক্সওয়েল"
+      },
+      "answer": "b",
+      "explanation": "সীজইঞ্জিন আবিষ্কার করেন আর্কিমিডিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩৯",
+        "raw_fact": "সীজইঞ্জিন আবিষ্কার করেন → আর্কিমিডিস।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_140",
+      "type": "single",
+      "question": "আলোর বিচ্ছুরণ ব্যাখ্যায় অবদান রাখেন কোন বিজ্ঞানী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইগেনস",
+        "b": "ম্যাক্সওয়েল",
+        "c": "নিউটন",
+        "d": "গ্যালিলিও"
+      },
+      "answer": "c",
+      "explanation": "আলোর বিচ্ছুরণ ব্যাখ্যায় অবদান রাখেন বিজ্ঞানী নিউটন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৪০",
+        "raw_fact": "আলোর বিচ্ছুরণ ব্যাখ্যায় অবদান রাখেন → বিজ্ঞানী নিউটন।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_141",
+      "type": "single",
+      "question": "পদার্থবিদ্যার জটিল সমস্যা সমাধান করার জন্য উদ্ভাবিত নতুন গাণিতিক পদ্ধতির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লগারিদম",
+        "b": "ত্রিকোণমিতি",
+        "c": "বীজগণিত",
+        "d": "ক্যালকুলাস"
+      },
+      "answer": "d",
+      "explanation": "পদার্থবিদ্যার জটিল সমস্যা সমাধান করার জন্য নতুন গাণিতিক পদ্ধতি হলো ক্যালকুলাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৪১",
+        "raw_fact": "পদার্থবিদ্যার জটিল সমস্যা সমাধান করার জন্য নতুন গাণিতিক পদ্ধতি → ক্যালকুলাস।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_142",
+      "type": "single",
+      "question": "বৈদ্যুতিক সার্কিটে কোয়ান্টাম মেকানিক্যাল টানেলিং-এর জন্য ২০২৫ সালে কোন বিষয়ে নোবেল পুরস্কার প্রদান করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পদার্থবিদ্যায়",
+        "b": "রসায়নে",
+        "c": "চিকিৎসাবিজ্ঞানে",
+        "d": "অর্থনীতিতে"
+      },
+      "answer": "a",
+      "explanation": "বৈদ্যুতিক সার্কিটে কোয়ান্টাম মেকানিক্যাল টানেলিং-এর জন্য ২০২৫ সালে পদার্থবিদ্যায় নোবেল পুরস্কার প্রদান করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৪২",
+        "raw_fact": "বৈদ্যুতিক সার্কিটে কোয়ান্টাম মেকানিক্যাল টানেলিং এর জন্য ২০২৫ সালে নোবেল পুরস্কার প্রদান করা হয় → পদার্থবিদ্যায়।",
+        "section": "আপডেট ইনফো (প্রামাণিক স্যার (ত্রয়োদশ সংস্করণ- জুলাই ২০২৬))",
+        "author": "প্রামাণিক স্যার (ত্রয়োদশ সংস্করণ- জুলাই ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_T01",
+      "type": "multiple_completion",
+      "question": "এককের শ্রেণিবিভাগ সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. ভৌত রাশির একক ৩টি— মৌলিক, লব্ধ ও ব্যবহারিক একক",
+        "ii. বেগ ও ত্বরণের একক হলো মৌলিক একক",
+        "iii. আন্তর্জাতিক বা S.I পদ্ধতির একক ৯টি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ভৌত রাশির একক ৩টি (মৌলিক, লব্ধ, ব্যবহারিক একক)। পাঠ্যবইভেদে মৌলিক একক ৩টি (দৈর্ঘ্য, ভর, সময়) বা ৭টি (দৈর্ঘ্য, ভর, সময়, তাপমাত্রা, তড়িৎ প্রবাহ, দীপন তীব্রতা ও পদার্থের পরিমাণের একক), আর আন্তর্জাতিক বা S.I পদ্ধতির একক ৯টি। বেগ ও ত্বরণ লব্ধ রাশি হওয়ায় এদের একক লব্ধ একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "ভৌত রাশির একক → ৩টি (মৌলিক একক, লব্ধ একক, ব্যবহারিক একক)। মৌলিক/মূল/প্রাথমিক একক → ৩টি (দৈর্ঘ্য, ভর ও সময় এর একক) (ইসহাক স্যার)/ মৌলিক একক → ৭টি (দৈর্ঘ্য, ভর, সময়, তাপমাত্রা, তড়িৎ প্রবাহ, দীপন তীব্রতা ও পরিমাপের একক) (প্রামানিক স্যার)। আন্তর্জাতিক/ S.I পদ্ধতির একক ৯টি। (ইসহাক স্যার)",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_T02",
+      "type": "multiple_completion",
+      "question": "মৌলিক রাশির সংখ্যা ও একক সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. নিউটনীয় বলবিদ্যায় মৌলিক রাশি ৩টি— স্থান, কাল ও ভর",
+        "ii. ভৌত বিজ্ঞানের মৌলিক রাশি ৭টি",
+        "iii. দীপন তীব্রতার একক mole এবং পদার্থের পরিমাণের একক Cd"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "নিউটনীয় বলবিদ্যায় মৌলিক রাশি ৩টি (স্থান, কাল, ভর), ভৌত বিজ্ঞানের মৌলিক রাশি ৭টি (সময় s, দৈর্ঘ্য m, ভর kg, তাপমাত্রা K, তড়িৎপ্রবাহ A, দীপন তীব্রতা Cd, পদার্থের পরিমাণ mole) এবং S.I পদ্ধতিতে রাশি ৯টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "নিউটনীয় বলবিদ্যায় মৌলিক রাশি ৩টি → স্থান, কাল, ভর। কিন্তু, ভৌত বিজ্ঞানের মৌলিক রাশি → ৭টি যথা সময় (s), দৈর্ঘ্য (m), ভর (kg), তাপমাত্রা (K), তড়িৎপ্রবাহ (A), দীপন তীব্রতা (Cd), পদার্থের পরিমাণ (mole)।/ আন্তর্জাতিক/ S.I পদ্ধতিতে রাশি ৯টি।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_T03",
+      "type": "multiple_completion",
+      "question": "তত্ত্ব, সূত্র ও অনুকল্পের সম্পর্কের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. সকল অনুকল্পই তত্ত্ব কিন্তু সকল তত্ত্ব অনুকল্প নয়",
+        "ii. সকল তত্ত্বই অনুকল্প কিন্তু সকল অনুকল্প তত্ত্ব নয়",
+        "iii. সকল সূত্রই অনুকল্প কিন্তু সকল অনুকল্প সূত্র নয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সকল তত্ত্বই অনুকল্প কিন্তু সকল অনুকল্প তত্ত্ব নয়; আবার সকল সূত্রই অনুকল্প কিন্তু সকল অনুকল্প সূত্র নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "সকল তত্ত্বই অনুকল্প কিন্তু সকল অনুকল্প তত্ত্ব নয়। সকল সূত্রই অনুকল্প কিন্তু সকল অনুকল্প সূত্র নয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_T04",
+      "type": "single",
+      "question": "তরলের ঘনত্ব মাপার যন্ত্রের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইগ্রোমিটার",
+        "b": "হাইড্রোমিটার",
+        "c": "ব্যারোমিটার",
+        "d": "ম্যানোমিটার"
+      },
+      "answer": "b",
+      "explanation": "তরলের ঘনত্ব মাপার যন্ত্র হলো হাইড্রোমিটার; কিন্তু জলীয়বাষ্প মাপক যন্ত্র হলো হাইগ্রোমিটার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "তরলের ঘনত্ব মাপার যন্ত্র → হাইড্রোমিটার, কিন্তু জলীয়বাষ্প মাপক যন্ত্র → হাইগ্রোমিটার।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_T05",
+      "type": "single",
+      "question": "ভূমিকম্প মাপার স্কেলের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিসমোগ্রাফ",
+        "b": "ভার্নিয়ার স্কেল",
+        "c": "রিখটার স্কেল",
+        "d": "টনোমিটার"
+      },
+      "answer": "c",
+      "explanation": "ভূমিকম্প মাপার স্কেল হলো রিখটার স্কেল; কিন্তু ভূমিকম্প মাপার যন্ত্র হলো সিসমোগ্রাফ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "ভূমিকম্প মাপার যন্ত্র - সিসমোগ্রাফ। কিন্তু ভূমিকম্প মাপার স্কেল- রিখটার স্কেল।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_T06",
+      "type": "multiple_completion",
+      "question": "C.G.S পদ্ধতির অপর নাম হলো—",
+      "statements": [
+        "i. মেট্রিক পদ্ধতি",
+        "ii. ফ্রেঞ্চ পদ্ধতি",
+        "iii. দশমিক পদ্ধতি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "C.G.S পদ্ধতির অপর নাম মেট্রিক পদ্ধতি, ফ্রেঞ্চ পদ্ধতি ও দশমিক পদ্ধতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "C.G.S পদ্ধতির অপর নাম মেট্রিক পদ্ধতি, ফ্রেঞ্চ পদ্ধতি, দশমিক পদ্ধতি।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_T07",
+      "type": "multiple_completion",
+      "question": "একই মাত্রা বিশিষ্ট রাশির সঠিক তথ্য হলো—",
+      "statements": [
+        "i. কাজ, শক্তি, গতিশক্তি, তাপ ও টর্কের মাত্রা ML²T⁻²",
+        "ii. পীড়ন, চাপ ও স্থিতিস্থাপক গুণাঙ্কের মাত্রা ML⁻¹T⁻²",
+        "iii. পৃষ্ঠশক্তি, পৃষ্ঠটান ও প্লাঙ্ক ধ্রুবকের মাত্রা MT⁻²"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "একই মাত্রা বিশিষ্ট রাশিগুলোর মধ্যে কাজ, শক্তি, গতিশক্তি, তাপ, টর্ক/বলের ভ্রামক → ML²T⁻²; পীড়ন, চাপ, স্থিতিস্থাপক গুণাঙ্ক → ML⁻¹T⁻²; কম্পাঙ্ক, কৌণিক বেগ, বেগের নতিমাত্রা → T⁻¹; পৃষ্ঠশক্তি, পৃষ্ঠটান → MT⁻²; এবং কৌণিক ভরবেগ, প্লাঙ্ক ধ্রুবক → ML²T⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "একই মাত্রা বিশিষ্ট রাশি: 1. কাজ, শক্তি, গতিশক্তি, তাপ, টর্ক/বলের ভ্রামক → ML²T⁻²; 2. পীড়ন, চাপ, স্থিতিস্থাপক গুণাঙ্ক → ML⁻¹T⁻²; 3. কম্পাঙ্ক, কৌণিক বেগ, বেগের নতিমাত্রা- T⁻¹; 4. পৃষ্ঠশক্তি, পৃষ্ঠটান → MT⁻²; 5. কৌণিক ভরবেগ, প্লাঙ্ক ধ্রুবক → ML²T⁻¹",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_T08",
+      "type": "multiple_completion",
+      "question": "পরিমাপক যন্ত্রের লঘিষ্ঠ গণনের সঠিক তথ্য হলো—",
+      "statements": [
+        "i. মিটার স্কেলের লঘিষ্ঠ গণন 0.1 cm বা 1 mm",
+        "ii. স্লাইড ক্যালিপার্সের লঘিষ্ঠ গণন 0.001 cm",
+        "iii. স্ক্রু গেজ বা স্ফেরোমিটারের লঘিষ্ঠ গণন 0.001 cm"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "লঘিষ্ঠ গণনের মান: মিটার স্কেল → 0.1 cm / 1 mm, স্লাইড ক্যালিপার্স → 0.1 mm / 0.01 cm এবং স্ক্রু গেজ বা স্ফেরোমিটার → 0.001 cm।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "T-08",
+        "raw_fact": "লঘিষ্ঠ গণন: 1. মিটার স্কেল → 0.1cm/ 1 mm; 2. স্লাইড ক্যালিপার্স → 0.1 mm/ 0.01 cm; 3. স্ক্রু গেজ বা স্ফেরোমিটার → 0.001cm",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch01_T09",
+      "type": "multiple_completion",
+      "question": "পরিমাপের ত্রুটি সংক্রান্ত সঠিক তথ্য হলো—",
+      "statements": [
+        "i. মিটার স্কেল ও রাসায়নিক নিক্তিতে শূন্য ত্রুটি দেখা যায়",
+        "ii. স্ক্রু গেজের শূন্য ত্রুটি এক ধরনের পুনরাবৃত্তিক ত্রুটি",
+        "iii. এলোমেলো ত্রুটি ও পুনরাবৃত্তিক ত্রুটি উভয় ক্ষেত্রেই লঘিষ্ঠ গণন ত্রুটি পরিলক্ষিত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "স্ক্রু গেজ ও স্ফেরোমিটারে শূন্য ত্রুটি দেখা যায় এবং স্ক্রু গেজের শূন্য ত্রুটি এক ধরনের পুনরাবৃত্তিক ত্রুটি; এছাড়া এলোমেলো ত্রুটি ও পুনরাবৃত্তিক ত্রুটি উভয় ক্ষেত্রেই লঘিষ্ঠ গণন ত্রুটি পরিলক্ষিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "T-09",
+        "raw_fact": "স্ক্রু গেজ ও স্ফেরোমিটারে → শূন্য ত্রুটি দেখা যায়; আবার, স্ক্রু-গেজের শূন্য ত্রুটি → এক ধরনের পুনরাবৃত্তিক ত্রুটি। এলোমেলো ত্রুটি ও পুনরাবৃত্তিক ত্রুটি উভয় ক্ষেত্রেই → লঘিষ্ঠ গণন ত্রুটি পরিলক্ষিত হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
       }
     }
   ]

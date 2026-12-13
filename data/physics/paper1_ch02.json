@@ -1,0 +1,2898 @@
+{
+  "chapter_id": "paper1_ch02",
+  "subject_id": "physics",
+  "subject_name": "পদার্থবিজ্ঞান",
+  "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+  "chapter_no": 2,
+  "chapter_title": "ভেক্টর",
+  "reference_book": "ইসহাক স্যার",
+  "questions": [
+    {
+      "id": "physics_paper1_ch02_01",
+      "type": "multiple_completion",
+      "question": "নিচের কোনগুলো ভেক্টর রাশি?",
+      "statements": [
+        "i. টর্ক",
+        "ii. ক্ষেত্রফল",
+        "iii. মহাকর্ষীয় বিভব"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "টর্ক ও ক্ষেত্রফল ভেক্টর রাশি; কিন্তু মহাকর্ষীয় বিভব একটি স্কেলার রাশি।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "ভেক্টর রাশি → তড়িৎ ক্ষেত্র, বল, বেগ, ত্বরণ, চৌম্বক দৈর্ঘ্য, টর্ক, ক্ষেত্রফল, বৈদ্যুতিক প্রাবল্য প্রভৃতি। [DAT: 22-23]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_02",
+      "type": "multiple_completion",
+      "question": "নিচের কোনগুলো স্কেলার রাশি?",
+      "statements": [
+        "i. তড়িৎ ক্ষেত্র",
+        "ii. পৃষ্ঠটান",
+        "iii. জড়তার ভ্রামক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "পৃষ্ঠটান ও জড়তার ভ্রামক স্কেলার রাশি; কিন্তু তড়িৎ ক্ষেত্র একটি ভেক্টর রাশি।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "স্কেলার রাশি → দ্রুতি, কাজ, শক্তি, মহাকর্ষীয় বিভব, ভর, সময়, তড়িৎ বিভব, জড়তার ভ্রামক, ঘনত্ব, উষ্ণতা, পৃষ্ঠটান প্রভৃতি। [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_03",
+      "type": "single",
+      "question": "মান শূন্য নয় এমন কোনো ভেক্টরকে তার মান দিয়ে ভাগ করলে কোন ভেক্টর পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নাল ভেক্টর",
+        "b": "একক ভেক্টর",
+        "c": "বিপ্রতীপ ভেক্টর",
+        "d": "অবস্থান ভেক্টর"
+      },
+      "answer": "b",
+      "explanation": "মান শূন্য নয় এমন ভেক্টরকে তার মান দিয়ে ভাগ করলে একক ভেক্টর পাওয়া যায়।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "মান শূন্য নয় এমন ভেক্টরকে তার মান দিয়ে ভাগ করলে পাওয়া যায় → একক ভেক্টর। [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_04",
+      "type": "single",
+      "question": "কোনো ভেক্টরের আদিবিন্দু ও শেষবিন্দু একই হলে ভেক্টরটিকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নাল ভেক্টর",
+        "b": "একক ভেক্টর",
+        "c": "অবস্থান ভেক্টর",
+        "d": "স্বাধীন ভেক্টর"
+      },
+      "answer": "a",
+      "explanation": "আদিবিন্দু ও শেষবিন্দু একই হলে ভেক্টরটি নাল ভেক্টর।",
+      "exam_tags": [
+        "DAT: 22-23",
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "আদিবিন্দু ও শেষবিন্দু একই হলে ভেক্টরটি → নাল ভেক্টর। [DAT: 22-23, 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_05",
+      "type": "single",
+      "question": "পাদবিন্দু সুনির্দিষ্ট নয় এমন ভেক্টরকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সীমাবদ্ধ ভেক্টর",
+        "b": "সমপ্রারম্ভিক ভেক্টর",
+        "c": "অবস্থান ভেক্টর",
+        "d": "স্বাধীন ভেক্টর"
+      },
+      "answer": "d",
+      "explanation": "যে ভেক্টরের পাদবিন্দু সুনির্দিষ্ট নয় তাকে স্বাধীন ভেক্টর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "পাদবিন্দু সুনির্দিষ্ট নয় এমন ভেক্টর হলো → স্বাধীন ভেক্টর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_06",
+      "type": "single",
+      "question": "যে সব ভেক্টরের পাদবিন্দু অভিন্ন তাদেরকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমপ্রারম্ভিক ভেক্টর",
+        "b": "সমরেখ ভেক্টর",
+        "c": "সমতলীয় ভেক্টর",
+        "d": "সদৃশ ভেক্টর"
+      },
+      "answer": "a",
+      "explanation": "যে সব ভেক্টরের পাদবিন্দু অভিন্ন তাদেরকে সমপ্রারম্ভিক ভেক্টর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "যে সব ভেক্টরের পাদবিন্দু অভিন্ন তাকে বলে → সমপ্রারম্ভিক ভেক্টর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_07",
+      "type": "single",
+      "question": "কোন রাশির ক্ষেত্রে দুটি রাশির মান শূন্য না হলেও এদের গুণফল শূন্য হতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্কেলার রাশি",
+        "b": "মৌলিক রাশি",
+        "c": "মাত্রাহীন রাশি",
+        "d": "ভেক্টর রাশি"
+      },
+      "answer": "d",
+      "explanation": "ভেক্টর রাশির বেলায় দুটি ভেক্টর রাশির মান শূন্য না হলেও এদের গুণফল শূন্য হতে পারে।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "ভেক্টর রাশির বেলায় → দুটি ভেক্টর রাশির মান শূন্য না হলেও এদের গুণফল শূন্য হতে পারে। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_08",
+      "type": "single",
+      "question": "A⃗ = 5î হলে এর বিপ্রতীপ ভেক্টর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "-(1/5)î",
+        "b": "-5î",
+        "c": "(1/√5)î",
+        "d": "(1/5)î"
+      },
+      "answer": "d",
+      "explanation": "A⃗ = 5î হলে এর বিপ্রতীপ ভেক্টর (1/5)î।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "A⃗ = 5î হলে এর বিপ্রতীপ ভেক্টর → (1/5)î.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_09",
+      "type": "single",
+      "question": "A⃗ ভেক্টরের মান A হলে এর দিকে একক ভেক্টর â কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "â = A⃗/A²",
+        "b": "â = A⃗/A",
+        "c": "â = AA⃗",
+        "d": "â = A⃗/√A"
+      },
+      "answer": "b",
+      "explanation": "একক ভেক্টর â = A⃗/A।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "একক ভেক্টর → â = A⃗/A.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_10",
+      "type": "single",
+      "question": "A⃗ = î + ĵ ভেক্টরটির সমান্তরাল ভেক্টর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "î - ĵ",
+        "b": "2î + ĵ",
+        "c": "2î + 2ĵ",
+        "d": "î + 2ĵ"
+      },
+      "answer": "c",
+      "explanation": "A⃗ = î + ĵ ভেক্টরটির সমান্তরাল ভেক্টর 2î + 2ĵ, কারণ 2î + 2ĵ = 2(î + ĵ)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "A⃗ = î + ĵ ভেক্টরটির সমান্তরাল ভেক্টর → 2î + 2ĵ.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_11",
+      "type": "single",
+      "question": "নিচের কোনটি সঠিক ভেক্টর নয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একক ভেক্টর",
+        "b": "নাল ভেক্টর",
+        "c": "অবস্থান ভেক্টর",
+        "d": "সরণ ভেক্টর"
+      },
+      "answer": "b",
+      "explanation": "নাল ভেক্টর সঠিক ভেক্টর নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "সঠিক ভেক্টর নয় → নাল ভেক্টর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_12",
+      "type": "single",
+      "question": "A⃗ ও এর একক ভেক্টর â-এর মধ্যবর্তী কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0°",
+        "b": "90°",
+        "c": "180°",
+        "d": "45°"
+      },
+      "answer": "a",
+      "explanation": "A⃗ ও এর একক ভেক্টর â একই দিকে থাকে, তাই মধ্যবর্তী কোণ 0°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "A⃗ ও এর একক ভেক্টর â-এর মধ্যবর্তী কোণ → 0°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_13",
+      "type": "single",
+      "question": "î এবং ĵ যে তলে অবস্থিত সেই তলের উপর লম্ব একক ভেক্টর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "(î × ĵ)",
+        "b": "(ĵ × k̂)",
+        "c": "(k̂ × î)",
+        "d": "(î + ĵ)"
+      },
+      "answer": "a",
+      "explanation": "î এবং ĵ যে তলে অবস্থিত সেই তলের উপর লম্ব একক ভেক্টর হলো (î × ĵ)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "î এবং ĵ যে তলে অবস্থিত সেই তলের উপর লম্ব একক ভেক্টর হলো → (î × ĵ).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_14",
+      "type": "single",
+      "question": "P⃗ ও Q⃗ ভেক্টর দ্বারা গঠিত তলের উপর লম্ব একক ভেক্টর η⃗ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "(P⃗ × Q⃗)/|P⃗ · Q⃗|",
+        "b": "(P⃗ × Q⃗)/|P⃗ × Q⃗|",
+        "c": "(P⃗ + Q⃗)/|P⃗ + Q⃗|",
+        "d": "(P⃗ × Q⃗)/(P + Q)"
+      },
+      "answer": "b",
+      "explanation": "P⃗ ও Q⃗ দ্বারা গঠিত তলের উপর লম্ব একক ভেক্টর η⃗ = (P⃗ × Q⃗)/|P⃗ × Q⃗|।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "P⃗ ও Q⃗ ভেক্টর দ্বারা গঠিত তলের উপর লম্ব একক ভেক্টর η⃗ → (P⃗×Q⃗)/|P⃗×Q⃗|.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_15",
+      "type": "single",
+      "question": "দুটি ভেক্টর পরস্পর সমান্তরাল ও সমমুখী হলে তাদের মধ্যবর্তী কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "180°",
+        "b": "90°",
+        "c": "0°",
+        "d": "45°"
+      },
+      "answer": "c",
+      "explanation": "দুটি ভেক্টর পরস্পর সমান্তরাল ও সমমুখী হলে তাদের মধ্যবর্তী কোণ 0°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "দুটি ভেক্টর পরস্পর সমান্তরাল ও সমমুখী হলে তাদের মধ্যবর্তী কোণ → 0°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_16",
+      "type": "single",
+      "question": "কৌণিক বেগ ω⃗, ব্যাসার্ধ ভেক্টর r⃗ ও রৈখিক বেগ v⃗ এর মধ্যে সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "v⃗ = r⃗ × ω⃗",
+        "b": "v = ω⃗ · r⃗",
+        "c": "v⃗ = ω⃗ × r⃗",
+        "d": "ω⃗ = v⃗ × r⃗"
+      },
+      "answer": "c",
+      "explanation": "কৌণিক বেগের প্রকাশরূপ v⃗ = ω⃗ × r⃗।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "কৌণিক বেগের প্রকাশরূপ → v⃗ = ω⃗ × r⃗.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_17",
+      "type": "single",
+      "question": "টর্ক, অবস্থান ভেক্টর ও প্রযুক্ত বলের মধ্যে সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "τ⃗ = F⃗ × r⃗",
+        "b": "τ⃗ = r⃗ × F⃗",
+        "c": "τ = r⃗ · F⃗",
+        "d": "τ⃗ = r⃗ × p⃗"
+      },
+      "answer": "b",
+      "explanation": "টর্ক, অবস্থান ভেক্টর ও প্রযুক্ত বলের মধ্যে সম্পর্ক τ⃗ = r⃗ × F⃗।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "টর্ক, অবস্থান ভেক্টর ও প্রযুক্ত বলের মধ্যে সম্পর্ক → τ⃗ = r⃗ × F⃗.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_18",
+      "type": "single",
+      "question": "দুটি সমান ভেক্টর বিয়োগ করলে কোন ভেক্টর পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একক ভেক্টর",
+        "b": "বিপরীত ভেক্টর",
+        "c": "বিপ্রতীপ ভেক্টর",
+        "d": "শূন্য ভেক্টর"
+      },
+      "answer": "d",
+      "explanation": "দুটি সমান ভেক্টর বিয়োগ করে শূন্য ভেক্টর পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "শূন্য ভেক্টর → দুটি সমান ভেক্টর বিয়োগ করে পাওয়া যায়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_19",
+      "type": "single",
+      "question": "প্রসঙ্গ কাঠামোর মূল বিন্দুর সাপেক্ষে কোন ভেক্টর নির্ণয় করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অবস্থান ভেক্টর",
+        "b": "সরণ ভেক্টর",
+        "c": "একক ভেক্টর",
+        "d": "স্বাধীন ভেক্টর"
+      },
+      "answer": "a",
+      "explanation": "প্রসঙ্গ কাঠামোর মূল বিন্দুর সাপেক্ষে অবস্থান ভেক্টর নির্ণয় করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "প্রসঙ্গ কাঠামোর মূল বিন্দুর সাপেক্ষে নির্ণয় করা হয় → অবস্থান ভেক্টর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_20",
+      "type": "single",
+      "question": "একই জাতীয় দুটি ভেক্টর রাশির মান সমান ও দিক একই হলে তাদেরকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিপরীত ভেক্টর",
+        "b": "সমান ভেক্টর",
+        "c": "বিপ্রতীপ ভেক্টর",
+        "d": "বিসদৃশ ভেক্টর"
+      },
+      "answer": "b",
+      "explanation": "একই জাতীয় দুটি ভেক্টর রাশির মান সমান ও দিক একই হলে তারা সমান ভেক্টর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "একই জাতীয় দুটি ভেক্টর রাশির মান সমান ও দিক একই হলে → সমান ভেক্টর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_21",
+      "type": "single",
+      "question": "যে সমস্ত ভেক্টর একই তলে অবস্থিত তাদেরকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমরেখ ভেক্টর",
+        "b": "সমপ্রারম্ভিক ভেক্টর",
+        "c": "সদৃশ ভেক্টর",
+        "d": "সমতলীয় ভেক্টর"
+      },
+      "answer": "d",
+      "explanation": "যে সমস্ত ভেক্টর একই তলে অবস্থিত তাদেরকে সমতলীয় ভেক্টর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "যে সমস্ত ভেক্টর একই তলে অবস্থিত → সমতলীয় ভেক্টর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_22",
+      "type": "single",
+      "question": "যে ভেক্টরের মান শূন্য তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একক ভেক্টর",
+        "b": "নাল ভেক্টর",
+        "c": "বিপ্রতীপ ভেক্টর",
+        "d": "অবস্থান ভেক্টর"
+      },
+      "answer": "b",
+      "explanation": "যে ভেক্টরের মান শূন্য তাকে নাল ভেক্টর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "যে ভেক্টরের মান শূন্য → নাল ভেক্টর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_23",
+      "type": "single",
+      "question": "কোনো কণার অবস্থান ভেক্টরের পরিবর্তন কোন ভেক্টর দ্বারা নির্দেশ করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অবস্থান ভেক্টর",
+        "b": "সরণ ভেক্টর",
+        "c": "একক ভেক্টর",
+        "d": "ব্যাসার্ধ ভেক্টর"
+      },
+      "answer": "b",
+      "explanation": "কোনো কণার অবস্থান ভেক্টরের পরিবর্তন সরণ ভেক্টর দ্বারা নির্দেশ করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "কোনো কণার অবস্থান ভেক্টরের পরিবর্তন নির্দেশ করা হয় → সরণ ভেক্টর দ্বারা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_24",
+      "type": "single",
+      "question": "সমজাতীয় দুই বা ততোধিক ভেক্টর একই দিকে ক্রিয়া করলে তাদেরকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিসদৃশ ভেক্টর",
+        "b": "বিপরীত ভেক্টর",
+        "c": "সদৃশ ভেক্টর",
+        "d": "বিপ্রতীপ ভেক্টর"
+      },
+      "answer": "c",
+      "explanation": "সমজাতীয় দুই বা ততোধিক ভেক্টর একই দিকে ক্রিয়া করলে তারা সদৃশ ভেক্টর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "সমজাতীয় দুই বা ততোধিক ভেক্টর যদি একই দিকে ক্রিয়া করে → সদৃশ ভেক্টর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_25",
+      "type": "single",
+      "question": "ভেক্টরের বিনিময় সূত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "P⃗ + Q⃗ = Q⃗ + P⃗",
+        "b": "(P⃗ + Q⃗) + R⃗ = P⃗ + (Q⃗ + R⃗)",
+        "c": "m(P⃗ + Q⃗) = mP⃗ + mQ⃗",
+        "d": "P⃗ - Q⃗ = Q⃗ - P⃗"
+      },
+      "answer": "a",
+      "explanation": "ভেক্টরের বিনিময় সূত্র হলো P⃗ + Q⃗ = Q⃗ + P⃗।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "ভেক্টরের বিনিময় সূত্র → P⃗ + Q⃗ = Q⃗ + P⃗. [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_26",
+      "type": "single",
+      "question": "P⃗, Q⃗ ও R⃗ তিনটি ভেক্টর একটি ত্রিভুজের তিনটি বাহু দ্বারা একই ক্রমে নির্দেশিত হলে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "P⃗ + Q⃗ = R⃗",
+        "b": "P⃗ + Q⃗ + R⃗ = 0",
+        "c": "P⃗ + R⃗ = Q⃗",
+        "d": "Q⃗ + R⃗ = P⃗"
+      },
+      "answer": "b",
+      "explanation": "তিনটি ভেক্টর ত্রিভুজের তিন বাহু দ্বারা একই ক্রমে নির্দেশিত হলে P⃗ + Q⃗ + R⃗ = 0।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "P⃗, Q⃗ ও R⃗ মানের তিনটি ভেক্টর একটি ত্রিভুজের তিনটি বাহু দ্বারা একই ক্রমে নির্দেশিত হলে → P⃗ + Q⃗ + R⃗ = 0.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_27",
+      "type": "single",
+      "question": "দুটি সমান ভেক্টরের লব্ধির মান এদের যে-কোনো একটির সমান হলে ভেক্টরদ্বয়ের মধ্যবর্তী কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "60°",
+        "b": "90°",
+        "c": "180°",
+        "d": "120°"
+      },
+      "answer": "d",
+      "explanation": "দুটি সমান ভেক্টরের লব্ধির মান যে-কোনো একটির সমান হলে মধ্যবর্তী কোণ 120°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "যদি দুটি সমান ভেক্টরের লব্ধির মান এদের যে-কোনো একটির সমান হয় তবে ভেক্টরদ্বয়ের মধ্যবর্তী কোণ → 120°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_28",
+      "type": "single",
+      "question": "দুটি সমান ভেক্টর থেকে শূন্য ভেক্টর পেতে হলে এদের মধ্যবর্তী কোণ কত হতে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0°",
+        "b": "180°",
+        "c": "90°",
+        "d": "120°"
+      },
+      "answer": "b",
+      "explanation": "দুটি সমান ভেক্টর থেকে শূন্য ভেক্টর পেতে হলে এদের মধ্যবর্তী কোণ 180° হতে হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "দুটি সমান ভেক্টর থেকে শূন্য ভেক্টর পেতে হলে এদের মধ্যবর্তী কোণ → 180°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_29",
+      "type": "single",
+      "question": "দুটি ভেক্টরের মধ্যবর্তী কোণ কত হলে এদের লব্ধির মান সর্বোচ্চ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0°",
+        "b": "90°",
+        "c": "180°",
+        "d": "120°"
+      },
+      "answer": "a",
+      "explanation": "দুটি ভেক্টরের মধ্যবর্তী কোণ 0° হলে লব্ধির মান সর্বোচ্চ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "দুটি ভেক্টরের লব্ধির মান সর্বোচ্চ হবে যখন এদের মধ্যবর্তী কোণ → 0°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_30",
+      "type": "single",
+      "question": "|A⃗ + B⃗| = |A⃗ - B⃗| হলে A⃗ ও B⃗ এর মধ্যবর্তী কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0°",
+        "b": "180°",
+        "c": "90°",
+        "d": "60°"
+      },
+      "answer": "c",
+      "explanation": "|A⃗ + B⃗| = |A⃗ - B⃗| হলে A⃗ ও B⃗ এর মধ্যবর্তী কোণ 90°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "|A⃗ + B⃗| = |A⃗ - B⃗| হলে A⃗ ও B⃗ এর মধ্যবর্তী কোণ হবে → 90°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_31",
+      "type": "single",
+      "question": "দুটি ভেক্টর A⃗ ও B⃗ এর ক্ষেত্রে কোন শর্তে A⃗ + B⃗ = A⃗ - B⃗ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "A⃗ = 0⃗",
+        "b": "A⃗ = B⃗",
+        "c": "B⃗ = 0⃗",
+        "d": "A⃗ ⊥ B⃗"
+      },
+      "answer": "c",
+      "explanation": "A⃗ + B⃗ = A⃗ - B⃗ হলে 2B⃗ = 0⃗, অর্থাৎ B⃗ = 0⃗।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "দুইটি ভেক্টর A⃗ ও B⃗ কোন শর্তে A⃗ + B⃗ = A⃗ - B⃗ হবে → B⃗ = 0⃗.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_32",
+      "type": "multiple_completion",
+      "question": "ভেক্টর যোগের সংশ্লিষ্ট সূত্র হলো—",
+      "statements": [
+        "i. ত্রিভুজ সূত্র",
+        "ii. ডান হাতি স্ক্রু নিয়ম",
+        "iii. উপাংশ সূত্র"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ভেক্টর যোগের সংশ্লিষ্ট সূত্র ৫টি: সাধারণ সূত্র, ত্রিভুজ সূত্র, বহুভুজ সূত্র, উপাংশ সূত্র ও সামান্তরিক সূত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "ভেক্টর যোগের সংশ্লিষ্ট সূত্র ৫টি → সাধারণ সূত্র, ত্রিভুজ সূত্র, বহুভুজ সূত্র, উপাংশ সূত্র ও সামান্তরিক সূত্র।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_33",
+      "type": "single",
+      "question": "ক্রিয়া ও প্রতিক্রিয়ার মধ্যকার কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0°",
+        "b": "180°",
+        "c": "90°",
+        "d": "120°"
+      },
+      "answer": "b",
+      "explanation": "ক্রিয়া ও প্রতিক্রিয়া পরস্পর বিপরীতমুখী, তাই মধ্যকার কোণ 180°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "ক্রিয়া প্রতিক্রিয়ার মধ্যকার কোণ → 180°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_34",
+      "type": "single",
+      "question": "'লন রোলার ঠেলা কঠিন কিন্তু টানা সহজ'- এর ব্যাখ্যা দেয় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভেক্টরের ত্রিভুজ সূত্র",
+        "b": "ভেক্টরের সামান্তরিক সূত্র",
+        "c": "ভেক্টরের বহুভুজ সূত্র",
+        "d": "ভেক্টরের উপাংশ সূত্র"
+      },
+      "answer": "d",
+      "explanation": "লন রোলার ঠেলা কঠিন কিন্তু টানা সহজ—এর ব্যাখ্যা দেয় ভেক্টরের উপাংশ সূত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "'লন রোলার ঠেলা কঠিন কিন্তু টানা সহজ'- এর ব্যাখ্যা দেয় → ভেক্টরের উপাংশ সূত্র।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_35",
+      "type": "single",
+      "question": "P ও Q মানের দুটি ভেক্টর পরস্পর সমকোণে ক্রিয়াশীল হলে এদের লব্ধির মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "P + Q",
+        "b": "√(P² + Q²)",
+        "c": "P² + Q²",
+        "d": "√(P + Q)"
+      },
+      "answer": "b",
+      "explanation": "দুটি ভেক্টর পরস্পর সমকোণে ক্রিয়াশীল হলে লব্ধি তাদের বর্গের যোগফলের বর্গমূলের সমান, অর্থাৎ √(P² + Q²)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "দুটি ভেক্টর পরস্পর সমকোণে ক্রিয়াশীল হলে এদের লব্ধি হবে → তাদের বর্গের যোগফলের বর্গমূলের সমান।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_36",
+      "type": "single",
+      "question": "A⃗ · B⃗ = 0 হলে কী বুঝা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "A⃗ ও B⃗ পরস্পরের উপর লম্ব",
+        "b": "A⃗ ও B⃗ সমান্তরাল ও সমমুখী",
+        "c": "A⃗ ও B⃗ সমান্তরাল কিন্তু বিপরীতমুখী",
+        "d": "A⃗ ও B⃗ পরস্পর 60° কোণে আনত"
+      },
+      "answer": "a",
+      "explanation": "A⃗ · B⃗ = 0 হলে A⃗ ও B⃗ পরস্পরের উপর লম্ব।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "A⃗.B⃗ = 0 হলে বুঝা যায় → A⃗ ও B⃗ পরস্পরের উপর লম্ব।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_37",
+      "type": "single",
+      "question": "ĵ × (ĵ × k̂) এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "-k̂",
+        "b": "k̂",
+        "c": "î",
+        "d": "0⃗"
+      },
+      "answer": "a",
+      "explanation": "ĵ × k̂ = î, ∴ ĵ × (ĵ × k̂) = ĵ × î = -k̂।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "ĵ × (ĵ × k̂) = -k̂.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_38",
+      "type": "single",
+      "question": "A⃗ ও B⃗ পরস্পর সমান্তরাল হয় যখন—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "A⃗ · B⃗ = 0",
+        "b": "A⃗ × B⃗ = 0⃗",
+        "c": "|A⃗ + B⃗| = |A⃗ - B⃗|",
+        "d": "A⃗ × B⃗ = AB n̂"
+      },
+      "answer": "b",
+      "explanation": "A⃗ ও B⃗ পরস্পর সমান্তরাল হয় যখন A⃗ × B⃗ = 0⃗।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "A⃗ ও B⃗ পরস্পর সমান্তরাল হয় যখন → A⃗ × B⃗ = 0⃗.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_39",
+      "type": "single",
+      "question": "î ও ĵ দুইটি ভেক্টরের ভেক্টর গুণফল î × ĵ = ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "-k̂",
+        "b": "0⃗",
+        "c": "k̂",
+        "d": "î"
+      },
+      "answer": "c",
+      "explanation": "î ও ĵ এর ভেক্টর গুণফল î × ĵ = k̂।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "î ও ĵ দুইটি ভেক্টরের ভেক্টর গুণফল → î × ĵ = k̂.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_40",
+      "type": "single",
+      "question": "ব্যাসার্ধ ভেক্টর ও প্রযুক্ত বলের ভেক্টর গুণনকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কৌণিক ভরবেগ",
+        "b": "টর্ক",
+        "c": "কাজ",
+        "d": "ক্ষমতা"
+      },
+      "answer": "b",
+      "explanation": "ব্যাসার্ধ ভেক্টর ও প্রযুক্ত বলের ভেক্টর গুণন হলো টর্ক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "ব্যাসার্ধ ভেক্টর ও প্রযুক্ত বলের ভেক্টর গুণনকে বলে → টর্ক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_41",
+      "type": "single",
+      "question": "φ একটি স্কেলার হলে ∇⃗ × (φA⃗) এর মান কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "φ∇⃗ × A⃗",
+        "b": "φ∇⃗ · A⃗",
+        "c": "-φ∇⃗ × A⃗",
+        "d": "∇⃗φ · A⃗"
+      },
+      "answer": "a",
+      "explanation": "φ একটি স্কেলার হলে ∇⃗ × (φA⃗) = φ∇⃗ × A⃗।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "φ একটি স্কেলার হলে → ∇⃗ × (φA⃗) = φ∇⃗ × A⃗.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_42",
+      "type": "single",
+      "question": "P⃗ ও Q⃗ ভেক্টরদ্বয় পরস্পর লম্ব হওয়ার শর্ত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "P⃗ · Q⃗ = 0",
+        "b": "P⃗ × Q⃗ = 0⃗",
+        "c": "P⃗ · Q⃗ = PQ",
+        "d": "P⃗ + Q⃗ = 0⃗"
+      },
+      "answer": "a",
+      "explanation": "P⃗ ও Q⃗ লম্ব হওয়ার শর্ত P⃗ · Q⃗ = 0।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "P⃗ ও Q⃗ ভেক্টরদ্বয় লম্ব হওয়ার শর্ত → P⃗.Q⃗ = 0.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_43",
+      "type": "single",
+      "question": "ভেক্টর রাশির গুণন যে দুই ভাবে হয় তা হলো—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রেডিয়েন্ট ও ডাইভারজেন্স",
+        "b": "স্কেলার গুণন ও ভেক্টর গুণন",
+        "c": "ডাইভারজেন্স ও কার্ল",
+        "d": "ত্রিভুজ সূত্র ও সামান্তরিক সূত্র"
+      },
+      "answer": "b",
+      "explanation": "ভেক্টর রাশির গুণন দুই ভাবে হয়: স্কেলার গুণন ও ভেক্টর গুণন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "ভেক্টর রাশির গুণন যে দুই ভাবে হয় → স্কেলার গুণন ও ভেক্টর গুণন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_44",
+      "type": "single",
+      "question": "স্কেলার গুণনের ক্ষেত্রে î · ĵ এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1",
+        "b": "0",
+        "c": "k̂",
+        "d": "-1"
+      },
+      "answer": "b",
+      "explanation": "স্কেলার গুণনের ক্ষেত্রে î · ĵ = 0, ĵ · k̂ = 0, k̂ · î = 0।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "স্কেলার গুণন এর ক্ষেত্রে → î.ĵ = 0, ĵ.k̂ = 0, k̂.î = 0.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_45",
+      "type": "single",
+      "question": "দুটি ভেক্টরের ক্রস গুণফল (A⃗ × B⃗) কী ধরনের রাশি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভেক্টর রাশি",
+        "b": "স্কেলার রাশি",
+        "c": "মাত্রাহীন রাশি",
+        "d": "মৌলিক রাশি"
+      },
+      "answer": "a",
+      "explanation": "দুটি ভেক্টর রাশির ক্রস গুণন একটি ভেক্টর রাশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "দুটি ভেক্টর রাশির ক্রস গুণন হবে → ভেক্টর রাশি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_46",
+      "type": "single",
+      "question": "ভেক্টর গুণনের নিয়মানুসারে ĵ × ĵ এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0",
+        "b": "1",
+        "c": "k̂",
+        "d": "-k̂"
+      },
+      "answer": "a",
+      "explanation": "ভেক্টর গুণনের নিয়মানুসারে ĵ × ĵ = 0, î × î = 0, k̂ × k̂ = 0।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "ভেক্টর গুণনের নিয়মানুসারে → ĵ × ĵ = 0, î × î = 0, k̂ × k̂ = 0.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_47",
+      "type": "multiple_completion",
+      "question": "A⃗ ও B⃗ দুটি ভেক্টর হলে—",
+      "statements": [
+        "i. A⃗ · B⃗ = B⃗ · A⃗",
+        "ii. A⃗ × B⃗ = B⃗ × A⃗",
+        "iii. A⃗ × B⃗ = -B⃗ × A⃗"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ভেক্টরের ডট গুণফল বিনিময় সূত্র মেনে চলে (A⃗ · B⃗ = B⃗ · A⃗), কিন্তু ক্রস গুণফলে A⃗ × B⃗ = -B⃗ × A⃗।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "ভেক্টরের ডট গুণফল → বিনিময় সূত্র মেনে চলে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_48",
+      "type": "single",
+      "question": "(î + ĵ) · k̂ এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0",
+        "b": "1",
+        "c": "2",
+        "d": "√2"
+      },
+      "answer": "a",
+      "explanation": "î · k̂ = 0 এবং ĵ · k̂ = 0, তাই (î + ĵ) · k̂ = 0।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "(î + ĵ).k̂ -এর মান হবে → 0.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_49",
+      "type": "single",
+      "question": "A⃗ ও B⃗ ভেক্টরদ্বয়ের ক্ষেত্রে A⃗ · B⃗ = -AB হবে কখন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যখন ভেক্টরদ্বয় সমান্তরাল ও সমমুখী",
+        "b": "যখন ভেক্টরদ্বয় পরস্পর লম্ব",
+        "c": "যখন ভেক্টরদ্বয় পরস্পর 120° কোণে আনত",
+        "d": "যখন ভেক্টরদ্বয় সমান্তরাল কিন্তু বিপরীতমুখী"
+      },
+      "answer": "d",
+      "explanation": "A⃗ · B⃗ = -AB হয় যখন ভেক্টরদ্বয় সমান্তরাল কিন্তু বিপরীতমুখী (θ = 180°)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "A̲ এবং B̲ ভেক্টরদ্বয় A̲.B̲ = -AB হবে → যখন ভেক্টরদ্বয় সমান্তরাল কিন্তু বিপরীতমুখী।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_50",
+      "type": "single",
+      "question": "A⃗ ও B⃗ দুটি ভেক্টর রাশি হলে A⃗ × B⃗ = ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "-B⃗ × A⃗",
+        "b": "B⃗ × A⃗",
+        "c": "B⃗ · A⃗",
+        "d": "-B⃗ · A⃗"
+      },
+      "answer": "a",
+      "explanation": "ভেক্টর গুণন বিনিময় সূত্র মানে না; A⃗ × B⃗ = -B⃗ × A⃗।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "A⃗ ও B⃗ দুটি ভেক্টর রাশি (vector quantity) হলে → A⃗ × B⃗ = -B⃗ × A⃗.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_51",
+      "type": "single",
+      "question": "একক ভেক্টরের ক্ষেত্রে k̂ × î = ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ĵ",
+        "b": "-ĵ",
+        "c": "k̂",
+        "d": "0⃗"
+      },
+      "answer": "a",
+      "explanation": "একক ভেক্টরের ক্ষেত্রে î × ĵ = k̂, ĵ × k̂ = î, k̂ × î = ĵ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "একক ভেক্টর (Unit vector) এর ক্ষেত্রে → î × ĵ = k̂, ĵ × k̂ = î, k̂ × î = ĵ.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_52",
+      "type": "single",
+      "question": "(A⃗ × B⃗) এবং (B⃗ × A⃗) ভেক্টর দুটির মধ্যবর্তী কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0",
+        "b": "π/2",
+        "c": "π/3",
+        "d": "π"
+      },
+      "answer": "d",
+      "explanation": "A⃗ × B⃗ = -B⃗ × A⃗, তাই এদের মধ্যবর্তী কোণ π।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "(A⃗ × B⃗) এবং (B⃗ × A⃗) ভেক্টর দুটির মধ্যবর্তী কোণ → π.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_53",
+      "type": "single",
+      "question": "কোনটি স্কেলার ফাংশনকে ভেক্টর রাশিতে রূপান্তরিত করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্র্যাডিয়েন্ট",
+        "b": "ডাইভারজেন্স",
+        "c": "কার্ল",
+        "d": "স্কেলার গুণন"
+      },
+      "answer": "a",
+      "explanation": "গ্র্যাডিয়েন্ট স্কেলার ফাংশনকে ভেক্টর রাশিতে রূপান্তরিত করে।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "স্কেলার ফাংশনকে ভেক্টর রাশিতে রূপান্তরিত করে → গ্র্যাডিয়েন্ট। [DAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_54",
+      "type": "single",
+      "question": "কোনো ভেক্টর ক্ষেত্র V⃗ সলিনয়ডাল হওয়ার শর্ত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "∇⃗ × V⃗ = 0",
+        "b": "∇⃗ · V⃗ > 0",
+        "c": "∇⃗ · V⃗ < 0",
+        "d": "∇⃗ · V⃗ = 0"
+      },
+      "answer": "d",
+      "explanation": "সলিনয়ডাল হলো ∇⃗ · V⃗ = 0।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "সলিনয়ডাল হলো → ∇⃗.V⃗ = 0.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_55",
+      "type": "single",
+      "question": "কোনো অন্তরীকরণযোগ্য ভেক্টর অপেক্ষক V⃗ এর কার্ল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "∇⃗ · V⃗",
+        "b": "∇⃗φ",
+        "c": "V⃗ · ∇⃗",
+        "d": "∇⃗ × V⃗"
+      },
+      "answer": "d",
+      "explanation": "কোনো অন্তরীকরণযোগ্য ভেক্টর অপেক্ষকের কার্ল হলো ∇⃗ × V⃗।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "কোনো অন্তরীকরণযোগ্য ভেক্টর অপেক্ষকের কার্ল হলো → ∇⃗ × V⃗.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_56",
+      "type": "single",
+      "question": "কোনো অন্তরীকরণযোগ্য স্কেলার অপেক্ষক φ এর গ্রেডিয়েন্ট কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "∇⃗ · V⃗",
+        "b": "∇⃗ × V⃗",
+        "c": "φ∇⃗ · V⃗",
+        "d": "∇⃗φ"
+      },
+      "answer": "d",
+      "explanation": "কোনো অন্তরীকরণযোগ্য স্কেলার অপেক্ষকের গ্রেডিয়েন্ট হলো ∇⃗φ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "কোনো অন্তরীকরণযোগ্য স্কেলার অপেক্ষকের গ্রেডিয়েন্ট হলো → ∇⃗φ.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_57",
+      "type": "single",
+      "question": "কোনো ভেক্টরের ডাইভারজেন্স কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্কেলার ক্ষেত্র",
+        "b": "ভেক্টর ক্ষেত্র",
+        "c": "অক্ষীয় ভেক্টর",
+        "d": "পোলার ভেক্টর"
+      },
+      "answer": "a",
+      "explanation": "কোনো ভেক্টরের ডাইভারজেন্স হলো স্কেলার ক্ষেত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "কোনো ভেক্টরের ডাইভারজেন্স হলো → স্কেলার ক্ষেত্র।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_58",
+      "type": "single",
+      "question": "গিবস ভেক্টর ডিফারেন্সিয়াল অপারেটরের কী নাম রাখেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রেডিয়েন্ট",
+        "b": "কার্ল",
+        "c": "ডাইভারজেন্স",
+        "d": "ডেল"
+      },
+      "answer": "d",
+      "explanation": "গিবস ভেক্টর ডিফারেন্সিয়াল অপারেটরের নাম রাখেন ডেল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "গিবস ভেক্টর ডিফারেনসিয়াল অপারেটরের নাম রাখেন → ডেল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_59",
+      "type": "single",
+      "question": "ভেক্টর ডিফারেন্সিয়াল অপারেটর প্রথম আবিষ্কার করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গিবস",
+        "b": "হ্যামিলটন",
+        "c": "নিউটন",
+        "d": "লাইবনিজ"
+      },
+      "answer": "b",
+      "explanation": "ভেক্টর ডিফারেন্সিয়াল অপারেটর প্রথম আবিষ্কার করেন হ্যামিলটন; গিবস এর নাম রাখেন ডেল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "ভেক্টর ডিফারেনসিয়াল অপারেটর প্রথম আবিষ্কার করেন → হ্যামিলটন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_60",
+      "type": "single",
+      "question": "নিচের কোনটি ভেক্টর রাশি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভেক্টর রাশির ডাইভারজেন্স",
+        "b": "দুটি ভেক্টরের ডট গুণফল",
+        "c": "কার্লের ডাইভারজেন্স",
+        "d": "স্কেলার রাশির গ্রেডিয়েন্ট"
+      },
+      "answer": "d",
+      "explanation": "স্কেলার রাশির গ্রেডিয়েন্ট একটি ভেক্টর রাশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "স্কেলার রাশির গ্রেডিয়েন্ট → ভেক্টর রাশি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_61",
+      "type": "single",
+      "question": "ডাইভারজেন্সের মান ধনাত্মক হলে কী ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তরলের আয়তন বাড়ে, ঘনত্ব কমে",
+        "b": "তরলের আয়তন কমে, ঘনত্ব বাড়ে",
+        "c": "তরলের আয়তন ও ঘনত্ব উভয়ই বাড়ে",
+        "d": "তরলের আয়তন ও ঘনত্ব অপরিবর্তিত থাকে"
+      },
+      "answer": "a",
+      "explanation": "ডাইভারজেন্সের মান ধনাত্মক হলে তরলের আয়তন বাড়ে, ঘনত্ব কমে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "ডাইভারজেন্সের মান ধনাত্মক হলে → তরলের আয়তন বাড়ে, ঘনত্ব কমে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_62",
+      "type": "single",
+      "question": "কোনো ভেক্টরের কার্ল এর ডাইভারজেন্স কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0",
+        "b": "1",
+        "c": "-1",
+        "d": "∞"
+      },
+      "answer": "a",
+      "explanation": "কার্ল এর ডাইভারজেন্স 0।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "কার্ল এর ডাইভারজেন্স → 0.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_63",
+      "type": "single",
+      "question": "A⃗ একটি ভেক্টর ক্ষেত্র হলে ∇⃗ · (∇⃗ × A⃗) এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0",
+        "b": "∇⃗ × A⃗",
+        "c": "∇⃗ · A⃗",
+        "d": "1"
+      },
+      "answer": "a",
+      "explanation": "A⃗ একটি ভেক্টর ক্ষেত্র হলে ∇⃗ · (∇⃗ × A⃗) = 0।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "যদি A⃗ একটি ভেক্টর ক্ষেত্র হয় তবে ∇⃗·(∇⃗ × A⃗) এর মান → 0.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_64",
+      "type": "single",
+      "question": "কোনটির মাধ্যমে একটি ভেক্টর ক্ষেত্রকে স্কেলার ক্ষেত্রে রূপান্তর করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রেডিয়েন্ট",
+        "b": "কার্ল",
+        "c": "ডাইভারজেন্স",
+        "d": "ক্রস গুণন"
+      },
+      "answer": "c",
+      "explanation": "ডাইভারজেন্স এর মাধ্যমে একটি ভেক্টর ক্ষেত্রকে স্কেলার ক্ষেত্রে রূপান্তর করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "একটি ভেক্টর ক্ষেত্রকে স্কেলার ক্ষেত্রে রূপান্তর করা যায় → ডাইভারজেন্স এর মাধ্যমে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_65",
+      "type": "single",
+      "question": "কোনো ভেক্টর ক্ষেত্রের ডাইভারজেন্স শূন্য হলে ক্ষেত্রটিকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অঘূর্ণনশীল",
+        "b": "সংরক্ষণশীল",
+        "c": "সলিনয়ডাল",
+        "d": "ঘূর্ণনশীল"
+      },
+      "answer": "c",
+      "explanation": "কোনো ভেক্টর ক্ষেত্রের ডাইভারজেন্স শূন্য হলে ক্ষেত্রটি সলিনয়ডাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "কোনো ভেক্টর ক্ষেত্রের ডাইভারজেন্স শূন্য হলে উক্ত ভেক্টর ক্ষেত্রটি হবে → সলিনয়ডাল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_66",
+      "type": "single",
+      "question": "কোনো ভেক্টর রাশির কার্ল শূন্য হলে ভেক্টরটি কীরূপ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঘূর্ণনশীল ও অসংরক্ষণশীল",
+        "b": "সলিনয়ডাল ও ঘূর্ণনশীল",
+        "c": "অঘূর্ণনশীল ও সংরক্ষণশীল",
+        "d": "সলিনয়ডাল ও অসংরক্ষণশীল"
+      },
+      "answer": "c",
+      "explanation": "কোনো ভেক্টর রাশির কার্ল শূন্য হলে ভেক্টরটি অঘূর্ণনশীল ও সংরক্ষণশীল হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "কোনো ভেক্টর রাশির কার্ল (Curl) শূন্য হলে ভেক্টরটি → অঘূর্ণনশীল ও সংরক্ষণশীল হবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_67",
+      "type": "multiple_completion",
+      "question": "নাল বা শূন্য ভেক্টর পাওয়া যায়—",
+      "statements": [
+        "i. দুটি সমান ভেক্টর বিয়োগ করলে",
+        "ii. দুটি বিপরীত ভেক্টর যোগ করলে",
+        "iii. দুটি সমান্তরাল ভেক্টরের ক্রস গুণন করলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "দুটি সমান ভেক্টর বিয়োগ করলে, বিপরীত ভেক্টর যোগ করলে বা সমান্তরাল ভেক্টরের ক্রস গুণন করলে নাল/শূন্য ভেক্টর 0⃗ পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "দুইটি সমান ভেক্টর কে বিয়োগ করলে/ বিপরীত ভেক্টরকে যোগ করলে/সমান্তরাল ভেক্টরের ক্রস গুণনে যে ভেক্টর পাওয়া যায় → নাল/শূন্য ভেক্টর/ 0⃗.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_68",
+      "type": "single",
+      "question": "A⃗ · (B⃗ × C⃗) = 0 হলে ভেক্টর তিনটি কীরূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরস্পর লম্ব",
+        "b": "সমপ্রারম্ভিক",
+        "c": "সদৃশ",
+        "d": "সমতলীয়"
+      },
+      "answer": "d",
+      "explanation": "A⃗ · (B⃗ × C⃗) = 0 হলে ভেক্টর তিনটি সমতলীয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "A.(B × C) = 0 হলে, ভেক্টর তিনটি → সমতলীয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_69",
+      "type": "multiple_completion",
+      "question": "অক্ষীয় ভেক্টরের উদাহরণ হলো—",
+      "statements": [
+        "i. কৌণিক বেগ",
+        "ii. কৌণিক ভরবেগ",
+        "iii. টর্ক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "কৌণিক বেগ, কৌণিক ত্বরণ, কৌণিক ভরবেগ ও টর্ক অক্ষীয় ভেক্টরের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "অক্ষীয় ভেক্টরের কয়েকটি উদাহরণ → কৌণিক বেগ, কৌণিক ত্বরণ, কৌণিক ভরবেগ, টর্ক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_70",
+      "type": "multiple_completion",
+      "question": "পোলার ভেক্টরের উদাহরণ হলো—",
+      "statements": [
+        "i. বল",
+        "ii. কৌণিক ভরবেগ",
+        "iii. ত্বরণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "বল, বেগ, ত্বরণ, সরণ, সান্দ্রতা, প্রাবল্য পোলার ভেক্টরের উদাহরণ; কৌণিক ভরবেগ অক্ষীয় ভেক্টর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "পোলার ভেক্টরের কয়েকটি উদাহরণ → বল, বেগ, ত্বরণ, সরণ, সান্দ্রতা, প্রাবল্য।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_71",
+      "type": "multiple_completion",
+      "question": "সীমাবদ্ধ ভেক্টরের উদাহরণ হলো—",
+      "statements": [
+        "i. ভরবেগ",
+        "ii. টর্ক",
+        "iii. অবস্থান ভেক্টর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বস্তুতে প্রযুক্ত বল, টর্ক ও অবস্থান ভেক্টর/ব্যাসার্ধ ভেক্টর সীমাবদ্ধ ভেক্টর; ভরবেগ স্বাধীন ভেক্টর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "সীমাবদ্ধ ভেক্টরের কয়েকটি উদাহরণ → বস্তুতে প্রযুক্ত বল, টর্ক, অবস্থান ভেক্টর/ ব্যাসার্ধ ভেক্টর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_72",
+      "type": "single",
+      "question": "নিচের কোনটি স্বাধীন ভেক্টর?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টর্ক",
+        "b": "বস্তুতে প্রযুক্ত বল",
+        "c": "ব্যাসার্ধ ভেক্টর",
+        "d": "ভরবেগ"
+      },
+      "answer": "d",
+      "explanation": "সরণ ভেক্টর, ভরবেগ ও বেগ স্বাধীন ভেক্টরের উদাহরণ; টর্ক, প্রযুক্ত বল ও ব্যাসার্ধ ভেক্টর সীমাবদ্ধ ভেক্টর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "স্বাধীন ভেক্টরের কয়েকটি উদাহরণ → সরণ ভেক্টর, ভরবেগ, বেগ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_73",
+      "type": "single",
+      "question": "ল্যাটিন 'ক্যালকুলাস' শব্দের অর্থ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অসীম ক্ষুদ্র অংশ",
+        "b": "গণনার জন্য ক্ষুদ্র পাথর",
+        "c": "পরিবর্তনের হার",
+        "d": "সীমার মান"
+      },
+      "answer": "b",
+      "explanation": "ল্যাটিন ক্যালকুলাস শব্দের অর্থ গণনার জন্য ক্ষুদ্র পাথর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "ল্যাটিন ক্যালকুলাস শব্দের অর্থ → গণনার জন্য ক্ষুদ্র পাথর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_74",
+      "type": "single",
+      "question": "তাত্ত্বিক পদার্থবিজ্ঞানে সর্বপ্রথম কে ডিফারেন্সিয়াল ক্যালকুলাস প্রয়োগ করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাইবনিজ",
+        "b": "নিউটন",
+        "c": "হ্যামিলটন",
+        "d": "গিবস"
+      },
+      "answer": "b",
+      "explanation": "তাত্ত্বিক পদার্থবিজ্ঞানে সর্বপ্রথম ডিফারেন্সিয়াল ক্যালকুলাস প্রয়োগ করেন বিজ্ঞানী নিউটন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "তাত্ত্বিক পদার্থ বিজ্ঞানে সর্বপ্রথম কে ডিফারেন্সিয়াল ক্যালকুলাস প্রয়োগ করেন → বিজ্ঞানী নিউটন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_75",
+      "type": "single",
+      "question": "একটি সুষমভাবে অপসারী ভেক্টর ক্ষেত্রের কেন্দ্র ব্যতীত অন্য সকল বিন্দুতে ডাইভারজেন্স কীরূপ হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঋণাত্মক",
+        "b": "শূন্য",
+        "c": "অসীম",
+        "d": "ধনাত্মক"
+      },
+      "answer": "d",
+      "explanation": "সুষমভাবে অপসারী ভেক্টর ক্ষেত্রের কেন্দ্র ব্যতীত অন্য সকল বিন্দুতে ডাইভারজেন্স ধনাত্মক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "একটি সুষমভাবে অপসারী ভেক্টর ক্ষেত্রের কেন্দ্র ব্যতীত অন্য সকল বিন্দুতে ডাইভারজেন্স যেরূপ হয় → ধনাত্মক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_76",
+      "type": "single",
+      "question": "ভেক্টরের ঘূর্ণন নির্দেশ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডাইভারজেন্স",
+        "b": "গ্রেডিয়েন্ট",
+        "c": "কার্ল",
+        "d": "ডট গুণন"
+      },
+      "answer": "c",
+      "explanation": "ভেক্টরের ঘূর্ণন নির্দেশ করে কার্ল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "ভেক্টরের ঘূর্ণন নির্দেশ করে → কার্ল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_77",
+      "type": "single",
+      "question": "যেসকল ভেক্টরকে এদের মান ও দিক ঠিক রেখে একস্থান থেকে অন্য স্থানে স্থানান্তর করা যায় তাদেরকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সীমাবদ্ধ ভেক্টর",
+        "b": "অবস্থান ভেক্টর",
+        "c": "সমপ্রারম্ভিক ভেক্টর",
+        "d": "স্বাধীন ভেক্টর"
+      },
+      "answer": "d",
+      "explanation": "মান ও দিক ঠিক রেখে একস্থান থেকে অন্য স্থানে স্থানান্তর করা যায় এমন ভেক্টরকে স্বাধীন ভেক্টর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "যেসকল ভেক্টরকে এদের মান ও দিক ঠিক রেখে একস্থান থেকে অন্য স্থানে স্থানান্তর করা যায় তবে তাদের → স্বাধীন ভেক্টর বলে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_78",
+      "type": "single",
+      "question": "কোনো ভেক্টরের পাদবিন্দু নির্দিষ্ট করা থাকলে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সীমাবদ্ধ ভেক্টর",
+        "b": "স্বাধীন ভেক্টর",
+        "c": "সমরেখ ভেক্টর",
+        "d": "একক ভেক্টর"
+      },
+      "answer": "a",
+      "explanation": "কোনো ভেক্টরের পাদবিন্দু নির্দিষ্ট করা থাকলে তাকে সীমাবদ্ধ ভেক্টর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "কোনো ভেক্টরের পাদবিন্দু নির্দিষ্ট করা থাকলে তাকে বলে → সীমাবদ্ধ ভেক্টর।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_79",
+      "type": "single",
+      "question": "দুটি ভেক্টর একই দিকে ক্রিয়া করলে লব্ধির মান কীরূপ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সর্বনিম্ন",
+        "b": "শূন্য",
+        "c": "ভেক্টরদ্বয়ের মানের অন্তরের সমান",
+        "d": "সর্বাধিক"
+      },
+      "answer": "d",
+      "explanation": "দুটি ভেক্টর একই দিকে ক্রিয়া করলে লব্ধির মান সর্বাধিক হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "দুটি ভেক্টর একই দিকে ক্রিয়া করলে লব্ধির মান হবে → সর্বাধিক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_80",
+      "type": "single",
+      "question": "(ĵ × k̂) × î এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "k̂",
+        "b": "-k̂",
+        "c": "î",
+        "d": "0⃗"
+      },
+      "answer": "d",
+      "explanation": "ĵ × k̂ = î, ∴ (ĵ × k̂) × î = î × î = 0⃗।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "(ĵ × k̂) × î = 0⃗.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_81",
+      "type": "single",
+      "question": "A⃗ = -B⃗ হলে A⃗ × B⃗ এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "A²",
+        "b": "-A²",
+        "c": "0",
+        "d": "2A²"
+      },
+      "answer": "c",
+      "explanation": "A⃗ = -B⃗ হলে ভেক্টরদ্বয় সমান্তরাল (বিপরীতমুখী), তাই A⃗ × B⃗ এর মান 0।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "A⃗ = -B⃗ হলে A⃗ × B⃗ এর মান হবে → 0.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_82",
+      "type": "single",
+      "question": "C⃗ = A⃗ × B⃗ হলে C⃗ এর দিক কোন বরাবর হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "A⃗ এর সমান্তরাল বরাবর",
+        "b": "A⃗ ও B⃗ উভয়ের লম্ব বরাবর",
+        "c": "B⃗ এর সমান্তরাল বরাবর",
+        "d": "A⃗ ও B⃗ এর লব্ধি বরাবর"
+      },
+      "answer": "b",
+      "explanation": "C⃗ = A⃗ × B⃗ হলে C⃗ এর দিক A⃗ ও B⃗ উভয়ের লম্ব বরাবর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "যদি A⃗, B⃗ ও C⃗ তিনটি ভেক্টর রাশি এবং C⃗ = A⃗ × B⃗ হয়, তাহলে C⃗ এর দিক হবে → A⃗ ও B⃗ উভয়ের লম্ব বরাবর।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_83",
+      "type": "single",
+      "question": "কোনো ভেক্টরকে স্কেলার রাশি দ্বারা গুণ করলে গুণফল কী ধরনের রাশি হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্কেলার রাশি",
+        "b": "মাত্রাহীন রাশি",
+        "c": "ভেক্টর রাশি",
+        "d": "নাল ভেক্টর"
+      },
+      "answer": "c",
+      "explanation": "ভেক্টরকে স্কেলার রাশি দ্বারা গুণ করলে গুণফল ভেক্টর রাশি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "ভেক্টরকে স্কেলার রাশি দ্বারা গুণ করলে গুণফল হবে → ভেক্টর রাশি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_84",
+      "type": "single",
+      "question": "স্রোতযুক্ত নদীতে একজন সাঁতারু সর্বনিম্ন সময়ে ওপারে যেতে চাইলে স্রোতের দিকের সাথে কত কোণে যাত্রা শুরু করতে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "120°",
+        "b": "60°",
+        "c": "90°",
+        "d": "180°"
+      },
+      "answer": "c",
+      "explanation": "সর্বনিম্ন সময়ে ওপারে যেতে স্রোতের দিকের সাথে 90° কোণে যাত্রা শুরু করতে হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "স্রোতযুক্ত নদীতে একজন সর্বনিম্ন সময়ে ওপারে যেতে স্রোতের দিকের সাথে যে কোণে যাত্রা শুরু করতে হবে → 90°.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_85",
+      "type": "single",
+      "question": "অসম মানের এবং বিপরীতমুখী সমজাতীয় দুটি ভেক্টরকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিপরীত ভেক্টর",
+        "b": "বিসদৃশ ভেক্টর",
+        "c": "সদৃশ ভেক্টর",
+        "d": "বিপ্রতীপ ভেক্টর"
+      },
+      "answer": "b",
+      "explanation": "অসম মানের এবং বিপরীতমুখী সমজাতীয় দুটি ভেক্টরকে বিসদৃশ ভেক্টর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "অসম মানের এবং বিপরীতমুখী সমজাতীয় দুটি ভেক্টরকে বলে → বিসদৃশ ভেক্টর।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_86",
+      "type": "single",
+      "question": "একই সরলরেখায় ক্রিয়াশীল ভেক্টরকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমপ্রারম্ভিক ভেক্টর",
+        "b": "সীমাবদ্ধ ভেক্টর",
+        "c": "বিপ্রতীপ ভেক্টর",
+        "d": "সমরেখ ভেক্টর"
+      },
+      "answer": "d",
+      "explanation": "একই সরলরেখায় ক্রিয়াশীল ভেক্টরকে সমরেখ ভেক্টর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "একই সরলরেখায় ক্রিয়াশীল ভেক্টরকে বলা হয় → সমরেখ ভেক্টর।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_87",
+      "type": "single",
+      "question": "A⃗ + B⃗ এবং A⃗ - B⃗ এর মধ্যবর্তী কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সর্বদা 90°",
+        "b": "0° থেকে 180° এর মধ্যে",
+        "c": "সর্বদা 0°",
+        "d": "সর্বদা 180°"
+      },
+      "answer": "b",
+      "explanation": "A⃗ + B⃗ এবং A⃗ - B⃗ এর মধ্যবর্তী কোণ 0° থেকে 180° এর মধ্যে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "A⃗ + B⃗ এবং A⃗ - B⃗ এর মধ্যবর্তী কোণ → 0° থেকে 180° এর মধ্যে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_88",
+      "type": "single",
+      "question": "|A⃗ + B⃗| = |A⃗ - B⃗| হলে ভেক্টর A⃗ ও B⃗ এর ক্ষেত্রে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "A⃗ × B⃗ = 0⃗",
+        "b": "A⃗ · B⃗ = AB",
+        "c": "A⃗ · B⃗ = 0",
+        "d": "A⃗ · B⃗ = -AB"
+      },
+      "answer": "c",
+      "explanation": "|A⃗ + B⃗| = |A⃗ - B⃗| হলে A⃗ ও B⃗ পরস্পর লম্ব, অর্থাৎ A⃗ · B⃗ = 0।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "|A⃗ + B⃗| = |A⃗ - B⃗| হলে ভেক্টর A⃗ ও B⃗ এর ক্ষেত্রে → A⃗ . B⃗ = 0.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_89",
+      "type": "single",
+      "question": "F⃗ = 2î + 3ĵ - 4k̂ বলটির ZX সমতলে মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "√20",
+        "b": "√29",
+        "c": "√13",
+        "d": "5"
+      },
+      "answer": "a",
+      "explanation": "ZX সমতলে F⃗ এর উপাংশ F⃗_ZX = 2î - 4k̂ ∴ |F⃗_ZX| = √(2² + (-4)²) = √(4 + 16) = √20।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "F⃗ = 2î + 3ĵ - 4k̂ বলটির ZX সমতলে মান → F⃗ = 2î + 3ĵ - 4k̂ ZX সমতলে, F⃗ এর উপাংশ, F⃗_ZX = 2î - 4k̂ ∴ |F⃗_ZX| = √(2² + (-4)²) = √20.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_90",
+      "type": "single",
+      "question": "A⃗ = 3î + 2ĵ - 6k̂ ভেক্টর রাশিটির মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "11",
+        "b": "1",
+        "c": "7",
+        "d": "√13"
+      },
+      "answer": "c",
+      "explanation": "|A⃗| = √(3² + 2² + (-6)²) = √(9 + 4 + 36) = √49 = 7।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "A⃗ = 3î + 2ĵ - 6k̂ ভেক্টর রাশিটির মান → √(3² + 2² + (-6)²) = √49 = 7",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_91",
+      "type": "single",
+      "question": "A(3, 2, 2) এবং B(3, 2, -1) বিন্দুদ্বয় সংযোগকারী AB⃗ ভেক্টরটির মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1",
+        "b": "9",
+        "c": "3",
+        "d": "√3"
+      },
+      "answer": "c",
+      "explanation": "AB⃗ = (3 - 3)î + (2 - 2)ĵ + (-1 - 2)k̂ = -3k̂ ∴ |AB⃗| = 3।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "A(3,2,2) এবং B (3,2,-1) বিন্দুদ্বয় সংযোগকারী (AB)⃗ ভেক্টরটির মান → AB⃗ = (3 - 3)î + (2 - 2)ĵ + (-1 - 2)k̂ = -3k̂ (মান 3).",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_92",
+      "type": "single",
+      "question": "সমকোণে একটি বিন্দুতে ক্রিয়াশীল দুটি সমান বলের লব্ধির মান যেকোনো একটি বলের কত গুণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2 গুণ",
+        "b": "1/√2 গুণ",
+        "c": "√2 গুণ",
+        "d": "√3 গুণ"
+      },
+      "answer": "c",
+      "explanation": "F = √(P² + P²) = √(2P²) = √2 P, অর্থাৎ লব্ধি যেকোনো একটি বলের √2 গুণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "সমকোণে একটি বিন্দুতে ক্রিয়াশীল দুটি সমান বলের লব্ধির মান যেকোনো একটি বলের → F = √(P² + P²) = √(2P²) = √2 গুণ।",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_93",
+      "type": "single",
+      "question": "স্রোত না থাকলে একজন সাঁতারু 4 kmh⁻¹ বেগে সাঁতার কাটতে পারেন। 2 kmh⁻¹ বেগে সরলরেখা বরাবর প্রবাহিত একটি নদীর এপার থেকে ওপারের ঠিক বিপরীত বিন্দুতে যেতে হলে সাঁতারুকে স্রোতের দিকের সাথে কত কোণে সাঁতার কাটতে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "120°",
+        "b": "90°",
+        "c": "60°",
+        "d": "150°"
+      },
+      "answer": "a",
+      "explanation": "ঠিক বিপরীত বিন্দুতে পৌঁছাতে লব্ধি বেগ স্রোতের লম্ব বরাবর হতে হবে: u + v cosα = 0 ⇒ cosα = -2/4 = -1/2 ∴ α = cos⁻¹(-1/2) = 120°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "স্রোত না থাকলে একজন সাঁতারু 4 kmh⁻¹ বেগে সাঁতার কাটতে পারেন। 2 kmh⁻¹ বেগে সরলরেখা বরাবর প্রবাহিত একটি নদীর এপার থেকে ওপারের ঠিক বিপরীত বিন্দুতে যেতে হলে সাঁতারুকে সাঁতার কাটতে হবে → cosα = -2/4; ∴ α = cos⁻¹ (-1/2) = 120° কোণে।",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_94",
+      "type": "single",
+      "question": "এক ব্যক্তি 3 ms⁻¹ বেগে দৌড়াচ্ছে। বৃষ্টি লম্বালম্বিভাবে 3 ms⁻¹ বেগে পড়ছে। বৃষ্টি থেকে বাঁচতে হলে ঐ ব্যক্তিকে উল্লম্বের সাথে কত কোণে ছাতা ধরতে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "30°",
+        "b": "60°",
+        "c": "45°",
+        "d": "90°"
+      },
+      "answer": "c",
+      "explanation": "θ = tan⁻¹(ব্যক্তির বেগ/বৃষ্টির বেগ) = tan⁻¹(3/3) = tan⁻¹1 = 45°।",
+      "exam_tags": [
+        "DAT: 08-09"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "এক ব্যক্তি 3 ms⁻¹ বেগে দৌড়াচ্ছে। বৃষ্টি লম্বালম্বিভাবে 3 ms⁻¹ বেগে পড়েছে। বৃষ্টি থেকে বাঁচতে হলে ঐ ব্যক্তিকে ছাতা ধরতে হবে → θ = tan⁻¹(3/3) = tan⁻¹1 = 45° কোণে। [DAT: 08-09]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_95",
+      "type": "single",
+      "question": "নিচের কোনটি z অক্ষের সমান্তরাল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "(k̂ × î) × ĵ",
+        "b": "(î × ĵ) × î",
+        "c": "(ĵ × k̂) × k̂",
+        "d": "(ĵ × k̂) × ĵ"
+      },
+      "answer": "d",
+      "explanation": "(ĵ × k̂) × ĵ = î × ĵ = k̂, যা z অক্ষের সমান্তরাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "'z' অক্ষের সমান্তরাল হলো → (ĵ × k̂) × ĵ = î × ĵ = k̂ (z অক্ষের সমান্তরাল)।",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_96",
+      "type": "single",
+      "question": "A⃗ = 6î - 3ĵ + 2k̂ এবং B⃗ = 2î + 2ĵ + k̂ হলে A⃗ · B⃗ এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "20",
+        "b": "4",
+        "c": "16",
+        "d": "8"
+      },
+      "answer": "d",
+      "explanation": "A⃗ · B⃗ = A_xB_x + A_yB_y + A_zB_z = 6 × 2 + (-3) × 2 + 2 × 1 = 12 - 6 + 2 = 8।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "যদি A⃗ = 6î - 3ĵ + 2k̂ এবং B⃗ = 2î + 2ĵ + k̂ হয় তবে A⃗.B⃗ এর মান → A_xB_x + A_yB_y + A_zB_z = 6 × 2 + (-3) × 2 + 2 × 1 = 12 - 6 + 2 = 8.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_97",
+      "type": "single",
+      "question": "P⃗ = 2î + 3ĵ - k̂ এবং Q⃗ = -4î + mĵ + 4k̂ ভেক্টর দুটি পরস্পর লম্ব হলে m এর মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "-4",
+        "b": "4",
+        "c": "12",
+        "d": "4/3"
+      },
+      "answer": "b",
+      "explanation": "লম্ব হলে P⃗ · Q⃗ = 0 ⇒ -8 + 3m - 4 = 0 ⇒ 3m = 12 ⇒ m = 4।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "P⃗ = 2î + 3ĵ - k̂ এবং Q⃗ = -4î + mĵ + 4k̂ ভেক্টর দুটি লম্ব হবে যখন m এর মান হবে → P⃗.Q⃗ = -8 + 3m - 4 = 0 ⇒ 3m = 12 ⇒ m = 4.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_98",
+      "type": "single",
+      "question": "দুটি ভেক্টর রাশির মান যথাক্রমে 8 ও 6 একক। এরা পরস্পর 30° কোণে ক্রিয়াশীল হলে এদের ভেক্টর গুণফলের মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "24√3",
+        "b": "48",
+        "c": "24",
+        "d": "12"
+      },
+      "answer": "c",
+      "explanation": "|A⃗ × B⃗| = AB sinθ = 8 × 6 × sin30° = 8 × 6 × 1/2 = 24।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "দুটি ভেক্টর রাশির মান যথাক্রমে 8 ও 6 একক। এরা পরস্পর 30° কোণে ক্রিয়াশীল হলে এদের ভেক্টর গুণফল → A⃗ × B⃗ = ABsinθ = 8 × 6 × 1/2 = 24. [MAT: 24-25]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_99",
+      "type": "single",
+      "question": "A⃗ = 2î + xĵ - 4k̂ ও B⃗ = 4î + 6ĵ - 8k̂; x এর মান কত হলে ভেক্টর দুইটি পরস্পর সমান্তরাল হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "12",
+        "b": "-3",
+        "c": "3",
+        "d": "2"
+      },
+      "answer": "c",
+      "explanation": "সমান্তরাল হলে A_x/B_x = A_y/B_y = A_z/B_z ⇒ 2/4 = x/6 ∴ x = 3।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "A = 2î + xĵ - 4k̂ ও B = 4î + 6ĵ - 8k̂, x এর মান কত হলে ভেক্টর দুইটি পরস্পর সমান্তরাল হবে → A_x/B_x = A_y/B_y = A_z/B_z ⇒ 2/4 = x/6 ∴ x = 3.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_100",
+      "type": "single",
+      "question": "|â + b̂| = √3 হলে â এবং b̂ এর মধ্যবর্তী কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "120°",
+        "b": "90°",
+        "c": "30°",
+        "d": "60°"
+      },
+      "answer": "d",
+      "explanation": "|â| = 1, |b̂| = 1 ⇒ √(1² + 1² + 2·1·1·cosθ) = √3 ⇒ 2 + 2cosθ = 3 ⇒ cosθ = 1/2 ∴ θ = 60°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "|â + b̂| = √3 হলে â এবং b̂ এর মধ্যবর্তী কোণ → |â| = 1, |b̂| = 1 ⇒ √(1² + 1² + 2.1.1.cos θ) = √3 ⇒ √(2 + 2 cos θ) = √3 ⇒ θ = 60°.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_T01",
+      "type": "multiple_completion",
+      "question": "সমজাতীয় ভেক্টরের ক্ষেত্রে—",
+      "statements": [
+        "i. সদৃশ ভেক্টর একই দিকে ক্রিয়াশীল",
+        "ii. বিপরীত ভেক্টরের মান সমান কিন্তু দিক বিপরীত",
+        "iii. বিপ্রতীপ ভেক্টরের মান সমান কিন্তু দিক বিপরীত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সদৃশ ভেক্টর একই দিকে, বিসদৃশ ভেক্টর বিপরীত দিকে ক্রিয়াশীল; বিপরীত ভেক্টরের মান সমান কিন্তু দিক বিপরীত, আর বিপ্রতীপ ভেক্টরের মান গুণাত্মক বিপরীত সংখ্যা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "সমজাতীয় ভেক্টরঃ 1. সদৃশ ভেক্টর (একই দিকে ক্রিয়াশীল) 2. বিসদৃশ ভেক্টর (বিপরীত দিকে ক্রিয়াশীল) 3. বিপরীত ভেক্টর (মান সমান কিন্তু বিপরীত দিক) 4. বিপ্রতীপ ভেক্টর (মান গুণাত্মক বিপরীত সংখ্যা)",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_T02",
+      "type": "multiple_completion",
+      "question": "ভেক্টরের ক্ষেত্রে—",
+      "statements": [
+        "i. একই তলে অবস্থান করলে সমরেখ ভেক্টর",
+        "ii. দুটি সমজাতীয় ভেক্টরের মান ও দিক সমান হলে সম-ভেক্টর",
+        "iii. একই রেখায় বা সমান্তরালে ক্রিয়াশীল হলে সমরেখ ভেক্টর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মান ও দিক সমান হলে সম-ভেক্টর, একই রেখায় বা সমান্তরালে ক্রিয়াশীল হলে সমরেখ ভেক্টর এবং একই তলে অবস্থান করলে সমতলীয় ভেক্টর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "তিন-সম এর প্যাঁচঃ 1. দুটি সমজাতীয় ভেক্টরের মান ও দিক সমান → সম-ভেক্টর। 2. একই রেখায় বা সমান্তরালে ক্রিয়াশীল ভেক্টর → সমরেখ ভেক্টর। 3. একই তলে অবস্থান করলে → সমতলীয় ভেক্টর।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_T03",
+      "type": "multiple_completion",
+      "question": "স্কেলার গুণনে—",
+      "statements": [
+        "i. î · î = 1",
+        "ii. ĵ · k̂ = 0",
+        "iii. k̂ · î = 0"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "স্কেলার গুণনে î · î = ĵ · ĵ = k̂ · k̂ = 1 এবং î · ĵ = ĵ · k̂ = k̂ · î = 0।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "স্কেলার গুণনে → î.î = 1, ĵ.ĵ = 1, k̂.k̂ = 1, î.ĵ = 0, ĵ.k̂ = 0, k̂.î = 0",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_T04",
+      "type": "multiple_completion",
+      "question": "ভেক্টর গুণনে—",
+      "statements": [
+        "i. î × ĵ = -k̂",
+        "ii. k̂ × k̂ = 0",
+        "iii. ĵ × k̂ = î"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ভেক্টর গুণনে î × î = ĵ × ĵ = k̂ × k̂ = 0 এবং î × ĵ = k̂, ĵ × k̂ = î, k̂ × î = ĵ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "ভেক্টর গুণনে → î × î = 0, ĵ × ĵ = 0, k̂ × k̂ = 0, î × ĵ = k̂, ĵ × k̂ = î, k̂ × î = ĵ",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_T05",
+      "type": "multiple_completion",
+      "question": "গ্রেডিয়েন্ট ও ডাইভারজেন্সের ক্ষেত্রে—",
+      "statements": [
+        "i. স্কেলার রাশির গ্রেডিয়েন্ট ভেক্টর রাশি",
+        "ii. ভেক্টর রাশির ডাইভারজেন্স ভেক্টর রাশি",
+        "iii. div V⃗ = 0 হলে ক্ষেত্রটি সলিনয়ডাল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "স্কেলার রাশির গ্রেডিয়েন্ট ভেক্টর রাশি; আবার ভেক্টর রাশির ডাইভারজেন্স স্কেলার রাশি এবং div V⃗ = 0 হলে ক্ষেত্রটি সলিনয়ডাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "স্কেলার রাশির গ্রেডিয়েন্ট ভেক্টর রাশি। আবার, ভেক্টর রাশির ডাইভারজেন্স স্কেলার রাশি, div (V⃗) = 0 (সলিনয়ডাল)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_T06",
+      "type": "multiple_completion",
+      "question": "কার্লের ক্ষেত্রে—",
+      "statements": [
+        "i. কার্ল একটি ভেক্টর রাশি",
+        "ii. কার্ল = 0 হলে ক্ষেত্রটি সংরক্ষণশীল",
+        "iii. কার্ল = 0 হলে ক্ষেত্রটি ঘূর্ণনশীল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "কার্ল একটি ভেক্টর রাশি; কার্ল = 0 হলে ক্ষেত্রটি সংরক্ষণশীল ও অঘূর্ণনশীল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "কার্ল একটি ভেক্টর রাশি, কার্ল = 0 হলে, ক্ষেত্রটি সংরক্ষণশীল ও অঘূর্ণনশীল।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_T07",
+      "type": "single",
+      "question": "দুটি বিপ্রতীপ ভেক্টরের ডট গুণফল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0",
+        "b": "-1",
+        "c": "1",
+        "d": "A²"
+      },
+      "answer": "c",
+      "explanation": "দুটি বিপ্রতীপ ভেক্টরের ক্রস গুণফল 0⃗ হলেও ডট গুণফল 1।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "দুটি বিপ্রতীপ ভেক্টরের ক্রস গুণফল 0⃗ হলেও ডট গুণফল 1।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch02_T08",
+      "type": "multiple_completion",
+      "question": "গুণফলের ক্ষেত্রে—",
+      "statements": [
+        "i. একটি স্কেলার ও একটি ভেক্টর রাশির গুণফল স্কেলার",
+        "ii. দুটি ভেক্টর রাশির ডট গুণফল স্কেলার",
+        "iii. দুটি ভেক্টর রাশির ক্রস গুণফল ভেক্টর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "১টি স্কেলার ও ১টি ভেক্টর রাশির গুণফল ভেক্টর; দুটি ভেক্টর রাশির গুণফল স্কেলার (ডট) বা ভেক্টর (ক্রস) হতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "T-08",
+        "raw_fact": "1 টি স্কেলার ও 1 টি ভেক্টর রাশির গুণফল ভেক্টর হলেও দুটি ভেক্টর রাশির গুণফল স্কেলার (ডট) বা ভেক্টর (ক্রস) হতে পারে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

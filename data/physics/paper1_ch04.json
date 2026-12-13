@@ -1,0 +1,3489 @@
+{
+  "chapter_id": "paper1_ch04",
+  "subject_id": "physics",
+  "subject_name": "পদার্থবিজ্ঞান",
+  "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+  "chapter_no": 4,
+  "chapter_title": "নিউটনিয়ান বলবিদ্যা",
+  "reference_book": "ইসহাক স্যার",
+  "questions": [
+    {
+      "id": "physics_paper1_ch04_01",
+      "type": "single",
+      "question": "কোন কণার পারস্পরিক বিনিময়ের ফলে তাড়িতচৌম্বক বল কার্যকর হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফোটন",
+        "b": "গ্রাভিটন",
+        "c": "মেসন",
+        "d": "W ও Z বোসন"
+      },
+      "answer": "a",
+      "explanation": "তাড়িতচৌম্বক বল ফোটন কণার পারস্পরিক বিনিময়ের ফলে কার্যকর হয়।",
+      "exam_tags": [
+        "MAT: 23-24",
+        "MAT: 12-13",
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "যে কণার পারস্পরিক বিনিময়ের জন্য তাড়িত চৌম্বক বল কার্যকর হয় → ফোটন। [MAT: 23-24, 12-13; DAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_02",
+      "type": "single",
+      "question": "বিটা ক্ষয়ের জন্য দায়ী কোন বল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সবল নিউক্লীয় বল",
+        "b": "দুর্বল নিউক্লীয় বল",
+        "c": "তড়িৎচুম্বকীয় বল",
+        "d": "মহাকর্ষ বল"
+      },
+      "answer": "b",
+      "explanation": "দুর্বল নিউক্লীয় বল বিটা ক্ষয়ের জন্য দায়ী।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "দুর্বল নিউক্লিয়ার বল → বিটা ক্ষয়ের জন্য দায়ী। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_03",
+      "type": "single",
+      "question": "প্রফেসর আব্দুস সালাম ও স্টিফেন ওয়াইনবার্গ কোন দুটি বলকে একীভূত করেছিলেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তাড়িতচৌম্বক বল ও দুর্বল নিউক্লীয় বল",
+        "b": "তাড়িতচৌম্বক বল ও সবল নিউক্লীয় বল",
+        "c": "সবল ও দুর্বল নিউক্লীয় বল",
+        "d": "মহাকর্ষ বল ও তাড়িতচৌম্বক বল"
+      },
+      "answer": "a",
+      "explanation": "আব্দুস সালাম ও স্টিফেন ওয়াইনবার্গ তাড়িতচৌম্বক বল ও দুর্বল নিউক্লীয় বলকে একীভূত করেছিলেন।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "প্রফেসর আব্দুস সালাম ও স্টিফেন ওয়াইনবার্গ যে বল দুটিকে একীভূত করেছিলেন → তাড়িতচৌম্বক বল ও দুর্বল নিউক্লীয় বল। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_04",
+      "type": "multiple_completion",
+      "question": "মহাবিশ্বের মৌলিক বলের অন্তর্ভুক্ত—",
+      "statements": [
+        "i. মহাকর্ষ বল",
+        "ii. ঘর্ষণ বল",
+        "iii. দুর্বল নিউক্লীয় বল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মহাবিশ্বের মৌলিক বল চারটি: মহাকর্ষ বল, তড়িৎচৌম্বক বল, সবল নিউক্লীয় বল ও দুর্বল নিউক্লীয় বল। ঘর্ষণ বল তড়িৎচুম্বকীয় বলের অন্তর্গত, মৌলিক বল নয়।",
+      "exam_tags": [
+        "DAT: 21-22",
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "মহাবিশ্বের মৌলিক বলের অন্তর্ভুক্ত → মহাকর্ষ বল, তড়িৎচৌম্বক বল, সবল নিউক্লীয় বল ও দুর্বল নিউক্লীয় বল। [DAT: 21-22; MAT: 13-14]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_05",
+      "type": "single",
+      "question": "মৌলিক বলগুলোর মধ্যে সর্বাপেক্ষা শক্তিশালী বল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তড়িৎচুম্বকীয় বল",
+        "b": "দুর্বল নিউক্লীয় বল",
+        "c": "সবল নিউক্লীয় বল",
+        "d": "মহাকর্ষ বল"
+      },
+      "answer": "c",
+      "explanation": "মৌলিক বলগুলোর মধ্যে সবল নিউক্লীয় বল সর্বাপেক্ষা শক্তিশালী।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "মৌলিক বলগুলির মধ্যে সর্বাপেক্ষা শক্তিশালী বল → সবল নিউক্লীয় বল। [DAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_06",
+      "type": "single",
+      "question": "আণবিক গঠনের জন্য দায়ী বল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সবল নিউক্লীয় বল",
+        "b": "দুর্বল নিউক্লীয় বল",
+        "c": "মহাকর্ষ বল",
+        "d": "তড়িৎচুম্বকীয় বল"
+      },
+      "answer": "d",
+      "explanation": "আণবিক গঠনের জন্য তড়িৎচৌম্বকীয় বল দায়ী।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "আণবিক গঠনের জন্য দায়ী বল → তড়িৎ চৌম্বকীয় বল। [DAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_07",
+      "type": "single",
+      "question": "কোন মৌলিক বলের কারণে নিউট্রিনো ও বিটা কণা নির্গমন ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সবল নিউক্লীয় বল",
+        "b": "তড়িৎচুম্বকীয় বল",
+        "c": "মহাকর্ষ বল",
+        "d": "দুর্বল নিউক্লীয় বল"
+      },
+      "answer": "d",
+      "explanation": "নিউট্রিনো ও বিটা কণা নির্গমন ঘটে দুর্বল নিউক্লীয় বলের কারণে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "নিউট্রিনো ও বিটা কণা নির্গমন ঘটে যে মৌলিক বলের কারণে → দুর্বল নিউক্লীয় বল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_08",
+      "type": "single",
+      "question": "ঘর্ষণ বল কোন মৌলিক বলের অন্তর্গত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মহাকর্ষ বল",
+        "b": "সবল নিউক্লীয় বল",
+        "c": "তড়িৎচুম্বকীয় বল",
+        "d": "দুর্বল নিউক্লীয় বল"
+      },
+      "answer": "c",
+      "explanation": "ঘর্ষণ বল তড়িৎচুম্বকীয় বলের অন্তর্গত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "ঘর্ষণ বল যে বলের অন্তর্গত → তড়িৎ চুম্বকীয় বল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_09",
+      "type": "single",
+      "question": "সবচেয়ে কম পাল্লা বিশিষ্ট মৌলিক বল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুর্বল নিউক্লীয় বল",
+        "b": "সবল নিউক্লীয় বল",
+        "c": "তড়িৎচুম্বকীয় বল",
+        "d": "মহাকর্ষ বল"
+      },
+      "answer": "a",
+      "explanation": "মৌলিক বলগুলোর মধ্যে দুর্বল নিউক্লীয় বলের পাল্লা সবচেয়ে কম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "সবচেয়ে কম পাল্লা বিশিষ্ট মৌলিক বল → দুর্বল নিউক্লীয় বল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_10",
+      "type": "single",
+      "question": "কোন ধরনের কণার বিনিময়ের ফলে মহাকর্ষ বল ক্রিয়াশীল হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফোটন",
+        "b": "গ্রাভিটন",
+        "c": "মেসন",
+        "d": "W ও Z বোসন"
+      },
+      "answer": "b",
+      "explanation": "গ্রাভিটন কণার বিনিময়ের ফলে মহাকর্ষ বল ক্রিয়াশীল হয়।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "যে ধরনের কণার বিনিময়ের ফলে মহাকর্ষ বল ক্রিয়াশীল হয় → গ্রাভিটন। [MAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_11",
+      "type": "single",
+      "question": "নিউক্লিয়াসের স্থায়িত্বের নিয়ামক কোন বল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সবল নিউক্লীয় বল",
+        "b": "দুর্বল নিউক্লীয় বল",
+        "c": "তড়িৎচুম্বকীয় বল",
+        "d": "মহাকর্ষ বল"
+      },
+      "answer": "a",
+      "explanation": "নিউক্লিয়াসের স্থায়িত্বের নিয়ামক হলো সবল নিউক্লীয় বল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "নিউক্লিয়াসের স্থায়িত্বের নিয়ামক → সবল নিউক্লীয় বল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_12",
+      "type": "multiple_completion",
+      "question": "সবল নিউক্লীয় বল—",
+      "statements": [
+        "i. আকর্ষণধর্মী",
+        "ii. চার্জ নিরপেক্ষ",
+        "iii. অসীম পাল্লা বিশিষ্ট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সবল নিউক্লীয় বল আকর্ষণধর্মী, অত্যন্ত প্রবল, স্বল্প পাল্লা বিশিষ্ট, চার্জ নিরপেক্ষ এবং নিউক্লিয়াসের বাইরে অকার্যকর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "আকর্ষণধর্মী, অত্যন্ত প্রবল, স্বল্প পাল্লা বিশিষ্ট, চার্জ নিরপেক্ষ নিউক্লিয়াসের বাইরে অকার্যকর মৌলিক বল → সবল নিউক্লীয় বল (Strong Nuclear force).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_13",
+      "type": "single",
+      "question": "কোন বলের ক্রিয়ার ফলে নিউক্লিয়াসে অস্থিতিশীলতার উদ্ভব হয় এবং ভাঙন দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সবল নিউক্লীয় বল",
+        "b": "দুর্বল নিউক্লীয় বল",
+        "c": "তড়িৎচুম্বকীয় বল",
+        "d": "মহাকর্ষ বল"
+      },
+      "answer": "b",
+      "explanation": "দুর্বল নিউক্লীয় বলের ক্রিয়ার ফলে নিউক্লিয়াসে অস্থিতিশীলতার উদ্ভব হয় এবং ভাঙন দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "যে বলের ক্রিয়ার ফলে নিউক্লিয়াসে অস্থিতিশীলতার উদ্ভব হয় এবং ভাঙ্গন দেখা যায় → দুর্বল নিউক্লীয় বল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_14",
+      "type": "multiple_completion",
+      "question": "দুর্বল নিউক্লীয় বলের বাহক কণা—",
+      "statements": [
+        "i. মেসন",
+        "ii. W⁻ বোসন",
+        "iii. Z⁰ বোসন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "দুর্বল নিউক্লীয় বলের বাহক কণা W⁺, W⁻ ও Z⁰ বোসন; মেসন সবল নিউক্লীয় বলের বাহক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "দুর্বল নিউক্লিয় বলের বাহক কণা → W⁺, W⁻, Z⁰ Boson.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_15",
+      "type": "multiple_completion",
+      "question": "দুর্বল নিউক্লীয় বল দায়ী—",
+      "statements": [
+        "i. নিউক্লিয়াসের স্থায়িত্বের জন্য",
+        "ii. তেজস্ক্রিয়তার জন্য",
+        "iii. নিউট্রিনো নির্গমনের জন্য"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "তেজস্ক্রিয়তা, β ক্ষয়, নিউট্রিনো ও নিউক্লিয়াসের অস্থিতিশীলতার জন্য দুর্বল নিউক্লীয় বল দায়ী; নিউক্লিয়াসের স্থায়িত্বের নিয়ামক সবল নিউক্লীয় বল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "তেজস্ক্রিয়তা, β ক্ষয়, নিউট্রিনো, নিউক্লিয়াসের অস্থিতিশীলতার জন্য দায়ী → দুর্বল নিউক্লিয় বল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_16",
+      "type": "single",
+      "question": "নক্ষত্রগুলোকে একত্রিত করে গ্যালাক্সি গঠন করে কোন বল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তড়িৎচুম্বকীয় বল",
+        "b": "সবল নিউক্লীয় বল",
+        "c": "দুর্বল নিউক্লীয় বল",
+        "d": "মহাকর্ষ বল"
+      },
+      "answer": "d",
+      "explanation": "মহাকর্ষ বল নক্ষত্রগুলোকে একত্রিত করে গ্যালাক্সি গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "নক্ষত্রগুলোকে একত্রিত করে গ্যালাক্সি গঠন করে → মহাকর্ষ বল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_17",
+      "type": "single",
+      "question": "সবলতার ক্রম অনুসারে মৌলিক বলসমূহের সঠিক ক্রম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সবল নিউক্লীয় > তড়িৎচুম্বকীয় > দুর্বল নিউক্লীয় > মহাকর্ষ",
+        "b": "সবল নিউক্লীয় > দুর্বল নিউক্লীয় > তড়িৎচুম্বকীয় > মহাকর্ষ",
+        "c": "তড়িৎচুম্বকীয় > সবল নিউক্লীয় > দুর্বল নিউক্লীয় > মহাকর্ষ",
+        "d": "সবল নিউক্লীয় > তড়িৎচুম্বকীয় > মহাকর্ষ > দুর্বল নিউক্লীয়"
+      },
+      "answer": "a",
+      "explanation": "মৌলিক বলসমূহের সবলতার ক্রম: সবল নিউক্লীয় বল > তড়িৎচুম্বকীয় বল > দুর্বল নিউক্লীয় বল > মহাকর্ষ বল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "মৌলিক বল সমূহের সবলতার ক্রম হিসেবে সঠিক → সবল নিউক্লীয় বল > তড়িৎ চুম্বকীয় বল > দুর্বল নিউক্লিয় বল > মহাকর্ষ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_18",
+      "type": "multiple_completion",
+      "question": "বিপরীত বর্গীয় সূত্র (Inverse square law) মেনে চলে—",
+      "statements": [
+        "i. সবল নিউক্লীয় বল",
+        "ii. মহাকর্ষ বল",
+        "iii. তড়িৎ চুম্বকীয় বল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মহাকর্ষ বল ও তড়িৎ চুম্বকীয় বল বিপরীত বর্গীয় সূত্র মেনে চলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "বিপরীত বর্গীয় সূত্র (Inverse square Law) মেনে চলে → মহাকর্ষ, তড়িৎ চুম্বকীয় বল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_19",
+      "type": "multiple_completion",
+      "question": "বলের পাল্লার ক্ষেত্রে—",
+      "statements": [
+        "i. মহাকর্ষ বলের পাল্লা অসীম",
+        "ii. তড়িৎ চুম্বকীয় বলের পাল্লা 10⁻¹⁵ m",
+        "iii. দুর্বল নিউক্লীয় বলের পাল্লা 10⁻¹⁶ – 10⁻¹⁸ m"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মহাকর্ষ ও তড়িৎ চুম্বকীয় বলের পাল্লা অসীম, সবল নিউক্লীয় বলের পাল্লা 10⁻¹⁵ m এবং দুর্বল নিউক্লীয় বলের পাল্লা 10⁻¹⁶ – 10⁻¹⁸ m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "বলের পাল্লার ক্ষেত্রে → মহাকর্ষ বল-পাল্লা অসীম, তড়িৎ চুম্বকীয় বল-পাল্লা অসীম, সবল নিউক্লীয় বল-পাল্লা 10⁻¹⁵ m; দূর্বল নিউক্লীয় বল পাল্লা 10⁻¹⁶ - 10⁻¹⁸।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_20",
+      "type": "single",
+      "question": "মহাকর্ষ বলের তীব্রতা 1 হলে সবল নিউক্লীয় বল, তড়িৎচুম্বকীয় বল ও দুর্বল নিউক্লীয় বলের তীব্রতা যথাক্রমে কত গুণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10³⁹, 10⁴¹, 10³⁰",
+        "b": "10⁴¹, 10³⁰, 10³⁹",
+        "c": "10³⁰, 10³⁹, 10⁴¹",
+        "d": "10⁴¹, 10³⁹, 10³⁰"
+      },
+      "answer": "d",
+      "explanation": "মহাকর্ষ বলের তীব্রতা 1 হলে সবল নিউক্লীয় বল 10⁴¹ গুণ, তড়িৎচুম্বকীয় বল 10³⁹ গুণ এবং দুর্বল নিউক্লীয় বল 10³⁰ গুণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "মহাকর্ষ বলের তীব্রতা 1 হলে অন্যান্য বল → সবল নিউক্লীয় বল 10⁴¹ গুণ, তড়িৎচুম্বকীয় বল 10³⁹ গুণ, দুর্বল নিউক্লীয় বল 10³⁰ গুণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_21",
+      "type": "single",
+      "question": "বলের নিরপেক্ষ নীতি সম্পর্কে ধারণা পাওয়া যায় কোন সূত্র হতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউটনের ১ম সূত্র",
+        "b": "নিউটনের ৩য় সূত্র",
+        "c": "নিউটনের মহাকর্ষ সূত্র",
+        "d": "নিউটনের ২য় সূত্র"
+      },
+      "answer": "d",
+      "explanation": "বলের নিরপেক্ষ নীতি সম্পর্কে ধারণা পাওয়া যায় নিউটনের ২য় সূত্র হতে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "বলের নিরপেক্ষ নীতি সম্পর্কে ধারণা পাওয়া যায় → ২য় সূত্র হতে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_22",
+      "type": "multiple_completion",
+      "question": "রকেটের ত্বরণ বৃদ্ধির জন্য—",
+      "statements": [
+        "i. রকেটের ভর কমাতে হবে",
+        "ii. গ্যাস নির্গমনের হার বাড়াতে হবে",
+        "iii. নির্গত গ্যাসের আপেক্ষিক বেগ বাড়াতে হবে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "রকেটের ত্বরণ বৃদ্ধির জন্য রকেটের ভর কমাতে হবে, গ্যাস নির্গমনের হার বাড়াতে হবে এবং আপেক্ষিক বেগ বাড়াতে হবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "রকেটের ত্বরণ বৃদ্ধির জন্য রকেটের ভর, গ্যাস নির্গমনের হার, আপেক্ষিক বেগ যথাক্রমে → কমাতে হবে, বাড়াতে হবে, বাড়াতে হবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_23",
+      "type": "single",
+      "question": "নিউটনীয় বলবিদ্যার সীমা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "v/c ≈ 1",
+        "b": "v/c > 1",
+        "c": "v/c << 1",
+        "d": "c/v << 1"
+      },
+      "answer": "c",
+      "explanation": "নিউটনীয় বলবিদ্যা প্রযোজ্য হওয়ার সীমা হলো v/c << 1।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "নিউটনীয় বলবিদ্যার সীমা → v/c << 1.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_24",
+      "type": "multiple_completion",
+      "question": "নিউটনের গতিসূত্র প্রযোজ্য নয়—",
+      "statements": [
+        "i. জড় প্রসঙ্গ কাঠামোতে",
+        "ii. অজড় প্রসঙ্গ কাঠামোতে",
+        "iii. আলোর কাছাকাছি বেগে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ক্ষুদ্র ভর, অত্যন্ত ক্ষুদ্র ত্বরণ, অজড় প্রসঙ্গ কাঠামো ও আলোর কাছাকাছি বেগের ক্ষেত্রে নিউটনের গতিসূত্র প্রযোজ্য নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "নিউটনের গতিসূত্র প্রযোজ্য নয় যেসব ক্ষেত্রে → ক্ষুদ্র ভর, অত্যন্ত ক্ষুদ্র ত্বরণ, অজড় প্রসঙ্গ কাঠামো, আলোর কাছাকাছি বেগ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_25",
+      "type": "single",
+      "question": "গতি এবং দ্রুতি দুটোর জন্যই কী প্রয়োজন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভরবেগ",
+        "b": "জড়তা",
+        "c": "টর্ক",
+        "d": "বল"
+      },
+      "answer": "d",
+      "explanation": "গতি এবং দ্রুতি দুটোর জন্যই বল প্রয়োজন হয়।",
+      "exam_tags": [
+        "MAT: 11-12"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "গতি এবং দ্রুতি দুটোর জন্যই প্রয়োজন হয় → বল। [MAT: 11-12]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_26",
+      "type": "single",
+      "question": "সুষম বেগে চলন্ত একটি বস্তুর উপর কীরূপ বল ক্রিয়া করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধ্রুব অশূন্য নিট বল",
+        "b": "ক্রমবর্ধমান নিট বল",
+        "c": "নিট শূন্য বল",
+        "d": "ক্রমহ্রাসমান নিট বল"
+      },
+      "answer": "c",
+      "explanation": "সুষম বেগে চলন্ত একটি বস্তুর উপর একটি নিট শূন্য বল ক্রিয়া করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "সুষম গতিবেগে চলন্ত একটি বস্তুর উপর → একটি নিট শূন্য বল ক্রিয়া করে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_27",
+      "type": "single",
+      "question": "নিউক্লিয়নের মধ্যে কোন কণার পারস্পরিক বিনিময়ের দ্বারা সবল নিউক্লীয় বলের উৎপত্তি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফোটন",
+        "b": "গ্রাভিটন",
+        "c": "W ও Z বোসন",
+        "d": "মেসন"
+      },
+      "answer": "d",
+      "explanation": "নিউক্লিয়নের মধ্যে মেসন কণার পারস্পরিক বিনিময়ের দ্বারা সবল নিউক্লীয় বলের উৎপত্তি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "নিউক্লীয়নের মধ্যে যে কণার পারস্পরিক বিনিময়ের দ্বারা সবল নিউক্লীয় বলের উৎপত্তি হয় → মেসন।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_28",
+      "type": "single",
+      "question": "একজন ব্যক্তি লিফটে ওজনহীনতা অনুভব করেন কখন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লিফটটি g ত্বরণে নিচে নামলে",
+        "b": "লিফটটি g ত্বরণে উপরে উঠলে",
+        "c": "লিফটটি সমবেগে নিচে নামলে",
+        "d": "লিফটটি সমবেগে উপরে উঠলে"
+      },
+      "answer": "a",
+      "explanation": "লিফটটি 'g' ত্বরণে নিচে নামলে লিফটে অবস্থানরত ব্যক্তি ওজনহীনতা অনুভব করেন।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "একজন ব্যক্তি লিফটে ওজনহীনতা অনুভব করে যখন → লিফটটি 'g' ত্বরণে নিচে নামে। [DAT: 24-25]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_29",
+      "type": "single",
+      "question": "জেট ইঞ্জিন বা রকেটের কার্যনীতির ভিত্তি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কৌণিক ভরবেগের নিত্যতার সূত্র",
+        "b": "শক্তির নিত্যতার সূত্র",
+        "c": "নিউটনের গতির ১ম সূত্র",
+        "d": "রৈখিক ভরবেগের নিত্যতার সূত্র"
+      },
+      "answer": "d",
+      "explanation": "জেট ইঞ্জিন বা রকেটের কার্যনীতির ভিত্তি হলো রৈখিক ভরবেগের নিত্যতার সূত্র।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "জেট ইঞ্জিন বা রকেটের কার্যনীতির ভিত্তি → রৈখিক ভরবেগের নিত্যতার সূত্র। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_30",
+      "type": "single",
+      "question": "খুব অল্প সময়ের জন্য খুব বড় মাপের বল প্রযুক্ত হলে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বলের ঘাত",
+        "b": "কেন্দ্রমুখী বল",
+        "c": "ঘাত বল",
+        "d": "বলের ভ্রামক"
+      },
+      "answer": "c",
+      "explanation": "খুব অল্প সময়ের জন্য খুব বড় মাপের বল প্রযুক্ত হলে তাকে ঘাত বল বলে।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "খুব অল্প সময়ের জন্য খুব বড় মাপের বল প্রযুক্ত হলে তাকে বলে → ঘাত বল। [DAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_31",
+      "type": "single",
+      "question": "বল ও বলের ক্রিয়াকালের গুণফলকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঘাত বল",
+        "b": "টর্ক",
+        "c": "কৌণিক ভরবেগ",
+        "d": "বলের ঘাত"
+      },
+      "answer": "d",
+      "explanation": "বল ও বলের ক্রিয়াকালের গুণফলকে বলের ঘাত বলে।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "বল ও বলের ক্রিয়াকালের গুণফলকে বলে → বলের ঘাত। [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_32",
+      "type": "single",
+      "question": "ভরবেগের মাত্রা সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "[MLT⁻¹]",
+        "b": "[MLT⁻²]",
+        "c": "[ML²T⁻¹]",
+        "d": "[ML²T⁻²]"
+      },
+      "answer": "a",
+      "explanation": "ভরবেগের মাত্রা সমীকরণ [MLT⁻¹]।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "ভরবেগের মাত্রা সমীকরণ → [MLT⁻¹]. [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_33",
+      "type": "single",
+      "question": "লিফটে দণ্ডায়মান একজন ব্যক্তির অতিভারহীনতা পরিলক্ষিত হয় যখন লিফটের নিম্নমুখী ত্বরণ—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "a > g",
+        "b": "a = g",
+        "c": "a < g",
+        "d": "a = 0"
+      },
+      "answer": "a",
+      "explanation": "লিফটের ত্বরণ a > g হলে লিফটে দণ্ডায়মান ব্যক্তির অতিভারহীনতা পরিলক্ষিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "লিফটে দণ্ডায়মান একজন ব্যক্তির অতিভারহীনতা পরিলক্ষিত হয় যখন লিফটের ত্বরণ → a > g.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_34",
+      "type": "single",
+      "question": "বলের ঘাতের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "kg ms⁻¹",
+        "b": "kg ms⁻²",
+        "c": "kg m² s⁻¹",
+        "d": "N m"
+      },
+      "answer": "a",
+      "explanation": "বলের ঘাতের একক kg ms⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "বলের ঘাতের একক → kg ms⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_35",
+      "type": "single",
+      "question": "জানা ভরের একটি গাড়ি সমত্বরণে গতিশীল। গাড়িটির উপর ক্রিয়ারত লব্ধি বল কোন সূত্র প্রয়োগ করে পাওয়া যাবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউটনের ১ম সূত্র",
+        "b": "নিউটনের ৩য় সূত্র",
+        "c": "নিউটনের ২য় সূত্র",
+        "d": "ভরবেগের নিত্যতার সূত্র"
+      },
+      "answer": "c",
+      "explanation": "জানা ভর ও ত্বরণ থেকে লব্ধি বল নিউটনের ২য় সূত্র (F = ma) প্রয়োগ করে পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "জানা ভরের একটি গাড়ি সমত্বরণে গতিশীল। গাড়িটির উপর ক্রিয়ারত লব্ধি বল পাওয়া যাবে → নিউটনের ২য় সূত্র প্রয়োগ করে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_36",
+      "type": "single",
+      "question": "জড়তার সূত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউটনের প্রথম সূত্র",
+        "b": "নিউটনের দ্বিতীয় সূত্র",
+        "c": "নিউটনের তৃতীয় সূত্র",
+        "d": "নিউটনের মহাকর্ষ সূত্র"
+      },
+      "answer": "a",
+      "explanation": "নিউটনের প্রথম সূত্রকে জড়তার সূত্র বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "জড়তার সূত্র → নিউটনের প্রথম সূত্র।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_37",
+      "type": "single",
+      "question": "বস্তুর যে ভর ত্বরণ সৃষ্টিতে বাধা দেয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভরবেগ",
+        "b": "জড়তা",
+        "c": "জড়তার ভ্রামক",
+        "d": "বলের ঘাত"
+      },
+      "answer": "b",
+      "explanation": "বস্তুর যে ভর ত্বরণ সৃষ্টিতে বাধা দেয় তাকে জড়তা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "বস্তুর যে ভর ত্বরণ সৃষ্টিতে বাধা দেয় তাকে বলে → জড়তা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_38",
+      "type": "single",
+      "question": "বাহ্যিক বল প্রযুক্ত না হলে কোনো ব্যবস্থার ভরবেগ—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃদ্ধি পায়",
+        "b": "ধ্রুব থাকে",
+        "c": "হ্রাস পায়",
+        "d": "শূন্য হয়"
+      },
+      "answer": "b",
+      "explanation": "বাহ্যিক বল প্রযুক্ত না হলে ভরবেগ ধ্রুব থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "বাহ্যিক বল প্রযুক্ত না হলে ভরবেগ → ধ্রুব থাকে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_39",
+      "type": "single",
+      "question": "বলের ঘাত পরিবর্তনের হারকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভরবেগ",
+        "b": "বল",
+        "c": "টর্ক",
+        "d": "ত্বরণ"
+      },
+      "answer": "b",
+      "explanation": "বলের ঘাত পরিবর্তনের হারকে বল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "বলের ঘাত পরিবর্তনের হারকে বলে → বল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_40",
+      "type": "single",
+      "question": "বস্তুর ত্বরণ (a) এবং ভরের (m) মধ্যে সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "a ∝ m",
+        "b": "a ∝ m²",
+        "c": "a ∝ 1/m",
+        "d": "a ∝ 1/m²"
+      },
+      "answer": "c",
+      "explanation": "নির্দিষ্ট বলের জন্য বস্তুর ত্বরণ ভরের ব্যস্তানুপাতিক, অর্থাৎ a ∝ 1/m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "বস্তুর ত্বরণ এবং ভরের মধ্যে সম্পর্ক → a ∝ 1/m.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_41",
+      "type": "single",
+      "question": "বস্তুর ত্বরণ (a) এবং বলের (F) মধ্যে সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "a ∝ F",
+        "b": "a ∝ 1/F",
+        "c": "a ∝ F²",
+        "d": "a ∝ √F"
+      },
+      "answer": "a",
+      "explanation": "নির্দিষ্ট ভরের জন্য বস্তুর ত্বরণ বলের সমানুপাতিক, অর্থাৎ a ∝ F।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "বস্তুর ত্বরণ এবং বলের মধ্যে সম্পর্ক → a ∝ F.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_42",
+      "type": "single",
+      "question": "একটি চলন্ত বস্তু সমান ভরের অপর একটি স্থির বস্তুকে আঘাত করল। সংঘর্ষটি পূর্ণ স্থিতিস্থাপক ও একমাত্রিক হলে গতিশক্তি কত শতাংশ স্থানান্তরিত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "50%",
+        "b": "100%",
+        "c": "25%",
+        "d": "0%"
+      },
+      "answer": "b",
+      "explanation": "সমান ভরের স্থির বস্তুর সাথে পূর্ণ স্থিতিস্থাপক একমাত্রিক সংঘর্ষে চলন্ত বস্তুর 100% গতিশক্তি স্থানান্তরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "একটি চলন্ত বস্তু সমান ভরের অপর একটি স্থির বস্তুকে আঘাত করল। যদি সংঘর্ষটি পূর্ণ স্থিতিস্থাপক ও একমাত্রিক হয় তবে গতিশক্তি স্থানান্তরিত হবে → 100%.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_43",
+      "type": "single",
+      "question": "ঘূর্ণায়মান বস্তুর গতিশক্তি (K.E) কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Iω²",
+        "b": "(1/2)Iω²",
+        "c": "(1/2)Iω",
+        "d": "(1/2)I²ω"
+      },
+      "answer": "b",
+      "explanation": "ঘূর্ণায়মান বস্তুর গতিশক্তি K.E = (1/2)Iω²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "ঘূর্ণায়মান বস্তুর গতিশক্তি (K.E) → (1/2)Iω².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_44",
+      "type": "single",
+      "question": "ঘাত বল কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্ষুদ্র বল যা দীর্ঘ সময় ক্রিয়া করে",
+        "b": "বল ও ক্রিয়াকালের গুণফল",
+        "c": "প্রচণ্ড বল যা অল্প সময় ক্রিয়া করে",
+        "d": "প্রচণ্ড বল যা দীর্ঘ সময় ক্রিয়া করে"
+      },
+      "answer": "c",
+      "explanation": "ঘাত বল হলো প্রচণ্ড বল যা অল্প সময় ক্রিয়া করে; বল ও ক্রিয়াকালের গুণফল হলো বলের ঘাত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "ঘাত বল → প্রচণ্ড বল যা অল্প সময় ক্রিয়া করে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_45",
+      "type": "single",
+      "question": "রকেটের ভর কমলে এর ত্বরণ—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাড়ে",
+        "b": "কমে",
+        "c": "অপরিবর্তিত থাকে",
+        "d": "শূন্য হয়"
+      },
+      "answer": "a",
+      "explanation": "রকেটের ভর কমলে ত্বরণ বাড়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "রকেটের ভর কমলে ত্বরণ → বাড়ে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_46",
+      "type": "single",
+      "question": "জেট বিমান নিউটনের কোন সূত্র মেনে চলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩য় সূত্র",
+        "b": "১ম সূত্র",
+        "c": "২য় সূত্র",
+        "d": "মহাকর্ষ সূত্র"
+      },
+      "answer": "a",
+      "explanation": "জেট বিমান নিউটনের গতির ৩য় সূত্র মেনে চলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "জেট বিমান নিউটনের যে সূত্র মেনে চলে → ৩য় সূত্র।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_47",
+      "type": "single",
+      "question": "আলোর বেগের কাছাকাছি বেগসম্পন্ন বস্তুর গতি কোন সূত্র দিয়ে ব্যাখ্যা করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আইনস্টাইনের আপেক্ষিক তত্ত্ব",
+        "b": "নিউটনের গতিসূত্র",
+        "c": "নিউটনের মহাকর্ষ সূত্র",
+        "d": "কেপলারের সূত্র"
+      },
+      "answer": "a",
+      "explanation": "আলোর বেগের কাছাকাছি বেগসম্পন্ন বস্তুর গতি আইনস্টাইনের আপেক্ষিক তত্ত্ব দিয়ে ব্যাখ্যা করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "আলোর বেগের কাছাকাছি বেগ সম্পন্ন বস্তুর গতি ব্যাখ্যা করা যায় → আইনস্টাইনের আপেক্ষিক তত্ত্ব সূত্র দিয়ে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_48",
+      "type": "single",
+      "question": "মহাশূন্যে রকেটের গতি কিসের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কৌণিক ভরবেগের নিত্যতার",
+        "b": "শক্তির নিত্যতার",
+        "c": "ভরবেগের নিত্যতার",
+        "d": "নিউটনের প্রথম সূত্রের"
+      },
+      "answer": "c",
+      "explanation": "মহাশূন্যে রকেটের গতি ভরবেগের নিত্যতার উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "মহাশূন্যে রকেটের গতি একটি → ভরবেগের নিত্যতার উদাহরণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_49",
+      "type": "single",
+      "question": "সমকৌণিক বেগে আবর্তনরত কোনো দৃঢ় বস্তুর গতিশক্তি ও জড়তার ভ্রামকের অনুপাত—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কৌণিক বেগের সমানুপাতিক",
+        "b": "কৌণিক বেগের বর্গের ব্যস্তানুপাতিক",
+        "c": "কৌণিক বেগের বর্গমূলের সমানুপাতিক",
+        "d": "কৌণিক বেগের বর্গের সমানুপাতিক"
+      },
+      "answer": "d",
+      "explanation": "E = (1/2)Iω² ⇒ E/I = ω²/2; অর্থাৎ অনুপাতটি কৌণিক বেগের বর্গের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 9,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "সমকৌণিক বেগে আবর্তনরত কোনো দৃঢ় বস্তুর গতিশক্তি ও জড়তার ভ্রামকের অনুপাত → কৌণিক বেগের বর্গের সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_50",
+      "type": "single",
+      "question": "ঘূর্ণনরত কোনো বস্তুকণার ব্যাসার্ধ ভেক্টর ও রৈখিক ভরবেগ ভেক্টরের ভেক্টর গুণফলকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টর্ক",
+        "b": "বলের ঘাত",
+        "c": "কৌণিক ভরবেগ",
+        "d": "জড়তার ভ্রামক"
+      },
+      "answer": "c",
+      "explanation": "ব্যাসার্ধ ভেক্টর ও রৈখিক ভরবেগের ভেক্টর গুণফল (r⃗ × p⃗) হলো কৌণিক ভরবেগ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "ঘূর্ণনরত কোনো বস্তুকণার ব্যাসার্ধ ভেক্টর ও রৈখিক ভরবেগের ভেক্টর গুণফলকে বলে → কৌণিক ভরবেগ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_51",
+      "type": "single",
+      "question": "একক সমকৌণিক বেগে আবর্তনরত কোনো দৃঢ় বস্তুর জড়তার ভ্রামক সংখ্যাগতভাবে এর গতিশক্তির—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্ধেক",
+        "b": "সমান",
+        "c": "দ্বিগুণ",
+        "d": "চারগুণ"
+      },
+      "answer": "c",
+      "explanation": "E = (1/2)Iω²; ω = 1 হলে E = I/2, অর্থাৎ I = 2E — জড়তার ভ্রামক গতিশক্তির দ্বিগুণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "একক সমকৌণিক বেগে আবর্তনরত কোন দৃঢ় বস্তুর জড়তার ভ্রামক সংখ্যাগতভাবে এর গতিশক্তির → দ্বিগুণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_52",
+      "type": "single",
+      "question": "ভরবেগের SI একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "kg ms⁻²",
+        "b": "kg m² s⁻¹",
+        "c": "kg ms⁻¹",
+        "d": "kg m²"
+      },
+      "answer": "c",
+      "explanation": "ভরবেগের SI একক kg ms⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "ভরবেগের SI একক হচ্ছে → kg ms⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_53",
+      "type": "single",
+      "question": "ঘূর্ণন অক্ষ সাপেক্ষে কোনো বস্তুর জড়তার ভ্রামক ও কৌণিক বেগের গুণফলকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কৌণিক ভরবেগ",
+        "b": "টর্ক",
+        "c": "ঘূর্ণন গতিশক্তি",
+        "d": "কৌণিক ত্বরণ"
+      },
+      "answer": "a",
+      "explanation": "জড়তার ভ্রামক ও কৌণিক বেগের গুণফল (L = Iω) হলো কৌণিক ভরবেগ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "ঘূর্ণন অক্ষ সাপেক্ষে কোন বস্তুর জড়তার ভ্রামক ও কৌণিক বেগের গুণফলকে বলে → কৌণিক ভরবেগ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_54",
+      "type": "single",
+      "question": "নিচের কোনটি কৌণিক বেগের একক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "rad s⁻²",
+        "b": "rpm",
+        "c": "ms⁻¹",
+        "d": "kg m² s⁻¹"
+      },
+      "answer": "b",
+      "explanation": "rpm কৌণিক বেগের একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "কৌণিক বেগের একক → rpm.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_55",
+      "type": "single",
+      "question": "1 rps সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2π rad s⁻¹",
+        "b": "π rad s⁻¹",
+        "c": "(π/30) rad s⁻¹",
+        "d": "(1/2π) rad s⁻¹"
+      },
+      "answer": "a",
+      "explanation": "1 rps = 2π rad s⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "1 rps সমান → 2π rad s⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_56",
+      "type": "single",
+      "question": "কৌণিক কম্পাঙ্কের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "rads⁻²",
+        "b": "rads⁻¹",
+        "c": "ms⁻²",
+        "d": "kg m²"
+      },
+      "answer": "b",
+      "explanation": "কৌণিক কম্পাঙ্কের একক rads⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "কৌণিক কম্পাঙ্কের একক → rads⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_57",
+      "type": "single",
+      "question": "জড়তার ভ্রামকের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "kg m² s⁻¹",
+        "b": "kg ms⁻¹",
+        "c": "kg m²",
+        "d": "N m"
+      },
+      "answer": "c",
+      "explanation": "জড়তার ভ্রামকের একক kg m²।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "জড়তার ভ্রামকের একক → kg m². [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_58",
+      "type": "single",
+      "question": "জড়তার ভ্রামকের মাত্রা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ML²",
+        "b": "ML²T⁻¹",
+        "c": "ML²T⁻²",
+        "d": "MLT⁻¹"
+      },
+      "answer": "a",
+      "explanation": "জড়তার ভ্রামকের মাত্রা ML²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "জড়তার ভ্রামকের মাত্রা → ML²",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_59",
+      "type": "multiple_completion",
+      "question": "বস্তুর জড়তার ভ্রামক নির্ভর করে—",
+      "statements": [
+        "i. ঘূর্ণন অক্ষের অবস্থানের উপর",
+        "ii. বস্তুর আকৃতির উপর",
+        "iii. ভরের বিন্যাসের উপর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "বস্তুর জড়তার ভ্রামক ঘূর্ণন অক্ষের অবস্থান, বস্তুর আকৃতি ও ভরের বিন্যাসের উপর নির্ভর করে।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "বস্তুর জড়তার ভ্রামক নির্ভর করে → ঘূর্ণন অক্ষের অবস্থান, বস্তুর আকৃতি ও ভরের বিন্যাসের উপর। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_60",
+      "type": "single",
+      "question": "নির্দিষ্ট ভরের কোনো চাকতির ব্যাসার্ধ অর্ধেক করা হলে কেন্দ্রগামী অক্ষের সাপেক্ষে জড়তার ভ্রামক কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্ধেক",
+        "b": "দ্বিগুণ",
+        "c": "এক-চতুর্থাংশ",
+        "d": "চারগুণ"
+      },
+      "answer": "c",
+      "explanation": "I = (1/2)Mr² ⇒ I ∝ r²; ব্যাসার্ধ অর্ধেক হলে জড়তার ভ্রামক এক-চতুর্থাংশ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "নির্দিষ্ট ভরের কোনো চাকতির ব্যাসার্ধ অর্ধেক করা হলে কেন্দ্রমুখী অক্ষের সাপেক্ষে জড়তার ভ্রামক হবে → এক-চতুর্থাংশ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_61",
+      "type": "single",
+      "question": "সমান্তরাল অক্ষ উপপাদ্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "I = I_G − Mh²",
+        "b": "I = I_G + Mh²",
+        "c": "I = I_G + Mh",
+        "d": "I = I_G + (1/2)Mh²"
+      },
+      "answer": "b",
+      "explanation": "সমান্তরাল অক্ষ উপপাদ্য: I = I_G + Mh²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "সমান্তরাল অক্ষ উপপাদ্য → I = I_G + Mh².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_62",
+      "type": "single",
+      "question": "টর্ক τ, জড়তার ভ্রামক I ও কৌণিক ত্বরণ α-এর মধ্যে সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "τ = Iω",
+        "b": "τ = I/α",
+        "c": "τ = (1/2)Iα²",
+        "d": "τ = Iα"
+      },
+      "answer": "d",
+      "explanation": "টর্ক, জড়তার ভ্রামক ও কৌণিক ত্বরণের সম্পর্ক τ = Iα।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "টর্ক τ, জড়তার ভ্রামক I ও কৌণিক ত্বরণ α-এর মধ্যে সম্পর্ক হলো → τ = Iα.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_63",
+      "type": "single",
+      "question": "কোনো কণার ওপর প্রযুক্ত টর্ক শূন্য হলে কোন রাশিটি ধ্রুবক হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কৌণিক ভরবেগ",
+        "b": "রৈখিক ভরবেগ",
+        "c": "বলের ঘাত",
+        "d": "কেন্দ্রমুখী বল"
+      },
+      "answer": "a",
+      "explanation": "প্রযুক্ত টর্ক শূন্য হলে কৌণিক ভরবেগ ধ্রুবক থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "যখন কোনো কণার ওপর প্রযুক্ত টর্ক শূন্য তখন → কৌণিক ভরবেগ রাশিটি ধ্রুবক হয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_64",
+      "type": "multiple_completion",
+      "question": "টর্কের মান শূন্য হয়—",
+      "statements": [
+        "i. ঘূর্ণন অপরিবর্তিত থাকলে",
+        "ii. ঘূর্ণন শূন্য হলে",
+        "iii. কৌণিক ভরবেগ পরিবর্তিত হলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ঘূর্ণন অপরিবর্তিত থাকলে বা ঘূর্ণন শূন্য হলে টর্কের মান শূন্য হয়; কৌণিক ভরবেগের পরিবর্তনের হারই টর্ক, তাই কৌণিক ভরবেগ পরিবর্তিত হলে টর্ক শূন্য নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "টর্কের মান শূন্য হয় → ঘূর্ণন অপরিবর্তিত থাকলে, ঘূর্ণন শূন্য হলে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_65",
+      "type": "single",
+      "question": "টর্কের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Nm⁻¹",
+        "b": "Nm",
+        "c": "kg m²",
+        "d": "kg m² s⁻¹"
+      },
+      "answer": "b",
+      "explanation": "টর্কের একক Nm।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "টর্কের একক হচ্ছে → Nm.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_66",
+      "type": "multiple_completion",
+      "question": "টর্কের অপর নাম—",
+      "statements": [
+        "i. ঘূর্ণন বল",
+        "ii. বলের ঘাত",
+        "iii. বলের ভ্রামক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "টর্কের অপর নাম ঘূর্ণন বল ও বলের ভ্রামক; বলের ঘাত হলো বল ও ক্রিয়াকালের গুণফল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "টর্কের অপর নাম → ঘূর্ণন বল, বলের ভ্রামক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_67",
+      "type": "single",
+      "question": "ব্যাসার্ধ ভেক্টর ও প্রযুক্ত বলের ভেক্টর গুণনকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কৌণিক ভরবেগ",
+        "b": "টর্ক",
+        "c": "বলের ঘাত",
+        "d": "জড়তার ভ্রামক"
+      },
+      "answer": "b",
+      "explanation": "ব্যাসার্ধ ভেক্টর ও প্রযুক্ত বলের ভেক্টর গুণন (r⃗ × F⃗) হলো টর্ক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "ব্যাসার্ধ ভেক্টর ও প্রযুক্ত বলের ভেক্টর গুণনকে বলে → টর্ক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_68",
+      "type": "single",
+      "question": "কৌণিক ভরবেগের পরিবর্তনের হার কিসের সমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বল",
+        "b": "কৌণিক বেগ",
+        "c": "জড়তার ভ্রামক",
+        "d": "টর্ক"
+      },
+      "answer": "d",
+      "explanation": "কৌণিক ভরবেগের পরিবর্তনের হার টর্কের সমান।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "কৌণিক ভরবেগের পরিবর্তনের হার → টর্কের সমান। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_69",
+      "type": "single",
+      "question": "রৈখিক গতির ক্ষেত্রে ভরের যে ভূমিকা, ঘূর্ণন গতির ক্ষেত্রে সে ভূমিকা পালন করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টর্ক",
+        "b": "কৌণিক ভরবেগ",
+        "c": "কৌণিক বেগ",
+        "d": "জড়তার ভ্রামক"
+      },
+      "answer": "d",
+      "explanation": "রৈখিক গতিতে ভরের যে ভূমিকা, ঘূর্ণন গতিতে সে ভূমিকা জড়তার ভ্রামকের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "রৈখিক গতির ক্ষেত্রে ভরের যে ভূমিকা, ঘূর্ণন গতির ক্ষেত্রে সে ভূমিকা → জড়তার ভ্রামক এর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_70",
+      "type": "single",
+      "question": "কেন্দ্রীয় বল F-এর প্রভাবে r ব্যাসার্ধের বৃত্তাকার পথে ঘূর্ণনরত একটি কণার উপর ক্রিয়াশীল টর্কের মান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Fr",
+        "b": "F/r",
+        "c": "(1/2)Fr",
+        "d": "0"
+      },
+      "answer": "d",
+      "explanation": "কেন্দ্রীয় বল ব্যাসার্ধ ভেক্টর বরাবর ক্রিয়া করে বলে টর্কের মান 0।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "কেন্দ্রীয় বল F এর প্রভাবে r ব্যাসার্ধের বৃত্তাকার পথে ঘূর্ণনরত একটি কণার উপর ক্রিয়াশীল টর্কের মান → 0.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_71",
+      "type": "single",
+      "question": "সমকৌণিক বেগে ঘূর্ণনশীল বস্তুর ঘূর্ণন গতিশক্তি জড়তার ভ্রামকের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যস্তানুপাতিক",
+        "b": "বর্গের সমানুপাতিক",
+        "c": "বর্গমূলের সমানুপাতিক",
+        "d": "সমানুপাতিক"
+      },
+      "answer": "d",
+      "explanation": "E = (1/2)Iω²; ω ধ্রুব হলে ঘূর্ণন গতিশক্তি জড়তার ভ্রামকের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "সমকৌণিক বেগে ঘূর্ণনশীল বস্তুর ঘূর্ণন গতিশক্তি → জড়তার ভ্রামকের সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_72",
+      "type": "single",
+      "question": "20 m উঁচু থেকে একটি বল বালির মধ্যে পতিত হয়ে 1 m ঢুকে থেমে গেল। এক্ষেত্রে কোনটি সংরক্ষিত থাকবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শুধুমাত্র গতিশক্তি",
+        "b": "ভরবেগ ও গতিশক্তি উভয়ই",
+        "c": "শুধুমাত্র বিভব শক্তি",
+        "d": "শুধুমাত্র ভরবেগ"
+      },
+      "answer": "d",
+      "explanation": "এটি অস্থিতিস্থাপক সংঘর্ষের ঘটনা; এক্ষেত্রে শুধুমাত্র ভরবেগ সংরক্ষিত থাকে।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "20 m উঁচু থেকে একটি বল বালির মধ্যে পতিত হয়ে বালির মধ্যে 1 m ঢুকে থেমে গেল, এক্ষেত্রে সংরক্ষিত থাকবে → শুধুমাত্র ভরবেগ। [DAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_73",
+      "type": "single",
+      "question": "রেলপথের বাঁকে বাইরের দিকের লাইন একটু উঁচু করা হয় কোন বলের যোগান দিতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেন্দ্রবিমুখী বল",
+        "b": "ঘর্ষণ বল",
+        "c": "অভিকর্ষ বল",
+        "d": "কেন্দ্রমুখী বল"
+      },
+      "answer": "d",
+      "explanation": "রেলপথের বাঁকে বাইরের লাইন উঁচু করা হয় প্রয়োজনীয় কেন্দ্রমুখী বলের যোগান দিতে।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "রেলপথ যেখানে বেঁকে গেছে, সেখানে বাঁকের বাইরের দিকে লাইনটিকে একটু উঁচু করা হয়। যে বলের যোগান দিতে এটি করা হয়ে থাকে → কেন্দ্রমুখী বল। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_74",
+      "type": "single",
+      "question": "কেন্দ্রমুখী বল দ্বারা কৃত কাজ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সর্বোচ্চ",
+        "b": "ধনাত্মক",
+        "c": "শূন্য",
+        "d": "ঋণাত্মক"
+      },
+      "answer": "c",
+      "explanation": "কেন্দ্রমুখী বল দ্বারা কৃত কাজ শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "কেন্দ্রমুখী বল দ্বারা কৃত কাজ → শূন্য।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_75",
+      "type": "single",
+      "question": "একটি গাড়ির নিরাপদে বাঁক নেওয়ার শর্ত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "v ≥ √(rg tanθ)",
+        "b": "v ≤ rg tanθ",
+        "c": "v ≤ √(rg tanθ)",
+        "d": "v ≤ √(rg/tanθ)"
+      },
+      "answer": "c",
+      "explanation": "গাড়ির নিরাপদে বাঁক নেওয়ার শর্ত v ≤ √(rg tanθ)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "একটি গাড়ির নিরাপদে বাঁক নেওয়ার শর্ত হলো → v ≤ (tanθ rg)^(1/2).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_76",
+      "type": "single",
+      "question": "অস্থিতিস্থাপক সংঘর্ষে কোনটি সংরক্ষিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গতিশক্তি",
+        "b": "ভরবেগ",
+        "c": "বিভব শক্তি",
+        "d": "গতিশক্তি ও বিভব শক্তি"
+      },
+      "answer": "b",
+      "explanation": "অস্থিতিস্থাপক সংঘর্ষে ভরবেগ সংরক্ষিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "অস্থিতিস্থাপক সংঘর্ষে সংরক্ষিত হয় → ভরবেগ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_77",
+      "type": "single",
+      "question": "সাইকেলের বেগ এবং চাকার ঘর্ষণের মধ্যবর্তী কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "180°",
+        "b": "90°",
+        "c": "0°",
+        "d": "45°"
+      },
+      "answer": "a",
+      "explanation": "সাইকেলের বেগ এবং চাকার ঘর্ষণের মধ্যবর্তী কোণ 180°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "সাইকেলের বেগ এবং চাকার ঘর্ষণের মধ্যবর্তী কোণ → 180°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_78",
+      "type": "single",
+      "question": "একটি গাড়ি বৃত্তাকার পথে সমদ্রুতিতে ঘুরলে ত্বরণের দিক কোন দিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেন্দ্রের দিকে",
+        "b": "কেন্দ্রের বিপরীত দিকে",
+        "c": "স্পর্শক বরাবর",
+        "d": "বেগের দিকে"
+      },
+      "answer": "a",
+      "explanation": "বৃত্তাকার পথে সমদ্রুতিতে ঘুরলে ত্বরণ কেন্দ্রের দিকে ক্রিয়া করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "একটি গাড়ী বৃত্তাকার পথে সমদ্রুতিতে ঘুরলে ত্বরণের দিক → কেন্দ্রের দিকে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_79",
+      "type": "multiple_completion",
+      "question": "বৃত্তাকার পথে সাইকেল চালানোর সময় আরোহীকে যে কোণে হেলে পড়তে হয় তা নির্ভর করে—",
+      "statements": [
+        "i. আরোহীর ভরের উপর",
+        "ii. বৃত্তাকার পথের ব্যাসার্ধের উপর",
+        "iii. সাইকেলের বেগের উপর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "হেলে পড়ার কোণ θ = tan⁻¹(v²/(rg)); এটি বৃত্তাকার পথের ব্যাসার্ধ, অভিকর্ষজ ত্বরণ ও বেগের উপর নির্ভর করে, ভরের উপর নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "বৃত্তাকার পথে সাইকেল চালানোর সময় আরোহীকে যে কোণে হেলে পড়তে হয় তা নির্ভর করে → বৃত্তাকার পথের ব্যাসার্ধ, অভিকর্ষজ ত্বরণ, বেগ এর উপর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_80",
+      "type": "single",
+      "question": "বাঁক নেওয়ার সময় সাইকেলসহ আরোহীর নতি কোণ কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "θ = tan⁻¹(rg/v²)",
+        "b": "θ = tan⁻¹(v/(rg))",
+        "c": "θ = tan⁻¹(v²/(rg))",
+        "d": "θ = sin⁻¹(v²/(rg))"
+      },
+      "answer": "c",
+      "explanation": "সাইকেলসহ আরোহীর নতি কোণ θ = tan⁻¹(v²/(rg))।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "বাঁক নেওয়ার সময় সাইকেলসহ আরোহীর নতি কোণ হবে → θ = tan⁻¹ (v²/(rg)).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_81",
+      "type": "single",
+      "question": "সংঘর্ষ কত প্রকার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩ প্রকার",
+        "b": "২ প্রকার",
+        "c": "৪ প্রকার",
+        "d": "৫ প্রকার"
+      },
+      "answer": "b",
+      "explanation": "সংঘর্ষ ২ প্রকার: স্থিতিস্থাপক ও অস্থিতিস্থাপক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "সংঘর্ষের প্রকারভেদ → ২ প্রকার (স্থিতিস্থাপক, অস্থিতিস্থাপক)।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_82",
+      "type": "single",
+      "question": "ঘর্ষণ বল ও বস্তুর বেগের মধ্যবর্তী কোণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "π/2",
+        "b": "0",
+        "c": "π/4",
+        "d": "π"
+      },
+      "answer": "d",
+      "explanation": "ঘর্ষণ বল বেগের বিপরীতে ক্রিয়া করে, তাই এদের মধ্যবর্তী কোণ π।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "ঘর্ষণ বল ও বস্তুর বেগের মধ্যবর্তী কোণ হলো → π.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_83",
+      "type": "single",
+      "question": "একক সমকৌণিক বেগে ঘূর্ণমান কোনো বস্তুর কৌণিক ভরবেগ তার জড়তার ভ্রামকের—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমান",
+        "b": "দ্বিগুণ",
+        "c": "অর্ধেক",
+        "d": "বর্গের সমান"
+      },
+      "answer": "a",
+      "explanation": "L = Iω; ω = 1 হলে L = I, অর্থাৎ কৌণিক ভরবেগ জড়তার ভ্রামকের সমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "একক সমকৌণিক বেগ এ ঘূর্ণমান কোনো বস্তুর কৌণিক ভরবেগ তার জড়তার ভ্রামকের → সমান।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_84",
+      "type": "multiple_completion",
+      "question": "কেন্দ্রমুখী বলের অপর নাম—",
+      "statements": [
+        "i. অভিকেন্দ্র বল",
+        "ii. কেন্দ্রবিমুখী বল",
+        "iii. কার্যহীন বল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কেন্দ্রমুখী বলের অপর নাম অভিকেন্দ্র বল বা কার্যহীন বল (Centripetal Force)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "কেন্দ্রমুখী বলের অপর নাম → অভিকেন্দ্র বল/কার্যহীন বল/Centripetal Force.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_85",
+      "type": "multiple_completion",
+      "question": "অস্থিতিস্থাপক সংঘর্ষের উদাহরণ—",
+      "statements": [
+        "i. বন্দুকের গুলির লক্ষ্যবস্তুতে আঘাত করা",
+        "ii. কাদায় বল পড়ে আটকে যাওয়া",
+        "iii. মার্বেল-মার্বেল সংঘর্ষ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "বন্দুকের গুলির লক্ষ্যবস্তুতে আঘাত ও কাদায় বল পড়ে আটকে যাওয়া অস্থিতিস্থাপক সংঘর্ষ; মার্বেল-মার্বেল সংঘর্ষ স্থিতিস্থাপক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "বন্দুকের গুলির লক্ষ্য বস্তুতে আঘাত করা, কাদায় বল পড়ে আটকে যাওয়া যে ধরনের সংঘর্ষ → অস্থিতিস্থাপক সংঘর্ষ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_86",
+      "type": "single",
+      "question": "নিচের কোনটি স্থিতিস্থাপক সংঘর্ষের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাদায় বল পড়ে আটকে যাওয়া",
+        "b": "মার্বেল ও ধাতব বলের সংঘর্ষ",
+        "c": "গুলির লক্ষ্যবস্তুতে বিদ্ধ হওয়া",
+        "d": "দুটি কাদামাটির বলের সংঘর্ষ"
+      },
+      "answer": "b",
+      "explanation": "মার্বেল-মার্বেল এবং মার্বেল-ধাতব বলের মধ্যে সংঘর্ষ স্থিতিস্থাপক সংঘর্ষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "মার্বেল-মার্বেল, মার্বেল ধাতব বল এর মধ্যে সংঘর্ষ → স্থিতিস্থাপক সংঘর্ষ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_87",
+      "type": "single",
+      "question": "স্থিতি ঘর্ষণ বলের সর্বোচ্চ মানকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গতীয় ঘর্ষণ",
+        "b": "আবর্ত ঘর্ষণ",
+        "c": "সীমান্তিক ঘর্ষণ",
+        "d": "প্রবাহী ঘর্ষণ"
+      },
+      "answer": "c",
+      "explanation": "স্থিতি ঘর্ষণ বলের সর্বোচ্চ মানকে সীমান্তিক ঘর্ষণ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "স্থিতি ঘর্ষণ বলের সর্বোচ্চ মানকে বলে → সীমান্তিক ঘর্ষণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_88",
+      "type": "single",
+      "question": "চাকার সাথে রাস্তার ঘর্ষণকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সীমান্তিক ঘর্ষণ",
+        "b": "স্থিতি ঘর্ষণ",
+        "c": "প্রবাহী ঘর্ষণ",
+        "d": "আবর্ত ঘর্ষণ"
+      },
+      "answer": "d",
+      "explanation": "চাকার সাথে রাস্তার ঘর্ষণকে আবর্ত ঘর্ষণ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "চাকার সাথে রাস্তার ঘর্ষণকে বলে → আবর্ত ঘর্ষণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_89",
+      "type": "single",
+      "question": "এক নিউটন বল সমান কত ডাইন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10³ dyne",
+        "b": "10⁷ dyne",
+        "c": "10⁵ dyne",
+        "d": "10⁻⁵ dyne"
+      },
+      "answer": "c",
+      "explanation": "1 N = 1 kg × 1 ms⁻² = 10³ g × 10² cms⁻² = 10⁵ dyne।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "এক নিউটন বল সমান → 10⁵ dyne.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_90",
+      "type": "single",
+      "question": "প্রোটন ও ইলেকট্রনের মধ্যে আকর্ষণের জন্য দায়ী কোন বল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সবল নিউক্লীয় বল",
+        "b": "দুর্বল নিউক্লীয় বল",
+        "c": "মহাকর্ষ বল",
+        "d": "তাড়িতচৌম্বক বল"
+      },
+      "answer": "d",
+      "explanation": "প্রোটন ও ইলেকট্রনের মধ্যে আকর্ষণের জন্য তাড়িতচৌম্বক বল দায়ী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "প্রোটন ও ইলেকট্রনের মধ্যে আকর্ষণের জন্য দায়ী → তাড়িতচৌম্বক বল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_91",
+      "type": "single",
+      "question": "শূন্যস্থানে দুটি ইলেকট্রনের মধ্যকার কুলম্ব বল F_E এবং মহাকর্ষ বল F_G-এর অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4.2 × 10⁴²",
+        "b": "4.2 × 10³⁶",
+        "c": "4.2 × 10³⁹",
+        "d": "4.2 × 10⁻⁴²"
+      },
+      "answer": "a",
+      "explanation": "দুটি ইলেকট্রনের ক্ষেত্রে F_E/F_G = 4.2 × 10⁴²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "শূন্যস্থানে দুটি ইলেকট্রনের মধ্যকার কুলম্ব বল F_E এবং মহাকর্ষ বল F_G-এর অনুপাত হবে → 4.2 × 10⁴².",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_92",
+      "type": "single",
+      "question": "দুটি প্রোটনের মধ্যকার তড়িৎচৌম্বক বল এদের মধ্যকার মহাকর্ষ বলের কত গুণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁴² গুণ",
+        "b": "10⁴¹ গুণ",
+        "c": "10³⁶ গুণ",
+        "d": "10³⁰ গুণ"
+      },
+      "answer": "c",
+      "explanation": "দুটি প্রোটনের মধ্যকার তড়িৎচৌম্বক বল এদের মধ্যকার মহাকর্ষ বলের 10³⁶ গুণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "দুটি প্রোটনের মধ্যকার তড়িৎচৌম্বক বল এদের মধ্যকার মহাকর্ষ বলের → 10³⁶ গুণ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_93",
+      "type": "single",
+      "question": "নিউক্লিয়াসের ব্যাসার্ধ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻¹⁰ m",
+        "b": "10⁻¹² m",
+        "c": "10⁻¹⁸ m",
+        "d": "10⁻¹⁵ m"
+      },
+      "answer": "d",
+      "explanation": "নিউক্লিয়াসের ব্যাসার্ধ 10⁻¹⁵ m ক্রমের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "নিউক্লিয়াসের ব্যাসার্ধ → 10⁻¹⁵m.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_94",
+      "type": "single",
+      "question": "CGS পদ্ধতিতে বলের পরম একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউটন",
+        "b": "ডাইন",
+        "c": "পাউন্ডাল",
+        "d": "গ্রাম-ওজন"
+      },
+      "answer": "b",
+      "explanation": "CGS পদ্ধতিতে বলের পরম একক ডাইন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "CGS পদ্ধতিতে বলের পরম একক → ডাইন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_95",
+      "type": "single",
+      "question": "কিলোগ্রাম-ওজন (kg-wt) কোন ধরনের একক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "MKS পদ্ধতির পরম একক",
+        "b": "MKS পদ্ধতির অভিকর্ষীয় একক",
+        "c": "CGS পদ্ধতির অভিকর্ষীয় একক",
+        "d": "CGS পদ্ধতির পরম একক"
+      },
+      "answer": "b",
+      "explanation": "কিলোগ্রাম-ওজন (kg-wt) বলের MKS পদ্ধতির অভিকর্ষীয় একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "কিলোগ্রাম-ওজন (kg-wt) → এটি MKS পদ্ধতির অভিকর্ষীয় একক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_96",
+      "type": "single",
+      "question": "দ্বন্দ্বের ভ্রামকের মাত্রা সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "[ML²T⁻²]",
+        "b": "[MLT⁻²]",
+        "c": "[ML²T⁻¹]",
+        "d": "[ML²]"
+      },
+      "answer": "a",
+      "explanation": "দ্বন্দ্বের ভ্রামকের মাত্রা সমীকরণ [ML²T⁻²]।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "দ্বন্দের ভ্রামকের মাত্রা সমীকরণ → [ML²T⁻²].",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_97",
+      "type": "single",
+      "question": "কোন রাশি বস্তুর গতি জড়তার সমানুপাতিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জড়তার ভ্রামক",
+        "b": "ত্বরণ",
+        "c": "টর্ক",
+        "d": "ভরবেগ"
+      },
+      "answer": "d",
+      "explanation": "বস্তুর গতি জড়তার সমানুপাতিক রাশি হলো ভরবেগ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "বস্তুর গতি জড়তার সমানুপাতিক → ভরবেগ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_98",
+      "type": "single",
+      "question": "সাঁতার কাটার ভিত্তি হিসেবে পরিচিত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউটনের গতির ১ম সূত্র",
+        "b": "নিউটনের গতির ৩য় সূত্র",
+        "c": "নিউটনের গতির ২য় সূত্র",
+        "d": "নিউটনের মহাকর্ষ সূত্র"
+      },
+      "answer": "b",
+      "explanation": "সাঁতার কাটার ভিত্তি হলো নিউটনের গতির ৩য় সূত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "সাঁতার কাটার ভিত্তি হিসেবে পরিচিত → নিউটনের গতির ৩য় সূত্র।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_99",
+      "type": "single",
+      "question": "কোনো বিন্দুর সাপেক্ষে ভরবেগের ভ্রামককে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টর্ক",
+        "b": "বলের ঘাত",
+        "c": "জড়তার ভ্রামক",
+        "d": "কৌণিক ভরবেগ"
+      },
+      "answer": "d",
+      "explanation": "কোনো বিন্দুর সাপেক্ষে ভরবেগের ভ্রামককে কৌণিক ভরবেগ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "কোনো বিন্দুর সাপেক্ষে ভরবেগের ভ্রামককে বলা হয় → কৌণিক ভরবেগ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_100",
+      "type": "single",
+      "question": "বৃত্তাকার পথে আবর্তনরত বস্তুর কেন্দ্রমুখী ত্বরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ωr",
+        "b": "ω²/r",
+        "c": "ωr²",
+        "d": "ω²r"
+      },
+      "answer": "d",
+      "explanation": "বৃত্তাকার পথে আবর্তনরত বস্তুর কেন্দ্রমুখী ত্বরণ ω²r।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "বৃত্তাকার পথে আবর্তনরত বস্তুর কেন্দ্রমুখী ত্বরণ → ω²r.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_101",
+      "type": "single",
+      "question": "গতীয় ঘর্ষণ গুণাঙ্ক (μ_k) ও স্থিতি ঘর্ষণ গুণাঙ্ক (μ_s)-এর মধ্যে সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "μ_k > μ_s",
+        "b": "μ_k = μ_s",
+        "c": "μ_k < μ_s",
+        "d": "μ_k = 2μ_s"
+      },
+      "answer": "c",
+      "explanation": "গতীয় ঘর্ষণ গুণাঙ্ক স্থিতি ঘর্ষণ গুণাঙ্কের চেয়ে কম, অর্থাৎ μ_k < μ_s।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 10,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "গতীয় ঘর্ষণ গুণাঙ্ক (μ_k) ও স্থিতি ঘর্ষণ গুণাঙ্ক (μ_s) এর মধ্যে সম্পর্ক → μ_k < μ_s.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_102",
+      "type": "single",
+      "question": "60 kg ভরের একটি বস্তুর বেগ 1 মিনিটে 10 ms⁻¹ বৃদ্ধি করতে কত বল প্রয়োগ করতে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10 N",
+        "b": "600 N",
+        "c": "100 N",
+        "d": "6 N"
+      },
+      "answer": "a",
+      "explanation": "F = m(Δv/Δt) = (60 × 10)/60 = 10 N (এখানে Δt = 1 মিনিট = 60 s)।",
+      "exam_tags": [
+        "MAT: 16-17",
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "60 kg ভরের একটি বস্তুর বেগ 1 মিনিটে 10 ms⁻¹ বৃদ্ধি করতে প্রয়োগকৃত বলের পরিমাণ → F = m.(ΔV/Δt) = (60×10)/60 = 10 N. [MAT: 16-17; DAT: 18-19]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_103",
+      "type": "single",
+      "question": "একটি বস্তুর ওপর 600 N বল 1 মিনিট ক্রিয়া করে। ভরবেগের পরিবর্তন কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3.6 × 10⁴ kgms⁻¹",
+        "b": "600 kgms⁻¹",
+        "c": "10 kgms⁻¹",
+        "d": "3.6 × 10³ kgms⁻¹"
+      },
+      "answer": "a",
+      "explanation": "m(v − u) = F × t = 600 × 60 = 3.6 × 10⁴ kgms⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "একটি বস্তুর ওপর 600 N বল 1 মিনিট ক্রিয়া করে। ভরবেগের পরিবর্তন → m(v - u) = F × t = 600 × 60 = 3.6 × 10⁴ kgms⁻¹.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_104",
+      "type": "single",
+      "question": "6 kg ভরের একটি বন্দুক হতে 0.01 kg ভরের একটি গুলি 300 ms⁻¹ বেগে বের হয়ে গেলে বন্দুকের পশ্চাৎ বেগ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "5 ms⁻¹",
+        "b": "0.05 ms⁻¹",
+        "c": "50 ms⁻¹",
+        "d": "0.5 ms⁻¹"
+      },
+      "answer": "d",
+      "explanation": "ভরবেগের সংরক্ষণ সূত্রানুসারে V = −mv/M; মান = (0.01 × 300)/6 = 0.5 ms⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "6 kg ভরের একটি বন্দুক হতে 0.01 kg ভরের একটি গুলি 300 ms⁻¹ বেগে বের হয়ে গেলে বন্দুকের পশ্চাৎ বেগ → v = -mv/M = (0.01×300)/6 = 0.5 ms⁻¹.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_105",
+      "type": "single",
+      "question": "W ওজনের এক ব্যক্তি লিফটে a ত্বরণে ঊর্ধ্বগামী হলে ব্যক্তির ওজন কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "W(1 − a/g)",
+        "b": "W(1 + g/a)",
+        "c": "W(1 + a/g)",
+        "d": "W(a/g)"
+      },
+      "answer": "c",
+      "explanation": "W' = m(g + a) = mg(1 + a/g) = W(1 + a/g)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "W ওজনের এক ব্যক্তি লিফটে a ত্বরণে ঊর্ধ্বগামী হলে ব্যক্তির ওজন হবে → W' = m(g + a) = mg(1 + a/g) = W(1 + a/g).",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_106",
+      "type": "single",
+      "question": "একটি চাকার ভর 5 kg এবং কোনো অক্ষ সাপেক্ষে চক্রগতির ব্যাসার্ধ 0.2 m। এর জড়তার ভ্রামক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 kgm²",
+        "b": "0.2 kgm²",
+        "c": "0.1 kgm²",
+        "d": "0.8 kgm²"
+      },
+      "answer": "b",
+      "explanation": "I = MK² = 5 × (0.2)² = 0.2 kgm²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "একটি চাকার ভর 5 kg এবং কোনো অক্ষ সাপেক্ষে চক্রগতির ব্যাসার্ধ 0.2 m। এর জড়তার ভ্রামক → I = MK² = 5 × (0.2)² = 0.2 kgm².",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_107",
+      "type": "single",
+      "question": "2 kg ভরের একটি চাকার ব্যাস 50 cm। এতে 2 rads⁻² কৌণিক ত্বরণ সৃষ্টি করতে কত টর্ক প্রয়োগ করতে হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.25 Nm",
+        "b": "0.5 Nm",
+        "c": "1250 Nm",
+        "d": "0.125 Nm"
+      },
+      "answer": "d",
+      "explanation": "r = 25 cm = 1/4 m; τ = Iα = (1/2)mr²α = (1/2) × 2 × (1/4)² × 2 = 1/8 = 0.125 Nm।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "2 kg ভরের একটি চাকার ব্যাস 50 cm; এতে 2 rads⁻² কৌণিক ত্বরণ সৃষ্টি করতে হলে টর্ক প্রয়োগ করতে হবে → τ = Iα = (1/2)mr²α = (1/2) × 2 × (1/4)² × 2 = 1/8 = 0.125 Nm. [DAT: 24-25]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_108",
+      "type": "single",
+      "question": "ঘূর্ণায়মান একটি বস্তুর জড়তার ভ্রামক 2 kgm²। বস্তুটিকে 10² J ঘূর্ণন গতিশক্তিতে ঘুরাতে কত কৌণিক বেগের প্রয়োজন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "100 rad s⁻¹",
+        "b": "7.07 rad s⁻¹",
+        "c": "10 rad s⁻¹",
+        "d": "50 rad s⁻¹"
+      },
+      "answer": "c",
+      "explanation": "E_k = (1/2)Iω² ⇒ 100 = (1/2) × 2 × ω² ⇒ ω² = 100 ⇒ ω = 10 rad s⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "ঘূর্ণায়মান একটি বস্তুর জড়তার ভ্রামক 2 kgm²। বস্তুটিকে 10² J ঘূর্ণন গতিশক্তিতে ঘুরাতে কৌণিক বেগের প্রয়োজন → E_k = (1/2)Iω² ⇒ 100 = (1/2) × 2 × ω² ⇒ ω = 10 rad s⁻¹.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_109",
+      "type": "single",
+      "question": "বৃত্তাকার পথে 72 kmh⁻¹ সমদ্রুতিতে চলমান একটি গাড়ির কেন্দ্রমুখী ত্বরণ 2 ms⁻²। বৃত্তাকার পথের ব্যাসার্ধ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2592 m",
+        "b": "400 m",
+        "c": "200 m",
+        "d": "10 m"
+      },
+      "answer": "c",
+      "explanation": "v = 72/3.6 = 20 ms⁻¹; a = v²/r ⇒ r = v²/a = (20)²/2 = 200 m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "বৃত্তাকার পথে 72 kmh⁻¹ সমদ্রুতিতে চলমান একটি গাড়ির কেন্দ্রমুখী ত্বরণ 2ms⁻²। বৃত্তাকার পথের ব্যাসার্ধ → a = v²/r ⇒ r = v²/a = (72/3.6)²/2 = 200 m.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_110",
+      "type": "single",
+      "question": "কোনো মেঝেতে স্থাপিত 400 N ওজনের একটি কাঠের ব্লকের ওপর অনুভূমিকভাবে 160 N বল প্রয়োগ করলে এটি চলার উপক্রম হয়। মেঝে ও কাঠের ব্লকের মধ্যবর্তী ঘর্ষণাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2.5",
+        "b": "0.4",
+        "c": "0.04",
+        "d": "4"
+      },
+      "answer": "b",
+      "explanation": "μ_s = f_s/R = 160 N/400 N = 0.4।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "কোনো মেঝেতে স্থাপিত 400 N এর একটি কাঠের ব্লকের ওপর অনুভূমিকভাবে 160 N বল প্রয়োগ করলে এটি চলার উপক্রম হয়। মেঝে ও কাঠের ব্লকের মধ্যবর্তী ঘর্ষাঙ্ক → μ_s = f_s/R = 160N/400N = 0.4.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_111",
+      "type": "single",
+      "question": "ইলেকট্রন ও প্রোটনের মধ্যকার মহাকর্ষ বলের পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3.6 × 10⁻⁴⁴ N",
+        "b": "3.6 × 10⁻⁵⁰ N",
+        "c": "3.6 × 10⁴⁷ N",
+        "d": "3.6 × 10⁻⁴⁷ N"
+      },
+      "answer": "d",
+      "explanation": "ইলেকট্রন ও প্রোটনের মধ্যকার মহাকর্ষ বলের পরিমাণ 3.6 × 10⁻⁴⁷ N।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "ইলেকট্রন ও প্রোটনের মধ্যকার মহাকর্ষ বলের পরিমাণ → 3.6 × 10⁻⁴⁷N.",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_112",
+      "type": "single",
+      "question": "ইলেকট্রন ও প্রোটনের মধ্যকার তড়িৎ চুম্বকীয় বল এদের মধ্যকার মহাকর্ষ বলের চেয়ে কত গুণ বেশি শক্তিশালী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10³⁶ গুণ",
+        "b": "10⁴² গুণ",
+        "c": "10⁴¹ গুণ",
+        "d": "10³⁰ গুণ"
+      },
+      "answer": "a",
+      "explanation": "ইলেকট্রন ও প্রোটনের মধ্যকার তড়িৎ চুম্বকীয় বল এদের মধ্যকার মহাকর্ষ বলের চেয়ে 10³⁶ গুণ বেশি শক্তিশালী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "তড়িৎ চুম্বকীয় বল এদের মধ্যকার মহাকর্ষ বলের চেয়ে → 10³⁶ গুণ বেশি শক্তিশালী।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_113",
+      "type": "single",
+      "question": "দুর্বল নিউক্লীয় বলের পাল্লা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻¹⁵ m",
+        "b": "অসীম",
+        "c": "10⁻¹⁶ থেকে 10⁻¹⁸ m",
+        "d": "10⁻¹³ থেকে 10⁻¹⁵ m"
+      },
+      "answer": "c",
+      "explanation": "দুর্বল নিউক্লীয় বলের পাল্লা 10⁻¹⁶ থেকে 10⁻¹⁸ m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "দুর্বল নিউক্লীয় বলের পাল্লা → 10⁻¹⁶ থেকে 10⁻¹⁸ m.",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_114",
+      "type": "single",
+      "question": "প্রবল নিউক্লীয় বলের তুলনায় তড়িৎ চুম্বকীয়, দুর্বল নিউক্লীয় এবং অভিকর্ষীয় বল যথাক্রমে কত গুণ শক্তিশালী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻², 10⁻⁶, 10⁻⁴³",
+        "b": "10⁻⁶, 10⁻², 10⁻⁴³",
+        "c": "10⁻², 10⁻⁴³, 10⁻⁶",
+        "d": "10⁻⁴³, 10⁻⁶, 10⁻²"
+      },
+      "answer": "a",
+      "explanation": "প্রবল নিউক্লীয় বলের তুলনায় তড়িৎ চুম্বকীয়, দুর্বল নিউক্লীয় ও অভিকর্ষীয় বল যথাক্রমে 10⁻², 10⁻⁶ ও 10⁻⁴³ গুণ শক্তিশালী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "প্রবল নিউক্লীয় বলের তুলনায় তড়িৎ চুম্বকীয়, দুর্বল নিউক্লীয় এবং অভিকর্ষীয় বল যথাক্রমে → 10⁻², 10⁻⁶, 10⁻⁴³ গুণ শক্তিশালী।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_115",
+      "type": "single",
+      "question": "কোনো বস্তু প্রতি সেকেন্ডে 1 বার ঘূর্ণন সম্পন্ন করলে (1 rps) এর কৌণিক বেগ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "π rad s⁻¹",
+        "b": "2π rad s⁻¹",
+        "c": "(π/30) rad s⁻¹",
+        "d": "4π rad s⁻¹"
+      },
+      "answer": "b",
+      "explanation": "কৌণিক বেগকে rps এককে প্রকাশ করলে 1 rps = 2π rad s⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "কৌণিক বেগকে rps বা revolution per second অর্থাৎ প্রতি সেকেন্ডে ঘূর্ণন সংখ্যা দ্বারা প্রকাশ করা হলে → 1 rps = 2π rad s⁻¹.",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_116",
+      "type": "single",
+      "question": "1 rpm সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2π rad s⁻¹",
+        "b": "(π/60) rad s⁻¹",
+        "c": "(π/30) rad s⁻¹",
+        "d": "(30/π) rad s⁻¹"
+      },
+      "answer": "c",
+      "explanation": "1 rpm = 2π rad/60 s = (π/30) rad s⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "কৌণিক বেগকে rpm বা revolution per minute অর্থাৎ প্রতি মিনিটে ঘূর্ণন সংখ্যা দ্বারা প্রকাশ করা হলে → 1 rpm = (π/30)rads⁻¹.",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_117",
+      "type": "single",
+      "question": "দ্বন্দ্ব সৃষ্টিকারী যেকোনো একটি বল এবং বল দুটির ক্রিয়াবিন্দু সংযোগকারী সরলরেখার লম্ব দূরত্বের গুণফলকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্বন্দ্বের বাহু",
+        "b": "দ্বন্দ্বের ভ্রামক",
+        "c": "বলের ঘাত",
+        "d": "কৌণিক ভরবেগ"
+      },
+      "answer": "b",
+      "explanation": "দ্বন্দ্ব সৃষ্টিকারী যেকোনো একটি বল এবং বল দুটির ক্রিয়াবিন্দু সংযোগকারী সরলরেখার লম্ব দূরত্বের গুণফলকে দ্বন্দ্বের ভ্রামক বা টর্ক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "দ্বন্দ্ব সৃষ্টিকারী যেকোনো একটি বলের এবং বল দুটির ক্রিয়াবিন্দু সংযোগকারী সরলরেখার লম্ব দূরত্বের গুণফলকে → দ্বন্দ্বের ভ্রামক বা টর্ক বলে।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_118",
+      "type": "single",
+      "question": "দ্বন্দ্ব সৃষ্টিকারী বল দুটির ক্রিয়াবিন্দু সংযোগকারী সরলরেখার লম্ব দূরত্বকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্বন্দ্বের ভ্রামক",
+        "b": "চক্রগতির ব্যাসার্ধ",
+        "c": "দ্বন্দ্বের বাহু",
+        "d": "ব্যাসার্ধ ভেক্টর"
+      },
+      "answer": "c",
+      "explanation": "দ্বন্দ্ব সৃষ্টিকারী বল দুটির ক্রিয়াবিন্দু সংযোগকারী সরলরেখার লম্ব দূরত্বকে দ্বন্দ্বের বাহু (arm of the couple) বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "দ্বন্দ্ব সৃষ্টিকারী যেকোনো একটি বলের এবং বল দুটির ক্রিয়াবিন্দু সংযোগকারী সরলরেখার লম্ব দূরত্বকে → দ্বন্দ্বের বাহু (arm of the couple) বলে।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_119",
+      "type": "single",
+      "question": "দ্বন্দ্বটি বস্তুকে ঘড়ির কাঁটার বিপরীত দিকে ঘোরাতে সচেষ্ট হলে এর ভ্রামককে কী ধরা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঋণাত্মক",
+        "b": "শূন্য",
+        "c": "অসীম",
+        "d": "ধনাত্মক"
+      },
+      "answer": "d",
+      "explanation": "দ্বন্দ্ব বস্তুকে ঘড়ির কাঁটার বিপরীত দিকে ঘোরাতে সচেষ্ট হলে ভ্রামক ধনাত্মক এবং ঘড়ির কাঁটার অভিমুখে হলে ঋণাত্মক ধরা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "দ্বন্দ্বটি বস্তুকে ঘড়ির কাঁটার বিপরীত দিকে ঘোরাতে সচেষ্ট হলে এর ভ্রামককে → ধনাত্মক ধরা হয়।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_120",
+      "type": "single",
+      "question": "দ্বন্দ্বের ভ্রামককে ঋণাত্মক ধরা হয় যখন দ্বন্দ্বটি বস্তুকে—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঘড়ির কাঁটার বিপরীতে ঘোরাতে সচেষ্ট হয়",
+        "b": "ঘড়ির কাঁটার অভিমুখে ঘোরাতে সচেষ্ট হয়",
+        "c": "রৈখিক পথে চালাতে সচেষ্ট হয়",
+        "d": "স্থির অবস্থায় ধরে রাখে"
+      },
+      "answer": "b",
+      "explanation": "দ্বন্দ্ব বস্তুকে ঘড়ির কাঁটার অভিমুখে ঘোরাতে সচেষ্ট হলে ভ্রামক ঋণাত্মক এবং বিপরীত দিকে হলে ধনাত্মক ধরা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "দ্বন্দ্বটি বস্তুকে ঘড়ির কাঁটার অভিমুখে ঘুরাতে সচেষ্ট হলে ভ্রামককে → ঋণাত্মক ধরা হয়।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_T01",
+      "type": "multiple_completion",
+      "question": "অস্পর্শ বল—",
+      "statements": [
+        "i. মহাকর্ষ বল",
+        "ii. সান্দ্র বল",
+        "iii. চৌম্বক বল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মহাকর্ষ বল, তড়িৎ বল ও চৌম্বক বল অস্পর্শ বল; কিন্তু ঘর্ষণ বল, সান্দ্র বল ও টানা বল স্পর্শ বল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "স্পর্শ বল → ঘর্ষণ বল, সান্দ্র বল, টানা বল। অস্পর্শ বল → মহাকর্ষ বল, তড়িৎ বল, চৌম্বক বল।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_T02",
+      "type": "single",
+      "question": "বল পরিমাপের ও বলের প্রকৃতি নির্দেশক সূত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউটনের ১ম সূত্র",
+        "b": "নিউটনের ২য় সূত্র",
+        "c": "নিউটনের ৩য় সূত্র",
+        "d": "নিউটনের মহাকর্ষ সূত্র"
+      },
+      "answer": "b",
+      "explanation": "বলের ধারণা পাওয়া যায় নিউটনের ১ম সূত্র থেকে; কিন্তু বল পরিমাপের ও প্রকৃতি নির্দেশক সূত্র হলো নিউটনের ২য় সূত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "বলের ধারণা পাওয়া যায় → নিউটনের ১ম সূত্র থেকে; কিন্তু বল পরিমাপের ও প্রকৃতি নির্দেশক সূত্র → নিউটনের ২য় সূত্র।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_T03",
+      "type": "multiple_completion",
+      "question": "নিউটনের ২য় সূত্র হতে—",
+      "statements": [
+        "i. ১ম সূত্র প্রতিপাদন করা যায়",
+        "ii. F = ma সূত্র প্রতিপাদন করা যায়",
+        "iii. কেন্দ্রমুখী বলের রাশিমালা নির্ণয় করা যায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "নিউটনের ২য় সূত্র হতে ১ম সূত্র ও F = ma প্রতিপাদন করা যায় এবং কেন্দ্রমুখী বলের রাশিমালা নির্ণয় করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "নিউটনের ২য় সূত্র হতে → ১ম সূত্র প্রতিপাদন করা যায়, F = ma সূত্র প্রতিপাদন করা যায় আর কেন্দ্রমুখী বলের রাশিমালা নির্ণয় করা যায়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_T04",
+      "type": "multiple_completion",
+      "question": "নিউটনের ৩য় সূত্র হতে—",
+      "statements": [
+        "i. ১ম সূত্র প্রতিপাদন করা যায়",
+        "ii. ভরবেগের নিত্যতা সূত্র পাওয়া যায়",
+        "iii. কেন্দ্রমুখী বলের রাশিমালা নির্ণয় করা যায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "নিউটনের ৩য় সূত্র হতে ১ম সূত্র প্রতিপাদন করা যায় ও ভরবেগের নিত্যতা সূত্র পাওয়া যায়; কেন্দ্রমুখী বলের রাশিমালা পাওয়া যায় ২য় সূত্র থেকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "নিউটনের ৩য় সূত্র হতে → ১ম সূত্র প্রতিপাদন করা যায় আর ভরবেগের নিত্যতা সূত্র পাওয়া যায়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_T05",
+      "type": "multiple_completion",
+      "question": "ঘাত বল ও বলের ঘাত প্রসঙ্গে—",
+      "statements": [
+        "i. ঘাত বলের মাত্রা MLT⁻²",
+        "ii. বলের ঘাতের মাত্রা MLT⁻²",
+        "iii. বলের ঘাতের মাত্রা ভরবেগের মাত্রার সমান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ঘাত বল হলো অল্প সময়ে বড় মানের বল, মাত্রা MLT⁻² (বলের মাত্রা); কিন্তু বলের ঘাত হলো বল ও ক্রিয়াকালের গুণফল, মাত্রা MLT⁻¹ (ভরবেগের মাত্রা)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "ঘাত বল → অল্প সময়ে বড় মানের বল; মাত্রা → MLT⁻² (বলের মাত্রা); কিন্তু বলের ঘাত → বল ও ক্রিয়াকালের গুণফল; মাত্রা → MLT⁻¹ (ভরবেগের মাত্রা)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_T06",
+      "type": "single",
+      "question": "রকেটে জ্বালানি হিসেবে কী থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তরল হাইড্রোজেন",
+        "b": "তরল অক্সিজেন",
+        "c": "তরল নাইট্রোজেন",
+        "d": "তরল হিলিয়াম"
+      },
+      "answer": "a",
+      "explanation": "রকেটে জ্বালানি হিসেবে থাকে তরল হাইড্রোজেন; কিন্তু দহনের জন্য থাকে তরল অক্সিজেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "রকেটে জ্বালানি হিসেবে থাকে → তরল হাইড্রোজেন; কিন্তু দহনের জন্য থাকে → তরল অক্সিজেন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_T07",
+      "type": "multiple_completion",
+      "question": "ঘর্ষণ কোণ ও স্থিতি কোণ প্রসঙ্গে—",
+      "statements": [
+        "i. ঘর্ষণ কোণ ও স্থিতি কোণ পরস্পর সমান",
+        "ii. স্থিতি কোণ শুধু আনত তলের ক্ষেত্রে প্রযোজ্য",
+        "iii. ঘর্ষণ কোণ শুধু আনত তলের ক্ষেত্রে প্রযোজ্য"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ঘর্ষণ কোণ ও স্থিতি কোণ পরস্পর সমান; তবে স্থিতি কোণ শুধু আনত তলের ক্ষেত্রে প্রযোজ্য, আর ঘর্ষণ কোণ সমতল ও আনত তল উভয়ের ক্ষেত্রেই প্রযোজ্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "ঘর্ষণ কোন ও স্থিতি কোণ → পরস্পর সমান; তবে স্থিতি কোণ শুধু আনত তলের ক্ষেত্রে প্রযোজ্য, আর ঘর্ষণ কোন সমতল ও আনত তল উভয়ের ক্ষেত্রেই প্রযোজ্য।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_T08",
+      "type": "single",
+      "question": "নিচের কোনটি স্কেলার রাশি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বলের ভ্রামক",
+        "b": "ভরবেগের ভ্রামক",
+        "c": "দ্বন্দ্বের ভ্রামক",
+        "d": "জড়তার ভ্রামক"
+      },
+      "answer": "d",
+      "explanation": "সকল ভ্রামক ভেক্টর রাশি হলেও জড়তার ভ্রামক স্কেলার রাশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "T-08",
+        "raw_fact": "সকল ভ্রামক ভেক্টর রাশি হলেও জড়তার ভ্রামক স্কেলার রাশি।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch04_T09",
+      "type": "multiple_completion",
+      "question": "সংঘর্ষের প্রকৃতি প্রসঙ্গে—",
+      "statements": [
+        "i. দুটি কাচের বলের সংঘর্ষ প্রায় পূর্ণ স্থিতিস্থাপক",
+        "ii. দুটি ইস্পাতের বলের সংঘর্ষ অস্থিতিস্থাপক",
+        "iii. দুটি কাদামাটির বলের সংঘর্ষ অস্থিতিস্থাপক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "দুটি কাচের বা ইস্পাতের বলের সংঘর্ষ প্রায় পূর্ণ স্থিতিস্থাপক, তবে দুটি কাদামাটির বলের সংঘর্ষ অস্থিতিস্থাপক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 11,
+        "book_page": null,
+        "fact_no": "T-09",
+        "raw_fact": "দুটি কাচের বা ইস্পাতের বলের সংঘর্ষ → প্রায় পূর্ণ স্থিতিস্থাপক সংঘর্ষ, তবে দুটি কাদামাটির বলের মধ্যে সংঘর্ষ → অস্থিতিস্থাপক সংঘর্ষ।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

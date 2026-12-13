@@ -1,0 +1,3033 @@
+{
+  "chapter_id": "paper1_ch05",
+  "subject_id": "physics",
+  "subject_name": "পদার্থবিজ্ঞান",
+  "paper": "পদার্থবিজ্ঞান ১ম পত্র",
+  "chapter_no": 5,
+  "chapter_title": "কাজ, শক্তি ও ক্ষমতা",
+  "reference_book": "ইসহাক স্যার",
+  "questions": [
+    {
+      "id": "physics_paper1_ch05_01",
+      "type": "single",
+      "question": "কেন্দ্রমুখী বল দ্বারা কৃতকাজের পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শূন্য",
+        "b": "ধনাত্মক",
+        "c": "ঋণাত্মক",
+        "d": "সর্বোচ্চ"
+      },
+      "answer": "a",
+      "explanation": "কেন্দ্রমুখী বল দ্বারা কৃতকাজ শূন্য।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "কেন্দ্রমুখী বল দ্বারা কৃতকাজ → শূন্য। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_02",
+      "type": "single",
+      "question": "বল ও বলের দিকে বস্তুর সরণের মধ্যবর্তী কোণ 0° হয় কোন ক্ষেত্রে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্বিমাত্রিক গতির ক্ষেত্রে",
+        "b": "প্রাসের গতির ক্ষেত্রে",
+        "c": "একমাত্রিক গতির ক্ষেত্রে",
+        "d": "বৃত্তাকার গতির ক্ষেত্রে"
+      },
+      "answer": "c",
+      "explanation": "একমাত্রিক গতির ক্ষেত্রে বল ও বলের দিকে বস্তুর সরণের মধ্যবর্তী কোণ 0° হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "বল ও বলের দিকে বস্তুর সরণের মধ্যবর্তী কোণ 0° হয় → একমাত্রিক গতির ক্ষেত্রে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_03",
+      "type": "single",
+      "question": "বল ও সরণের মধ্যবর্তী কোণ 0° হলে কাজের পরিমাণ কেমন হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সর্বোচ্চ",
+        "b": "ঋণাত্মক",
+        "c": "সর্বনিম্ন",
+        "d": "শূন্য"
+      },
+      "answer": "a",
+      "explanation": "বল ও সরণের মধ্যবর্তী কোণ 0° হলে কাজের পরিমাণ সর্বোচ্চ হয়।",
+      "exam_tags": [
+        "MAT: 21-22",
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "বল ও সরণের / স্থানচ্যুতকরণের মধ্যবর্তী কোণ 0° হলে কাজের পরিমাণ হবে → সর্বোচ্চ। [MAT: 21-22, 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_04",
+      "type": "single",
+      "question": "নিচের কোন জোড়া রাশির মাত্রা একই?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাজ ও শক্তি",
+        "b": "বল ও শক্তি",
+        "c": "কাজ ও ক্ষমতা",
+        "d": "শক্তি ও ভরবেগ"
+      },
+      "answer": "a",
+      "explanation": "কাজ ও শক্তির মাত্রা একই।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "মাত্রা একই → কাজ ও শক্তি। [DAT: 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_05",
+      "type": "single",
+      "question": "প্রযুক্ত বল ও সরণের মধ্যবর্তী কোণের মান কত হলে কাজের পরিমাণ সবচেয়ে বেশি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "45°",
+        "b": "180°",
+        "c": "0°",
+        "d": "90°"
+      },
+      "answer": "c",
+      "explanation": "প্রযুক্ত বল ও সরণের মধ্যবর্তী কোণ 0° হলে কাজের পরিমাণ সবচেয়ে বেশি হয়।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "কাজের পরিমাণ সবচেয়ে বেশি হয় যখন প্রযুক্ত বল ও সরণের মধ্যে কোণের মান → 0°. [DAT: 17-18]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_06",
+      "type": "single",
+      "question": "1 জুল সমান কত ক্যালরি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2.4 ক্যালরি",
+        "b": "0.42 ক্যালরি",
+        "c": "0.24 ক্যালরি",
+        "d": "4.2 ক্যালরি"
+      },
+      "answer": "c",
+      "explanation": "1 জুল = 0.24 ক্যালরি।",
+      "exam_tags": [
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "1 জুল সমান → 0.24 ক্যালরি। [MAT: 12-13]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_07",
+      "type": "single",
+      "question": "1 জুল কাজ কত আর্গের সমতুল্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10³ আর্গ",
+        "b": "10⁵ আর্গ",
+        "c": "10⁻⁷ আর্গ",
+        "d": "10⁷ আর্গ"
+      },
+      "answer": "d",
+      "explanation": "1 জুল কাজ 10⁷ আর্গের সমতুল্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "1 জুল কাজের সমতুল্য → 10⁷ আর্গ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_08",
+      "type": "single",
+      "question": "কোন ধরনের কাজের ক্ষেত্রে গতিশক্তি বৃদ্ধি পায় ও স্থিতিশক্তি হ্রাস পায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বলের বিরুদ্ধে কাজ",
+        "b": "শূন্য কাজ",
+        "c": "ঋণাত্মক কাজ",
+        "d": "ধনাত্মক কাজ"
+      },
+      "answer": "d",
+      "explanation": "ধনাত্মক কাজের ক্ষেত্রে গতিশক্তি বৃদ্ধি পায় ও স্থিতিশক্তি হ্রাস পায়।",
+      "exam_tags": [
+        "DAT: 09-10"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "গতিশক্তি বৃদ্ধি পায় ও স্থিতিশক্তি হ্রাস পায় → ধনাত্মক কাজের ক্ষেত্রে। [DAT: 09-10]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_09",
+      "type": "single",
+      "question": "একটি মার্বেলকে সুতায় বেঁধে বৃত্তাকার পথে ঘুরালে কাজের পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শূন্য",
+        "b": "ধনাত্মক",
+        "c": "সর্বোচ্চ",
+        "d": "ঋণাত্মক"
+      },
+      "answer": "a",
+      "explanation": "সুতায় বাঁধা মার্বেলকে বৃত্তাকার পথে ঘুরালে কাজের পরিমাণ শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "একটি মার্বেলকে সুতায় বেঁধে বৃত্তাকার পথে ঘুরালে কাজের পরিমাণ → শূন্য।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_10",
+      "type": "single",
+      "question": "2 ক্যালরি তাপ সম্পূর্ণরূপে কাজে রূপান্তরিত হলে কৃত কাজ কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "8.4 J",
+        "b": "16.8 J",
+        "c": "4.2 J",
+        "d": "0.48 J"
+      },
+      "answer": "a",
+      "explanation": "1 ক্যালরি = 4.2 J; ∴ 2 ক্যালরি তাপ সম্পূর্ণরূপে কাজে রূপান্তরিত হলে কাজ = 2 × 4.2 = 8.4 J।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "2 ক্যালরি তাপ সম্পূর্ণরূপে কাজে রূপান্তরিত কাজ হবে → 8.4 J.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_11",
+      "type": "single",
+      "question": "ভূমি হতে m ভরের কোনো বস্তুকণাকে পৃথিবীর ব্যাসার্ধের দ্বিগুণ (2R) উচ্চতায় উঠাতে কৃত কাজ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "(3mgR)/2",
+        "b": "(mgR)/2",
+        "c": "2mgR",
+        "d": "(2mgR)/3"
+      },
+      "answer": "d",
+      "explanation": "ভূমি হতে m ভরের বস্তুকণাকে 2R উচ্চতায় উঠাতে কৃত কাজ (2mgR)/3।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "ভূমি হতে m ভরের কোনো বস্তু কণাকে 2R (পৃথিবীর ব্যাসার্ধের দ্বিগুণ) উচ্চতায় উঠাতে কৃত কাজ → (2mgR)/3.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_12",
+      "type": "single",
+      "question": "কাজের অভিকর্ষীয় একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "erg",
+        "b": "kg-wt",
+        "c": "N-m",
+        "d": "kg-m"
+      },
+      "answer": "d",
+      "explanation": "কাজের অভিকর্ষীয় একক kg-m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "কাজের অভিকর্ষীয় একক → kg-m.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_13",
+      "type": "single",
+      "question": "বল ও সরণের মধ্যবর্তী কোণ θ হলে ঋণাত্মক কাজের শর্ত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "θ = 90°",
+        "b": "0° ≤ θ < 90°",
+        "c": "180° ≥ θ > 90°",
+        "d": "0° < θ ≤ 90°"
+      },
+      "answer": "c",
+      "explanation": "বল ও সরণের মধ্যবর্তী কোণ θ এর মান 180° ≥ θ > 90° হলে কাজ ঋণাত্মক হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "বল ও সরণের মধ্যবর্তী কোণ θ হলে ঋণাত্মক কাজের শর্ত হবে → 180° ≥ θ > 90°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_14",
+      "type": "single",
+      "question": "বল ও সরণের মধ্যবর্তী কোণ θ এর মান কত হলে বলের বিরুদ্ধে কাজ সম্পন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "90° < θ ≤ 180°",
+        "b": "0° ≤ θ < 90°",
+        "c": "θ = 90°",
+        "d": "0° ≤ θ ≤ 90°"
+      },
+      "answer": "a",
+      "explanation": "বল ও সরণের মধ্যবর্তী কোণ 90° < θ ≤ 180° হলে বলের বিরুদ্ধে কাজ সম্পন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "বলের বিরুদ্ধে কাজ সম্পন্ন হয় যখন বল ও সরণের মধ্যবর্তী কোণ θ এর মান → 90° < θ ≤ 180°",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_15",
+      "type": "single",
+      "question": "ধনাত্মক কাজ বা বলের দ্বারা কাজের ক্ষেত্রে বল ও সরণের মধ্যবর্তী কোণ θ এর সীমা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0° ≤ θ ≤ 180°",
+        "b": "θ = 90°",
+        "c": "90° < θ ≤ 180°",
+        "d": "0° ≤ θ < 90°"
+      },
+      "answer": "d",
+      "explanation": "ধনাত্মক কাজ বা বলের দ্বারা কাজের ক্ষেত্রে 0° ≤ θ < 90°।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "ধনাত্মক কাজের/বলের দ্বারা কাজের ক্ষেত্রে → 0° ≤ θ < 90°.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_16",
+      "type": "single",
+      "question": "স্প্রিং এর বল ধ্রুবকের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Nm⁻²",
+        "b": "N",
+        "c": "Nm",
+        "d": "Nm⁻¹"
+      },
+      "answer": "d",
+      "explanation": "স্প্রিং এর বল ধ্রুবকের একক Nm⁻¹।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "স্প্রিং এর বল ধ্রুবকের একক → Nm⁻¹.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_17",
+      "type": "single",
+      "question": "স্প্রিং ধ্রুবক বা বল ধ্রুবকের মাত্রা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "[ML²T⁻²]",
+        "b": "[MLT⁻²]",
+        "c": "[ML⁰T⁻²]",
+        "d": "[ML⁻¹T⁻²]"
+      },
+      "answer": "c",
+      "explanation": "স্প্রিং ধ্রুবকের মাত্রা [ML⁰T⁻²]।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "স্প্রিং ধ্রুবক/ বল ধ্রুবক-এর মাত্রা → [ML⁰T⁻²].",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_18",
+      "type": "single",
+      "question": "m ভরের একটি বস্তু E গতিশক্তিতে চলছে। এর রৈখিক ভরবেগ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "√(2mE)",
+        "b": "√(2E/m)",
+        "c": "2mE",
+        "d": "√(mE)"
+      },
+      "answer": "a",
+      "explanation": "E = p²/(2m) ⇒ p = √(2mE)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "m ভরের একটি বস্তু E গতিশক্তিতে চলছে। এর রৈখিক ভরবেগ → √(2mE).",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_19",
+      "type": "single",
+      "question": "একজন কুলি 50 kg ভরের একটি বোঝা 10 s মাথায় ধরে রাখলে কাজের পরিমাণ কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "490 J",
+        "b": "0 J",
+        "c": "4900 J",
+        "d": "500 J"
+      },
+      "answer": "b",
+      "explanation": "বোঝা মাথায় ধরে রাখলে সরণ শূন্য, তাই কাজের পরিমাণ 0 J।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "একজন কুলি 50 kg ভরের একটি বোঝা 10 s মাথায় ধরে রাখলে কাজের পরিমাণ হবে → 0 J.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_20",
+      "type": "single",
+      "question": "1 kg ভরের একটি বস্তু মসৃণ অনুভূমিক সমতলের উপর দিয়ে 2 ms⁻¹ বেগে 1 m পথ অতিক্রম করল। অভিকর্ষ বলের দ্বারা কাজের পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2 J",
+        "b": "শূন্য",
+        "c": "19.6 J",
+        "d": "9.8 J"
+      },
+      "answer": "b",
+      "explanation": "অনুভূমিক সরণের সাথে অভিকর্ষ বল লম্ব বলে অভিকর্ষ বলের দ্বারা কাজের পরিমাণ শূন্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "1 kg ভরের একটি বস্তু মসৃণ অনুভূমিক সমতলের উপর দিয়ে 2 ms⁻¹ বেগে 1 m পথ অতিক্রম করল। অভিকর্ষ বলের দ্বারা কাজের পরিমাণ → শূন্য।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_21",
+      "type": "single",
+      "question": "কোনো বস্তুকে উপরে উঠালে কোন বলের বিপক্ষে কাজ করতে হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থিতিস্থাপক বল",
+        "b": "ঘর্ষণ বল",
+        "c": "অভিকর্ষীয় বল",
+        "d": "সান্দ্র বল"
+      },
+      "answer": "c",
+      "explanation": "কোনো বস্তুকে উপরে উঠালে অভিকর্ষীয় বলের বিপক্ষে কাজ করতে হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "কোনো একটি বস্তুকে উপরে উঠালে যে বলের বিপক্ষে কাজ করতে হয় → অভিকর্ষীয় বল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_22",
+      "type": "multiple_completion",
+      "question": "শূন্য কাজের শর্ত হলো—",
+      "statements": [
+        "i. বল ও সরণের মধ্যবর্তী কোণ 180° হলে",
+        "ii. সরণ শূন্য হলে",
+        "iii. বল ও সরণের মধ্যবর্তী কোণ 90° হলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সরণ শূন্য হলে, বল শূন্য হলে বা বল ও সরণের মধ্যবর্তী কোণ 90° হলে কাজ শূন্য হয়; 180° কোণে কাজ ঋণাত্মক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "শূন্য কাজের শর্ত → সরণ যদি শূন্য হয় বা বল যদি শূন্য হয় বা মধ্যবর্তী কোণ 90° হলে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_23",
+      "type": "single",
+      "question": "স্প্রিং কর্তৃক প্রদত্ত বল কোন ধরনের বল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেন্দ্রমুখী বল",
+        "b": "সান্দ্র বল",
+        "c": "ঘর্ষণ বল",
+        "d": "স্থিতিস্থাপক বল"
+      },
+      "answer": "d",
+      "explanation": "স্প্রিং কর্তৃক প্রদত্ত বল একটি স্থিতিস্থাপক বল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "স্প্রিং কর্তৃক প্রদত্ত বল একটি → স্থিতিস্থাপক বল।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_24",
+      "type": "single",
+      "question": "অভিকর্ষের বিপরীতে কৃত কাজ বস্তুর সরণের সাথে কীরূপ সম্পর্কিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমানুপাতিক",
+        "b": "বর্গের ব্যস্তানুপাতিক",
+        "c": "বর্গের সমানুপাতিক",
+        "d": "ব্যস্তানুপাতিক"
+      },
+      "answer": "a",
+      "explanation": "অভিকর্ষের বিপরীতে কাজ বস্তুর সরণের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "অভিকর্ষের বিপরীতে কাজ বস্তুর সরণের → সমানুপাতিক।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_25",
+      "type": "multiple_completion",
+      "question": "স্প্রিং ধ্রুবকের মান নির্ভর করে—",
+      "statements": [
+        "i. স্প্রিং এর দৈর্ঘ্যের উপর",
+        "ii. স্প্রিংয়ে ঝুলানো বস্তুর ভরের উপর",
+        "iii. স্প্রিং এর জ্যামিতিক গঠনের উপর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "স্প্রিং ধ্রুবকের মান স্প্রিং এর দৈর্ঘ্য, জ্যামিতিক গঠন ও পদার্থের স্থিতিস্থাপকতার উপর নির্ভর করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "স্প্রিং ধ্রুবকের মান নির্ভর করে → স্প্রিং এর দৈর্ঘ্য, জ্যামিতিক গঠন ও পদার্থের স্থিতিস্থাপকতার উপর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_26",
+      "type": "single",
+      "question": "অভিকর্ষ বল দ্বারা কৃত কাজের সমীকরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "w = mg/h",
+        "b": "w = mgh",
+        "c": "w = mh/g",
+        "d": "w = ½mgh"
+      },
+      "answer": "b",
+      "explanation": "অভিকর্ষ বল দ্বারা কৃত কাজ w = mgh।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "অভিকর্ষ বল দ্বারা কৃত কাজের সমীকরণ → w = mgh.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_27",
+      "type": "multiple_completion",
+      "question": "অভিকর্ষীয় বল কর্তৃক কাজের উদাহরণ—",
+      "statements": [
+        "i. বস্তুর নিচে পতন",
+        "ii. আনত তল বেয়ে নামা",
+        "iii. বস্তু উপরে উঠানো"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "বস্তুর নিচে পতন, বস্তু উপরে উঠানো ও আনত তল বেয়ে নামা — সবই অভিকর্ষীয় বল কর্তৃক কাজের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "অভিকর্ষীয় বল কর্তৃক কাজের উদাহরণ → বস্তুর নিচে পতন, বস্তু উপরে উঠানো, আনত তল বেয়ে নামা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_28",
+      "type": "single",
+      "question": "স্প্রিংকে প্রসারিত করলে এর মধ্যে কোন শক্তি সঞ্চিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শব্দশক্তি",
+        "b": "গতিশক্তি",
+        "c": "তাপশক্তি",
+        "d": "বিভবশক্তি"
+      },
+      "answer": "d",
+      "explanation": "স্প্রিংকে প্রসারিত করলে এর মধ্যে বিভবশক্তি সঞ্চিত হয়।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "স্প্রিংকে প্রসারিত করলে এর মধ্যে সঞ্চিত হয় → বিভবশক্তি। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_29",
+      "type": "single",
+      "question": "একটি বস্তুর ভরবেগ দ্বিগুণ করা হলে গতিশক্তি কত গুণ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্ধেক",
+        "b": "আটগুণ",
+        "c": "দ্বিগুণ",
+        "d": "চারগুণ"
+      },
+      "answer": "d",
+      "explanation": "E = p²/(2m) বলে E ∝ p²; ভরবেগ দ্বিগুণ হলে গতিশক্তি 2² = চারগুণ হয়।",
+      "exam_tags": [
+        "MAT: 23-24",
+        "MAT: 15-16",
+        "MAT: 14-15"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "একটি বস্তুর ভরবেগ দ্বিগুণ করা হলে গতিশক্তি হবে → চারগুণ। [MAT: 23-24, 15-16, 14-15]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_30",
+      "type": "single",
+      "question": "1 কিলোওয়াট-ঘণ্টা সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3.6 × 10⁶ J",
+        "b": "3.6 × 10³ J",
+        "c": "3.6 × 10⁷ J",
+        "d": "3.6 × 10⁵ J"
+      },
+      "answer": "a",
+      "explanation": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "1 কিলোওয়াট-ঘণ্টা সমান → 3.6 × 10⁶ J. [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_31",
+      "type": "single",
+      "question": "কোনো বস্তুকে ভূমির উপরে তোলা হলে কোন শক্তির (বলের) বিপরীতে কাজটি করতে হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তড়িৎ চৌম্বক শক্তি",
+        "b": "মধ্যাকর্ষণ শক্তি",
+        "c": "সবল নিউক্লীয় শক্তি",
+        "d": "দুর্বল নিউক্লীয় শক্তি"
+      },
+      "answer": "b",
+      "explanation": "কোনো বস্তু ভূমির উপরে তোলা হলে মধ্যাকর্ষণ শক্তির (Gravitational force) বিপরীতে কাজ করতে হয়।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "যদি কোনো বস্তু ভূমির উপরে তোলা হয়, তবে যে শক্তির বিপরীতে কাজটি করতে হয় → মধ্যাকর্ষণ শক্তি (Gravitational force). [MAT: 20-21]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_32",
+      "type": "single",
+      "question": "পানির কোন ধর্মকে কাজে লাগিয়ে পানি থেকে বিদ্যুৎ উৎপাদন করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাসায়নিক শক্তি ও তাপ শক্তি",
+        "b": "বিভব শক্তি ও স্থিতি শক্তি",
+        "c": "গতিশক্তি ও তাপ শক্তি",
+        "d": "তাপ শক্তি ও শব্দ শক্তি"
+      },
+      "answer": "b",
+      "explanation": "পানির বিভব শক্তি ও স্থিতি শক্তিকে কাজে লাগিয়ে পানি থেকে বিদ্যুৎ উৎপাদন করা হয়।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "পানির যে ধর্মকে কাজে লাগিয়ে পানি থেকে বিদ্যুৎ উৎপাদন করা হয় → বিভব শক্তি ও স্থিতি শক্তি। [MAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_33",
+      "type": "single",
+      "question": "নির্দিষ্ট ভরের কোনো বস্তুর গতিশক্তি এর ভরবেগের সাথে কীরূপ সম্পর্কিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বর্গমূলের সমানুপাতিক",
+        "b": "সমানুপাতিক",
+        "c": "ব্যস্তানুপাতিক",
+        "d": "বর্গের সমানুপাতিক"
+      },
+      "answer": "d",
+      "explanation": "নির্দিষ্ট ভরের বস্তুর গতিশক্তি ভরবেগের বর্গের সমানুপাতিক (E = p²/2m)।",
+      "exam_tags": [
+        "MAT: 16-17",
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "কোন নির্দিষ্ট ভরের বস্তুর গতিশক্তির সাথে ভরবেগের সম্পর্ক → বর্গের সমানুপাতিক। [MAT: 16-17; DAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_34",
+      "type": "single",
+      "question": "সৌর চুল্লিতে ভাত রান্না করলে কোন শক্তি তাপশক্তিতে রূপান্তরিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউক্লিয়ার শক্তি",
+        "b": "বিদ্যুৎ শক্তি",
+        "c": "রাসায়নিক শক্তি",
+        "d": "আলোক শক্তি"
+      },
+      "answer": "d",
+      "explanation": "সৌর চুল্লিতে আলোক শক্তি তাপশক্তিতে রূপান্তরিত হয়।",
+      "exam_tags": [
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "সৌর চুল্লিতে ভাত রান্না করলে, যে শক্তি তাপশক্তিতে রূপান্তরিত হয় → আলোক শক্তি। [DAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_35",
+      "type": "multiple_completion",
+      "question": "বহিঃগতিশক্তি নির্ভর করে—",
+      "statements": [
+        "i. পদার্থের ভরের উপর",
+        "ii. পদার্থের উচ্চতার উপর",
+        "iii. পদার্থের বেগের উপর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "বহিঃগতিশক্তি পদার্থের ভর ও বেগের উপর নির্ভর করে।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "বহিঃগতিশক্তি নির্ভর করে → পদার্থের ভর ও বেগের উপর। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_36",
+      "type": "multiple_completion",
+      "question": "শক্তির প্রকারভেদ বা রূপ হলো—",
+      "statements": [
+        "i. আলোক শক্তি",
+        "ii. শব্দ শক্তি",
+        "iii. চৌম্বক শক্তি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "তাপ, আলোক, বিদ্যুৎ, চৌম্বক ও শব্দ শক্তি — এগুলো শক্তির বিভিন্ন রূপ।",
+      "exam_tags": [
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "শক্তির প্রকারভেদ/রূপ → তাপ, আলোক, বিদ্যুৎ, চৌম্বক, শব্দ শক্তি। [MAT: 12-13]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_37",
+      "type": "single",
+      "question": "ক্ষমতা ও শক্তির ব্যাপারে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শক্তি ও ক্ষমতা দুটির কোনোটিই একরূপ থেকে অন্যরূপে যায় না",
+        "b": "শক্তি ও ক্ষমতা দুটিই একরূপ থেকে অন্যরূপে রূপান্তরিত হয়",
+        "c": "শক্তি একরূপ থেকে অন্যরূপে রূপান্তরিত হয়, কিন্তু ক্ষমতা রূপান্তরিত হয় না",
+        "d": "ক্ষমতা একরূপ থেকে অন্যরূপে রূপান্তরিত হয়, কিন্তু শক্তি রূপান্তরিত হয় না"
+      },
+      "answer": "c",
+      "explanation": "শক্তি একরূপ থেকে অন্যরূপে রূপান্তরিত হয়, কিন্তু ক্ষমতা রূপান্তরিত হয় না।",
+      "exam_tags": [
+        "MAT: 11-12",
+        "MAT: 10-11",
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "ক্ষমতা ও শক্তির ব্যাপারে সঠিক → শক্তি একরূপ থেকে অন্যরূপে রূপান্তরিত হয়, কিন্তু ক্ষমতা রূপান্তরিত হয় না। [MAT: 11-12, 10-11; DAT: 10-11]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_38",
+      "type": "single",
+      "question": "k স্প্রিং ধ্রুবকবিশিষ্ট কোনো স্প্রিং-এর মুক্ত প্রান্তের x পরিমাণ সরণ ঘটলে সঞ্চিত বিভব শক্তি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "W = (1/2)k²x",
+        "b": "W = kx²",
+        "c": "W = (1/2)kx²",
+        "d": "W = (1/2)kx"
+      },
+      "answer": "c",
+      "explanation": "স্প্রিং-এ সঞ্চিত বিভব শক্তি W = (1/2)kx²।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "k স্প্রিং ধ্রুবকবিশিষ্ট কোনো স্প্রিং-এর মুক্ত প্রান্তের x পরিমাণ সরণ ঘটলে সঞ্চিত বিভব শক্তি → W = (1/2)kx²",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_39",
+      "type": "single",
+      "question": "একটি বস্তুর রৈখিক ভরবেগ 50% বৃদ্ধি করলে গতিশক্তি কত বৃদ্ধি পায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "125%",
+        "b": "50%",
+        "c": "100%",
+        "d": "225%"
+      },
+      "answer": "a",
+      "explanation": "E ∝ p²; ভরবেগ 1.5 গুণ হলে গতিশক্তি (1.5)² = 2.25 গুণ হয়, অর্থাৎ বৃদ্ধি = 125%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "একটি বস্তুর রৈখিক ভরবেগ 50% বৃদ্ধি করলে গতিশক্তি বৃদ্ধি পায় → 125%.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_40",
+      "type": "single",
+      "question": "কোনো বস্তুর ওপর ক্রিয়াশীল বল দ্বারা কৃত কাজ কিসের সমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্ষমতার পরিবর্তনের সমান",
+        "b": "গতিশক্তির পরিবর্তনের সমান",
+        "c": "বলের ঘাতের সমান",
+        "d": "ভরবেগের পরিবর্তনের সমান"
+      },
+      "answer": "b",
+      "explanation": "কোনো বস্তুর ওপর ক্রিয়াশীল বল দ্বারা কৃত কাজ গতিশক্তির পরিবর্তনের সমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "কোনো বস্তুর ওপর ক্রিয়াশীল বল দ্বারা কৃত কাজ → গতিশক্তির পরিবর্তনের সমান।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_41",
+      "type": "single",
+      "question": "গতিশীল বস্তুর বেগ দুই-তৃতীয়াংশ করা হলে গতিশক্তি কত গুণ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4/3 গুণ",
+        "b": "4/9 গুণ",
+        "c": "2/3 গুণ",
+        "d": "9/4 গুণ"
+      },
+      "answer": "b",
+      "explanation": "E ∝ v²; বেগ 2/3 গুণ হলে গতিশক্তি (2/3)² = 4/9 গুণ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "গতিশীল বস্তুর বেগ দুই-তৃতীয়াংশ হলে গতিশক্তি হবে → 4/9 গুণ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_42",
+      "type": "single",
+      "question": "কোনো বস্তুকণার গতিশক্তি (E_k) ও ভরবেগ (P) এর মধ্যকার লেখচিত্র কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আয়তাকার অধিবৃত্ত",
+        "b": "পরাবৃত্ত",
+        "c": "মূলবিন্দুগামী সরলরেখা",
+        "d": "X-অক্ষের সমান্তরাল সরলরেখা"
+      },
+      "answer": "b",
+      "explanation": "E_k = P²/(2m) বলে E_k বনাম P লেখচিত্র একটি পরাবৃত্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "কোনো একটি বস্তু কণার গতিশক্তি (E_k) ও ভরবেগ (P) এর মধ্যকার লেখচিত্র একটি → পরাবৃত্ত।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_43",
+      "type": "single",
+      "question": "কোনো গতিশীল বস্তুর গতিশক্তি E_k এবং ভরবেগ P হলে, P বনাম √(E_k) লেখচিত্রটি কেমন হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সরলরেখা",
+        "b": "আয়তাকার অধিবৃত্ত",
+        "c": "উপবৃত্ত",
+        "d": "পরাবৃত্ত"
+      },
+      "answer": "a",
+      "explanation": "P = √(2m)·√(E_k) বলে P বনাম √(E_k) লেখচিত্রটি সরলরেখা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "কোনো গতিশীল বস্তুর গতিশক্তি E_k এবং ভরবেগ P হলে, P বনাম √(E_k) লেখচিত্রটি হবে → সরলরেখা।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_44",
+      "type": "single",
+      "question": "ক্ষমতা P, বল F ও বেগ v-এর মধ্যে সম্পর্ক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "P = v/F",
+        "b": "P = Fv",
+        "c": "P = Fv²",
+        "d": "P = F/v"
+      },
+      "answer": "b",
+      "explanation": "ক্ষমতা P = Fv।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "ক্ষমতা P, বল F ও বেগ v-এর মধ্যে সম্পর্ক হলো → P = Fv. [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_45",
+      "type": "single",
+      "question": "m ভরের বস্তুকে v বেগে ওপরে ওঠানো হচ্ছে। প্রযুক্ত ক্ষমতা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "mgv",
+        "b": "(1/2)mv²",
+        "c": "mv",
+        "d": "mg/v"
+      },
+      "answer": "a",
+      "explanation": "P = Fv = mgv।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "m ভরের বস্তুকে 'v' বেগে ওপরে ওঠানো হচ্ছে। প্রযুক্ত ক্ষমতা → mgv",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_46",
+      "type": "single",
+      "question": "20 ওয়াট ক্ষমতা বলতে কী বুঝায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1 সেকেন্ডে 20 জুল কাজ",
+        "b": "1 সেকেন্ডে 20 নিউটন বল",
+        "c": "20 সেকেন্ডে 1 জুল কাজ",
+        "d": "1 মিনিটে 20 জুল কাজ"
+      },
+      "answer": "a",
+      "explanation": "20 ওয়াট ক্ষমতা বলতে 1 সেকেন্ডে 20 জুল কাজ বুঝায়।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "20 ওয়াট ক্ষমতা বলতে বুঝায় → 1 সেকেন্ডে 20 জুল কাজ। [DAT: 21-22]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_47",
+      "type": "single",
+      "question": "15 ওয়াট (Watt) ক্ষমতা অর্থ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "15 J work in 1 sec",
+        "b": "15 J work in 1 min",
+        "c": "15 N force in 1 sec",
+        "d": "1 J work in 15 sec"
+      },
+      "answer": "a",
+      "explanation": "15 ওয়াট ক্ষমতা অর্থ 1 সেকেন্ডে 15 J কাজ (15 J work in 1 sec)।",
+      "exam_tags": [
+        "MAT: 20-21",
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "15 ওয়াট (Watt) ক্ষমতা অর্থ → 15 J work in 1 sec. [MAT: 20-21; DAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_48",
+      "type": "multiple_completion",
+      "question": "ক্ষমতার (Power) একক—",
+      "statements": [
+        "i. জুল/সেকেন্ড",
+        "ii. কিলোওয়াট-ঘণ্টা",
+        "iii. অশ্বশক্তি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ক্ষমতার একক জুল/সেকেন্ড, ওয়াট ও অশ্বশক্তি; কিলোওয়াট-ঘণ্টা শক্তির একক।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "Power এর একক → জুল/সেকেন্ড, ওয়াট, অশ্বশক্তি। [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_49",
+      "type": "single",
+      "question": "এক অশ্বক্ষমতা (Horse Power) সমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1000 W",
+        "b": "746 kW",
+        "c": "746 W",
+        "d": "550 W"
+      },
+      "answer": "c",
+      "explanation": "1 অশ্বক্ষমতা = 746 W।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "এক (১) অশ্বক্ষমতা (Horse Power) সমান → 746 W. [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_50",
+      "type": "multiple_completion",
+      "question": "শক্তির একক—",
+      "statements": [
+        "i. Js⁻¹",
+        "ii. Nm",
+        "iii. kgm²s⁻²"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "শক্তির একক Nm বা kgm²s⁻²; Js⁻¹ ক্ষমতার একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "শক্তির একক → Nm বা kgm²s⁻².",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_51",
+      "type": "single",
+      "question": "তীর নিক্ষেপের জন্য একটি বাঁকানো ধনুক কোন শক্তি ধারণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তাপশক্তি",
+        "b": "বিভবশক্তি",
+        "c": "শব্দশক্তি",
+        "d": "গতিশক্তি"
+      },
+      "answer": "b",
+      "explanation": "তীর নিক্ষেপের জন্য বাঁকানো ধনুক বিভবশক্তি ধারণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "তীর নিক্ষেপের জন্য একটি বাঁকানো ধনুক যে শক্তি ধারণ করে → বিভবশক্তি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_52",
+      "type": "single",
+      "question": "কোথায় আলোক শক্তি বিদ্যুৎ শক্তিতে রূপান্তরিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৈদ্যুতিক বাতিতে",
+        "b": "বৈদ্যুতিক মোটরে",
+        "c": "ফটো-ইলেকট্রিক কোষে",
+        "d": "সৌর চুল্লিতে"
+      },
+      "answer": "c",
+      "explanation": "ফটো-ইলেকট্রিক কোষে আলোক শক্তি বিদ্যুৎ শক্তিতে রূপান্তরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "আলোক শক্তি বিদ্যুৎ শক্তিতে রূপান্তরিত হয় → ফটো-ইলেকট্রিক কোষে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_53",
+      "type": "single",
+      "question": "কোন ক্ষেত্রে রাসায়নিক শক্তি তাপ শক্তিতে রূপান্তরিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্প্রিংকে সংকুচিত করলে",
+        "b": "সৌর চুল্লিতে রান্না করলে",
+        "c": "ফটো-ইলেকট্রিক কোষে আলো পড়লে",
+        "d": "কয়লা পোড়ালে"
+      },
+      "answer": "d",
+      "explanation": "কয়লা পোড়ালে রাসায়নিক শক্তি তাপ শক্তিতে রূপান্তরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "রাসায়নিক শক্তি তাপ শক্তিতে রূপান্তরিত হয় → কয়লা পোড়ালে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_54",
+      "type": "single",
+      "question": "কোনো বস্তুর উপর ক্রিয়ারত লব্ধি বল কর্তৃক কৃতকাজ বস্তুটির কোন রাশির পরিবর্তনের সমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিভবশক্তি",
+        "b": "ক্ষমতা",
+        "c": "গতিশক্তি",
+        "d": "ভরবেগ"
+      },
+      "answer": "c",
+      "explanation": "লব্ধি বল কর্তৃক কৃতকাজ বস্তুটির গতিশক্তির পরিবর্তনের সমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 12,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "কোন বস্তুর উপর ক্রিয়ারত লব্ধি বল কর্তৃক কৃতকাজ বস্তুটির → গতিশক্তির পরিবর্তনের সমান।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_55",
+      "type": "single",
+      "question": "মোটর দিয়ে পানি তুললে ছাদের উপরে রক্ষিত ট্যাংকিতে সঞ্চিত পানির শক্তি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাসায়নিক শক্তি",
+        "b": "তাপশক্তি",
+        "c": "স্থিতিশক্তি",
+        "d": "গতিশক্তি"
+      },
+      "answer": "c",
+      "explanation": "ছাদের ট্যাংকিতে সঞ্চিত পানির শক্তি স্থিতিশক্তি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "মোটর দিয়ে পানি তুললে ছাদের উপরে রক্ষিত ট্যাংকিতে সঞ্চিত পানির শক্তি → স্থিতিশক্তি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_56",
+      "type": "single",
+      "question": "অভিকর্ষীয় বিভব শক্তির ক্ষেত্রে প্রামাণ্য তল হিসেবে কোনটি বিবেচনা করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পৃথিবীর কেন্দ্র",
+        "b": "অসীম দূরের বিন্দু",
+        "c": "ভূপৃষ্ঠ",
+        "d": "খনির তলদেশ"
+      },
+      "answer": "c",
+      "explanation": "অভিকর্ষীয় বিভব শক্তির ক্ষেত্রে ভূপৃষ্ঠকে প্রামাণ্য তল ধরা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "অভিকর্ষীয় বিভব শক্তির ক্ষেত্রে প্রামাণ্য তল হিসেবে বিবেচনা করা হয় → ভূপৃষ্ঠ।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_57",
+      "type": "multiple_completion",
+      "question": "শক্তির নিত্যতার নীতির ব্যবহার—",
+      "statements": [
+        "i. ঘর্ষণ বলের ক্রিয়ায় যান্ত্রিক শক্তির সংরক্ষণ",
+        "ii. উৎক্ষিপ্ত বস্তুর সর্বোচ্চ উচ্চতা নির্ণয়",
+        "iii. সরল ছন্দিত গতির শক্তি নির্ণয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "উৎক্ষিপ্ত বস্তুর সর্বোচ্চ উচ্চতা ও সরল ছন্দিত গতির শক্তি নির্ণয়ে শক্তির নিত্যতার নীতি ব্যবহৃত হয়; অসংরক্ষণশীল (ঘর্ষণ) বলের ক্রিয়ায় যান্ত্রিক শক্তি সংরক্ষিত হয় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "শক্তির নিত্যতার নীতির ব্যবহার → উৎক্ষিপ্ত বস্তুর সর্বোচ্চ উচ্চতা, সরল ছন্দিত গতির শক্তি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_58",
+      "type": "single",
+      "question": "একটি দালান 10 তলা উঁচু যার প্রতিটি তলার উচ্চতা 4 m। একটি বস্তু দালানটির ছাদ থেকে নিচের দিকে পড়ে কিন্তু দ্বিতীয় তলায় আটকে যায়। বস্তুর মোট শক্তির পরিমাণ কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গতিশক্তি, স্থিতিশক্তি ও হারানো শক্তির সমষ্টি",
+        "b": "স্থিতিশক্তি ও হারানো শক্তির সমষ্টি",
+        "c": "শুধু গতিশক্তি ও স্থিতিশক্তির সমষ্টি",
+        "d": "গতিশক্তি ও হারানো শক্তির সমষ্টি"
+      },
+      "answer": "a",
+      "explanation": "বস্তুর মোট শক্তি হবে গতিশক্তি, স্থিতিশক্তি ও বস্তুর হারানো শক্তির সমষ্টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "একটি দালান 10 তলা উঁচু যার প্রতিটি তলার উচ্চতা 4 মিটার। একটি বস্তু দালানটির ছাদ থেকে নিচের দিকে পড়ে কিন্তু দ্বিতীয় তলায় আটকে যায়। বস্তুর মোট শক্তির পরিমাণ হবে → গতিশক্তি, স্থিতিশক্তি ও বস্তুর হারানো শক্তির সমষ্টি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_59",
+      "type": "single",
+      "question": "একটি পাথরকে উপরে উঠালে সর্বোচ্চ অবস্থানে কোন শক্তি শূন্য হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থিতিশক্তি",
+        "b": "মোট শক্তি",
+        "c": "যান্ত্রিক শক্তি",
+        "d": "গতিশক্তি"
+      },
+      "answer": "d",
+      "explanation": "সর্বোচ্চ অবস্থানে পাথরের বেগ শূন্য বলে গতিশক্তি শূন্য হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "একটি পাথরকে উপরে উঠালে সর্বোচ্চ অবস্থানে শূন্য হয় → গতিশক্তি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_60",
+      "type": "single",
+      "question": "অভিকর্ষ বলের প্রভাবে মুক্তভাবে পড়ন্ত বস্তু যতই নিচে নামে ততই কী ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থিতিশক্তি হ্রাস পায়",
+        "b": "স্থিতিশক্তি বৃদ্ধি পায়",
+        "c": "গতিশক্তি হ্রাস পায়",
+        "d": "মোট শক্তি হ্রাস পায়"
+      },
+      "answer": "a",
+      "explanation": "মুক্তভাবে পড়ন্ত বস্তু যতই নিচে নামে স্থিতিশক্তি ততই হ্রাস পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "অভিকর্ষ বলের প্রভাবে মুক্তভাবে পড়ন্ত বস্তু যতই নিচে নামে → স্থিতিশক্তি ততই হ্রাস পাবে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_61",
+      "type": "single",
+      "question": "m ভরের একটি বস্তু h উচ্চতা থেকে ভূমিতে এসে পড়ল। ভূমি স্পর্শ করার ঠিক পূর্ব মুহূর্তে বস্তুটির গতিশক্তি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শূন্য",
+        "b": "mgh",
+        "c": "(1/2)mgh",
+        "d": "2mgh"
+      },
+      "answer": "b",
+      "explanation": "ভূমি স্পর্শ করার ঠিক পূর্ব মুহূর্তে বস্তুর গতিশক্তি mgh।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "m ভরের একটি বস্তু h উচ্চতা থেকে ভূমিতে এসে পড়ল। ভূমি স্পর্শ করার ঠিক পূর্ব মুহূর্তে বস্তুটির গতিশক্তি → mgh.",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_62",
+      "type": "single",
+      "question": "সংকুচিত অবস্থায় স্প্রিং এর ভেতর কোন শক্তি সঞ্চিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চৌম্বক শক্তি",
+        "b": "তাপ শক্তি",
+        "c": "স্থিতি শক্তি",
+        "d": "গতি শক্তি"
+      },
+      "answer": "c",
+      "explanation": "সংকুচিত অবস্থায় স্প্রিং এর ভেতর স্থিতি শক্তি সঞ্চিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "সংকুচিত অবস্থায় স্প্রিং এর ভেতর সঞ্চিত থাকে → স্থিতি শক্তি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_63",
+      "type": "single",
+      "question": "কাজ-শক্তি উপপাদ্য অনুসারে বস্তুর উপর কৃতকাজ কোনটির সাথে সম্পর্কিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তাপশক্তি",
+        "b": "ভরবেগ",
+        "c": "ক্ষমতা",
+        "d": "গতিশক্তি"
+      },
+      "answer": "d",
+      "explanation": "কাজ-শক্তি উপপাদ্য অনুসারে বস্তুর উপর কৃতকাজ গতিশক্তির সাথে সম্পর্কিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "কাজ-শক্তি উপপাদ্য অনুসারে বস্তুর উপর কৃতকাজ → গতিশক্তির সাথে সম্পর্কিত।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_64",
+      "type": "single",
+      "question": "একটি ভারী বস্তু ও একটি হালকা বস্তুর গতিশক্তি সমান হলে তাদের ভরবেগ সম্পর্কে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হালকা বস্তুর ভরবেগ বেশি",
+        "b": "উভয়ের ভরবেগ শূন্য",
+        "c": "উভয়ের ভরবেগ সমান",
+        "d": "ভারী বস্তুর ভরবেগ বেশি"
+      },
+      "answer": "d",
+      "explanation": "p = √(2mE) বলে গতিশক্তি সমান হলে ভারী বস্তুর ভরবেগ বেশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "একটি ভারী বস্তু ও একটি হালকা বস্তুর গতিশক্তি সমান, ভরবেগ বেশি → ভারী বস্তুর।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_65",
+      "type": "single",
+      "question": "কোনো যন্ত্র থেকে প্রাপ্ত কাজ ঐ যন্ত্রকে কর্মক্ষম করার জন্য সরবরাহকৃত শক্তির তুলনায় কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমান",
+        "b": "দ্বিগুণ",
+        "c": "কম",
+        "d": "বেশি"
+      },
+      "answer": "c",
+      "explanation": "যন্ত্র থেকে প্রাপ্ত কাজ সরবরাহকৃত শক্তির তুলনায় কম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "কোন যন্ত্র বা বস্তু থেকে যে কাজ পাই, তা ঐ যন্ত্র বা বস্তুকে কর্মক্ষম করার জন্য সরবরাহকৃত শক্তির তুলনায় → কম।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_66",
+      "type": "multiple_completion",
+      "question": "অসংরক্ষণশীল বল—",
+      "statements": [
+        "i. সান্দ্র বল",
+        "ii. ঘর্ষণ বল",
+        "iii. অভিকর্ষীয় বল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সান্দ্র বল ও ঘর্ষণ বল অসংরক্ষণশীল বল; অভিকর্ষীয় বল সংরক্ষণশীল।",
+      "exam_tags": [
+        "MAT: 24-25",
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "অসংরক্ষণশীল বল → সান্দ্র বল, ঘর্ষণ বল। [MAT: 24-25, 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_67",
+      "type": "multiple_completion",
+      "question": "সংরক্ষণশীল বলের উদাহরণ—",
+      "statements": [
+        "i. বৈদ্যুতিক বল",
+        "ii. সান্দ্র বল",
+        "iii. অভিকর্ষীয় বল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "অভিকর্ষীয় বল ও বৈদ্যুতিক বল সংরক্ষণশীল বল; সান্দ্র বল অসংরক্ষণশীল।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "সংরক্ষণশীল বলের উদাহরণ → অভিকর্ষীয় বল, বৈদ্যুতিক বল। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_68",
+      "type": "single",
+      "question": "অসংরক্ষণশীল বলের মান কিসের উপর নির্ভর করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আদি ও শেষ অবস্থানের উপর",
+        "b": "বস্তুর আয়তনের উপর",
+        "c": "পথের উপর",
+        "d": "শুধু আদি অবস্থানের উপর"
+      },
+      "answer": "c",
+      "explanation": "অসংরক্ষণশীল বলের মান পথের উপর নির্ভর করে।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "অসংরক্ষণশীল বলের মান নির্ভর করে → পথের উপর। [MAT: 16-17]",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_69",
+      "type": "multiple_completion",
+      "question": "সংরক্ষণশীল বলের ক্ষেত্রে কৃত কাজ—",
+      "statements": [
+        "i. আদি অবস্থানের উপর নির্ভর করে",
+        "ii. শেষ অবস্থানের উপর নির্ভর করে",
+        "iii. গতিপথের উপর নির্ভর করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সংরক্ষণশীল বলের ক্ষেত্রে কাজ আদি ও শেষ অবস্থানের উপর নির্ভর করে, পথের উপর নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "সংরক্ষণশীল বলের ক্ষেত্রে → আদি ও শেষ অবস্থানের উপর নির্ভর করে, পথের উপর নয়।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_70",
+      "type": "single",
+      "question": "অসংরক্ষণশীল বলের ক্রিয়ায় যান্ত্রিক শক্তির নিত্যতা—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সংরক্ষিত হয়",
+        "b": "শুধু পূর্ণ চক্রে সংরক্ষিত হয়",
+        "c": "শুধু অনুভূমিক গতিতে সংরক্ষিত হয়",
+        "d": "সংরক্ষিত হয় না"
+      },
+      "answer": "d",
+      "explanation": "অসংরক্ষণশীল বলের ক্রিয়ায় যান্ত্রিক শক্তির নিত্যতা সংরক্ষিত হয় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "অসংরক্ষণশীল বলের ক্রিয়ায় → যান্ত্রিক শক্তির নিত্যতা সংরক্ষিত হয় না।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_71",
+      "type": "single",
+      "question": "নিউক্লিয়ার বিদ্যুৎকেন্দ্রে শক্তি রূপান্তরের সঠিক ক্রম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউক্লিয়ার শক্তি → বিদ্যুৎ শক্তি → তাপশক্তি → যান্ত্রিক শক্তি",
+        "b": "নিউক্লিয়ার শক্তি → তাপশক্তি → যান্ত্রিক শক্তি → বিদ্যুৎ শক্তি",
+        "c": "নিউক্লিয়ার শক্তি → তাপশক্তি → বিদ্যুৎ শক্তি → যান্ত্রিক শক্তি",
+        "d": "নিউক্লিয়ার শক্তি → যান্ত্রিক শক্তি → তাপশক্তি → বিদ্যুৎ শক্তি"
+      },
+      "answer": "b",
+      "explanation": "নিউক্লিয়ার বিদ্যুৎকেন্দ্রে শক্তি রূপান্তরের ক্রম: নিউক্লিয়ার শক্তি → তাপশক্তি → যান্ত্রিক শক্তি → বিদ্যুৎ শক্তি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "নিউক্লিয়ার বিদ্যুৎকেন্দ্রে শক্তি রূপান্তরের ক্রম → নিউক্লিয়ার শক্তি → তাপশক্তি → যান্ত্রিক শক্তি → বিদ্যুৎ শক্তি।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_72",
+      "type": "single",
+      "question": "কোনো বস্তুর স্থিতিশক্তি কি ঋণাত্মক হতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হ্যাঁ, খনির ভেতরে",
+        "b": "না, কখনোই নয়",
+        "c": "হ্যাঁ, ভূপৃষ্ঠে",
+        "d": "হ্যাঁ, পাহাড়ের চূড়ায়"
+      },
+      "answer": "a",
+      "explanation": "ভূপৃষ্ঠকে প্রামাণ্য তল ধরলে খনির ভেতরে বস্তুর স্থিতিশক্তি ঋণাত্মক হতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "কোন বস্তুর স্থিতিশক্তি কি ঋণাত্মক হতে পারে → হ্যাঁ, খনির ভেতরে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_73",
+      "type": "single",
+      "question": "বল ও বলের দিকে বস্তুর সরণের মধ্যবর্তী কোণ 0° হয় কখন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যখন বস্তুর সরণ শূন্য হয়",
+        "b": "যখন বল ও সরণ বিপরীত দিকে ক্রিয়া করে",
+        "c": "যখন বল ও সরণ একই দিকে ক্রিয়া করে",
+        "d": "যখন বল ও সরণ পরস্পর লম্ব হয়"
+      },
+      "answer": "c",
+      "explanation": "বল ও সরণ একই দিকে ক্রিয়া করলে এদের মধ্যবর্তী কোণ 0° হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "বল ও বলের দিকে বস্তুর সরণের মধ্যবর্তী কোণ 0° হয় → যখন বল ও সরণ একই দিকে ক্রিয়া করে।",
+        "section": "রেফারেন্স বুক (ইসহাক স্যার)",
+        "author": "ইসহাক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_74",
+      "type": "single",
+      "question": "20 kg-m কে জুলে প্রকাশ করলে কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2.04 J",
+        "b": "200 J",
+        "c": "196 J",
+        "d": "1960 J"
+      },
+      "answer": "c",
+      "explanation": "1 kg-m = 9.8 J; ∴ 20 kg-m = 20 × 9.8 = 196 J।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "20 kg-m কে joule-এ → 196 J.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_75",
+      "type": "single",
+      "question": "CGS পদ্ধতিতে কাজের অভিকর্ষীয় একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "kg-m",
+        "b": "gm-cm",
+        "c": "gm-wt",
+        "d": "erg"
+      },
+      "answer": "b",
+      "explanation": "CGS পদ্ধতিতে কাজের অভিকর্ষীয় একক gm-cm।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "CGS পদ্ধতিতে কাজের অভিকর্ষীয় একক → gm-cm.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_76",
+      "type": "single",
+      "question": "1 J সমান কত erg?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁶ erg",
+        "b": "10⁻⁷ erg",
+        "c": "10⁷ erg",
+        "d": "10⁹ erg"
+      },
+      "answer": "c",
+      "explanation": "1 J = 10⁷ erg।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "1J সমান → 10⁷ erg.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_77",
+      "type": "single",
+      "question": "1 erg সমান কত জুল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻⁵ J",
+        "b": "10⁻³ J",
+        "c": "10⁷ J",
+        "d": "10⁻⁷ J"
+      },
+      "answer": "d",
+      "explanation": "1 erg = 10⁻⁷ J।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "1 erg সমান → 10⁻⁷ J.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_78",
+      "type": "single",
+      "question": "ঘর্ষণ বল দ্বারা কৃতকাজ কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধনাত্মক",
+        "b": "ঋণাত্মক",
+        "c": "শূন্য",
+        "d": "সর্বোচ্চ"
+      },
+      "answer": "b",
+      "explanation": "ঘর্ষণ বল দ্বারা কৃতকাজ ঋণাত্মক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "ঘর্ষণ বল দ্বারা কৃতকাজ → ঋনাত্মক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_79",
+      "type": "single",
+      "question": "1 erg সমান কত milli joule?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10⁻⁴ milli joule",
+        "b": "10⁻¹⁰ milli joule",
+        "c": "10⁻⁷ milli joule",
+        "d": "10⁴ milli joule"
+      },
+      "answer": "a",
+      "explanation": "1 erg = 10⁻⁷ J = 10⁻⁷ × 10³ mJ = 10⁻⁴ milli joule।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "1 erg সমান → 10⁻⁴ milli joule.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_80",
+      "type": "single",
+      "question": "MKS পদ্ধতিতে কাজের অভিকর্ষীয় একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "N-m",
+        "b": "gm-cm",
+        "c": "kg-wt",
+        "d": "kg-m"
+      },
+      "answer": "d",
+      "explanation": "MKS পদ্ধতিতে কাজের অভিকর্ষীয় একক kg-m।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "MKS পদ্ধতিতে কাজের অভিকর্ষীয় একক → kg-m.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_81",
+      "type": "single",
+      "question": "সমআয়তনের একটি লৌহগোলক ও একটি টেনিস বলের ভরবেগ সমান হলে কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লৌহগোলকের গতিশক্তি বেশি",
+        "b": "উভয়ের গতিশক্তি সমান",
+        "c": "উভয়ের গতিশক্তি শূন্য",
+        "d": "টেনিস বলের গতিশক্তি বেশি"
+      },
+      "answer": "d",
+      "explanation": "E = p²/(2m); ভরবেগ সমান হলে কম ভরের টেনিস বলের গতিশক্তি বেশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "সমআয়তনের একটি লৌহগোলক ও একটি টেনিস বলের ভরবেগ সমান হলে → টেনিস বলের গতিশক্তি বেশি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_82",
+      "type": "single",
+      "question": "বিদ্যুৎ শক্তির হিসাব-নিকাশের সময় শক্তির কোন এককটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কিলোওয়াট-ঘণ্টা (kWh)",
+        "b": "কিলোওয়াট (kW)",
+        "c": "অশ্বক্ষমতা (HP)",
+        "d": "ইলেকট্রন ভোল্ট (eV)"
+      },
+      "answer": "a",
+      "explanation": "বিদ্যুৎ শক্তির হিসাব-নিকাশে কিলোওয়াট-ঘণ্টা (kWh) একক ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "বিদ্যুৎ শক্তির হিসাব-নিকাশের সময় শক্তির যে এককটি ব্যবহৃত হয় → কিলোওয়াট-ঘণ্টা (kWh).",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_83",
+      "type": "single",
+      "question": "1 kW সমান কত অশ্বক্ষমতা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.34 অশ্বক্ষমতা",
+        "b": "13.4 অশ্বক্ষমতা",
+        "c": "7.46 অশ্বক্ষমতা",
+        "d": "0.746 অশ্বক্ষমতা"
+      },
+      "answer": "a",
+      "explanation": "1 kW = 1.34 অশ্বক্ষমতা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "1 kW সমান → 1.34 অশ্বক্ষমতা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (তপন স্যার)",
+        "author": "তপন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_84",
+      "type": "single",
+      "question": "CGS পদ্ধতিতে কাজের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "dyne",
+        "b": "erg",
+        "c": "জুল",
+        "d": "ওয়াট"
+      },
+      "answer": "b",
+      "explanation": "CGS পদ্ধতিতে কাজের একক erg।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "CGS পদ্ধতিতে কাজের একক → erg.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_85",
+      "type": "single",
+      "question": "ইলেকট্রন ভোল্ট কোন রাশির একক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বল",
+        "b": "ক্ষমতা",
+        "c": "কাজ",
+        "d": "বিভব পার্থক্য"
+      },
+      "answer": "c",
+      "explanation": "ইলেকট্রন ভোল্ট কাজের একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "ইলেকট্রন ভোল্ট → কাজের একক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (প্রামাণিক স্যার)",
+        "author": "প্রামাণিক স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_86",
+      "type": "single",
+      "question": "20 kg ভরের একজন ব্যক্তি 25 cm উঁচু মোট 20টি সিঁড়ি 10 s এ উঠলেন। তার সম্পাদিত কাজের পরিমাণ কত? (g = 9.8 ms⁻²)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "98 J",
+        "b": "49 J",
+        "c": "98000 J",
+        "d": "980 J"
+      },
+      "answer": "d",
+      "explanation": "W = Fs = mgs = 20 × 9.8 × (0.25 × 20) = 20 × 9.8 × 5 = 980 J।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "সিরাজ সাহেবের ভর 20 কেজি। তিনি 25 সেন্টিমিটার উঁচু মোট 20 টি সিঁড়ি 10 সেকেন্ডে উঠলে তার সম্পাদিত কাজের পরিমাণ → W = Fs = mgs = 20 × 9.8 × 0.25 × 20 = 980 J [MAT: 19-20]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_87",
+      "type": "single",
+      "question": "2 N বল কোনো বস্তুর সরণের দিকের সাথে 60° কোণ উৎপন্ন করে এবং বস্তুটি 5 m দূরে সরে যায়। কাজের পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2.5 J",
+        "b": "5 J",
+        "c": "8.66 J",
+        "d": "10 J"
+      },
+      "answer": "b",
+      "explanation": "W = Fs cosθ = 2 N × 5 m × cos60° = 10 × 0.5 = 5 J।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "2N বল কোনো নির্দিষ্ট ভরের দিকের সাথে 60° কোণ উৎপন্ন করে বস্তুটি 5m দূরে সরে গেলে কাজের পরিমাণ → W = Fscosθ = 2N × 5m × cos60° = 5 J.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_88",
+      "type": "single",
+      "question": "একটি ক্রেন দ্বারা 220 kg ভরের একটি বোঝা 0.1 ms⁻¹ ধ্রুববেগে উঠানো হলে তার প্রয়োগকৃত ক্ষমতা কত? (g = 9.8 ms⁻²)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "215.6 W",
+        "b": "22 W",
+        "c": "21.56 W",
+        "d": "2156 W"
+      },
+      "answer": "a",
+      "explanation": "P = Fv = mgv = 220 × 9.8 × 0.1 = 215.6 W।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "একটি ক্রেন দ্বারা 220 কেজি ভরের একটি বোঝা 0.1ms⁻¹ ধ্রুববেগে উঠানো হলে, (g = 9.8 ms⁻²) তার প্রয়োগকৃত ক্ষমতা হলো → P = Fv = mgv = 220 × 9.8 × 0.1 = 215.6 W. [MAT: 25-26]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_89",
+      "type": "single",
+      "question": "কোনো স্প্রিংকে 2 cm প্রসারিত করলে সঞ্চিত বিভবশক্তি U হয়। একে 10 cm প্রসারিত করলে সঞ্চিত বিভবশক্তি কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10U",
+        "b": "125U",
+        "c": "5U",
+        "d": "25U"
+      },
+      "answer": "d",
+      "explanation": "E_p = (1/2)kx² ∴ E_p ∝ x²; x'/x = 10/2 = 5 ∴ সঞ্চিত শক্তি হবে 5² = 25 গুণ, অর্থাৎ 25U।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "কোন স্প্রিংকে 2 cm প্রসারিত করলে সঞ্চিত বিভবশক্তি U এটিকে 10 cm প্রসারিত করলে সঞ্চিত বিভবশক্তি → E_p = (1/2)kx² ∴ E_p ∝ x²; x'/x = 10/2 ∴ সরণ পূর্বের 5 গুণ হয় ∴ সঞ্চিত শক্তি হবে 5² = 25 গুণ ∴ E'_p = 25E_p.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_90",
+      "type": "single",
+      "question": "50 kg ভরের একটি বস্তুর ভরবেগ 50 kgms⁻¹ হলে এর গতিশক্তি কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1250 J",
+        "b": "50 J",
+        "c": "2500 J",
+        "d": "25 J"
+      },
+      "answer": "d",
+      "explanation": "E_k = p²/(2m) = (50)²/(2 × 50) = 2500/100 = 25 J।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "50 kg ভরের একটি বস্তুর ভরবেগ 50 kgms⁻¹ হলে এর গতিশক্তি হবে → E_k = p²/(2m) = (50)²/(2×50) = 25 J. [MAT: 17-18]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_91",
+      "type": "single",
+      "question": "m ও 3m ভরের দুটি বস্তুর গতিশক্তির অনুপাত 2 : 1 হলে তাদের রৈখিক ভরবেগের অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2 : 3",
+        "b": "√6 : 1",
+        "c": "√2 : √3",
+        "d": "√3 : √2"
+      },
+      "answer": "c",
+      "explanation": "E_k₁ : E_k₂ = 2 : 1 ⇒ p₁²/(2m) × (2 × 3m)/p₂² = 2/1 ⇒ p₁²/p₂² = 2/3 ⇒ p₁ : p₂ = √2 : √3।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "m ও 3m ভরের দুটি বস্তুর গতিশক্তির অনুপাত 2 : 1 হলে তাদের রৈখিক ভরবেগের অনুপাত → E_k₁ : E_k₂ = 2 : 1 ⇒ p₁²/(2m₁) : p₂²/(2m₂) = 2 : 1 ⇒ p₁²/(2m) × (2×3m)/p₂² = 2/1 ⇒ p₁²/p₂² = 2/3 ⇒ p₁ : p₂ = √2 : √3.",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_92",
+      "type": "single",
+      "question": "রাইফেলের একটি গুলি কেবল একটি তক্তাকে ভেদ করতে পারে। গুলির বেগ তিনগুণ করা হলে কয়টি তক্তা ভেদ করতে পারবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3 টি",
+        "b": "6 টি",
+        "c": "27 টি",
+        "d": "9 টি"
+      },
+      "answer": "d",
+      "explanation": "গতিশক্তি ∝ v²; বেগ তিনগুণ হলে গতিশক্তি (3)² = 9 গুণ ∴ 9 টি তক্তা ভেদ করতে পারবে।",
+      "exam_tags": [
+        "MAT: 08-09"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "রাইফেলের গুলি কেবল একটি তক্তাকে ভেদ করতে পারে। গুলির বেগ তিনগুণ করা হলে ভেদ করতে পারবে → (3)² = 9 ∴ 9 টি তক্তা। [MAT: 08-09]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_93",
+      "type": "single",
+      "question": "2 kg ভরের একটি বস্তু 10 m উচ্চতা থেকে পড়লে ভূমি স্পর্শ করার পূর্ব মুহূর্তে এর গতিশক্তি কত হবে? (g = 9.8 ms⁻²)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "19.6 J",
+        "b": "98 J",
+        "c": "196 J",
+        "d": "392 J"
+      },
+      "answer": "c",
+      "explanation": "ভূমি স্পর্শ করার পূর্ব মুহূর্তে গতিশক্তি আদি বিভবশক্তির সমান: E_k = mgh = 2 × 9.8 × 10 = 196 J।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "একটি 2 কেজি ভরের বস্তু 10 মিটার উচ্চতা থেকে পড়লে, ভূমি স্পর্শ করার পূর্ব মুহূর্তে এর গতিশক্তি হবে → mgh = (2 × 9.8 × 10)J = 196 J. [MAT: 20-21] (যেহেতু ভূমি স্পর্শ করার পূর্ব মুহূর্তে বস্তুটির গতিশক্তি এর বিভবশক্তির সমান হয়, সুতরাং গতিশক্তির মান হবে mgh)",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_94",
+      "type": "single",
+      "question": "30 m উচ্চতা থেকে একটি বস্তুকে বিনা বাধায় পড়তে দিলে সর্বোচ্চ বিন্দু হতে কত নিচে এর গতিশক্তি বিভবশক্তির দ্বিগুণ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "20 m",
+        "b": "25 m",
+        "c": "15 m",
+        "d": "10 m"
+      },
+      "answer": "a",
+      "explanation": "ভূমি হতে x উচ্চতায় E_k = 2E_p ⇒ (1/2)mv² = 2mgx; v² = 2g(30 − x) ⇒ (1/2) × m × 2g × (30 − x) = 2mgx ⇒ 3x = 30 ∴ x = 10 m; সর্বোচ্চ বিন্দু হতে (30 − 10) = 20 m নিচে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "30 m উচ্চতা থেকে একটি বস্তুকে বিনা বাধায় পড়তে দিলে এর গতিশক্তি বিভবশক্তির দ্বিগুণ হবে → E_k = 2E_p ⇒ (1/2) × mv² = 2mgx ⇒ (1/2) × m × 2g × (30 - x) = 2 mgx [v² = 2g(30 - x)] ⇒ 3x = 30 ∴ x = 10 ∴ সর্বোচ্চ বিন্দু হতে (30 - x) = (30 - 10) = 20 m নিচে।",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_95",
+      "type": "single",
+      "question": "100 kg ভরের একটি পাথরকে ক্রেনের সাহায্যে 0.1 ms⁻¹ বেগে ছাদের ওপর ওঠালে ক্রেনের ক্ষমতা কত? (g = 9.8 ms⁻²)",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10 W",
+        "b": "9.8 W",
+        "c": "98 W",
+        "d": "980 W"
+      },
+      "answer": "c",
+      "explanation": "P = W/t = Fs/t = Fv = mgv = 100 × 9.8 × 0.1 = 98 W।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "100 kg ভরের একটি পাথরকে ক্রেনের সাহায্যে 0.1 ms⁻¹ বেগে ছাদের ওপর ওঠালে ক্রেনের ক্ষমতা → P = W/t = Fs/t = Fv = mgv = 100 × 9.8 × 0.1 = 98 W. [DAT: 17-18]",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_96",
+      "type": "single",
+      "question": "একটি বস্তুর ভর ও বেগ উভয়ই 4 গুণ করলে এর গতিশক্তি কত গুণ হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "8 গুণ",
+        "b": "32 গুণ",
+        "c": "16 গুণ",
+        "d": "64 গুণ"
+      },
+      "answer": "d",
+      "explanation": "E₂/E₁ = ((1/2)m₂v₂²)/((1/2)m₁v₁²) = 4 × 4² = 64 গুণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 13,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "একটি বস্তুর ভর ও বেগ উভয়ই 4 গুণ করলে এর গতিশক্তি হবে → E₂/E₁ = ((1/2)m₂v₂²)/((1/2)m₁v₁²) = 4 × 4² = 64 গুণ।",
+        "section": "গাণিতিক সমস্যাবলি",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_97",
+      "type": "single",
+      "question": "স্প্রিং ধ্রুবকের মান স্প্রিং-এর দৈর্ঘ্যের সাথে কীরূপ সম্পর্কিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমানুপাতিক",
+        "b": "বর্গের ব্যাস্তানুপাতিক",
+        "c": "বর্গের সমানুপাতিক",
+        "d": "ব্যাস্তানুপাতিক"
+      },
+      "answer": "d",
+      "explanation": "স্প্রিং ধ্রুবকের মান এর দৈর্ঘ্যের ব্যাস্তানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "স্প্রিং-এর দৈর্ঘ্যের ওপর অর্থাৎ স্প্রিং ধ্রুবকের মান এর দৈর্ঘ্যের → ব্যাস্তানুপাতিক।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_98",
+      "type": "multiple_completion",
+      "question": "স্প্রিং ধ্রুবক নির্ভর করে—",
+      "statements": [
+        "i. জ্যামিতিক গঠনের ওপর",
+        "ii. পদার্থের স্থিতিস্থাপকতার ওপর",
+        "iii. স্প্রিংয়ে ঝুলানো বস্তুর ভরের ওপর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "স্প্রিং ধ্রুবক জ্যামিতিক গঠন এবং পদার্থের স্থিতিস্থাপকতার ওপর নির্ভর করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "স্প্রিং ধ্রুবক নির্ভর করে → জ্যামিতিক গঠন এবং পদার্থের স্থিতিস্থাপকতার ওপর।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_99",
+      "type": "single",
+      "question": "একটি স্প্রিংকে কেটে সমান দুই টুকরা করলে প্রত্যেক টুকরার স্প্রিং ধ্রুবকের মান আদি মানের কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চারগুণ",
+        "b": "অর্ধেক",
+        "c": "সমান",
+        "d": "দ্বিগুণ"
+      },
+      "answer": "d",
+      "explanation": "স্প্রিং ধ্রুবক দৈর্ঘ্যের ব্যাস্তানুপাতিক; সমান দুই টুকরা করলে প্রত্যেক টুকরার স্প্রিং ধ্রুবক দ্বিগুণ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "একটি স্প্রিংকে কেটে সমান দুই টুকরা করলে প্রত্যেক টুকরার স্প্রিং ধ্রুবকের মান এর আদি মানের → দ্বিগুণ হবে।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_100",
+      "type": "single",
+      "question": "পৃথিবীর কেন্দ্রমুখী বলই কোন বল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থিতিস্থাপক বল",
+        "b": "অভিকর্ষ বল",
+        "c": "চৌম্বক বল",
+        "d": "ঘর্ষণ বল"
+      },
+      "answer": "b",
+      "explanation": "পৃথিবীর কেন্দ্রমুখী বলই অভিকর্ষ বল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "পৃথিবীর কেন্দ্রমুখী বলই → অভিকর্ষ বল।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_101",
+      "type": "single",
+      "question": "অভিকর্ষ বল দূরত্বের সাথে কীরূপ সম্পর্কিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দূরত্বের সমানুপাতিক",
+        "b": "দূরত্বের ব্যাস্তানুপাতিক",
+        "c": "দূরত্বের বর্গের ব্যাস্তানুপাতিক",
+        "d": "দূরত্বের বর্গের সমানুপাতিক"
+      },
+      "answer": "c",
+      "explanation": "অভিকর্ষ বল দূরত্বের বর্গের ব্যাস্তানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "অভিকর্ষ বল দূরত্বের বর্গের → ব্যাস্তানুপাতিক।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_102",
+      "type": "single",
+      "question": "মহাকর্ষ বল দ্বারা কৃত কাজ সর্বদা কেমন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সর্বোচ্চ",
+        "b": "ঋণাত্মক",
+        "c": "শূন্য",
+        "d": "ধনাত্মক"
+      },
+      "answer": "b",
+      "explanation": "মহাকর্ষ বল দ্বারা কৃত কাজ সর্বদা ঋণাত্মক হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "মহাকর্ষ বল দ্বারা কৃত কাজ সর্বদা → ঋণাত্মক হয়।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_103",
+      "type": "single",
+      "question": "m ভরের কোনো বস্তুকণাকে ভূমি থেকে পৃথিবীর ব্যাসার্ধের দ্বিগুণ (2R) উচ্চতায় উত্তোলন করলে কৃত কাজ কত হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "mgR/3",
+        "b": "2mgR/3",
+        "c": "3mgR/2",
+        "d": "mgR"
+      },
+      "answer": "b",
+      "explanation": "m ভরের বস্তুকণাকে ভূমি থেকে 2R উচ্চতায় উত্তোলন করলে কৃত কাজ 2mgR/3।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "m ভরের কোনো বস্তুকণাকে ভূমি থেকে 2R (পৃথিবীর ব্যাসার্ধের দ্বিগুণ হবে) উচ্চতায় উত্তোলন করলে কৃত কাজ হবে → 2mgR/3.",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_104",
+      "type": "single",
+      "question": "স্থিতিস্থাপক বলের বিপক্ষে সরণের মান দ্বিগুণ করলে কৃত কাজ কত বৃদ্ধি পাবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "200%",
+        "b": "300%",
+        "c": "100%",
+        "d": "400%"
+      },
+      "answer": "b",
+      "explanation": "W = (1/2)kx² ∴ W ∝ x²; সরণ দ্বিগুণ হলে কাজ 4 গুণ হয়, অর্থাৎ বৃদ্ধি 300%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "স্থিতিস্থাপক বলের বিপক্ষে সরণের মান দ্বিগুণ করলে কৃত কাজ বৃদ্ধি পাবে → 300%.",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_105",
+      "type": "single",
+      "question": "একটি পূর্ণ চক্রে সংরক্ষণশীল বল দ্বারা কৃত কাজ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঋণাত্মক",
+        "b": "শূন্য",
+        "c": "সর্বোচ্চ",
+        "d": "ধনাত্মক"
+      },
+      "answer": "b",
+      "explanation": "একটি পূর্ণ চক্রে সংরক্ষণশীল বল দ্বারা কৃত কাজ শূন্য হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "একটি পূর্ণ চক্রে সংরক্ষণশীল বল দ্বারা কৃত কাজ → শূন্য হয়।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_106",
+      "type": "multiple_completion",
+      "question": "সংরক্ষণশীল বল—",
+      "statements": [
+        "i. বায়ুর বাধা",
+        "ii. চৌম্বক বল",
+        "iii. স্প্রিংয়ে প্রত্যাবর্তী বল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "অভিকর্ষ বল, তড়িৎ বল, চৌম্বক বল ও স্প্রিংয়ে প্রত্যাবর্তী বল সংরক্ষণশীল; বায়ুর বাধা অসংরক্ষণশীল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "অভিকর্ষ বল, তড়িৎ বল, চৌম্বক বল, স্প্রিংয়ে প্রত্যাবর্তী বল → সংরক্ষণশীল বল।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_107",
+      "type": "multiple_completion",
+      "question": "অসংরক্ষণশীল বল—",
+      "statements": [
+        "i. বায়ুর বাধা",
+        "ii. তড়িৎ বল",
+        "iii. সবল নিউক্লীয় বল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "বায়ুর বাধা, ঘর্ষণ বল, সান্দ্র বল, দুর্বল ও সবল নিউক্লীয় বল অসংরক্ষণশীল; তড়িৎ বল সংরক্ষণশীল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "বায়ুর বাধা, ঘর্ষণ বল, সান্দ্র বল, দুর্বল ও সবল নিউক্লীয় বল → অসংরক্ষণশীল বল।",
+        "section": "আপডেট ইনফো (ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "ইসহাক স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_T01",
+      "type": "multiple_completion",
+      "question": "কাজ, ক্ষমতা, শক্তি, স্প্রিং ধ্রুবক ও কর্মদক্ষতা সম্পর্কে—",
+      "statements": [
+        "i. এরা প্রত্যেকে স্কেলার রাশি",
+        "ii. কর্মদক্ষতার একক ও মাত্রা নেই",
+        "iii. স্প্রিং ধ্রুবকের একক ও মাত্রা নেই"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "কাজ, ক্ষমতা, শক্তি, স্প্রিং ধ্রুবক ও কর্মদক্ষতা স্কেলার রাশি; এদের মধ্যে কেবল কর্মদক্ষতার একক ও মাত্রা নেই।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "কাজ, ক্ষমতা, শক্তি, স্প্রিং ধ্রুবক, কর্মদক্ষতা → স্কেলার রাশি; এদের মধ্যে কর্মদক্ষতার একক ও মাত্রা নেই।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_T02",
+      "type": "multiple_completion",
+      "question": "কৃতকাজ সম্পর্কে—",
+      "statements": [
+        "i. স্থিতিস্থাপক বল দ্বারা কৃতকাজ সরণের বর্গের সমানুপাতিক",
+        "ii. অভিকর্ষ বল দ্বারা কৃতকাজ সরণের বর্গের সমানুপাতিক",
+        "iii. ঘূর্ণন বল দ্বারা কৃতকাজ কৌণিক সরণের সমানুপাতিক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "স্থিতিস্থাপক বল দ্বারা কৃতকাজ W ∝ x²; অভিকর্ষ বল দ্বারা কৃতকাজ W ∝ h (সরণের সমানুপাতিক); স্বাভাবিক কৃতকাজও সরণের সমানুপাতিক; ঘূর্ণন বল দ্বারা কৃতকাজ কৌণিক সরণের সমানুপাতিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "চার 'সমানুপাতিক' এর প্যাঁচঃ 1. স্থিতিস্থাপক বল দ্বারা কৃতকাজ সরণের বর্গের সমানুপাতিক W ∝ x². 2. অভিকর্ষ বল দ্বারা কৃতকাজ সরণের সমানুপাতিক W ∝ h. 3. স্বাভাবিক কৃতকাজও সরণের সমানুপাতিক। 4. ঘূর্ণন বল দ্বারা কৃতকাজ কৌণিক সরণের সমানুপাতিক।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_T03",
+      "type": "single",
+      "question": "ঋণাত্মক কাজের ফলে বস্তুর শক্তির কী পরিবর্তন ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গতিশক্তি হ্রাস পায়, স্থিতিশক্তি বৃদ্ধি পায়",
+        "b": "গতিশক্তি বৃদ্ধি পায়, স্থিতিশক্তি হ্রাস পায়",
+        "c": "গতিশক্তি ও স্থিতিশক্তি উভয়ই হ্রাস পায়",
+        "d": "গতিশক্তি ও স্থিতিশক্তি উভয়ই বৃদ্ধি পায়"
+      },
+      "answer": "a",
+      "explanation": "ধনাত্মক কাজের ফলে গতিশক্তি বৃদ্ধি পায় ও স্থিতিশক্তি হ্রাস পায়; অন্যদিকে ঋণাত্মক কাজের ফলে গতিশক্তি হ্রাস পায় ও স্থিতিশক্তি বৃদ্ধি পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "ধনাত্মক কাজের ফলে গতিশক্তি বৃদ্ধি পায়, স্থিতিশক্তি হ্রাস পায়। অন্যদিকে ঋণাত্মক কাজের ফলে গতিশক্তি হ্রাস পায়, স্থিতিশক্তি বৃদ্ধি পায়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "physics_paper1_ch05_T04",
+      "type": "multiple_completion",
+      "question": "উলম্বভাবে নিক্ষিপ্ত বস্তুর ক্ষেত্রে—",
+      "statements": [
+        "i. সর্বোচ্চ উচ্চতায় E_k = 0",
+        "ii. ভূমি স্পর্শ করার পূর্ব মুহূর্তে E_p সর্বোচ্চ",
+        "iii. সকল অবস্থানে মোট শক্তির পরিমাণ সমান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সর্বোচ্চ উচ্চতায় E_k = 0, E_p সর্বোচ্চ; ভূমি স্পর্শ করার পূর্ব মুহূর্তে E_p = 0, E_k সর্বোচ্চ; তবে সকল ক্ষেত্রে মোট শক্তি সমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "MEDI Physic .pdf",
+        "page": 14,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "উলম্বভাবে নিক্ষিপ্ত বস্তুর সর্বোচ্চ উচ্চতায় E_k = 0, E_p সর্বোচ্চ; আর ভূমি স্পর্শ করার পূর্ব মুহূর্তে E_p = 0, E_k সর্বোচ্চ। তবে সকল ক্ষেত্রে মোট শক্তির পরিমাণ সমান।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}
