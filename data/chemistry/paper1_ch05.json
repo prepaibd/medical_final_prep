@@ -1,0 +1,5304 @@
+{
+  "chapter_id": "paper1_ch05",
+  "subject_id": "chemistry",
+  "subject_name": "রসায়ন",
+  "paper": "রসায়ন ১ম পত্র",
+  "chapter_no": 5,
+  "chapter_title": "কর্মমুখী রসায়ন",
+  "reference_book": "হাজারী স্যার",
+  "questions": [
+    {
+      "id": "chemistry_paper1_ch05_01",
+      "type": "single",
+      "question": "ফলিক এসিডের অভাবে নিচের কোন রোগটি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেরিবেরি",
+        "b": "রক্তশূন্যতা",
+        "c": "স্কার্ভি",
+        "d": "রিকেটস"
+      },
+      "answer": "b",
+      "explanation": "ফলিক এসিডের অভাবে মানবদেহে রক্তশূন্যতা হয়।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "ফলিক এসিডের অভাবে → রক্তশূন্যতা হয়। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_02",
+      "type": "single",
+      "question": "50 g ডিমের খাদ্য শক্তিমান কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "153.75 kJ",
+        "b": "205.5 kJ",
+        "c": "307.5 kJ",
+        "d": "615.0 kJ"
+      },
+      "answer": "c",
+      "explanation": "50 g ডিমের খাদ্য শক্তিমান হলো 307.5 kJ।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "50 gm ডিমের খাদ্য শক্তিমান → 307.5 kJ. [DAT:18-19]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_03",
+      "type": "single",
+      "question": "মানবদেহে সর্বোচ্চ প্রোটিনের চাহিদা মেটায় নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাছ",
+        "b": "মাংস",
+        "c": "ডিম",
+        "d": "দুধ"
+      },
+      "answer": "a",
+      "explanation": "মানবদেহে সর্বোচ্চ প্রোটিনের চাহিদা মেটায় মাছ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "মানবদেহে সর্বোচ্চ প্রোটিনের চাহিদা মেটায় → মাছ।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_04",
+      "type": "single",
+      "question": "মানবদেহে পরিপাকের কাজে এবং শক্তি উৎপাদনে সবচেয়ে বেশি ব্যবহৃত শর্করা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Fructose",
+        "b": "Sucrose",
+        "c": "Lactose",
+        "d": "Glucose"
+      },
+      "answer": "d",
+      "explanation": "মানবদেহে পরিপাকের কাজে এবং শক্তি উৎপাদনে সবচেয়ে বেশি ব্যবহৃত শর্করা হলো Glucose।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "মানবদেহে পরিপাকের কাজে এবং শক্তি উৎপাদনে সবচেয়ে বেশি ব্যবহৃত শর্করা → Glucose.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_05",
+      "type": "single",
+      "question": "খাদ্য নিরাপত্তার প্রধান শর্ত নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খাদ্য আমদানি বৃদ্ধি",
+        "b": "অধিকতর ফসল উৎপাদন",
+        "c": "খাদ্য রপ্তানি বৃদ্ধি",
+        "d": "খাদ্যের মূল্য নিয়ন্ত্রণ"
+      },
+      "answer": "b",
+      "explanation": "খাদ্য নিরাপত্তার প্রধান শর্ত হলো অধিকতর ফসল উৎপাদন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "খাদ্য নিরাপত্তার প্রধান শর্ত → অধিকতর ফসল উৎপাদন।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_06",
+      "type": "single",
+      "question": "খাদ্য নিরাপত্তা নীতির ভিত্তি কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুইটি",
+        "b": "চারটি",
+        "c": "তিনটি",
+        "d": "ছয়টি"
+      },
+      "answer": "c",
+      "explanation": "খাদ্য নিরাপত্তা নীতির ভিত্তি সংখ্যা তিনটি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "খাদ্য নিরাপত্তা নীতির ভিত্তি সংখ্যা → তিনটি।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_07",
+      "type": "multiple_completion",
+      "question": "উদ্ভিদের ফুল ও ফল ধারণে সহায়ক যৌগগুলোতে থাকে—",
+      "statements": [
+        "i. নাইট্রোজেন (N)",
+        "ii. ফসফরাস (P)",
+        "iii. পটাশিয়াম (K)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "উদ্ভিদের ফুল ও ফল ধারণে N, P ও K সমৃদ্ধ যৌগ সহায়ক ভূমিকা পালন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "উদ্ভিদের ফুল ফল ধারণে সহায়ক → N, P ও K সমৃদ্ধ যৌগ।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_08",
+      "type": "single",
+      "question": "ফুড প্রিজারভেটিভরূপে নিচের কোনটির ব্যবহার নিষিদ্ধ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যালসিয়াম কার্বাইড",
+        "b": "সোডিয়াম বেনজোয়েট",
+        "c": "সাইট্রিক এসিড",
+        "d": "পটাশিয়াম সরবেট"
+      },
+      "answer": "a",
+      "explanation": "খাদ্য সংরক্ষক বা প্রিজারভেটিভরূপে ক্যালসিয়াম কার্বাইডের ব্যবহার নিষিদ্ধ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "প্রিজারভেটিভরূপে ব্যবহার নিষিদ্ধ → ক্যালসিয়াম কার্বাইড।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_09",
+      "type": "multiple_completion",
+      "question": "খাদ্যবস্তু নষ্ট হওয়ার প্রধান কারণ হলো—",
+      "statements": [
+        "i. জীবাণু দ্বারা পচন",
+        "ii. এনজাইমের প্রভাবে O₂-এর উপস্থিতিতে খাদ্যবস্তুর রাসায়নিক জারণ বা বিজারণ",
+        "iii. ধাতব আয়নের প্রভাব"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "জীবাণু দ্বারা পচন, এনজাইম বা উৎসেচকের প্রভাবে O₂-এর উপস্থিতিতে খাদ্যবস্তুর রাসায়নিক জারণ বা বিজারণ এবং ধাতব আয়নের প্রভাব খাদ্যবস্তু নষ্ট হওয়ার প্রধান কারণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "খাদ্যবস্তু নষ্ট হওয়ার প্রধান কারণ → জীবাণু দ্বারা পচন, এনজাইম বা উৎসেচকের প্রভাবে O₂ এর উপস্থিতিতে খাদ্যবস্তুর রাসায়নিক জারণ বা বিজারণ, ধাতব আয়নের প্রভাব।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_10",
+      "type": "single",
+      "question": "TSP সারের রাসায়নিক সংকেত নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ca₃(PO₄)₂",
+        "b": "CaHPO₄",
+        "c": "Ca(H₂PO₄)₂",
+        "d": "(NH₄)₃PO₄"
+      },
+      "answer": "c",
+      "explanation": "ট্রিপল সুপার ফসফেট বা TSP-এর রাসায়নিক সংকেত হলো Ca(H₂PO₄)₂।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "TSP এর সংকেত → Ca(H₂PO₄)₂.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_11",
+      "type": "single",
+      "question": "সলিড বেনজয়িক এসিডের গলনাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "100°C",
+        "b": "121°C",
+        "c": "135°C",
+        "d": "160°C"
+      },
+      "answer": "b",
+      "explanation": "সলিড বেনজয়িক এসিডের গলনাঙ্ক 121°C।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "সলিড বেনজয়িক এসিডের গলনাঙ্ক → 121°C. [DAT:24-25]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_12",
+      "type": "single",
+      "question": "BHA-এর পূর্ণরূপ নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Butylated Hydroxy Anisole",
+        "b": "Butylated Hydroxy Toluene",
+        "c": "Butylated Hydroxy Acetone",
+        "d": "Butylated Hydroxy Acid"
+      },
+      "answer": "a",
+      "explanation": "BHA-এর পূর্ণরূপ হলো Butylated Hydroxy Anisole।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "BHA এর পূর্ণরূপ → Butylated Hydroxy Anisole. [DAT: 22-23]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_13",
+      "type": "single",
+      "question": "ফুড প্রিজারভেটিভ হিসেবে ব্যবহৃত সাইট্রিক এসিডের pH কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2.14",
+        "b": "4.14",
+        "c": "5.14",
+        "d": "3.14"
+      },
+      "answer": "d",
+      "explanation": "ফুড প্রিজারভেটিভ বা খাদ্য সংরক্ষক হিসেবে ব্যবহৃত সাইট্রিক এসিডের pH হলো 3.14।",
+      "exam_tags": [
+        "MAT: 20-21",
+        "MAT: 14-15",
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "ফুড প্রিজারভেটিভ/ খাদ্য সংরক্ষণকারী হিসাবে ব্যবহৃত সাইট্রিক এসিডের pH → 3.14 [MAT: 20-21, 14-15; DAT: 20-21]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_14",
+      "type": "multiple_completion",
+      "question": "খাদ্য সংরক্ষণে অ্যান্টিঅক্সিডেন্ট (Anti Oxidant) হিসেবে ব্যবহৃত হয়—",
+      "statements": [
+        "i. BHA ও BHT",
+        "ii. TBHQ ও প্রোপাইল গ্যালেট",
+        "iii. সোডিয়াম বেনজোয়েট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "BHA, BHT, TBHQ ও Propyl gallate হলো অ্যান্টিঅক্সিডেন্ট; অপরদিকে সোডিয়াম বেনজোয়েট একটি অ্যান্টিমাইক্রোবিয়াল খাদ্য সংরক্ষক।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "Anti Oxidant → BHA, BHT, TBHQ, Propyl gallate. [DAT: 20-21]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_15",
+      "type": "multiple_completion",
+      "question": "অ্যান্টিমাইক্রোবিয়াল খাদ্য সংরক্ষক হলো—",
+      "statements": [
+        "i. সাইট্রিক এসিড",
+        "ii. BHA",
+        "iii. সোডিয়াম বেনজোয়েট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সাইট্রিক এসিড ও সোডিয়াম বেনজোয়েট হলো অ্যান্টিমাইক্রোবিয়াল খাদ্য সংরক্ষক; কিন্তু BHA হলো অ্যান্টিঅক্সিডেন্ট।",
+      "exam_tags": [
+        "DAT: 19-20",
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "সাইট্রিক অ্যাসিড, সোডিয়াম বেনজয়েট → অ্যান্টিমাইক্রোবিয়াল খাদ্য সংরক্ষক। [DAT: 19-20; MAT: 15-16]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_16",
+      "type": "single",
+      "question": "সল্টিং প্রক্রিয়ায় খাদ্য সংরক্ষণের সময় নিচের কোন প্রক্রিয়াটি ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Diffusion",
+        "b": "Coagulation",
+        "c": "Osmosis",
+        "d": "Pasteurization"
+      },
+      "answer": "c",
+      "explanation": "সল্টিং প্রক্রিয়ায় খাদ্য সংরক্ষণের সময় Osmosis প্রক্রিয়া ঘটে।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "সল্টিং প্রক্রিয়ায় খাদ্য সংরক্ষণের সময় যে প্রক্রিয়া ঘটে → Osmosis. [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_17",
+      "type": "multiple_completion",
+      "question": "প্রাকৃতিক খাদ্য সংরক্ষক হিসেবে ব্যবহৃত হয়—",
+      "statements": [
+        "i. সাধারণ লবণ ও চিনি",
+        "ii. সরিষার তেল, হলুদ, রসুন ও লবঙ্গ",
+        "iii. সোডিয়াম নাইট্রাইট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সাধারণ লবণ, চিনি, সরিষার তেল, হলুদ, রসুন ও লবঙ্গ প্রাকৃতিক খাদ্য সংরক্ষক; কিন্তু সোডিয়াম নাইট্রাইট কৃত্রিম রাসায়নিক সংরক্ষক।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "প্রাকৃতিক খাদ্য সংরক্ষক → সাধারণ লবণ, চিনি, সরিষার তেল, হলুদ রসুন, লবঙ্গ। [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_18",
+      "type": "multiple_completion",
+      "question": "প্রাকৃতিক অ্যান্টিঅক্সিডেন্ট হলো—",
+      "statements": [
+        "i. TBHQ",
+        "ii. ভিটামিন-C ও ভিটামিন-E",
+        "iii. β-ক্যারোটিন ও অধাতু সেলেনিয়াম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ভিটামিন-C, ভিটামিন-E, β-ক্যারোটিন ও অধাতু সেলেনিয়াম প্রাকৃতিক অ্যান্টিঅক্সিডেন্ট; কিন্তু TBHQ কৃত্রিম অ্যান্টিঅক্সিডেন্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "প্রাকৃতিক অ্যান্টি অক্সিডেন্ট → Vit-C, Vit-E, β- ক্যারোটিন, অধাতু সেলেনিয়াম।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_19",
+      "type": "single",
+      "question": "তৈল ও চর্বিযুক্ত খাদ্য সংরক্ষণে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোডিয়াম বেনজোয়েট",
+        "b": "সাইট্রিক এসিড",
+        "c": "সোডিয়াম নাইট্রাইট",
+        "d": "BHA"
+      },
+      "answer": "d",
+      "explanation": "তৈল ও চর্বিযুক্ত খাদ্য সংরক্ষণে অ্যান্টিঅক্সিডেন্ট হিসেবে BHA ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "তৈল ও চর্বিযুক্ত খাদ্যকে সংরক্ষণে ব্যবহৃত হয় → BHA.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_20",
+      "type": "single",
+      "question": "জুস সংরক্ষণে ব্যবহৃত প্রিজারভেটিভ নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "BHA",
+        "b": "সোডিয়াম বেনজোয়েট",
+        "c": "সোডিয়াম নাইট্রাইট",
+        "d": "সরবিটল"
+      },
+      "answer": "b",
+      "explanation": "ফলের জুস সংরক্ষণে সোডিয়াম বেনজোয়েট প্রিজারভেটিভ হিসেবে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "জুস সংরক্ষণে ব্যবহৃত প্রিজারভেটিভ → সোডিয়াম বেনজোয়েট।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_21",
+      "type": "single",
+      "question": "মাছ ও মাংস সংরক্ষণে ব্যবহৃত প্রিজারভেটিভ নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোডিয়াম বেনজোয়েট",
+        "b": "সাইট্রিক এসিড",
+        "c": "সোডিয়াম নাইট্রাইট",
+        "d": "ক্যালসিয়াম প্রোপানোয়েট"
+      },
+      "answer": "c",
+      "explanation": "মাছ ও মাংস সংরক্ষণে প্রিজারভেটিভ হিসেবে সোডিয়াম নাইট্রাইট ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "মাছ, মাংস সংরক্ষণে ব্যবহৃত প্রিজারভেটিভ → সোডিয়াম নাইট্রাইট।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_22",
+      "type": "single",
+      "question": "ফরমালিনে মিথ্যান্যালের শতকরা পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10%",
+        "b": "20%",
+        "c": "60%",
+        "d": "40%"
+      },
+      "answer": "d",
+      "explanation": "ফরমালিনে 40% মিথ্যান্যাল থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "ফরমালিনে মিথান্যাল থাকে → 40%.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_23",
+      "type": "single",
+      "question": "লবণ দ্বারা খাদ্য সংরক্ষণ প্রক্রিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কিউরিং",
+        "b": "পিকলিং",
+        "c": "ব্লাঞ্চিং",
+        "d": "রিটর্টিং"
+      },
+      "answer": "a",
+      "explanation": "লবণ দ্বারা খাদ্য সংরক্ষণ প্রক্রিয়াকে কিউরিং বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "লবণ দ্বারা খাদ্য সংরক্ষণকে বলে → কিউরিং।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_24",
+      "type": "single",
+      "question": "খাদ্য সংরক্ষণে কিলেটিং এজেন্ট হিসেবে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "BHA",
+        "b": "EDTA",
+        "c": "BHT",
+        "d": "TBHQ"
+      },
+      "answer": "b",
+      "explanation": "খাদ্য সংরক্ষণে ধাতব আয়নের প্রভাব রোধে কিলেটিং এজেন্ট হিসেবে EDTA ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "কিলেটিং এজেন্ট হিসাবে ব্যবহৃত হয় → EDTA.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_25",
+      "type": "single",
+      "question": "খাদ্যে অণুজীবের বৃদ্ধির জন্য নিচের কোন পরিবেশটি প্রয়োজন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শুষ্ক পরিবেশ",
+        "b": "বায়ুশূন্য পরিবেশ",
+        "c": "জলীয় পরিবেশ",
+        "d": "অতি-শীতল পরিবেশ"
+      },
+      "answer": "c",
+      "explanation": "অণুজীবের বৃদ্ধির জন্য জলীয় পরিবেশ প্রয়োজন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "অণুজীবের বৃদ্ধির জন্য প্রয়োজন → জলীয় পরিবেশ।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_26",
+      "type": "single",
+      "question": "অতিরিক্ত আর্দ্রতা শোষণ করে খাদ্যকে সংরক্ষণ করে নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চিনি",
+        "b": "ভিনেগার",
+        "c": "সরিষার তেল",
+        "d": "সাইট্রিক এসিড"
+      },
+      "answer": "a",
+      "explanation": "চিনি খাদ্যের অতিরিক্ত আর্দ্রতা শোষণ করে খাদ্যকে সংরক্ষণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "অতিরিক্ত আর্দ্রতা শোষণ করে খাদ্যকে সংরক্ষণ করে → চিনি।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_27",
+      "type": "multiple_completion",
+      "question": "খাদ্য সংরক্ষণের প্রচলিত পদ্ধতি হলো—",
+      "statements": [
+        "i. রেফ্রিজারেশন ও ফ্রিজিং",
+        "ii. আচার তৈরি এবং খাদ্য লবণ, মসলা ও চিনি দ্বারা সংরক্ষণ",
+        "iii. রাসায়নিক সংরক্ষণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "রেফ্রিজারেশন, ফ্রিজিং, আচার তৈরি, খাদ্য লবণ, মসলা ও চিনি দ্বারা সংরক্ষণ এবং রাসায়নিক সংরক্ষণ খাদ্য সংরক্ষণের প্রধান পদ্ধতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "খাদ্য সংরক্ষণের পদ্ধতি → রেফ্রিজারেশন, ফ্রিজিং, আচার তৈরি, খাদ্য লবণ, মসলা, চিনি দ্বারা সংরক্ষণ, রাসায়নিক সংরক্ষণ আর্দ্রকরণ।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_28",
+      "type": "single",
+      "question": "ফুড প্রিজারভেটিভসের মধ্যে নিচের কোনটি তরল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেনজয়িক এসিড",
+        "b": "অ্যাসিটিক এসিড",
+        "c": "সাইট্রিক এসিড",
+        "d": "সোডিয়াম বেনজোয়েট"
+      },
+      "answer": "b",
+      "explanation": "ফুড প্রিজারভেটিভসের মধ্যে অ্যাসিটিক এসিড তরল অবস্থায় থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "ফুড প্রিজারভেটিভসের মধ্যে তরল → অ্যাসিটিক এসিড।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_29",
+      "type": "single",
+      "question": "খাদ্য সংরক্ষণের ক্ষেত্রে সোডিয়াম ক্লোরাইড নিচের কোন শ্রেণির অন্তর্ভুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রাকৃতিক প্রিজারভেটিভস",
+        "b": "কৃত্রিম অ্যান্টিঅক্সিডেন্ট",
+        "c": "কিলেটিং এজেন্ট",
+        "d": "কৃত্রিম মিষ্টিকারক"
+      },
+      "answer": "a",
+      "explanation": "সোডিয়াম ক্লোরাইড একটি প্রাকৃতিক প্রিজারভেটিভস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "সোডিয়াম ক্লোরাইড একটি → প্রাকৃতিক প্রিজারভেটিভস।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_30",
+      "type": "multiple_completion",
+      "question": "ক্লসট্রিডিয়াম বটুলিনাম নাশক হিসেবে ব্যবহৃত হয়—",
+      "statements": [
+        "i. NaNO₃",
+        "ii. Na₂SO₄",
+        "iii. NaNO₂"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ক্লসট্রিডিয়াম বটুলিনাম ব্যাকটেরিয়া নাশক হিসেবে NaNO₃ ও NaNO₂ ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "ক্লসট্রিডিয়াম বটুলিনাম নাশক → NaNO₃ ও NaNO₂.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_31",
+      "type": "single",
+      "question": "ডায়াবেটিক চকলেটে মিষ্টিকারক (Sweetener) হিসেবে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুক্রোজ",
+        "b": "গ্লুকোজ",
+        "c": "সরবিটল",
+        "d": "ল্যাকটোজ"
+      },
+      "answer": "c",
+      "explanation": "ডায়াবেটিক চকলেটে সুইটেনার (Sweetener) হিসেবে সরবিটল ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "ডায়াবেটিক চকলেটে Sweetener হিসেবে ব্যবহৃত হয় → সরবিটল।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_32",
+      "type": "single",
+      "question": "বাজারের গুঁড়া দুধে ফুড-অ্যাডিটিভস হিসেবে নিচের কোনটি যুক্ত করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারাবেন",
+        "b": "সরবিটল",
+        "c": "বোরাক্স",
+        "d": "লেসিথিন (E₃₂₂)"
+      },
+      "answer": "d",
+      "explanation": "বাজারের গুঁড়া দুধে ফুড-অ্যাডিটিভস হিসেবে লেসিথিন (E₃₂₂) যুক্ত করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "বাজারের গুঁড়া দুধে ফুড-অ্যাডিটিভস যুক্ত করা হয় → লেসিথিন (E₃₂₂)।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_33",
+      "type": "single",
+      "question": "প্রিজারভেটিভসরূপে রাসায়নিক পদার্থের ব্যবহারযোগ্য সর্বাধিক মাত্রা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.1%",
+        "b": "0.5%",
+        "c": "1.0%",
+        "d": "2.0%"
+      },
+      "answer": "a",
+      "explanation": "প্রিজারভেটিভসরূপে রাসায়নিক পদার্থের ব্যবহারযোগ্য সর্বাধিক মাত্রা 0.1%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "প্রিজারভেটিভসরূপে রাসায়নিক পদার্থের ব্যবহারযোগ্য সর্বাধিক মাত্রা → 0.1%.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_34",
+      "type": "single",
+      "question": "নিচের কোন রাসায়নিক পদার্থটি ব্রেস্ট ক্যান্সারের কারণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লেসিথিন",
+        "b": "প্যারাবেন",
+        "c": "সরবিটল",
+        "d": "সাইট্রিক এসিড"
+      },
+      "answer": "b",
+      "explanation": "প্যারাবেন ব্রেস্ট ক্যান্সারের কারণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "ব্রেস্ট ক্যান্সারের কারণ → প্যারাবেন।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_35",
+      "type": "single",
+      "question": "ব্রেস্ট ক্যান্সারে আক্রান্ত প্রতি গ্রাম টিস্যুতে প্যারাবেনের পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2 μg (2 × 10⁻⁶ g)",
+        "b": "2 mg (2 × 10⁻³ g)",
+        "c": "2 ng (2 × 10⁻⁹ g)",
+        "d": "20 ng (2 × 10⁻⁸ g)"
+      },
+      "answer": "c",
+      "explanation": "ব্রেস্ট ক্যান্সারের প্রতি গ্রাম টিস্যুতে প্যারাবেনের পরিমাণ 2 ng (2 × 10⁻⁹ g)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "ব্রেস্ট ক্যান্সার প্রতি গ্রাম টিস্যুতে প্যারাবেনের পরিমাণ → 2 ng(2 × 10⁻⁹g).",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_36",
+      "type": "single",
+      "question": "খাদ্যবস্তুতে ব্যাকটেরিয়া বৃদ্ধির জন্য a_w এর মান কত হওয়া প্রয়োজন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "< 0.60",
+        "b": "0.60 – 0.70",
+        "c": "0.70 – 0.80",
+        "d": "> 0.90"
+      },
+      "answer": "d",
+      "explanation": "খাদ্যবস্তুতে ব্যাকটেরিয়া বৃদ্ধির জন্য পানি সক্রিয়তা (a_w)-এর মান 0.90-এর বেশি (> 0.90) হওয়া প্রয়োজন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "খাদ্যবস্তুতে ব্যাকটেরিয়া বৃদ্ধির জন্য a_w এর মান হওয়া প্রয়োজন → > 0.90.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_37",
+      "type": "single",
+      "question": "হিমায়নের ক্ষেত্রে খাদ্যবস্তুকে কত তাপমাত্রায় সংরক্ষণ করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "–5° থেকে –18°C",
+        "b": "0° থেকে 4°C",
+        "c": "5° থেকে 10°C",
+        "d": "–25° থেকে –40°C"
+      },
+      "answer": "a",
+      "explanation": "হিমায়নের ক্ষেত্রে খাদ্যবস্তুকে –5° থেকে –18°C তাপমাত্রায় সংরক্ষণ করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "হিমায়নের ক্ষেত্রে খাদ্যবস্তুকে সংরক্ষণ করা হয় → –5° থেকে –18°C তাপমাত্রায়।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_38",
+      "type": "single",
+      "question": "আম কৌটাজাতকরণে নিচের কোন রাসায়নিক পদার্থটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোডিয়াম নাইট্রাইট",
+        "b": "সাইট্রিক এসিড",
+        "c": "বোরিক এসিড",
+        "d": "সোডিয়াম হাইড্রোক্সাইড"
+      },
+      "answer": "b",
+      "explanation": "আম কৌটাজাতকরণে রাসায়নিক পদার্থ হিসেবে সাইট্রিক এসিড ব্যবহৃত হয়।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "আম কৌটাজাতকরণে ব্যবহৃত রাসায়নিক পদার্থ → সাইট্রিক এসিড। [DAT: 17-18]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_39",
+      "type": "single",
+      "question": "মাংস কৌটাজাতকরণে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.5% লবণের দ্রবণ",
+        "b": "5% লবণের দ্রবণ",
+        "c": "2% লবণের দ্রবণ",
+        "d": "10% লবণের দ্রবণ"
+      },
+      "answer": "c",
+      "explanation": "মাংস কৌটাজাতকরণে 2% লবণের দ্রবণ ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "মাংস কৌটাজাতকরণে ব্যবহৃত হয় → 2% লবণের দ্রবণ। [MAT: 16-17]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_40",
+      "type": "single",
+      "question": "সবজি সংরক্ষণের জন্য সবজিকে নিচের কোনটিতে ডুবিয়ে রাখা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চিনির গাঢ় দ্রবণে",
+        "b": "সরিষার তেলে",
+        "c": "গ্লিসারিনে",
+        "d": "লবণের দ্রবণে"
+      },
+      "answer": "d",
+      "explanation": "সবজি সংরক্ষণের জন্য সবজিকে লবণের দ্রবণে ডুবিয়ে রাখা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "সবজি সংরক্ষণের জন্য সবজিকে ডুবিয়ে রাখা হয় → লবণের দ্রবণে।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_41",
+      "type": "single",
+      "question": "খাদ্যবস্তু কৌটাজাতকরণের জন্য প্রয়োজনীয় তাপমাত্রা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "40° – 60°C",
+        "b": "82° – 100°C",
+        "c": "60° – 75°C",
+        "d": "130° – 150°C"
+      },
+      "answer": "b",
+      "explanation": "খাদ্যবস্তু কৌটাজাতকরণের জন্য প্রয়োজনীয় তাপমাত্রা 82° – 100°C।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "খাদ্যবস্তু কৌটাজাতকরণের জন্য প্রয়োজনীয় তাপমাত্রা → 82° – 100°C.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_42",
+      "type": "single",
+      "question": "পিকলিং প্রক্রিয়ায় ব্যবহৃত প্রধান উপাদান নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভিনেগার",
+        "b": "বোরাক্স",
+        "c": "গ্লিসারিন",
+        "d": "লেসিথিন"
+      },
+      "answer": "a",
+      "explanation": "পিকলিং-এ ব্যবহৃত প্রধান উপাদান হলো ভিনেগার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "পিকলিং এ ব্যবহৃত উপাদান → ভিনেগার।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_43",
+      "type": "single",
+      "question": "তরলভর্তি কৌটাকে উত্তপ্ত করে বায়ু বা O₂ বের করার প্রক্রিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্লাঞ্চিং",
+        "b": "রিটর্টিং",
+        "c": "এগজস্টিং",
+        "d": "পাস্তুরায়ন"
+      },
+      "answer": "c",
+      "explanation": "তরলভর্তি কৌটাকে উত্তপ্ত করে বায়ু বা O₂ বের করার প্রক্রিয়াকে এগজস্টিং বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "তরলভর্তি কৌটাকে উত্তপ্ত করে বায়ু বা O₂ বের করার প্রক্রিয়াকে বলে → এগজস্টিং।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_44",
+      "type": "single",
+      "question": "খাদ্য কৌটার (ক্যানের) ভিতরে অধিক ব্যবহৃত ফুড লেকার নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পলিথিন রেজিন",
+        "b": "পিভিসি রেজিন",
+        "c": "ইউরিয়া ফরমালডিহাইড রেজিন",
+        "d": "ডাইফেনলিক রেজিন"
+      },
+      "answer": "d",
+      "explanation": "ক্যানের ভিতরে ফুড লেকার হিসেবে ডাইফেনলিক রেজিন অধিক ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "ক্যানের ভিতরে অধিক ব্যবহৃত ফুড লেকার → ডাইফেনলিক রেজিন।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_45",
+      "type": "single",
+      "question": "খাদ্যবস্তু কৌটাজাতকরণের ক্ষেত্রে a_w এর মান কত রাখা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.6 এর কম",
+        "b": "0.9 এর বেশি",
+        "c": "0.8 থেকে 0.9",
+        "d": "0.7 থেকে 0.8"
+      },
+      "answer": "a",
+      "explanation": "খাদ্যবস্তু কৌটাজাতকরণের ক্ষেত্রে পানি সক্রিয়তা (a_w)-এর মান 0.6 এর কম রাখা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "খাদ্যবস্তুর কৌটাজাতকরণের ক্ষেত্রে a_w এর মান রাখা হয় → 0.6 এর কম।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_46",
+      "type": "single",
+      "question": "ফুটন্ত পানিতে বা ফুটন্ত জলীয় বাষ্পে 5–10 মিনিট খাদ্যবস্তুকে সিদ্ধ করাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এগজস্টিং",
+        "b": "রিটর্টিং",
+        "c": "ব্লাঞ্চিং",
+        "d": "কিউরিং"
+      },
+      "answer": "c",
+      "explanation": "ফুটন্ত পানিতে বা ফুটন্ত জলীয় বাষ্পে 5–10 মিনিট খাদ্যবস্তুকে সিদ্ধ করাকে ব্লাঞ্চিং বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "ফুটন্ত পানিতে বা ফুটন্ত পানি বাষ্পে 5-10 মিনিট খাদ্যবস্তুকে সিদ্ধ করাকে বলে → ব্লাঞ্চিং।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_47",
+      "type": "single",
+      "question": "কৌটাজাতকরণে নিচের কোন প্রক্রিয়ায় ব্যাকটেরিয়ার স্পোর বিনষ্ট হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্লাঞ্চিং",
+        "b": "রিটর্টিং",
+        "c": "এগজস্টিং",
+        "d": "সল্টিং"
+      },
+      "answer": "b",
+      "explanation": "রিটর্টিং প্রক্রিয়ায় ব্যাকটেরিয়ার স্পোর বিনষ্ট হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "ব্যাকটেরিয়ার স্পোর বিনষ্ট হয় → রিটর্টিং প্রক্রিয়ায়।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_48",
+      "type": "single",
+      "question": "অন্ত্রের ইমেজিং কাজে ব্যবহৃত বেরিয়াম সালফেট মিশ্রণ নিচের কোন শ্রেণিভুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কলয়েড",
+        "b": "প্রকৃত দ্রবণ",
+        "c": "ইমালশন",
+        "d": "সাসপেনশন"
+      },
+      "answer": "d",
+      "explanation": "অন্ত্রের ইমেজিং কাজে ব্যবহৃত বেরিয়াম সালফেট মিশ্রণ সাসপেনশন শ্রেণিভুক্ত।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "অন্ত্রের ইমেজিং কাজে ব্যবহৃত বেরিয়াম সালফেট মিশ্রণ → সাসপেনশন শ্রেণিভুক্ত। [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_49",
+      "type": "single",
+      "question": "সোডিয়াম ক্লোরাইড দ্রবণের বৈশিষ্ট্য নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিশ্রণের স্থিতি সুস্থিত",
+        "b": "মিশ্রণের স্থিতি অস্থায়ী",
+        "c": "টিন্ডাল প্রভাব প্রদর্শন করে",
+        "d": "অসমসত্ত্ব মিশ্রণ গঠন করে"
+      },
+      "answer": "a",
+      "explanation": "সোডিয়াম ক্লোরাইড দ্রবণ একটি প্রকৃত দ্রবণ এবং এর মিশ্রণের স্থিতি সুস্থিত।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "সোডিয়াম ক্লোরাইড দ্রবণের বৈশিষ্ট্য → মিশ্রণের স্থিতি সুস্থিত। [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_50",
+      "type": "multiple_completion",
+      "question": "সাসপেনশনের উদাহরণ হলো—",
+      "statements": [
+        "i. দধি ও বাটার",
+        "ii. রক্ত ও কলেরা ভ্যাকসিন",
+        "iii. পানিতে কাদার মিশ্রণ ও পানিতে ময়দার মিশ্রণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "রক্ত, কলেরা ভ্যাকসিন, পানিতে কাদার মিশ্রণ ও পানিতে ময়দার মিশ্রণ সাসপেনশনের উদাহরণ; অপরদিকে দধি ও বাটার হলো কলয়েড।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "সাসপেনশন এর উদাহরণ → রক্ত, কলেরা ভ্যাকসিন, পানিতে কাদার মিশ্রণ, পানিতে ময়দার মিশ্রণ। [DAT: 24-25]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_51",
+      "type": "multiple_completion",
+      "question": "কলয়েডের উদাহরণ হলো—",
+      "statements": [
+        "i. দধি ও বাটার",
+        "ii. পানিতে কাদার মিশ্রণ",
+        "iii. মিল্ক অব ম্যাগনেসিয়া"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "দধি, বাটার ও মিল্ক অব ম্যাগনেসিয়া কলয়েডের উদাহরণ; কিন্তু পানিতে কাদার মিশ্রণ একটি সাসপেনশন।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "কলয়েড এর উদাহরণ → দধি, বাটার, মিল্ক অব ম্যাগনেসিয়া। [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_52",
+      "type": "single",
+      "question": "নিচের কোনটি সবচেয়ে কার্যকর কোয়াগুলেন্ট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "NaCl",
+        "b": "BaCl₂",
+        "c": "MgSO₄",
+        "d": "Fe₂(SO₄)₃"
+      },
+      "answer": "d",
+      "explanation": "উচ্চ চার্জযুক্ত Fe³⁺ আয়নের উপস্থিতির কারণে Fe₂(SO₄)₃ সবচেয়ে কার্যকর কোয়াগুলেন্ট।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "সবচেয়ে কার্যকর কোয়াগুলেন্ট → Fe₂(SO₄)₃ [DAT: 20-21]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_53",
+      "type": "single",
+      "question": "\"Milk of lime\" নামে পরিচিত নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ca(OH)₂",
+        "b": "Mg(OH)₂",
+        "c": "Ba(OH)₂",
+        "d": "CaCO₃"
+      },
+      "answer": "a",
+      "explanation": "Ca(OH)₂ বা ক্যালসিয়াম হাইড্রোক্সাইড \"Milk of lime\" নামে পরিচিত।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "\"Milk of lime\" নামে পরিচিত → Ca(OH)₂ [DAT: 19-20]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_54",
+      "type": "single",
+      "question": "দুধ নিচের কোন ধরনের মিশ্রণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাসপেনশন",
+        "b": "জেল",
+        "c": "ইমালসন",
+        "d": "অ্যারোসল"
+      },
+      "answer": "c",
+      "explanation": "দুধ হচ্ছে এক প্রকার ইমালসন।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "দুধ হচ্ছে এক প্রকার → ইমালসন। [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_55",
+      "type": "single",
+      "question": "পেপটাইজেশন পদ্ধতিতে নিচের কোনটি তৈরি করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রকৃত দ্রবণ",
+        "b": "কলয়েড",
+        "c": "সাসপেনশন",
+        "d": "অ্যারোসল"
+      },
+      "answer": "b",
+      "explanation": "পেপটাইজেশন পদ্ধতিতে কলয়েড তৈরি করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "পেপটাইজেশন পদ্ধতিতে তৈরি করা যায় → কলয়েড।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_56",
+      "type": "single",
+      "question": "অ্যারোসল সাসপেনশন হলে এর বিস্তার মাধ্যম নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তরল",
+        "b": "কঠিন",
+        "c": "প্লাজমা",
+        "d": "গ্যাস"
+      },
+      "answer": "d",
+      "explanation": "অ্যারোসল সাসপেনশনের বিস্তার মাধ্যম হলো গ্যাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "অ্যারোসল সাসপেনশন হলে এর বিস্তার মাধ্যম হলো → গ্যাস।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_57",
+      "type": "single",
+      "question": "কোয়াগুলেন্ট হিসেবে নিচের আয়নগুলোর কার্যকারিতার সঠিক ক্রম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Al³⁺ > Ba²⁺ > Na⁺",
+        "b": "Na⁺ > Ba²⁺ > Al³⁺",
+        "c": "Ba²⁺ > Al³⁺ > Na⁺",
+        "d": "Al³⁺ > Na⁺ > Ba²⁺"
+      },
+      "answer": "a",
+      "explanation": "কোয়াগুলেন্ট হিসেবে কার্যকারিতার ক্রম হলো Al³⁺ > Ba²⁺ > Na⁺।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "কোয়াগুলেন্ট হিসেবে কার্যকারিতার ক্রম → Al³⁺ > Ba²⁺ > Na⁺.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_58",
+      "type": "single",
+      "question": "টিন্ডাল প্রভাব নিচের কোনটির সাথে সম্পর্কযুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রকৃত দ্রবণ",
+        "b": "বিশুদ্ধ দ্রাবক",
+        "c": "কলয়েড",
+        "d": "আয়নিক দ্রবণ"
+      },
+      "answer": "c",
+      "explanation": "টিন্ডাল প্রভাব কলয়েডের সাথে সম্পর্কযুক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "টিন্ডাল প্রভাব সম্পর্কযুক্ত → কলয়েডের সাথে।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_59",
+      "type": "single",
+      "question": "কোন ধর্মের ওপর ভিত্তি করে Ultra Microscope আবিষ্কৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রাউনীয় গতি",
+        "b": "টিন্ডাল প্রভাব ধর্ম",
+        "c": "অভিস্রবণ ধর্ম",
+        "d": "ব্যাপন ধর্ম"
+      },
+      "answer": "b",
+      "explanation": "কলয়েডের টিন্ডাল প্রভাব ধর্মের ওপর ভিত্তি করে Ultra Microscope আবিষ্কৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "যে ধর্মের উপর ভিত্তি করে Ultra Microscope আবিষ্কৃত হয় → টিন্ডাল প্রভাব ধর্ম।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_60",
+      "type": "single",
+      "question": "কোল্ড ক্রিম নিচের কোন ধরনের ইমালশন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Oil in water emulsion",
+        "b": "Gas in liquid emulsion",
+        "c": "Solid in liquid emulsion",
+        "d": "Water in oil emulsion"
+      },
+      "answer": "d",
+      "explanation": "কোল্ড ক্রিম হলো Water in oil emulsion।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "কোল্ড ক্রিম হল → Water in oil emulsion.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_61",
+      "type": "multiple_completion",
+      "question": "জেল (Gel)-এর উদাহরণ হলো—",
+      "statements": [
+        "i. পনির ও জেলি",
+        "ii. দই ও জুতার কালি",
+        "iii. দুধ ও কোল্ড ক্রিম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "পনির, জেলি, দই ও জুতার কালি জেল-এর উদাহরণ; অপরদিকে দুধ ও কোল্ড ক্রিম হলো ইমালশন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "জেল এর উদাহরণ → পনির, জেলি, দই, জুতার কালি।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_62",
+      "type": "single",
+      "question": "ইলেকট্রোলাইটের উপস্থিতিতে আণবিক পর্যায়ের অসংখ্য কণার একত্রিত হয়ে জমাট বাঁধার প্রক্রিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেপটাইজেশন",
+        "b": "ইমালসিফিকেশন",
+        "c": "কোয়াগুলেশন",
+        "d": "পাস্তুরায়ন"
+      },
+      "answer": "c",
+      "explanation": "ইলেকট্রোলাইটের উপস্থিতিতে আণবিক পর্যায়ের অসংখ্য কণা একত্রিত হয়ে জমাট বাঁধার প্রক্রিয়াকে কোয়াগুলেশন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "ইলেকট্রোলাইটের উপস্থিতিতে আণবিক পর্যায়ের অসংখ্য কণার একত্রিত হয়ে জমাট বাঁধার প্রক্রিয়াকে বলে → কোয়াগুলেশন।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_63",
+      "type": "multiple_completion",
+      "question": "সংগৃহীত দুধের pH নিয়ন্ত্রণে ব্যবহৃত হয়—",
+      "statements": [
+        "i. NaCl",
+        "ii. Na₂CO₃",
+        "iii. NaHCO₃"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সংগৃহীত দুধের pH নিয়ন্ত্রণে Na₂CO₃ ও NaHCO₃ ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "সংগৃহীত দুধের pH নিয়ন্ত্রণে ব্যবহৃত হয় → Na₂CO₃, NaHCO₃. [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_64",
+      "type": "single",
+      "question": "দুধ থেকে ছানা (curdled milk) কোন প্রক্রিয়ায় তৈরি করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেপটাইজেশন",
+        "b": "কোয়াগুলেশন",
+        "c": "পাস্তুরায়ন",
+        "d": "মন্থন"
+      },
+      "answer": "b",
+      "explanation": "দুধ থেকে ছানা (curdled milk) কোয়াগুলেশন প্রক্রিয়ায় তৈরি করা হয়।",
+      "exam_tags": [
+        "MAT: 22-23",
+        "DAT: 17-18",
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "দুধ থেকে ছানা (curdled milk) তৈরি করে → কোয়াগুলেশন প্রক্রিয়ায়। [MAT: 22-23; DAT: 17-18, 16-17]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_65",
+      "type": "single",
+      "question": "দুধে প্রাপ্ত ডাইস্যাকারাইড (Disaccharide) নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Sucrose",
+        "b": "Maltose",
+        "c": "Glucose",
+        "d": "Lactose"
+      },
+      "answer": "d",
+      "explanation": "দুধে প্রাপ্ত ডাইস্যাকারাইড হলো Lactose।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "দুধে প্রাপ্ত disaccharide → Lactose. [MAT: 20-21]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_66",
+      "type": "single",
+      "question": "স্তন্যপায়ী প্রাণীদের মধ্যে কোনটির দুধে ল্যাকটোজ সবচেয়ে বেশি থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মানুষের",
+        "b": "গাভীর",
+        "c": "মহিষের",
+        "d": "ভেড়ীর"
+      },
+      "answer": "a",
+      "explanation": "স্তন্যপায়ী প্রাণীদের মধ্যে মানুষের দুধে ল্যাকটোজের পরিমাণ সবচেয়ে বেশি থাকে।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "স্তন্যপায়ী প্রাণির (Mammals) মধ্যে দুগ্ধে ল্যাকটোজ সবচেয়ে বেশি থাকে → মানুষের। [DAT: 20-21]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_67",
+      "type": "multiple_completion",
+      "question": "অন্যান্য স্তন্যপায়ী প্রাণীর তুলনায় মহিষের দুধে বেশি পরিমাণে থাকে—",
+      "statements": [
+        "i. শক্তি (ক্যালরি)",
+        "ii. চর্বি",
+        "iii. ল্যাকটোজ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "মহিষের দুধে শক্তি (ক্যালরি) ও চর্বির পরিমাণ বেশি থাকে; কিন্তু ল্যাকটোজ সবচেয়ে বেশি থাকে মানুষের দুধে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "যে প্রাণির দুধে শক্তি (ক্যালরি) এবং চর্বির পরিমাণ বেশি থাকে → মহিষের।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_68",
+      "type": "single",
+      "question": "দুধের প্রধান প্রোটিন নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যালবুমিন",
+        "b": "গ্লোবিউলিন",
+        "c": "কেরাটিন",
+        "d": "ক্যাসিন"
+      },
+      "answer": "d",
+      "explanation": "দুধের প্রধান প্রোটিন হলো ক্যাসিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "দুধের প্রধান প্রোটিন → ক্যাসিন।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_69",
+      "type": "multiple_completion",
+      "question": "দুধে অধিক পরিমাণে প্রাপ্ত আয়ন হলো—",
+      "statements": [
+        "i. K⁺",
+        "ii. Ca²⁺",
+        "iii. Cl⁻"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "দুধে অধিক পরিমাণে K⁺, Ca²⁺ ও Cl⁻ আয়ন পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "দুধে অধিক পরিমাণে প্রাপ্ত আয়ন → K⁺, Ca²⁺, Cl⁻.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_70",
+      "type": "single",
+      "question": "নিচের কোন প্রাণীর দুধে প্রোটিনের পরিমাণ সবচেয়ে বেশি থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গাভীর",
+        "b": "ভেড়ীর",
+        "c": "মহিষের",
+        "d": "মানুষের"
+      },
+      "answer": "b",
+      "explanation": "ভেড়ীর দুধে প্রোটিনের পরিমাণ সবচেয়ে বেশি থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "দুধে প্রোটিনের পরিমাণ সবচেয়ে বেশি থাকে → ভেড়ীর।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_71",
+      "type": "single",
+      "question": "তরল দুধ সংরক্ষণে নিচের কোন পদ্ধতিটি অবলম্বন করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কিউরিং পদ্ধতি",
+        "b": "পিকলিং পদ্ধতি",
+        "c": "পাস্তুরাইজিং পদ্ধতি",
+        "d": "সল্টিং পদ্ধতি"
+      },
+      "answer": "c",
+      "explanation": "তরল দুধ সংরক্ষণে পাস্তুরাইজিং পদ্ধতি অবলম্বন করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "তরল দুধ সংরক্ষণে অবলম্বন করা হয় → পাস্তুরাইজিং পদ্ধতি।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_72",
+      "type": "single",
+      "question": "মাখনকে নিচের কোন উপায়ে পানিমুক্ত করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চাপ দিয়ে দলিত করে",
+        "b": "উচ্চ তাপে ফুটিয়ে",
+        "c": "লবণের দ্রবণে ডুবিয়ে",
+        "d": "আল্ট্রাফিল্ট্রেশন করে"
+      },
+      "answer": "a",
+      "explanation": "মাখনকে চাপ দিয়ে দলিত করে পানিমুক্ত করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "মাখনকে পানিমুক্ত করা হয় → মাখনকে চাপ দিয়ে দলিত করে।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_73",
+      "type": "single",
+      "question": "দুধের মিষ্টতা বাড়ায় নিচের কোন উপাদানটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যাসিন",
+        "b": "হোয়ে প্রোটিন",
+        "c": "ল্যাকটিক এসিড",
+        "d": "ল্যাকটোজ"
+      },
+      "answer": "d",
+      "explanation": "ল্যাকটোজ দুধের মিষ্টতা বাড়ায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "দুধের মিষ্টতা বাড়ায় → ল্যাকটোজ।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_74",
+      "type": "single",
+      "question": "গাভীর দুধে খাদ্য ক্যালরির পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "45 kcal/100g",
+        "b": "70 kcal/100g",
+        "c": "110 kcal/100g",
+        "d": "140 kcal/100g"
+      },
+      "answer": "b",
+      "explanation": "গাভীর দুধে খাদ্য ক্যালরির পরিমাণ 70 kcal/100g।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "গাভীর দুধে খাদ্য ক্যালরি → 70 kcal/100g.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_75",
+      "type": "single",
+      "question": "শতকরা হিসেবে দুধের প্রধান উপাদান নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চর্বি",
+        "b": "প্রোটিন",
+        "c": "পানি",
+        "d": "ল্যাকটোজ"
+      },
+      "answer": "c",
+      "explanation": "শতকরা হিসেবে দুধের প্রধান উপাদান হলো পানি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "শতকরা হিসাবে দুধের প্রধান উপাদান → পানি।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_76",
+      "type": "single",
+      "question": "গাভীর দুধে পানির শতকরা পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "87.2%",
+        "b": "87.1%",
+        "c": "82.0%",
+        "d": "91.5%"
+      },
+      "answer": "a",
+      "explanation": "গাভীর দুধে পানির শতকরা পরিমাণ 87.2%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "গাভীর দুধে পানির পরিমাণ → 87.2%.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_77",
+      "type": "single",
+      "question": "দুধ সংরক্ষণের জন্য প্রয়োজনীয় তাপমাত্রা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "25°C",
+        "b": "10°C",
+        "c": "37°C",
+        "d": "–18°C"
+      },
+      "answer": "b",
+      "explanation": "দুধ সংরক্ষণের জন্য প্রয়োজনীয় তাপমাত্রা 10°C।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "দুধকে সংরক্ষণের জন্য প্রয়োজনীয় তাপমাত্রা দরকার → 10°C.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_78",
+      "type": "single",
+      "question": "মায়ের বুকের দুধে পানির শতকরা পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "87.2%",
+        "b": "83.5%",
+        "c": "90.5%",
+        "d": "87.1%"
+      },
+      "answer": "d",
+      "explanation": "মায়ের বুকের দুধে পানির শতকরা পরিমাণ 87.1%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "মায়ের বুকের দুধে পানির শতকরা পরিমাণ → 87.1%.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_79",
+      "type": "single",
+      "question": "দুধে নিচের কোন ভিটামিনটি বেশি পরিমাণে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Vit-C",
+        "b": "Vit-K",
+        "c": "Vit-A",
+        "d": "Vit-B₁₂"
+      },
+      "answer": "c",
+      "explanation": "দুধে Vit-A বেশি পরিমাণে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "দুধে ভিটামিন বেশি পরিমাণে থাকে → Vit-A.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_80",
+      "type": "single",
+      "question": "দুধে হোয়ে (Whey) প্রোটিনের শতকরা পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "18%",
+        "b": "82%",
+        "c": "32%",
+        "d": "12%"
+      },
+      "answer": "a",
+      "explanation": "দুধের প্রোটিনে হোয়ে (Whey) প্রোটিনের শতকরা পরিমাণ 18%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "দুধে হোয়ে (Whey) প্রোটিনের শতকরা পরিমাণ → 18 %.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_81",
+      "type": "single",
+      "question": "গো-দুধে প্রোটিনের শতকরা পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.9%",
+        "b": "3.2%",
+        "c": "7.0%",
+        "d": "18.0%"
+      },
+      "answer": "b",
+      "explanation": "গো-দুধে প্রোটিন থাকে 3.2%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "গো-দুধে প্রোটিন থাকে → 3.2%",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_82",
+      "type": "single",
+      "question": "মানুষের 100 mL দুধে প্রোটিনের শতকরা পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3.2%",
+        "b": "7.0%",
+        "c": "0.9%",
+        "d": "4.5%"
+      },
+      "answer": "c",
+      "explanation": "মানুষের 100 mL দুধে প্রোটিনের পরিমাণ 0.9%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "মানুষের 100 ml দুধে প্রোটিনের পরিমাণ → 0.9%.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_83",
+      "type": "single",
+      "question": "দুধের প্রোটিনের শতকরা কত ভাগ ক্যাসিন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "18%",
+        "b": "68%",
+        "c": "92%",
+        "d": "82%"
+      },
+      "answer": "d",
+      "explanation": "দুধের প্রোটিনের শতকরা 82% হলো ক্যাসিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "দুধের প্রোটিনের শতকরা ক্যাসিন → 82%.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_84",
+      "type": "single",
+      "question": "মাখন নিচের কোন ভিটামিনের উৎকৃষ্ট উৎস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Vit-A",
+        "b": "Vit-C",
+        "c": "Vit-B₁",
+        "d": "Vit-B₆"
+      },
+      "answer": "a",
+      "explanation": "মাখন Vit-A এর উৎকৃষ্ট উৎস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "মাখন ভিটামিনের উৎকৃষ্ট উৎস → Vit – A",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_85",
+      "type": "single",
+      "question": "প্রতি শতগ্রাম মাখনে ভিটামিন-A এর পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1000 – 2000 I.U",
+        "b": "3000 – 4000 I.U",
+        "c": "5000 – 6000 I.U",
+        "d": "500 – 800 I.U"
+      },
+      "answer": "b",
+      "explanation": "প্রতি শতগ্রাম মাখনে 3000 – 4000 I.U ভিটামিন-A থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "প্রতি শতগ্রাম মাখনে 'ভিটামিন-এ' থাকে → 3000 – 4000 I.U",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_86",
+      "type": "single",
+      "question": "দুধের অসমোল (Osmole) রূপে কাজ করে নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যাসিন",
+        "b": "হোয়ে প্রোটিন",
+        "c": "ল্যাক্টোজ",
+        "d": "বাটার ফ্যাট"
+      },
+      "answer": "c",
+      "explanation": "ল্যাক্টোজ দুধের অসমোল (Osmole) রূপে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "দুধের Osmole রূপে কাজ করে → ল্যাক্টোজ।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_87",
+      "type": "single",
+      "question": "তাপ প্রয়োগে দুধকে জীবাণুমুক্ত করার প্রক্রিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাস্তুরায়ন",
+        "b": "কোয়াগুলেশন",
+        "c": "মন্থন",
+        "d": "ব্লাঞ্চিং"
+      },
+      "answer": "a",
+      "explanation": "তাপ প্রয়োগে দুধকে জীবাণুমুক্ত করার প্রক্রিয়াকে পাস্তুরায়ন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "তাপ প্রয়োগে দুধকে জীবাণুমুক্ত করার প্রক্রিয়াকে বলে → পাস্তুরায়ন।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_88",
+      "type": "multiple_completion",
+      "question": "দুধের ক্যাজিন প্রোটিনের প্রকারভেদ হলো—",
+      "statements": [
+        "i. হোয়ে (Whey) প্রোটিন",
+        "ii. α S1 ক্যাজিন ও α S2 ক্যাজিন",
+        "iii. β ক্যাজিন ও κ ক্যাজিন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ক্যাজিনের প্রকারভেদ হলো α S1 ক্যাজিন, α S2 ক্যাজিন, β ক্যাজিন ও κ ক্যাজিন; হোয়ে (Whey) দুধের ভিন্ন শ্রেণির প্রোটিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "ক্যাজিনের প্রকারভেদ → α S1 ক্যাজিন, α S2 ক্যাজিন β ক্যাজিন, κ ক্যাজিন।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_89",
+      "type": "single",
+      "question": "হেয়ার ওয়েলের ইমালসিফায়ার (Emulsifier) রূপে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বোরিক এসিড",
+        "b": "সাইট্রিক এসিড",
+        "c": "অ্যাসিটিক এসিড",
+        "d": "অলিক এসিড"
+      },
+      "answer": "d",
+      "explanation": "হেয়ার ওয়েলের ইমালসিফায়ার (Emulsifier) রূপে অলিক এসিড ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "হেয়ার ওয়েলের ইমালসিফাইয়ার (Emulsifier) রূপে ব্যবহৃত হয় → অলিক এসিড। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_90",
+      "type": "single",
+      "question": "ভ্যানিশিং ক্রিমের প্রধান উপাদান নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বোরাক্স",
+        "b": "তরল প্যারাফিন",
+        "c": "জিংক স্টিয়ারেট",
+        "d": "অলিক এসিড"
+      },
+      "answer": "a",
+      "explanation": "ভ্যানিশিং ক্রিমের প্রধান উপাদান হলো বোরাক্স।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "ভ্যানিশিং ক্রিমের প্রধান উপাদান → বোরাক্স। [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_91",
+      "type": "multiple_completion",
+      "question": "টয়লেট পরিষ্কারের কাজে Ca(ClO)₂-এর ভূমিকা হলো—",
+      "statements": [
+        "i. দুর্গন্ধ দূর করা",
+        "ii. গ্রিজ বা চর্বি অপসারণ করা",
+        "iii. দাগ দূর করা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "টয়লেটের দুর্গন্ধ ও দাগ দূর করতে Ca(ClO)₂ ব্যবহৃত হয়; অপরদিকে গ্রিজ বা চর্বি অপসারণে NaOH ব্যবহৃত হয়।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "টয়লেটের দুর্গন্ধ ও দাগ দূর করতে ব্যবহৃত রাসায়নিকটি হলো → Ca(ClO)₂. [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_92",
+      "type": "single",
+      "question": "বেবি পাউডারে অ্যান্টিসেপটিক হিসেবে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জিংক স্টিয়ারেট",
+        "b": "বোরাক্স",
+        "c": "ডি-ন্যাচার্ড অ্যালকোহল-40",
+        "d": "বোরিক এসিড"
+      },
+      "answer": "d",
+      "explanation": "বেবি পাউডারে অ্যান্টিসেপটিক হিসেবে বোরিক এসিড ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "বেবি পাউডারে এন্টিসেপ্টিক হিসাবে ব্যবহৃত হয় → বোরিক এসিড। [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_93",
+      "type": "single",
+      "question": "বেবি পাউডারের কোন উপাদানটি Diaper rash দূর করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বোরিক এসিড",
+        "b": "ম্যাগনেসিয়াম স্টিয়ারেট",
+        "c": "বোরাক্স",
+        "d": "টেলক্"
+      },
+      "answer": "a",
+      "explanation": "বেবি পাউডারে বোরিক এসিড Diaper rash দূর করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "বেবি পাউডারে Diaper rash দূর করে → বোরিক এসিড।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_94",
+      "type": "single",
+      "question": "লিপস্টিকে ময়েশ্চারাইজার রূপে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মোম",
+        "b": "তরল প্যারাফিন",
+        "c": "গ্লিসারিন/গ্লিসারল",
+        "d": "অলিক এসিড"
+      },
+      "answer": "c",
+      "explanation": "লিপস্টিকে ময়েশ্চারাইজার রূপে গ্লিসারিন বা গ্লিসারল ব্যবহৃত হয়।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "লিপস্টিকে ময়েশ্চারাইজার রূপে ব্যবহৃত হয় → গ্লিসারিন/গ্লিসারল। [DAT: 17-18]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_95",
+      "type": "single",
+      "question": "মেহেদীর রঙের জন্য দায়ী উপাদান নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জেরানিওল",
+        "b": "লাসোন (Lawsone)",
+        "c": "মেনথল",
+        "d": "α-টারপিনিওল"
+      },
+      "answer": "b",
+      "explanation": "মেহেদীর রঙের জন্য দায়ী উপাদান হলো লাসোন (Lawsone)।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "মেহেদীর রংয়ের জন্য দায়ী → লাসোন (Lawsone). [MAT: 16-17]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_96",
+      "type": "single",
+      "question": "কোল্ড ক্রিম প্রস্তুতিতে লুব্রিকেন্ট হিসেবে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বোরাক্স",
+        "b": "গ্লিসারিন",
+        "c": "অলিক এসিড",
+        "d": "তরল প্যারাফিন"
+      },
+      "answer": "d",
+      "explanation": "কোল্ড ক্রিম প্রস্তুতিতে লুব্রিকেন্ট হিসেবে তরল প্যারাফিন ব্যবহৃত হয়।",
+      "exam_tags": [
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "কোল্ড ক্রিম প্রস্তুতিতে লুব্রিকেন্ট হিসেবে ব্যবহৃত হয় → তরল প্যারাফিন। [DAT: 16-17]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_97",
+      "type": "single",
+      "question": "বেকিং সোডার রাসায়নিক সংকেত নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Na₂CO₃",
+        "b": "NaHCO₃",
+        "c": "NaOH",
+        "d": "Ca(ClO)₂"
+      },
+      "answer": "b",
+      "explanation": "বেকিং সোডার রাসায়নিক ফর্মুলা হলো NaHCO₃।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "বেকিং সোডার রাসায়নিক ফর্মুলা → NaHCO₃ [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_98",
+      "type": "single",
+      "question": "টেলকম পাউডার প্রস্তুতির মূল উপাদান টেলক্-এর রাসায়নিক সংকেত নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3MgO·2SiO₂·2H₂O",
+        "b": "2MgO·4SiO₂·H₂O",
+        "c": "3MgO·4SiO₂·H₂O",
+        "d": "4MgO·3SiO₂·H₂O"
+      },
+      "answer": "c",
+      "explanation": "টেলকম পাউডার প্রস্তুতির মূল উপাদান হলো টেলক্, যার রাসায়নিক সংকেত 3MgO·4SiO₂·H₂O।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "টেলকম পাউডার প্রস্তুতির মূল উপাদান হলো → টেলক্ (3MgO. 4SiO₂. H₂O).",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_99",
+      "type": "single",
+      "question": "লিপস্টিকের মূল উপাদান নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বোরাক্স",
+        "b": "মোম",
+        "c": "টেলক্",
+        "d": "বোরিক এসিড"
+      },
+      "answer": "b",
+      "explanation": "লিপস্টিক তৈরির মূল উপাদান হলো মোম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "লিপস্টিকের মূল উপাদান → মোম।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_100",
+      "type": "single",
+      "question": "টয়লেট ক্লিনারের প্রধান উপাদান নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাকুয়া অ্যামোনিয়া",
+        "b": "সোডিয়াম বাইকার্বনেট (NaHCO₃)",
+        "c": "ক্যালসিয়াম হাইড্রক্সাইড (Ca(OH)₂)",
+        "d": "কস্টিক সোডা (NaOH)"
+      },
+      "answer": "d",
+      "explanation": "টয়লেট ক্লিনারের প্রধান উপাদান হলো কস্টিক সোডা (NaOH)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "টয়লেট ক্লিনারের প্রধান উপাদান → কস্টিক সোডা (NaOH).",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_101",
+      "type": "single",
+      "question": "গ্রিজ অপসারণের জন্য টয়লেট ক্লিনারে নিচের কোনটি ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "NaOH",
+        "b": "NH₄OH",
+        "c": "Na₄P₂O₇",
+        "d": "NaHCO₃"
+      },
+      "answer": "a",
+      "explanation": "টয়লেট ক্লিনারে গ্রিজ অপসারণের জন্য কস্টিক সোডা বা NaOH ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "গ্রিজ অপসারণের জন্য টয়লেট ক্লিনারে ব্যবহার করা হয় → NaOH.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_102",
+      "type": "single",
+      "question": "গ্লাস ক্লিনারের প্রধান উপাদান নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কস্টিক সোডা",
+        "b": "ক্যালসিয়াম হাইপোক্লোরাইট",
+        "c": "অ্যাকুয়া অ্যামোনিয়া",
+        "d": "সোডিয়াম কার্বনেট"
+      },
+      "answer": "c",
+      "explanation": "গ্লাস ক্লিনারের প্রধান উপাদান হলো অ্যাকুয়া অ্যামোনিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "গ্লাস ক্লিনারের প্রধান উপাদান → অ্যাকুয়া অ্যামোনিয়া।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_103",
+      "type": "single",
+      "question": "গ্লাস ক্লিনারে রাবিং অ্যালকোহল হিসেবে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিথাইল অ্যালকোহল",
+        "b": "iso-প্রোপাইল অ্যালকোহল",
+        "c": "ইথাইল অ্যালকোহল",
+        "d": "n-বিউটাইল অ্যালকোহল"
+      },
+      "answer": "b",
+      "explanation": "গ্লাস ক্লিনারে রাবিং অ্যালকোহল হিসেবে iso-প্রোপাইল অ্যালকোহল ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "গ্লাস ক্লিনারে ব্যবহৃত রাবিং অ্যালকোহল → iso- প্রোপাইল অ্যালকোহল।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_104",
+      "type": "single",
+      "question": "নেইল পলিশের দ্রাবক হিসেবে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইথাইল অ্যালকোহল",
+        "b": "মিথাইল অ্যালকোহল",
+        "c": "iso-প্রোপাইল অ্যালকোহল",
+        "d": "ফিনাইল ইথাইল অ্যালকোহল"
+      },
+      "answer": "a",
+      "explanation": "নেইল পলিশের দ্রাবক হিসেবে ইথাইল অ্যালকোহল ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "নেইল পলিশ এর দ্রাবক → ইথাইল অ্যালকোহল।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_105",
+      "type": "single",
+      "question": "মেহেদি পাতার নির্যাসে নিচের কোন যৌগটির প্রাধান্য থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "t-বিউটাইল হাইড্রোকুইনোন",
+        "b": "4-হাইড্রোক্সি 1,2- ন্যাপথা কুইনোন",
+        "c": "2-হাইড্রোক্সি বেনজয়িক এসিড",
+        "d": "2-হাইড্রোক্সি 1,4- ন্যাপথা কুইনোন"
+      },
+      "answer": "d",
+      "explanation": "মেহেদি পাতার নির্যাসে 2-হাইড্রোক্সি 1,4- ন্যাপথা কুইনোন (লাসোন)-এর প্রাধান্য থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "মেহেদি পাতার নির্যাসে প্রাধান্য থাকে → 2-হাইড্রোক্সি 1,4- ন্যাপথা কুইনোন।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_106",
+      "type": "single",
+      "question": "অত্যধিক সূর্যালোকে তেলের বিয়োজন রোধকরূপে নিচের কোনটি কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2-হাইড্রোক্সি-1,4-ন্যাপথাকুইনোন",
+        "b": "ফিনাইল ইথাইল অ্যালকোহল",
+        "c": "t-বিউটাইল হাইড্রোকুইনোন",
+        "d": "জিংক স্টিয়ারেট"
+      },
+      "answer": "c",
+      "explanation": "অত্যধিক সূর্যালোকে তেলের বিয়োজন রোধকরূপে t-বিউটাইল হাইড্রোকুইনোন কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "অত্যধিক সূর্যালোকে তেলের বিয়োজন রোধকরূপে কাজ করে → t-বিউটাইল হাইড্রোকুইনোন।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_107",
+      "type": "single",
+      "question": "টেলকম পাউডারে অ্যান্টিসেপটিক হিসেবে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বোরাক্স",
+        "b": "জিংক স্টিয়ারেট",
+        "c": "তরল প্যারাফিন",
+        "d": "সোডিয়াম লরাইল সালফেট"
+      },
+      "answer": "b",
+      "explanation": "টেলকম পাউডারে অ্যান্টিসেপটিক হিসেবে জিংক স্টিয়ারেট ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "টেলকম পাউডারে অ্যান্টিসেপটিক হিসেবে ব্যবহৃত হয় → জিংক স্টিয়ারেট।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_108",
+      "type": "single",
+      "question": "নিচের কোনটি 'চুলের কোমলতাদায়ক' হিসেবে কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাইন তেল",
+        "b": "সরিষার তেল",
+        "c": "তরল প্যারাফিন",
+        "d": "কেনোলা ওয়েল"
+      },
+      "answer": "d",
+      "explanation": "কেনোলা ওয়েল 'চুলের কোমলতাদায়ক' হিসেবে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "'চুলের কোমলতাদায়ক' হিসেবে কাজ করে → কেনোলা ওয়েল।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_109",
+      "type": "single",
+      "question": "কোল্ড ক্রিমে অ্যান্টিসেপটিকরূপে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বোরাক্স",
+        "b": "তরল প্যারাফিন",
+        "c": "জিংক স্টিয়ারেট",
+        "d": "বোরিক এসিড"
+      },
+      "answer": "a",
+      "explanation": "কোল্ড ক্রিমে অ্যান্টিসেপটিকরূপে বোরাক্স ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "কোল্ডক্রিমে অ্যান্টিসেপটিকরূপে ব্যবহৃত হয় → বোরাক্স।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_110",
+      "type": "single",
+      "question": "গোলাপ জলের মনোমুগ্ধকর সুগন্ধের কারণ নিচের কোন যৌগটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "iso-প্রোপাইল অ্যালকোহল",
+        "b": "ইথাইল অ্যালকোহল",
+        "c": "ফিনাইল ইথাইল অ্যালকোহল",
+        "d": "মেনথল"
+      },
+      "answer": "c",
+      "explanation": "গোলাপ জলের মনোমুগ্ধকর সুগন্ধের কারণ হলো ফিনাইল ইথাইল অ্যালকোহল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "গোলাপ জলের মনোমুগ্ধকর সুগন্ধের কারণ → ফিনাইল ইথাইল অ্যালকোহল।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_111",
+      "type": "single",
+      "question": "গ্লাস ক্লিনারের পানির খরতা নিবারণ করে নিচের কোন যৌগটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Na₂SO₄",
+        "b": "Na₄P₂O₇",
+        "c": "NaNO₃",
+        "d": "NaCl"
+      },
+      "answer": "b",
+      "explanation": "গ্লাস ক্লিনারের পানির খরতা নিবারণ করতে টেট্রাসোডিয়াম পাইরোফসফেট (Na₄P₂O₇) ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "গ্লাস ক্লিনারের পানির খরতা নিবারণ করে → Na₄P₂O₇.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_112",
+      "type": "single",
+      "question": "আফটার সেভ প্রস্তুতিতে অ্যান্টিসেপটিক হিসেবে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "iso-প্রোপাইল অ্যালকোহল",
+        "b": "ফিনাইল ইথাইল অ্যালকোহল",
+        "c": "গ্লিসারিন",
+        "d": "ডি-ন্যাচার্ড অ্যালকোহল-40"
+      },
+      "answer": "d",
+      "explanation": "আফটার সেভ প্রস্তুতিতে অ্যান্টিসেপটিক হিসেবে ডি-ন্যাচার্ড অ্যালকোহল-40 ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "আফটার সেভ প্রস্তুতিতে ব্যবহৃত অ্যান্টিসেপটিক → ডি-ন্যাচার্ড অ্যালকোহল-40.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_113",
+      "type": "single",
+      "question": "গ্লাস ক্লিনারে সারফেকট্যান্ট হিসেবে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোডিয়াম লরাইল সালফেট",
+        "b": "সোডিয়াম বেনজোয়েট",
+        "c": "সোডিয়াম নাইট্রাইট",
+        "d": "সোডিয়াম সালফাইট"
+      },
+      "answer": "a",
+      "explanation": "গ্লাস ক্লিনারে সারফেকট্যান্ট হিসেবে সোডিয়াম লরাইল সালফেট ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "গ্লাস ক্লিনারে সারফেকট্যান্ট হিসেবে ব্যবহৃত হয় → সোডিয়াম লরাইল সালফেট।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_114",
+      "type": "single",
+      "question": "ত্বকের কেরাটিনের আর্দ্রতা কত হলে ত্বক শুষ্ক হয়ে যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10–20%",
+        "b": "20–30%",
+        "c": "< 10%",
+        "d": "> 40%"
+      },
+      "answer": "c",
+      "explanation": "ত্বকের কেরাটিনের আর্দ্রতা 10%-এর কম (< 10%) হলে ত্বক শুষ্ক হয়ে যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "ত্বকের কেরাটিনের আর্দ্রতা হলে ত্বক শুষ্ক হয় → <10%",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_115",
+      "type": "single",
+      "question": "পাইন তেলের মূল উপাদান নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "α terpineol",
+        "b": "Geraniol",
+        "c": "Menthol",
+        "d": "Lawsone"
+      },
+      "answer": "a",
+      "explanation": "পাইন তেলের মূল উপাদান হলো α terpineol।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "পাইন তেলের মূল উপাদান → α terpineol.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_116",
+      "type": "single",
+      "question": "প্রাকৃতিক উদ্ভিদের সুগন্ধী রাসায়নিক যৌগ নিচের কোন শ্রেণিভুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যামিন",
+        "b": "কার্বক্সিলিক এসিড",
+        "c": "কিটোন",
+        "d": "এস্টার"
+      },
+      "answer": "d",
+      "explanation": "প্রাকৃতিক উদ্ভিদের সুগন্ধী রাসায়নিক যৌগ হলো এস্টার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "প্রাকৃতিক উদ্ভিদের সুগন্ধী রাসায়নিক যৌগ হল → এস্টার।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_117",
+      "type": "single",
+      "question": "নিচের কোনটিকে সার্বিক দ্রাবক বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইথানল",
+        "b": "পানি",
+        "c": "অ্যাসিটোন",
+        "d": "ক্লোরোফর্ম"
+      },
+      "answer": "b",
+      "explanation": "পানিকে সার্বিক দ্রাবক বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "সার্বিক দ্রাবক → পানি।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_118",
+      "type": "single",
+      "question": "গলা ও শ্বাসনালি পরিষ্কারক রূপে নিচের কোনটি কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জেরানিওল",
+        "b": "সরবিটল",
+        "c": "মেনথল",
+        "d": "ইরিথ্রিটল"
+      },
+      "answer": "c",
+      "explanation": "মেনথল গলা ও শ্বাসনালি পরিষ্কারক রূপে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "গলা ও শ্বাসনালি পরিষ্কারক রূপে কাজ করে → মেনথল।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_119",
+      "type": "single",
+      "question": "গ্লুকোজ থেকে ইথানল কোন প্রক্রিয়ায় তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গাঁজন প্রক্রিয়ায়",
+        "b": "পাস্তুরায়ন প্রক্রিয়ায়",
+        "c": "কোয়াগুলেশন প্রক্রিয়ায়",
+        "d": "পেপটাইজেশন প্রক্রিয়ায়"
+      },
+      "answer": "a",
+      "explanation": "গ্লুকোজ থেকে গাঁজন প্রক্রিয়ায় ইথানল তৈরি হয়।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "গ্লুকোজ থেকে ইথানল তৈরি হয় → গাঁজন প্রক্রিয়ায়। [DAT: 24-25]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_120",
+      "type": "single",
+      "question": "স্বাভাবিক ভিনেগার প্রস্তুতিতে সুক্রোজের আর্দ্রবিশ্লেষণে কোন এনজাইম ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাইমেজ",
+        "b": "ইনভার্টেজ",
+        "c": "ম্যালটেজ",
+        "d": "ডায়াস্টেজ"
+      },
+      "answer": "b",
+      "explanation": "স্বাভাবিক ভিনেগার প্রস্তুতিতে সুক্রোজের আর্দ্রবিশ্লেষণে ইনভার্টেজ এনজাইম ব্যবহৃত হয়।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "স্বাভাবিক ভিনেগার প্রস্তুতিতে সুক্রোজের আর্দ্র বিশ্লেষণে ব্যবহৃত এনজাইম → ইনভার্টেজ। [DAT: 21-22]",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_121",
+      "type": "multiple_completion",
+      "question": "ভিনেগারের উপাদান সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. এতে 6–10% CH₃COOH থাকে",
+        "ii. এতে 90–94% পানি থাকে",
+        "iii. এটি ইথানয়িক এসিডের জলীয় দ্রবণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ভিনেগার হলো 6–10% CH₃COOH (ইথানয়িক এসিড) এবং 90–94% পানির জলীয় দ্রবণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "ভিনেগারে থাকে → 6 – 10% CH₃COOH, 90 – 94% পানি।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_122",
+      "type": "multiple_completion",
+      "question": "16–20% ডাইস্যাকারাইড উপস্থিত থাকে—",
+      "statements": [
+        "i. আখের রসে",
+        "ii. গরুর দুধে",
+        "iii. খেজুরের রসে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "আখের রস ও খেজুরের রসে শতকরা 16–20% ডাইস্যাকারাইড (সুক্রোজ) থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "আখে বা খেজুর রসে শতকরা ডাইস্যাকারাইড থাকে → 16 – 20%",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_123",
+      "type": "multiple_completion",
+      "question": "ভিনেগার প্রস্তুতিতে ঈস্টের বৃদ্ধিতে সহায়তা করে—",
+      "statements": [
+        "i. (NH₄)₃PO₄",
+        "ii. (NH₄)₂SO₄",
+        "iii. Na₂CO₃"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ভিনেগার প্রস্তুতিতে ঈস্টের বৃদ্ধিতে (NH₄)₃PO₄ এবং (NH₄)₂SO₄ সহায়তা করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "ভিনেগার প্রস্তুতিতে ঈস্টের বৃদ্ধিতে সহায়তা করে → (NH₄)₃PO₄, (NH₄)₂SO₄.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_124",
+      "type": "single",
+      "question": "CH₃COOH-এর 6–10% জলীয় দ্রবণকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফরমালিন",
+        "b": "অ্যাকুয়া অ্যামোনিয়া",
+        "c": "ভিনেগার",
+        "d": "রেক্টিফাইড স্পিরিট"
+      },
+      "answer": "c",
+      "explanation": "CH₃COOH-এর 6–10% জলীয় দ্রবণকে ভিনেগার বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "CH₃COOH এর 6 – 10% জলীয় দ্রবণ → ভিনেগার।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_125",
+      "type": "single",
+      "question": "ভিনেগার নিচের কোন ধরনের পদার্থ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিষিদ্ধ প্রিজারভেটিভ",
+        "b": "কৃত্রিম অ্যান্টিঅক্সিডেন্ট",
+        "c": "কিলেটিং এজেন্ট",
+        "d": "নিরাপদ খাদ্য সংরক্ষক"
+      },
+      "answer": "d",
+      "explanation": "ভিনেগার একটি নিরাপদ খাদ্য সংরক্ষক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "ভিনেগার একটি → নিরাপদ খাদ্য সংরক্ষক।",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_126",
+      "type": "single",
+      "question": "খেজুরের রসে শতকরা কত ভাগ সুক্রোজ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "16–20%",
+        "b": "6–10%",
+        "c": "25–30%",
+        "d": "40–45%"
+      },
+      "answer": "a",
+      "explanation": "খেজুরের রসে 16–20% সুক্রোজ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "খেজুরের রসে সুক্রোজ থাকে → 16 – 20%.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_127",
+      "type": "single",
+      "question": "ইস্টের বৃদ্ধিতে নিচের কোন যৌগদ্বয় ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Na₂CO₃ ও NaHCO₃",
+        "b": "(NH₄)₂SO₄ ও (NH₄)₃PO₄",
+        "c": "NaNO₃ ও NaNO₂",
+        "d": "Na₂SO₃ ও K₂SO₃"
+      },
+      "answer": "b",
+      "explanation": "ইস্টের বৃদ্ধিতে অ্যামোনিয়াম সালফেট ((NH₄)₂SO₄) ও অ্যামোনিয়াম ফসফেট ((NH₄)₃PO₄) ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "ইস্টের বৃদ্ধিতে ব্যবহৃত হয় → (NH₄)₂SO₄ ও (NH₄)₃PO₄.",
+        "section": "রেফারেন্স বুক (হাজারী স্যার)",
+        "author": "হাজারী স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_128",
+      "type": "multiple_completion",
+      "question": "খাদ্য নিরাপত্তা বলতে বোঝায়—",
+      "statements": [
+        "i. খাদ্যে কৃত্রিম রং মেশানো",
+        "ii. খাদ্যকে জীবাণুমুক্ত রাখা",
+        "iii. খাদ্যকে দূষণমুক্ত রাখা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "খাদ্য নিরাপত্তা বলতে খাদ্যকে জীবাণু ও দূষণমুক্ত রাখাকে বোঝায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "খাদ্য নিরাপত্তা → খাদ্যকে জীবাণু ও দূষণমুক্ত রাখা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_129",
+      "type": "single",
+      "question": "খাদ্য নিরাপত্তার জন্য WHO নির্ধারিত নিয়ামক বা নির্দেশনা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩টি",
+        "b": "৪টি",
+        "c": "৭টি",
+        "d": "৫টি"
+      },
+      "answer": "d",
+      "explanation": "খাদ্য নিরাপত্তার জন্য WHO নির্ধারিত নিয়ামক বা নির্দেশনা হলো ৫টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "খাদ্য নিরাপত্তার জন্য WHO নির্ধারিত নিয়ামক/নির্দেশনা → ৫টি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_130",
+      "type": "single",
+      "question": "দেহে খাদ্যের অভ্যন্তরীণ দহনে উৎপন্ন শক্তির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থার্মোজেনেসিস",
+        "b": "অসমোসিস",
+        "c": "ইলেকট্রোপোরেশন",
+        "d": "পেপটাইজেশন"
+      },
+      "answer": "a",
+      "explanation": "দেহে খাদ্যের অভ্যন্তরীণ দহনে উৎপন্ন শক্তিকে থার্মোজেনেসিস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "দেহে খাদ্যের অভ্যন্তরীণ দহনে উৎপন্ন শক্তির নাম → থার্মোজেনেসিস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_131",
+      "type": "single",
+      "question": "আমাদের শরীরের গঠনকারী কোষের প্রধান উপাদান যৌগ নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শর্করা",
+        "b": "ভিটামিন",
+        "c": "প্রোটিন",
+        "d": "খনিজ লবণ"
+      },
+      "answer": "c",
+      "explanation": "আমাদের শরীরের গঠনকারী কোষের প্রধান উপাদান যৌগ হলো প্রোটিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "আমাদের শরীরের গঠনকারী কোষের প্রধান উপাদান যৌগ → প্রোটিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_132",
+      "type": "single",
+      "question": "ভিটামিন B₂-এর রাসায়নিক নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থায়ামিন",
+        "b": "ফলিক এসিড",
+        "c": "অ্যাসকরবিক এসিড",
+        "d": "রিবোফ্লাভিন"
+      },
+      "answer": "d",
+      "explanation": "ভিটামিন B₂-এর রাসায়নিক নাম হলো রিবোফ্লাভিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "ভিটামিন B₂ এর রাসায়নিক নাম → রিবোফ্লাভিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_133",
+      "type": "multiple_completion",
+      "question": "পানিতে দ্রবণীয় ভিটামিন হলো—",
+      "statements": [
+        "i. ভিটামিন বি কমপ্লেক্স",
+        "ii. ভিটামিন A",
+        "iii. ভিটামিন C"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ভিটামিন বি কমপ্লেক্স ও ভিটামিন সি পানিতে দ্রবণীয় ভিটামিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "পানিতে দ্রবণীয় ভিটামিন → ভিটামিন বি কমপ্লেক্স ও ভিটামিন সি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_134",
+      "type": "single",
+      "question": "খাদ্যবস্তুর জারণ রোধ করার জন্য নিচের কোন গ্যাসটি ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "SO₂",
+        "b": "NH₃",
+        "c": "H₂S",
+        "d": "CH₄"
+      },
+      "answer": "a",
+      "explanation": "খাদ্যবস্তুর জারণ রোধ করার জন্য SO₂ ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৩৪",
+        "raw_fact": "খাদ্যবস্তুর জারণ রোধ করার জন্য ব্যবহার করা হয় → SO₂",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_135",
+      "type": "single",
+      "question": "ইলেকট্রোপোরেশনের মাধ্যমে নিচের কোন খাদ্যটি সংরক্ষণ করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গুঁড়া দুধ",
+        "b": "শুকনো ফল",
+        "c": "ফলের জুস",
+        "d": "মাংসজাত খাদ্য"
+      },
+      "answer": "c",
+      "explanation": "ইলেকট্রোপোরেশনের মাধ্যমে ফলের জুস সংরক্ষণ করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৩৫",
+        "raw_fact": "ইলেকট্রোপোরেশনের মাধ্যমে সংরক্ষণ করা হয় → ফলের জুস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_136",
+      "type": "single",
+      "question": "খাদ্যের পচনের জন্য দায়ী অন্যতম উপাদান নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চিনি",
+        "b": "খাদ্য লবণ",
+        "c": "সরিষার তেল",
+        "d": "পানি"
+      },
+      "answer": "d",
+      "explanation": "খাদ্যের পচনের জন্য দায়ী অন্যতম উপাদান হলো পানি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৩৬",
+        "raw_fact": "খাদ্যের পচনের জন্য দায়ী অন্যতম উপাদান → পানি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_137",
+      "type": "single",
+      "question": "সাসপেনশন নিচের কোন ধরনের মিশ্রণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমসত্ত্ব মিশ্রণ",
+        "b": "অসমসত্ত্ব মিশ্রণ",
+        "c": "প্রকৃত দ্রবণ",
+        "d": "বিশুদ্ধ যৌগ"
+      },
+      "answer": "b",
+      "explanation": "সাসপেনশন হলো একটি অসমসত্ত্ব মিশ্রণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৩৭",
+        "raw_fact": "সাসপেনশন হলো → অসমসত্ত্ব মিশ্রণ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_138",
+      "type": "single",
+      "question": "বাটারের দুর্গন্ধের জন্য দায়ী নিচের কোন এসিডটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিউটানয়িক এসিড",
+        "b": "ইথানয়িক এসিড",
+        "c": "সাইট্রিক এসিড",
+        "d": "অলিক এসিড"
+      },
+      "answer": "a",
+      "explanation": "বাটারের দুর্গন্ধের জন্য বিউটানয়িক এসিড দায়ী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৩৮",
+        "raw_fact": "বাটারের দুর্গন্ধের জন্য দায়ী → বিউটানয়িক এসিড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_139",
+      "type": "single",
+      "question": "কোনো কঠিন বস্তু কণা অন্য ফেজে বণ্টিত হয়ে যে কলয়েড গঠন করে, তার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইমালশন",
+        "b": "ফোম",
+        "c": "সল",
+        "d": "অ্যারোসল"
+      },
+      "answer": "c",
+      "explanation": "কোনো কঠিন বস্তু কণা অন্য ফেজে বণ্টিত হয়ে যে কলয়েড গঠন করে তাকে সল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৩৯",
+        "raw_fact": "যদি কোনো কঠিন বস্তু কণা অন্য ফেজ এ বণ্টিত হয়ে কলয়েড গঠন করে তার নাম → সল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_140",
+      "type": "single",
+      "question": "উচ্চতর ফ্যাটি এসিডের সোডিয়াম লবণকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডিটারজেন্ট",
+        "b": "গ্লিসারিন",
+        "c": "মোম",
+        "d": "সাবান"
+      },
+      "answer": "d",
+      "explanation": "উচ্চতর ফ্যাটি এসিডের সোডিয়াম লবণ হলো সাবান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪০",
+        "raw_fact": "উচ্চতর ফ্যাটি এসিডের সোডিয়াম লবণ হলো → সাবান।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_141",
+      "type": "single",
+      "question": "স্নো তৈরিতে নিচের কোন ভিটামিনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভিটামিন A",
+        "b": "ভিটামিন E",
+        "c": "ভিটামিন C",
+        "d": "ভিটামিন K"
+      },
+      "answer": "b",
+      "explanation": "স্নো তৈরিতে ভিটামিন E ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪১",
+        "raw_fact": "স্নো তৈরিতে ব্যবহৃত ভিটামিন → ভিটামিন E।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_142",
+      "type": "single",
+      "question": "নিচের কোনটি থেকে ভিনেগার প্রস্তুতি অপেক্ষাকৃত সহজ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিথানল থেকে",
+        "b": "সুক্রোজ থেকে",
+        "c": "ইথানল থেকে",
+        "d": "স্টার্চ থেকে"
+      },
+      "answer": "c",
+      "explanation": "ইথানল থেকে ভিনেগার প্রস্তুতি অপেক্ষাকৃত সহজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪২",
+        "raw_fact": "ভিনেগার প্রস্তুতি অপেক্ষাকৃত সহজ হবে → ইথানল থেকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_143",
+      "type": "multiple_completion",
+      "question": "ইনভার্ট সুগার গঠিত হয় সমমোলার—",
+      "statements": [
+        "i. গ্লুকোজ দ্বারা",
+        "ii. ফ্রুক্টোজ দ্বারা",
+        "iii. ল্যাকটোজ দ্বারা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সমমোলার গ্লুকোজ ও ফ্রুক্টোজের মিশ্রণকে ইনভার্ট সুগার বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪৩",
+        "raw_fact": "সমমোলার গ্লুকোজ ও ফ্রুক্টোজের মিশ্রণকে বলে → ইনভার্ট সুগার।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_144",
+      "type": "single",
+      "question": "অংকুরিত বার্লি হতে নিচের কোনটি প্রস্তুত করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইডার ভিনেগার",
+        "b": "ওয়াইন ভিনেগার",
+        "c": "রাইস ভিনেগার",
+        "d": "মল্ট ভিনেগার"
+      },
+      "answer": "d",
+      "explanation": "অংকুরিত বার্লি হতে মল্ট ভিনেগার প্রস্তুত করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪৪",
+        "raw_fact": "অংকুরিত বার্লি হতে প্রস্তুতকৃত → মল্ট ভিনেগার।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_145",
+      "type": "single",
+      "question": "ভিনেগার কীভাবে ব্যাকটেরিয়া ধ্বংস করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্রবণে pH এর মান বাড়িয়ে দিয়ে",
+        "b": "দ্রবণে pH এর মান কমিয়ে দিয়ে",
+        "c": "অসমোসিস প্রক্রিয়ায় পানি শোষণ করে",
+        "d": "খাদ্যের তাপমাত্রা হ্রাস করে"
+      },
+      "answer": "b",
+      "explanation": "ভিনেগার দ্রবণে pH-এর মান কমিয়ে দিয়ে ব্যাকটেরিয়া ধ্বংস করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪৫",
+        "raw_fact": "ভিনেগার ব্যাকটেরিয়া ধ্বংস করে → দ্রবণে pH এর মান কমিয়ে দিয়ে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_146",
+      "type": "multiple_completion",
+      "question": "অ্যাসিটোব্যাকটরের প্রভাবে সংঘটিত বিক্রিয়াটির ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. এটি একটি বিজারণ প্রক্রিয়া",
+        "ii. এতে ইথানলের জারণ ঘটে",
+        "iii. এতে ইথানয়িক এসিড গঠিত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "অ্যাসিটোব্যাকটরের প্রভাবে ইথানলের জারণ দ্বারা ইথানয়িক এসিড গঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪৬",
+        "raw_fact": "অ্যাসিটোব্যাকটর এর প্রভাবে → ইথানলের জারণ দ্বারা ইথানয়িক এসিড গঠন হয়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_147",
+      "type": "single",
+      "question": "মল্টোজ হতে গ্লুকোজ উৎপাদনে কোন এনজাইম ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যালটেজ",
+        "b": "ইনভার্টেজ",
+        "c": "জাইমেজ",
+        "d": "ডায়াস্টেজ"
+      },
+      "answer": "a",
+      "explanation": "মল্টোজ হতে গ্লুকোজ উৎপাদনের ক্ষেত্রে ম্যালটেজ এনজাইম ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪৭",
+        "raw_fact": "মল্টোজ হতে গ্লুকোজ উৎপাদনের ক্ষেত্রে ব্যবহৃত এনজাইম → ম্যালটেজ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_148",
+      "type": "single",
+      "question": "ভিনেগারের অপর নাম নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিথানয়িক এসিড",
+        "b": "প্রোপানয়িক এসিড",
+        "c": "বিউটানয়িক এসিড",
+        "d": "ইথানয়িক এসিড"
+      },
+      "answer": "d",
+      "explanation": "ভিনেগারের অপর নাম ইথানয়িক এসিড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪৮",
+        "raw_fact": "ভিনেগার এর অপর নাম → ইথানয়িক এসিড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (কবীর স্যার)",
+        "author": "কবীর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_149",
+      "type": "single",
+      "question": "ঈস্টের বৃদ্ধির জন্য অনুকূল তাপমাত্রা নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0° – 4°C",
+        "b": "25° – 30°C",
+        "c": "10° – 15°C",
+        "d": "50° – 60°C"
+      },
+      "answer": "b",
+      "explanation": "ঈস্টের বৃদ্ধির জন্য অনুকূল তাপমাত্রা হলো 25° – 30°C।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৪৯",
+        "raw_fact": "ঈস্টের বৃদ্ধির জন্য অনুকূল তাপমাত্রা → 25° – 30°C",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_150",
+      "type": "single",
+      "question": "ইরিথ্রিটল নিচের কোন ধরনের পদার্থ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Non-caloric sweetener",
+        "b": "Synthetic antioxidant",
+        "c": "Food chelating agent",
+        "d": "Antimicrobial preservative"
+      },
+      "answer": "a",
+      "explanation": "ইরিথ্রিটল হলো একটি non-caloric sweetener।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৫০",
+        "raw_fact": "ইরিথ্রিটল হলো → A non-caloric sweetener.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_151",
+      "type": "single",
+      "question": "নিচের কোন যৌগটি রেক্টাম অঞ্চলে পানি স্বল্পতার সৃষ্টি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোডিয়াম বেনজোয়েট",
+        "b": "সাইট্রিক এসিড",
+        "c": "পটাশিয়াম নাইট্রাইট",
+        "d": "ক্যালসিয়াম কার্বাইড"
+      },
+      "answer": "c",
+      "explanation": "পটাশিয়াম নাইট্রাইট রেক্টাম অঞ্চলে পানি স্বল্পতার সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৫১",
+        "raw_fact": "রেক্টাম অঞ্চলে পানি স্বল্পতার সৃষ্টি করে → পটাশিয়াম নাইট্রাইট।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_152",
+      "type": "single",
+      "question": "Ca, Mg-এর মতো সাধারণ ধাতু বিশ্লেষণের জন্য EDTA প্রয়োগে pH-এর আদর্শ মান কত রাখতে হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "4",
+        "b": "7",
+        "c": "14",
+        "d": "10"
+      },
+      "answer": "d",
+      "explanation": "Ca ও Mg-এর মতো সাধারণ ধাতু বিশ্লেষণের জন্য EDTA প্রয়োগে pH-এর আদর্শ মান 10 রাখতে হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৫২",
+        "raw_fact": "Ca, Mg এর মতো সাধারণ ধাতু বিশ্লেষণের জন্য EDTA প্রয়োগে pH এর আদর্শ মান রাখতে হয় → 10.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_153",
+      "type": "single",
+      "question": "খাদ্য সংরক্ষণের জন্য উপযুক্ত তাপমাত্রা নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10–15°C",
+        "b": "0–4°C",
+        "c": "25–30°C",
+        "d": "30–45°C"
+      },
+      "answer": "b",
+      "explanation": "খাদ্য সংরক্ষণের জন্য উপযুক্ত তাপমাত্রা হলো 0–4°C।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৫৩",
+        "raw_fact": "খাদ্য সংরক্ষণের জন্য উপযুক্ত → 0–4°C",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_154",
+      "type": "single",
+      "question": "কাঁঠাল কৌটাজাত করতে নিচের কোনটি ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইট্রিক এসিড",
+        "b": "বোরিক এসিড",
+        "c": "অলিক এসিড",
+        "d": "বিউটানয়িক এসিড"
+      },
+      "answer": "a",
+      "explanation": "কাঁঠাল কৌটাজাত করতে সাইট্রিক এসিড ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৫৪",
+        "raw_fact": "কাঁঠাল কৌটাজাত করতে ব্যবহার করা হয় → সাইট্রিক এসিড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_155",
+      "type": "single",
+      "question": "কৌটায় শাকসবজি সংরক্ষণের জন্য ব্যবহৃত খাদ্য লবণের দ্রবণের মাত্রা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.1–0.5%",
+        "b": "6–10%",
+        "c": "1.5–2.5%",
+        "d": "16–20%"
+      },
+      "answer": "c",
+      "explanation": "কৌটায় শাকসবজি সংরক্ষণের জন্য 1.5–2.5% খাদ্য লবণের দ্রবণ ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৫৫",
+        "raw_fact": "কৌটায় শাকসবজি সংরক্ষণের জন্য ব্যবহৃত খাদ্য লবণের দ্রবণের মাত্রা কত → 1.5-2.5%",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_156",
+      "type": "single",
+      "question": "খাদ্য কৌটাজাতকরণে সিরাপ যোগকরণের পরবর্তী ধাপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্লাঞ্চিং",
+        "b": "এগজস্টিং",
+        "c": "রিটর্টিং",
+        "d": "কিউরিং"
+      },
+      "answer": "b",
+      "explanation": "খাদ্য কৌটাজাতকরণে সিরাপ যোগকরণের পরবর্তী ধাপ হলো এগজস্টিং।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৫৬",
+        "raw_fact": "খাদ্য কৌটাজাতকরণে সিরাপ যোগকরণ এর পরবর্তী ধাপ → এগজস্টিং।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_157",
+      "type": "single",
+      "question": "সবজি কাটার পর এনজাইমের প্রতিক্রিয়া রোধ করার জন্য নিচের কোনটি ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাসকরবিক এসিড",
+        "b": "বেনজয়িক এসিড",
+        "c": "বোরিক এসিড",
+        "d": "বিউটানয়িক এসিড"
+      },
+      "answer": "a",
+      "explanation": "সবজি কাটার পর এনজাইমের প্রতিক্রিয়া রোধ করার জন্য অ্যাসকরবিক এসিড ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৫৭",
+        "raw_fact": "সবজি কাটার পর এনজাইমের প্রতিক্রিয়া রোধ করার জন্য ব্যবহার করা হয় → অ্যাসকরবিক এসিড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_158",
+      "type": "multiple_completion",
+      "question": "বাঁশকোরলের ভিটামিন সম্পর্কিত সঠিক তথ্য হলো—",
+      "statements": [
+        "i. এতে ভিটামিন B₁, B₂ ও B₃ থাকে",
+        "ii. এতে ভিটামিন C ও E থাকে",
+        "iii. এতে ভিটামিন K থাকে না"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "বাঁশকোরলে ভিটামিন B₁, B₂, B₃, B₅, B₆, C ও E থাকে; কিন্তু ভিটামিন K থাকে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৫৮",
+        "raw_fact": "বাঁশকোরলে যে ভিটামিন থাকে না → Vitamin K (থাকে- vit – B₁, B₂, B₃, B₅, B₆, C, E)",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_159",
+      "type": "single",
+      "question": "নিচের কোনটির অভাবে বেরিবেরি রোগ হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রিবোফ্লাভিনের অভাবে",
+        "b": "ফলিক এসিডের অভাবে",
+        "c": "থায়ামিনের অভাবে",
+        "d": "অ্যাসকরবিক এসিডের অভাবে"
+      },
+      "answer": "c",
+      "explanation": "থায়ামিনের (ভিটামিন B₁) অভাবে বেরিবেরি রোগ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৫৯",
+        "raw_fact": "বেরিবেরি রোগ হয় → থায়ামিনের অভাবে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_160",
+      "type": "single",
+      "question": "মাতৃদুগ্ধে ল্যাকটোজের শতকরা পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.9%",
+        "b": "7.0%",
+        "c": "3.2%",
+        "d": "18.0%"
+      },
+      "answer": "b",
+      "explanation": "মাতৃদুগ্ধে ল্যাকটোজের পরিমাণ হলো 7.0%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৬০",
+        "raw_fact": "মাতৃদুগ্ধে ল্যাকটোজের পরিমাণ → 7.0%.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_161",
+      "type": "single",
+      "question": "মাখনে চর্বি ও পানির অনুপাত কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "80 : 18",
+        "b": "18 : 80",
+        "c": "70 : 30",
+        "d": "87 : 13"
+      },
+      "answer": "a",
+      "explanation": "মাখনে চর্বি ও পানির অনুপাত হলো 80 : 18।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৬১",
+        "raw_fact": "মাখনে চর্বি ও পানির অনুপাত → 80 : 18",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_162",
+      "type": "single",
+      "question": "গ্রীষ্মকালে পাস্তুরায়নের পর শীতলীকরণের জন্য তাপমাত্রা কত রাখা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0 – 4°C",
+        "b": "25 – 30°C",
+        "c": "60 – 65°C",
+        "d": "7 – 10°C"
+      },
+      "answer": "d",
+      "explanation": "গ্রীষ্মকালে পাস্তুরায়নের পর শীতলীকরণের জন্য তাপমাত্রা 7 – 10°C রাখা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৬২",
+        "raw_fact": "গ্রীষ্মকালে পাস্তুরায়নের পর শীতলীকরণের জন্য তাপমাত্রা → 7 – 10°C.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_163",
+      "type": "single",
+      "question": "দুধের ক্রিম এবং ঘোল পরস্পর থেকে আলাদা করার প্রক্রিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাস্তুরায়ন",
+        "b": "কোয়াগুলেশন",
+        "c": "মন্থন",
+        "d": "পেপটাইজেশন"
+      },
+      "answer": "c",
+      "explanation": "দুধের ক্রিম এবং ঘোল পরস্পর থেকে আলাদা করার প্রক্রিয়াকে মন্থন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৬৩",
+        "raw_fact": "দুধের ক্রিম এবং ঘোল পরস্পর থেকে আলাদা করার প্রক্রিয়াকে বলে → মন্থন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_164",
+      "type": "single",
+      "question": "কত তাপমাত্রায় মাখনের অধিকাংশ পানি দ্রবীভূত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "62°C",
+        "b": "94°C",
+        "c": "82°C",
+        "d": "121°C"
+      },
+      "answer": "b",
+      "explanation": "94°C তাপমাত্রায় মাখনের অধিকাংশ পানি দ্রবীভূত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৬৪",
+        "raw_fact": "মাখনের অধিকাংশ পানি দ্রবীভূত হয় → 94°C তাপমাত্রায়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_165",
+      "type": "single",
+      "question": "এনজাইম নিচের কোন শ্রেণির জৈব অণু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কার্বোহাইড্রেট",
+        "b": "লিপিড",
+        "c": "নিউক্লিক এসিড",
+        "d": "প্রোটিন"
+      },
+      "answer": "d",
+      "explanation": "এনজাইম হলো এক প্রকার প্রোটিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৬৫",
+        "raw_fact": "এনজাইম হলো এক প্রকার → প্রোটিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_166",
+      "type": "single",
+      "question": "টয়লেট সাবানের pH-এর পরিসর কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "7–8",
+        "b": "3–4",
+        "c": "5–6",
+        "d": "11–12"
+      },
+      "answer": "a",
+      "explanation": "টয়লেট সাবানের pH হলো 7–8।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৬৬",
+        "raw_fact": "টয়লেট সাবানের pH → 7-8.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_167",
+      "type": "single",
+      "question": "গাঁজন প্রক্রিয়ায় অ্যালকোহল তৈরির জন্য নিচের কোনটি ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Clostridium botulinum",
+        "b": "Lactobacillus",
+        "c": "Mycoderma aceti",
+        "d": "Escherichia coli"
+      },
+      "answer": "c",
+      "explanation": "গাঁজন প্রক্রিয়ায় অ্যালকোহল তৈরির জন্য Mycoderma aceti ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৬৭",
+        "raw_fact": "গাঁজন প্রক্রিয়ায় অ্যালকোহল তৈরির জন্য ব্যবহার করা হয় → Mycoderma aceti.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_168",
+      "type": "single",
+      "question": "অ্যাসিটোব্যাক্টর-এর প্রভাবে A + O₂ → CH₃COOH বিক্রিয়াটিতে 'A' যৌগটি নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিথানল",
+        "b": "ইথানল",
+        "c": "প্রোপানল",
+        "d": "ইথান্যাল"
+      },
+      "answer": "b",
+      "explanation": "অ্যাসিটোব্যাক্টরের প্রভাবে ইথানল (A) অক্সিজেন দ্বারা জারিত হয়ে ইথানয়িক এসিড (CH₃COOH) উৎপন্ন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৬৮",
+        "raw_fact": "A + O₂ —(অ্যাসিটোব্যাক্টর)→ CH₃COOH বিক্রিয়াটিতে 'A' যৌগটি হলো → ইথানল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (গুহ স্যার)",
+        "author": "গুহ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_169",
+      "type": "multiple_completion",
+      "question": "খাদ্য প্রিজারভেটিভ সম্পর্কিত সঠিক তথ্য হলো—",
+      "statements": [
+        "i. সোডিয়াম সালফেট প্রিজারভেটিভ নয়",
+        "ii. পটাশিয়াম সালফেট প্রিজারভেটিভ নয়",
+        "iii. সোডিয়াম সালফাইট ও পটাশিয়াম সালফাইট প্রিজারভেটিভ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "সোডিয়াম সালফেট ও পটাশিয়াম সালফেট প্রিজারভেটিভ নয়; কিন্তু সোডিয়াম সালফাইট ও পটাশিয়াম সালফাইট প্রিজারভেটিভ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৬৯",
+        "raw_fact": "প্রিজারভেটিভ নয় → সোডিয়াম সালফেট, Potassium sulfate (সোডিয়াম সালফাইট, পটাশিয়াম সালফাইট প্রিজারভেটিভ)।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_170",
+      "type": "single",
+      "question": "নিচের কোন বিক্রিয়ায় জাইমেজ এনজাইম কার্যকরী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g)",
+        "b": "C₁₂H₂₂O₁₁(aq) + H₂O(l) → C₆H₁₂O₆(aq) + C₆H₁₂O₆(aq)",
+        "c": "C₂H₅OH(aq) + O₂(g) → CH₃COOH(aq) + H₂O(l)",
+        "d": "CH₃COOH(aq) + C₂H₅OH(aq) → CH₃COOC₂H₅(aq) + H₂O(l)"
+      },
+      "answer": "a",
+      "explanation": "জাইমেজ এনজাইমের প্রভাবে গ্লুকোজ (C₆H₁₂O₆) ভেঙে ইথানল ও CO₂ উৎপন্ন হয়: C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৭০",
+        "raw_fact": "যে বিক্রিয়ায় জাইমেজ এনজাইম কার্যকরী → C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g).",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_171",
+      "type": "single",
+      "question": "কোন প্রক্রিয়ায় অণুজীবের দেহ থেকে পানি নির্গত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যাপন প্রক্রিয়ায়",
+        "b": "পেপটাইজেশন প্রক্রিয়ায়",
+        "c": "অসমোসিস প্রক্রিয়ায়",
+        "d": "কোয়াগুলেশন প্রক্রিয়ায়"
+      },
+      "answer": "c",
+      "explanation": "অসমোসিস প্রক্রিয়ায় অণুজীবের দেহ থেকে পানি নির্গত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৭১",
+        "raw_fact": "অণুজীবের দেহ থেকে পানি নির্গত হয় → অসমোসিস প্রক্রিয়ায়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_172",
+      "type": "single",
+      "question": "কিউরিং পদ্ধতির স্থায়িত্বকাল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এক মাস",
+        "b": "এক বছর",
+        "c": "তিন মাস",
+        "d": "পাঁচ বছর"
+      },
+      "answer": "b",
+      "explanation": "কিউরিং পদ্ধতির স্থায়িত্বকাল এক বছর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৭২",
+        "raw_fact": "কিউরিং পদ্ধতির স্থায়িত্বকাল → এক বছর।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_173",
+      "type": "single",
+      "question": "ব্যাকটেরিয়ার বৃদ্ধি ত্বরান্বিত করার উপযোগী তাপমাত্রা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0 – 4°C",
+        "b": "7 – 10°C",
+        "c": "82 – 100°C",
+        "d": "30 – 45°C"
+      },
+      "answer": "d",
+      "explanation": "ব্যাকটেরিয়ার বৃদ্ধি ত্বরান্বিত করার উপযোগী তাপমাত্রা হলো 30 – 45°C।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৭৩",
+        "raw_fact": "ব্যাকটেরিয়ার বৃদ্ধি ত্বরান্বিত করার উপযোগী তাপমাত্রা → 30 – 45°C.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_174",
+      "type": "single",
+      "question": "চিনির গলনাঙ্ক কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "433 K",
+        "b": "373 K",
+        "c": "394 K",
+        "d": "473 K"
+      },
+      "answer": "a",
+      "explanation": "চিনির গলনাঙ্ক হলো 433 K।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৭৪",
+        "raw_fact": "চিনির গলনাঙ্ক → 433 K.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_175",
+      "type": "single",
+      "question": "মাংস বা মাংসজাত খাদ্য সংরক্ষণে নিচের কোন লবণ ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সালফেট লবণ",
+        "b": "কার্বনেট লবণ",
+        "c": "নাইট্রেট লবণ",
+        "d": "ফসফেট লবণ"
+      },
+      "answer": "c",
+      "explanation": "মাংস বা মাংসজাত খাদ্য সংরক্ষণে নাইট্রেট লবণ ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৭৫",
+        "raw_fact": "মাংস বা মাংসজাত খাদ্য সংরক্ষণে ব্যবহার করা হয় → নাইট্রেট লবণ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_176",
+      "type": "multiple_completion",
+      "question": "Na₂SO₃ দ্রবণ দ্বারা সংরক্ষণ করা যায়—",
+      "statements": [
+        "i. ফলের জুস",
+        "ii. তরল দুধ",
+        "iii. মৌসুমি ফল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "Na₂SO₃ দ্রবণ দ্বারা ফলের জুস এবং মৌসুমি ফল সংরক্ষণ করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৭৬",
+        "raw_fact": "ফলের জুস এবং মৌসুমি ফল সংরক্ষণ করা যায় যে দ্রবণ দ্বারা → Na₂SO₃.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_177",
+      "type": "multiple_completion",
+      "question": "সোডিয়াম বেনজোয়েট দ্বারা সংরক্ষণ করা হয়—",
+      "statements": [
+        "i. চিপস",
+        "ii. চানাচুর",
+        "iii. তরল দুধ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "চিপস, চানাচুর ইত্যাদি খাদ্য সংরক্ষণে সোডিয়াম বেনজোয়েট ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৭৭",
+        "raw_fact": "চিপস, চানাচুর ইত্যাদিতে সংরক্ষণে ব্যবহৃত হয় → সোডিয়াম বেনজোয়েট।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_178",
+      "type": "single",
+      "question": "শুকনো ফল সংরক্ষণে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সালফেট",
+        "b": "নাইট্রেট",
+        "c": "কার্বনেট",
+        "d": "সালফাইট"
+      },
+      "answer": "d",
+      "explanation": "শুকনো ফল সংরক্ষণে সালফাইট ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৭৮",
+        "raw_fact": "শুকনো ফল সংরক্ষণে ব্যবহৃত হয় → সালফাইট।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_179",
+      "type": "single",
+      "question": "কোন প্রক্রিয়ায় খাদ্যবস্তুর এনজাইম পুরোপুরি ধ্বংস হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এগজস্টিং",
+        "b": "কিউরিং",
+        "c": "ব্লাঞ্চিং",
+        "d": "মন্থন"
+      },
+      "answer": "c",
+      "explanation": "ব্লাঞ্চিং প্রক্রিয়ায় খাদ্যবস্তুর এনজাইম পুরোপুরি ধ্বংস হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৭৯",
+        "raw_fact": "এনজাইম পুরোপুরি ধ্বংস হয় → ব্লাঞ্চিং।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_180",
+      "type": "single",
+      "question": "যেসব খাবারে এসিড থাকে, তাদের রিটর্টিং তাপমাত্রা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "82°C",
+        "b": "105°C",
+        "c": "121°C",
+        "d": "94°C"
+      },
+      "answer": "b",
+      "explanation": "যেসব খাবারে এসিড থাকে, তাদের রিটর্টিং তাপমাত্রা হলো 105°C।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৮০",
+        "raw_fact": "যে সব খাবারে এসিড থাকে তাদের রিটর্টিং তাপমাত্রা → 105°C",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_181",
+      "type": "single",
+      "question": "যেসব খাদ্যে এসিড নেই, তাদের ক্ষেত্রে রিটর্টিং তাপমাত্রা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "121°C",
+        "b": "105°C",
+        "c": "94°C",
+        "d": "82°C"
+      },
+      "answer": "a",
+      "explanation": "যেসব খাদ্যে এসিড নেই, তাদের ক্ষেত্রে রিটর্টিং তাপমাত্রা হলো 121°C।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৮১",
+        "raw_fact": "যে সমস্ত খাদ্যে এসিড নেই তাদের ক্ষেত্রে রিটর্টিং তাপমাত্রা → 121°C.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_182",
+      "type": "single",
+      "question": "আনারসের স্লাইস প্লেইন ক্যানে ভর্তি করার সময় কত শতাংশ চিনির গরম দ্রবণ যোগ করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10%",
+        "b": "20%",
+        "c": "60%",
+        "d": "40%"
+      },
+      "answer": "d",
+      "explanation": "আনারসের স্লাইস প্লেইন ক্যানে ভর্তি করার সময় 40% চিনির গরম দ্রবণ যোগ করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৮২",
+        "raw_fact": "আনারসের স্লাইস প্লেইন ক্যানে ভর্তি করার সময় চিনির গরম দ্রবণ যোগ করা হয় → 40%.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_183",
+      "type": "single",
+      "question": "কলয়েড কণাগুলোকে নিচের কোন পদ্ধতিতে আলাদা করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাধারণ পরিস্রাবণ",
+        "b": "পাতন",
+        "c": "আল্ট্রাফিল্ট্রেশন",
+        "d": "কেলাসন"
+      },
+      "answer": "c",
+      "explanation": "কলয়েড কণাগুলোকে আল্ট্রাফিল্ট্রেশন পদ্ধতিতে আলাদা করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৮৩",
+        "raw_fact": "কলয়েড কণাগুলোকে যে পদ্ধতিতে আলাদা করা যেতে পারে → আল্ট্রাফিল্ট্রেশন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_184",
+      "type": "single",
+      "question": "কলয়েড কণার আকৃতি (ব্যাস) নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.1~1.0 nm",
+        "b": "2.0~500 nm",
+        "c": "1000~5000 nm",
+        "d": "0.01~0.1 nm"
+      },
+      "answer": "b",
+      "explanation": "কলয়েড কণার আকৃতি বা ব্যাস হলো 2.0~500 nm।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৮৪",
+        "raw_fact": "কলয়েড কণার আকৃতি (ব্যাস) → 2.0~500 nm.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_185",
+      "type": "single",
+      "question": "গরুর দুধে চর্বির শতকরা (%) পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3.5-4.5",
+        "b": "0.9-1.5",
+        "c": "7.0-8.5",
+        "d": "12.0-15.0"
+      },
+      "answer": "a",
+      "explanation": "গরুর দুধে চর্বির শতকরা পরিমাণ হলো 3.5-4.5%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৮৫",
+        "raw_fact": "গরুর দুধে চর্বির শতকরা পরিমাণ → 3.5-4.5.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_186",
+      "type": "single",
+      "question": "প্রসাধনী সামগ্রীতে সুগন্ধি উপাদান হিসেবে নিচের কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তরল প্যারাফিন",
+        "b": "বোরাক্স",
+        "c": "সোডিয়াম লরাইল সালফেট",
+        "d": "জেরানিওল"
+      },
+      "answer": "d",
+      "explanation": "প্রসাধনী সামগ্রীতে সুগন্ধি উপাদান হিসেবে জেরানিওল ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৮৬",
+        "raw_fact": "প্রসাধনী সামগ্রীতে সুগন্ধি উপাদান হিসেবে ব্যবহৃত হয় → জেরানিওল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_187",
+      "type": "single",
+      "question": "ময়েশ্চারাইজিং ক্রিম প্রস্তুতিতে নিচের কোন যৌগটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2-হাইড্রোক্সি-1,4-ন্যাপথাকুইনোন",
+        "b": "t-বিউটাইল হাইড্রোকুইনোন",
+        "c": "হেক্সেন-1,3,4,6-টেট্রাঅল",
+        "d": "ফিনাইল ইথাইল অ্যালকোহল"
+      },
+      "answer": "c",
+      "explanation": "ময়েশ্চারাইজিং ক্রিম প্রস্তুতিতে হেক্সেন-1,3,4,6-টেট্রাঅল ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৮৭",
+        "raw_fact": "Moisturizing cream প্রস্তুতিতে ব্যবহৃত হয় → হেক্সেন-1, 3, 4, 6-টেট্রাঅল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_188",
+      "type": "single",
+      "question": "ভিনেগার প্রস্তুতিতে ঈস্ট যোগ করার পর মিশ্রণকে কত সময় পর্যন্ত রেখে দিতে হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুই দিন পর্যন্ত",
+        "b": "দুই সপ্তাহ পর্যন্ত",
+        "c": "দুই মাস পর্যন্ত",
+        "d": "ছয় মাস পর্যন্ত"
+      },
+      "answer": "b",
+      "explanation": "ঈস্ট যোগ করার পর মিশ্রণকে দুই সপ্তাহ পর্যন্ত রেখে দিতে হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৮৮",
+        "raw_fact": "ঈস্ট যোগ করার পর মিশ্রণকে রেখে দিতে হবে → দুই সপ্তাহ পর্যন্ত।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_189",
+      "type": "single",
+      "question": "মল্ট ভিনেগার প্রস্তুতিতে গ্লুকোজের গাঁজনে কোন এনজাইম ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাইমেজ",
+        "b": "ইনভার্টেজ",
+        "c": "ম্যালটেজ",
+        "d": "ডায়াস্টেজ"
+      },
+      "answer": "a",
+      "explanation": "মল্ট ভিনেগার প্রস্তুতিতে গ্লুকোজের গাঁজনে জাইমেজ এনজাইম ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "১৮৯",
+        "raw_fact": "মল্ট ভিনেগার প্রস্তুতিতে গ্লুকোজের গাঁজন ব্যবহৃত এনজাইম → জাইমেজ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (লিংকন স্যার)",
+        "author": "লিংকন স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_T01",
+      "type": "multiple_completion",
+      "question": "উদ্ভিদের পুষ্টিতে সারের ভূমিকা সম্পর্কিত সঠিক তথ্য হলো—",
+      "statements": [
+        "i. Na-যুক্ত সার উদ্ভিদের বৃদ্ধির জন্য সহায়ক",
+        "ii. N-যুক্ত সার উদ্ভিদের বৃদ্ধির জন্য সহায়ক",
+        "iii. K-যুক্ত সার ফুল ও ফল ধারণে সহায়ক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "উদ্ভিদের বৃদ্ধির জন্য N-যুক্ত সার সহায়ক এবং ফুল-ফল ধারণে K-যুক্ত সার সহায়ক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "উদ্ভিদের বৃদ্ধির জন্য সহায়ক → N – যুক্ত সার; ফুলফল ধারণে সহায়ক → K – যুক্ত সার।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_T03",
+      "type": "single",
+      "question": "ফ্রিজিং প্রক্রিয়ায় খাদ্যবস্তু সংরক্ষণের তাপমাত্রা নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "–5°C – –18°C",
+        "b": "7°C – 10°C",
+        "c": "15°C – 20°C",
+        "d": "0°C – 4°C"
+      },
+      "answer": "d",
+      "explanation": "ফ্রিজিং প্রক্রিয়ায় খাদ্যবস্তু সংরক্ষণের তাপমাত্রা 0°C – 4°C (অপর পাঠ্যবই অনুযায়ী 0°C – 5°C)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "ফ্রিজিং → 0°C – 4°C (হাজারী স্যার)/ 0°C – 5°C (কবীর স্যার)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_T04",
+      "type": "single",
+      "question": "ডিপফ্রিজিং প্রক্রিয়ায় খাদ্য সংরক্ষণের তাপমাত্রা নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "–5°C থেকে –18°C",
+        "b": "0°C থেকে 4°C",
+        "c": "7°C থেকে 10°C",
+        "d": "–25°C থেকে –40°C"
+      },
+      "answer": "a",
+      "explanation": "ডিপফ্রিজিং প্রক্রিয়ায় খাদ্য সংরক্ষণের তাপমাত্রা –5°C থেকে –18°C (অপর পাঠ্যবই অনুযায়ী –5°C থেকে –10°C)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "ডিপফ্রিজিং → –5°C থেকে –18°C (হাজারী স্যার)/ –5°C থেকে–10°C (কবীর স্যার)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_T05",
+      "type": "multiple_completion",
+      "question": "ভ্যানিশিং ক্রিম ও কোল্ড ক্রিম সম্পর্কিত সঠিক তথ্য হলো—",
+      "statements": [
+        "i. ভ্যানিশিং ক্রিম Oil in water (O/W) ইমালশন",
+        "ii. কোল্ড ক্রিম Water in oil (W/O) ইমালশন",
+        "iii. উভয়ই এক প্রকার ইমালশন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ভ্যানিশিং ক্রিম হলো Oil in water (O/W) ইমালশন, কিন্তু কোল্ড ক্রিম হলো Water in oil (W/O) ইমালশন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "ভ্যানিশিং ক্রিম Oil in water (O/W) ইমালশন কিন্তু কোল্ড ক্রিম Water in oil (W/O) ইমালশন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_T06",
+      "type": "multiple_completion",
+      "question": "জেম পাথর ও ঝামা পাথর সম্পর্কিত সঠিক তথ্য হলো—",
+      "statements": [
+        "i. জেম পাথর হলো সল (কঠিন + কঠিন)",
+        "ii. ঝামা পাথর হলো ইমালশন (তরল + তরল)",
+        "iii. ঝামা পাথর হলো ফোম (গ্যাস + কঠিন)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "জেম পাথর হলো সল (কঠিন + কঠিন) এবং ঝামা পাথর হলো ফোম (গ্যাস + কঠিন)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "জেম পাথর → সল (কঠিন + কঠিন), ঝামা পাথর → ফোম (গ্যাস + কঠিন)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_T07",
+      "type": "multiple_completion",
+      "question": "ক্লিনারে গ্রিজ বা চর্বির দ্রাবক সম্পর্কিত সঠিক তথ্য হলো—",
+      "statements": [
+        "i. গ্লাস ক্লিনারের গ্রিজ বা তৈলাক্ত পদার্থের দ্রাবক 28% অ্যামোনিয়া দ্রবণ",
+        "ii. টয়লেট ক্লিনারের চর্বি বা গ্রিজের দ্রাবক NaOH (কস্টিক সোডা)",
+        "iii. গ্লাস ক্লিনারের গ্রিজের দ্রাবক NaOH (কস্টিক সোডা)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "গ্লাস ক্লিনারের গ্রিজ বা তৈলাক্ত পদার্থের দ্রাবক হলো 28% অ্যামোনিয়া দ্রবণ এবং টয়লেট ক্লিনারের চর্বি বা গ্রিজের দ্রাবক হলো NaOH (কস্টিক সোডা)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "গ্লাস ক্লিনারের গ্রিজ বা তৈলাক্ত পদার্থের দ্রাবক → 28% অ্যামোনিয়া দ্রবণ; টয়লেট ক্লিনারের চর্বি বা গ্রিজের দ্রাবক → NaOH (কস্টিক সোডা)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "chemistry_paper1_ch05_T08",
+      "type": "multiple_completion",
+      "question": "বেবি পাউডারের উপাদান ও কার্যকারিতা সম্পর্কিত সঠিক তথ্য হলো—",
+      "statements": [
+        "i. ম্যাগনেসিয়াম স্টিয়ারেট Diaper rash রোধ করে",
+        "ii. ম্যাগনেসিয়াম স্টিয়ারেট ঘামাচি ও ত্বকের rash রোধ করে",
+        "iii. বোরিক এসিড পাউডার Diaper rash রোধ করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বেবি পাউডারে ম্যাগনেসিয়াম স্টিয়ারেট ঘামাচি ও ত্বকের rash রোধ করে, কিন্তু বোরিক এসিড পাউডার Diaper rash রোধ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "মেডি- রসায়ন .pdf",
+        "page": 26,
+        "book_page": null,
+        "fact_no": "T-08",
+        "raw_fact": "বেবি পাউডারে, ঘামাচি ও ত্বকে rash রোধ করে → ম্যাগনেসিয়াম স্টিয়ারেট। কিন্তু, Diaper rash রোধ করে → বোরিক এসিড পাউডার।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

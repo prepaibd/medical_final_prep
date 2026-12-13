@@ -169,9 +169,9 @@ def norm_match(text: str) -> str:
     # Trim insignificant trailing decimal zeros (0.10 -> 0.1, 2.0 -> 2)
     t = re.sub(r"(\d+\.\d*?[1-9])0+(?![0-9])", r"\1", t)
     t = re.sub(r"(\d+)\.0+(?![0-9])", r"\1", t)
-    # Strip spaces and harmless punctuation while keeping signs, decimal dots between digits, and sub/superscripts
+    # Strip spaces and harmless punctuation while keeping signs, '/', decimal dots between digits, and sub/superscripts
     t = re.sub(r"(?<!\d)\.(?!\d)", "", t)
-    t = re.sub(r"[\s।,;:'\"‘’“”!?()\[\]/]+", "", t)
+    t = re.sub(r"[\s।,;:'\"‘’“”!?()\[\]]+", "", t)
     return t
 
 
@@ -574,13 +574,16 @@ def check_question(q: dict, f: dict) -> tuple[list[str], list[str]]:
                 )
 
         side_n = norm_match(answer_side(f))
+        # Remove the correct answer itself once before checking distractors so substrings like 'sp³' in 'd²sp³',
+        # 's⁻¹' in 'molL⁻¹s⁻¹', or 'পোলার' in 'অপোলার' do not trigger false DISTRACTOR? flags.
+        side_rem = side_n.replace(correct_n, " ", 1) if correct_n and correct_n in side_n else side_n
         for k, v in opts.items():
             if k == ans_key:
                 continue
             vn = norm_match(v)
-            if len(vn) >= 3 and vn in side_n:
+            if len(vn) >= 3 and vn in side_rem:
                 # Avoid false positives where a numeric option is a digit-suffix/prefix of a larger number (e.g. '50ml' in '1250ml')
-                if re.search(rf"(?<![0-9.]){re.escape(vn)}(?![0-9.])", side_n) is None:
+                if re.search(rf"(?<![0-9.]){re.escape(vn)}(?![0-9.])", side_rem) is None:
                     continue
                 if f.get("correction"):
                     notes.append(f"CORRECTED-TRAP {where}: distractor {k} '{v}' is the printed (corrected) answer (expected)")

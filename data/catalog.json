@@ -55,9 +55,235 @@
             "কবীর স্যার": 10,
             "লিংকন স্যার": 6
           }
+        },
+        {
+          "chapter_id": "paper1_ch02",
+          "file": "chemistry/paper1_ch02.json",
+          "paper": "রসায়ন ১ম পত্র",
+          "chapter_no": 2,
+          "chapter_title": "গুণগত রসায়ন",
+          "reference_book": "হাজারী স্যার",
+          "question_count": 326,
+          "single_count": 272,
+          "multiple_completion_count": 54,
+          "exam_tagged_count": 64,
+          "exam_type_counts": {
+            "MAT": 38,
+            "DAT": 30
+          },
+          "author_counts": {
+            "হাজারী স্যার": 225,
+            "গুহ স্যার": 34,
+            "কবীর স্যার": 24,
+            "লিংকন স্যার": 24
+          }
+        },
+        {
+          "chapter_id": "paper1_ch03",
+          "file": "chemistry/paper1_ch03.json",
+          "paper": "রসায়ন ১ম পত্র",
+          "chapter_no": 3,
+          "chapter_title": "মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন",
+          "reference_book": "হাজারী স্যার",
+          "question_count": 444,
+          "single_count": 371,
+          "multiple_completion_count": 73,
+          "exam_tagged_count": 72,
+          "exam_type_counts": {
+            "MAT": 51,
+            "DAT": 27
+          },
+          "author_counts": {
+            "হাজারী স্যার": 254,
+            "গুহ স্যার": 78,
+            "কবীর স্যার": 52,
+            "লিংকন স্যার": 44
+          }
+        },
+        {
+          "chapter_id": "paper1_ch04",
+          "file": "chemistry/paper1_ch04.json",
+          "paper": "রসায়ন ১ম পত্র",
+          "chapter_no": 4,
+          "chapter_title": "রাসায়নিক পরিবর্তন",
+          "reference_book": "হাজারী স্যার",
+          "question_count": 298,
+          "single_count": 250,
+          "multiple_completion_count": 48,
+          "exam_tagged_count": 31,
+          "exam_type_counts": {
+            "MAT": 19,
+            "DAT": 12
+          },
+          "author_counts": {
+            "হাজারী স্যার": 201,
+            "গুহ স্যার": 35,
+            "লিংকন স্যার": 24,
+            "কবীর স্যার": 16
+          }
+        },
+        {
+          "chapter_id": "paper1_ch05",
+          "file": "chemistry/paper1_ch05.json",
+          "paper": "রসায়ন ১ম পত্র",
+          "chapter_no": 5,
+          "chapter_title": "কর্মমুখী রসায়ন",
+          "reference_book": "হাজারী স্যার",
+          "question_count": 196,
+          "single_count": 164,
+          "multiple_completion_count": 32,
+          "exam_tagged_count": 32,
+          "exam_type_counts": {
+            "MAT": 16,
+            "DAT": 19
+          },
+          "author_counts": {
+            "হাজারী স্যার": 127,
+            "কবীর স্যার": 21,
+            "লিংকন স্যার": 21,
+            "গুহ স্যার": 20
+          }
+        },
+        {
+          "chapter_id": "paper1_rapid_review",
+          "file": "chemistry/paper1_rapid_review.json",
+          "paper": "রসায়ন ১ম পত্র",
+          "chapter_no": 91,
+          "chapter_title": "Rapid Review",
+          "reference_book": "",
+          "question_count": 363,
+          "single_count": 302,
+          "multiple_completion_count": 61,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "paper2_ch01",
+          "file": "chemistry/paper2_ch01.json",
+          "paper": "রসায়ন ২য় পত্র",
+          "chapter_no": 1,
+          "chapter_title": "পরিবেশ রসায়ন",
+          "reference_book": "হাজারী স্যার",
+          "question_count": 344,
+          "single_count": 288,
+          "multiple_completion_count": 56,
+          "exam_tagged_count": 77,
+          "exam_type_counts": {
+            "MAT": 55,
+            "DAT": 29
+          },
+          "author_counts": {
+            "হাজারী স্যার": 228,
+            "গুহ স্যার": 31,
+            "কবীর স্যার": 29,
+            "লিংকন স্যার": 25
+          }
+        },
+        {
+          "chapter_id": "paper2_ch02",
+          "file": "chemistry/paper2_ch02.json",
+          "paper": "রসায়ন ২য় পত্র",
+          "chapter_no": 2,
+          "chapter_title": "জৈব রসায়ন",
+          "reference_book": "হাজারী স্যার",
+          "question_count": 569,
+          "single_count": 471,
+          "multiple_completion_count": 98,
+          "exam_tagged_count": 103,
+          "exam_type_counts": {
+            "MAT": 65,
+            "DAT": 41
+          },
+          "author_counts": {
+            "হাজারী স্যার": 339,
+            "গুহ স্যার": 139,
+            "লিংকন স্যার": 52,
+            "কবীর স্যার": 12
+          }
+        },
+        {
+          "chapter_id": "paper2_ch03",
+          "file": "chemistry/paper2_ch03.json",
+          "paper": "রসায়ন ২য় পত্র",
+          "chapter_no": 3,
+          "chapter_title": "পরিমাণগত রসায়ন",
+          "reference_book": "হাজারী স্যার",
+          "question_count": 236,
+          "single_count": 204,
+          "multiple_completion_count": 32,
+          "exam_tagged_count": 57,
+          "exam_type_counts": {
+            "MAT": 35,
+            "DAT": 23
+          },
+          "author_counts": {
+            "হাজারী স্যার": 124,
+            "গুহ স্যার": 25,
+            "লিংকন স্যার": 11,
+            "কবীর স্যার": 5
+          }
+        },
+        {
+          "chapter_id": "paper2_ch04",
+          "file": "chemistry/paper2_ch04.json",
+          "paper": "রসায়ন ২য় পত্র",
+          "chapter_no": 4,
+          "chapter_title": "তড়িৎ রসায়ন",
+          "reference_book": "হাজারী স্যার",
+          "question_count": 225,
+          "single_count": 188,
+          "multiple_completion_count": 37,
+          "exam_tagged_count": 19,
+          "exam_type_counts": {
+            "MAT": 11,
+            "DAT": 8
+          },
+          "author_counts": {
+            "হাজারী স্যার": 149,
+            "গুহ স্যার": 23,
+            "লিংকন স্যার": 14,
+            "কবীর স্যার": 6
+          }
+        },
+        {
+          "chapter_id": "paper2_ch05",
+          "file": "chemistry/paper2_ch05.json",
+          "paper": "রসায়ন ২য় পত্র",
+          "chapter_no": 5,
+          "chapter_title": "অর্থনৈতিক রসায়ন",
+          "reference_book": "হাজারী স্যার",
+          "question_count": 230,
+          "single_count": 190,
+          "multiple_completion_count": 40,
+          "exam_tagged_count": 33,
+          "exam_type_counts": {
+            "MAT": 21,
+            "DAT": 16
+          },
+          "author_counts": {
+            "হাজারী স্যার": 173,
+            "লিংকন স্যার": 18,
+            "কবীর স্যার": 16,
+            "গুহ স্যার": 12
+          }
+        },
+        {
+          "chapter_id": "paper2_rapid_review",
+          "file": "chemistry/paper2_rapid_review.json",
+          "paper": "রসায়ন ২য় পত্র",
+          "chapter_no": 91,
+          "chapter_title": "Rapid Review",
+          "reference_book": "",
+          "question_count": 476,
+          "single_count": 391,
+          "multiple_completion_count": 85,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
         }
       ],
-      "total_questions": 157
+      "total_questions": 3864
     },
     {
       "id": "physics",
@@ -756,6 +982,6 @@
       "total_questions": 0
     }
   ],
-  "total_questions": 3575,
-  "total_chapters": 42
+  "total_questions": 7282,
+  "total_chapters": 53
 }

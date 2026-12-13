@@ -1,0 +1,1610 @@
+[
+ {
+  "fact_id": "R5.01",
+  "type": "single",
+  "question": "হোমোস্ফিয়ারের স্তরগুলো কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "ট্রপোস্ফিয়ার, স্ট্র্যাটোস্ফিয়ার, মেসোস্ফিয়ার",
+   "b": "স্ট্র্যাটোস্ফিয়ার, মেসোস্ফিয়ার, থার্মোস্ফিয়ার",
+   "c": "ট্রপোস্ফিয়ার, মেসোস্ফিয়ার, এক্সোস্ফিয়ার",
+   "d": "মেসোস্ফিয়ার, থার্মোস্ফিয়ার, এক্সোস্ফিয়ার"
+  },
+  "answer": "a",
+  "explanation": "হোমোস্ফিয়ারের স্তর হলো ট্রপোস্ফিয়ার, স্ট্র্যাটোস্ফিয়ার ও মেসোস্ফিয়ার।"
+ },
+ {
+  "fact_id": "R5.02",
+  "type": "single",
+  "question": "হেটারোস্ফিয়ারের স্তরগুলো কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "ট্রপোস্ফিয়ার ও স্ট্র্যাটোস্ফিয়ার",
+   "b": "স্ট্র্যাটোস্ফিয়ার ও মেসোস্ফিয়ার",
+   "c": "মেসোস্ফিয়ার ও থার্মোস্ফিয়ার",
+   "d": "থার্মোস্ফিয়ার ও এক্সোস্ফিয়ার"
+  },
+  "answer": "d",
+  "explanation": "হেটারোস্ফিয়ারের স্তর হলো থার্মোস্ফিয়ার ও এক্সোস্ফিয়ার।"
+ },
+ {
+  "fact_id": "R5.03",
+  "type": "single",
+  "question": "সংনম্যতা গুণাঙ্ক Z = 1 বিশিষ্ট গ্যাস কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "আদর্শ গ্যাস",
+   "b": "বাস্তব গ্যাস",
+   "c": "নিষ্ক্রিয় গ্যাস",
+   "d": "সম্পৃক্ত বাষ্প"
+  },
+  "answer": "a",
+  "explanation": "Z = 1 বিশিষ্ট গ্যাস হলো আদর্শ গ্যাস।"
+ },
+ {
+  "fact_id": "R5.04",
+  "type": "single",
+  "question": "Z > 1 বিশিষ্ট গ্যাস কোনগুলো?",
+  "statements": [],
+  "options": {
+   "a": "CO₂, O₂",
+   "b": "N₂, CH₄",
+   "c": "NH₃, CO₂",
+   "d": "H₂, He"
+  },
+  "answer": "d",
+  "explanation": "H₂ ও He-এর Z > 1; CO₂, O₂, CH₄, N₂, NH₃-এর Z < 1।"
+ },
+ {
+  "fact_id": "R5.05",
+  "type": "multiple_completion",
+  "question": "Z < 1 বিশিষ্ট গ্যাস হলো—",
+  "statements": [
+   "i. CO₂",
+   "ii. H₂",
+   "iii. NH₃"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "CO₂ ও NH₃-এর Z < 1; H₂-এর Z > 1।"
+ },
+ {
+  "fact_id": "R5.06",
+  "type": "multiple_completion",
+  "question": "প্রাইমারি বায়ু দূষক হলো—",
+  "statements": [
+   "i. CO",
+   "ii. SO₂",
+   "iii. NO₂"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "CO ও SO₂ প্রাইমারি দূষক; NO₂ সেকেন্ডারি দূষক।"
+ },
+ {
+  "fact_id": "R5.07",
+  "type": "multiple_completion",
+  "question": "সেকেন্ডারি বায়ু দূষক হলো—",
+  "statements": [
+   "i. NO",
+   "ii. H₂SO₄ বাষ্প",
+   "iii. পারঅক্সি অ্যাসাইল নাইট্রেট (PANs)"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "H₂SO₄ বাষ্প ও PANs সেকেন্ডারি দূষক; NO প্রাইমারি দূষক।"
+ },
+ {
+  "fact_id": "R5.08",
+  "type": "single",
+  "question": "নিচের কোনটি কণাজাতীয় বায়ু দূষক?",
+  "statements": [],
+  "options": {
+   "a": "বালু",
+   "b": "CO",
+   "c": "SO₂",
+   "d": "NH₃"
+  },
+  "answer": "a",
+  "explanation": "বালু, ধূলিকণা, ধোঁয়া ও স্মগ কণাজাতীয় দূষক।"
+ },
+ {
+  "fact_id": "R5.09",
+  "type": "single",
+  "question": "নিচের কোনটি উভধর্মী আয়ন?",
+  "statements": [],
+  "options": {
+   "a": "PO₄³⁻",
+   "b": "SO₄²⁻",
+   "c": "NO₃⁻",
+   "d": "HPO₄²⁻"
+  },
+  "answer": "d",
+  "explanation": "HPO₄²⁻ উভধর্মী আয়ন।"
+ },
+ {
+  "fact_id": "R5.10",
+  "type": "multiple_completion",
+  "question": "তীব্র বা সবল এসিড হলো—",
+  "statements": [
+   "i. HCl",
+   "ii. H₂SO₄",
+   "iii. HNO₃"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "d",
+  "explanation": "HCl, H₂SO₄ ও HNO₃ সবই তীব্র এসিড।"
+ },
+ {
+  "fact_id": "R5.11",
+  "type": "single",
+  "question": "নিচের কোনটি প্রশম লুইস এসিড?",
+  "statements": [],
+  "options": {
+   "a": "NH₃",
+   "b": "PH₃",
+   "c": "BF₃",
+   "d": "H₂O"
+  },
+  "answer": "c",
+  "explanation": "BF₃ প্রশম লুইস এসিড; NH₃, PH₃, H₂O লুইস ক্ষারক।"
+ },
+ {
+  "fact_id": "R5.12",
+  "type": "multiple_completion",
+  "question": "অধাতব অক্সাইড লুইস এসিড হলো—",
+  "statements": [
+   "i. SO₂",
+   "ii. CO",
+   "iii. SO₃"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "CO₂, SO₂ ও SO₃ অধাতব অক্সাইড লুইস এসিড; CO লুইস ক্ষারক।"
+ },
+ {
+  "fact_id": "R5.13",
+  "type": "single",
+  "question": "নিচের কোনটি ক্যাটায়নিক লুইস এসিড?",
+  "statements": [],
+  "options": {
+   "a": "Fe³⁺",
+   "b": "OH⁻",
+   "c": "Cl⁻",
+   "d": "CN⁻"
+  },
+  "answer": "a",
+  "explanation": "Fe³⁺ ক্যাটায়নিক লুইস এসিড; বাকিগুলো ঋণাত্মক লুইস ক্ষারক।"
+ },
+ {
+  "fact_id": "R5.14",
+  "type": "single",
+  "question": "নিচের কোনটি লুইস ক্ষারক?",
+  "statements": [],
+  "options": {
+   "a": "NH₃",
+   "b": "BF₃",
+   "c": "AlCl₃",
+   "d": "SO₃"
+  },
+  "answer": "a",
+  "explanation": "NH₃ লুইস ক্ষারক; বাকিগুলো লুইস এসিড।"
+ },
+ {
+  "fact_id": "R5.15",
+  "type": "multiple_completion",
+  "question": "ঋণাত্মক লুইস ক্ষারক হলো—",
+  "statements": [
+   "i. Fe³⁺",
+   "ii. Br⁻",
+   "iii. I⁻"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "Br⁻ ও I⁻ ঋণাত্মক লুইস ক্ষারক; Fe³⁺ লুইস এসিড।"
+ },
+ {
+  "fact_id": "R5.16",
+  "type": "single",
+  "question": "অস্থায়ী খরতার কারণ কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "CaCl₂ ও MgCl₂ এর উপস্থিতি",
+   "b": "CaSO₄ ও MgSO₄ এর উপস্থিতি",
+   "c": "CaCl₂ ও MgSO₄ এর উপস্থিতি",
+   "d": "Ca(HCO₃)₂ ও Mg(HCO₃)₂ এর উপস্থিতি"
+  },
+  "answer": "d",
+  "explanation": "Ca ও Mg-এর বাইকার্বনেট অস্থায়ী খরতা সৃষ্টি করে।"
+ },
+ {
+  "fact_id": "R5.17",
+  "type": "multiple_completion",
+  "question": "স্থায়ী খরতার কারণ হলো—",
+  "statements": [
+   "i. CaCl₂",
+   "ii. MgCl₂",
+   "iii. MgSO₄"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "d",
+  "explanation": "CaCl₂, CaSO₄, MgCl₂ ও MgSO₄ স্থায়ী খরতা সৃষ্টি করে।"
+ },
+ {
+  "fact_id": "R5.18",
+  "type": "single",
+  "question": "নিচের কোনটি ভারী ধাতু?",
+  "statements": [],
+  "options": {
+   "a": "Na",
+   "b": "Ca",
+   "c": "Hg",
+   "d": "Mg"
+  },
+  "answer": "c",
+  "explanation": "Pb, Cd, Cr, Hg, Au ভারী ধাতু।"
+ },
+ {
+  "fact_id": "R5.19",
+  "type": "single",
+  "question": "নিচের কোন যৌগটি জৈব যৌগ হওয়া সত্ত্বেও এতে হাইড্রোজেন নেই?",
+  "statements": [],
+  "options": {
+   "a": "CHCl₃",
+   "b": "CCl₄",
+   "c": "CH₃Cl",
+   "d": "C₂H₅Cl"
+  },
+  "answer": "b",
+  "explanation": "CCl₄ হাইড্রোজেনবিহীন জৈব যৌগ।"
+ },
+ {
+  "fact_id": "R5.20",
+  "type": "single",
+  "question": "নিচের কোনটি কার্বনের যৌগ হলেও জৈব যৌগ নয়?",
+  "statements": [],
+  "options": {
+   "a": "CaC₂",
+   "b": "CH₃COOH",
+   "c": "C₂H₅OH",
+   "d": "CH₃Cl"
+  },
+  "answer": "a",
+  "explanation": "ধাতব কার্বাইড (CaC₂) কার্বনের যৌগ কিন্তু জৈব যৌগ নয়।"
+ },
+ {
+  "fact_id": "R5.21",
+  "type": "single",
+  "question": "Building-block মৌল কোনগুলো?",
+  "statements": [],
+  "options": {
+   "a": "C, H, O, S",
+   "b": "C, H, N, P",
+   "c": "C, O, N, P",
+   "d": "C, H, O, N"
+  },
+  "answer": "d",
+  "explanation": "Building-block মৌল ৪টি: C, H, O, N।"
+ },
+ {
+  "fact_id": "R5.22",
+  "type": "single",
+  "question": "Functional major minerals কয়টি?",
+  "statements": [],
+  "options": {
+   "a": "৫টি",
+   "b": "৬টি",
+   "c": "৭টি",
+   "d": "৮টি"
+  },
+  "answer": "c",
+  "explanation": "Functional major minerals ৭টি: Na, K, Mg, Ca, P, S, Cl।"
+ },
+ {
+  "fact_id": "R5.23",
+  "type": "multiple_completion",
+  "question": "Functional trace element হলো—",
+  "statements": [
+   "i. Na",
+   "ii. Fe",
+   "iii. Zn"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "Fe ও Zn trace element; Na major mineral।"
+ },
+ {
+  "fact_id": "R5.24",
+  "type": "single",
+  "question": "নিচের কোনটি সম্পৃক্ত মুক্ত শিকল যৌগ?",
+  "statements": [],
+  "options": {
+   "a": "ইথিলিন",
+   "b": "ইথানল",
+   "c": "বেনজিন",
+   "d": "সাইক্লোবিউটেন"
+  },
+  "answer": "b",
+  "explanation": "ইথানল, প্রোপেন, বিউটেন প্রভৃতি সম্পৃক্ত মুক্ত শিকল যৌগ।"
+ },
+ {
+  "fact_id": "R5.25",
+  "type": "single",
+  "question": "নিচের কোনটি অসম্পৃক্ত মুক্ত শিকল যৌগ?",
+  "statements": [],
+  "options": {
+   "a": "অ্যাসিটিলিন",
+   "b": "ইথেন",
+   "c": "প্রোপেন",
+   "d": "বিউটেন"
+  },
+  "answer": "a",
+  "explanation": "ইথিন ও ইথাইন অসম্পৃক্ত মুক্ত শিকল যৌগ।"
+ },
+ {
+  "fact_id": "R5.26",
+  "type": "single",
+  "question": "নিচের কোনটি অ্যালিসাইক্লিক যৌগ?",
+  "statements": [],
+  "options": {
+   "a": "বেনজিন",
+   "b": "ফেনল",
+   "c": "পাইরোল",
+   "d": "সাইক্লোবিউটেন"
+  },
+  "answer": "d",
+  "explanation": "সাইক্লোপ্রোপেন, সাইক্লোবিউটেন, সাইক্লোহেক্সেন অ্যালিসাইক্লিক।"
+ },
+ {
+  "fact_id": "R5.27",
+  "type": "single",
+  "question": "নিচের কোনটি অ্যারোমেটিক যৌগ?",
+  "statements": [],
+  "options": {
+   "a": "সাইক্লোহেক্সেন",
+   "b": "থায়োফিন",
+   "c": "ন্যাফথালিন",
+   "d": "ইথিলিন অক্সাইড"
+  },
+  "answer": "c",
+  "explanation": "বেনজিন, ফেনল, ন্যাফথালিন অ্যারোমেটিক।"
+ },
+ {
+  "fact_id": "R5.28",
+  "type": "single",
+  "question": "নিচের কোনটি হেটারো অ্যালিসাইক্লিক যৌগ?",
+  "statements": [],
+  "options": {
+   "a": "ফিউরান",
+   "b": "ইথিলিন অক্সাইড",
+   "c": "পিরিডিন",
+   "d": "সাইক্লোপ্রোপেন"
+  },
+  "answer": "b",
+  "explanation": "ইথিলিন অক্সাইড (ইপক্সি ইথেন) হেটারো অ্যালিসাইক্লিক।"
+ },
+ {
+  "fact_id": "R5.29",
+  "type": "multiple_completion",
+  "question": "হেটারো অ্যারোমেটিক যৌগ হলো—",
+  "statements": [
+   "i. থায়োফিন",
+   "ii. ফিউরান",
+   "iii. পাইরোল"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "d",
+  "explanation": "থায়োফিন, ফিউরান, পাইরোল, পিরিডিন হেটারো অ্যারোমেটিক।"
+ },
+ {
+  "fact_id": "R5.30",
+  "type": "single",
+  "question": "নিচের কোনটি অর্থো/প্যারা নির্দেশক গ্রুপ?",
+  "statements": [],
+  "options": {
+   "a": "–Cl",
+   "b": "–NO₂",
+   "c": "–CHO",
+   "d": "–SO₃H"
+  },
+  "answer": "a",
+  "explanation": "–Cl অর্থো/প্যারা নির্দেশক; বাকিগুলো মেটা নির্দেশক।"
+ },
+ {
+  "fact_id": "R5.31",
+  "type": "multiple_completion",
+  "question": "মেটা নির্দেশক গ্রুপ হলো—",
+  "statements": [
+   "i. –CH₃",
+   "ii. –COOH",
+   "iii. –CHO"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "–COOH ও –CHO মেটা নির্দেশক; –CH₃ অর্থো/প্যারা নির্দেশক।"
+ },
+ {
+  "fact_id": "R5.32",
+  "type": "single",
+  "question": "নিচের কোনটি প্রশম ইলেকট্রোফাইল?",
+  "statements": [],
+  "options": {
+   "a": "NO₂⁺",
+   "b": "H₃O⁺",
+   "c": "CH₃⁺",
+   "d": "AlCl₃"
+  },
+  "answer": "d",
+  "explanation": "AlCl₃ প্রশম ইলেকট্রোফাইল; বাকিগুলো ধনাত্মক।"
+ },
+ {
+  "fact_id": "R5.33",
+  "type": "single",
+  "question": "নিচের কোনটি ধনাত্মক ইলেকট্রোফাইল?",
+  "statements": [],
+  "options": {
+   "a": "BF₃",
+   "b": "AlCl₃",
+   "c": "NO₂⁺",
+   "d": "BCl₃"
+  },
+  "answer": "c",
+  "explanation": "NO₂⁺ ধনাত্মক ইলেকট্রোফাইল; বাকিগুলো প্রশম।"
+ },
+ {
+  "fact_id": "R5.34",
+  "type": "single",
+  "question": "নিচের কোনটি প্রশম নিউক্লিওফাইল?",
+  "statements": [],
+  "options": {
+   "a": "OH⁻",
+   "b": "NH₃",
+   "c": "Br⁻",
+   "d": "CN⁻"
+  },
+  "answer": "b",
+  "explanation": "NH₃ প্রশম নিউক্লিওফাইল; বাকিগুলো ঋণাত্মক।"
+ },
+ {
+  "fact_id": "R5.35",
+  "type": "multiple_completion",
+  "question": "ঋণাত্মক নিউক্লিওফাইল হলো—",
+  "statements": [
+   "i. OR⁻",
+   "ii. BH₄⁻",
+   "iii. H₂O"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "OR⁻ ও BH₄⁻ ঋণাত্মক নিউক্লিওফাইল; H₂O প্রশম।"
+ },
+ {
+  "fact_id": "R5.36",
+  "type": "multiple_completion",
+  "question": "স্থানিক চেতনানাশক হলো—",
+  "statements": [
+   "i. ক্লোরো ইথেন",
+   "ii. ফ্লোথেন",
+   "iii. ক্লোরোফরম"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "ক্লোরো ইথেন ও ফ্লোথেন স্থানিক চেতনানাশক।"
+ },
+ {
+  "fact_id": "R5.37",
+  "type": "single",
+  "question": "ঈস্ট কোষ থেকে নিঃসৃত এনজাইম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "জাইমেস",
+   "b": "পেপসিন",
+   "c": "ট্রিপসিন",
+   "d": "রেনিন"
+  },
+  "answer": "a",
+  "explanation": "ঈস্ট থেকে জাইমেস, ম্যালটেস, ইনভারটেজ নিঃসৃত হয়।"
+ },
+ {
+  "fact_id": "R5.38",
+  "type": "single",
+  "question": "নিচের কোনটি হ্যালোফরম পরীক্ষা দেয়?",
+  "statements": [],
+  "options": {
+   "a": "প্রোপানল-1",
+   "b": "বিউটানল-1",
+   "c": "মিথানল",
+   "d": "প্রোপানল-2"
+  },
+  "answer": "d",
+  "explanation": "ইথানল ও প্রোপানল-2 হ্যালোফরম পরীক্ষা দেয়।"
+ },
+ {
+  "fact_id": "R5.39",
+  "type": "multiple_completion",
+  "question": "হ্যালোফরম পরীক্ষা দেয় না—",
+  "statements": [
+   "i. CH₃CHO",
+   "ii. CH₃COCl",
+   "iii. CH₃COOH"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "CH₃COCl ও CH₃COOH হ্যালোফরম পরীক্ষা দেয় না; CH₃CHO দেয়।"
+ },
+ {
+  "fact_id": "R5.40",
+  "type": "single",
+  "question": "নিচের কোনটি অ্যালিফেটিক অ্যামিন?",
+  "statements": [],
+  "options": {
+   "a": "অ্যানিলিন",
+   "b": "পিরিডিন",
+   "c": "ট্রাইমিথাইল অ্যামিন",
+   "d": "N-মিথাইল ফিনাইল অ্যামিন"
+  },
+  "answer": "c",
+  "explanation": "মিথাইল, ডাইমিথাইল ও ট্রাইমিথাইল অ্যামিন অ্যালিফেটিক।"
+ },
+ {
+  "fact_id": "R5.41",
+  "type": "single",
+  "question": "নিচের কোনটি অ্যারোমেটিক অ্যামিন?",
+  "statements": [],
+  "options": {
+   "a": "মিথাইল অ্যামিন",
+   "b": "অ্যানিলিন",
+   "c": "ডাইমিথাইল অ্যামিন",
+   "d": "পিরিডিন"
+  },
+  "answer": "b",
+  "explanation": "অ্যানিলিন অ্যারোমেটিক অ্যামিন।"
+ },
+ {
+  "fact_id": "R5.42",
+  "type": "single",
+  "question": "নিচের কোনটি বিষমচাক্রিক অ্যামিন?",
+  "statements": [],
+  "options": {
+   "a": "পিরিডিন",
+   "b": "অ্যানিলিন",
+   "c": "ইথাইল অ্যামিন",
+   "d": "ট্রাইমিথাইল অ্যামিন"
+  },
+  "answer": "a",
+  "explanation": "পাইরোল ও পিরিডিন বিষমচাক্রিক অ্যামিন।"
+ },
+ {
+  "fact_id": "R5.43",
+  "type": "single",
+  "question": "নিচের কোনটি প্রাইমারি (1°) অ্যামিন?",
+  "statements": [],
+  "options": {
+   "a": "ডাইমিথাইল অ্যামিন",
+   "b": "ট্রাইমিথাইল অ্যামিন",
+   "c": "N-মিথাইল ফিনাইল অ্যামিন",
+   "d": "ইথাইল অ্যামিন"
+  },
+  "answer": "d",
+  "explanation": "মিথাইল অ্যামিন, ইথাইল অ্যামিন, অ্যানিলিন প্রাইমারি অ্যামিন।"
+ },
+ {
+  "fact_id": "R5.44",
+  "type": "multiple_completion",
+  "question": "সেকেন্ডারি (2°) অ্যামিন হলো—",
+  "statements": [
+   "i. ডাইমিথাইল অ্যামিন",
+   "ii. অ্যানিলিন",
+   "iii. N-মিথাইল ফিনাইল অ্যামিন"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "ডাইমিথাইল অ্যামিন ও N-মিথাইল ফিনাইল অ্যামিন সেকেন্ডারি; অ্যানিলিন প্রাইমারি।"
+ },
+ {
+  "fact_id": "R5.45",
+  "type": "single",
+  "question": "নিচের কোনটি টারশিয়ারি (3°) অ্যামিন?",
+  "statements": [],
+  "options": {
+   "a": "অ্যানিলিন",
+   "b": "ডাইমিথাইল অ্যামিন",
+   "c": "N, N-ডাইমিথাইল অ্যানিলিন",
+   "d": "ইথাইল অ্যামিন"
+  },
+  "answer": "c",
+  "explanation": "ট্রাইমিথাইল অ্যামিন ও N, N-ডাইমিথাইল অ্যানিলিন টারশিয়ারি অ্যামিন।"
+ },
+ {
+  "fact_id": "R5.46",
+  "type": "single",
+  "question": "নিচের কোনটি কার্বক্সিল এসিডের জাতক?",
+  "statements": [],
+  "options": {
+   "a": "অ্যালডিহাইড",
+   "b": "এস্টার",
+   "c": "ইথার",
+   "d": "কিটোন"
+  },
+  "answer": "b",
+  "explanation": "এসিড হ্যালাইড, অ্যামাইড, এস্টার ও অ্যানহাইড্রাইড কার্বক্সিল এসিডের জাতক।"
+ },
+ {
+  "fact_id": "R5.47",
+  "type": "single",
+  "question": "নিচের কোনটি প্রাকৃতিক পলিমার?",
+  "statements": [],
+  "options": {
+   "a": "সেলুলোজ",
+   "b": "নাইলন",
+   "c": "টেফলন",
+   "d": "ব্যাকেলাইট"
+  },
+  "answer": "a",
+  "explanation": "সেলুলোজ, স্টার্চ, DNA, RNA, প্রাকৃতিক রাবার প্রাকৃতিক পলিমার।"
+ },
+ {
+  "fact_id": "R5.48",
+  "type": "multiple_completion",
+  "question": "সাংশ্লেষিক পলিমার হলো—",
+  "statements": [
+   "i. নাইলন",
+   "ii. স্টার্চ",
+   "iii. টেফলন"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "নাইলন ও টেফলন সাংশ্লেষিক; স্টার্চ প্রাকৃতিক।"
+ },
+ {
+  "fact_id": "R5.49",
+  "type": "single",
+  "question": "নিচের কোনটি অর্ধ কৃত্রিম পলিমার?",
+  "statements": [],
+  "options": {
+   "a": "পলিথিন",
+   "b": "স্টার্চ",
+   "c": "নাইলন",
+   "d": "সেলুলোজ অ্যাসিটেট"
+  },
+  "answer": "d",
+  "explanation": "সেলুলোজ অ্যাসিটেট ও সেলুলোজ নাইট্রেট অর্ধ কৃত্রিম পলিমার।"
+ },
+ {
+  "fact_id": "R5.50",
+  "type": "single",
+  "question": "নিচের কোনটি সংযোজন বা যুত পলিমার?",
+  "statements": [],
+  "options": {
+   "a": "নাইলন",
+   "b": "ডেক্রন",
+   "c": "পলিপ্রোপিলিন",
+   "d": "ব্যাকেলাইট"
+  },
+  "answer": "c",
+  "explanation": "পলিথিন, PVC, টেফলন, পলিপ্রোপিলিন যুত পলিমার।"
+ },
+ {
+  "fact_id": "R5.51",
+  "type": "single",
+  "question": "নিচের কোনটি ঘনীভবন পলিমার?",
+  "statements": [],
+  "options": {
+   "a": "পলিথিন",
+   "b": "ব্যাকেলাইট",
+   "c": "PVC",
+   "d": "টেফলন"
+  },
+  "answer": "b",
+  "explanation": "নাইলন, ডেক্রন, ব্যাকেলাইট ঘনীভবন পলিমার।"
+ },
+ {
+  "fact_id": "R5.52",
+  "type": "multiple_completion",
+  "question": "থার্মোপ্লাস্টিক হলো—",
+  "statements": [
+   "i. মেলামাইন",
+   "ii. পলিস্ট্যারিন",
+   "iii. নাইলন"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "পলিস্ট্যারিন ও নাইলন থার্মোপ্লাস্টিক; মেলামাইন থার্মোসেট।"
+ },
+ {
+  "fact_id": "R5.53",
+  "type": "single",
+  "question": "নিচের কোনটি থার্মোসেট প্লাস্টিক?",
+  "statements": [],
+  "options": {
+   "a": "মেলামাইন",
+   "b": "পলিথিন",
+   "c": "পলিস্ট্যারিন",
+   "d": "নাইলন"
+  },
+  "answer": "a",
+  "explanation": "ব্যাকেলাইট, মেলামাইন, ইপোক্সি রেজিন থার্মোসেট প্লাস্টিক।"
+ },
+ {
+  "fact_id": "R5.54",
+  "type": "single",
+  "question": "নিচের কোনটি এক-ক্ষারকীয় এসিড?",
+  "statements": [],
+  "options": {
+   "a": "H₂SO₄",
+   "b": "H₃PO₄",
+   "c": "H₂CO₃",
+   "d": "HNO₃"
+  },
+  "answer": "d",
+  "explanation": "HCl, HNO₃, HBr প্রভৃতি এক-ক্ষারকীয়।"
+ },
+ {
+  "fact_id": "R5.55",
+  "type": "single",
+  "question": "নিচের কোনটি দ্বি-ক্ষারকীয় এসিড?",
+  "statements": [],
+  "options": {
+   "a": "HCl",
+   "b": "H₃PO₄",
+   "c": "H₂CO₃",
+   "d": "HNO₃"
+  },
+  "answer": "c",
+  "explanation": "H₂SO₄, H₂SO₃, H₂CO₃, H₃PO₃ দ্বি-ক্ষারকীয়।"
+ },
+ {
+  "fact_id": "R5.56",
+  "type": "single",
+  "question": "নিচের কোনটি ত্রি-ক্ষারকীয় এসিড?",
+  "statements": [],
+  "options": {
+   "a": "H₃PO₃",
+   "b": "H₃PO₄",
+   "c": "H₃PO₂",
+   "d": "H₃BO₃"
+  },
+  "answer": "b",
+  "explanation": "H₃PO₄ ত্রি-ক্ষারকীয়; H₃PO₃ দ্বি-ক্ষারকীয়, H₃PO₂ ও H₃BO₃ এক-ক্ষারকীয়।"
+ },
+ {
+  "fact_id": "R5.57",
+  "type": "single",
+  "question": "নিচের কোনটি এক-অম্লীয় ক্ষার?",
+  "statements": [],
+  "options": {
+   "a": "LiOH",
+   "b": "Ca(OH)₂",
+   "c": "Mg(OH)₂",
+   "d": "Al(OH)₃"
+  },
+  "answer": "a",
+  "explanation": "NaOH, KOH, NH₄OH, LiOH এক-অম্লীয় ক্ষার।"
+ },
+ {
+  "fact_id": "R5.58",
+  "type": "single",
+  "question": "নিচের কোনটি দ্বি-অম্লীয় ক্ষার?",
+  "statements": [],
+  "options": {
+   "a": "NaOH",
+   "b": "KOH",
+   "c": "Al(OH)₃",
+   "d": "Mg(OH)₂"
+  },
+  "answer": "d",
+  "explanation": "Ca(OH)₂ ও Mg(OH)₂ দ্বি-অম্লীয় ক্ষার।"
+ },
+ {
+  "fact_id": "R5.59",
+  "type": "single",
+  "question": "নিচের কোনটি ত্রি-অম্লীয় ক্ষার?",
+  "statements": [],
+  "options": {
+   "a": "NaOH",
+   "b": "Ca(OH)₂",
+   "c": "Al(OH)₃",
+   "d": "Mg(OH)₂"
+  },
+  "answer": "c",
+  "explanation": "Al(OH)₃ ত্রি-অম্লীয় ক্ষার।"
+ },
+ {
+  "fact_id": "R5.60",
+  "type": "multiple_completion",
+  "question": "গ্যাসীয় জারক পদার্থ হলো—",
+  "statements": [
+   "i. O₂",
+   "ii. H₂",
+   "iii. Cl₂"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "O₂ ও Cl₂ গ্যাসীয় জারক; H₂ গ্যাসীয় বিজারক।"
+ },
+ {
+  "fact_id": "R5.61",
+  "type": "single",
+  "question": "নিচের কোনটি তরল জারক পদার্থ?",
+  "statements": [],
+  "options": {
+   "a": "KMnO₄",
+   "b": "H₂O₂",
+   "c": "I₂",
+   "d": "MnO₂"
+  },
+  "answer": "b",
+  "explanation": "তরল Br₂, H₂O₂, HNO₃, H₂SO₄ তরল জারক।"
+ },
+ {
+  "fact_id": "R5.62",
+  "type": "single",
+  "question": "নিচের কোনটি কঠিন জারক পদার্থ?",
+  "statements": [],
+  "options": {
+   "a": "MnO₂",
+   "b": "Cl₂",
+   "c": "O₃",
+   "d": "H₂O₂"
+  },
+  "answer": "a",
+  "explanation": "I₂, KMnO₄, K₂Cr₂O₇, KClO₃, MnO₂, FeCl₃ কঠিন জারক।"
+ },
+ {
+  "fact_id": "R5.63",
+  "type": "single",
+  "question": "নিচের কোনটি গ্যাসীয় বিজারক পদার্থ?",
+  "statements": [],
+  "options": {
+   "a": "F₂",
+   "b": "Cl₂",
+   "c": "O₃",
+   "d": "H₂"
+  },
+  "answer": "d",
+  "explanation": "H₂, CO, H₂S গ্যাসীয় বিজারক।"
+ },
+ {
+  "fact_id": "R5.64",
+  "type": "single",
+  "question": "নিচের কোনটি তরল বিজারক পদার্থ?",
+  "statements": [],
+  "options": {
+   "a": "HNO₃",
+   "b": "H₂O₂",
+   "c": "HI",
+   "d": "H₂SO₄"
+  },
+  "answer": "c",
+  "explanation": "HNO₂, H₂SO₃, HBr, HI তরল বিজারক।"
+ },
+ {
+  "fact_id": "R5.65",
+  "type": "multiple_completion",
+  "question": "কঠিন বিজারক হলো—",
+  "statements": [
+   "i. SnCl₂",
+   "ii. KMnO₄",
+   "iii. FeSO₄"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "SnCl₂ ও FeSO₄ কঠিন বিজারক; KMnO₄ কঠিন জারক।"
+ },
+ {
+  "fact_id": "R5.66",
+  "type": "multiple_completion",
+  "question": "ক্রোমোফোর গ্রুপ হলো—",
+  "statements": [
+   "i. নাইট্রোমূলক",
+   "ii. নাইট্রোসোমূলক",
+   "iii. অ্যাজোমূলক"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "d",
+  "explanation": "নাইট্রো, নাইট্রোসো ও অ্যাজোমূলক ক্রোমোফোর গ্রুপ।"
+ },
+ {
+  "fact_id": "R5.67",
+  "type": "single",
+  "question": "গ্যাস ক্রোমাটোগ্রাফির বাহক গ্যাস কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "Cl₂",
+   "b": "N₂",
+   "c": "O₂",
+   "d": "SO₂"
+  },
+  "answer": "b",
+  "explanation": "Ar, He, N₂ বা CO₂ বাহক গ্যাস হিসেবে ব্যবহৃত হয়।"
+ },
+ {
+  "fact_id": "R5.68",
+  "type": "single",
+  "question": "নিচের কোনটি তড়িৎ অপরিবাহী?",
+  "statements": [],
+  "options": {
+   "a": "হীরক",
+   "b": "গ্রাফাইট",
+   "c": "কপার",
+   "d": "সিলভার"
+  },
+  "answer": "a",
+  "explanation": "হীরক ও অধিকাংশ অধাতু অপরিবাহী।"
+ },
+ {
+  "fact_id": "R5.69",
+  "type": "single",
+  "question": "নিচের কোনটি তড়িৎ সুপরিবাহী?",
+  "statements": [],
+  "options": {
+   "a": "কাঠ",
+   "b": "গন্ধক",
+   "c": "হীরক",
+   "d": "জিঙ্ক"
+  },
+  "answer": "d",
+  "explanation": "কপার, অ্যালুমিনিয়াম, আয়রন, জিঙ্ক, সিলভার সুপরিবাহী।"
+ },
+ {
+  "fact_id": "R5.70",
+  "type": "single",
+  "question": "নিচের কোনটি অর্ধপরিবাহী?",
+  "statements": [],
+  "options": {
+   "a": "Cu",
+   "b": "Ag",
+   "c": "Si",
+   "d": "Al"
+  },
+  "answer": "c",
+  "explanation": "B, Si, Ge, As, Sb, Te অর্ধপরিবাহী।"
+ },
+ {
+  "fact_id": "R5.71",
+  "type": "single",
+  "question": "নিচের কোনটি তড়িৎ অতিপরিবাহী?",
+  "statements": [],
+  "options": {
+   "a": "Ge",
+   "b": "Nb₃Ge",
+   "c": "Cu",
+   "d": "Si"
+  },
+  "answer": "b",
+  "explanation": "Nb₃Ge ও YBa₂Cu₃O₇ অতিপরিবাহী।"
+ },
+ {
+  "fact_id": "R5.72",
+  "type": "single",
+  "question": "অধাতু হওয়া সত্ত্বেও কোনটি ইলেকট্রনীয় পরিবাহী?",
+  "statements": [],
+  "options": {
+   "a": "গ্রাফাইট",
+   "b": "হীরক",
+   "c": "গন্ধক",
+   "d": "রাবার"
+  },
+  "answer": "a",
+  "explanation": "গ্রাফাইট অধাতু কিন্তু ইলেকট্রনীয় পরিবাহী।"
+ },
+ {
+  "fact_id": "R5.73",
+  "type": "single",
+  "question": "নিচের কোনটি তীব্র তড়িৎ বিশ্লেষ্য?",
+  "statements": [],
+  "options": {
+   "a": "CH₃COOH",
+   "b": "H₂CO₃",
+   "c": "NH₄OH",
+   "d": "KCl"
+  },
+  "answer": "d",
+  "explanation": "KCl তীব্র তড়িৎ বিশ্লেষ্য; বাকিগুলো দুর্বল।"
+ },
+ {
+  "fact_id": "R5.74",
+  "type": "multiple_completion",
+  "question": "দুর্বল তড়িৎ বিশ্লেষ্য হলো—",
+  "statements": [
+   "i. NH₄OH",
+   "ii. KOH",
+   "iii. H₂CO₃"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "NH₄OH ও H₂CO₃ দুর্বল; KOH সবল।"
+ },
+ {
+  "fact_id": "R5.75",
+  "type": "single",
+  "question": "নিচের কোনটি তড়িৎ অবিশ্লেষ্য?",
+  "statements": [],
+  "options": {
+   "a": "HF",
+   "b": "KCl",
+   "c": "ইথানল",
+   "d": "CuSO₄"
+  },
+  "answer": "c",
+  "explanation": "ইথানল, মিথানল, সুক্রোজ দ্রবণ প্রভৃতি তড়িৎ অবিশ্লেষ্য।"
+ },
+ {
+  "fact_id": "R5.76",
+  "type": "single",
+  "question": "সাধারণ অবস্থায় পানি থেকে H₂ প্রতিস্থাপন করতে পারে কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "Mg",
+   "b": "Na",
+   "c": "Zn",
+   "d": "Fe"
+  },
+  "answer": "b",
+  "explanation": "Li, K, Ba, Ca, Na পানি থেকে H₂ প্রতিস্থাপন করে।"
+ },
+ {
+  "fact_id": "R5.77",
+  "type": "single",
+  "question": "পানি থেকে নয়, কিন্তু স্টিম থেকে H₂ প্রতিস্থাপন করতে পারে কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "Zn",
+   "b": "Cu",
+   "c": "Sn",
+   "d": "Pb"
+  },
+  "answer": "a",
+  "explanation": "Zn স্টিম থেকে H₂ প্রতিস্থাপন করে; Cu, Sn, Pb পারে না।"
+ },
+ {
+  "fact_id": "R5.78",
+  "type": "single",
+  "question": "স্টিম থেকে নয়, কিন্তু HCl থেকে H₂ প্রতিস্থাপন করতে পারে কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "Fe",
+   "b": "Cu",
+   "c": "Hg",
+   "d": "Sn"
+  },
+  "answer": "d",
+  "explanation": "Sn এসিড থেকে H₂ প্রতিস্থাপন করে, স্টিম থেকে নয়।"
+ },
+ {
+  "fact_id": "R5.79",
+  "type": "single",
+  "question": "নিচের কোনটি H কে প্রতিস্থাপন করতে পারে না?",
+  "statements": [],
+  "options": {
+   "a": "Pb",
+   "b": "Sn",
+   "c": "Ag",
+   "d": "Ni"
+  },
+  "answer": "c",
+  "explanation": "Cu, Hg, Ag, Pt, Au H প্রতিস্থাপন করতে পারে না।"
+ },
+ {
+  "fact_id": "R5.80",
+  "type": "single",
+  "question": "নিচের কোন যৌগের দ্রবণ লবণ সেতুতে ব্যবহৃত হয়?",
+  "statements": [],
+  "options": {
+   "a": "AgNO₃",
+   "b": "KNO₃",
+   "c": "CuSO₄",
+   "d": "ZnSO₄"
+  },
+  "answer": "b",
+  "explanation": "লবণ সেতুতে KCl, KNO₃, NH₄NO₃ বা Na₂SO₄ ব্যবহৃত হয়।"
+ },
+ {
+  "fact_id": "R5.81",
+  "type": "single",
+  "question": "নিচের কোনটি প্রাইমারি কোষ?",
+  "statements": [],
+  "options": {
+   "a": "গ্যালভানিক কোষ",
+   "b": "লেড-এসিড স্টোরেজ ব্যাটারি",
+   "c": "Ni-Cd ব্যাটারি",
+   "d": "লিথিয়াম-আয়ন ব্যাটারি"
+  },
+  "answer": "a",
+  "explanation": "গ্যালভানিক কোষ, শুষ্ককোষ, লিথিয়াম ব্যাটারি প্রাইমারি কোষ।"
+ },
+ {
+  "fact_id": "R5.82",
+  "type": "multiple_completion",
+  "question": "সেকেন্ডারি কোষ হলো—",
+  "statements": [
+   "i. লেড-এসিড স্টোরেজ ব্যাটারি",
+   "ii. শুষ্ককোষ",
+   "iii. Ni-Cd ব্যাটারি"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "লেড-এসিড ও Ni-Cd সেকেন্ডারি কোষ; শুষ্ককোষ প্রাইমারি।"
+ },
+ {
+  "fact_id": "R5.83",
+  "type": "multiple_completion",
+  "question": "এক প্রকোষ্ঠবিশিষ্ট তড়িৎ রাসায়নিক কোষ হলো—",
+  "statements": [
+   "i. শুষ্ককোষ",
+   "ii. সরল ভোল্টায়িক কোষ",
+   "iii. ডেনিয়েল কোষ"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "শুষ্ককোষ ও সরল ভোল্টায়িক কোষ এক প্রকোষ্ঠবিশিষ্ট; ডেনিয়েল কোষ দুই প্রকোষ্ঠবিশিষ্ট।"
+ },
+ {
+  "fact_id": "R5.84",
+  "type": "single",
+  "question": "নিচের কোনটি দুই প্রকোষ্ঠবিশিষ্ট তড়িৎ রাসায়নিক কোষ?",
+  "statements": [],
+  "options": {
+   "a": "শুষ্ককোষ",
+   "b": "সরল ভোল্টায়িক কোষ",
+   "c": "লিথিয়াম ব্যাটারি",
+   "d": "গ্যালভানিক কোষ"
+  },
+  "answer": "d",
+  "explanation": "গ্যালভানিক ও ডেনিয়েল কোষ দুই প্রকোষ্ঠবিশিষ্ট।"
+ },
+ {
+  "fact_id": "R5.85",
+  "type": "single",
+  "question": "নিচের কোনটি নবায়নযোগ্য জ্বালানি?",
+  "statements": [],
+  "options": {
+   "a": "কয়লা",
+   "b": "প্রাকৃতিক গ্যাস",
+   "c": "সৌর বিদ্যুৎ",
+   "d": "পরমাণু বিদ্যুৎ কেন্দ্র"
+  },
+  "answer": "c",
+  "explanation": "সৌর, বায়ু ও জল বিদ্যুৎ নবায়নযোগ্য।"
+ },
+ {
+  "fact_id": "R5.86",
+  "type": "multiple_completion",
+  "question": "নবায়ন অযোগ্য জ্বালানি হলো—",
+  "statements": [
+   "i. কয়লা",
+   "ii. প্রাকৃতিক গ্যাস",
+   "iii. পরমাণু বিদ্যুৎ কেন্দ্র"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "d",
+  "explanation": "কয়লা, প্রাকৃতিক গ্যাস ও পরমাণু বিদ্যুৎ কেন্দ্র নবায়ন অযোগ্য।"
+ },
+ {
+  "fact_id": "R5.87",
+  "type": "single",
+  "question": "চামড়া শিল্পে বেটিং এজেন্ট কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "পেপসিন ও রেনিনের মিশ্রণ",
+   "b": "ট্রিপসিন ও কাইমোট্রিপসিনের মিশ্রণ",
+   "c": "অ্যামাইলেজ ও লাইপেজের মিশ্রণ",
+   "d": "জাইমেস ও ম্যালটেসের মিশ্রণ"
+  },
+  "answer": "b",
+  "explanation": "বেটিং এজেন্ট হলো ট্রিপসিন ও কাইমোট্রিপসিনের মিশ্রণ।"
+ },
+ {
+  "fact_id": "R5.88",
+  "type": "multiple_completion",
+  "question": "শার্পেনিং এজেন্ট হলো—",
+  "statements": [
+   "i. NaCl",
+   "ii. Na₂S",
+   "iii. NaCN"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "Na₂S ও NaCN শার্পেনিং এজেন্ট; NaCl নয়।"
+ },
+ {
+  "fact_id": "R5.89",
+  "type": "single",
+  "question": "নিচের কোনটি ১০০% রিসাইকেলযোগ্য?",
+  "statements": [],
+  "options": {
+   "a": "গ্লাস বা কাঁচ",
+   "b": "পলিথিন",
+   "c": "কাঠ",
+   "d": "রাবার"
+  },
+  "answer": "a",
+  "explanation": "অ্যালুমিনিয়াম, কপার ও গ্লাস ১০০% রিসাইকেলযোগ্য।"
+ },
+ {
+  "fact_id": "R6.01",
+  "type": "single",
+  "question": "HNO₃, HF, HCOOH ও CH₃COOH এর অম্লতার হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "HF > HNO₃ > HCOOH > CH₃COOH",
+   "b": "HNO₃ > HCOOH > HF > CH₃COOH",
+   "c": "HNO₃ > HF > CH₃COOH > HCOOH",
+   "d": "HNO₃ > HF > HCOOH > CH₃COOH"
+  },
+  "answer": "d",
+  "explanation": "অম্লতার ক্রম: HNO₃ > HF > HCOOH > CH₃COOH।"
+ },
+ {
+  "fact_id": "R6.02",
+  "type": "single",
+  "question": "অ্যালকাইল ফ্রি-রেডিকেলের স্থায়িত্বের হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "CH₃• > RCH₂• > R₂CH• > R₃C•",
+   "b": "R₂CH• > R₃C• > RCH₂• > CH₃•",
+   "c": "R₃C• > R₂CH• > RCH₂• > CH₃•",
+   "d": "R₃C• > RCH₂• > R₂CH• > CH₃•"
+  },
+  "answer": "c",
+  "explanation": "স্থায়িত্ব: 3° > 2° > 1° > CH₃•।"
+ },
+ {
+  "fact_id": "R6.03",
+  "type": "single",
+  "question": "অ্যালকাইল ফ্রি-রেডিকেলের সক্রিয়তার হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "R₃C• > R₂CH• > RCH₂• > CH₃•",
+   "b": "CH₃• > RCH₂• > R₂CH• > R₃C•",
+   "c": "RCH₂• > CH₃• > R₂CH• > R₃C•",
+   "d": "CH₃• > R₂CH• > RCH₂• > R₃C•"
+  },
+  "answer": "b",
+  "explanation": "সক্রিয়তা: CH₃• > 1° > 2° > 3°।"
+ },
+ {
+  "fact_id": "R6.04",
+  "type": "single",
+  "question": "কার্বোক্যাটায়নের স্থায়িত্বের হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "R₃C⁺ > R₂CH⁺ > RCH₂⁺ > CH₃⁺",
+   "b": "CH₃⁺ > RCH₂⁺ > R₂CH⁺ > R₃C⁺",
+   "c": "R₂CH⁺ > R₃C⁺ > RCH₂⁺ > CH₃⁺",
+   "d": "R₃C⁺ > R₂CH⁺ > CH₃⁺ > RCH₂⁺"
+  },
+  "answer": "a",
+  "explanation": "স্থায়িত্ব: 3° > 2° > 1° > CH₃⁺।"
+ },
+ {
+  "fact_id": "R6.05",
+  "type": "single",
+  "question": "কার্বোনিয়াম আয়নের সক্রিয়তার হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "R₃C⁺ > R₂CH⁺ > RCH₂⁺ > CH₃⁺",
+   "b": "CH₃⁺ > R₂CH⁺ > RCH₂⁺ > R₃C⁺",
+   "c": "RCH₂⁺ > CH₃⁺ > R₂CH⁺ > R₃C⁺",
+   "d": "CH₃⁺ > RCH₂⁺ > R₂CH⁺ > R₃C⁺"
+  },
+  "answer": "d",
+  "explanation": "সক্রিয়তা: CH₃⁺ > 1° > 2° > 3°।"
+ },
+ {
+  "fact_id": "R6.06",
+  "type": "single",
+  "question": "কার্বানায়নের স্থায়িত্বের হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "R₃C⁻ > R₂CH⁻ > RCH₂⁻ > CH₃⁻",
+   "b": "CH₃⁻ > R₂CH⁻ > RCH₂⁻ > R₃C⁻",
+   "c": "CH₃⁻ > RCH₂⁻ > R₂CH⁻ > R₃C⁻",
+   "d": "RCH₂⁻ > CH₃⁻ > R₂CH⁻ > R₃C⁻"
+  },
+  "answer": "c",
+  "explanation": "কার্বানায়নের স্থায়িত্ব: CH₃⁻ > 1° > 2° > 3°।"
+ },
+ {
+  "fact_id": "R6.07",
+  "type": "single",
+  "question": "S_N1 বিক্রিয়ায় RX এর সক্রিয়তার হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "1°RX > 2°RX > 3°RX",
+   "b": "3°RX > 2°RX > 1°RX",
+   "c": "2°RX > 3°RX > 1°RX",
+   "d": "3°RX > 1°RX > 2°RX"
+  },
+  "answer": "b",
+  "explanation": "S_N1-এ সক্রিয়তা 3° > 2° > 1°।"
+ },
+ {
+  "fact_id": "R6.08",
+  "type": "single",
+  "question": "S_N2 বিক্রিয়ায় RX এর সক্রিয়তার হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "1°RX > 2°RX > 3°RX",
+   "b": "3°RX > 2°RX > 1°RX",
+   "c": "2°RX > 1°RX > 3°RX",
+   "d": "1°RX > 3°RX > 2°RX"
+  },
+  "answer": "a",
+  "explanation": "S_N2-এ সক্রিয়তা 1° > 2° > 3°।"
+ },
+ {
+  "fact_id": "R6.09",
+  "type": "single",
+  "question": "অ্যালকেনে উপস্থিত H-পরমাণুর সক্রিয়তার হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "1°H > 2°H > 3°H",
+   "b": "2°H > 3°H > 1°H",
+   "c": "3°H > 1°H > 2°H",
+   "d": "3°H > 2°H > 1°H"
+  },
+  "answer": "d",
+  "explanation": "H-পরমাণুর সক্রিয়তা 3°H > 2°H > 1°H।"
+ },
+ {
+  "fact_id": "R6.10",
+  "type": "single",
+  "question": "RX এর প্রতিস্থাপন বিক্রিয়ায় সক্রিয়তার হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "RCl > RBr > RI",
+   "b": "RBr > RI > RCl",
+   "c": "RI > RBr > RCl",
+   "d": "RI > RCl > RBr"
+  },
+  "answer": "c",
+  "explanation": "প্রতিস্থাপনে RI > RBr > RCl।"
+ },
+ {
+  "fact_id": "R6.11",
+  "type": "single",
+  "question": "HX এর সক্রিয়তার হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "HF > HCl > HBr > HI",
+   "b": "HI > HBr > HCl > HF",
+   "c": "HBr > HI > HCl > HF",
+   "d": "HI > HBr > HF > HCl"
+  },
+  "answer": "b",
+  "explanation": "HX-এর সক্রিয়তা HI > HBr > HCl > HF।"
+ },
+ {
+  "fact_id": "R6.12",
+  "type": "single",
+  "question": "হ্যালোজেনের সক্রিয়তার হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "F₂ > Cl₂ > Br₂ > I₂",
+   "b": "I₂ > Br₂ > Cl₂ > F₂",
+   "c": "Cl₂ > F₂ > Br₂ > I₂",
+   "d": "F₂ > Br₂ > Cl₂ > I₂"
+  },
+  "answer": "a",
+  "explanation": "হ্যালোজেনের সক্রিয়তা F₂ > Cl₂ > Br₂ > I₂।"
+ },
+ {
+  "fact_id": "R6.13",
+  "type": "single",
+  "question": "হ্যালোজেনের জারণ ক্ষমতার হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "Cl₂ > F₂ > Br₂ > I₂",
+   "b": "F₂ > Cl₂ > I₂ > Br₂",
+   "c": "Br₂ > Cl₂ > F₂ > I₂",
+   "d": "F₂ > Cl₂ > Br₂ > I₂"
+  },
+  "answer": "d",
+  "explanation": "জারণ ক্ষমতা F₂ > Cl₂ > Br₂ > I₂।"
+ },
+ {
+  "fact_id": "R6.14",
+  "type": "single",
+  "question": "কার্বনিল যৌগের সক্রিয়তার হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "CH₃CHO > HCHO > CH₃COCH₃ > CH₃COC₂H₅ > C₂H₅COC₂H₅",
+   "b": "HCHO > CH₃CHO > CH₃COC₂H₅ > CH₃COCH₃ > C₂H₅COC₂H₅",
+   "c": "HCHO > CH₃CHO > CH₃COCH₃ > CH₃COC₂H₅ > C₂H₅COC₂H₅",
+   "d": "C₂H₅COC₂H₅ > CH₃COC₂H₅ > CH₃COCH₃ > CH₃CHO > HCHO"
+  },
+  "answer": "c",
+  "explanation": "সক্রিয়তা HCHO > CH₃CHO > CH₃COCH₃ > CH₃COC₂H₅ > C₂H₅COC₂H₅।"
+ },
+ {
+  "fact_id": "R6.15",
+  "type": "single",
+  "question": "H₂O, CH₃OH ও CH₃OCH₃ এর পোলারিটির হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "CH₃OH > H₂O > CH₃OCH₃",
+   "b": "H₂O > CH₃OH > CH₃OCH₃",
+   "c": "H₂O > CH₃OCH₃ > CH₃OH",
+   "d": "CH₃OCH₃ > CH₃OH > H₂O"
+  },
+  "answer": "b",
+  "explanation": "পোলারিটি H₂O > CH₃OH > CH₃OCH₃।"
+ },
+ {
+  "fact_id": "R6.16",
+  "type": "single",
+  "question": "অ্যামিনসমূহের ক্ষারধর্মিতার হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "R₂NH > RNH₂ > R₃N > NH₃",
+   "b": "R₃N > R₂NH > RNH₂ > NH₃",
+   "c": "RNH₂ > R₂NH > R₃N > NH₃",
+   "d": "R₂NH > R₃N > RNH₂ > NH₃"
+  },
+  "answer": "a",
+  "explanation": "ক্ষারধর্মিতা R₂NH > RNH₂ > R₃N > NH₃।"
+ },
+ {
+  "fact_id": "R6.17",
+  "type": "single",
+  "question": "কার্বক্সিলিক এসিডের অম্লধর্মিতার বৃদ্ধির সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "ClCH₂COOH < CH₃COOH < Cl₂CHCOOH < Cl₃CCOOH",
+   "b": "CH₃COOH < Cl₂CHCOOH < ClCH₂COOH < Cl₃CCOOH",
+   "c": "CH₃COOH < ClCH₂COOH < Cl₃CCOOH < Cl₂CHCOOH",
+   "d": "CH₃COOH < ClCH₂COOH < Cl₂CHCOOH < Cl₃CCOOH"
+  },
+  "answer": "d",
+  "explanation": "অম্লধর্মিতা CH₃COOH < ClCH₂COOH < Cl₂CHCOOH < Cl₃CCOOH।"
+ },
+ {
+  "fact_id": "R6.18",
+  "type": "single",
+  "question": "সমকার্বনবিশিষ্ট মনোহ্যালোজেন জাতকের স্ফুটনাঙ্কের হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "ফ্লোরাইড > ক্লোরাইড > ব্রোমাইড > আয়োডাইড",
+   "b": "ব্রোমাইড > আয়োডাইড > ক্লোরাইড > ফ্লোরাইড",
+   "c": "আয়োডাইড > ব্রোমাইড > ক্লোরাইড > ফ্লোরাইড",
+   "d": "আয়োডাইড > ব্রোমাইড > ফ্লোরাইড > ক্লোরাইড"
+  },
+  "answer": "c",
+  "explanation": "স্ফুটনাঙ্ক আয়োডাইড > ব্রোমাইড > ক্লোরাইড > ফ্লোরাইড।"
+ },
+ {
+  "fact_id": "R6.19",
+  "type": "single",
+  "question": "হ্যালোজেনো অ্যালকেনের সাথে অ্যালকোহলের বিক্রিয়ার হ্রাসের সঠিক ক্রম কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "1° > 2° > 3°",
+   "b": "3° > 2° > 1°",
+   "c": "2° > 3° > 1°",
+   "d": "3° > 1° > 2°"
+  },
+  "answer": "b",
+  "explanation": "বিক্রিয়ার ক্রম 3° > 2° > 1°।"
+ }
+]

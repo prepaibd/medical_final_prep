@@ -1,0 +1,1974 @@
+[
+  {
+    "fact_id": "R1.01",
+    "type": "single",
+    "question": "ক্রোমিক এসিড মিশ্রণ নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "KMnO₄ + গাঢ় H₂SO₄",
+      "b": "1 mol HNO₃ + 3 mol HCl",
+      "c": "K₂Cr₂O₇ + গাঢ় H₂SO₄",
+      "d": "K₂Cr₂O₇ + গাঢ় HCl"
+    },
+    "answer": "c",
+    "explanation": "K₂Cr₂O₇ এবং গাঢ় H₂SO₄-এর মিশ্রণকে ক্রোমিক এসিড মিশ্রণ বলা হয়।"
+  },
+  {
+    "fact_id": "R1.02",
+    "type": "single",
+    "question": "রেকটিফাইড স্পিরিটের সঠিক সংযুতি নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "95.6% C₂H₅OH + 4.4% H₂O",
+      "b": "90.6% C₂H₅OH + 9.4% H₂O",
+      "c": "70% C₂H₅OH + 30% H₂O",
+      "d": "95.6% CH₃OH + 4.4% H₂O"
+    },
+    "answer": "a",
+    "explanation": "95.6% C₂H₅OH ও 4.4% H₂O-এর সমস্ফুটন মিশ্রণকে রেকটিফাইড স্পিরিট বলা হয়।"
+  },
+  {
+    "fact_id": "R1.03",
+    "type": "single",
+    "question": "মিথিলেটেড স্পিরিট নিচের কোন মিশ্রণটি নির্দেশ করে?",
+    "statements": [],
+    "options": {
+      "a": "95% মিথানল + 5% রেকটিফাইড স্পিরিট মিশ্রণ",
+      "b": "95% রেকটিফাইড স্পিরিট + 5% মিথানল মিশ্রণ",
+      "c": "90% রেকটিফাইড স্পিরিট + 10% অ্যাসিটোন মিশ্রণ",
+      "d": "70% রেকটিফাইড স্পিরিট + 30% পানি মিশ্রণ"
+    },
+    "answer": "b",
+    "explanation": "95% রেকটিফাইড স্পিরিট ও 5% মিথানলের মিশ্রণকে মিথিলেটেড স্পিরিট বলা হয়।"
+  },
+  {
+    "fact_id": "R1.04",
+    "type": "single",
+    "question": "গ্লুবার লবণের রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Na₂CO₃·10H₂O",
+      "b": "MgSO₄·7H₂O",
+      "c": "Na₂B₄O₇·10H₂O",
+      "d": "Na₂SO₄·10H₂O"
+    },
+    "answer": "d",
+    "explanation": "গ্লুবার লবণের রাসায়নিক সংকেত হলো Na₂SO₄·10H₂O।"
+  },
+  {
+    "fact_id": "R1.05",
+    "type": "single",
+    "question": "কাপড় কাচা সোডার রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Na₂SO₄·10H₂O",
+      "b": "Na₂CO₃",
+      "c": "NaHCO₃",
+      "d": "Na₂CO₃·10H₂O"
+    },
+    "answer": "d",
+    "explanation": "কাপড় কাচা সোডার রাসায়নিক সংকেত হলো Na₂CO₃·10H₂O।"
+  },
+  {
+    "fact_id": "R1.06",
+    "type": "single",
+    "question": "সোডা অ্যাস-এর রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Na₂CO₃·10H₂O",
+      "b": "NaOH",
+      "c": "Na₂CO₃",
+      "d": "NaHCO₃"
+    },
+    "answer": "c",
+    "explanation": "অনার্দ্র সোডিয়াম কার্বনেট (Na₂CO₃)-কে সোডা অ্যাস বলা হয়।"
+  },
+  {
+    "fact_id": "R1.07",
+    "type": "single",
+    "question": "NaOH·CaO মিশ্রণটি কী নামে পরিচিত?",
+    "statements": [],
+    "options": {
+      "a": "সোডালাইম",
+      "b": "কলিচুন",
+      "c": "কস্টিক সোডা",
+      "d": "সোডা অ্যাস"
+    },
+    "answer": "a",
+    "explanation": "NaOH·CaO-কে সোডালাইম বলা হয়।"
+  },
+  {
+    "fact_id": "R1.08",
+    "type": "single",
+    "question": "বেকিং সোডার রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Na₂CO₃",
+      "b": "Na₂CO₃·10H₂O",
+      "c": "NaOH",
+      "d": "NaHCO₃"
+    },
+    "answer": "d",
+    "explanation": "সোডা অথবা বেকিং সোডার রাসায়নিক সংকেত হলো NaHCO₃।"
+  },
+  {
+    "fact_id": "R1.09",
+    "type": "single",
+    "question": "কস্টিক সোডার রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "NaHCO₃",
+      "b": "Na₂CO₃",
+      "c": "KOH",
+      "d": "NaOH"
+    },
+    "answer": "d",
+    "explanation": "কস্টিক সোডার রাসায়নিক সংকেত হলো NaOH।"
+  },
+  {
+    "fact_id": "R1.10",
+    "type": "single",
+    "question": "কস্টিক পটাস-এর রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "NaOH",
+      "b": "KOH",
+      "c": "KCl",
+      "d": "KNO₃"
+    },
+    "answer": "b",
+    "explanation": "কস্টিক পটাস-এর রাসায়নিক সংকেত হলো KOH।"
+  },
+  {
+    "fact_id": "R1.11",
+    "type": "single",
+    "question": "লিকার অ্যামোনিয়া নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "35 – 40% NH₃",
+      "b": "10 – 15% NH₃",
+      "c": "60 – 65% NH₃",
+      "d": "80 – 85% NH₃"
+    },
+    "answer": "a",
+    "explanation": "35 – 40% NH₃-এর জলীয় দ্রবণকে লিকার অ্যামোনিয়া বলা হয়।"
+  },
+  {
+    "fact_id": "R1.12",
+    "type": "single",
+    "question": "ফরমালিন নিচের কোনটিকে নির্দেশ করে?",
+    "statements": [],
+    "options": {
+      "a": "অ্যাসিট্যালডিহাইড (CH₃ – CHO) এর 40% জলীয় দ্রবণ",
+      "b": "ফরমিক এসিড (H – COOH) এর 40% জলীয় দ্রবণ",
+      "c": "ফরম্যালডিহাইড (H – CHO) এর 40% জলীয় দ্রবণ",
+      "d": "ফরম্যালডিহাইড (H – CHO) এর 10% জলীয় দ্রবণ"
+    },
+    "answer": "c",
+    "explanation": "ফরম্যালডিহাইড (H – CHO)-এর 40% জলীয় দ্রবণকে ফরমালিন বলা হয়।"
+  },
+  {
+    "fact_id": "R1.13",
+    "type": "single",
+    "question": "চুন বা কুইক লাইমের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "CaSO₄·2H₂O",
+      "b": "CaCO₃",
+      "c": "CaO",
+      "d": "Ca(OH)₂"
+    },
+    "answer": "c",
+    "explanation": "চুন বা কুইক লাইমের রাসায়নিক সংকেত হলো CaO।"
+  },
+  {
+    "fact_id": "R1.14",
+    "type": "single",
+    "question": "কলিচুন বা স্লাকড লাইমের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "CaCO₃",
+      "b": "Ca(OH)₂",
+      "c": "CaO",
+      "d": "Mg(OH)₂"
+    },
+    "answer": "b",
+    "explanation": "কলিচুন, স্লাকড লাইম বা চুনের পানির রাসায়নিক সংকেত হলো Ca(OH)₂।"
+  },
+  {
+    "fact_id": "R1.15",
+    "type": "single",
+    "question": "চুনাপাথর বা খড়িমাটির রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "CaCO₃",
+      "b": "Ca(OH)₂",
+      "c": "MgCO₃",
+      "d": "CaO"
+    },
+    "answer": "a",
+    "explanation": "চুনাপাথর, মার্বেল পাথর বা খড়িমাটির রাসায়নিক সংকেত হলো CaCO₃।"
+  },
+  {
+    "fact_id": "R1.16",
+    "type": "single",
+    "question": "মিল্ক অফ ম্যাগনেসিয়ার রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "MgCO₃",
+      "b": "Mg(OH)₂",
+      "c": "MgSO₄·7H₂O",
+      "d": "Ca(OH)₂"
+    },
+    "answer": "b",
+    "explanation": "মিল্ক অফ ম্যাগনেসিয়ার রাসায়নিক সংকেত হলো Mg(OH)₂।"
+  },
+  {
+    "fact_id": "R1.17",
+    "type": "single",
+    "question": "নিশাদলের রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "KCl",
+      "b": "NaCl",
+      "c": "(NH₄)₂HPO₄",
+      "d": "NH₄Cl"
+    },
+    "answer": "d",
+    "explanation": "নিশাদলের রাসায়নিক সংকেত হলো NH₄Cl।"
+  },
+  {
+    "fact_id": "R1.18",
+    "type": "single",
+    "question": "কোক বা চারকোলের রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "S",
+      "b": "P",
+      "c": "Si",
+      "d": "C"
+    },
+    "answer": "d",
+    "explanation": "কোক বা চারকোলের রাসায়নিক সংকেত হলো C (কার্বন)।"
+  },
+  {
+    "fact_id": "R1.19",
+    "type": "single",
+    "question": "রাবিং অ্যালকোহল নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "70% মিথাইল অ্যালকোহল",
+      "b": "40% আইসোপ্রোপাইল অ্যালকোহল",
+      "c": "70% আইসোপ্রোপাইল অ্যালকোহল",
+      "d": "95.6% ইথাইল অ্যালকোহল"
+    },
+    "answer": "c",
+    "explanation": "70% আইসোপ্রোপাইল অ্যালকোহলকে রাবিং অ্যালকোহল বলা হয়।"
+  },
+  {
+    "fact_id": "R1.20",
+    "type": "single",
+    "question": "রাজ অম্ল বা অ্যাকুয়া রেজিয়া নিচের কোন মিশ্রণটি?",
+    "statements": [],
+    "options": {
+      "a": "1 mol HNO₃ + 3 mol HCl",
+      "b": "1 mol HNO₃ + 3 mol H₂SO₄",
+      "c": "3 mol HNO₃ + 1 mol HCl",
+      "d": "1 mol H₂SO₄ + 3 mol HCl"
+    },
+    "answer": "a",
+    "explanation": "1 mol HNO₃ এবং 3 mol HCl-এর মিশ্রণকে রাজ অম্ল বা অ্যাকুয়া রেজিয়া বলা হয়।"
+  },
+  {
+    "fact_id": "R1.21",
+    "type": "single",
+    "question": "থায়ো অ্যাসিট্যামাইডের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "CH₃CSNH₂",
+      "b": "CH₃CONH₂",
+      "c": "NH₂CONH₂",
+      "d": "CH₃COOH"
+    },
+    "answer": "a",
+    "explanation": "থায়ো অ্যাসিট্যামাইডের রাসায়নিক সংকেত হলো CH₃CSNH₂।"
+  },
+  {
+    "fact_id": "R1.22",
+    "type": "single",
+    "question": "নেসলার দ্রবণের সংযুতি নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "NH₄OH + AgNO₃",
+      "b": "K₂Cr₂O₇ + গাঢ় H₂SO₄",
+      "c": "NaOH / KOH + K₄[Fe(CN)₆]",
+      "d": "NaOH / KOH + K₂HgI₄"
+    },
+    "answer": "d",
+    "explanation": "ক্ষারীয় পটাশিয়াম টেট্রাআয়োডোমারকিউরেট (NaOH / KOH + K₂HgI₄)-কে নেসলার দ্রবণ বলা হয়।"
+  },
+  {
+    "fact_id": "R1.23",
+    "type": "single",
+    "question": "রক সল্ট বা খাবার লবণের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "NaNO₃",
+      "b": "NaCl",
+      "c": "KCl",
+      "d": "NH₄Cl"
+    },
+    "answer": "b",
+    "explanation": "রক সল্ট বা খাবার লবণের রাসায়নিক সংকেত হলো NaCl।"
+  },
+  {
+    "fact_id": "R1.24",
+    "type": "single",
+    "question": "চিলি সল্টপিটারের রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Na₂CO₃",
+      "b": "KNO₃",
+      "c": "NaNO₃",
+      "d": "NaCl"
+    },
+    "answer": "c",
+    "explanation": "চিলি সল্টপিটারের রাসায়নিক সংকেত হলো NaNO₃।"
+  },
+  {
+    "fact_id": "R1.25",
+    "type": "single",
+    "question": "বোরাক্স-এর রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Na₂SO₄·10H₂O",
+      "b": "Na₂B₄O₇·10H₂O",
+      "c": "Na₂CO₃·10H₂O",
+      "d": "MgSO₄·7H₂O"
+    },
+    "answer": "b",
+    "explanation": "বোরাক্স-এর রাসায়নিক সংকেত হলো Na₂B₄O₇·10H₂O।"
+  },
+  {
+    "fact_id": "R1.26",
+    "type": "single",
+    "question": "ম্যাগনেসাইটের রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "CaCO₃·MgCO₃",
+      "b": "Mg(OH)₂",
+      "c": "MgCO₃",
+      "d": "CaCO₃"
+    },
+    "answer": "c",
+    "explanation": "ম্যাগনেসাইটের রাসায়নিক সংকেত হলো MgCO₃।"
+  },
+  {
+    "fact_id": "R1.27",
+    "type": "single",
+    "question": "জিপসাম-এর রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "CuSO₄·5H₂O",
+      "b": "CaSO₄·2H₂O",
+      "c": "MgSO₄·7H₂O",
+      "d": "2CaSO₄·H₂O"
+    },
+    "answer": "b",
+    "explanation": "জিপসামের রাসায়নিক সংকেত হলো CaSO₄·2H₂O।"
+  },
+  {
+    "fact_id": "R1.28",
+    "type": "single",
+    "question": "ডলোমাইটের রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "CaSO₄·2H₂O",
+      "b": "CaCO₃·MgCO₃",
+      "c": "CaCO₃",
+      "d": "MgCO₃"
+    },
+    "answer": "b",
+    "explanation": "ডলোমাইটের রাসায়নিক সংকেত হলো CaCO₃·MgCO₃।"
+  },
+  {
+    "fact_id": "R1.29",
+    "type": "single",
+    "question": "নাইটারের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "KCl",
+      "b": "KOH",
+      "c": "KNO₃",
+      "d": "NaNO₃"
+    },
+    "answer": "c",
+    "explanation": "নাইটারের রাসায়নিক সংকেত হলো KNO₃।"
+  },
+  {
+    "fact_id": "R1.30",
+    "type": "single",
+    "question": "সিলভাইন-এর রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "KNO₃",
+      "b": "NH₄Cl",
+      "c": "KCl",
+      "d": "NaCl"
+    },
+    "answer": "c",
+    "explanation": "সিলভাইন-এর রাসায়নিক সংকেত হলো KCl।"
+  },
+  {
+    "fact_id": "R1.31",
+    "type": "single",
+    "question": "প্লাস্টার অব প্যারিসের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "CaSO₄·½H₂O",
+      "b": "MgSO₄·7H₂O",
+      "c": "CaSO₄·2H₂O",
+      "d": "FeSO₄·7H₂O"
+    },
+    "answer": "a",
+    "explanation": "প্লাস্টার অব প্যারিসের রাসায়নিক সংকেত হলো 2CaSO₄·H₂O বা CaSO₄·½H₂O।"
+  },
+  {
+    "fact_id": "R1.32",
+    "type": "single",
+    "question": "CaSO₄·2H₂O সংকেতবিশিষ্ট যৌগটি কী নামে পরিচিত?",
+    "statements": [],
+    "options": {
+      "a": "জিপসাম",
+      "b": "প্লাস্টার অব প্যারিস",
+      "c": "গ্লুবার লবণ",
+      "d": "ইপসম লবণ"
+    },
+    "answer": "a",
+    "explanation": "CaSO₄·2H₂O সংকেতবিশিষ্ট যৌগটি জিপসাম নামে পরিচিত।"
+  },
+  {
+    "fact_id": "R1.33",
+    "type": "single",
+    "question": "ক্রায়োলাইটের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "CaCO₃·MgCO₃",
+      "b": "Al₂O₃·2H₂O",
+      "c": "Al₂O₃",
+      "d": "AlF₃·3NaF"
+    },
+    "answer": "d",
+    "explanation": "ক্রায়োলাইটের রাসায়নিক সংকেত হলো AlF₃·3NaF।"
+  },
+  {
+    "fact_id": "R1.34",
+    "type": "single",
+    "question": "বক্সাইটের রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Al₂O₃·2SiO₂·2H₂O",
+      "b": "Al₂O₃",
+      "c": "AlF₃·3NaF",
+      "d": "Al₂O₃·2H₂O"
+    },
+    "answer": "d",
+    "explanation": "বক্সাইটের রাসায়নিক সংকেত হলো Al₂O₃·2H₂O।"
+  },
+  {
+    "fact_id": "R1.35",
+    "type": "single",
+    "question": "কোরান্ডামের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "SiC",
+      "b": "Al₂O₃",
+      "c": "Al₂O₃·2H₂O",
+      "d": "SiO₂"
+    },
+    "answer": "b",
+    "explanation": "কোরান্ডামের রাসায়নিক সংকেত হলো Al₂O₃।"
+  },
+  {
+    "fact_id": "R1.36",
+    "type": "single",
+    "question": "কেওলিনের রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Al₂O₃·2SiO₂·2H₂O",
+      "b": "AlF₃·3NaF",
+      "c": "Al₂O₃·2H₂O",
+      "d": "3MgO·4SiO₂·H₂O"
+    },
+    "answer": "a",
+    "explanation": "কেওলিনের রাসায়নিক সংকেত হলো Al₂O₃·2SiO₂·2H₂O।"
+  },
+  {
+    "fact_id": "R1.37",
+    "type": "single",
+    "question": "কার্বোরান্ডামের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "SiC",
+      "b": "SiO₂",
+      "c": "Al₂O₃",
+      "d": "SiH₄"
+    },
+    "answer": "a",
+    "explanation": "কার্বোরান্ডামের রাসায়নিক সংকেত হলো SiC।"
+  },
+  {
+    "fact_id": "R1.38",
+    "type": "single",
+    "question": "লাফিং গ্যাস বা নাইট্রাস অক্সাইডের সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "N₂O₅",
+      "b": "NO",
+      "c": "NO₂",
+      "d": "N₂O"
+    },
+    "answer": "d",
+    "explanation": "লাফিং গ্যাস বা নাইট্রাস অক্সাইডের রাসায়নিক সংকেত হলো N₂O।"
+  },
+  {
+    "fact_id": "R1.39",
+    "type": "single",
+    "question": "ব্লিচিং পাউডারের রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Ca(OH)₂",
+      "b": "Ca(OCl)Cl",
+      "c": "CaCl₂",
+      "d": "CaCO₃"
+    },
+    "answer": "b",
+    "explanation": "ব্লিচিং পাউডার বা ক্যালসিয়াম ক্লোরো হাইপোক্লোরাইটের সংকেত হলো Ca(OCl)Cl।"
+  },
+  {
+    "fact_id": "R1.40",
+    "type": "single",
+    "question": "জৈব তরল ট্রাইক্লোরো ইথেনের সঙ্গে সাদা রঙের মিশ্রণ নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Correction Fluid",
+      "b": "মিথিলেটেড স্পিরিট",
+      "c": "ফরমালিন",
+      "d": "রাবিং অ্যালকোহল"
+    },
+    "answer": "a",
+    "explanation": "জৈব তরল ট্রাইক্লোরো ইথেনের সঙ্গে সাদা রঙের মিশ্রণ হলো Correction Fluid।"
+  },
+  {
+    "fact_id": "R1.41",
+    "type": "single",
+    "question": "তুঁতে-এর রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "CuSO₄·5H₂O",
+      "b": "FeSO₄·7H₂O",
+      "c": "MgSO₄·7H₂O",
+      "d": "ZnSO₄·7H₂O"
+    },
+    "answer": "a",
+    "explanation": "তুঁতে-এর রাসায়নিক সংকেত হলো CuSO₄·5H₂O।"
+  },
+  {
+    "fact_id": "R1.42",
+    "type": "single",
+    "question": "পারসালফিউরিক এসিডের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "H₂SO₄",
+      "b": "H₂S₂O₈",
+      "c": "H₂SO₅",
+      "d": "H₂SO₃"
+    },
+    "answer": "b",
+    "explanation": "পারসালফিউরিক এসিডের রাসায়নিক সংকেত হলো H₂S₂O₈।"
+  },
+  {
+    "fact_id": "R1.43",
+    "type": "single",
+    "question": "পারঅক্সোসালফিউরিক এসিডের রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "H₂S₂O₇",
+      "b": "H₂S₂O₈",
+      "c": "H₂SO₅",
+      "d": "H₂SO₄"
+    },
+    "answer": "c",
+    "explanation": "পারঅক্সোসালফিউরিক এসিডের রাসায়নিক সংকেত হলো H₂SO₅।"
+  },
+  {
+    "fact_id": "R1.44",
+    "type": "single",
+    "question": "ওয়েল অব ভিট্রিওল-এর রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "H₂SO₅",
+      "b": "H₂SO₄",
+      "c": "HNO₃",
+      "d": "HCl"
+    },
+    "answer": "b",
+    "explanation": "সালফিউরিক এসিড বা ওয়েল অব ভিট্রিওল-এর রাসায়নিক সংকেত হলো H₂SO₄।"
+  },
+  {
+    "fact_id": "R1.45",
+    "type": "single",
+    "question": "অ্যাকুয়া ফর্টিস-এর রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "HNO₃",
+      "b": "H₂S₂O₈",
+      "c": "HCl",
+      "d": "H₂SO₄"
+    },
+    "answer": "a",
+    "explanation": "অ্যাকুয়া ফর্টিস-এর রাসায়নিক সংকেত হলো HNO₃।"
+  },
+  {
+    "fact_id": "R1.46",
+    "type": "single",
+    "question": "হাইড্রোজেন ক্লোরাইডের রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "HNO₃",
+      "b": "HBr",
+      "c": "H₂SO₄",
+      "d": "HCl"
+    },
+    "answer": "d",
+    "explanation": "হাইড্রোজেন ক্লোরাইডের রাসায়নিক সংকেত হলো HCl।"
+  },
+  {
+    "fact_id": "R1.47",
+    "type": "single",
+    "question": "ভিনেগারের মূল উপাদানের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "CH₃–CHO",
+      "b": "C₂H₅–OH",
+      "c": "H–COOH",
+      "d": "CH₃–COOH"
+    },
+    "answer": "d",
+    "explanation": "ভিনেগারের রাসায়নিক সংকেত হলো CH₃–COOH (অ্যাসিটিক এসিড)।"
+  },
+  {
+    "fact_id": "R1.48",
+    "type": "single",
+    "question": "CuSO₄·5H₂O নিচের কোন নামে পরিচিত?",
+    "statements": [],
+    "options": {
+      "a": "ব্লু-ভিট্রিওল",
+      "b": "হোয়াইট-ভিট্রিওল",
+      "c": "গ্রীন-ভিট্রিওল",
+      "d": "ওয়েল অব ভিট্রিওল"
+    },
+    "answer": "a",
+    "explanation": "CuSO₄·5H₂O-কে ব্লু-ভিট্রিওল বলা হয়।"
+  },
+  {
+    "fact_id": "R1.49",
+    "type": "single",
+    "question": "গ্রীন-ভিট্রিওল-এর রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "ZnSO₄·7H₂O",
+      "b": "CuSO₄·5H₂O",
+      "c": "FeSO₄·7H₂O",
+      "d": "MgSO₄·7H₂O"
+    },
+    "answer": "c",
+    "explanation": "গ্রীন-ভিট্রিওল-এর রাসায়নিক সংকেত হলো FeSO₄·7H₂O।"
+  },
+  {
+    "fact_id": "R1.50",
+    "type": "single",
+    "question": "হোয়াইট-ভিট্রিওল-এর রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "FeSO₄·7H₂O",
+      "b": "MgSO₄·7H₂O",
+      "c": "ZnSO₄·7H₂O",
+      "d": "CuSO₄·5H₂O"
+    },
+    "answer": "c",
+    "explanation": "হোয়াইট-ভিট্রিওল-এর রাসায়নিক সংকেত হলো ZnSO₄·7H₂O।"
+  },
+  {
+    "fact_id": "R1.51",
+    "type": "single",
+    "question": "ইপসম লবণের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Na₂SO₄·10H₂O",
+      "b": "FeSO₄·7H₂O",
+      "c": "ZnSO₄·7H₂O",
+      "d": "MgSO₄·7H₂O"
+    },
+    "answer": "d",
+    "explanation": "ইপসম লবণের রাসায়নিক সংকেত হলো MgSO₄·7H₂O।"
+  },
+  {
+    "fact_id": "R1.52",
+    "type": "single",
+    "question": "পটাশ অ্যালাম বা ফিটকিরির রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "(NH₄)₂SO₄·FeSO₄·6H₂O",
+      "b": "Na₂SO₄·Al₂(SO₄)₃·24H₂O",
+      "c": "K₂SO₄·Al₂(SO₄)₃·24H₂O",
+      "d": "K₂SO₄·Cr₂(SO₄)₃·24H₂O"
+    },
+    "answer": "c",
+    "explanation": "পটাশ অ্যালাম বা ফিটকিরির রাসায়নিক সংকেত হলো K₂SO₄·Al₂(SO₄)₃·24H₂O।"
+  },
+  {
+    "fact_id": "R1.53",
+    "type": "single",
+    "question": "Na₂B₄O₇·10H₂O নিচের কোন যৌগটির রাসায়নিক সংকেত?",
+    "statements": [],
+    "options": {
+      "a": "ইপসম লবণ",
+      "b": "গ্লুবার লবণ",
+      "c": "কাপড় কাচা সোডা",
+      "d": "বোরাক্স"
+    },
+    "answer": "d",
+    "explanation": "Na₂B₄O₇·10H₂O হলো বোরাক্স-এর রাসায়নিক সংকেত।"
+  },
+  {
+    "fact_id": "R1.54",
+    "type": "single",
+    "question": "হাইড্রোজোয়িক এসিড বা হাইড্রোজেন অ্যাজাইডের সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "NH₃",
+      "b": "HNO₃",
+      "c": "NH₂–NH₂",
+      "d": "N₃H"
+    },
+    "answer": "d",
+    "explanation": "হাইড্রোজোয়িক এসিড বা হাইড্রোজেন অ্যাজাইডের রাসায়নিক সংকেত হলো N₃H।"
+  },
+  {
+    "fact_id": "R1.55",
+    "type": "single",
+    "question": "ফসফিন-এর রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "PH₃",
+      "b": "AsH₃",
+      "c": "SiH₄",
+      "d": "NH₃"
+    },
+    "answer": "a",
+    "explanation": "ফসফিন-এর রাসায়নিক সংকেত হলো PH₃।"
+  },
+  {
+    "fact_id": "R1.56",
+    "type": "single",
+    "question": "আরসিন-এর রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "SiH₄",
+      "b": "PH₃",
+      "c": "N₃H",
+      "d": "AsH₃"
+    },
+    "answer": "d",
+    "explanation": "আরসিন-এর রাসায়নিক সংকেত হলো AsH₃।"
+  },
+  {
+    "fact_id": "R1.57",
+    "type": "single",
+    "question": "হাইড্রাজিন বা ডাইঅ্যামিনের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "NH₂–NH₂",
+      "b": "NH₃",
+      "c": "N₃H",
+      "d": "CH₃–NH₂"
+    },
+    "answer": "a",
+    "explanation": "হাইড্রাজিন বা ডাইঅ্যামিনের রাসায়নিক সংকেত হলো NH₂–NH₂।"
+  },
+  {
+    "fact_id": "R1.58",
+    "type": "single",
+    "question": "ড্রাই আইস বা শুষ্ক বরফের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "SiO₂",
+      "b": "CO",
+      "c": "SO₂",
+      "d": "CO₂"
+    },
+    "answer": "d",
+    "explanation": "ড্রাই আইস (শুষ্ক বরফ)-এর রাসায়নিক সংকেত হলো CO₂।"
+  },
+  {
+    "fact_id": "R1.59",
+    "type": "single",
+    "question": "NaCl নিচের কোনটির রাসায়নিক সংকেত?",
+    "statements": [],
+    "options": {
+      "a": "খাদ্য লবণ",
+      "b": "চিলি সল্টপিটার",
+      "c": "সিলভাইন",
+      "d": "নিশাদল"
+    },
+    "answer": "a",
+    "explanation": "NaCl হলো খাদ্য লবণ বা রকসল্টের রাসায়নিক সংকেত।"
+  },
+  {
+    "fact_id": "R1.60",
+    "type": "single",
+    "question": "CaCO₃ নিচের কোনটির রাসায়নিক সংকেত?",
+    "statements": [],
+    "options": {
+      "a": "কুইক লাইম",
+      "b": "কলিচুন",
+      "c": "চক",
+      "d": "ম্যাগনেসাইট"
+    },
+    "answer": "c",
+    "explanation": "মার্বেল, চক বা চুনাপাথরের রাসায়নিক সংকেত হলো CaCO₃।"
+  },
+  {
+    "fact_id": "R1.61",
+    "type": "single",
+    "question": "কোয়ার্টজ বা সিলিকা বালির রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Si(OH)₄",
+      "b": "SiH₄",
+      "c": "SiC",
+      "d": "SiO₂"
+    },
+    "answer": "d",
+    "explanation": "কোয়ার্টজ বা সিলিকা বালির রাসায়নিক সংকেত হলো SiO₂।"
+  },
+  {
+    "fact_id": "R1.62",
+    "type": "single",
+    "question": "সিলেন-এর রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "SiH₄",
+      "b": "PH₃",
+      "c": "SiO₂",
+      "d": "SiC"
+    },
+    "answer": "a",
+    "explanation": "সিলেন-এর রাসায়নিক সংকেত হলো SiH₄।"
+  },
+  {
+    "fact_id": "R1.63",
+    "type": "single",
+    "question": "গ্যালেনার রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "HgS",
+      "b": "PbS",
+      "c": "CuS",
+      "d": "ZnS"
+    },
+    "answer": "b",
+    "explanation": "গ্যালেনার রাসায়নিক সংকেত হলো PbS।"
+  },
+  {
+    "fact_id": "R1.64",
+    "type": "single",
+    "question": "জিংক ব্লেন্ডের রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "FeS",
+      "b": "HgS",
+      "c": "ZnS",
+      "d": "PbS"
+    },
+    "answer": "c",
+    "explanation": "জিংক ব্লেন্ডের রাসায়নিক সংকেত হলো ZnS।"
+  },
+  {
+    "fact_id": "R1.65",
+    "type": "single",
+    "question": "সিন্নাবারের রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "HgS",
+      "b": "Ag₂S",
+      "c": "ZnS",
+      "d": "PbS"
+    },
+    "answer": "a",
+    "explanation": "সিন্নাবারের রাসায়নিক সংকেত হলো HgS।"
+  },
+  {
+    "fact_id": "R1.66",
+    "type": "single",
+    "question": "সিলিসিক এসিডের রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "H₃PO₄",
+      "b": "Si(OH)₄",
+      "c": "SiO₂",
+      "d": "SiH₄"
+    },
+    "answer": "b",
+    "explanation": "সিলিসিক এসিডের রাসায়নিক সংকেত হলো Si(OH)₄।"
+  },
+  {
+    "fact_id": "R1.67",
+    "type": "single",
+    "question": "Ziegler-Natta প্রভাবক নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "FeCl₃ ও AlCl₃ এর মিশ্রণ",
+      "b": "Cu₂Cl₂ ও NH₄Cl এর মিশ্রণ",
+      "c": "TiCl₃ ও Al(C₂H₅)₃ এর মিশ্রণ",
+      "d": "V₂O₅ ও K₂SO₄ এর মিশ্রণ"
+    },
+    "answer": "c",
+    "explanation": "TiCl₃ ও Al(C₂H₅)₃-এর মিশ্রণকে Ziegler-Natta প্রভাবক বলা হয়।"
+  },
+  {
+    "fact_id": "R1.68",
+    "type": "single",
+    "question": "ট্রিপল সুপার ফসফেট (TSP)-এর রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "CaHPO₄",
+      "b": "Ca₃(PO₄)₂",
+      "c": "Ca(H₂PO₄)₂",
+      "d": "(NH₄)₂HPO₄"
+    },
+    "answer": "c",
+    "explanation": "TSP (ট্রিপল সুপার ফসফেট)-এর রাসায়নিক সংকেত হলো Ca(H₂PO₄)₂।"
+  },
+  {
+    "fact_id": "R1.69",
+    "type": "single",
+    "question": "মিউরেট অব পটাশ-এর রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "KNO₃",
+      "b": "KCl",
+      "c": "K₂SO₄",
+      "d": "KOH"
+    },
+    "answer": "b",
+    "explanation": "মিউরেট অব পটাশ-এর রাসায়নিক সংকেত হলো KCl।"
+  },
+  {
+    "fact_id": "R1.70",
+    "type": "single",
+    "question": "ডাই অ্যামোনিয়াম ফসফেট (DAP)-এর রাসায়নিক সংকেত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "(NH₄)₃PO₄",
+      "b": "NH₄H₂PO₄",
+      "c": "(NH₄)₂HPO₄",
+      "d": "Ca(H₂PO₄)₂"
+    },
+    "answer": "c",
+    "explanation": "ডাই অ্যামোনিয়াম ফসফেট (DAP)-এর রাসায়নিক সংকেত হলো (NH₄)₂HPO₄।"
+  },
+  {
+    "fact_id": "R1.71",
+    "type": "single",
+    "question": "টেলক-এর রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Al₂O₃·2SiO₂·2H₂O",
+      "b": "Al₂O₃·2H₂O",
+      "c": "CaCO₃·MgCO₃",
+      "d": "3MgO·4SiO₂·H₂O"
+    },
+    "answer": "d",
+    "explanation": "টেলক-এর রাসায়নিক সংকেত হলো 3MgO·4SiO₂·H₂O।"
+  },
+  {
+    "fact_id": "R1.72",
+    "type": "single",
+    "question": "ডিটারজেন্টের রাসায়নিক সংকেত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "C₁₇H₃₅COONa",
+      "b": "C₁₂H₂₅SO₄Na",
+      "c": "C₁₇H₃₃COOK",
+      "d": "C₁₅H₃₁COONa"
+    },
+    "answer": "b",
+    "explanation": "ডিটারজেন্টের রাসায়নিক সংকেত হলো C₁₂H₂₅SO₄Na।"
+  },
+  {
+    "fact_id": "R2.01",
+    "type": "multiple_completion",
+    "question": "মৃদু এসিডের উদাহরণ হলো—",
+    "statements": [
+      "i. অ্যাসিটিক এসিড (CH₃COOH)",
+      "ii. HCN",
+      "iii. H₂S"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "অ্যাসিটিক এসিড (CH₃COOH), HCN ও H₂S তিনটিই মৃদু এসিডের উদাহরণ।"
+  },
+  {
+    "fact_id": "R2.02",
+    "type": "single",
+    "question": "নিচের কোনটি মৃদু ক্ষার?",
+    "statements": [],
+    "options": {
+      "a": "KOH",
+      "b": "LiOH",
+      "c": "NH₄OH",
+      "d": "NaOH"
+    },
+    "answer": "c",
+    "explanation": "NH₄OH একটি মৃদু ক্ষার, অপরদিকে NaOH, KOH ও LiOH তীব্র ক্ষার।"
+  },
+  {
+    "fact_id": "R2.03",
+    "type": "single",
+    "question": "নিচের কোনটি তীব্র এসিড?",
+    "statements": [],
+    "options": {
+      "a": "HClO₄",
+      "b": "HCOOH",
+      "c": "HCN",
+      "d": "CH₃COOH"
+    },
+    "answer": "a",
+    "explanation": "HCl, HBr, HI, HNO₃, H₂SO₄ ও HClO₄ হলো তীব্র এসিড।"
+  },
+  {
+    "fact_id": "R2.04",
+    "type": "multiple_completion",
+    "question": "তীব্র ক্ষারের উদাহরণ হলো—",
+    "statements": [
+      "i. NaOH",
+      "ii. KOH",
+      "iii. NH₄OH"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "NaOH ও KOH হলো তীব্র ক্ষার; কিন্তু NH₄OH একটি মৃদু ক্ষার।"
+  },
+  {
+    "fact_id": "R2.05",
+    "type": "single",
+    "question": "নিচের কোনটি প্রাইমারি স্ট্যান্ডার্ড পদার্থ?",
+    "statements": [],
+    "options": {
+      "a": "Na₂S₂O₃·5H₂O",
+      "b": "NaOH",
+      "c": "KMnO₄",
+      "d": "K₂Cr₂O₇"
+    },
+    "answer": "d",
+    "explanation": "Na₂CO₃, H₂C₂O₄·2H₂O, K₂Cr₂O₇, Na₂C₂O₄·2H₂O, KBrO₃, KIO₃ ও As₂O₃ হলো প্রাইমারি স্ট্যান্ডার্ড পদার্থ।"
+  },
+  {
+    "fact_id": "R2.06",
+    "type": "single",
+    "question": "নিচের কোনটি সেকেন্ডারি স্ট্যান্ডার্ড পদার্থ?",
+    "statements": [],
+    "options": {
+      "a": "KMnO₄",
+      "b": "Na₂CO₃",
+      "c": "KIO₃",
+      "d": "K₂Cr₂O₇"
+    },
+    "answer": "a",
+    "explanation": "NaOH, HCl, H₂SO₄, KMnO₄, Na₂S₂O₃·5H₂O ও KOH হলো সেকেন্ডারি স্ট্যান্ডার্ড পদার্থ।"
+  },
+  {
+    "fact_id": "R2.07",
+    "type": "single",
+    "question": "নিচের কোনটি শুষ্ককারক হিসেবে ব্যবহৃত হয়?",
+    "statements": [],
+    "options": {
+      "a": "গ্লুবার লবণ (Na₂SO₄·10H₂O)",
+      "b": "নিশাদল (NH₄Cl)",
+      "c": "সিলিকা (SiO₂) জেল",
+      "d": "কাপড় কাচা সোডা (Na₂CO₃·10H₂O)"
+    },
+    "answer": "c",
+    "explanation": "গাঢ় H₂SO₄, অনার্দ্র CaCl₂, KCl, MgSO₄, সাদা দানাদার P₂O₅ ও সিলিকা (SiO₂) জেল শুষ্ককারক হিসেবে ব্যবহৃত হয়।"
+  },
+  {
+    "fact_id": "R2.08",
+    "type": "multiple_completion",
+    "question": "নিরুদক পদার্থ হিসেবে ব্যবহৃত হয়—",
+    "statements": [
+      "i. অ্যালুমিনা (Al₂O₃)",
+      "ii. গ্লুবার লবণ (Na₂SO₄·10H₂O)",
+      "iii. অনার্দ্র KHSO₄"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "অ্যালুমিনা (Al₂O₃), অনার্দ্র KHSO₄, গাঢ় H₂SO₄ ও গাঢ় H₃PO₄ নিরুদক; গ্লুবার লবণ পানিত্যাগী পদার্থ।"
+  },
+  {
+    "fact_id": "R2.09",
+    "type": "multiple_completion",
+    "question": "পানিগ্রাসী পদার্থের উদাহরণ হলো—",
+    "statements": [
+      "i. অনার্দ্র CaCl₂",
+      "ii. অনার্দ্র MgCl₂",
+      "iii. অনার্দ্র ZnCl₂"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "অনার্দ্র CaCl₂, অনার্দ্র MgCl₂ ও অনার্দ্র ZnCl₂ তিনটিই পানিগ্রাসী পদার্থ।"
+  },
+  {
+    "fact_id": "R2.10",
+    "type": "single",
+    "question": "নিচের কোনটি পানিগ্রাহী পদার্থ?",
+    "statements": [],
+    "options": {
+      "a": "চুনাপাথর (CaCO₃)",
+      "b": "অনার্দ্র কপার সালফেট (CuSO₄)",
+      "c": "কাপড় কাচা সোডা (Na₂CO₃·10H₂O)",
+      "d": "গ্লুবার লবণ (Na₂SO₄·10H₂O)"
+    },
+    "answer": "b",
+    "explanation": "অনার্দ্র কপার সালফেট (CuSO₄), চুন (CaO), তরল গ্লিসারিন, গাঢ় H₂SO₄, HCl গ্যাস ও HBr গ্যাস পানিগ্রাহী পদার্থ।"
+  },
+  {
+    "fact_id": "R2.11",
+    "type": "multiple_completion",
+    "question": "পানিত্যাগী পদার্থের উদাহরণ হলো—",
+    "statements": [
+      "i. অনার্দ্র CaCl₂",
+      "ii. গ্লুবার লবণ (Na₂SO₄·10H₂O)",
+      "iii. কাপড় কাচা সোডা (Na₂CO₃·10H₂O)"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "c",
+    "explanation": "গ্লুবার লবণ (Na₂SO₄·10H₂O) ও কাপড় কাচা সোডা (Na₂CO₃·10H₂O) পানিত্যাগী পদার্থ; অনার্দ্র CaCl₂ পানিগ্রাসী।"
+  },
+  {
+    "fact_id": "R2.12",
+    "type": "single",
+    "question": "নিচের কোনটি মারাত্মক দাহ্য পদার্থ (F⁺)?",
+    "statements": [],
+    "options": {
+      "a": "ব্লিচিং সল্যুশন",
+      "b": "ডাই ইথাইল ইথার",
+      "c": "মারকারি লবণ",
+      "d": "TNT গান পাউডার"
+    },
+    "answer": "b",
+    "explanation": "ডাই ইথাইল ইথার, LPG, CNG, অ্যাসিটিলিন গ্যাস ও অ্যারোসোল মিশ্রণ মারাত্মক দাহ্য পদার্থ (F⁺)।"
+  },
+  {
+    "fact_id": "R2.13",
+    "type": "single",
+    "question": "নিচের কোনটি বিস্ফোরক (E) শ্রেণির পদার্থ?",
+    "statements": [],
+    "options": {
+      "a": "ব্লিচিং সল্যুশন",
+      "b": "ডাই ইথাইল ইথার",
+      "c": "ডায়াজোনিয়াম লবণ",
+      "d": "নিকোটিন"
+    },
+    "answer": "c",
+    "explanation": "জৈব পার-অক্সাইড, NH₄NO₃, TNT গান পাউডার, ধাতব অ্যাজাইড, ডায়াজোনিয়াম লবণ, ওজোনাইড ও অ্যাসিটিলাইড বিস্ফোরক (E)।"
+  },
+  {
+    "fact_id": "R2.14",
+    "type": "multiple_completion",
+    "question": "অত্যন্ত বিষাক্ত (T⁺) শ্রেণির পদার্থ হলো—",
+    "statements": [
+      "i. মারকারি লবণসমূহ",
+      "ii. HCN",
+      "iii. অ্যাসিটিলিন গ্যাস"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "মারকারি লবণসমূহ, HCN, সায়ানাইড যৌগসমূহ ও নিকোটিন অত্যন্ত বিষাক্ত (T⁺) পদার্থ; অ্যাসিটিলিন গ্যাস দাহ্য (F⁺)।"
+  },
+  {
+    "fact_id": "R2.15",
+    "type": "single",
+    "question": "নিচের কোনটি বিষাক্ত (T) শ্রেণির রাসায়নিক পদার্থ?",
+    "statements": [],
+    "options": {
+      "a": "AgNO₃",
+      "b": "NaHCO₃",
+      "c": "NH₄NO₃",
+      "d": "BaCl₂"
+    },
+    "answer": "d",
+    "explanation": "ক্যাডমিয়াম ও ক্রোমিয়াম (VI) লবণ, BaCl₂, NaH এবং LiAlH₄ বিষাক্ত (T) শ্রেণির পদার্থ।"
+  },
+  {
+    "fact_id": "R2.16",
+    "type": "single",
+    "question": "নিচের কোনটি ক্ষয়কারী (C) পদার্থের উদাহরণ?",
+    "statements": [],
+    "options": {
+      "a": "ব্লিচিং সল্যুশন",
+      "b": "ডাই ইথাইল ইথার",
+      "c": "TNT গান পাউডার",
+      "d": "নিকোটিন"
+    },
+    "answer": "a",
+    "explanation": "ব্লিচিং সল্যুশন, গাঢ় এসিড ও ক্ষার দ্রবণ, ড্রেইন ক্লিনার, H₂O₂, AgNO₃ ও অ্যামোনিয়া ক্ষয়কারী (C) পদার্থ।"
+  },
+  {
+    "fact_id": "R2.17",
+    "type": "multiple_completion",
+    "question": "প্রাকৃতিক তেজস্ক্রিয় আইসোটোপ হলো—",
+    "statements": [
+      "i. Rn(86)",
+      "ii. Tc(43)",
+      "iii. Ra(88)"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "Rn(86), Fr(87), Ra(88) ও U(92) প্রাকৃতিক তেজস্ক্রিয় আইসোটোপ; Tc(43) কৃত্রিম তেজস্ক্রিয় আইসোটোপ।"
+  },
+  {
+    "fact_id": "R2.18",
+    "type": "single",
+    "question": "নিচের কোনটি কৃত্রিম তেজস্ক্রিয় আইসোটোপ?",
+    "statements": [],
+    "options": {
+      "a": "Tc(43)",
+      "b": "U(92)",
+      "c": "Ra(88)",
+      "d": "Rn(86)"
+    },
+    "answer": "a",
+    "explanation": "Tc(43), Pm(61) এবং Np(93) থেকে Og(118) হলো কৃত্রিম তেজস্ক্রিয় আইসোটোপ।"
+  },
+  {
+    "fact_id": "R2.19",
+    "type": "multiple_completion",
+    "question": "পরমাণুর স্থায়ী কণিকা হলো—",
+    "statements": [
+      "i. ইলেকট্রন",
+      "ii. প্রোটন",
+      "iii. নিউট্রন"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "ইলেকট্রন, প্রোটন ও নিউট্রন তিনটিই পরমাণুর স্থায়ী কণিকা।"
+  },
+  {
+    "fact_id": "R2.20",
+    "type": "single",
+    "question": "নিচের কোনটি অস্থায়ী মূল কণিকা?",
+    "statements": [],
+    "options": {
+      "a": "পজিট্রন",
+      "b": "প্রোটন",
+      "c": "আলফা (α) কণা",
+      "d": "ইলেকট্রন"
+    },
+    "answer": "a",
+    "explanation": "নিউট্রিনো, অ্যান্টি নিউট্রিনো, গ্র্যাভিট্রন, পজিট্রন, পজিট্রিনো, মেসন, বোসন, পাইওন ও মিউওন হলো অস্থায়ী কণিকা।"
+  },
+  {
+    "fact_id": "R2.21",
+    "type": "multiple_completion",
+    "question": "কম্পোজিট কণিকার উদাহরণ হলো—",
+    "statements": [
+      "i. পজিট্রন",
+      "ii. আলফা (α) কণা (⁴₂He²⁺)",
+      "iii. ডিউটেরন কণা (²₁H⁺ বা ²₁D⁺)"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "c",
+    "explanation": "আলফা (α) কণা (⁴₂He²⁺) ও ডিউটেরন কণা (²₁H⁺ বা ²₁D⁺) হলো কম্পোজিট কণিকা; পজিট্রন অস্থায়ী কণিকা।"
+  },
+  {
+    "fact_id": "R2.22",
+    "type": "single",
+    "question": "নিচের কোনটি প্রতিপ্রভা সৃষ্টিকারী পদার্থ?",
+    "statements": [],
+    "options": {
+      "a": "BaS",
+      "b": "CaS",
+      "c": "KCN",
+      "d": "MgS"
+    },
+    "answer": "c",
+    "explanation": "Ba, Na, Ca, U, I₂ বাষ্প, KCN, এরিথ্রোসিন, ডাইফিনাইল হেক্সাট্রাইন ও লুসিফার ইয়োলো প্রতিপ্রভা সৃষ্টিকারী পদার্থ।"
+  },
+  {
+    "fact_id": "R2.23",
+    "type": "multiple_completion",
+    "question": "অনুপ্রভা সৃষ্টিকারী পদার্থ হলো—",
+    "statements": [
+      "i. CaS",
+      "ii. MgS",
+      "iii. KCN"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "মৃৎক্ষার ধাতুর সালফাইড যেমন CaS, MgS, SrS ও BaS অনুপ্রভা সৃষ্টিকারী পদার্থ; KCN প্রতিপ্রভা সৃষ্টিকারী।"
+  },
+  {
+    "fact_id": "R2.24",
+    "type": "single",
+    "question": "নিচের কোনটি পোলার দ্রাবক?",
+    "statements": [],
+    "options": {
+      "a": "C₆H₆",
+      "b": "CCl₄",
+      "c": "তরল NH₃",
+      "d": "C₇H₁₆"
+    },
+    "answer": "c",
+    "explanation": "পানি, তরল NH₃, নাইট্রিক এসিড, তরল SO₂ ও তরল HX এসিডসমূহ পোলার দ্রাবক।"
+  },
+  {
+    "fact_id": "R2.25",
+    "type": "single",
+    "question": "নিচের কোনটি অপোলার দ্রাবক?",
+    "statements": [],
+    "options": {
+      "a": "তরল SO₂",
+      "b": "বেনজিন (C₆H₆)",
+      "c": "তরল NH₃",
+      "d": "পানি"
+    },
+    "answer": "b",
+    "explanation": "কার্বন টেট্রাক্লোরাইড (CCl₄), বেনজিন (C₆H₆), হেপ্টেন (C₇H₁₆), কেরোসিন ও ডিজেল অপোলার দ্রাবক।"
+  },
+  {
+    "fact_id": "R2.26",
+    "type": "single",
+    "question": "নিচের কোনটি ঊর্ধ্বপাতনযোগ্য পদার্থ?",
+    "statements": [],
+    "options": {
+      "a": "চুনাপাথর",
+      "b": "ন্যাফথালিন",
+      "c": "খাদ্য লবণ",
+      "d": "গ্লুবার লবণ"
+    },
+    "answer": "b",
+    "explanation": "কর্পূর, ন্যাফথালিন, বেনজয়িক এসিড, আয়োডিন, নিশাদল (NH₄Cl), AlCl₃, গন্ধক ও শুষ্ক বরফ ঊর্ধ্বপাতনযোগ্য পদার্থ।"
+  },
+  {
+    "fact_id": "R2.27",
+    "type": "single",
+    "question": "নিচের কোনটি ক্ষার ধাতু?",
+    "statements": [],
+    "options": {
+      "a": "Sr",
+      "b": "Mg",
+      "c": "Rb",
+      "d": "Be"
+    },
+    "answer": "c",
+    "explanation": "Li, Na, K, Rb, Cs ও Fr হলো ক্ষার ধাতু।"
+  },
+  {
+    "fact_id": "R2.28",
+    "type": "single",
+    "question": "নিচের কোনটি মৃৎক্ষার ধাতু?",
+    "statements": [],
+    "options": {
+      "a": "Li",
+      "b": "Cs",
+      "c": "K",
+      "d": "Sr"
+    },
+    "answer": "d",
+    "explanation": "Be, Mg, Ca, Sr, Ba ও Ra হলো মৃৎক্ষার ধাতু।"
+  },
+  {
+    "fact_id": "R2.29",
+    "type": "multiple_completion",
+    "question": "মুদ্রা ধাতুর উদাহরণ হলো—",
+    "statements": [
+      "i. Cu",
+      "ii. Pt",
+      "iii. Au"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "Cu, Ag ও Au হলো মুদ্রা ধাতু; Pt হলো অভিজাত বা নোবেল ধাতু।"
+  },
+  {
+    "fact_id": "R2.30",
+    "type": "multiple_completion",
+    "question": "চ্যালকোজেন বা আকরিক উৎপন্নকারী মৌল হলো—",
+    "statements": [
+      "i. O",
+      "ii. S",
+      "iii. Te"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "O, S, Se ও Te হলো চ্যালকোজেন বা আকরিক উৎপন্নকারী মৌল।"
+  },
+  {
+    "fact_id": "R2.31",
+    "type": "single",
+    "question": "নিচের কোনটি হ্যালোজেন মৌল?",
+    "statements": [],
+    "options": {
+      "a": "Rn",
+      "b": "Te",
+      "c": "Se",
+      "d": "At"
+    },
+    "answer": "d",
+    "explanation": "F, Cl, Br, I ও At হলো হ্যালোজেন মৌল।"
+  },
+  {
+    "fact_id": "R2.32",
+    "type": "single",
+    "question": "নিচের কোনটি নিষ্ক্রিয় বা অভিজাত মৌল?",
+    "statements": [],
+    "options": {
+      "a": "At",
+      "b": "Xe",
+      "c": "Cs",
+      "d": "Ra"
+    },
+    "answer": "b",
+    "explanation": "He, Ne, Ar, Kr, Xe, Rn ও Og হলো নিষ্ক্রিয় বা অভিজাত মৌল।"
+  },
+  {
+    "fact_id": "R2.33",
+    "type": "single",
+    "question": "ল্যান্থানাইড মৌলসমূহ ছাড়া নিচের কোনটি বিরল মৃত্তিকা ধাতু?",
+    "statements": [],
+    "options": {
+      "a": "ক্যাডমিয়াম (Cd)",
+      "b": "ইটরিয়াম (Y)",
+      "c": "মারকারি (Hg)",
+      "d": "জিংক (Zn)"
+    },
+    "answer": "b",
+    "explanation": "কৃত্রিম Pm(61) বাদে ল্যান্থানাইড মৌলসমূহ এবং স্ক্যান্ডেনিয়াম (Sc) ও ইটরিয়াম (Y) বিরল মৃত্তিকা ধাতু।"
+  },
+  {
+    "fact_id": "R2.34",
+    "type": "single",
+    "question": "নিচের কোনটি অপধাতু বা উপধাতু?",
+    "statements": [],
+    "options": {
+      "a": "Al",
+      "b": "Ga",
+      "c": "Sn",
+      "d": "Ge"
+    },
+    "answer": "d",
+    "explanation": "B, Ge, Si, As, Sb ও Te হলো অপধাতু বা উপধাতু।"
+  },
+  {
+    "fact_id": "R2.35",
+    "type": "single",
+    "question": "নিচের কোনটি নিকটোজেন বা শ্বাসরোধকারী মৌল?",
+    "statements": [],
+    "options": {
+      "a": "Te",
+      "b": "Bi",
+      "c": "Ge",
+      "d": "Se"
+    },
+    "answer": "b",
+    "explanation": "N, P, As, Sb ও Bi হলো নিকটোজেন বা শ্বাসরোধকারী মৌল।"
+  },
+  {
+    "fact_id": "R2.36",
+    "type": "multiple_completion",
+    "question": "অভিজাত বা নোবেল ধাতু হলো—",
+    "statements": [
+      "i. Cu",
+      "ii. Au",
+      "iii. Pt"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "c",
+    "explanation": "Ag, Au ও Pt হলো অভিজাত বা নোবেল ধাতু; Cu মুদ্রা ধাতু হলেও নোবেল ধাতু নয়।"
+  },
+  {
+    "fact_id": "R2.37",
+    "type": "single",
+    "question": "নিচের কোনটি ভারী ধাতু?",
+    "statements": [],
+    "options": {
+      "a": "Na",
+      "b": "Cd",
+      "c": "Mg",
+      "d": "Ca"
+    },
+    "answer": "b",
+    "explanation": "Zn, Cd, Hg, Pb, As, Cr ও Ni হলো ভারী ধাতু।"
+  },
+  {
+    "fact_id": "R2.38",
+    "type": "single",
+    "question": "নিচের কোনটি অম্লীয় অক্সাইড?",
+    "statements": [],
+    "options": {
+      "a": "N₂O₅",
+      "b": "Al₂O₃",
+      "c": "CaO",
+      "d": "N₂O"
+    },
+    "answer": "a",
+    "explanation": "CO₂, SO₂, SO₃, NO₂, N₂O₅ ও P₂O₅ হলো অম্লীয় অক্সাইড।"
+  },
+  {
+    "fact_id": "R2.39",
+    "type": "single",
+    "question": "নিচের কোনটি ক্ষারকীয় অক্সাইড?",
+    "statements": [],
+    "options": {
+      "a": "SO₃",
+      "b": "CuO",
+      "c": "ZnO",
+      "d": "CO"
+    },
+    "answer": "b",
+    "explanation": "Na₂O, K₂O, CuO, FeO, CaO ও MgO হলো ক্ষারকীয় অক্সাইড।"
+  },
+  {
+    "fact_id": "R2.40",
+    "type": "multiple_completion",
+    "question": "নিরপেক্ষ বা প্রশম অক্সাইড হলো—",
+    "statements": [
+      "i. CO",
+      "ii. N₂O",
+      "iii. NO₂"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "H₂O, CO, N₂O ও NO হলো নিরপেক্ষ বা প্রশম অক্সাইড; কিন্তু NO₂ একটি অম্লীয় অক্সাইড।"
+  },
+  {
+    "fact_id": "R2.41",
+    "type": "single",
+    "question": "নিচের কোনটি উভধর্মী অক্সাইড?",
+    "statements": [],
+    "options": {
+      "a": "N₂O",
+      "b": "MgO",
+      "c": "SO₂",
+      "d": "Al₂O₃"
+    },
+    "answer": "d",
+    "explanation": "ZnO, Al₂O₃, SnO₂, PbO ও PbO₂ হলো উভধর্মী অক্সাইড।"
+  },
+  {
+    "fact_id": "R2.42",
+    "type": "multiple_completion",
+    "question": "পার-অক্সাইডের উদাহরণ হলো—",
+    "statements": [
+      "i. H₂O₂",
+      "ii. KO₂",
+      "iii. BaO₂"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "H₂O₂, Na₂O₂ ও BaO₂ হলো পার-অক্সাইড; KO₂ একটি সুপার অক্সাইড।"
+  },
+  {
+    "fact_id": "R2.43",
+    "type": "multiple_completion",
+    "question": "পলি-অক্সাইডের উদাহরণ হলো—",
+    "statements": [
+      "i. Na₂O₂",
+      "ii. PbO₂",
+      "iii. MnO₂"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "c",
+    "explanation": "PbO₂ ও MnO₂ হলো পলি-অক্সাইড; Na₂O₂ একটি পার-অক্সাইড।"
+  },
+  {
+    "fact_id": "R2.44",
+    "type": "single",
+    "question": "নিচের কোনটি সাব-অক্সাইডের উদাহরণ?",
+    "statements": [],
+    "options": {
+      "a": "PbO₂",
+      "b": "Pb₃O₄",
+      "c": "PbO",
+      "d": "Pb₂O"
+    },
+    "answer": "d",
+    "explanation": "লেড সাব-অক্সাইড (Pb₂O) হলো সাব-অক্সাইডের উদাহরণ।"
+  },
+  {
+    "fact_id": "R2.45",
+    "type": "single",
+    "question": "নিচের কোনটি সুপার অক্সাইড?",
+    "statements": [],
+    "options": {
+      "a": "KO₂",
+      "b": "BaO₂",
+      "c": "Na₂O₂",
+      "d": "K₂O"
+    },
+    "answer": "a",
+    "explanation": "পটাসিয়াম সুপার অক্সাইড (KO₂) হলো সুপার অক্সাইডের উদাহরণ।"
+  },
+  {
+    "fact_id": "R2.46",
+    "type": "multiple_completion",
+    "question": "যুগ্ম বা মিশ্র অক্সাইডের উদাহরণ হলো—",
+    "statements": [
+      "i. Fe₃O₄",
+      "ii. Pb₃O₄",
+      "iii. Mn₃O₄"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "Fe₃O₄ (FeO ও Fe₂O₃), Pb₃O₄ (2PbO ও PbO₂) ও Mn₃O₄ (2MnO ও MnO₂) তিনটিই যুগ্ম বা মিশ্র অক্সাইড।"
+  },
+  {
+    "fact_id": "R2.47",
+    "type": "single",
+    "question": "নিচের কোনটি d-ব্লক মৌল হলেও অবস্থান্তর মৌল নয়?",
+    "statements": [],
+    "options": {
+      "a": "Cr",
+      "b": "Fe",
+      "c": "Sc",
+      "d": "Cu"
+    },
+    "answer": "c",
+    "explanation": "Sc, Y, Zn, Cd ও Hg d-ব্লক মৌল হলেও অবস্থান্তর মৌল নয়।"
+  },
+  {
+    "fact_id": "R2.48",
+    "type": "multiple_completion",
+    "question": "হাইড্রোজেন বন্ধন গঠনকারী মৌল হলো—",
+    "statements": [
+      "i. N",
+      "ii. O",
+      "iii. F"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "উচ্চ তড়িৎ ঋণাত্মক মৌল N, O ও F তিনটিই হাইড্রোজেন বন্ধন গঠন করে।"
+  },
+  {
+    "fact_id": "R2.49",
+    "type": "single",
+    "question": "নিচের কোনটি ধনাত্মক প্রভাবকের উদাহরণ?",
+    "statements": [],
+    "options": {
+      "a": "H₃PO₄",
+      "b": "MnO₂",
+      "c": "Mn²⁺",
+      "d": "H₂SO₄"
+    },
+    "answer": "b",
+    "explanation": "MnO₂ হলো ধনাত্মক প্রভাবকের উদাহরণ।"
+  },
+  {
+    "fact_id": "R2.50",
+    "type": "multiple_completion",
+    "question": "ঋণাত্মক প্রভাবকের উদাহরণ হলো—",
+    "statements": [
+      "i. H₃PO₄",
+      "ii. গ্লিসারিন",
+      "iii. MnO₂"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "H₃PO₄, H₂SO₄ ও গ্লিসারিন হলো ঋণাত্মক প্রভাবক; MnO₂ একটি ধনাত্মক প্রভাবক।"
+  },
+  {
+    "fact_id": "R2.51",
+    "type": "single",
+    "question": "নিচের কোনটি অটো প্রভাবক বা স্ব-প্রভাবক?",
+    "statements": [],
+    "options": {
+      "a": "Na₂SO₃",
+      "b": "MnO₂",
+      "c": "Mn²⁺",
+      "d": "H₃PO₄"
+    },
+    "answer": "c",
+    "explanation": "ম্যাঙ্গানাস আয়ন (Mn²⁺) হলো অটো প্রভাবক বা স্ব-প্রভাবকের উদাহরণ।"
+  },
+  {
+    "fact_id": "R2.52",
+    "type": "single",
+    "question": "নিচের কোনটি আবিষ্ট প্রভাবকের উদাহরণ?",
+    "statements": [],
+    "options": {
+      "a": "ম্যাঙ্গানিজ ডাই-অক্সাইড",
+      "b": "গ্লিসারিন",
+      "c": "সোডিয়াম সালফাইট",
+      "d": "ম্যাঙ্গানাস আয়ন"
+    },
+    "answer": "c",
+    "explanation": "সোডিয়াম সালফাইট হলো আবিষ্ট প্রভাবকের উদাহরণ।"
+  },
+  {
+    "fact_id": "R2.53",
+    "type": "single",
+    "question": "নিচের কোনটি অ্যান্টি-মাইক্রোবায়াল এজেন্ট হিসেবে ব্যবহৃত হয়?",
+    "statements": [],
+    "options": {
+      "a": "ভিটামিন–E (টকোফেরল)",
+      "b": "সোডিয়াম বেনজোয়েট",
+      "c": "প্রোপাইল গ্যালেট",
+      "d": "বিটা (β) ক্যারোটিন"
+    },
+    "answer": "b",
+    "explanation": "সোডিয়াম বেনজোয়েট ও বেনজয়িক এসিড, সরবেট লবণ, সায়ট্রিক এসিড, অ্যাসিটিক এসিড, ক্যালসিয়াম প্রোপানোয়েট, নাইট্রেট-নাইট্রাইট লবণ, সালফাইট, SO₂ গ্যাস ও K₂S₂O₅ অ্যান্টি-মাইক্রোবায়াল এজেন্ট।"
+  },
+  {
+    "fact_id": "R2.54",
+    "type": "multiple_completion",
+    "question": "প্রাকৃতিক অ্যান্টি-অক্সিডেন্ট হলো—",
+    "statements": [
+      "i. ভিটামিন–C বা এসকরবিক এসিড",
+      "ii. TBHQ",
+      "iii. বিটা (β) ক্যারোটিন"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "ভিটামিন–C, ভিটামিন–E, বিটা (β) ক্যারোটিন ও সেলেনিয়াম (Se) প্রাকৃতিক অ্যান্টি-অক্সিডেন্ট; TBHQ কৃত্রিম অ্যান্টি-অক্সিডেন্ট।"
+  },
+  {
+    "fact_id": "R2.55",
+    "type": "multiple_completion",
+    "question": "কৃত্রিম অ্যান্টি-অক্সিডেন্ট হলো—",
+    "statements": [
+      "i. ভিটামিন–C",
+      "ii. BHA",
+      "iii. প্রোপাইল গ্যালেট"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "c",
+    "explanation": "BHA, BHT, TBHQ ও প্রোপাইল গ্যালেট কৃত্রিম অ্যান্টি-অক্সিডেন্ট; ভিটামিন–C প্রাকৃতিক অ্যান্টি-অক্সিডেন্ট।"
+  },
+  {
+    "fact_id": "R2.56",
+    "type": "single",
+    "question": "নিচের কোনটি মুক্ত মূলক শোষণকারী অ্যান্টি-অক্সিডেন্ট?",
+    "statements": [],
+    "options": {
+      "a": "সালফাইট লবণ",
+      "b": "EDTA",
+      "c": "TBHQ",
+      "d": "ভিটামিন-C"
+    },
+    "answer": "c",
+    "explanation": "BHA, BHT, TBHQ ও প্রোপাইল গ্যালেট মুক্ত মূলক শোষণকারী অ্যান্টি-অক্সিডেন্ট।"
+  },
+  {
+    "fact_id": "R2.57",
+    "type": "multiple_completion",
+    "question": "অক্সিজেন শোষণকারী অ্যান্টি-অক্সিডেন্ট হলো—",
+    "statements": [
+      "i. ভিটামিন-C",
+      "ii. সালফাইট লবণ",
+      "iii. BHA"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "ভিটামিন-C, ভিটামিন-E, সালফাইট লবণ ও বিটা (β) ক্যারোটিন অক্সিজেন শোষণকারী অ্যান্টি-অক্সিডেন্ট; BHA মুক্ত মূলক শোষণকারী।"
+  },
+  {
+    "fact_id": "R2.58",
+    "type": "single",
+    "question": "নিচের কোনটি কিলেটিং এজেন্টের উদাহরণ?",
+    "statements": [],
+    "options": {
+      "a": "TBHQ",
+      "b": "BHT",
+      "c": "BHA",
+      "d": "EDTA"
+    },
+    "answer": "d",
+    "explanation": "EDTA হলো কিলেটিং এজেন্টের উদাহরণ।"
+  },
+  {
+    "fact_id": "R2.59",
+    "type": "single",
+    "question": "নিচের কোনটি জেল-এর উদাহরণ?",
+    "statements": [],
+    "options": {
+      "a": "পনির",
+      "b": "রঙিন কাঁচ",
+      "c": "দুধ",
+      "d": "ঘোলা পানি"
+    },
+    "answer": "a",
+    "explanation": "জেলি, পনির, মাখন, দই, জুতোর কালি ও পুডিং হলো জেল-এর উদাহরণ।"
+  },
+  {
+    "fact_id": "R2.60",
+    "type": "multiple_completion",
+    "question": "তরল-তরল ইমালশনের উদাহরণ হলো—",
+    "statements": [
+      "i. দুধ",
+      "ii. রঙিন কাঁচ",
+      "iii. শ্যাম্পু"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "দুধ, শ্যাম্পু ও ক্রিম হলো তরল-তরল ইমালশন; রঙিন কাঁচ একটি কঠিন সল।"
+  },
+  {
+    "fact_id": "R2.61",
+    "type": "multiple_completion",
+    "question": "কঠিন সল-এর উদাহরণ হলো—",
+    "statements": [
+      "i. দুধ",
+      "ii. সংকর ধাতু",
+      "iii. জেম পাথর"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "c",
+    "explanation": "সংকর ধাতু, জেম পাথর ও রঙিন কাঁচ হলো কঠিন সল; দুধ একটি তরল-তরল ইমালশন।"
+  },
+  {
+    "fact_id": "R2.62",
+    "type": "single",
+    "question": "নিচের কোনটি তরল সল-এর উদাহরণ?",
+    "statements": [],
+    "options": {
+      "a": "ঘোলা পানি",
+      "b": "সংকর ধাতু",
+      "c": "রঙিন কাঁচ",
+      "d": "জেম পাথর"
+    },
+    "answer": "a",
+    "explanation": "গোল্ড সল, রং, মিল্ক অব ম্যাগনেসিয়া, দেহকোষ তরল ও ঘোলা পানি হলো তরল সল-এর উদাহরণ।"
+  }
+]
