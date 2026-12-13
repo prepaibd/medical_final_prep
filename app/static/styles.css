@@ -67,6 +67,10 @@ body {
   outline-offset: 2px;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 .container {
   width: min(1080px, 100% - 2rem);
   margin-inline: auto;
