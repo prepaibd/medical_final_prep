@@ -1,0 +1,4840 @@
+{
+  "chapter_id": "botany_ch07",
+  "subject_id": "biology",
+  "subject_name": "জীববিজ্ঞান",
+  "paper": "উদ্ভিদবিজ্ঞান",
+  "chapter_no": 7,
+  "chapter_title": "নগ্নবীজী ও আবৃতবীজী উদ্ভিদ",
+  "reference_book": "হাসান স্যার",
+  "questions": [
+    {
+      "id": "biology_botany_ch07_01",
+      "type": "single",
+      "question": "বাংলাদেশে প্রাকৃতিকভাবে জন্মানো নগ্নবীজী উদ্ভিদ প্রজাতির সংখ্যা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3 টি",
+        "b": "5 টি",
+        "c": "7 টি",
+        "d": "9 টি"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশে প্রাকৃতিকভাবে জন্মানো নগ্নবীজী উদ্ভিদ প্রজাতির সংখ্যা 5 টি।",
+      "exam_tags": [
+        "DAT: 17-18",
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "বাংলাদেশে প্রাকৃতিকভাবে জন্মানো নগ্নবীজী উদ্ভিদ প্রজাতির সংখ্যা → 5 টি। [DAT: 17-18; MAT: 16-17]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_02",
+      "type": "single",
+      "question": "চর্মরোগ উপশমে নিচের কোন উদ্ভিদটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cycas circinalis",
+        "b": "Cycas revoluta",
+        "c": "Cycas pectinata",
+        "d": "Pinus insularis"
+      },
+      "answer": "a",
+      "explanation": "চর্মরোগ উপশমে Cycas circinalis ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "চর্মরোগ উপশমে ব্যবহৃত হয় → Cycas circinalis. [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_03",
+      "type": "single",
+      "question": "Cycas উদ্ভিদের সস্য কোন ধরনের হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডিপ্লয়েড",
+        "b": "ট্রিপ্লয়েড",
+        "c": "হ্যাপ্লয়েড",
+        "d": "টেট্রাপ্লয়েড"
+      },
+      "answer": "c",
+      "explanation": "Cycas উদ্ভিদের সস্য (এন্ডোস্পার্ম) হ্যাপ্লয়েড (n) প্রকৃতির হয়।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "'Cycas' উদ্ভিদের সস্য → হ্যাপ্লয়েড। [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_04",
+      "type": "multiple_completion",
+      "question": "সাইকাস (Cycas) উদ্ভিদের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. যৌগিকপত্র বিশিষ্ট",
+        "ii. ট্রান্সফিউশন টিস্যু বিদ্যমান",
+        "iii. হেটারোস্পোরিক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "সাইকাস (Cycas) উদ্ভিদ যৌগিকপত্র বিশিষ্ট, এর পাতায় ট্রান্সফিউশন টিস্যু থাকে এবং এটি হেটারোস্পোরিক।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "সাইকাস (Cycas) উদ্ভিদের বৈশিষ্ট্য → যৌগিকপত্র বিশিষ্ট, ট্রান্সফিউশন টিস্যু, হেটারোস্পোরিক। [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_05",
+      "type": "single",
+      "question": "Cycas উদ্ভিদের শুক্রাণু নিচের কোন বৈশিষ্ট্যসম্পন্ন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্ল্যাজেলাবিহীন",
+        "b": "এক-ফ্ল্যাজেলাযুক্ত",
+        "c": "দ্বি-ফ্ল্যাজেলাযুক্ত",
+        "d": "বহু-ফ্ল্যাজেলাযুক্ত"
+      },
+      "answer": "d",
+      "explanation": "Cycas উদ্ভিদের শুক্রাণু বহু-ফ্ল্যাজেলাযুক্ত হয়ে থাকে।",
+      "exam_tags": [
+        "MAT: 14-15"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "Cycas উদ্ভিদের শুক্রাণু → বহু-ফ্ল্যাজেলাযুক্ত। [MAT: 14-15]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_06",
+      "type": "single",
+      "question": "বিশ্বের সবচেয়ে ক্ষুদ্রতম আবৃতবীজী উদ্ভিদ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Eucalyptus",
+        "b": "Wolffia",
+        "c": "Hibiscus",
+        "d": "Oryza"
+      },
+      "answer": "b",
+      "explanation": "Wolffia হলো বিশ্বের সবচেয়ে ক্ষুদ্রতম আবৃতবীজী উদ্ভিদ।",
+      "exam_tags": [
+        "MAT: 25-26",
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "বিশ্বের সবচেয়ে ক্ষুদ্রতম আবৃতবীজী উদ্ভিদ → Wolffia. [MAT: 25-26, 18-19]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_07",
+      "type": "single",
+      "question": "নিচের কোন নগ্নবীজী উদ্ভিদে দ্বিনিষেক ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ephedra",
+        "b": "Cycas",
+        "c": "Pinus",
+        "d": "Ginkgo"
+      },
+      "answer": "a",
+      "explanation": "নগ্নবীজী উদ্ভিদ হওয়া সত্ত্বেও Ephedra-তে দ্বিনিষেক ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "দ্বিনিষেক ঘটে → Ephedra তে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_08",
+      "type": "single",
+      "question": "এরারুট বা বার্লি উৎপন্ন হয় নিচের কোন উদ্ভিদ থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cycas revoluta",
+        "b": "Cycas pectinata",
+        "c": "Cycas circinalis",
+        "d": "Ginkgo biloba"
+      },
+      "answer": "c",
+      "explanation": "Cycas circinalis উদ্ভিদ থেকে এরারুট বা বার্লি উৎপন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "এরারুট বা বার্লি উৎপন্ন হয় → Cycas circinalis উদ্ভিদ থেকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_09",
+      "type": "single",
+      "question": "বাংলাদেশে 'বাঁশ পাতা' নামে পরিচিত উদ্ভিদ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "P. roxburghii",
+        "b": "P. insularis",
+        "c": "C. pectinata",
+        "d": "P. neriifolius"
+      },
+      "answer": "d",
+      "explanation": "P. neriifolius বাংলাদেশে বাঁশ পাতা নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "বাংলাদেশে বাঁশ পাতা নামে পরিচিত → P. neriifolius.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_10",
+      "type": "single",
+      "question": "পৃথিবীর সবচেয়ে উঁচু বৃক্ষ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Sequoia sempervirens",
+        "b": "Eucalyptus marginata",
+        "c": "Ginkgo biloba",
+        "d": "Cycas pectinata"
+      },
+      "answer": "a",
+      "explanation": "নগ্নবীজী উদ্ভিদ Sequoia sempervirens হলো পৃথিবীর সবচেয়ে উঁচু বৃক্ষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "সবচেয়ে উঁচু বৃক্ষ → Sequoia sempervirens (নগ্নবীজী উদ্ভিদ)।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_11",
+      "type": "single",
+      "question": "নগ্নবীজী উদ্ভিদের দেহের গঠন কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যামিটোফাইটিক",
+        "b": "স্পোরোফাইটিক",
+        "c": "হ্যাপ্লয়েড",
+        "d": "থ্যালয়েড"
+      },
+      "answer": "b",
+      "explanation": "নগ্নবীজী উদ্ভিদের দেহের গঠন স্পোরোফাইটিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "নগ্নবীজী উদ্ভিদের গঠন → স্পোরোফাইটিক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_12",
+      "type": "single",
+      "question": "Cycas-এর অস্থানিক মূলকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কন্দাল মূল",
+        "b": "স্তম্ভমূল",
+        "c": "কোরালয়েড মূল",
+        "d": "ঠেসমূল"
+      },
+      "answer": "c",
+      "explanation": "Cycas-এর অস্থানিক মূলকে কোরালয়েড মূল বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "Cycas এর অস্থানিক মূল → কোরালয়েড মূল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_13",
+      "type": "single",
+      "question": "কয়টি স্পোরাঞ্জিয়া একত্রিত হয়ে সোরাস গঠন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১-২ টি",
+        "b": "৬-৮ টি",
+        "c": "৮-১০ টি",
+        "d": "২-৫ টি"
+      },
+      "answer": "d",
+      "explanation": "২-৫ টি স্পোরাঞ্জিয়া একত্রিত হয়ে সোরাস গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "সোরাস গঠন হয় → ২-৫ টি স্পোরাঞ্জিয়া একত্রিত হয়ে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_14",
+      "type": "single",
+      "question": "আর্কিগোনিয়াম সৃষ্টি হয় কোনটি থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্ত্রীরেণু",
+        "b": "পুংরেণু",
+        "c": "ডিম্বাণু",
+        "d": "স্পোরাঞ্জিয়া"
+      },
+      "answer": "a",
+      "explanation": "স্ত্রীরেণু থেকে আর্কিগোনিয়াম সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "আর্কিগোনিয়াম সৃষ্টি হয় → স্ত্রীরেণু থেকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_15",
+      "type": "multiple_completion",
+      "question": "Cycas-এর ব্যবহারের মধ্যে রয়েছে—",
+      "statements": [
+        "i. শোভাবর্ধনকারী উদ্ভিদ হিসেবে",
+        "ii. বীজ খাদ্য হিসেবে",
+        "iii. রেললাইনের স্লিপার তৈরিতে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Cycas শোভাবর্ধনকারী উদ্ভিদ হিসেবে, এর বীজ খাদ্য হিসেবে এবং কচি পাতা সবজি হিসেবে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "Cycas এর ব্যবহার → শোভাবর্ধনকারী উদ্ভিদ; বীজ খাদ্য; সবজি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_16",
+      "type": "single",
+      "question": "Cycas circinalis-এর স্ফীতকন্দ ও বীজ হতে নিচের কোনটি প্রস্তুত করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জ্বালানি তৈল",
+        "b": "এরারুট (বার্লি)",
+        "c": "বস্ত্রতন্তু",
+        "d": "বলবর্ধক ওষুধ"
+      },
+      "answer": "b",
+      "explanation": "Cycas circinalis-এর স্ফীতকন্দ ও বীজ হতে এরারুট (বার্লি) প্রস্তুত করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "Cycas circinalis এর স্ফীতকন্দ ও বীজ হতে প্রস্তুত করা হয় → এরারুট (বার্লি)।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_17",
+      "type": "single",
+      "question": "Cycas revoluta-এর কোন অংশ খাদ্য হিসেবে ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কচি পাতা",
+        "b": "কাণ্ড",
+        "c": "বীজ",
+        "d": "কোরালয়েড মূল"
+      },
+      "answer": "c",
+      "explanation": "Cycas revoluta-এর বীজ খাদ্য হিসেবে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "Cycas revoluta এর বীজ → খাদ্য হিসেবে ব্যবহৃত হয়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_18",
+      "type": "single",
+      "question": "নিচের কোন উদ্ভিদের কচি পাতা সবজি হিসেবে ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cycas revoluta",
+        "b": "Cycas circinalis",
+        "c": "Pinus roxburghii",
+        "d": "Cycas pectinata"
+      },
+      "answer": "d",
+      "explanation": "Cycas pectinata উদ্ভিদের কচি পাতা সবজি হিসেবে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "Cycas pectinata উদ্ভিদের কচি পাতা → সবজি হিসেবে ব্যবহৃত হয়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_19",
+      "type": "single",
+      "question": "নিষেকের পূর্বে সস্য উৎপন্ন হয় কোন উদ্ভিদে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জিমনোস্পার্মে",
+        "b": "অ্যানজিওস্পার্মে",
+        "c": "ব্রায়োফাইটে",
+        "d": "টেরিডোফাইটে"
+      },
+      "answer": "a",
+      "explanation": "জিমনোস্পার্ম বা নগ্নবীজী উদ্ভিদে নিষেকের পূর্বে সস্য উৎপন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "নিষেকের পূর্বে সস্য উৎপন্ন হয় → জিমনোস্পার্মে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_20",
+      "type": "single",
+      "question": "Cycas-এর শুক্রাণুর আকৃতি কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গোলাকার",
+        "b": "লাটিমাকৃতির",
+        "c": "কীলকাকার",
+        "d": "বৃক্কাকার"
+      },
+      "answer": "b",
+      "explanation": "Cycas-এর শুক্রাণু লাটিমাকৃতির হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "Cycas এর শুক্রাণুর আকৃতি → লাটিমাকৃতির।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_21",
+      "type": "single",
+      "question": "Cycas উদ্ভিদের স্ত্রী জননাঙ্গ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইক্রোস্পোরোফিল",
+        "b": "পুংস্ট্রোবিলাস",
+        "c": "মেগাস্পোরোফিল",
+        "d": "সোরাস"
+      },
+      "answer": "c",
+      "explanation": "Cycas উদ্ভিদের স্ত্রী জননাঙ্গ হলো মেগাস্পোরোফিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "Cycas উদ্ভিদের স্ত্রী জননাঙ্গ → মেগাস্পোরোফিল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_22",
+      "type": "single",
+      "question": "নিচের কোন উদ্ভিদটিকে 'পাম ফার্ন' বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Pinus",
+        "b": "Gnetum",
+        "c": "Ephedra",
+        "d": "Cycas"
+      },
+      "answer": "d",
+      "explanation": "Cycas-কে পাম ফার্ন বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "পাম ফার্ন বলা হয় → Cycas কে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_23",
+      "type": "single",
+      "question": "সাইকাসের পাতা কয় ধরনের হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ ধরনের",
+        "b": "৩ ধরনের",
+        "c": "৪ ধরনের",
+        "d": "৫ ধরনের"
+      },
+      "answer": "a",
+      "explanation": "সাইকাসের পাতা ২ ধরনের হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "সাইকাসের পাতা → ২ ধরনের।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_24",
+      "type": "single",
+      "question": "উদ্ভিদকুলের মধ্যে সর্ববৃহৎ শুক্রাণু পাওয়া যায় কোন উদ্ভিদে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Pinus",
+        "b": "Cycas",
+        "c": "Gnetum",
+        "d": "Ephedra"
+      },
+      "answer": "b",
+      "explanation": "উদ্ভিদকুলের মধ্যে সর্ববৃহৎ শুক্রাণু পাওয়া যায় Cycas উদ্ভিদে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "উদ্ভিদকুলের মধ্যে সর্ববৃহৎ শুক্রাণু পাওয়া যায় → Cycas.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_25",
+      "type": "single",
+      "question": "Cycas-এর ডিম্বাণু তৈরির সঠিক ধারাক্রম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডিম্বক → স্ত্রীরেণু → স্ত্রীরেণু মাতৃকোষ → আর্কিগোনিয়াম → ডিম্বাণু",
+        "b": "স্ত্রীরেণু মাতৃকোষ → ডিম্বক → স্ত্রীরেণু → আর্কিগোনিয়াম → ডিম্বাণু",
+        "c": "ডিম্বক → স্ত্রীরেণু মাতৃকোষ → স্ত্রীরেণু → আর্কিগোনিয়াম → ডিম্বাণু",
+        "d": "ডিম্বক → আর্কিগোনিয়াম → স্ত্রীরেণু মাতৃকোষ → স্ত্রীরেণু → ডিম্বাণু"
+      },
+      "answer": "c",
+      "explanation": "Cycas-এর ডিম্বাণু তৈরির সঠিক ধারাক্রম হলো: ডিম্বক → স্ত্রীরেণু মাতৃকোষ → স্ত্রীরেণু → আর্কিগোনিয়াম → ডিম্বাণু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "Cycas-এর ডিম্বাণু তৈরির সঠিক ধারাক্রম → ডিম্বক → স্ত্রীরেণু মাতৃকোষ → স্ত্রীরেণু → আর্কিগোনিয়াম → ডিম্বাণু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_26",
+      "type": "single",
+      "question": "নিচের কোন উদ্ভিদটিকে জীবন্ত জীবাশ্ম বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ephedra",
+        "b": "Pinus",
+        "c": "Gnetum",
+        "d": "Cycas"
+      },
+      "answer": "d",
+      "explanation": "Cycas-কে জীবন্ত জীবাশ্ম বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "জীবন্ত জীবাশ্ম বলা হয় → Cycas কে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_27",
+      "type": "single",
+      "question": "Cycas-এর মূল দেহ কোন প্রকৃতির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পোরোফাইটিক (2n)",
+        "b": "গ্যামিটোফাইটিক (n)",
+        "c": "ট্রিপ্লয়েড (3n)",
+        "d": "হ্যাপ্লয়েড (n)"
+      },
+      "answer": "a",
+      "explanation": "Cycas-এর মূল দেহ স্পোরোফাইটিক (2n) প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "Cycas এর মূল দেহ → স্পোরোফাইটিক (2n)।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_28",
+      "type": "single",
+      "question": "পৃথিবীর সবচেয়ে বয়স্ক উদ্ভিদ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোস্ট রেডউড",
+        "b": "ব্রিসলকোন পাইন",
+        "c": "সাইকাস",
+        "d": "ইউক্যালিপটাস"
+      },
+      "answer": "b",
+      "explanation": "ব্রিসলকোন পাইন হলো পৃথিবীর সবচেয়ে বয়স্ক উদ্ভিদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "পৃথিবীর সবচেয়ে বয়স্ক উদ্ভিদ → ব্রিসলকোন পাইন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_29",
+      "type": "multiple_completion",
+      "question": "Cycas-এর কোরালয়েড মূলে বাস করে—",
+      "statements": [
+        "i. Anabaena",
+        "ii. Spirogyra",
+        "iii. Nostoc"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "Cycas-এর কোরালয়েড মূলে Anabaena ও Nostoc নামক সায়ানোব্যাকটেরিয়া বাস করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "কোরালয়েড মূলে বাস করে → Anabaena, Nostoc.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_30",
+      "type": "single",
+      "question": "নিচের কোন নগ্নবীজী উদ্ভিদের জাইলেমে ভেসেল উপস্থিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cycas",
+        "b": "Pinus",
+        "c": "Gnetum",
+        "d": "Cedrus"
+      },
+      "answer": "c",
+      "explanation": "নগ্নবীজী উদ্ভিদগুলোর মধ্যে Gnetum-এর জাইলেমে ভেসেল উপস্থিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "জাইলেমে ভেসেল উপস্থিত → Gnetum.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_31",
+      "type": "single",
+      "question": "নগ্নবীজী উদ্ভিদে পরাগায়ন ঘটে কোনটির মাধ্যমে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পানির মাধ্যমে",
+        "b": "পতঙ্গের মাধ্যমে",
+        "c": "পাখির মাধ্যমে",
+        "d": "বাতাসের মাধ্যমে"
+      },
+      "answer": "d",
+      "explanation": "নগ্নবীজী উদ্ভিদে বাতাসের মাধ্যমে পরাগায়ন ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "নগ্নবীজী উদ্ভিদে উদ্ভিদে পরাগায়ন ঘটায় → বাতাসের মাধ্যমে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_32",
+      "type": "single",
+      "question": "নগ্নবীজী উদ্ভিদে নিচের কোনটি অনুপস্থিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফল",
+        "b": "বীজ",
+        "c": "ডিম্বক",
+        "d": "আর্কিগোনিয়াম"
+      },
+      "answer": "a",
+      "explanation": "নগ্নবীজী উদ্ভিদে ফল অনুপস্থিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "নগ্নবীজী উদ্ভিদে অনুপস্থিত → ফল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_33",
+      "type": "single",
+      "question": "বর্তমানে পৃথিবীতে নগ্নবীজী উদ্ভিদের কয়টি গণ পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬৫ টি গণ",
+        "b": "৮৩ টি গণ",
+        "c": "৯৫ টি গণ",
+        "d": "১১৩ টি গণ"
+      },
+      "answer": "b",
+      "explanation": "বর্তমানে নগ্নবীজী উদ্ভিদের ৮৩ টি গণ পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "বর্তমানে নগ্নবীজী উদ্ভিদ পাওয়া যায় → ৮৩ টি গণ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_34",
+      "type": "multiple_completion",
+      "question": "ইমব্রিকেট পুষ্পপত্রবিন্যাস পাওয়া যায়—",
+      "statements": [
+        "i. জবার দলমণ্ডলে",
+        "ii. কালকাসুন্দায় (Cassia sophera)",
+        "iii. কৃষ্ণচূড়ায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "কালকাসুন্দা (Cassia sophera) ও কৃষ্ণচূড়ায় ইমব্রিকেট পুষ্পপত্রবিন্যাস পাওয়া যায়; জবার দলমণ্ডলে টুইস্টেড পুষ্পপত্রবিন্যাস থাকে।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "ইমব্রিকেট পুষ্পপত্র বিন্যাস পাওয়া যায় → কালকাসুন্দা (Cassia sophera). [DAT: 18-19], কৃষ্ণচূড়া।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_35",
+      "type": "multiple_completion",
+      "question": "বেরি জাতীয় ফল দেখা যায়—",
+      "statements": [
+        "i. কলায়",
+        "ii. টমেটোতে",
+        "iii. ধানে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "কলা ও টমেটোতে বেরি জাতীয় ফল থাকে; ধানে ক্যারিয়পসিস জাতীয় ফল পাওয়া যায়।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "বেরি জাতীয় ফল থাকে → কলা, টমেটোতে। [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_36",
+      "type": "multiple_completion",
+      "question": "প্রান্তস্পর্শী পুষ্পপত্রবিন্যাসের উদাহরণ হলো—",
+      "statements": [
+        "i. জবা ফুলের বৃতি",
+        "ii. আকন্দ",
+        "iii. বাবলা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "জবা ফুলের বৃতি, আকন্দ এবং বাবলা হলো প্রান্তস্পর্শী পুষ্পপত্রবিন্যাসের উদাহরণ।",
+      "exam_tags": [
+        "DAT: 17-18",
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "প্রান্তস্পর্শী পুষ্পপত্রবিন্যাসের উদাহরণ → জবা ফুলের বৃতি, আকন্দ, বাবলা। [DAT: 17-18, 16-17]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_37",
+      "type": "multiple_completion",
+      "question": "প্রকৃত ফল (True fruit)-এর উদাহরণ হলো—",
+      "statements": [
+        "i. আম",
+        "ii. জাম",
+        "iii. লিচু"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "আম, জাম ও লিচু হলো প্রকৃত ফল (True fruit)-এর উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "প্রকৃত ফল (True fruit) → আম, জাম, লিচু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_38",
+      "type": "multiple_completion",
+      "question": "বাল্ব থেকে জন্মায়—",
+      "statements": [
+        "i. পেঁয়াজ",
+        "ii. রসুন",
+        "iii. আদা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "পেঁয়াজ ও রসুন বাল্ব থেকে জন্মায়; আদা হলো রাইজোমের উদাহরণ।",
+      "exam_tags": [
+        "MAT: 10-11"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "বাল্ব থেকে জন্মায় → পেঁয়াজ। [MAT: 10-11], রসুন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_39",
+      "type": "multiple_completion",
+      "question": "স্প্যাডিক্স পুষ্পবিন্যাস পাওয়া যায়—",
+      "statements": [
+        "i. সূর্যমুখীতে",
+        "ii. কচুতে",
+        "iii. নারিকেলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "কচু, নারিকেল ও কলাতে স্প্যাডিক্স পাওয়া যায়; সূর্যমুখীর পুষ্পবিন্যাস ক্যাপিচুলাম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "স্প্যাডিক্স পাওয়া যায় → কচু, নারিকেল, কলাতে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_40",
+      "type": "multiple_completion",
+      "question": "ক্যারিয়পসিস ধরনের ফল পাওয়া যায়—",
+      "statements": [
+        "i. ধানে",
+        "ii. ঢেঁড়সে",
+        "iii. গমে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ধান ও গমে ক্যারিয়পসিস ধরনের ফল পাওয়া যায়; ঢেঁড়স ক্যাপসুল জাতীয় ফল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "ক্যারিয়পসিস ধরনের ফল পাওয়া যায় → ধান ও গমে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_41",
+      "type": "multiple_completion",
+      "question": "আবৃতবীজী উদ্ভিদের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. সস্য ট্রিপ্লয়েড",
+        "ii. দ্বিনিষেক ঘটে",
+        "iii. আর্কিগোনিয়া সৃষ্টি হয় না"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "আবৃতবীজী উদ্ভিদের সস্য ট্রিপ্লয়েড হয়, এতে দ্বিনিষেক ঘটে এবং আর্কিগোনিয়া সৃষ্টি হয় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "আবৃতবীজী উদ্ভিদের বৈশিষ্ট্য → সস্য ট্রিপ্লয়েড, দ্বিনিষেক ঘটে, আর্কিগোনিয়া সৃষ্টি হয় না।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_42",
+      "type": "multiple_completion",
+      "question": "বীরুৎ জাতীয় উদ্ভিদের উদাহরণ হলো—",
+      "statements": [
+        "i. দুর্বাঘাস",
+        "ii. শ্বেতদ্রোন",
+        "iii. জবা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "দুর্বাঘাস, ধান, গম ও শ্বেতদ্রোন বীরুৎ জাতীয় উদ্ভিদ; জবা গুল্ম জাতীয় উদ্ভিদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "বীরুৎ জাতীয় উদ্ভিদ → দুর্বাঘাস, ধান, গম, শ্বেতদ্রোন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_43",
+      "type": "multiple_completion",
+      "question": "গুল্ম জাতীয় উদ্ভিদের উদাহরণ হলো—",
+      "statements": [
+        "i. ধান",
+        "ii. জবা",
+        "iii. রঙ্গন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "জবা, রঙ্গন, গোলাপ ও হাসনাহেনা গুল্ম জাতীয় উদ্ভিদ; ধান বীরুৎ জাতীয় উদ্ভিদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "গুল্ম জাতীয় উদ্ভিদ → জবা, রঙ্গন, গোলাপ, [হাসনাহেনা (আলীম স্যার)]।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_44",
+      "type": "multiple_completion",
+      "question": "রূপান্তরিত প্রধান মূলের উদাহরণ হলো—",
+      "statements": [
+        "i. মূলা",
+        "ii. আদা",
+        "iii. গাজর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মূলা, বীট ও গাজর রূপান্তরিত প্রধান মূল; আদা রূপান্তরিত কাণ্ড (রাইজোম)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "রূপান্তরিত প্রধান মূল → মূলা, বীট, গাজর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_45",
+      "type": "single",
+      "question": "ফাঁপা কাণ্ড দেখা যায় কোন গোত্রের উদ্ভিদে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Malvaceae",
+        "b": "Cyperaceae",
+        "c": "Poaceae",
+        "d": "Asteraceae"
+      },
+      "answer": "c",
+      "explanation": "Poaceae গোত্রের উদ্ভিদে ফাঁপা কাণ্ড দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "ফাঁপা কাণ্ড দেখা যায় → Poaceae গোত্রের উদ্ভিদে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_46",
+      "type": "single",
+      "question": "কোন গোত্রের উদ্ভিদকাণ্ড তিন কোণ বিশিষ্ট হয়ে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Poaceae",
+        "b": "Malvaceae",
+        "c": "Asteraceae",
+        "d": "Cyperaceae"
+      },
+      "answer": "d",
+      "explanation": "Cyperaceae গোত্রের উদ্ভিদকাণ্ড তিন কোণ বিশিষ্ট হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "গোত্রের উদ্ভিদকাণ্ড তিন কোণ বিশিষ্ট হয়ে থাকে → Cyperaceae গোত্রে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_47",
+      "type": "multiple_completion",
+      "question": "রূপান্তরিত কাণ্ড রাইজোমের উদাহরণ হলো—",
+      "statements": [
+        "i. পেঁয়াজ",
+        "ii. আদা",
+        "iii. হলুদ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "আদা ও হলুদ রূপান্তরিত কাণ্ড রাইজোমের উদাহরণ; পেঁয়াজ বাল্ব থেকে জন্মায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "রূপান্তরিত কাণ্ড রাইজোমের উদাহরণ → আদা, হলুদ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_48",
+      "type": "single",
+      "question": "দ্বিবীজপত্রী উদ্ভিদের পাতার শিরাবিন্যাস কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেটিকুলেট",
+        "b": "সমান্তরাল",
+        "c": "আবর্ত",
+        "d": "ত্রিপক্ষল"
+      },
+      "answer": "a",
+      "explanation": "দ্বিবীজপত্রী উদ্ভিদের পাতার শিরাবিন্যাস রেটিকুলেট (জালিকাকার) ধরনের হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "দ্বিবীজপত্রী উদ্ভিদের শিরাবিন্যাস → রেটিকুলেট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_49",
+      "type": "single",
+      "question": "সূর্যমুখীর পুষ্পবিন্যাস কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পাইকলেট",
+        "b": "ক্যাপিচুলাম",
+        "c": "স্প্যাডিক্স",
+        "d": "ক্যাটকিন"
+      },
+      "answer": "b",
+      "explanation": "সূর্যমুখীর পুষ্পবিন্যাস হলো ক্যাপিচুলাম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "সূর্যমুখীর পুষ্পবিন্যাস → ক্যাপিচুলাম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_50",
+      "type": "single",
+      "question": "ক্যালিক্স বা বৃতির প্রতিটি সদস্যকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেটাল/পাপড়ি",
+        "b": "টেপাল",
+        "c": "সেপাল/ বৃত্যংশ",
+        "d": "স্ট্যামেন/পুংকেশর"
+      },
+      "answer": "c",
+      "explanation": "ক্যালিক্স বা বৃতির প্রতিটি সদস্যকে সেপাল বা বৃত্যংশ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "ক্যালিক্স / বৃতির এর প্রতিটি সদস্য কে বলে → সেপাল/ বৃত্যংশ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_51",
+      "type": "single",
+      "question": "নিচের কোন ফুলে উপবৃতি রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধান",
+        "b": "গম",
+        "c": "সূর্যমুখী",
+        "d": "জবা"
+      },
+      "answer": "d",
+      "explanation": "জবা ফুলে উপবৃতি রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "উপবৃতি রয়েছে → জবাতে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_52",
+      "type": "single",
+      "question": "করোলা বা দলমণ্ডলের প্রতিটি সদস্যকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেটাল/পাপড়ি",
+        "b": "সেপাল/বৃত্যংশ",
+        "c": "টেপাল",
+        "d": "কার্পেল"
+      },
+      "answer": "a",
+      "explanation": "করোলা বা দলমণ্ডলের প্রতিটি সদস্যকে পেটাল বা পাপড়ি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "করোলার/দলমন্ডলের প্রতিটি সদস্য কে বলে → পেটাল/পাপড়ি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_53",
+      "type": "single",
+      "question": "নিচের কোনটিতে মুক্ত এস্টিভেশন দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জবার দলমণ্ডল",
+        "b": "জবার উপবৃতি",
+        "c": "জবার বৃতি",
+        "d": "কালকাসুন্দা"
+      },
+      "answer": "b",
+      "explanation": "গন্ধরাজের বৃতি ও জবার উপবৃতি হলো মুক্ত এস্টিভেশনের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "মুক্ত এস্টিভেশনের উদাহরণ → গন্ধরাজের বৃতি, জবার উপবৃতি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_54",
+      "type": "single",
+      "question": "টুইস্টেড এস্টিভেশনের উদাহরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জবার বৃতি",
+        "b": "জবার উপবৃতি",
+        "c": "জবার দলমণ্ডল",
+        "d": "গন্ধরাজের বৃতি"
+      },
+      "answer": "c",
+      "explanation": "জবার দলমণ্ডল হলো টুইস্টেড এস্টিভেশনের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "টুইস্টেড এস্টিভেশনের উদাহরণ → জবার দলমণ্ডল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_55",
+      "type": "multiple_completion",
+      "question": "অস্থানিক মূল পাওয়া যায়—",
+      "statements": [
+        "i. অশ্বত্থে",
+        "ii. কেয়ায়",
+        "iii. বটে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "অশ্বত্থ, কেয়া এবং বট উদ্ভিদে অস্থানিক মূল পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "অস্থানিক মূল পাওয়া যায় → অশ্বত্থ, কেয়া, বট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_56",
+      "type": "single",
+      "question": "কুইনকানসিয়াল এস্টিভেশনের উদাহরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মটরশুঁটি, শিম",
+        "b": "কালকাসুন্দা, কৃষ্ণচূড়া",
+        "c": "আকন্দ, বাবলা",
+        "d": "পেয়ারা, সরিষা"
+      },
+      "answer": "d",
+      "explanation": "পেয়ারা ও সরিষা হলো কুইনকানসিয়াল এস্টিভেশনের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "কুইনকানসিয়াল এস্টিভেশনের উদাহরণ → পেয়ারা, সরিষা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_57",
+      "type": "single",
+      "question": "ভেকসিলারি এস্টিভেশনের উদাহরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মটরশুঁটি, শিম",
+        "b": "পেয়ারা, সরিষা",
+        "c": "আকন্দ, বাবলা",
+        "d": "কালকাসুন্দা, কৃষ্ণচূড়া"
+      },
+      "answer": "a",
+      "explanation": "মটরশুঁটি ও শিম হলো ভেকসিলারি এস্টিভেশনের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "ভেকসিলারি এস্টিভেশনের উদাহরণ → মটরশুঁটি, শিম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_58",
+      "type": "single",
+      "question": "অ্যানড্রিসিয়াম বা পুংস্তবকের প্রতিটি সদস্যকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেপাল/বৃত্যংশ",
+        "b": "স্ট্যামেন / পুংকেশর",
+        "c": "পেটাল/পাপড়ি",
+        "d": "কার্পেল/গর্ভপত্র"
+      },
+      "answer": "b",
+      "explanation": "অ্যানড্রিসিয়াম বা পুংস্তবকের প্রতিটি সদস্যকে স্ট্যামেন বা পুংকেশর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "অ্যানড্রিসিয়ামের/ পুংস্তবকের প্রতিটি সদস্য → স্ট্যামেন / পুংকেশর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_59",
+      "type": "single",
+      "question": "পুংকেশরের মাথার স্ফীত অংশকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ovary / গর্ভাশয়",
+        "b": "Pollen grain / পরাগরেণু",
+        "c": "Anther / পরাগধানী",
+        "d": "Filament / পুংদণ্ড"
+      },
+      "answer": "c",
+      "explanation": "পুংকেশরের মাথার স্ফীত অংশকে Anther বা পরাগধানী বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "পুংকেশরের মাথার স্ফীত অংশ → Anther / পরাগধানী।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_60",
+      "type": "single",
+      "question": "পরাগধানীর ভেতরে নিচের কোনটি থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডিম্বক",
+        "b": "গর্ভপত্র",
+        "c": "আর্কিগোনিয়াম",
+        "d": "পরাগরেণু"
+      },
+      "answer": "d",
+      "explanation": "পরাগধানীর ভেতরে পোলেন গ্রেন বা পরাগরেণু থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "পরাগধানীর ভেতরে থাকে → পোলেন গ্রেন/ পরাগরেণু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_61",
+      "type": "single",
+      "question": "কার্পেলের গোড়ার স্ফীত অংশকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ওভারি",
+        "b": "অ্যান্থার",
+        "c": "সেপাল",
+        "d": "টেপাল"
+      },
+      "answer": "a",
+      "explanation": "কার্পেলের গোড়ার স্ফীত অংশ হলো ওভারি (গর্ভাশয়)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "কার্পেলের গোড়ার স্ফীত অংশ হলো → ওভারি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_62",
+      "type": "single",
+      "question": "গর্ভাশয় অন্যসব স্তবকের উপরে থাকলে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অধোগর্ভ",
+        "b": "অধিগর্ভ",
+        "c": "অর্ধ-অধিগর্ভ",
+        "d": "গর্ভশীর্ষ"
+      },
+      "answer": "b",
+      "explanation": "গর্ভাশয় অন্যসব স্তবকের উপরে থাকলে তাকে অধিগর্ভ গর্ভাশয় বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 20,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "গর্ভাশয় অন্যসব স্তবকের উপরে থাকলে বলে → অধিগর্ভ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_63",
+      "type": "single",
+      "question": "পুষ্পপুটের প্রতিটি সদস্যকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেপাল",
+        "b": "পেটাল",
+        "c": "টেপাল",
+        "d": "কার্পেল"
+      },
+      "answer": "c",
+      "explanation": "পুষ্পপুটের (পেরিয়্যান্থ) প্রতিটি সদস্যকে টেপাল বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "পুষ্পপুটের প্রতিটি সদস্যকে বলা হয় → টেপাল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_64",
+      "type": "multiple_completion",
+      "question": "বেসাল বা মূলীয় প্লাসেন্টেশনের উদাহরণ হলো—",
+      "statements": [
+        "i. সূর্যমুখী",
+        "ii. জবা",
+        "iii. ধান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সূর্যমুখী, ত্রিধারা ও ধানে বেসাল বা মূলীয় প্লাসেন্টেশন দেখা যায়; জবায় অক্ষীয় প্লাসেন্টেশন থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "বেসাল/ মূলীয় প্লাসেন্টেশনের উদাহরণ → সূর্যমুখী, ত্রিধারা, ধান।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_65",
+      "type": "single",
+      "question": "সুপারফিশিয়্যাল বা গাত্রীয় প্লাসেন্টেশনের উদাহরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শিম, মটরশুঁটি",
+        "b": "জবা, ঢেঁড়স",
+        "c": "তুঁত, নুনিয়া শাক",
+        "d": "শাপলা, পদ্ম"
+      },
+      "answer": "d",
+      "explanation": "শাপলা ও পদ্ম হলো সুপারফিশিয়্যাল বা গাত্রীয় প্লাসেন্টেশনের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "সুপারফিশিয়্যাল/ গাত্রীয় প্লাসেন্টেশনের উদাহরণ → শাপলা, পদ্ম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_66",
+      "type": "single",
+      "question": "মার্জিনাল বা একপ্রান্তীয় প্লাসেন্টেশনের উদাহরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শিম, মটরশুঁটি",
+        "b": "শাপলা, পদ্ম",
+        "c": "জবা, ঢেঁড়স",
+        "d": "সূর্যমুখী, ধান"
+      },
+      "answer": "a",
+      "explanation": "শিম ও মটরশুঁটিতে মার্জিনাল বা একপ্রান্তীয় প্লাসেন্টেশন দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "মার্জিনাল/একপ্রান্তীয় প্লাসেন্টেশনের উদাহরণ → শিম, মটরশুঁটি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_67",
+      "type": "single",
+      "question": "ফ্রি-সেন্ট্রাল বা মুক্তমধ্য প্লাসেন্টেশনের উদাহরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শাপলা, পদ্ম",
+        "b": "তুঁত, নুনিয়া শাক",
+        "c": "শিম, মটরশুঁটি",
+        "d": "লাল পাতা, ধনিয়া"
+      },
+      "answer": "b",
+      "explanation": "তুঁত ও নুনিয়া শাক হলো ফ্রি-সেন্ট্রাল বা মুক্তমধ্য প্লাসেন্টেশনের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "ফ্রি-সেন্ট্রাল/মুক্তমধ্য প্লাসেন্টেশনের উদাহরণ → তুঁত, নুনিয়া শাক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_68",
+      "type": "single",
+      "question": "অ্যাক্সাইল বা অক্ষীয় প্লাসেন্টেশনের উদাহরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তুঁত, নুনিয়া শাক",
+        "b": "লাউ, শশা",
+        "c": "জবা, ঢেঁড়স",
+        "d": "সূর্যমুখী, ত্রিধারা"
+      },
+      "answer": "c",
+      "explanation": "জবা ও ঢেঁড়সে অ্যাক্সাইল বা অক্ষীয় প্লাসেন্টেশন দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "অ্যাক্সাইল/অক্ষীয় প্লাসেন্টেশনের উদাহরণ → জবা, ঢেঁড়স।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_69",
+      "type": "single",
+      "question": "ঢেঁড়স কোন জাতীয় ফল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেরি",
+        "b": "লিগিউম",
+        "c": "ক্যারিঅপসিস",
+        "d": "ক্যাপসুল"
+      },
+      "answer": "d",
+      "explanation": "ঢেঁড়স ক্যাপসুল জাতীয় ফল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "ঢেঁড়স কোন জাতীয় ফল → ক্যাপসুল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_70",
+      "type": "multiple_completion",
+      "question": "অর্ধ-অধিগর্ভ গর্ভাশয় থাকে—",
+      "statements": [
+        "i. শিম ফুলে",
+        "ii. গোলাপ ফুলে",
+        "iii. কুমড়া ফুলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "শিম, গোলাপ, অপরাজিতা ও অতসী ফুলে অর্ধ-অধিগর্ভ গর্ভাশয় থাকে; কুমড়া গর্ভশীর্ষ পুষ্প।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "অর্ধ-অধিগর্ভ গর্ভাশয় থাকে যে ফুলে → শিম, গোলাপ, অপরাজিতা, অতসী।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_71",
+      "type": "single",
+      "question": "গর্ভাশয় ব্যতীত ফুলের অন্য অংশ থেকে ফল উৎপন্ন হলে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপ্রকৃত ফল",
+        "b": "প্রকৃত ফল",
+        "c": "যৌগিক ফল",
+        "d": "সরল ফল"
+      },
+      "answer": "a",
+      "explanation": "গর্ভাশয় ব্যতীত অন্য অংশ থেকে ফল উৎপন্ন হলে তাকে অপ্রকৃত ফল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "গর্ভাশয় ব্যতীত অন্য অংশ থেকে ফল উৎপন্ন হলে তাকে বলে → অপ্রকৃত ফল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_72",
+      "type": "single",
+      "question": "নিচের কোনটি গর্ভশীর্ষ পুষ্পের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শিম, গোলাপ",
+        "b": "কুমড়া, পেয়ারা",
+        "c": "অপরাজিতা, অতসী",
+        "d": "জবা, ধুতুরা"
+      },
+      "answer": "b",
+      "explanation": "কুমড়া ও পেয়ারা হলো গর্ভশীর্ষ পুষ্পের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "গর্ভশীর্ষ পুষ্প → কুমড়া, পেয়ারা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_73",
+      "type": "single",
+      "question": "নিচের কোনটি রেসিমোস পুষ্পবিন্যাসের প্রকারভেদ নয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পাইকলেট",
+        "b": "ক্যাপিচুলাম",
+        "c": "সাইমোস",
+        "d": "ক্যাপিটেট"
+      },
+      "answer": "c",
+      "explanation": "রেসিম, স্পাইক, স্পাইকলেট, ক্যাপিটেট ও ক্যাপিচুলাম হলো রেসিমোস পুষ্পবিন্যাসের প্রকারভেদ; সাইমোস একটি পৃথক প্রধান প্রকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "রেসিমোস পুষ্পবিন্যাসের প্রকারভেদ → রেসিম, স্পাইক, স্পাইকলেট, ক্যাপিটেট, ক্যাপিচুলাম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_74",
+      "type": "single",
+      "question": "নিচের কোনটি রানার-এর উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আদা",
+        "b": "পেঁয়াজ",
+        "c": "মূলা",
+        "d": "থানকুনি"
+      },
+      "answer": "d",
+      "explanation": "থানকুনি হলো রানার-এর উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "রানার-এর উদাহরণ → থানকুনি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_75",
+      "type": "single",
+      "question": "পুষ্পবিন্যাস প্রধানত কত প্রকার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ প্রকার",
+        "b": "৩ প্রকার",
+        "c": "৪ প্রকার",
+        "d": "৫ প্রকার"
+      },
+      "answer": "a",
+      "explanation": "পুষ্পবিন্যাস প্রধানত ২ প্রকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "পুষ্পবিন্যাস প্রধানত → ২ প্রকার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_76",
+      "type": "single",
+      "question": "নিচের কোনটি অসম্পূর্ণ পুষ্পের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জবা",
+        "b": "কুমড়া",
+        "c": "ধুতুরা",
+        "d": "মটরশুঁটি"
+      },
+      "answer": "b",
+      "explanation": "কুমড়া হলো অসম্পূর্ণ পুষ্পের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "অসম্পূর্ণ পুষ্পের উদাহরণ → কুমড়া।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_77",
+      "type": "single",
+      "question": "নিচের কোনটি সম্পূর্ণ পুষ্পের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কুমড়া",
+        "b": "লাউ",
+        "c": "জবা",
+        "d": "পেঁপে"
+      },
+      "answer": "c",
+      "explanation": "জবা হলো সম্পূর্ণ পুষ্পের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "সম্পূর্ণ পুষ্পের উদাহরণ → জবা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_78",
+      "type": "single",
+      "question": "নিচের কোনটি একলিঙ্গ পুষ্পের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জবা",
+        "b": "মটরশুঁটি",
+        "c": "গোলাপ",
+        "d": "লাউ"
+      },
+      "answer": "d",
+      "explanation": "লাউ হলো একলিঙ্গ পুষ্পের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "একলিঙ্গ পুষ্পের উদাহরণ → লাউ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_79",
+      "type": "single",
+      "question": "অসমাঙ্গ পুষ্পের উদাহরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মটরশুঁটি",
+        "b": "জবা",
+        "c": "ধুতুরা",
+        "d": "সরিষা"
+      },
+      "answer": "a",
+      "explanation": "মটরশুঁটি হলো অসমাঙ্গ পুষ্পের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "অসমাঙ্গ পুষ্পের উদাহরণ → মটরশুঁটি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_80",
+      "type": "single",
+      "question": "ড. আর্থার ক্রনকুইস্ট সকল আবৃতবীজী উদ্ভিদকে কয়টি গোত্রে অন্তর্ভুক্ত করেছেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৮৫ টি গোত্রে",
+        "b": "৩৮০ টি গোত্রে",
+        "c": "৪২০ টি গোত্রে",
+        "d": "১১৩ টি গোত্রে"
+      },
+      "answer": "b",
+      "explanation": "ড. আর্থার ক্রনকুইস্ট সকল আবৃতবীজী উদ্ভিদকে ৩৮০ টি গোত্রে অন্তর্ভুক্ত করেছেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "ড. আর্থার ক্রনকুইস্ট সকল আবৃতবীজী উদ্ভিদকে অন্তর্ভুক্ত করেছেন → ৩৮০ টি গোত্রে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_81",
+      "type": "single",
+      "question": "গমের বৈজ্ঞানিক নাম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Oryza sativa",
+        "b": "Zea mays",
+        "c": "Triticum aestivum Linn.",
+        "d": "Cynodon dactylon"
+      },
+      "answer": "c",
+      "explanation": "গমের বৈজ্ঞানিক নাম Triticum aestivum Linn.।",
+      "exam_tags": [
+        "DAT: 21-22",
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "গম এর বৈজ্ঞানিক নাম → Triticum aestivum Linn. [DAT: 21-22; MAT: 15-16]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_82",
+      "type": "single",
+      "question": "গম ফুলের পুংস্তবকে কোন ধরনের পরাগধানী থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃক্কাকার পরাগধানী",
+        "b": "একপ্রকোষ্ঠী পরাগধানী",
+        "c": "আয়তাকার পরাগধানী",
+        "d": "সর্বমুখ পরাগধানী"
+      },
+      "answer": "d",
+      "explanation": "গম ফুলের পুংস্তবকে সর্বমুখ পরাগধানী থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "গম ফুলের পুংস্তবকে থাকে → সর্বমুখ পরাগধানী।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_83",
+      "type": "single",
+      "question": "নিচের কোনটি পোয়েসি (একবীজপত্রী) গোত্রের অন্তর্ভুক্ত নয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জবা",
+        "b": "ভুট্টা (Zea mays)",
+        "c": "বাঁশ",
+        "d": "দূর্বাঘাস"
+      },
+      "answer": "a",
+      "explanation": "ধান, গম, আখ, ভুট্টা (Zea mays), যব, বাঁশ ও দূর্বাঘাস পোয়েসি গোত্রের অন্তর্ভুক্ত; জবা মালভেসি গোত্রের উদ্ভিদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "পোয়েসি/ একবীজপত্রী গোত্রের অন্তর্ভুক্ত → ধান, গম, আখ, ভুট্টা (Zea mays), যব, বাঁশ, দূর্বাঘাস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_84",
+      "type": "single",
+      "question": "রক্তপাত বন্ধ ও ক্ষত নিরাময়ে ভেষজ হিসেবে নিচের কোন উদ্ভিদটি ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Oryza sativa",
+        "b": "Cynodon dactylon",
+        "c": "Triticum aestivum",
+        "d": "Gossypium herbaceum"
+      },
+      "answer": "b",
+      "explanation": "Cynodon dactylon (দূর্বাঘাস) রক্তপাত বন্ধ ও ক্ষত নিরাময়ে ভেষজ হিসেবে ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "রক্তপাত বন্ধ ও ক্ষত নিরাময়ে ভেষজ হিসেবে ব্যবহার করা হয় → Cynodon dactylon.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_85",
+      "type": "single",
+      "question": "কোন গোত্রের উদ্ভিদের পরাগরেণু বৃহৎ এবং কণ্টকিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Poaceae",
+        "b": "Cyperaceae",
+        "c": "Malvaceae",
+        "d": "Asteraceae"
+      },
+      "answer": "c",
+      "explanation": "Malvaceae গোত্রের উদ্ভিদের পরাগরেণু বৃহৎ এবং কণ্টকিত হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "পরাগরেণু বৃহৎ এবং কণ্টকিত → Malvaceae গোত্রের উদ্ভিদের।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_86",
+      "type": "single",
+      "question": "দ্বিবীজপত্রী উদ্ভিদের পুষ্প সাধারণত কোন ধরনের হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মনোমেরাস বা ডাইমেরাস",
+        "b": "ডাইমেরাস বা ট্রাইমেরাস",
+        "c": "ট্রাইমেরাস বা হেক্সামেরাস",
+        "d": "টেট্রামেরাস বা পেন্টামেরাস"
+      },
+      "answer": "d",
+      "explanation": "দ্বিবীজপত্রী উদ্ভিদের পুষ্প টেট্রামেরাস বা পেন্টামেরাস হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "দ্বিবীজপত্রী উদ্ভিদের পুষ্প → টেট্রামেরাস বা পেন্টামেরাস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_87",
+      "type": "single",
+      "question": "Malvaceae গোত্রের সবচেয়ে বড় গণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Hibiscus",
+        "b": "Gossypium",
+        "c": "Abelmoschus",
+        "d": "Thespesia"
+      },
+      "answer": "a",
+      "explanation": "Malvaceae গোত্রের সবচেয়ে বড় গণ হলো Hibiscus।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "Malvaceae গোত্রের সবচেয়ে বড় গণ হলো → Hibiscus.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_88",
+      "type": "single",
+      "question": "Malvaceae গোত্রের পুষ্পবিন্যাস কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পাইকলেট",
+        "b": "সাইমোস",
+        "c": "ক্যাপিচুলাম",
+        "d": "স্প্যাডিক্স"
+      },
+      "answer": "b",
+      "explanation": "Malvaceae গোত্রের পুষ্পবিন্যাস হলো সাইমোস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "Malvaceae গোত্রের পুষ্পবিন্যাস হলো → সাইমোস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_89",
+      "type": "single",
+      "question": "Malvaceae গোত্রের বৃতির এস্টিভেশন কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টুইস্টেড",
+        "b": "ইমব্রিকেট",
+        "c": "ভালভেট",
+        "d": "ভেকসিলারি"
+      },
+      "answer": "c",
+      "explanation": "Malvaceae গোত্রের বৃতির এস্টিভেশন হলো ভালভেট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "Malvaceae গোত্রের বৃতির এস্টিভেশন হলো → ভালভেট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_90",
+      "type": "single",
+      "question": "Malvaceae গোত্রের অমরাবিন্যাস কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মূলীয়",
+        "b": "গাত্রীয়",
+        "c": "একপ্রান্তীয়",
+        "d": "অক্ষীয়"
+      },
+      "answer": "d",
+      "explanation": "Malvaceae গোত্রের অমরাবিন্যাস অক্ষীয় ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "Malvaceae গোত্রের অমরাবিন্যাস কোন ধরনের → অক্ষীয়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_91",
+      "type": "single",
+      "question": "লৌহ থাকায় কোনটি নিয়মিত খেলে শারীরিক দুর্বলতা দূর হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "H. rosa-sinensis (জবা)",
+        "b": "A. esculentus (ঢেঁড়স)",
+        "c": "G. herbaceum (কার্পাস তুলা)",
+        "d": "C. dactylon (দূর্বাঘাস)"
+      },
+      "answer": "b",
+      "explanation": "A. esculentus (ঢেঁড়স)-এ লৌহ থাকায় এটি নিয়মিত খেলে শারীরিক দুর্বলতা দূর হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "লৌহ থাকায় নিয়মিত খেলে শারীরিক দুর্বলতা দূর হয় → A. esculentus (ঢেঁড়স)।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_92",
+      "type": "single",
+      "question": "অর্শ ও রক্ত আমাশয় রোগে নিচের কোন উদ্ভিদটি উপকারী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "A. esculentus (ঢেঁড়স)",
+        "b": "C. dactylon (দূর্বাঘাস)",
+        "c": "H. rosa-sinensis (জবা)",
+        "d": "G. herbaceum (কার্পাস তুলা)"
+      },
+      "answer": "c",
+      "explanation": "H. rosa-sinensis (জবা) অর্শ ও রক্ত আমাশয় রোগে উপকারী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "অর্শ ও রক্ত আমাশয় রোগে উপকারি → H. rosa-sinensis (জবা)।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_93",
+      "type": "single",
+      "question": "টেক্সটাইল শিল্পের প্রধান কাঁচামাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কার্পাস",
+        "b": "পাট",
+        "c": "বাঁশ",
+        "d": "কেনাফ"
+      },
+      "answer": "a",
+      "explanation": "কার্পাস (কার্পাস তুলা) টেক্সটাইল শিল্পের প্রধান কাঁচামাল হিসেবে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "টেক্সটাইল শিল্পের প্রধান কাঁচামাল → কার্পাস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_94",
+      "type": "single",
+      "question": "বিবর্তন ধারা অনুযায়ী দ্বিবীজপত্রী উদ্ভিদের সর্বশেষ গোত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Malvaceae",
+        "b": "Poaceae",
+        "c": "Cyperaceae",
+        "d": "Asteraceae"
+      },
+      "answer": "d",
+      "explanation": "বিবর্তন ধারা অনুযায়ী Asteraceae হলো দ্বিবীজপত্রী উদ্ভিদের সর্বশেষ গোত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "বিবর্তন ধারা অনুযায়ী দ্বিবীজপত্রী উদ্ভিদের সর্বশেষ গোত্র → Asteraceae.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_95",
+      "type": "single",
+      "question": "ত্রিপক্ষল যৌগিক পাতা দেখা যায় কোন উদ্ভিদে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গোলাপ",
+        "b": "সজিনা",
+        "c": "জবা",
+        "d": "নিম"
+      },
+      "answer": "b",
+      "explanation": "সজিনা উদ্ভিদে ত্রিপক্ষল যৌগিক পাতা দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "ত্রিপক্ষল যৌগিক পাতার উদাহরণ → সজিনা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_96",
+      "type": "single",
+      "question": "পাতায় বোঁটা না থাকলে সেই পাতাকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেটিওলেট",
+        "b": "স্টিপিউলেট",
+        "c": "সেসাইল",
+        "d": "ভ্যাজিনেট"
+      },
+      "answer": "c",
+      "explanation": "পাতায় বোঁটা অনুপস্থিত থাকলে তাকে সেসাইল (বোঁটাবিহীন) পাতা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "পাতায় বোঁটা না থাকলে তাকে বলে → সেসাইল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_97",
+      "type": "single",
+      "question": "আবৃতবীজী উদ্ভিদের সস্যকলা (এন্ডোস্পার্ম) কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রিপ্লয়েড",
+        "b": "হ্যাপ্লয়েড",
+        "c": "ডিপ্লয়েড",
+        "d": "টেট্রাপ্লয়েড"
+      },
+      "answer": "a",
+      "explanation": "আবৃতবীজী উদ্ভিদের সস্যকলা ট্রিপ্লয়েড (3n) প্রকৃতির হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "আবৃতবীজী উদ্ভিদের সস্যকলা → ট্রিপ্লয়েড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_98",
+      "type": "single",
+      "question": "'লিগিউম' নিচের কোনটির একটি ধরন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পুষ্পবিন্যাস",
+        "b": "অমরাবিন্যাস",
+        "c": "পুষ্পপত্রবিন্যাস",
+        "d": "ফল"
+      },
+      "answer": "d",
+      "explanation": "লিগিউম হলো এক ধরনের ফল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "লিগিউম হলো → এক ধরনের ফল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_99",
+      "type": "single",
+      "question": "নিয়ত বর্ধনশীল মঞ্জুরিদণ্ডযুক্ত পুষ্পমঞ্জুরি দেখা যায় কোন উদ্ভিদে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধান",
+        "b": "জবা",
+        "c": "সূর্যমুখী",
+        "d": "সরিষা"
+      },
+      "answer": "b",
+      "explanation": "জবা উদ্ভিদে নিয়ত বর্ধনশীল মঞ্জুরিদণ্ডযুক্ত (সাইমোস) পুষ্পমঞ্জুরি দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "নিয়ত বর্ধনশীল মঞ্জুরিদণ্ডযুক্ত পুষ্পমঞ্জুরি দেখা যায় → জবা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_100",
+      "type": "multiple_completion",
+      "question": "ক্যাপসুল জাতীয় ফল দেখা যায়—",
+      "statements": [
+        "i. ঢেঁড়সে",
+        "ii. ধুতুরায়",
+        "iii. পাটে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ঢেঁড়স, ধুতুরা এবং পাট — এই তিনটি উদ্ভিদেই ক্যাপসুল জাতীয় ফল দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "ক্যাপসুল জাতীয় ফল দেখা যায় → ঢেঁড়স, ধুতুরা, পাট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_101",
+      "type": "multiple_completion",
+      "question": "যৌগিক ফলের উদাহরণ হলো—",
+      "statements": [
+        "i. কাঁঠাল",
+        "ii. আনারস",
+        "iii. আম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "কাঁঠাল ও আনারস হলো যৌগিক ফল; অন্যদিকে আম প্রকৃত সরল ফল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "যৌগিক ফল → কাঁঠাল, আনারস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_102",
+      "type": "multiple_completion",
+      "question": "Malvaceae গোত্রভুক্ত উদ্ভিদ হলো—",
+      "statements": [
+        "i. কার্পাস তুলা",
+        "ii. দূর্বাঘাস",
+        "iii. স্থলপদ্ম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কার্পাস তুলা, ঢেঁড়স, জবা ও স্থলপদ্ম Malvaceae গোত্রের উদ্ভিদ; দূর্বাঘাস Poaceae গোত্রের অন্তর্ভুক্ত।",
+      "exam_tags": [
+        "MAT: 24-25",
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "মালভেসি গোত্রের উদ্ভিদ → কার্পাস তুলা [MAT: 24-25], ঢেঁড়স [DAT: 21-22], জবা, স্থলপদ্ম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_103",
+      "type": "multiple_completion",
+      "question": "Malvaceae গোত্রের পরাগধানী ও পরাগরেণুর বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. পরাগধানী একপ্রকোষ্ঠী",
+        "ii. পরাগধানী বৃক্কাকার",
+        "iii. পরাগরেণু কণ্টকিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "Malvaceae গোত্রের উদ্ভিদের পরাগধানী একপ্রকোষ্ঠী ও বৃক্কাকার এবং পরাগরেণু কণ্টকিত হয়।",
+      "exam_tags": [
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "মালভেসি গোত্রের পরাগধানী ও পরাগরেণুর বৈশিষ্ট্য → পরাগধানী একপ্রকোষ্ঠী, বৃক্কাকার এবং পরাগরেণু কণ্টকিত। [MAT: 12-13]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_104",
+      "type": "single",
+      "question": "ধানের পরাগধানী কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃক্কাকার",
+        "b": "আয়তাকার",
+        "c": "সর্বমুখ",
+        "d": "পাদলগ্ন"
+      },
+      "answer": "c",
+      "explanation": "ধানের (Poaceae গোত্রের) পরাগধানী সর্বমুখ ধরনের হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "ধানের পরাগধানী → সর্বমুখ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_105",
+      "type": "single",
+      "question": "ধানের বৈজ্ঞানিক নাম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Oryza sativa",
+        "b": "Triticum aestivum",
+        "c": "Zea mays",
+        "d": "Cynodon dactylon"
+      },
+      "answer": "a",
+      "explanation": "ধানের বৈজ্ঞানিক নাম Oryza sativa।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "ধানের বৈজ্ঞানিক নাম → Oryza sativa.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_106",
+      "type": "single",
+      "question": "ধানে শূন্য গ্লুমের সংখ্যা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ টি",
+        "b": "২ টি",
+        "c": "৩ টি",
+        "d": "৪ টি"
+      },
+      "answer": "b",
+      "explanation": "ধানের স্পাইকলেটে ২ টি শূন্য গ্লুম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "ধানে শূন্য গ্লুম → ২ টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_107",
+      "type": "single",
+      "question": "ধান গাছের ১টি পুষ্পে কয়টি পুংকেশর থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ টি",
+        "b": "৩ টি",
+        "c": "৫ টি",
+        "d": "৬ টি"
+      },
+      "answer": "d",
+      "explanation": "ধান গাছের প্রতিটি পুষ্পে ৬ টি পুংকেশর থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "ধান গাছের ১টি পুষ্পে পুংকেশর থাকে → ৬ টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_108",
+      "type": "single",
+      "question": "বাংলাদেশে কত প্রজাতির বাঁশ পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫ প্রজাতির",
+        "b": "১৮ প্রজাতির",
+        "c": "২৮ প্রজাতির",
+        "d": "৩৮ প্রজাতির"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশে ২৮ প্রজাতির বাঁশ পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "বাংলাদেশে বাঁশ পাওয়া যায় → ২৮ প্রজাতির।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_109",
+      "type": "single",
+      "question": "Poaceae গোত্রের উদ্ভিদে কোন ধরনের অমরাবিন্যাস দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মূলীয়",
+        "b": "অক্ষীয়",
+        "c": "প্রান্তীয়",
+        "d": "গাত্রীয়"
+      },
+      "answer": "a",
+      "explanation": "Poaceae গোত্রের উদ্ভিদের অমরাবিন্যাস মূলীয় (বেসাল) ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "Poaceae গোত্রের অমরাবিন্যাস → মূলীয়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_110",
+      "type": "single",
+      "question": "Poaceae গোত্রের (ধানের) পুষ্পবিন্যাস কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যাপিচুলাম",
+        "b": "স্প্যাডিক্স",
+        "c": "সাইমোস",
+        "d": "স্পাইকলেট"
+      },
+      "answer": "d",
+      "explanation": "Poaceae গোত্র তথা ধানের পুষ্পবিন্যাস স্পাইকলেট ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "Poaceae গোত্রের/ধানের পুষ্পবিন্যাস → স্পাইকলেট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_111",
+      "type": "multiple_completion",
+      "question": "এপিক্যাল বা শীর্ষক অমরাবিন্যাস দেখা যায়—",
+      "statements": [
+        "i. সূর্যমুখীতে",
+        "ii. ধনিয়ায়",
+        "iii. ক্রোটনে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "লাল পাতা, ধনিয়া ও ক্রোটনে এপিক্যাল/শীর্ষক অমরাবিন্যাস দেখা যায়; সূর্যমুখীতে মূলীয় অমরাবিন্যাস থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "এপিক্যাল/শীর্ষক অমরা বিন্যাসের উদাহরণ → লাল পাতা, ধনিয়া, ক্রোটন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_112",
+      "type": "single",
+      "question": "Poaceae গোত্রের উদ্ভিদের ফল কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যাপসুল",
+        "b": "ক্যারিঅপসিস",
+        "c": "বেরি",
+        "d": "লোমেন্টাম"
+      },
+      "answer": "b",
+      "explanation": "Poaceae গোত্রের ফল ক্যারিঅপসিস প্রকৃতির হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "Poaceae গোত্রের ফল → ক্যারিঅপসিস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_113",
+      "type": "single",
+      "question": "নিচের কোনটিকে 'ঘাস গোত্র' বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Malvaceae",
+        "b": "Cyperaceae",
+        "c": "Poaceae",
+        "d": "Asteraceae"
+      },
+      "answer": "c",
+      "explanation": "পোয়েসি (Poaceae) গোত্রকে ঘাস গোত্র বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "ঘাস গোত্র বলা হয় → পোয়েসি (Poaceae)।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_114",
+      "type": "multiple_completion",
+      "question": "Poaceae গোত্রের শনাক্তকারী বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. সর্বমুখ পরাগধানী ও পালকের ন্যায় গর্ভমুণ্ড",
+        "ii. ক্যারিঅপসিস ফল ও মূলীয় অমরাবিন্যাস",
+        "iii. কণ্টকিত পরাগরেণু ও অক্ষীয় অমরাবিন্যাস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সর্বমুখ পরাগধানী, পালকের ন্যায় গর্ভমুণ্ড, ক্যারিঅপসিস ফল, মূলীয় অমরাবিন্যাস ও স্পাইকলেট পুষ্পবিন্যাস Poaceae গোত্রের শনাক্তকারী বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "সর্বমুখ পরাগধানী, পালকের ন্যায় গর্ভমুণ্ড, ক্যারিঅপসিস ফল, মূলীয় অমরাবিন্যাস, স্পাইকলেট পুষ্পবিন্যাস যে গোত্রের শনাক্তকারী বৈশিষ্ট্য → Poaceae.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_115",
+      "type": "multiple_completion",
+      "question": "জবা ফুলের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. উপপত্রমুক্ত",
+        "ii. পরাগরেণু বৃহৎ ও কণ্টকিত",
+        "iii. বৃক্কাকার ও একপ্রকোষ্ঠ পরাগধানী"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "উপপত্রমুক্ত, পরাগরেণু বৃহৎ ও কণ্টকিত এবং বৃক্কাকার ও একপ্রকোষ্ঠ পরাগধানী জবা ফুলের বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "জবা ফুলের বৈশিষ্ট্য → উপপত্রমুক্ত, পরাগরেণু বৃহৎ ও কণ্টকিত, বৃক্কাকার ও একপ্রকোষ্ঠ পরাগধানী।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_116",
+      "type": "single",
+      "question": "নিচের কোন নগ্নবীজী উদ্ভিদে দ্বিনিষেক ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ephedra",
+        "b": "Cycas",
+        "c": "Pinus",
+        "d": "Sequoia"
+      },
+      "answer": "a",
+      "explanation": "Ephedra নগ্নবীজী উদ্ভিদ হওয়া সত্ত্বেও এতে ব্যতিক্রমীভাবে দ্বিনিষেক ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "নগ্নবীজী কিন্তু দ্বিনিষেক ঘটে → Ephedra.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_117",
+      "type": "single",
+      "question": "কার্পাস তুলার বৈজ্ঞানিক নাম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Hibiscus rosa-sinensis",
+        "b": "Gossypium herbaceum",
+        "c": "Abelmoschus esculentus",
+        "d": "Thespesia populnea"
+      },
+      "answer": "b",
+      "explanation": "কার্পাস তুলার বৈজ্ঞানিক নাম Gossypium herbaceum।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "কার্পাস তুলার বৈজ্ঞানিক নাম → Gossypium herbaceum.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_118",
+      "type": "multiple_completion",
+      "question": "Malvaceae গোত্রের শনাক্তকারী বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. উদ্ভিদের কচি অংশ মিউসিলেজপূর্ণ",
+        "ii. পুষ্পবিন্যাস স্পাইকলেট ধরনের",
+        "iii. পুষ্প একক ও উপবৃতিযুক্ত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "উদ্ভিদের কচি অংশ মিউসিলেজপূর্ণ এবং পুষ্প একক ও উপবৃতিযুক্ত হওয়া Malvaceae গোত্রের শনাক্তকারী বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "Malvaceae গোত্রের শনাক্তকারী বৈশিষ্ট্য → উদ্ভিদের কচি অংশ মিউসিলেজপূর্ণ, পুষ্প একক ও উপবৃতিযুক্ত।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_119",
+      "type": "single",
+      "question": "Poaceae গোত্রটি নিচের কোন শ্রেণির অন্তর্ভুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Magnoliopsida",
+        "b": "Cycadopsida",
+        "c": "Gnetopsida",
+        "d": "Liliopsida"
+      },
+      "answer": "d",
+      "explanation": "Poaceae গোত্রটি একবীজপত্রী তথা Liliopsida শ্রেণিভুক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "Poaceae গোত্রটি → Liliopsida শ্রেণিভুক্ত।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_120",
+      "type": "multiple_completion",
+      "question": "Poaceae গোত্রের কাণ্ডের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. কাণ্ড তিন কোণবিশিষ্ট হয়ে থাকে",
+        "ii. কাণ্ড নলাকার ও অধিকাংশ গণে মধ্যপর্ব ফাঁপা (culm)",
+        "iii. Saccharum ও Zea গণদ্বয়ে কাণ্ড তেমন ফাঁপা থাকে না"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "Poaceae গোত্রের কাণ্ড নলাকার ও অধিকাংশ গণে মধ্যপর্ব ফাঁপা (culm), তবে Saccharum (ইক্ষু) ও Zea (ভুট্টা) গণে কাণ্ড তেমন ফাঁপা থাকে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "Poaceae গোত্রের কাণ্ড → নলাকার, অধিকাংশ গণে মধ্যপর্ব ফাঁপা (এ ধরনের কাণ্ডকে সাধারণত culm বলা হয়); Saccharum ও Zea (ইক্ষু এবং ভুট্টা) গণদ্বয়ে কাণ্ড তেমন ফাঁপা থাকে না।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_121",
+      "type": "single",
+      "question": "বাংলাদেশে ঘাস গোত্রের কতটি গণ শনাক্ত করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১১৩টি",
+        "b": "৮৩টি",
+        "c": "২৮৫টি",
+        "d": "৩৮০টি"
+      },
+      "answer": "a",
+      "explanation": "বাংলাদেশে ঘাস গোত্রের (Poaceae) ১১৩টি গণ শনাক্ত করা হয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "বাংলাদেশে ঘাস গোত্রের গণ শনাক্ত করা হয়েছে → ১১৩টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_122",
+      "type": "single",
+      "question": "চট্টগ্রামের পাহাড়ি অঞ্চলে প্রাকৃতিক পরিবেশে জন্মায় কোন প্রজাতিটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cycas revoluta",
+        "b": "Cycas circinalis",
+        "c": "Cycas pectinata",
+        "d": "Ginkgo biloba"
+      },
+      "answer": "c",
+      "explanation": "Cycas pectinata চট্টগ্রামের পাহাড়ি অঞ্চলে প্রাকৃতিক পরিবেশে জন্মায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "চট্টগ্রামের পাহাড়ি অঞ্চলে প্রাকৃতিক পরিবেশে জন্মায় → Cycas pectinata.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_123",
+      "type": "single",
+      "question": "Cycas-এর ডিম্বাণু কোনটি থেকে সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইক্রোস্পোরোফিল",
+        "b": "আর্কিগোনিয়াম",
+        "c": "সোরাস",
+        "d": "অ্যান্থেরিডিয়াম"
+      },
+      "answer": "b",
+      "explanation": "Cycas-এর ডিম্বাণু আর্কিগোনিয়াম থেকে সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "Cycas-এর ডিম্বাণু সৃষ্টি হয় → আর্কিগোনিয়াম থেকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_124",
+      "type": "single",
+      "question": "আবৃতবীজী উদ্ভিদের সাথে অধিকতর ঘনিষ্ঠ নগ্নবীজী উদ্ভিদগোষ্ঠী কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cycadophyta",
+        "b": "Coniferophyta",
+        "c": "Ginkgophyta",
+        "d": "Gnetophyta"
+      },
+      "answer": "d",
+      "explanation": "Gnetophyta গোষ্ঠীর নগ্নবীজী উদ্ভিদগুলো আবৃতবীজী উদ্ভিদের সাথে অধিকতর ঘনিষ্ঠ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 21,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "আবৃতবীজী উদ্ভিদের সাথে অধিকতর ঘনিষ্ঠ নগ্নবীজী উদ্ভিদ → Gnetophyta.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_125",
+      "type": "single",
+      "question": "পৃথিবীর সবচেয়ে উঁচু ও বড় উদ্ভিদ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোস্ট রেডউড",
+        "b": "ব্রিসলকোন পাইন",
+        "c": "সাইকাস",
+        "d": "ইউক্যালিপটাস"
+      },
+      "answer": "a",
+      "explanation": "কোস্ট রেডউড পৃথিবীর সবচেয়ে উঁচু ও বড় উদ্ভিদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "পৃথিবীর সবচেয়ে উঁচু ও বড় উদ্ভিদ → কোস্ট রেডউড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_126",
+      "type": "single",
+      "question": "পৃথিবীর সবচেয়ে প্রাচীন বীজযুক্ত উদ্ভিদ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cycas pectinata",
+        "b": "Pinus roxburghii",
+        "c": "Ginkgo biloba",
+        "d": "Ephedra"
+      },
+      "answer": "c",
+      "explanation": "Ginkgo biloba পৃথিবীর সবচেয়ে প্রাচীন বীজযুক্ত উদ্ভিদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "পৃথিবীর সবচেয়ে প্রাচীন বীজযুক্ত উদ্ভিদ → Ginkgo biloba.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_127",
+      "type": "single",
+      "question": "সাইকাস উদ্ভিদের ব্যাপক বিস্তৃতি ঘটেছিল কোন যুগে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডেভোনিয়ান যুগে",
+        "b": "মেসোজয়িক যুগে",
+        "c": "প্যালিওজয়িক যুগে",
+        "d": "সিনোজয়িক যুগে"
+      },
+      "answer": "b",
+      "explanation": "সাইকাস উদ্ভিদের ব্যাপক বিস্তৃতি ঘটেছিল মেসোজয়িক যুগে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "সাইকাস উদ্ভিদের ব্যাপক বিস্তৃতি ঘটেছিলো → মেসোজয়িক যুগে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_128",
+      "type": "single",
+      "question": "Cycas-এর পুংস্ট্রোবিলাসের দৈর্ঘ্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রায় ১০ সেমি",
+        "b": "প্রায় ২০ সেমি",
+        "c": "প্রায় ৩০ সেমি",
+        "d": "প্রায় ৫০ সেমি"
+      },
+      "answer": "d",
+      "explanation": "Cycas-এর পুংস্ট্রোবিলাসের দৈর্ঘ্য প্রায় ৫০ সেমি হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "Cycas-এর পুংস্ট্রোবিলাস এর দৈর্ঘ্য → প্রায় ৫০ সেমি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_129",
+      "type": "single",
+      "question": "নিয়মিত সাইকাস উদ্ভূত স্টার্চ খাদ্য হিসেবে গ্রহণ করলে কোন স্নায়বিক রোগ হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাইটিকো বডিগ",
+        "b": "আলঝেইমার",
+        "c": "এপিলেপ্সি",
+        "d": "মায়াস্থেনিয়া গ্রাভিস"
+      },
+      "answer": "a",
+      "explanation": "নিয়মিত সাইকাস উদ্ভূত স্টার্চ খাদ্য হিসেবে গ্রহণ করলে লাইটিকো বডিগ নামক স্নায়বিক রোগ হয়, যার লক্ষণ অনেকটা পারকিনসন রোগের লক্ষণের মতো।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "নিয়মিত সাইকাস উদ্ভূত স্টার্চকে খাদ্য হিসেবে গ্রহণ করলে যে রোগ হয় → লাইটিকো বডিগ নামক স্নায়বিক রোগ (লক্ষণ অনেকটা পারকিনসন রোগের লক্ষণের মতো)।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_130",
+      "type": "single",
+      "question": "Cycas-এর মাইক্রোস্পোরোফিল কোন আকৃতির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাটিমাকৃতির",
+        "b": "বৃক্কাকার",
+        "c": "কীলকাকার",
+        "d": "আয়তাকার"
+      },
+      "answer": "c",
+      "explanation": "Cycas-এর মাইক্রোস্পোরোফিল কীলকাকার হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "Cycas এর মাইক্রোস্পোরোফিল → কীলকাকার।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_131",
+      "type": "single",
+      "question": "Cycas-এর কোরালয়েড মূলে বিদ্যমান সায়ানোব্যাকটেরিয়া কোন অ্যামিনো এসিড উৎপাদন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্লাইসিন ও অ্যালানিন",
+        "b": "অ্যাসপ্যারাজিন ও সাইট্রুলিন",
+        "c": "ভ্যালিন ও লিউসিন",
+        "d": "লাইসিন ও আর্জিনিন"
+      },
+      "answer": "b",
+      "explanation": "Cycas-এর কোরালয়েড মূলে বিদ্যমান সায়ানোব্যাকটেরিয়া অ্যাসপ্যারাজিন ও সাইট্রুলিন নামক অ্যামিনো এসিড উৎপাদন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "Cycas এর কোরালয়েড মূলে বিদ্যমান সায়ানোব্যাকটেরিয়া উৎপাদন করে → অ্যাসপ্যারাজিন ও সাইট্রুলিন নামক অ্যামিনো এসিড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_132",
+      "type": "multiple_completion",
+      "question": "প্যারাইটাল বা বহুপ্রান্তীয় প্লাসেন্টেশনের উদাহরণ হলো—",
+      "statements": [
+        "i. লাউ",
+        "ii. শশা",
+        "iii. শাপলা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "লাউ, শশা ও সরিষায় প্যারাইটাল/বহুপ্রান্তীয় প্লাসেন্টেশন দেখা যায়; শাপলায় গাত্রীয় প্লাসেন্টেশন থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "প্যারাইটাল/বহুপ্রান্তীয় প্লাসেন্টেশনের উদাহরণ → লাউ, শশা, সরিষা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_133",
+      "type": "single",
+      "question": "নিচের কোন জোড়া উদ্ভিদে কন্দাল মূল দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মূলা, গাজর",
+        "b": "আদা, হলুদ",
+        "c": "পেঁয়াজ, রসুন",
+        "d": "সন্ধ্যামালতি, মিষ্টি আলু"
+      },
+      "answer": "d",
+      "explanation": "সন্ধ্যামালতি ও মিষ্টি আলু কন্দাল মূলের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "কন্দাল মূলের উদাহরণ → সন্ধ্যামালতি, মিষ্টি আলু।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_134",
+      "type": "single",
+      "question": "ক্যাটকিন পুষ্পবিন্যাস নিচের কোন উদ্ভিদে দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুক্তাঝুরি",
+        "b": "সূর্যমুখী",
+        "c": "গাজর",
+        "d": "কালকাসুন্দা"
+      },
+      "answer": "a",
+      "explanation": "মুক্তাঝুরি উদ্ভিদে ক্যাটকিন পুষ্পবিন্যাস দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৩৪",
+        "raw_fact": "ক্যাটকিন পুষ্পবিন্যাসের উদাহরণ → মুক্তাঝুরি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_135",
+      "type": "single",
+      "question": "ভুঁইআকড়া উদ্ভিদের পুষ্পপত্রবিন্যাস কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভালভেট",
+        "b": "ইমব্রিকেট",
+        "c": "কনভ্যুলুট",
+        "d": "ভেকসিলারি"
+      },
+      "answer": "c",
+      "explanation": "ভুঁইআকড়ার পুষ্পপত্রবিন্যাস কনভ্যুলুট ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৩৫",
+        "raw_fact": "ভুঁইআকড়ার পুষ্পপত্রবিন্যাস → কনভ্যুলুট।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_136",
+      "type": "single",
+      "question": "লোমেন্টাম জাতীয় ফল দেখা যায় নিচের কোন উদ্ভিদগুলোতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কলা, টমেটো",
+        "b": "বাবলা, লজ্জাবতী",
+        "c": "কাঁঠাল, আনারস",
+        "d": "ঢেঁড়স, পাট"
+      },
+      "answer": "b",
+      "explanation": "বাবলা ও লজ্জাবতী লোমেন্টাম ফলের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৩৬",
+        "raw_fact": "লোমেন্টাম ফলের উদাহরণ → বাবলা, লজ্জাবতী।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_137",
+      "type": "single",
+      "question": "সরস, অবিদারী ও বহুপ্রকোষ্ঠবিশিষ্ট ফলকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যারিঅপসিস",
+        "b": "ক্যাপসুল",
+        "c": "লিগিউম",
+        "d": "হেসপেরিডিয়াম"
+      },
+      "answer": "d",
+      "explanation": "সরস, অবিদারী ও বহুপ্রকোষ্ঠবিশিষ্ট ফলকে হেসপেরিডিয়াম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৩৭",
+        "raw_fact": "সরস অবিদারী বহুপ্রকোষ্ঠবিশিষ্ট ফল → হেসপেরিডিয়াম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_138",
+      "type": "single",
+      "question": "মাটির উপর পড়ে থাকা থানকুনি উদ্ভিদের দুর্বল কাণ্ডকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টোলন",
+        "b": "রাইজোম",
+        "c": "বাল্ব",
+        "d": "টিউবার"
+      },
+      "answer": "a",
+      "explanation": "মাটির উপর পড়ে থাকা থানকুনি উদ্ভিদের দুর্বল কাণ্ডকে স্টোলন বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৩৮",
+        "raw_fact": "মাটির উপর পরে থাকা থানকুনি উদ্ভিদের দুর্বল কাণ্ড → স্টোলন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_139",
+      "type": "single",
+      "question": "গাজরের পুষ্পবিন্যাস কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Corymb",
+        "b": "Capitulum",
+        "c": "Umbel",
+        "d": "Spadix"
+      },
+      "answer": "c",
+      "explanation": "গাজরের পুষ্পবিন্যাস Umbel ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৩৯",
+        "raw_fact": "গাজরের পুষ্পবিন্যাস → Umbel.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_140",
+      "type": "single",
+      "question": "Corymb পুষ্পবিন্যাস দেখা যায় কোন উদ্ভিদে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুক্তাঝুরি",
+        "b": "কালকাসুন্দা",
+        "c": "সূর্যমুখী",
+        "d": "গাজর"
+      },
+      "answer": "b",
+      "explanation": "কালকাসুন্দা Corymb পুষ্পবিন্যাসের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৪০",
+        "raw_fact": "Corymb-পুষ্পবিন্যাসের উদাহরণ → কালকাসুন্দা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_141",
+      "type": "single",
+      "question": "মানুষের তৃতীয় প্রধান খাদ্যশস্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Oryza sativa",
+        "b": "Triticum aestivum",
+        "c": "Hordeum vulgare",
+        "d": "Zea mays"
+      },
+      "answer": "d",
+      "explanation": "Zea mays (ভুট্টা) মানুষের তৃতীয় প্রধান খাদ্যশস্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৪১",
+        "raw_fact": "মানুষের তৃতীয় প্রধান খাদ্যশস্য → Zea mays.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_142",
+      "type": "single",
+      "question": "জবা ফুলের স্ত্রীকেশরের সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাঁচ",
+        "b": "দুই",
+        "c": "তিন",
+        "d": "ছয়"
+      },
+      "answer": "a",
+      "explanation": "জবা ফুলের স্ত্রীকেশরের সংখ্যা পাঁচটি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৪২",
+        "raw_fact": "জবা ফুলের স্ত্রী কেশরের সংখ্যা → পাঁচ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_143",
+      "type": "single",
+      "question": "ঢাকাইয়া মসলিন কাপড় কী দিয়ে তৈরি করা হতো?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাট তন্তু",
+        "b": "রেশম সুতা",
+        "c": "কার্পাস তুলা",
+        "d": "শিমুল তুলা"
+      },
+      "answer": "c",
+      "explanation": "ঢাকাইয়া মসলিন কাপড় কার্পাস তুলা দিয়ে তৈরি করা হতো।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৪৩",
+        "raw_fact": "ঢাকাইয়া মসলিন কাপড় তৈরি করা হতো → কার্পাস তুলা দিয়ে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_144",
+      "type": "single",
+      "question": "ঐতিহ্যগতভাবে নিচের কোন উদ্ভিদের পাতা ও মূল ওষুধি হিসেবে ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থলপদ্ম",
+        "b": "বন ওকড়া",
+        "c": "পরশ পিপুল",
+        "d": "কালকাসুন্দা"
+      },
+      "answer": "b",
+      "explanation": "ঐতিহ্যগতভাবে বন ওকড়া উদ্ভিদের পাতা ও মূল ওষুধি হিসেবে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৪৪",
+        "raw_fact": "ঐতিহ্যগতভাবে যে উদ্ভিদের পাতা ও মূল ওষুধি হিসেবে ব্যবহৃত হয় → বন ওকড়া।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_145",
+      "type": "single",
+      "question": "নিচের কোন জোড়া উদ্ভিদে বহুপ্রতিসম পুষ্প দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শিম, মটরশুঁটি",
+        "b": "অপরাজিতা, মটরশুঁটি",
+        "c": "কলাবতী, শিম",
+        "d": "জবা, ধুতুরা"
+      },
+      "answer": "d",
+      "explanation": "জবা ও ধুতুরা বহুপ্রতিসম পুষ্পের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৪৫",
+        "raw_fact": "বহুপ্রতিসম পুষ্পের উদাহরণ → জবা, ধুতুরা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_146",
+      "type": "single",
+      "question": "জীবন্ত উদ্ভিদের মধ্যে সবচেয়ে প্রাচীন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেডউড",
+        "b": "ইউক্যালিপটাস",
+        "c": "সাইকাস",
+        "d": "ইফেড্রা"
+      },
+      "answer": "a",
+      "explanation": "জীবন্ত উদ্ভিদের মধ্যে রেডউড সবচেয়ে প্রাচীন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৪৬",
+        "raw_fact": "জীবন্ত উদ্ভিদের মধ্যে সবচেয়ে প্রাচীন → রেডউড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_147",
+      "type": "single",
+      "question": "পৃথিবীতে বর্তমানে জিমনোস্পার্মের প্রজাতির সংখ্যা কতটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮৩-১১৫ টি",
+        "b": "২৮৫-৩৮০ টি",
+        "c": "৬৫০-৭২১ টি",
+        "d": "৮৫০-৯২০ টি"
+      },
+      "answer": "c",
+      "explanation": "পৃথিবীতে বর্তমানে জিমনোস্পার্মের ৬৫০-৭২১ টি প্রজাতি রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৪৭",
+        "raw_fact": "পৃথিবীতে বর্তমানে জিমনোস্পার্ম-এর প্রজাতি আছে → ৬৫০-৭২১ টি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_148",
+      "type": "multiple_completion",
+      "question": "রেল লাইনের স্লিপার তৈরিতে যেসব উদ্ভিদের কাঠ ব্যবহার করা হয়—",
+      "statements": [
+        "i. Cedrus",
+        "ii. Pinus",
+        "iii. Abies"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "Cedrus, Pinus ও Abies উদ্ভিদের কাঠ রেল লাইনের স্লিপার তৈরিতে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৪৮",
+        "raw_fact": "রেল লাইনের স্লিপার তৈরিতে যে যে উদ্ভিদের কাঠ ব্যবহার করা হয় → Cedrus, Pinus, Abies.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_149",
+      "type": "single",
+      "question": "গনোরিয়া রোগের চিকিৎসায় ব্যবহৃত নগ্নবীজী উদ্ভিদ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "C. circinalis",
+        "b": "P. roxburghii",
+        "c": "C. revoluta",
+        "d": "P. insularis"
+      },
+      "answer": "b",
+      "explanation": "P. roxburghii নগ্নবীজী উদ্ভিদটি গনোরিয়া রোগের চিকিৎসায় ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৪৯",
+        "raw_fact": "গনোরিয়া রোগের চিকিৎসায় ব্যবহৃত নগ্নবীজী উদ্ভিদ → P. roxburghii.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_150",
+      "type": "single",
+      "question": "C. revoluta নিচের কোন কাজে কার্যকর ভূমিকা রাখে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বলবর্ধক তৈরিতে",
+        "b": "চর্মরোগ উপশমে",
+        "c": "গনোরিয়া চিকিৎসায়",
+        "d": "রক্তপাত বন্ধে"
+      },
+      "answer": "a",
+      "explanation": "C. revoluta বলবর্ধক তৈরিতে কার্যকর ভূমিকা রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৫০",
+        "raw_fact": "C. revoluta কার্যকর ভূমিকা রাখে → বলবর্ধক তৈরিতে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_151",
+      "type": "single",
+      "question": "Cycas-এর হাইপোডার্মিস কোন টিস্যু দ্বারা গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারেনকাইমা",
+        "b": "কোলেনকাইমা",
+        "c": "ক্লোরেনকাইমা",
+        "d": "স্ক্লেরেনকাইমা"
+      },
+      "answer": "d",
+      "explanation": "Cycas-এর হাইপোডার্মিস স্ক্লেরেনকাইমা টিস্যু দ্বারা গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৫১",
+        "raw_fact": "Cycas এর হাইপোডার্মিস যে টিস্যু দ্বারা গঠিত → স্ক্লেরেনকাইমা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_152",
+      "type": "single",
+      "question": "পৃথিবীর সবচেয়ে উঁচু আবৃতবীজী উদ্ভিদ প্রজাতি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Sequoia sempervirens",
+        "b": "Wolffia microscopica",
+        "c": "Eucalyptus marginata",
+        "d": "Ginkgo biloba"
+      },
+      "answer": "c",
+      "explanation": "Eucalyptus marginata হলো সবচেয়ে উঁচু আবৃতবীজী প্রজাতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৫২",
+        "raw_fact": "সবচেয়ে উঁচু আবৃতবীজী প্রজাতি হলো → Eucalyptus marginata.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_153",
+      "type": "single",
+      "question": "নিচের কোন জোড়া উদ্ভিদে আয়তাকার পরাগধানী দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধান, গম",
+        "b": "সরিষা, ধুতুরা",
+        "c": "জবা, ঢেঁড়স",
+        "d": "সূর্যমুখী, গাঁদা"
+      },
+      "answer": "b",
+      "explanation": "সরিষা ও ধুতুরা আয়তাকার পরাগধানীর উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৫৩",
+        "raw_fact": "আয়তাকার পরাগধানীর উদাহরণ → সরিষা, ধুতুরা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_154",
+      "type": "single",
+      "question": "আবর্ত পত্রবিন্যাস দেখা যায় নিচের কোন উদ্ভিদগুলোতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ছাতিম, করবী",
+        "b": "জবা, ঢেঁড়স",
+        "c": "গোলাপ, নিম",
+        "d": "ধান, গম"
+      },
+      "answer": "a",
+      "explanation": "ছাতিম ও করবী উদ্ভিদে আবর্ত পত্রবিন্যাস দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৫৪",
+        "raw_fact": "আবর্ত পত্রবিন্যাস → ছাতিম, করবী।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_155",
+      "type": "single",
+      "question": "রক্তপাত বন্ধ ও ক্ষত নিরাময়ে নিচের কোন উদ্ভিদটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঢেঁড়স",
+        "b": "কার্পাস",
+        "c": "সজিনা",
+        "d": "দুর্বাঘাস"
+      },
+      "answer": "d",
+      "explanation": "দুর্বাঘাস রক্তপাত বন্ধ ও ক্ষত নিরাময়ে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৫৫",
+        "raw_fact": "রক্তপাত বন্ধ ও ক্ষত নিরাময়ে ব্যবহৃত হয় → দুর্বাঘাস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_156",
+      "type": "single",
+      "question": "Poaceae গোত্রটি পূর্বে কী নামে পরিচিত ছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Compositae",
+        "b": "Leguminosae",
+        "c": "Gramineae",
+        "d": "Cruciferae"
+      },
+      "answer": "c",
+      "explanation": "Poaceae গোত্রটি পূর্বে Gramineae হিসেবে পরিচিত ছিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৫৬",
+        "raw_fact": "Poaceae গোত্রটি পূর্বে পরিচিত ছিল → Gramineae হিসেবে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_157",
+      "type": "multiple_completion",
+      "question": "স্পাইকলেট পুষ্পবিন্যাস দেখা যায় যেসব গোত্রের উদ্ভিদে—",
+      "statements": [
+        "i. Poaceae",
+        "ii. Malvaceae",
+        "iii. Cyperaceae"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "Poaceae, Cyperaceae ও Juncaceae গোত্রের উদ্ভিদে স্পাইকলেট পুষ্পবিন্যাস দেখা যায়; Malvaceae গোত্রে সাইমোস পুষ্পবিন্যাস থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৫৭",
+        "raw_fact": "স্পাইকলেট পুষ্পবিন্যাস দেখা যায় → Poaceae (ঘাস, ধান, গম), Cyperaceae, Juncaceae গোত্রের উদ্ভিদে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_158",
+      "type": "single",
+      "question": "কোন কনিফার জাতীয় উদ্ভিদ হতে প্রাপ্ত তৈল জ্বালানি হিসেবে ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Pinus insularis",
+        "b": "Pinus roxburghii",
+        "c": "Cycas circinalis",
+        "d": "Podocarpus neriifolius"
+      },
+      "answer": "a",
+      "explanation": "কনিফার জাতীয় উদ্ভিদ Pinus insularis হতে প্রাপ্ত তৈল জ্বালানি হিসেবে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৫৮",
+        "raw_fact": "জ্বালানি হিসেবে ব্যবহৃত হয় → কনিফার জাতীয় উদ্ভিদ Pinus insularis হতে প্রাপ্ত তৈল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_159",
+      "type": "single",
+      "question": "ফুলের ৬টি পুংকেশরের মধ্যে ৪টি লম্বা ও ২টি খাটো হলে সেই অবস্থাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Didynamous",
+        "b": "Monadelphous",
+        "c": "Syngenesious",
+        "d": "Tetradynamous"
+      },
+      "answer": "d",
+      "explanation": "৬টি পুংকেশরের মধ্যে ৪টি লম্বা ও ২টি খাটো হলে তাকে Tetradynamous (যেমন: ধুতুরা) বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৫৯",
+        "raw_fact": "৬টি পুংকেশর (৪টি লম্বা, ২টি খাটো) → Tetradynamous (e.g ধুতুরা)।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_160",
+      "type": "single",
+      "question": "ফুলের ৪টি পুংকেশরের মধ্যে ২টি লম্বা ও ২টি খাটো হলে সেই অবস্থাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Tetradynamous",
+        "b": "Didynamous",
+        "c": "Diadelphous",
+        "d": "Epipetalous"
+      },
+      "answer": "b",
+      "explanation": "৪টি পুংকেশরের মধ্যে ২টি লম্বা ও ২টি খাটো হলে তাকে Didynamous (যেমন: সরিষা) বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৬০",
+        "raw_fact": "৪টি পুংকেশর (২টি লম্বা, ২টি খাটো) → Didynamous (e.g সরিষা)।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_161",
+      "type": "multiple_completion",
+      "question": "যৌগিক পাতাযুক্ত উদ্ভিদ হলো—",
+      "statements": [
+        "i. জবা",
+        "ii. গোলাপ ও নিম",
+        "iii. লজ্জাবতি ও কামিনী"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "গোলাপ, নিম, লজ্জাবতি, সজিনা ও কামিনী যৌগিক পাতাযুক্ত উদ্ভিদ; জবা সরল পাতাযুক্ত উদ্ভিদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৬১",
+        "raw_fact": "কোনটি যৌগিক পাতাযুক্ত উদ্ভিদ → গোলাপ, নিম, লজ্জাবতি, সজিনা ও কামিনী।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_162",
+      "type": "single",
+      "question": "লটকনের অমরা গর্ভাশয়ের কোথায় অবস্থান করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মূলে",
+        "b": "কেন্দ্রীয় অক্ষে",
+        "c": "শীর্ষভাগে",
+        "d": "এক প্রান্তে"
+      },
+      "answer": "c",
+      "explanation": "লটকনের অমরা গর্ভাশয়ের শীর্ষভাগে অবস্থান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৬২",
+        "raw_fact": "লটকনের অমরা অবস্থান করে → গর্ভাশয়ের শীর্ষভাগে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_163",
+      "type": "single",
+      "question": "পেনসিল, খেলনা ও কৃষিকাজের উপকরণ তৈরি হয় কোন উদ্ভিদের কাঠ থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Thespesia populnea",
+        "b": "Gossypium herbaceum",
+        "c": "Hibiscus rosa-sinensis",
+        "d": "Abelmoschus esculentus"
+      },
+      "answer": "a",
+      "explanation": "ইন্ডিয়ান টিউলিপ বা পরশ পিপুল (Thespesia populnea)-এর কাঠ থেকে পেনসিল, খেলনা ও কৃষিকাজের উপকরণ তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৬৩",
+        "raw_fact": "পেনসিল, খেলনা ও কৃষি কাজের উপকরণ তৈরী হয় → ইন্ডিয়ান টিউলিপ/ পরশ পিপুল (Thespesia populnea) এর কাঠ থেকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_164",
+      "type": "single",
+      "question": "বটের মূল কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রধান",
+        "b": "কন্দাল",
+        "c": "কোরালয়েড",
+        "d": "অস্থানিক"
+      },
+      "answer": "d",
+      "explanation": "বট গাছের মূল অস্থানিক ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৬৪",
+        "raw_fact": "বটের মূল → অস্থানিক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_165",
+      "type": "single",
+      "question": "সর্বমুখ পরাগধানী নিচের কোন পরিবারে (গোত্রে) দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মালভেসি",
+        "b": "পোয়েসি",
+        "c": "অ্যাস্টারেসি",
+        "d": "সাইপারেসি"
+      },
+      "answer": "b",
+      "explanation": "সর্বমুখ পরাগধানী পোয়েসি (Poaceae) পরিবারে দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৬৫",
+        "raw_fact": "সর্বমুখ পরাগধানী যে পরিবারে দেখা যায় → পোয়েসি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_166",
+      "type": "single",
+      "question": "বাংলাদেশে Poaceae গোত্রের কতটি প্রজাতি শনাক্ত করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮৩ টি",
+        "b": "১১৩ টি",
+        "c": "২৮৫ টি",
+        "d": "৩৮০ টি"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশে Poaceae গোত্রের ২৮৫ টি প্রজাতি শনাক্ত করা হয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৬৬",
+        "raw_fact": "বাংলাদেশে Poaceae গোত্রের প্রজাতি শনাক্ত করা হয়েছে → ২৮৫ টি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_167",
+      "type": "single",
+      "question": "Malvaceae গোত্রের উদ্ভিদে গর্ভপত্র ও গর্ভমুণ্ডের সংখ্যা যথাক্রমে কতটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫টি ও ৫টি",
+        "b": "১টি ও ২টি",
+        "c": "৩টি ও ৩টি",
+        "d": "২টি ও ৫টি"
+      },
+      "answer": "a",
+      "explanation": "Malvaceae গোত্রের উদ্ভিদে ৫টি গর্ভপত্র ও ৫টি গর্ভমুণ্ড থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৬৭",
+        "raw_fact": "Malvaceae গোত্রের উদ্ভিদে → গর্ভপত্র: ৫টি; গর্ভমুণ্ড: ৫টি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_168",
+      "type": "single",
+      "question": "Poaceae গোত্রের উদ্ভিদে গর্ভপত্র ও গর্ভমুণ্ডের সংখ্যা যথাক্রমে কতটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫টি ও ৫টি",
+        "b": "২টি ও ২টি",
+        "c": "১টি ও ১টি",
+        "d": "১টি ও ২টি"
+      },
+      "answer": "d",
+      "explanation": "Poaceae গোত্রের উদ্ভিদে ১টি গর্ভপত্র ও ২টি গর্ভমুণ্ড থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৬৮",
+        "raw_fact": "Poaceae গোত্রের উদ্ভিদে → গর্ভপত্র: ১টি; গর্ভমুণ্ড: ২টি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_169",
+      "type": "single",
+      "question": "নগ্নবীজী উদ্ভিদ Welwitschia কোথায় পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাহারা মরুভূমিতে",
+        "b": "ন্যামিবিয়ার মরুভূমিতে",
+        "c": "গবি মরুভূমিতে",
+        "d": "আটাকামা মরুভূমিতে"
+      },
+      "answer": "b",
+      "explanation": "Welwitschia ন্যামিবিয়ার মরুভূমিতে পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৬৯",
+        "raw_fact": "Welwitschia পাওয়া যায় → ন্যামিবিয়ার মরুভূমিতে।",
+        "section": "আপডেট ইনফো (হাসান স্যার (চতুর্দশ সংস্করণ- ২০২৬))",
+        "author": "হাসান স্যার (চতুর্দশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_170",
+      "type": "single",
+      "question": "Cycas-এর কোরালয়েড মূলের শৈবাল স্তরটি কোথায় অবস্থান করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বহিঃকর্টেক্সে",
+        "b": "অন্তঃত্বকে",
+        "c": "মধ্য কর্টেক্সে",
+        "d": "মজ্জায়"
+      },
+      "answer": "c",
+      "explanation": "Cycas-এর কোরালয়েড মূলের শৈবাল স্তরটি মধ্য কর্টেক্সে অবস্থান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৭০",
+        "raw_fact": "Cycas এর কোরালয়েড মূলের শৈবাল স্তরটি অবস্থান করে → মধ্য কর্টেক্সে।",
+        "section": "আপডেট ইনফো (হাসান স্যার (চতুর্দশ সংস্করণ- ২০২৬))",
+        "author": "হাসান স্যার (চতুর্দশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_171",
+      "type": "single",
+      "question": "প্রান্ত পুষ্পিকা এবং মধ্য পুষ্পিকা কোন পুষ্পবিন্যাসে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যাপিচুলাম",
+        "b": "স্পাইকলেট",
+        "c": "স্প্যাডিক্স",
+        "d": "ক্যাটকিন"
+      },
+      "answer": "a",
+      "explanation": "ক্যাপিচুলাম নামক পুষ্পবিন্যাসে প্রান্ত পুষ্পিকা এবং মধ্য পুষ্পিকা থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "১৭১",
+        "raw_fact": "প্রান্ত পুষ্পিকা এবং মধ্য পুষ্পিকা থাকে → ক্যাপিচুলাম নামক পুষ্পবিন্যাসে।",
+        "section": "আপডেট ইনফো (আজিবুর স্যার (ত্রয়োদশ সংস্করণ- আগস্ট ২০২৬))",
+        "author": "আজিবুর স্যার (ত্রয়োদশ সংস্করণ- আগস্ট ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_T01",
+      "type": "single",
+      "question": "নগ্নবীজী উদ্ভিদের এন্ডোস্পার্ম বা সস্যের বৈশিষ্ট্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রিপ্লয়েড (3n) ও নিষেকের পরে সৃষ্ট",
+        "b": "ট্রিপ্লয়েড (3n) ও নিষেকের পূর্বে সৃষ্ট",
+        "c": "হ্যাপ্লয়েড (n) ও নিষেকের পরে সৃষ্ট",
+        "d": "হ্যাপ্লয়েড (n) ও নিষেকের পূর্বে সৃষ্ট"
+      },
+      "answer": "d",
+      "explanation": "নগ্নবীজী উদ্ভিদে এন্ডোস্পার্ম বা সস্য হ্যাপ্লয়েড (n) এবং নিষেকের পূর্বে সৃষ্টি হয়; কিন্তু আবৃতবীজী উদ্ভিদে সস্য ট্রিপ্লয়েড (3n) এবং নিষেকের পরে সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "নগ্নবীজী উদ্ভিদে এন্ডোস্পার্ম বা সস্য (n হ্যাপ্লয়েড) সৃষ্টি হয় → নিষেকের পূর্বে; আবৃতবীজী উদ্ভিদে সস্য (3n, ট্রিপ্লয়েড) সৃষ্টি হয় → নিষেকের পরে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_T02",
+      "type": "single",
+      "question": "আবৃতবীজী উদ্ভিদের শুক্রাণু কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বহু ফ্ল্যাজেলাযুক্ত",
+        "b": "ফ্ল্যাজেলাবিহীন",
+        "c": "দ্বি-ফ্ল্যাজেলাযুক্ত",
+        "d": "এক-ফ্ল্যাজেলাযুক্ত"
+      },
+      "answer": "b",
+      "explanation": "নগ্নবীজী উদ্ভিদ (Cycas)-এর শুক্রাণু বহু ফ্ল্যাজেলাযুক্ত হলেও আবৃতবীজী উদ্ভিদের শুক্রাণু ফ্ল্যাজেলাবিহীন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "নগ্নবীজী উদ্ভিদ (Cycas) এর শুক্রাণু বহু ফ্ল্যাজেলাযুক্ত হলেও আবৃতবীজী উদ্ভিদের শুক্রাণু ফ্ল্যাজেলাবিহীন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_T03",
+      "type": "multiple_completion",
+      "question": "নগ্নবীজী উদ্ভিদের ভূতাত্ত্বিক ইতিহাস সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. এর উৎপত্তি হয় জুরাসিক যুগে",
+        "ii. ব্যাপক বিস্তৃতি হয় মেসোজয়িক যুগে",
+        "iii. জুরাসিক যুগকে নগ্নবীজীর যুগ বলা হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "নগ্নবীজী উদ্ভিদের উৎপত্তি ডেভোনিয়ান যুগে, ব্যাপক বিস্তৃতি হয় মেসোজয়িক যুগে এবং জুরাসিক যুগকে নগ্নবীজীর যুগ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "নগ্নবীজী উদ্ভিদের উৎপত্তি ডেভোনিয়ান যুগে; ব্যাপক বিস্তৃতি হয় মেসোজয়িক যুগে; নগ্নবীজীর যুগ বলা হয় → জুরাসিক যুগকে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_T04",
+      "type": "multiple_completion",
+      "question": "নগ্নবীজী উদ্ভিদ সম্পর্কিত সঠিক তথ্য হলো—",
+      "statements": [
+        "i. পৃথিবীর সবচেয়ে বয়স্ক উদ্ভিদ ব্রিসলকোন পাইন",
+        "ii. পৃথিবীর সবচেয়ে উঁচু ও বড় উদ্ভিদ কোস্ট রেডউড",
+        "iii. জীবন্ত উদ্ভিদের মধ্যে সবচেয়ে প্রাচীন ব্রিসলকোন পাইন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "পৃথিবীর সবচেয়ে বয়স্ক উদ্ভিদ ব্রিসলকোন পাইন, সবচেয়ে উঁচু ও বড় উদ্ভিদ কোস্ট রেডউড এবং জীবন্ত উদ্ভিদের মধ্যে সবচেয়ে প্রাচীন রেডউড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "পৃথিবীর সবচেয়ে বয়স্ক উদ্ভিদ → ব্রিসলকোন পাইন; পৃথিবীর সবচেয়ে উঁচু ও বড় উদ্ভিদ → কোস্ট রেডউড; জীবন্ত উদ্ভিদের মধ্যে সবচেয়ে প্রাচীন → রেডউড।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_T05",
+      "type": "single",
+      "question": "বাংলাদেশের সবচেয়ে ক্ষুদ্র আবৃতবীজী উদ্ভিদ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Wolffia microscopica (০.১ মি.মি)",
+        "b": "Wolffia microscopica (১ মি.মি)",
+        "c": "Wolffia arrhiza (১ মি.মি)",
+        "d": "Wolffia arrhiza (০.১ মি.মি)"
+      },
+      "answer": "c",
+      "explanation": "পৃথিবীর সবচেয়ে ক্ষুদ্র আবৃতবীজী উদ্ভিদ Wolffia microscopica (০.১ মি.মি), তবে বাংলাদেশের সবচেয়ে ক্ষুদ্র আবৃতবীজী উদ্ভিদ Wolffia arrhiza (১ মি.মি)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "পৃথিবীর সবচেয়ে ক্ষুদ্র আবৃতবীজী উদ্ভিদ → Wolffia microscopica (০.১ মি. মি); তবে বাংলাদেশের সবচেয়ে ক্ষুদ্র আবৃতবীজী উদ্ভিদ → Wolffia arrhiza (১ মি. মি)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_T06",
+      "type": "multiple_completion",
+      "question": "ফুলের বিভিন্ন স্তবক ও তাদের প্রতিটি সদস্যের সঠিক জোড়া হলো—",
+      "statements": [
+        "i. ক্যালিক্স/বৃতি — সেপাল",
+        "ii. করোলা/দলমণ্ডল — টেপাল",
+        "iii. পেরিয়্যান্থ/পুষ্পপুট — টেপাল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ক্যালিক্স/বৃতির প্রতিটি সদস্য সেপাল, করোলা/দলমণ্ডলের প্রতিটি সদস্য পেটাল এবং পেরিয়্যান্থ/পুষ্পপুটের প্রতিটি সদস্য টেপাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "ক্যালিক্স/বৃতির প্রতিটি সদস্য → সেপাল; করোলা/দলমণ্ডলের প্রতিটি সদস্য → পেটাল; পেরিয়্যান্থ/পুষ্পপুটের প্রতিটি সদস্য → টেপাল।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_T07",
+      "type": "multiple_completion",
+      "question": "পুষ্প ও গর্ভাশয়ের অবস্থানের সঠিক সম্পর্ক হলো—",
+      "statements": [
+        "i. হাইপোগাইনাস/গর্ভপাদ পুষ্প — অধিগর্ভ গর্ভাশয়",
+        "ii. এপিগাইনাস/গর্ভশীর্ষ পুষ্প — অধোগর্ভ গর্ভাশয়",
+        "iii. পেরিগাইনাস/গর্ভকটি পুষ্প — অর্ধ-অধিগর্ভ গর্ভাশয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "হাইপোগাইনাস পুষ্পে অধিগর্ভ, এপিগাইনাস পুষ্পে অধোগর্ভ এবং পেরিগাইনাস পুষ্পে অর্ধ-অধিগর্ভ গর্ভাশয় থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "হাইপোগাইনাস/গর্ভপাদ পুষ্প → অধিগর্ভ গর্ভাশয়; এপিগাইনাস/গর্ভশীর্ষ পুষ্প → অধোগর্ভ গর্ভাশয়; পেরিগাইনাস/ গর্ভকটি পুষ্প → অর্ধ- অধিগর্ভ গর্ভাশয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch07_T08",
+      "type": "multiple_completion",
+      "question": "জবা ফুলের এস্টিভেশন বা পুষ্পপত্রবিন্যাসের ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. উপবৃতি ওপেন বা মুক্ত",
+        "ii. বৃতি ভালভেট বা প্রান্তস্পর্শী",
+        "iii. দলমণ্ডল ইমব্রিকেট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "জবা ফুলের উপবৃতি ওপেন বা মুক্ত, বৃতি ভালভেট বা প্রান্তস্পর্শী এবং দলমণ্ডল টুইস্টেড বা পাকানো ধরনের হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 22,
+        "book_page": null,
+        "fact_no": "T-08",
+        "raw_fact": "জবা ফুলের এস্টিভেশন বা পুষ্পপত্রবিন্যাস: উপবৃতি → ওপেন বা মুক্ত; বৃতি → ভালভেট বা প্রান্তস্পর্শী; দলমণ্ডল → টুইস্টেড বা পাকানো।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,3779 @@
+{
+  "chapter_id": "zoology_ch02_3",
+  "subject_id": "biology",
+  "subject_name": "জীববিজ্ঞান",
+  "paper": "প্রাণিবিজ্ঞান",
+  "chapter_no": 2,
+  "chapter_title": "প্রাণির পরিচিতি: রুই মাছ",
+  "reference_book": "আজমল স্যার",
+  "questions": [
+    {
+      "id": "biology_zoology_ch02_3_01",
+      "type": "single",
+      "question": "সবচেয়ে বড় ও বৈচিত্র্যময় মাছের গোত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্যালমনিড",
+        "b": "সিপ্রিনিড বা কার্প",
+        "c": "সিক্লিড",
+        "d": "গোবিড"
+      },
+      "answer": "b",
+      "explanation": "সবচেয়ে বড় ও বৈচিত্র্যময় মাছের গোত্র হলো সিপ্রিনিড বা কার্প।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "সবচেয়ে বড় ও বৈচিত্র্যময় মাছের গোত্র → সিপ্রিনিড বা কার্প।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_02",
+      "type": "multiple_completion",
+      "question": "সিপ্রিনিড মাছের উদাহরণ হলো—",
+      "statements": [
+        "i. রুই",
+        "ii. কাতলা",
+        "iii. পুঁটি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "রুই, কাতলা ও পুঁটি—তিনটিই সিপ্রিনিড বা কার্প জাতীয় মাছ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "সিপ্রিনিড মাছ → রুই, কাতলা, পুঁটি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_03",
+      "type": "single",
+      "question": "রুই মাছের গোত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Clupeidae",
+        "b": "Channidae",
+        "c": "Cyprinidae",
+        "d": "Anabantidae"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছ Cyprinidae গোত্রের অন্তর্ভুক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "রুই মাছ এর গোত্র → Cyprinidae।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_04",
+      "type": "single",
+      "question": "রুই মাছ কোন বর্গের অন্তর্গত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cypriniformes",
+        "b": "Perciformes",
+        "c": "Siluriformes",
+        "d": "Clupeiformes"
+      },
+      "answer": "a",
+      "explanation": "রুই মাছের বর্গ হলো Cypriniformes।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "রুই মাছের বর্গ → Cypriniformes।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_05",
+      "type": "single",
+      "question": "রুই মাছের বৈজ্ঞানিক নাম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Catla catla",
+        "b": "Cirrhinus cirrhosus",
+        "c": "Tenualosa ilisha",
+        "d": "Labeo rohita"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছের বৈজ্ঞানিক নাম Labeo rohita।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "রুই মাছের বৈজ্ঞানিক নাম → Labeo rohita।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_06",
+      "type": "single",
+      "question": "Actinopterygii বলতে কী বুঝায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তরুণাস্থিময় লোবযুক্ত পাখনা",
+        "b": "অস্থিময় রশ্মিযুক্ত পাখনা",
+        "c": "চর্মময় কাঁটাযুক্ত পাখনা",
+        "d": "আঁইশযুক্ত মাংসল পাখনা"
+      },
+      "answer": "b",
+      "explanation": "Actinopterygii বলতে অস্থিময় রশ্মিযুক্ত পাখনাকে বুঝায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "Actinopterygii বলতে বুঝায় → অস্থিময় রশ্মিযুক্ত পাখনা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_07",
+      "type": "single",
+      "question": "জীবনের প্রাথমিক পর্যায়ে রুই মাছের খাদ্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্ল্যাংকটন",
+        "b": "ক্ষুদ্র শামুক",
+        "c": "জলজ পতঙ্গ",
+        "d": "মৃত জৈব পদার্থ"
+      },
+      "answer": "a",
+      "explanation": "জীবনের প্রাথমিক পর্যায়ে রুই মাছের খাদ্য হলো প্ল্যাংকটন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "জীবনের প্রাথমিক পর্যায়ে রুই মাছের খাদ্য → প্ল্যাংকটন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_08",
+      "type": "multiple_completion",
+      "question": "আঙ্গুলি পোনা দশায় রুই মাছের খাদ্য হলো—",
+      "statements": [
+        "i. জুপ্ল্যাংকটন ও ডেসমিড",
+        "ii. ফাইটোফ্ল্যাজেলেট ও শৈবাল রেণু",
+        "iii. কুসুমথলির সঞ্চিত খাদ্য"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "আঙ্গুলি পোনা দশায় রুই মাছের খাদ্য হলো জুপ্ল্যাংকটন (প্রধান), ডেসমিড, ফাইটোফ্ল্যাজেলেট ও শৈবাল রেণু; কুসুমথলির খাদ্য রেণু পোনা দশায় ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "আঙ্গুলি পোনা দশায় রুই মাছের খাদ্য → জুপ্ল্যাংকটন (প্রধান), ডেসমিড, ফাইটোফ্ল্যাজেলেট, শৈবাল রেণু।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_09",
+      "type": "single",
+      "question": "কত তাপমাত্রার কমে রুই মাছ বাঁচতে পারে না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০° সেলসিয়াস",
+        "b": "১৮° সেলসিয়াস",
+        "c": "১৪° সেলসিয়াস",
+        "d": "২৪° সেলসিয়াস"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছ ১৪° সেলসিয়াস তাপমাত্রার কমে বাঁচতে পারে না।",
+      "exam_tags": [
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "রুই মাছ বাঁচতে পারেনা → ১৪° সেলসিয়াস তাপমাত্রার কমে। [DAT: 16-17]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_10",
+      "type": "single",
+      "question": "রুই মাছের যে আকৃতির কারণে চলনের সময় পানির ভিতর গতি বাঁধা পায় না, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নলাকার",
+        "b": "চ্যাপ্টা",
+        "c": "গোলাকার",
+        "d": "স্ট্রিমলাইন্ড"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছ চলনের সময় পানির ভিতর গতি বাঁধা পায় না, এ আকৃতিকে স্ট্রিমলাইন্ড বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "রুই মাছ চলনের সময় পানির ভিতর গতি বাঁধা পায় না, এ আকৃতিকে বলে → স্ট্রিমলাইন্ড।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_11",
+      "type": "single",
+      "question": "নিচের কোনটি Actinopterygii শ্রেণির বৈশিষ্ট্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইক্লয়েড আঁইশ",
+        "b": "প্ল্যাকয়েড আঁইশ",
+        "c": "কসময়েড আঁইশ",
+        "d": "কেরাটিনময় আঁইশ"
+      },
+      "answer": "a",
+      "explanation": "সাইক্লয়েড আঁইশ হলো Actinopterygii শ্রেণির বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "Actinopterygii শ্রেণির বৈশিষ্ট্য হলো → সাইক্লয়েড আঁইশ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_12",
+      "type": "multiple_completion",
+      "question": "রুই মাছের দেহ যে ৩টি অংশে বিভক্ত তা হলো—",
+      "statements": [
+        "i. মাথা ও দেহকাণ্ড",
+        "ii. গ্রীবা ও বক্ষ",
+        "iii. লেজ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের দেহ মাথা, দেহকাণ্ড ও লেজ—এই ৩টি অংশে বিভক্ত; এতে গ্রীবা অনুপস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "রুই মাছের দেহ ৩ অংশে বিভক্ত → মাথা, দেহকাণ্ড ও লেজ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_13",
+      "type": "multiple_completion",
+      "question": "রুই মাছের মাথার বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. এটি সাইক্লয়েড আঁইশে আবৃত থাকে",
+        "ii. এতে ম্যাক্সিলারি বার্বেল থাকে",
+        "iii. চোখে পাতা থাকে না এবং কর্নিয়া স্বচ্ছ ত্বকীয় আবরণে আবৃত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছের মাথা আঁইশবিহীন, ম্যাক্সিলারি বার্বেলযুক্ত, চোখে পাতা থাকে না এবং কর্নিয়া স্বচ্ছ ত্বকীয় আবরণে আবৃত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "রুই মাছের মাথার ক্ষেত্রে → আঁইশবিহীন, ম্যাক্সিলারি বার্বেল থাকে, চোখে পাতা থাকে না, কর্নিয়া স্বচ্ছ ত্বকীয় আবরণে আবৃত।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_14",
+      "type": "single",
+      "question": "রুই মাছের দেহের অঙ্কীয় তলে কয়টি ছিদ্র থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ টি",
+        "b": "৩ টি",
+        "c": "৪ টি",
+        "d": "৫ টি"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের দেহের অঙ্কীয় তলে ৩ টি ছিদ্র থাকে (পায়ুছিদ্র, জননছিদ্র ও রেচনছিদ্র)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "রুই মাছের দেহের অঙ্কীয় তলে ছিদ্র থাকে → ৩ টি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_15",
+      "type": "single",
+      "question": "রুই মাছের ফুলকা প্রকোষ্ঠের বড় অর্ধাকৃতির ছিদ্রকে ঢেকে রাখে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেরিকার্ডিয়াল পর্দা",
+        "b": "মেসোরকিয়াম ঝিল্লি",
+        "c": "মেসোভেরিয়াম ঝিল্লি",
+        "d": "ব্রাঙ্কিওস্টেগাল পর্দা"
+      },
+      "answer": "d",
+      "explanation": "ব্রাঙ্কিওস্টেগাল পর্দা রুই মাছের ফুলকা প্রকোষ্ঠের বড় অর্ধাকৃতির ছিদ্রকে ঢেকে রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "রুইমাছের ফুলকা প্রকোষ্ঠের বড় অর্ধাকৃতির ছিদ্রকে ঢেকে রাখে → ব্রাঙ্কিওস্টেগাল পর্দা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_16",
+      "type": "single",
+      "question": "রুই মাছের দেহকাণ্ডের অঙ্কীয়দেশের ছিদ্রগুলোর সঠিক ক্রম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জননছিদ্র → পায়ুছিদ্র → রেচনছিদ্র",
+        "b": "রেচনছিদ্র → জননছিদ্র → পায়ুছিদ্র",
+        "c": "পায়ুছিদ্র → জননছিদ্র → রেচনছিদ্র",
+        "d": "পায়ুছিদ্র → রেচনছিদ্র → জননছিদ্র"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছের দেহকাণ্ডের অঙ্কীয়দেশে ছিদ্রগুলোর সঠিক ক্রম হলো: পায়ুছিদ্র → জননছিদ্র → রেচনছিদ্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "দেহকাণ্ডের অঙ্কীয়দেশের ক্ষেত্রে সঠিক ক্রম → পায়ুছিদ্র → জননছিদ্র → রেচনছিদ্র।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_17",
+      "type": "multiple_completion",
+      "question": "রুই মাছের ৫ ধরনের পাখনার অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. বক্ষ ও শ্রোণি পাখনা",
+        "ii. পৃষ্ঠীয় ও পায়ু পাখনা",
+        "iii. পুচ্ছপাখনা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছের পাখনা ৫ ধরনের—বক্ষ, শ্রোণি, পৃষ্ঠীয়, পায়ু এবং পুচ্ছপাখনা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "রুই মাছের পাখনা ৫ ধরনের → বক্ষ, শ্রোণি, পৃষ্ঠীয়, পায়ু এবং পুচ্ছপাখনা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_18",
+      "type": "single",
+      "question": "রুই মাছের কানকোর পেছনের পাখনাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বক্ষ পাখনা",
+        "b": "শ্রোণি পাখনা",
+        "c": "পৃষ্ঠ পাখনা",
+        "d": "পায়ু পাখনা"
+      },
+      "answer": "a",
+      "explanation": "রুই মাছের কানকোর পেছনের পাখনাকে বক্ষ পাখনা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "রুই মাছের কানকোর পেছনের পাখনাকে বলে → বক্ষ পাখনা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_19",
+      "type": "single",
+      "question": "রুই মাছে পৃষ্ঠ পাখনার সংখ্যা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ টি",
+        "b": "১ টি",
+        "c": "৩ টি",
+        "d": "৪ টি"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছে পৃষ্ঠ পাখনার সংখ্যা একটি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "রুই মাছে পৃষ্ঠ পাখনার সংখ্যা → একটি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_20",
+      "type": "single",
+      "question": "রুই মাছে শ্রোণি পাখনা কত জোড়া থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ জোড়া",
+        "b": "৩ জোড়া",
+        "c": "১ জোড়া",
+        "d": "৪ জোড়া"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছে শ্রোণি পাখনা এক জোড়া থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "রুই মাছে শ্রোণি পাখনা → এক জোড়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_21",
+      "type": "multiple_completion",
+      "question": "রুই মাছের পাখনা রশ্মির সংখ্যার ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. বক্ষ পাখনায় ১৬-১৭ টি ও পৃষ্ঠ পাখনায় ১৫-১৬ টি",
+        "ii. শ্রোণি পাখনায় ৯ টি ও পায়ু পাখনায় ৭ টি",
+        "iii. পুচ্ছ পাখনায় ১২ টি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "রুই মাছের পাখনা রশ্মি: বক্ষ- ১৬-১৭ টি, শ্রোণি- ৯ টি, পৃষ্ঠ- ১৫-১৬ টি, পায়ু- ৭ টি এবং পুচ্ছ- ১৯ টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "পাখনা রশ্মি → বক্ষ- ১৬-১৭ টি, শ্রোণি- ৯ টি, পৃষ্ঠ- ১৫-১৬ টি, পায়ু- ৭ টি, পুচ্ছ- ১৯ টি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_22",
+      "type": "single",
+      "question": "রুই মাছের আঁইশ কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্ল্যাকয়েড",
+        "b": "টিনয়েড",
+        "c": "গ্যানয়েড",
+        "d": "সাইক্লয়েড"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছের আঁইশ সাইক্লয়েড ধরনের।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "রুই মাছের আঁইশ → সাইক্লয়েড। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_23",
+      "type": "multiple_completion",
+      "question": "সাইক্লয়েড আঁইশের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. পাতলা ও রুপালি চকচকে",
+        "ii. পুরু ও হীরকাকৃতি",
+        "iii. গোল বা ডিম্বাকার ও মিউকাসময়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সাইক্লয়েড আঁইশ পাতলা, রুপালি চকচকে, গোল বা ডিম্বাকার এবং মিউকাসময়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "সাইক্লয়েড আঁইশ এর বৈশিষ্ট্য → পাতলা, রুপালি চকচকে, গোল বা ডিম্বাকার, মিউকাসময়।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_24",
+      "type": "multiple_completion",
+      "question": "রুই মাছের আঁইশের ক্ষেত্রে প্রযোজ্য হলো—",
+      "statements": [
+        "i. এপিডার্মাল স্তর থেকে উৎপন্ন হয়",
+        "ii. ডার্মাল স্তর থেকে উৎপন্ন হয়",
+        "iii. ডার্মাল পকেটে বসানো থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছের আঁইশের উৎপত্তি ডার্মাল স্তর থেকে এবং এটি ডার্মাল পকেটে বসানো থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "আঁইশ → উৎপত্তি- ডার্মাল স্তর, বসানো থাকে- ডার্মাল পকেটে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_25",
+      "type": "multiple_completion",
+      "question": "রুই মাছের আঁইশের গাঠনিক উপাদান হলো—",
+      "statements": [
+        "i. চুন",
+        "ii. কোলাজেন",
+        "iii. কাইটিন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "রুই মাছের আঁইশের গাঠনিক উপাদান হলো চুন ও কোলাজেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "আঁইশের গাঠনিক উপাদান → চুন ও কোলাজেন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_26",
+      "type": "single",
+      "question": "রুই মাছের আঁইশের বৃদ্ধি ঘটে কোন সময়ে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বর্ষা ও শরৎকালে",
+        "b": "বসন্তকালে ও গ্রীষ্মে",
+        "c": "হেমন্ত ও শীতকালে",
+        "d": "শীত ও বসন্তকালে"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের আঁইশের বৃদ্ধি ঘটে বসন্তকালে ও গ্রীষ্মে।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "আঁইশের বৃদ্ধি ঘটে → বসন্তকালে ও গ্রীষ্মে। [MAT: 16-17]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_27",
+      "type": "single",
+      "question": "রুই মাছের আঁইশের কেন্দ্রীয় অংশের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফোকাস",
+        "b": "সার্কুলি",
+        "c": "অ্যানুলি",
+        "d": "রেডিয়াই"
+      },
+      "answer": "a",
+      "explanation": "রুই মাছের আঁইশের কেন্দ্রীয় অংশের নাম ফোকাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "রুই মাছের আঁইশের কেন্দ্রীয় অংশের নাম → ফোকাস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_28",
+      "type": "single",
+      "question": "রুই মাছের বয়স নির্ণয়ে সাহায্য করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফোকাস",
+        "b": "রেডিয়াই",
+        "c": "অ্যানুলি",
+        "d": "বার্বেল"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছের আঁইশে অবস্থিত অ্যানুলি বয়স নির্ণয়ে সাহায্য করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "রুই মাছের বয়স নির্ণয়ে সাহায্য করে → অ্যানুলি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_29",
+      "type": "single",
+      "question": "আঁইশের বার্ষিক বৃদ্ধি রেখাকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফোকাস",
+        "b": "সার্কুলি",
+        "c": "ডার্মাল পকেট",
+        "d": "অ্যানুলি"
+      },
+      "answer": "d",
+      "explanation": "আঁইশের বার্ষিক বৃদ্ধি রেখাকে অ্যানুলি বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "আঁইশের বার্ষিক বৃদ্ধি রেখা বলা হয় → অ্যানুলিকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_30",
+      "type": "multiple_completion",
+      "question": "রুই মাছের রক্ত সংবহনতন্ত্রের প্রকৃতি হলো—",
+      "statements": [
+        "i. একবর্তনী বা একচক্রী",
+        "ii. মুক্ত প্রকৃতির",
+        "iii. বদ্ধ প্রকৃতির"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের রক্ত সংবহন একবর্তনী বা একচক্রী ও বদ্ধ প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "রুই মাছের রক্ত সংবহন → একবর্তনী বা একচক্রী ও বদ্ধ প্রকৃতির।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_31",
+      "type": "single",
+      "question": "রুই মাছের হৃৎপিণ্ডকে ভেনাস হার্ট বলা হয় কেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এটি কেবল CO₂ যুক্ত রক্ত পরিবহন করে",
+        "b": "এটি কেবল O₂ যুক্ত রক্ত পরিবহন করে",
+        "c": "এটি O₂ ও CO₂ মিশ্রিত রক্ত পরিবহন করে",
+        "d": "এতে চারটি প্রকোষ্ঠ বিদ্যমান থাকে"
+      },
+      "answer": "a",
+      "explanation": "রুই মাছের হৃৎপিণ্ড কেবল CO₂ যুক্ত রক্ত পরিবহন করে বলে একে ভেনাস হার্ট বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "রুই মাছের হৃৎপিণ্ডকে ভেনাস হার্ট বলা হয় কারণ → এটি CO₂ যুক্ত রক্ত পরিবহন করে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_32",
+      "type": "multiple_completion",
+      "question": "রুই মাছের রক্ত সংবহনতন্ত্রের অংশ হলো—",
+      "statements": [
+        "i. রক্ত",
+        "ii. হৃৎপিণ্ড",
+        "iii. রক্তনালি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "রক্ত, হৃৎপিণ্ড ও রক্তনালি—এই তিনটিই রুই মাছের রক্ত সংবহনতন্ত্রের অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "রুই মাছের রক্ত সংবহনের অংশ → রক্ত, হৃৎপিণ্ড, রক্তনালি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_33",
+      "type": "multiple_completion",
+      "question": "রুই মাছে বিদ্যমান ২ ধরনের রক্তকণিকা হলো—",
+      "statements": [
+        "i. অণুচক্রিকা",
+        "ii. লোহিত রক্তকণিকা",
+        "iii. শ্বেত রক্তকণিকা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছে ২ ধরনের রক্তকণিকা থাকে—লোহিত রক্তকণিকা ও শ্বেত রক্তকণিকা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "রুই মাছে ২ ধরনের রক্তকণিকা থাকে → লোহিত রক্তকণিকা ও শ্বেত রক্তকণিকা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_34",
+      "type": "single",
+      "question": "রুই মাছের হৃৎপিণ্ডের অবস্থান কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেরিটোনিয়াল গহ্বরে",
+        "b": "পেরিকার্ডিয়াল গহ্বরে",
+        "c": "ফুলকা প্রকোষ্ঠে",
+        "d": "প্লুরাল গহ্বরে"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের হৃৎপিণ্ড পেরিকার্ডিয়াল গহ্বরে অবস্থান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "রুই মাছের হৃৎপিণ্ডের অবস্থান → পেরিকার্ডিয়াল গহ্বরে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_35",
+      "type": "multiple_completion",
+      "question": "রুই মাছের হৃৎপিণ্ডের ২টি প্রকোষ্ঠ হলো—",
+      "statements": [
+        "i. অলিন্দ বা অ্যাট্রিয়াম",
+        "ii. নিলয় বা ভেন্ট্রিকল",
+        "iii. কোনাস আর্টারিওসাস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "রুই মাছের হৃৎপিণ্ড ২ প্রকোষ্ঠ বিশিষ্ট—অলিন্দ/অ্যাট্রিয়াম ও নিলয়/ভেন্ট্রিকল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "রুই মাছের হৃৎপিণ্ড ২ প্রকোষ্ঠ বিশিষ্ট → অলিন্দ/অ্যাট্রিয়াম ও নিলয়/ভেন্ট্রিকল।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_36",
+      "type": "single",
+      "question": "রুই মাছের হৃৎপিণ্ডের বৃহত্তম প্রকোষ্ঠ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভেন্ট্রিকল",
+        "b": "সাইনাস ভেনোসাস",
+        "c": "বাল্বাস আর্টারিওসাস",
+        "d": "অ্যাট্রিয়াম"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছের হৃৎপিণ্ডের বৃহত্তম প্রকোষ্ঠ হলো অ্যাট্রিয়াম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "রুই মাছের হৃৎপিণ্ডের বৃহত্তম প্রকোষ্ঠ → অ্যাট্রিয়াম।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_37",
+      "type": "single",
+      "question": "রুই মাছের হৃৎপিণ্ডের উপ-প্রকোষ্ঠকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাল্বাস আর্টারিওসাস",
+        "b": "অ্যাট্রিয়াম",
+        "c": "সাইনাস ভেনোসাস",
+        "d": "ভেন্ট্রিকল"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছের হৃৎপিণ্ডের উপ-প্রকোষ্ঠকে সাইনাস ভেনোসাস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "রুই মাছের হৃৎপিণ্ডের উপ-প্রকোষ্ঠকে বলে → সাইনাস ভেনোসাস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_38",
+      "type": "single",
+      "question": "সাইনাস ভেনোসাস তৈরি হয় কোন শিরা থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডাক্টাস ক্যুভিয়েরি শিরা",
+        "b": "হেপাটিক পোর্টাল শিরা",
+        "c": "রেনাল পোর্টাল শিরা",
+        "d": "কডাল শিরা"
+      },
+      "answer": "a",
+      "explanation": "সাইনাস ভেনোসাস ডাক্টাস ক্যুভিয়েরি শিরা থেকে তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "সাইনাস ভেনোসাস তৈরি হয় → ডাক্টাস ক্যুভিয়েরি শিরা থেকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_39",
+      "type": "single",
+      "question": "ডাক্টাস ক্যুভিয়েরি রুই মাছের কোন তন্ত্রের অংশ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধমনিতন্ত্রের",
+        "b": "শিরাতন্ত্রের",
+        "c": "শ্বসনতন্ত্রের",
+        "d": "রেচনতন্ত্রের"
+      },
+      "answer": "b",
+      "explanation": "ডাক্টাস ক্যুভিয়েরি রুই মাছের শিরাতন্ত্রের অংশ।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "ডাক্টাস ক্যুভিয়েরি → রুই মাছের শিরাতন্ত্রের অংশ। [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_40",
+      "type": "single",
+      "question": "সাইনাস ভেনোসাস থেকে CO₂ সমৃদ্ধ রক্ত কোন ছিদ্রের মাধ্যমে অ্যাট্রিয়ামে প্রবেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাট্রিও-ভেন্ট্রিকুলার ছিদ্র",
+        "b": "ভেন্ট্রিকুলো-বাল্বাস ছিদ্র",
+        "c": "ডাক্টাস নিউম্যাটিকাস",
+        "d": "সাইনো-অ্যাট্রিয়াল ছিদ্র"
+      },
+      "answer": "d",
+      "explanation": "সাইনাস ভেনোসাস থেকে CO₂ সমৃদ্ধ রক্ত সাইনো-অ্যাট্রিয়াল ছিদ্রের মাধ্যমে অ্যাট্রিয়ামে প্রবেশ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "সাইনাস ভেনোসাস থেকে CO₂ সমৃদ্ধ রক্ত অ্যাট্রিয়ামে প্রবেশ করে → সাইনো-অ্যাট্রিয়াল ছিদ্রের মাধ্যমে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_41",
+      "type": "single",
+      "question": "রুই মাছের হৃৎপিণ্ডের ভেন্ট্রিকলের সম্মুখে কোনটি অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইনাস ভেনোসাস",
+        "b": "অ্যাট্রিয়াম",
+        "c": "বাল্বাস আর্টারিওসাস",
+        "d": "কোনাস আর্টারিওসাস"
+      },
+      "answer": "c",
+      "explanation": "ভেন্ট্রিকলের সম্মুখে বাল্বাস আর্টারিওসাস অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "ভেন্ট্রিকলের সম্মুখে অবস্থিত → বাল্বাস আর্টারিওসাস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_42",
+      "type": "single",
+      "question": "রুই মাছের হৃৎপিণ্ডের ভেন্ট্রিকল কোথায় উন্মুক্ত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাল্বাস আর্টারিওসাসে",
+        "b": "সাইনাস ভেনোসাসে",
+        "c": "অ্যাট্রিয়ামে",
+        "d": "ডর্সাল অ্যাওর্টায়"
+      },
+      "answer": "a",
+      "explanation": "রুই মাছের হৃৎপিণ্ডের ভেন্ট্রিকল বাল্বাস আর্টারিওসাসে উন্মুক্ত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "রুই মাছের হৃৎপিণ্ডের ভেন্ট্রিকল উন্মুক্ত হয় → বাল্বাস আর্টারিওসাসে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_43",
+      "type": "single",
+      "question": "হৃৎপিণ্ড থেকে ভেন্ট্রাল অ্যাওর্টায় রক্ত চলাচল নিয়ন্ত্রণ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইনাস ভেনোসাস",
+        "b": "বাল্বাস আর্টারিওসাস",
+        "c": "অ্যাট্রিয়াম",
+        "d": "ডাক্টাস ক্যুভিয়েরি"
+      },
+      "answer": "b",
+      "explanation": "বাল্বাস আর্টারিওসাস হৃৎপিণ্ড থেকে ভেন্ট্রাল অ্যাওর্টায় রক্ত চলাচল নিয়ন্ত্রণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "হৃৎপিণ্ড থেকে ভেন্ট্রাল অ্যাওর্টায় রক্ত চলাচল নিয়ন্ত্রণ করে → বাল্বাস আর্টারিওসাস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_44",
+      "type": "single",
+      "question": "রুই মাছের হৃৎপিণ্ডে সর্বপ্রথম সংকুচিত হয় কোন অংশ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাট্রিয়াম",
+        "b": "ভেন্ট্রিকল",
+        "c": "বাল্বাস আর্টারিওসাস",
+        "d": "সাইনাস ভেনোসাস"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছের হৃৎপিণ্ডে সর্বপ্রথম সাইনাস ভেনোসাস সংকুচিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "হৃৎপিণ্ডে সর্বপ্রথম সংকুচিত হয় → সাইনাস ভেনোসাস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_45",
+      "type": "multiple_completion",
+      "question": "রুই মাছের হৃৎপিণ্ডের ৩টি কপাটিকা হলো—",
+      "statements": [
+        "i. সাইনো-অ্যাট্রিয়াল কপাটিকা",
+        "ii. অ্যাট্রিও-ভেন্ট্রিকুলার কপাটিকা",
+        "iii. ভেন্ট্রিকুলো-বাল্বাস কপাটিকা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছের হৃৎপিণ্ডের কপাটিকা ৩ টি—সাইনো-অ্যাট্রিয়াল, অ্যাট্রিও-ভেন্ট্রিকুলার এবং ভেন্ট্রিকুলো-বাল্বাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "রুই মাছের হৃৎপিণ্ডের কপাটিকা ৩ টি → সাইনো-অ্যাট্রিয়াল, অ্যাট্রিও-ভেন্ট্রিকুলার, ভেন্ট্রিকুলো-বাল্বাস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_46",
+      "type": "multiple_completion",
+      "question": "রুই মাছের ধমনিতন্ত্রের অংশ হলো—",
+      "statements": [
+        "i. অন্তর্বাহী ব্রাঙ্কিয়াল ধমনি",
+        "ii. ডাক্টাস ক্যুভিয়েরি শিরা",
+        "iii. বহির্বাহী ব্রাঙ্কিয়াল ধমনি ও পৃষ্ঠীয় মহাধমনি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের ধমনিতন্ত্রের অংশ হলো অন্তর্বাহী ব্রাঙ্কিয়াল ধমনি, বহির্বাহী ব্রাঙ্কিয়াল ধমনি ও পৃষ্ঠীয় মহাধমনি; ডাক্টাস ক্যুভিয়েরি শিরাতন্ত্রের অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "রুই মাছের ধমনিতন্ত্রের অংশ → অন্তর্বাহী ব্রাঙ্কিয়াল ধমনি, বহির্বাহী ব্রাঙ্কিয়াল ধমনি, পৃষ্ঠীয় মহাধমনি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_47",
+      "type": "single",
+      "question": "রুই মাছে অন্তর্বাহী ও বহির্বাহী ব্রাঙ্কিয়াল ধমনি উভয়ই কত জোড়া করে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ জোড়া",
+        "b": "৩ জোড়া",
+        "c": "৪ জোড়া",
+        "d": "৫ জোড়া"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছে অন্তর্বাহী ও বহির্বাহী ব্রাঙ্কিয়াল ধমনি উভয়ই ৪ জোড়া করে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "অন্তর্বাহী ও বহির্বাহী ব্রাঙ্কিয়াল ধমনি উভয়ই → ৪ জোড়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_48",
+      "type": "single",
+      "question": "১ম ও ২য় বহির্বাহী ব্রাঙ্কিয়াল ধমনি মিলে কী গঠন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পার্শ্বীয় মহাধমনি বা ল্যাটেরাল অ্যাওর্টা",
+        "b": "ভেন্ট্রাল অ্যাওর্টা",
+        "c": "ক্যারোটিড ধমনি",
+        "d": "অপথ্যালমিক ধমনি"
+      },
+      "answer": "a",
+      "explanation": "১ম ও ২য় বহির্বাহী ব্রাঙ্কিয়াল ধমনি মিলে পার্শ্বীয় মহাধমনি বা ল্যাটেরাল অ্যাওর্টা গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "১ম ও ২য় বহির্বাহী ব্রাঙ্কিয়াল ধমনি মিলে গঠন করে → পার্শ্বীয় মহাধমনি/ল্যাটেরাল অ্যাওর্টা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_49",
+      "type": "single",
+      "question": "সিউডোব্রাঙ্কে রক্ত পরিবহন করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২য় বহির্বাহী ব্রাঙ্কিয়াল ধমনি",
+        "b": "১ম বহির্বাহী ব্রাঙ্কিয়াল ধমনি",
+        "c": "৩য় বহির্বাহী ব্রাঙ্কিয়াল ধমনি",
+        "d": "৪র্থ বহির্বাহী ব্রাঙ্কিয়াল ধমনি"
+      },
+      "answer": "b",
+      "explanation": "১ম বহির্বাহী ব্রাঙ্কিয়াল ধমনি সিউডোব্রাঙ্কে রক্ত পরিবহন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "সিউডোব্রাঙ্কে রক্ত পরিবহন করে → ১ম বহির্বাহী ব্রাঙ্কিয়াল ধমনি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_50",
+      "type": "single",
+      "question": "কোন ধমনি অপথ্যালমিক ধমনি হিসেবে বিস্তৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২য় বহির্বাহী ব্রাঙ্কিয়াল ধমনি",
+        "b": "৩য় বহির্বাহী ব্রাঙ্কিয়াল ধমনি",
+        "c": "৪র্থ বহির্বাহী ব্রাঙ্কিয়াল ধমনি",
+        "d": "১ম বহির্বাহী ব্রাঙ্কিয়াল ধমনি"
+      },
+      "answer": "d",
+      "explanation": "১ম বহির্বাহী ব্রাঙ্কিয়াল ধমনি অপথ্যালমিক ধমনি হিসেবে বিস্তৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "অপথ্যালমিক ধমনি হিসেবে বিস্তৃত হয় → ১ম বহির্বাহী ব্রাঙ্কিয়াল ধমনি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_51",
+      "type": "single",
+      "question": "ল্যাটেরাল ধমনির সামনে থেকে কোন ধমনি তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাবক্ল্যাভিয়ান ধমনি",
+        "b": "ইলিয়াক ধমনি",
+        "c": "ক্যারোটিড ধমনি",
+        "d": "কডাল ধমনি"
+      },
+      "answer": "c",
+      "explanation": "ল্যাটেরাল ধমনির সামনে থেকে ক্যারোটিড ধমনি তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "ল্যাটেরাল ধমনির সামনে থেকে তৈরি হয় → ক্যারোটিড ধমনি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_52",
+      "type": "single",
+      "question": "নিচের কোনটি ক্যারোটিড ধমনি হিসেবে বিস্তৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পার্শ্বীয় ধমনি",
+        "b": "পৃষ্ঠীয় মহাধমনি",
+        "c": "ভেন্ট্রাল অ্যাওর্টা",
+        "d": "সিলিয়াকো-মেসেন্টারিক ধমনি"
+      },
+      "answer": "a",
+      "explanation": "পার্শ্বীয় ধমনি ক্যারোটিড ধমনি হিসেবে বিস্তৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "ক্যারোটিড ধমনি হিসেবে বিস্তৃত হয় → পার্শ্বীয় ধমনি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_53",
+      "type": "single",
+      "question": "দুপাশের ল্যাটেরাল অ্যাওর্টা বা পার্শ্বীয় ধমনি পিছনে একীভূত হয়ে কী গঠন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভেন্ট্রাল অ্যাওর্টা",
+        "b": "ডর্সাল অ্যাওর্টা",
+        "c": "ক্যারোটিড ধমনি",
+        "d": "কডাল ধমনি"
+      },
+      "answer": "b",
+      "explanation": "দুপাশের ল্যাটেরাল অ্যাওর্টা বা পার্শ্বীয় ধমনি পিছনে একীভূত হয়ে ডর্সাল অ্যাওর্টা গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "দুপাশের ল্যাটেরাল অ্যাওর্টা বা পার্শ্বীয় ধমনি পিছনে একীভূত হয়ে গঠন করে → ডর্সাল অ্যাওর্টা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_54",
+      "type": "multiple_completion",
+      "question": "ডর্সাল অ্যাওর্টার শাখা হলো—",
+      "statements": [
+        "i. ক্যারোটিড ধমনি",
+        "ii. সাবক্ল্যাভিয়ান ও প্যারাইটাল ধমনি",
+        "iii. কডাল ধমনি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ডর্সাল অ্যাওর্টার শাখা হলো সাবক্ল্যাভিয়ান ধমনি, প্যারাইটাল ধমনি ও কডাল ধমনি; ক্যারোটিড ধমনি ল্যাটেরাল ধমনির সামনে থেকে তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "ডর্সাল অ্যাওর্টার শাখা → সাবক্ল্যাভিয়ান ধমনি, প্যারাইটাল ধমনি, কডাল ধমনি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_55",
+      "type": "single",
+      "question": "বক্ষ-পাখনা ও বক্ষচক্রে বিস্তৃত হয় কোন ধমনি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারাইটাল ধমনি",
+        "b": "ইলিয়াক ধমনি",
+        "c": "রেনাল ধমনি",
+        "d": "সাবক্ল্যাভিয়ান ধমনি"
+      },
+      "answer": "d",
+      "explanation": "সাবক্ল্যাভিয়ান ধমনি বক্ষ-পাখনা ও বক্ষচক্রে বিস্তৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "বক্ষ-পাখনা ও বক্ষচক্রে বিস্তৃত হয় → সাবক্ল্যাভিয়ান ধমনি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_56",
+      "type": "single",
+      "question": "রুই মাছের বক্ষ পাখনাকে (pectoral fin) রক্ত সরবরাহ করে কোন ধমনি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাবক্ল্যাভিয়ান ধমনি",
+        "b": "কডাল ধমনি",
+        "c": "ইলিয়াক ধমনি",
+        "d": "সিলিয়াকো-মেসেন্টারিক ধমনি"
+      },
+      "answer": "a",
+      "explanation": "সাবক্ল্যাভিয়ান ধমনি রুই মাছের বক্ষ পাখনাকে (pectoral fin) রক্ত সরবরাহ করে।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "রুই মাছের বক্ষ পাখনাকে (pectoral fin) রক্ত সরবরাহ করে → সাবক্ল্যাভিয়ান ধমনি। [DAT: 20-21]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_57",
+      "type": "multiple_completion",
+      "question": "সিলিয়াকো-মেসেন্টারিক ধমনি রক্ত সরবরাহ করে—",
+      "statements": [
+        "i. পাকস্থলি ও যকৃতে",
+        "ii. অগ্ন্যাশয় ও মলাশয়ে",
+        "iii. বায়ুথলি ও অন্ত্রে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "সিলিয়াকো-মেসেন্টারিক ধমনি পাকস্থলি, যকৃত, অগ্ন্যাশয়, মলাশয়, বায়ুথলি ও অন্ত্র বা আন্ত্রিক অঙ্গে রক্ত সরবরাহ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "পাকস্থলি, যকৃত, অগ্ন্যাশয়, মলাশয়, বায়ুথলি, অন্ত্র বা আন্ত্রিক অঙ্গে রক্ত সরবরাহ করে → সিলিয়াকো-মেসেন্টারিক ধমনি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_58",
+      "type": "single",
+      "question": "প্যারাইটাল ধমনি কোথায় রক্ত সরবরাহ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বক্ষচক্রে",
+        "b": "দেহপ্রাচীরে",
+        "c": "বৃক্কে",
+        "d": "শ্রোণি পাখনায়"
+      },
+      "answer": "b",
+      "explanation": "প্যারাইটাল ধমনি দেহপ্রাচীরে রক্ত সরবরাহ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "প্যারাইটাল ধমনি রক্ত সরবরাহ করে → দেহপ্রাচীরে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_59",
+      "type": "single",
+      "question": "রেনাল ধমনি কোথায় রক্ত সরবরাহ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যকৃতে",
+        "b": "লেজে",
+        "c": "বৃক্কে",
+        "d": "দেহপ্রাচীরে"
+      },
+      "answer": "c",
+      "explanation": "রেনাল ধমনি বৃক্কে রক্ত সরবরাহ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "রেনাল ধমনি রক্ত সরবরাহ করে → বৃক্কে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_60",
+      "type": "single",
+      "question": "ইলিয়াক ধমনি কোথায় রক্ত সরবরাহ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শ্রোণি পাখনায়",
+        "b": "বক্ষ পাখনায়",
+        "c": "পৃষ্ঠ পাখনায়",
+        "d": "পুচ্ছ পাখনায়"
+      },
+      "answer": "a",
+      "explanation": "ইলিয়াক ধমনি শ্রোণি পাখনায় রক্ত সরবরাহ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "ইলিয়াক ধমনি রক্ত সরবরাহ করে → শ্রোণি পাখনায়।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_61",
+      "type": "single",
+      "question": "কডাল ধমনি কোথায় রক্ত সরবরাহ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃক্কে",
+        "b": "দেহপ্রাচীরে",
+        "c": "বক্ষচক্রে",
+        "d": "লেজে"
+      },
+      "answer": "d",
+      "explanation": "কডাল ধমনি লেজে রক্ত সরবরাহ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "কডাল ধমনি রক্ত সরবরাহ করে → লেজে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_62",
+      "type": "single",
+      "question": "শ্রোণি-পাখনায় রক্ত সংবহন করে কোন ধমনি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাবক্ল্যাভিয়ান ধমনি",
+        "b": "প্যারাইটাল ধমনি",
+        "c": "ইলিয়াক ধমনি",
+        "d": "কডাল ধমনি"
+      },
+      "answer": "c",
+      "explanation": "ইলিয়াক ধমনি শ্রোণি-পাখনায় রক্ত সংবহন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "শ্রোণি-পাখনায় রক্ত সংবহন করে → ইলিয়াক ধমনি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_63",
+      "type": "single",
+      "question": "রুই মাছের শিরাতন্ত্রের ২টি অংশ কী কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অন্তর্বাহী ও বহির্বাহী",
+        "b": "সিস্টেমিক ও পোর্টাল",
+        "c": "ধমনি ও কৈশিক",
+        "d": "হেপাটিক ও ক্যারোটিড"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের শিরাতন্ত্রের ২ টি অংশ হলো সিস্টেমিক ও পোর্টাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "রুই মাছের শিরাতন্ত্রের ২ টি অংশ → সিস্টেমিক ও পোর্টাল।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_64",
+      "type": "single",
+      "question": "রুই মাছের রক্তরস কোন বর্ণের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বর্ণহীন",
+        "b": "লালচে",
+        "c": "হালকা সবুজ",
+        "d": "হালকা হলুদ"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছের রক্তরস হালকা হলুদ বর্ণের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "রুইমাছের রক্তরস → হালকা হলুদ বর্ণের।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_65",
+      "type": "multiple_completion",
+      "question": "দেহের সম্মুখ অংশ থেকে রক্ত সংগ্রহ করে ডাক্টাস ক্যুভিয়েরিতে উন্মুক্ত হয়—",
+      "statements": [
+        "i. সম্মুখ কার্ডিনাল শিরা",
+        "ii. জুগুলার শিরা",
+        "iii. হেপাটিক পোর্টাল শিরা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সম্মুখ কার্ডিনাল ও জুগুলার শিরা দেহের সম্মুখ অংশ থেকে রক্ত সংগ্রহ করে ডাক্টাস ক্যুভিয়েরিতে উন্মুক্ত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "দেহের সম্মুখ অংশ থেকে রক্ত সংগ্রহ করে ডাক্টাস ক্যুভিয়েরিতে উন্মুক্ত হয় → সম্মুখ কার্ডিনাল ও জুগুলার শিরা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_66",
+      "type": "single",
+      "question": "রুই মাছের পোর্টালতন্ত্র কোন ২ ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিস্টেমিক ও পালমোনারি",
+        "b": "কার্ডিনাল ও জুগুলার",
+        "c": "হেপাটিক ও রেনাল",
+        "d": "ক্যারোটিড ও ইলিয়াক"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছের পোর্টালতন্ত্র ২ ধরনের—হেপাটিক ও রেনাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "রুই মাছের পোর্টালতন্ত্র ২ ধরনের → হেপাটিক ও রেনাল।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_67",
+      "type": "single",
+      "question": "হেপাটিক সাইনাস থেকে রক্ত সংগ্রহ করে কোন শিরা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইনাস ভেনোসাস শিরা",
+        "b": "জুগুলার শিরা",
+        "c": "সম্মুখ কার্ডিনাল শিরা",
+        "d": "হেপাটিক পোর্টাল শিরা"
+      },
+      "answer": "a",
+      "explanation": "সাইনাস ভেনোসাস শিরা হেপাটিক সাইনাস থেকে রক্ত সংগ্রহ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 57,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "হেপাটিক সাইনাস থেকে রক্ত সংগ্রহ করে → সাইনাস ভেনোসাস শিরা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_68",
+      "type": "single",
+      "question": "রুই মাছের হৃৎপিণ্ডকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আর্টারিয়াল হার্ট",
+        "b": "ভেনাস হার্ট বা শিরা হৃৎপিণ্ড",
+        "c": "মিক্সড হার্ট",
+        "d": "পালমোনারি হার্ট"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের হৃৎপিণ্ডকে ভেনাস হার্ট বা শিরা হৃৎপিণ্ড বলে।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "রুই মাছের হৃৎপিণ্ডকে বলে → ভেনাস হার্ট/ শিরা হৃৎপিণ্ড। [DAT: 18-19]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_69",
+      "type": "single",
+      "question": "রুই মাছের হৃদপ্রাচীর কী নামে পরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেরিটোনিয়াম",
+        "b": "প্লুরা",
+        "c": "মেসোরকিয়াম",
+        "d": "পেরিকার্ডিয়াম"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছের হৃদপ্রাচীর হলো পেরিকার্ডিয়াম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "রুই মাছের হৃদপ্রাচীর → পেরিকার্ডিয়াম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_70",
+      "type": "single",
+      "question": "রুই মাছের দেহে রক্ত সংবহনের সঠিক ক্রম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাট্রিয়াম → সাইনাস ভেনোসাস → ভেন্ট্রিকল → বাল্বাস আর্টারিওসাস",
+        "b": "সাইনাস ভেনোসাস → ভেন্ট্রিকল → অ্যাট্রিয়াম → বাল্বাস আর্টারিওসাস",
+        "c": "সাইনাস ভেনোসাস → অ্যাট্রিয়াম → ভেন্ট্রিকল → বাল্বাস আর্টারিওসাস",
+        "d": "বাল্বাস আর্টারিওসাস → ভেন্ট্রিকল → অ্যাট্রিয়াম → সাইনাস ভেনোসাস"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছের দেহে রক্ত সংবহনের সঠিক ক্রম হলো: সাইনাস ভেনোসাস → অ্যাট্রিয়াম → ভেন্ট্রিকল → বাল্বাস আর্টারিওসাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "রুই মাছের দেহে রক্ত সংবহনের সঠিক ক্রমঃ সাইনাস ভেনোসাস → অ্যাট্রিয়াম → ভেন্ট্রিকল → বাল্বাস আর্টারিওসাস।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_71",
+      "type": "single",
+      "question": "রুই মাছের প্রত্যেক ফুলকার দুটি সদৃশ অংশকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হেমিব্রাঙ্ক",
+        "b": "হোলোব্রাঙ্ক",
+        "c": "সিউডোব্রাঙ্ক",
+        "d": "ফুলকা রেকার"
+      },
+      "answer": "a",
+      "explanation": "রুই মাছের প্রত্যেক ফুলকার দুটি সদৃশ অংশকে হেমিব্রাঙ্ক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "প্রত্যেক ফুলকার দুটি সদৃশ অংশকে বলে → হেমিব্রাঙ্ক।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_72",
+      "type": "single",
+      "question": "রুই মাছের একটি পূর্ণ ফুলকাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হেমিব্রাঙ্ক",
+        "b": "হোলোব্রাঙ্ক",
+        "c": "সিউডোব্রাঙ্ক",
+        "d": "ফুলকা আর্চ"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের একটি পূর্ণ ফুলকাকে হোলোব্রাঙ্ক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "একটি পূর্ণ ফুলকাকে বলে → হোলোব্রাঙ্ক।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_73",
+      "type": "single",
+      "question": "রুই মাছের দুটি ফুলকা প্রকোষ্ঠে মোট কত জোড়া ফুলকা থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ জোড়া",
+        "b": "৩ জোড়া",
+        "c": "৫ জোড়া",
+        "d": "৪ জোড়া"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছের দুটি ফুলকা প্রকোষ্ঠে চার জোড়া ফুলকা থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "দুটি ফুলকা প্রকোষ্ঠ ফুলকা বহন করে → চার জোড়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_74",
+      "type": "single",
+      "question": "রুই মাছে ফুলকা আর্চের সংখ্যা কত জোড়া?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩ জোড়া",
+        "b": "৪ জোড়া",
+        "c": "৫ জোড়া",
+        "d": "৬ জোড়া"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছে ফুলকা আর্চ ৫ জোড়া থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "ফুলকা আর্চ → ৫ জোড়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_75",
+      "type": "single",
+      "question": "হাইওয়েড আর্চের হ্রাসপ্রাপ্ত ফুলকাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিউডোব্রাঙ্ক",
+        "b": "হেমিব্রাঙ্ক",
+        "c": "হোলোব্রাঙ্ক",
+        "d": "পেক্টিনেট ফুলকা"
+      },
+      "answer": "a",
+      "explanation": "হাইওয়েড আর্চের হ্রাসপ্রাপ্ত ফুলকাকে সিউডোব্রাঙ্ক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "হাইওয়েড আর্চের হ্রাসপ্রাপ্ত ফুলকাকে বলে → সিউডোব্রাঙ্ক।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_76",
+      "type": "single",
+      "question": "ফুলকা আর্চের ভিতরের গলবিল প্রাচীরের ভাঁজকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফুলকা ল্যামিলা",
+        "b": "ফুলকা রেকার",
+        "c": "ফুলকা ফিলামেন্ট",
+        "d": "সিউডোব্রাঙ্ক"
+      },
+      "answer": "b",
+      "explanation": "ফুলকা আর্চের ভিতরের গলবিল প্রাচীরের ভাঁজকে ফুলকা রেকার বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "ফুলকা আর্চের ভিতরের গলবিল প্রাচীরের ভাঁজকে বলে → ফুলকা রেকার।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_77",
+      "type": "single",
+      "question": "রুই মাছের প্রতি পার্শ্বে কয়টি ফুলকা আর্চ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩ টি",
+        "b": "৪ টি",
+        "c": "৬ টি",
+        "d": "৫ টি"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছে প্রতি পার্শ্বে ৫ টি ফুলকা আর্চ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "রুই মাছে প্রতি পার্শ্বে ফুলকা আর্চ থাকে → ৫ টি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_78",
+      "type": "single",
+      "question": "Labeo rohita-র প্রধান শ্বসন অঙ্গ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বায়ুথলি",
+        "b": "ত্বক",
+        "c": "ফুলকা",
+        "d": "ফুসফুস"
+      },
+      "answer": "c",
+      "explanation": "Labeo rohita-র প্রধান শ্বসন অঙ্গ হলো ফুলকা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "Labeo rohita-র প্রধান শ্বসন অঙ্গ → ফুলকা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_79",
+      "type": "single",
+      "question": "রুই মাছের ফুলকায় রক্তনালির মধ্যে রক্ত পানির স্রোতের বিপরীত দিকে প্রবাহিত হওয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রতিস্রোত তন্ত্র",
+        "b": "সমস্রোত তন্ত্র",
+        "c": "পোর্টাল তন্ত্র",
+        "d": "ব্যাপন তন্ত্র"
+      },
+      "answer": "a",
+      "explanation": "রুই মাছের ফুলকায় রক্তনালির মধ্যে রক্ত পানির স্রোতের বিপরীত প্রবাহিত হওয়াকে প্রতিস্রোত তন্ত্র বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "রুই মাছের ফুলকায় রক্তনালির মধ্যে রক্ত পানির স্রোতের বিপরীত প্রবাহিত হওয়াকে বলে → প্রতিস্রোত তন্ত্র।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_80",
+      "type": "single",
+      "question": "রুই মাছের গলবিলীয় অঞ্চলে ফুলকা ছিদ্র কত জোড়া থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪ জোড়া (৮ টি)",
+        "b": "৫ জোড়া (১০ টি)",
+        "c": "৩ জোড়া (৬ টি)",
+        "d": "৬ জোড়া (১২ টি)"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের গলবিলীয় অঞ্চলে ৫ জোড়া (১০ টি) ফুলকা ছিদ্র থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "রুই মাছের গলবিলীয় অঞ্চলে ফুলকা ছিদ্র থাকে → ৫ জোড়া (১০ টি)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_81",
+      "type": "multiple_completion",
+      "question": "রুই মাছের বায়ুথলি বা পটকাতে বিদ্যমান গ্যাস হলো—",
+      "statements": [
+        "i. O₂ (অধিকাংশ)",
+        "ii. N₂",
+        "iii. CO₂"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছের বায়ুথলি বা পটকাতে O₂ (অধিকাংশ), N₂ ও CO₂ গ্যাস বিদ্যমান থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "বায়ুথলি বা পটকাতে বিদ্যমান গ্যাস → O₂ অধিকাংশ, N₂ ও CO₂।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_82",
+      "type": "single",
+      "question": "রুই মাছের ফুলকাতে গ্যাসের বিনিময় হয় কোন প্রক্রিয়ায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অভিস্রবণ",
+        "b": "সক্রিয় পরিবহন",
+        "c": "ব্যাপন",
+        "d": "ইমবাইবিশন"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছের ফুলকাতে গ্যাসের বিনিময় ব্যাপন প্রক্রিয়ায় ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "ফুলকাতে গ্যাসের বিনিময় হয় → ব্যাপন প্রক্রিয়ায়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_83",
+      "type": "single",
+      "question": "ফুলকা থেকে রক্তে সর্বোচ্চ অক্সিজেন গ্রহণ নিশ্চিত হয় কোনটির মাধ্যমে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফুলকা রেকার",
+        "b": "পোর্টাল তন্ত্র",
+        "c": "ডাক্টাস নিউম্যাটিকাস",
+        "d": "প্রতিস্রোত তন্ত্র"
+      },
+      "answer": "d",
+      "explanation": "প্রতিস্রোত তন্ত্রের মাধ্যমে ফুলকা থেকে রক্তে সর্বোচ্চ অক্সিজেন গ্রহণ নিশ্চিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "ফুলকা থেকে রক্তে সর্বোচ্চ অক্সিজেন গ্রহণ নিশ্চিত হয় → প্রতিস্রোত তন্ত্র এর মাধ্যমে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_84",
+      "type": "single",
+      "question": "ফুলকা ছিদ্রের মধ্যবর্তী গলবিলের প্রাচীর দেখতে কিসের মতো?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আর্চের মতো (ধনুকাকৃতি)",
+        "b": "চিরুনির মতো",
+        "c": "নলাকার",
+        "d": "গোলাকার"
+      },
+      "answer": "a",
+      "explanation": "ফুলকা ছিদ্রের মধ্যবর্তী গলবিলের প্রাচীর দেখতে আর্চের মতো (ধনুকাকৃতি)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "ফুলকা ছিদ্রের মধ্যবর্তী গলবিলের প্রাচীর দেখতে → আর্চের মতো (ধনুকাকৃতি)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_85",
+      "type": "single",
+      "question": "অন্ননালি ও বায়ুথলির সংযোগকারী নালির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডাক্টাস ক্যুভিয়েরি",
+        "b": "নিউম্যাটিক নালি বা ডাক্টাস নিউম্যাটিকাস",
+        "c": "প্যারাইটাল নালি",
+        "d": "রেটিয়া মিরাবিলি"
+      },
+      "answer": "b",
+      "explanation": "অন্ননালি ও বায়ুথলির সংযোগকারী নালিকে নিউম্যাটিক নালি বা ডাক্টাস নিউম্যাটিকাস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "অন্ননালি ও বায়ুথলির সংযোগকারী নালি → নিউম্যাটিক নালি/ডাক্টাস নিউম্যাটিকাস।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_86",
+      "type": "single",
+      "question": "ফাইসোক্লিস্টাস (Physoclistous) ধরনের বায়ুথলি পাওয়া যায় কোন মাছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রুই ও কাতলা",
+        "b": "কাতলা ও পুঁটি",
+        "c": "টাকি ও কই",
+        "d": "রুই ও পুঁটি"
+      },
+      "answer": "c",
+      "explanation": "ফাইসোক্লিস্টাস (Physoclistous) ধরনের বায়ুথলি টাকি ও কই মাছে পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "ফাইসোক্লিস্টাস (Physoclistous) ধরনের বায়ুথলি পাওয়া যায় → টাকি, কই মাছে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_87",
+      "type": "single",
+      "question": "যেসব বায়ুথলি নালিপথে অন্ননালির সাথে যুক্ত থাকে, তাদের কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফাইসোক্লিস্টাস বায়ুথলি",
+        "b": "পেলাজিক বায়ুথলি",
+        "c": "ব্রাঙ্কিয়াল বায়ুথলি",
+        "d": "ফাইসোস্টোমাস বায়ুথলি"
+      },
+      "answer": "d",
+      "explanation": "যেসব বায়ুথলি নালিপথে অন্ননালির সাথে যুক্ত থাকে তাদের ফাইসোস্টোমাস বায়ুথলি বলে (যেমন—রুই, কাতলা, পুঁটি)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "যেসব বায়ুথলি নালিপথে অন্ননালির সাথে যুক্ত থাকে তাদের বলে → ফাইসোস্টোমাস বায়ুথলি (রুই, কাতলা, পুঁটি)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_88",
+      "type": "single",
+      "question": "বায়ুথলির উভয় প্রকোষ্ঠের অন্তঃপ্রাচীরে লাল রঙের গ্যাস গ্রন্থিকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেটিয়া মিরাবিলি",
+        "b": "ভেবেরিয়ান অসিকল",
+        "c": "সিউডোব্রাঙ্ক",
+        "d": "হাইপোব্রাঙ্কিয়াল গ্রন্থি"
+      },
+      "answer": "a",
+      "explanation": "বায়ুথলির উভয় প্রকোষ্ঠের অন্তঃপ্রাচীরে অবস্থিত লাল রঙের গ্যাস গ্রন্থিকে রেটিয়া মিরাবিলি (মিশ্র গ্রন্থি) বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "বায়ুথলির উভয় প্রকোষ্ঠের অন্তঃপ্রাচীরে লাল রঙের গ্যাস গ্রন্থিকে বলে → রেটিয়া মিরাবিলি (মিশ্র গ্রন্থি)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_89",
+      "type": "single",
+      "question": "রুই মাছের বায়ুথলি যে ক্ষুদ্র অস্থি দিয়ে অন্তঃকর্ণের সাথে যুক্ত থাকে, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেটিয়া মিরাবিলি",
+        "b": "ভেবেরিয়ান অসিকল",
+        "c": "ফুলকা আর্চ",
+        "d": "হাইওয়েড আর্চ"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের বায়ুথলি ভেবেরিয়ান অসিকল নামক ক্ষুদ্র অস্থি দিয়ে অন্তঃকর্ণের সাথে যুক্ত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "রুই মাছের বায়ুথলি যে ক্ষুদ্র অস্থি দিয়ে অন্তঃকর্ণের সাথে যুক্ত তাকে বলে → ভেবেরিয়ান অসিকল।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_90",
+      "type": "single",
+      "question": "ভেবেরিয়ান অস্থিমালার কাজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খাদ্য পরিপাক",
+        "b": "রক্ত সংবহন",
+        "c": "ভারসাম্য রক্ষা",
+        "d": "রেচন নিয়ন্ত্রণ"
+      },
+      "answer": "c",
+      "explanation": "ভেবেরিয়ান অস্থিমালার কাজ হলো ভারসাম্য রক্ষা করা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "ভেবেরিয়ান অস্থিমালার কাজ → ভারসাম্য রক্ষা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_91",
+      "type": "single",
+      "question": "পটকা, সাঁতার থলি, সন্তরণ থলি, হাইড্রোস্টাটিক অঙ্গ বা ভাসমান অঙ্গ বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফুলকা প্রকোষ্ঠ",
+        "b": "পেরিকার্ডিয়াল গহ্বর",
+        "c": "হৃৎপিণ্ড",
+        "d": "বায়ুথলি"
+      },
+      "answer": "d",
+      "explanation": "বায়ুথলিকে পটকা, সাঁতার থলি, সন্তরণ থলি, হাইড্রোস্টাটিক অঙ্গ বা ভাসমান অঙ্গ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "পটকা বা সাঁতার থলি বা সন্তরণ থলি বা হাইড্রোস্টাটিক অঙ্গ বা ভাসমান অঙ্গ → বায়ুথলি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_92",
+      "type": "multiple_completion",
+      "question": "রুই মাছের বায়ুথলির কাজ হলো—",
+      "statements": [
+        "i. আপেক্ষিক গুরুত্ব নিয়ন্ত্রণ ও প্লবতা রক্ষা",
+        "ii. শব্দ উৎপাদন, শব্দ গ্রহণ ও অক্সিজেনের আধার হিসেবে কাজ",
+        "iii. রক্তের রেচন বর্জ্য পরিস্রাবণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "বায়ুথলির কাজ হলো আপেক্ষিক গুরুত্ব নিয়ন্ত্রণ, প্লবতা রক্ষা, শব্দ উৎপাদন, অক্সিজেনের আধার, পানিতে মাছকে স্থির রাখা, শব্দ গ্রহণ, অভিযোজন, প্রতিধ্বনি, শ্বসন ও চাপ নিয়ন্ত্রণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "বায়ুথলির কাজ → আপেক্ষিক গুরুত্ব নিয়ন্ত্রণ, প্লবতা রক্ষা, শব্দ উৎপাদন, অক্সিজেনের আধার, পানিতে মাছকে স্থির রাখা, শব্দ গ্রহণ, অভিযোজন, প্রতিধ্বনি, শ্বসন, চাপ নিয়ন্ত্রণ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_93",
+      "type": "multiple_completion",
+      "question": "রুই মাছের বায়ুথলির ক্ষেত্রে প্রযোজ্য হলো—",
+      "statements": [
+        "i. দুটি অসম প্রকোষ্ঠে বিভক্ত",
+        "ii. প্রাচীর ৩ স্তর বিশিষ্ট",
+        "iii. সিপ্রিনিড মাছে ফাইসোস্টোমাস ধরনের"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের বায়ুথলি দুটি অসম প্রকোষ্ঠে বিভক্ত, এর প্রাচীর ২ স্তর বিশিষ্ট এবং সিপ্রিনিড মাছে এটি ফাইসোস্টোমাস ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "বায়ুথলি → দুটি অসম প্রকোষ্ঠে বিভক্ত, প্রাচীর ২ স্তর বিশিষ্ট, সিপ্রিনিড মাছে ফাইসোস্টোমাস ধরনের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_94",
+      "type": "single",
+      "question": "উপযুক্ত পরিবেশের অভাবে পরিপক্ক ডিম দেহে শোষিত হওয়ার ঘটনাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পনিং",
+        "b": "অর্গানোজেনেসিস",
+        "c": "অ্যাটরেশিয়া",
+        "d": "ক্লিভেজ"
+      },
+      "answer": "c",
+      "explanation": "উপযুক্ত পরিবেশের অভাবে পরিপক্ক ডিম দেহে শোষিত হওয়ার ঘটনাকে অ্যাটরেশিয়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "উপযুক্ত পরিবেশের অভাবে পরিপক্ক ডিম দেহে শোষিত হওয়ার ঘটনাকে বলে → অ্যাটরেশিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_95",
+      "type": "single",
+      "question": "শুক্রাশয়ের পেরিটোনিয়ামের ভাঁজ কোন ঝিল্লি দিয়ে দেহপ্রাচীরে ঝুলানো থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেসোরকিয়াম",
+        "b": "মেসোভেরিয়াম",
+        "c": "পেরিকার্ডিয়াম",
+        "d": "ব্রাঙ্কিওস্টেগাল পর্দা"
+      },
+      "answer": "a",
+      "explanation": "শুক্রাশয়ের পেরিটোনিয়ামের ভাঁজ মেসোরকিয়াম ঝিল্লি দিয়ে দেহপ্রাচীরে ঝুলানো থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "শুক্রাশয়ের পেরিটোনিয়ামের ভাঁজ দেহপ্রাচীরে ঝুলানো → মেসোরকিয়াম ঝিল্লি দিয়ে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_96",
+      "type": "single",
+      "question": "ডিম্বাশয়ের পেরিটোনিয়ামের ভাঁজ কোনটি দিয়ে দেহপ্রাচীরে ঝুলানো থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেসোরকিয়াম",
+        "b": "মেসোভেরিয়াম",
+        "c": "পেরিকার্ডিয়াম",
+        "d": "ব্রাঙ্কিওস্টেগাল পর্দা"
+      },
+      "answer": "b",
+      "explanation": "ডিম্বাশয়ের পেরিটোনিয়ামের ভাঁজ মেসোভেরিয়াম দিয়ে দেহপ্রাচীরে ঝুলানো থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "ডিম্বাশয়ের পেরিটোনিয়ামের ভাঁজ দেহপ্রাচীরে ঝুলানো → মেসোভেরিয়াম দিয়ে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_97",
+      "type": "single",
+      "question": "রুই মাছ কত বছর বয়সে জননক্ষম হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ বছর",
+        "b": "৩ বছর",
+        "c": "৪ বছর",
+        "d": "২ বছর"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছ ২ বছর বয়সে জননক্ষম হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "রুই মাছ জননক্ষম হয় → ২ বছর বয়সে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_98",
+      "type": "single",
+      "question": "রুই মাছের প্রজনন সময় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জুন-জুলাই",
+        "b": "মার্চ-এপ্রিল",
+        "c": "সেপ্টেম্বর-অক্টোবর",
+        "d": "নভেম্বর-ডিসেম্বর"
+      },
+      "answer": "a",
+      "explanation": "রুই মাছের প্রজনন সময় জুন-জুলাই।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "রুই মাছের প্রজনন সময় → জুন-জুলাই।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_99",
+      "type": "single",
+      "question": "স্ত্রী রুই মাছ কোন সময়ে ডিম পাড়ে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জানুয়ারি-মার্চ",
+        "b": "মার্চ-মে",
+        "c": "জুন-আগস্ট",
+        "d": "অক্টোবর-ডিসেম্বর"
+      },
+      "answer": "c",
+      "explanation": "স্ত্রী রুই মাছ জুন-আগস্ট মাসে ডিম পাড়ে।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "স্ত্রী রুই মাছ ডিম পাড়ে → জুন-আগস্ট মাস। [MAT: 17-18]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_100",
+      "type": "single",
+      "question": "রুই মাছ বা কার্প মাছের সর্ববৃহৎ প্রাকৃতিক প্রজনন কেন্দ্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পদ্মা নদী",
+        "b": "হালদা নদী",
+        "c": "মেঘনা নদী",
+        "d": "সুরমা নদী"
+      },
+      "answer": "b",
+      "explanation": "হালদা নদী রুই মাছ বা কার্প মাছের সর্ববৃহৎ প্রাকৃতিক প্রজনন কেন্দ্র বা মৎস্য খনি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "রুই মাছের/ কার্প মাছের সর্ববৃহৎ প্রাকৃতিক প্রজনন কেন্দ্র / মৎস্য খনি → হালদা নদী।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_101",
+      "type": "multiple_completion",
+      "question": "রুই মাছের স্পনিংয়ের জন্য প্রয়োজন—",
+      "statements": [
+        "i. ১৪°C-এর কম তাপমাত্রা ও স্থির স্বচ্ছ পানি",
+        "ii. পর্যাপ্ত O₂ ও ২৪-২৮°C তাপমাত্রা",
+        "iii. বিরামহীন স্রোতযুক্ত ও ঘোলাটে পানি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "স্পনিংয়ের জন্য পর্যাপ্ত O₂, ২৪-২৮°C তাপমাত্রা এবং বিরামহীন স্রোতযুক্ত ও ঘোলাটে পানি প্রয়োজন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "স্পনিংয়ের জন্য প্রয়োজন → পর্যাপ্ত O₂, ২৪-২৮°C তাপমাত্রা, বিরামহীন স্রোতযুক্ত ও ঘোলাটে পানি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_102",
+      "type": "single",
+      "question": "নিচের কোনটিকে মৎস্য খনি বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মধুমতী নদী",
+        "b": "গড়াই নদী",
+        "c": "আড়িয়াল খাঁ নদী",
+        "d": "হালদা নদী"
+      },
+      "answer": "d",
+      "explanation": "হালদা নদীকে মৎস্য খনি বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "মৎস্য খনি বলে → হালদা নদীকে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_103",
+      "type": "multiple_completion",
+      "question": "রুই মাছের প্রাকৃতিক প্রজনন স্থান হলো—",
+      "statements": [
+        "i. আড়িয়াল খাঁ নদী ও মধুমতী নদী",
+        "ii. গড়াই নদী ও আদি ব্রহ্মপুত্র নদ",
+        "iii. চলন বিল ও টাঙ্গুয়ার হাওড়ের প্লাবনভূমি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "আড়িয়াল খাঁ নদী, মধুমতী নদী, গড়াই নদী, আদি ব্রহ্মপুত্র নদ, চলন বিল ও টাঙ্গুয়ার হাওড়ের প্লাবনভূমি রুই মাছের প্রাকৃতিক প্রজনন স্থান।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "রুই মাছের প্রাকৃতিক প্রজনন স্থান → আড়িয়াল খাঁ নদী, মধুমতী নদী, গড়াই নদী, আদি ব্রহ্মপুত্র নদ, চলন বিল ও টাঙ্গুয়ার হাওড়ের প্লাবনভূমি। [DAT: 22-23]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_104",
+      "type": "single",
+      "question": "রুই মাছের প্রজননকে ত্বরান্বিত করে কোন গ্যাস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "O₂",
+        "b": "CO₂",
+        "c": "N₂",
+        "d": "NH₃"
+      },
+      "answer": "a",
+      "explanation": "অক্সিজেন (O₂) রুই মাছের প্রজননকে ত্বরান্বিত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "রুই মাছের প্রজননকে ত্বরান্বিত করে → O₂।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_105",
+      "type": "single",
+      "question": "রুই মাছের ডিম ছাড়ার সময় পানির তাপমাত্রা কত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৪-১৮° সে.",
+        "b": "২৪-২৮° সে.",
+        "c": "৩০-৩৫° সে.",
+        "d": "১৮-২২° সে."
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের ডিম ছাড়ার সময় পানির তাপমাত্রা ২৪-২৮° সে. থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "রুই মাছের ডিম ছাড়ার সময় পানির তাপমাত্রা থাকে → ২৪-২৮° সে.।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_106",
+      "type": "single",
+      "question": "রুই মাছের ক্লিভেজ কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হলোব্লাস্টিক",
+        "b": "সর্পিল",
+        "c": "অরীয়",
+        "d": "মেরোব্লাস্টিক"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছের ক্লিভেজ মেরোব্লাস্টিক ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "রুই মাছের ক্লিভেজ → মেরোব্লাস্টিক।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_107",
+      "type": "single",
+      "question": "রুই মাছের ডিম নিষিক্ত হওয়ার কত সময় পর ক্লিভেজ শুরু হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০-১৫ মিনিট পর",
+        "b": "১৫-২০ মিনিট পর",
+        "c": "৩০-৪৫ মিনিট পর",
+        "d": "৬০-৯০ মিনিট পর"
+      },
+      "answer": "c",
+      "explanation": "ডিম নিষিক্ত হওয়ার ৩০-৪৫ মিনিট পর ক্লিভেজ শুরু হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "ক্লিভেজ শুরু হয় → ডিম নিষিক্ত হওয়ার ৩০-৪৫ মিনিট পর।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_108",
+      "type": "single",
+      "question": "রুই মাছের ১৫-১৮ ঘন্টার লার্ভাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডিমপোনা বা রেণুপোনা",
+        "b": "ধানী পোনা",
+        "c": "আঙ্গুলি পোনা",
+        "d": "গ্যাস্ট্রুলা"
+      },
+      "answer": "a",
+      "explanation": "১৫-১৮ ঘন্টার লার্ভাকে ডিমপোনা বা রেণুপোনা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "১৫-১৮ ঘন্টার লার্ভাকে বলে → ডিমপোনা/রেণুপোনা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_109",
+      "type": "single",
+      "question": "ডিম থেকে সদ্য নির্গত লার্ভা থেকে ৭২ ঘন্টা পর্যন্ত দশাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধানী পোনা",
+        "b": "রেণু পোনা",
+        "c": "আঙ্গুলি পোনা",
+        "d": "পেলাজিক ডিম"
+      },
+      "answer": "b",
+      "explanation": "ডিম থেকে সদ্য নির্গত লার্ভা থেকে ৭২ ঘন্টা পর্যন্ত দশাকে রেণু পোনা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "ডিম থেকে সদ্য নির্গত লার্ভা থেকে ৭২ ঘন্টা পর্যন্ত → রেণু পোনা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_110",
+      "type": "single",
+      "question": "কোন দশা ৭২ ঘন্টার মধ্যে কুসুমথলির খাদ্য খেয়ে নিঃশেষ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধানী পোনা",
+        "b": "আঙ্গুলি পোনা",
+        "c": "গ্যাস্ট্রুলা",
+        "d": "রেণু পোনা"
+      },
+      "answer": "d",
+      "explanation": "রেণু পোনা ৭২ ঘন্টার মধ্যে কুসুমথলির খাদ্য খেয়ে নিঃশেষ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "৭২ ঘন্টার মধ্যে কুসুমথলির খাদ্য খেয়ে নিঃশেষ করে → রেণু পোনা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_111",
+      "type": "single",
+      "question": "কোন দশায় সব পাখনায় পাখনা দণ্ড দেখা যায় এবং পৌষ্টিক নালির উদ্ভব ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধানী পোনায়",
+        "b": "আঙ্গুলি পোনায়",
+        "c": "রেণু পোনায়",
+        "d": "ব্লাস্টুলায়"
+      },
+      "answer": "c",
+      "explanation": "রেণু পোনায় সব পাখনায় পাখনা দণ্ড দেখা যায় এবং পৌষ্টিক নালির উদ্ভব ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "সব পাখনায় পাখনা দণ্ড দেখা যায় এবং পৌষ্টিক নালির উদ্ভব ঘটে → রেণু পোনায়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_112",
+      "type": "single",
+      "question": "৯ দিন থেকে ৩০ দিন বয়স পর্যন্ত রুই মাছের পোনাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আঙ্গুলি পোনা",
+        "b": "রেণু পোনা",
+        "c": "ধানী পোনা",
+        "d": "ডিমপোনা"
+      },
+      "answer": "a",
+      "explanation": "৯ দিন থেকে ৩০ দিন বয়স পর্যন্ত রুই মাছের পোনাকে আঙ্গুলি পোনা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "৯ দিন থেকে ৩০ দিন বয়স পর্যন্ত → আঙ্গুলি পোনা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_113",
+      "type": "single",
+      "question": "রুই মাছের রেণু পোনার দৈর্ঘ্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩ মিলিমিটার",
+        "b": "৭ মিলিমিটার",
+        "c": "১২ মিলিমিটার",
+        "d": "৩০ মিলিমিটার"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের রেণু পোনার দৈর্ঘ্য ৭ মিলিমিটার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "পোনার দৈর্ঘ্য: রেণু পোনা → ৭ মিলিমিটার।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_114",
+      "type": "single",
+      "question": "রুই মাছের ধানী পোনার দৈর্ঘ্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২-৫ মিলিমিটার",
+        "b": "৫-৭ মিলিমিটার",
+        "c": "৭-১২ মিলিমিটার",
+        "d": "২০-৩০ মিলিমিটার"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছের ধানী পোনার দৈর্ঘ্য ৭-১২ মিলিমিটার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "ধানী পোনা → ৭-১২ মিলিমিটার।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_115",
+      "type": "single",
+      "question": "রুই মাছের আঙ্গুলি পোনার দৈর্ঘ্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭ মিলিমিটার",
+        "b": "১২ মিলিমিটার",
+        "c": "১৮ মিলিমিটার",
+        "d": "৩০ মিলিমিটার"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছের আঙ্গুলি পোনার দৈর্ঘ্য ৩০ মিলিমিটার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "আঙ্গুলি পোনা → ৩০ মিলিমিটার।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_116",
+      "type": "single",
+      "question": "পানিতে ভাসমান ডিমকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেলাজিক ডিম",
+        "b": "ডেমারসাল ডিম",
+        "c": "হলোব্লাস্টিক ডিম",
+        "d": "অ্যালেসিথাল ডিম"
+      },
+      "answer": "a",
+      "explanation": "পানিতে ভাসমান ডিমকে পেলাজিক ডিম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "পানিতে ভাসমান ডিমকে বলে → পেলাজিক ডিম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_117",
+      "type": "single",
+      "question": "মাছের ডিমপাড়া ও শুক্রাণু নিঃসরণ প্রক্রিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাটরেশিয়া",
+        "b": "স্পনিং",
+        "c": "অর্গানোজেনেসিস",
+        "d": "ক্লিভেজ"
+      },
+      "answer": "b",
+      "explanation": "মাছের ডিমপাড়া ও শুক্রাণু নিঃসরণ প্রক্রিয়াকে স্পনিং বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "মাছের ডিমপাড়া ও শুক্রাণু নিঃসরণ প্রক্রিয়া → স্পনিং।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_118",
+      "type": "single",
+      "question": "গ্যাস্ট্রুলা থেকে বিভিন্ন অঙ্গ তৈরি হওয়ার প্রক্রিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পনিং",
+        "b": "অ্যাটরেশিয়া",
+        "c": "ক্লিভেজ",
+        "d": "অর্গানোজেনেসিস"
+      },
+      "answer": "d",
+      "explanation": "গ্যাস্ট্রুলা থেকে বিভিন্ন অঙ্গ তৈরি হওয়ার প্রক্রিয়াকে অর্গানোজেনেসিস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "গ্যাস্ট্রুলা থেকে বিভিন্ন অঙ্গ তৈরি → অর্গানোজেনেসিস।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_119",
+      "type": "single",
+      "question": "রুই মাছের ফিকানডিটি কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০-২০ হাজার/কেজি",
+        "b": "৫০-৮০ হাজার/কেজি",
+        "c": "১-৪ লক্ষ/কেজি",
+        "d": "৮-১০ লক্ষ/কেজি"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছের ফিকানডিটি ১-৪ লক্ষ/কেজি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "রুই মাছের ফিকানডিটি → ১-৪ লক্ষ/কেজি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_120",
+      "type": "multiple_completion",
+      "question": "জ্যুওপ্ল্যাঙ্কটনের উদাহরণ হলো—",
+      "statements": [
+        "i. Paramecium ও Cyclops",
+        "ii. Daphnia",
+        "iii. Chlorella"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Paramecium, Cyclops ও Daphnia হলো জ্যুওপ্ল্যাঙ্কটন; Chlorella হলো ফাইটোপ্ল্যাঙ্কটন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "Paramecium, Cyclops, Daphnia → জ্যুওপ্ল্যাঙ্কটন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_121",
+      "type": "multiple_completion",
+      "question": "ফাইটোপ্ল্যাঙ্কটনের উদাহরণ হলো—",
+      "statements": [
+        "i. Chlorella ও Navicula",
+        "ii. Daphnia ও Cyclops",
+        "iii. Volvox"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "Chlorella, Navicula ও Volvox হলো ফাইটোপ্ল্যাঙ্কটন; Daphnia ও Cyclops হলো জ্যুওপ্ল্যাঙ্কটন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "Chlorella, Navicula, Volvox → ফাইটোপ্ল্যাঙ্কটন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_122",
+      "type": "single",
+      "question": "ফুলকার কোন অংশে গ্যাসীয় বিনিময় হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফুলকা ল্যামিলা",
+        "b": "ফুলকা রেকার",
+        "c": "ফুলকা আর্চ",
+        "d": "ব্রাঙ্কিওস্টেগাল পর্দা"
+      },
+      "answer": "a",
+      "explanation": "ফুলকার ফুলকা ল্যামিলা অংশে গ্যাসীয় বিনিময় হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "ফুলকার যে অংশে গ্যাসীয় বিনিময় হয় → ফুলকা ল্যামিলা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_123",
+      "type": "multiple_completion",
+      "question": "রুই মাছের গলবিল ও মুখ গহ্বরের প্রসারণ ঘটায়—",
+      "statements": [
+        "i. ব্রাঙ্কিওস্টেগাল পর্দা",
+        "ii. হাইপোব্রাঙ্কিয়াল বা হাইপোগ্লোসাল পেশি",
+        "iii. হাইওয়েড ও ফুলকা আর্চ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "হাইপোব্রাঙ্কিয়াল বা হাইপোগ্লোসাল পেশি, হাইওয়েড ও ফুলকা আর্চ গলবিল ও মুখ গহ্বরের প্রসারণ ঘটায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "গলবিল ও মুখ গহ্বরের প্রসারণ করে → হাইপোব্রাঙ্কিয়াল বা হাইপোগ্লোসাল পেশি, হাইওয়েড ও ফুলকা আর্চ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_124",
+      "type": "single",
+      "question": "ফুলকা ছিদ্রে খাদ্য প্রবেশে বাঁধা দিয়ে ছাঁকনি হিসেবে কাজ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফুলকা ল্যামিলা",
+        "b": "ফুলকা ফিলামেন্ট",
+        "c": "সিউডোব্রাঙ্ক",
+        "d": "ফুলকা রেকার"
+      },
+      "answer": "d",
+      "explanation": "ফুলকা রেকার ফুলকা ছিদ্রে খাদ্য প্রবেশে বাঁধা দিয়ে ছাঁকনি হিসেবে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "ফুলকা ছিদ্রে খাদ্য প্রবেশে বাঁধা দিয়ে ছাঁকনি হিসেবে কাজ করে → ফুলকা রেকার।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_125",
+      "type": "single",
+      "question": "বায়ুথলি থেকে রক্ত সংগ্রহ করে কোন শিরা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জুগুলার শিরা",
+        "b": "হেপাটিক পোর্টাল শিরা",
+        "c": "সম্মুখ কার্ডিনাল শিরা",
+        "d": "রেনাল পোর্টাল শিরা"
+      },
+      "answer": "b",
+      "explanation": "হেপাটিক পোর্টাল শিরা বায়ুথলি থেকে রক্ত সংগ্রহ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "বায়ুথলি থেকে রক্ত সংগ্রহ করে → হেপাটিক পোর্টাল শিরা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_126",
+      "type": "single",
+      "question": "নিচের কোন শ্রেণিতে ভেনাস হার্ট পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Amphibia",
+        "b": "Reptilia",
+        "c": "Actinopterygii",
+        "d": "Mammalia"
+      },
+      "answer": "c",
+      "explanation": "Actinopterygii শ্রেণিতে ভেনাস হার্ট পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "ভেনাস হার্ট পাওয়া যায় → Actinopterygii শ্রেণিতে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_127",
+      "type": "single",
+      "question": "রুই মাছকে অক্সিজেন গ্রহণে সাহায্য করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফুলকা ফিলামেন্ট",
+        "b": "ফুলকা রেকার",
+        "c": "ফুলকা আর্চ",
+        "d": "ব্রাঙ্কিওস্টেগাল পর্দা"
+      },
+      "answer": "a",
+      "explanation": "ফুলকা ফিলামেন্ট রুই মাছকে অক্সিজেন গ্রহণে সাহায্য করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "রুই মাছকে অক্সিজেন গ্রহণে সাহায্য করে → ফুলকা ফিলামেন্ট।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_128",
+      "type": "single",
+      "question": "গোড়ায় অতিখর্ব আন্তঃফুলকা ব্যবধায়কযুক্ত এবং শীর্ষে মুক্ত ফুলকাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিউডোব্রাঙ্ক ফুলকা",
+        "b": "হেমিব্রাঙ্ক ফুলকা",
+        "c": "ফাইসোস্টোমাস ফুলকা",
+        "d": "ফিলিফরম বা পেক্টিনেট ফুলকা"
+      },
+      "answer": "d",
+      "explanation": "গোড়ায় অতিখর্ব আন্তঃফুলকা ব্যবধায়কযুক্ত, শীর্ষে মুক্ত ফুলকাকে ফিলিফরম বা পেক্টিনেট ফুলকা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "গোড়ায় অতিখর্ব আন্তঃফুলকা ব্যবধায়কযুক্ত, শীর্ষে মুক্ত ফুলকাকে বলে → ফিলিফরম বা পেক্টিনেট ফুলকা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_129",
+      "type": "single",
+      "question": "পুকুর বা হ্যাচারীতে ইনডিউসড স্পনিং ঘটানো হয় কোন হরমোন দ্বারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থাইরক্সিন",
+        "b": "হিউম্যান কোরিওনিক গোনাডোট্রপিন",
+        "c": "ইনসুলিন",
+        "d": "অ্যাড্রেনালিন"
+      },
+      "answer": "b",
+      "explanation": "পুকুর বা হ্যাচারীতে হিউম্যান কোরিওনিক গোনাডোট্রপিন হরমোন দ্বারা ইনডিউসড স্পনিং ঘটানো হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "পুকুর বা হ্যাচারীতে ইনডিউসড স্পনিং ঘটানো হয় → হিউম্যান কোরিওনিক গোনাডোট্রপিন হরমোন দ্বারা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_130",
+      "type": "single",
+      "question": "রুই মাছের কানকুয়ার পিছনের পাখনা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শ্রোণি পাখনা",
+        "b": "পৃষ্ঠ পাখনা",
+        "c": "বক্ষ পাখনা",
+        "d": "পায়ু পাখনা"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছের কানকুয়ার পিছনের পাখনা হলো বক্ষ পাখনা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 58,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "রুইমাছের কানকুয়ার পিছনের পাখনা → বক্ষ পাখনা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_131",
+      "type": "single",
+      "question": "রুই মাছের ডিম কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টেলোলেসিথাল (telolecithal)",
+        "b": "আইসোলেসিথাল (isolecithal)",
+        "c": "সেন্ট্রোলেসিথাল (centrolecithal)",
+        "d": "অ্যালেসিথাল (alecithal)"
+      },
+      "answer": "a",
+      "explanation": "রুই মাছের ডিম টেলোলেসিথাল (telolecithal) ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "রুই মাছের ডিম → টেলোলেসিথাল (telolecithal) ধরনের।",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_132",
+      "type": "single",
+      "question": "রুই মাছের পোনা কত সময় পর ফ্রাই (ধানি পোনা) পর্যায়ে রূপান্তর হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৮ ঘণ্টা পর",
+        "b": "২৪ ঘণ্টা পর",
+        "c": "৪৮ ঘণ্টা পর",
+        "d": "৭২ ঘণ্টা পর"
+      },
+      "answer": "d",
+      "explanation": "রুই মাছের পোনা ৭২ ঘণ্টা পর ফ্রাই (ধানি পোনা) পর্যায়ে রূপান্তর হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "রুই মাছের পোনা, ফ্রাই (ধানি পোনা) পর্যায়ে রূপান্তর হয় → ৭২ ঘণ্টা পর।",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_133",
+      "type": "single",
+      "question": "রুই মাছ কোন পর্যায়ে প্রাণী প্ল্যাঙ্কটন খেতে শুরু করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেণু পোনা পর্যায়ে",
+        "b": "ধানী পোনা পর্যায়ে",
+        "c": "আঙ্গুলি পোনা পর্যায়ে",
+        "d": "ডিমপোনা পর্যায়ে"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছ ধানী পোনা পর্যায়ে প্রাণী প্ল্যাঙ্কটন খেতে শুরু করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "রুই মাছ প্রাণী প্ল্যাঙ্কটন খেতে শুরু করে → ধানী পোনা পর্যায়ে।",
+        "section": "আপডেট ইনফো (আশরাফ স্যার (সম্পূর্ণ নতুন সংস্করণ-আগস্ট, ২০২৬))",
+        "author": "আশরাফ স্যার (সম্পূর্ণ নতুন সংস্করণ-আগস্ট, ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_T01",
+      "type": "single",
+      "question": "নিচের কোনটি রুই মাছের হৃৎপিণ্ডে অনুপস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাল্বাস আর্টারিওসাস",
+        "b": "সাইনাস ভেনোসাস",
+        "c": "কোনাস আর্টারিওসাস",
+        "d": "অ্যাট্রিয়াম"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছের হৃৎপিণ্ডে বাল্বাস আর্টারিওসাস আছে তবে কোনাস আর্টারিওসাস নেই।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "রুইমাছের হৃৎপিণ্ডে বাল্বাস আর্টারিওসাস আছে তবে কোনাস আর্টারিওসাস নেই।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_T02",
+      "type": "multiple_completion",
+      "question": "রুই মাছের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. আঁইশের বৃদ্ধি হয় গ্রীষ্ম ও বসন্তে",
+        "ii. প্রজননকাল নভেম্বর-ডিসেম্বর",
+        "iii. স্ত্রী মাছ ডিম পাড়ে জুন-আগস্ট মাসে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের আঁইশের বৃদ্ধি হয় গ্রীষ্ম ও বসন্তে, প্রজননকাল জুন-জুলাই এবং স্ত্রী মাছ ডিম পাড়ে জুন-আগস্ট মাসে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "আঁইশের বৃদ্ধি হয় → গ্রীষ্ম ও বসন্তে, প্রজননকাল → জুন-জুলাই; স্ত্রী মাছ ডিম পাড়ে → জুন-আগস্ট।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_T03",
+      "type": "single",
+      "question": "রুই মাছের ধানী পোনা কোথা থেকে পুষ্টি নেয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রাণিপ্ল্যাঙ্কটন",
+        "b": "কুসুম থলি",
+        "c": "শৈবাল রেণু",
+        "d": "জলজ উদ্ভিদ"
+      },
+      "answer": "a",
+      "explanation": "রেণু পোনা কুসুম থলি থেকে পুষ্টি নেয়; কিন্তু ধানী পোনা প্রাণিপ্ল্যাঙ্কটন থেকে পুষ্টি নেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "রেণু পোনা → কুসুম থলি থেকে পুষ্টি নেয়; কিন্তু ধানী পোনা → প্রাণিপ্ল্যাঙ্কটন থেকে পুষ্টি নেয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_T04",
+      "type": "single",
+      "question": "নিচের কোন মাছে ডাক্টাস নিউমেটিকাস অনুপস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রুই ও কাতলা",
+        "b": "রুই ও পুঁটি",
+        "c": "কাতলা ও পুঁটি",
+        "d": "টাকি ও কৈ"
+      },
+      "answer": "d",
+      "explanation": "ফাইসোস্টোমি মাছে (রুই, কাতলা) ডাক্টাস নিউমেটিকাস বিদ্যমান; কিন্তু ফাইসোক্লিস্টি মাছে (টাকি, কৈ) ডাক্টাস নিউমেটিকাস অনুপস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "ফাইসোস্টোমি → ডাক্টাস নিউমেটিকাস বিদ্যমান (রুই, কাতলা); কিন্তু ফাইসোক্লিস্টি → ডাক্টাস নিউমেটিকাস অনুপস্থিত (টাকি, কৈ)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_T05",
+      "type": "multiple_completion",
+      "question": "রুই মাছের পাখনার শ্রেণিবিভাগের ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. বক্ষ ও পৃষ্ঠ পাখনা জোড়-পাখনা",
+        "ii. বক্ষ ও শ্রোণি পাখনা জোড়-পাখনা",
+        "iii. পৃষ্ঠ, পায়ু ও পুচ্ছ পাখনা বিজোড়-পাখনা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "রুই মাছের জোড়-পাখনা হলো বক্ষ ও শ্রোণি পাখনা এবং বিজোড়-পাখনা হলো পৃষ্ঠ, পায়ু ও পুচ্ছ পাখনা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "রুইমাছের জোড়-পাখনা → বক্ষ ও শ্রোণি পাখনা; বিজোড়-পাখনা → পৃষ্ঠ, পায়ু ও পুচ্ছ পাখনা।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_T06",
+      "type": "single",
+      "question": "রুই মাছকে হঠাৎ ঘুরতে ও থামতে সাহায্য করে কোন পাখনা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পৃষ্ঠ-পাখনা",
+        "b": "শ্রোণি পাখনা",
+        "c": "বক্ষ পাখনা",
+        "d": "পায়ু পাখনা"
+      },
+      "answer": "a",
+      "explanation": "রুই মাছকে দ্রুত ঘুরতে ও থামতে সাহায্য করে শ্রোণি পাখনা এবং হঠাৎ ঘুরতে ও থামতে সাহায্য করে পৃষ্ঠ-পাখনা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "রুইমাছকে দ্রুত ঘুরতে ও থামতে সাহায্য করে → শ্রোণি পাখনা; হঠাৎ ঘুরতে ও থামতে সাহায্য করে → পৃষ্ঠ-পাখনা।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_3_T07",
+      "type": "single",
+      "question": "রুই মাছের প্রধান চলন অংশ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আঁইশ",
+        "b": "পুচ্ছ-পাখনা",
+        "c": "বক্ষ পাখনা",
+        "d": "পৃষ্ঠ-পাখনা"
+      },
+      "answer": "b",
+      "explanation": "রুই মাছের প্রধান চলন অংশ হলো পুচ্ছ-পাখনা এবং প্রধান প্রতিরক্ষাকারী অঙ্গ হলো আঁইশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 59,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "রুইমাছের প্রধান চলন অংশ → পুচ্ছ-পাখনা; প্রধান প্রতিরক্ষাকারী অঙ্গ → আঁইশ।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

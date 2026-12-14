@@ -1,0 +1,1506 @@
+[
+  {
+    "fact_id": "১০৩",
+    "type": "single",
+    "question": "নিচের কোনটি ছত্রাকের অঙ্গজ জননের পদ্ধতি?",
+    "statements": [],
+    "options": {
+      "a": "কোরকোদগম (Budding)",
+      "b": "প্লাজমোগ্যামি",
+      "c": "উগ্যামি",
+      "d": "স্পোর উৎপাদন"
+    },
+    "answer": "a",
+    "explanation": "ছত্রাকের অঙ্গজ জননের একটি পদ্ধতি হলো কোরকোদগম (Budding)।"
+  },
+  {
+    "fact_id": "১০৪",
+    "type": "single",
+    "question": "Agaricus-এর বায়বীয় অংশ বা ফ্রুটবডির নাম কী?",
+    "statements": [],
+    "options": {
+      "a": "স্পোরাঞ্জিয়াম",
+      "b": "ব্যাসিডিওকার্প",
+      "c": "রাইজোমর্ফ",
+      "d": "হস্টোরিয়াম"
+    },
+    "answer": "b",
+    "explanation": "Agaricus-এর বায়বীয় অংশ বা ফ্রুটবডিকে ব্যাসিডিওকার্প বলে।"
+  },
+  {
+    "fact_id": "১০৫",
+    "type": "single",
+    "question": "ছত্রাকের কোষঝিল্লির পকেটের ন্যায় গঠনকে কী বলা হয়?",
+    "statements": [],
+    "options": {
+      "a": "পাইরিনয়েড",
+      "b": "হস্টোরিয়াম",
+      "c": "লোমোজোম",
+      "d": "রাইজোমর্ফ"
+    },
+    "answer": "c",
+    "explanation": "ছত্রাকের কোষঝিল্লির পকেটের ন্যায় গঠন হলো লোমোজোম।"
+  },
+  {
+    "fact_id": "১০৬",
+    "type": "single",
+    "question": "হিস্টোপ্লাজমোসিস রোগটির জন্য দায়ী জীব কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "শৈবাল",
+      "b": "ব্যাকটেরিয়া",
+      "c": "ভাইরাস",
+      "d": "ছত্রাক"
+    },
+    "answer": "d",
+    "explanation": "হিস্টোপ্লাজমোসিস রোগটির জন্য দায়ী জীব হলো ছত্রাক।"
+  },
+  {
+    "fact_id": "১০৭",
+    "type": "single",
+    "question": "একজোড়া বিপরীত যৌনতার নিউক্লিয়াসবিশিষ্ট কোষকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "ডাইক্যারিওট",
+      "b": "সিনোসাইট",
+      "c": "হলোকার্পিক",
+      "d": "সিনোবিয়াম"
+    },
+    "answer": "a",
+    "explanation": "একজোড়া বিপরীত যৌনতার নিউক্লিয়াসবিশিষ্ট কোষকে ডাইক্যারিওট বলে।"
+  },
+  {
+    "fact_id": "১০৮",
+    "type": "multiple_completion",
+    "question": "টাটকা মাশরুমে উপস্থিত থাকে—",
+    "statements": [
+      "i. থায়ামিন ও রিবোফ্লাবিন",
+      "ii. Vit-E, D ও K",
+      "iii. প্যান্টোথেনিক এসিড"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "টাটকা মাশরুমে থায়ামিন, রিবোফ্লাবিন, Vit-E, D, K এবং প্যান্টোথেনিক এসিড উপস্থিত থাকে।"
+  },
+  {
+    "fact_id": "১০৯",
+    "type": "single",
+    "question": "মাইসেলিয়াম থেকে ছাতার ন্যায় বায়বীয় অংশ সৃষ্টিকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "Plasmogamy",
+      "b": "Fructification",
+      "c": "Budding",
+      "d": "Bioluminescence"
+    },
+    "answer": "b",
+    "explanation": "মাইসেলিয়াম থেকে ছাতার ন্যায় বায়বীয় অংশ সৃষ্টিকে Fructification বলে।"
+  },
+  {
+    "fact_id": "১১০",
+    "type": "single",
+    "question": "একটি ব্যাসিডিয়ামের মাথায় কয়টি ব্যাসিডিওস্পোর থাকে?",
+    "statements": [],
+    "options": {
+      "a": "২ টি",
+      "b": "৬ টি",
+      "c": "৪ টি",
+      "d": "৮ টি"
+    },
+    "answer": "c",
+    "explanation": "ব্যাসিডিয়ামের মাথায় ৪ টি ব্যাসিডিওস্পোর থাকে।"
+  },
+  {
+    "fact_id": "১১১",
+    "type": "single",
+    "question": "Agaricus-এর যৌন স্পোর উৎপাদনকারী অঙ্গের নাম কী?",
+    "statements": [],
+    "options": {
+      "a": "স্পোরাঞ্জিয়াম",
+      "b": "পাইলিয়াস",
+      "c": "হস্টোরিয়াম",
+      "d": "ব্যাসিডিয়াম"
+    },
+    "answer": "d",
+    "explanation": "Agaricus-এর যৌন স্পোর উৎপাদনকারী অঙ্গের নাম ব্যাসিডিয়াম।"
+  },
+  {
+    "fact_id": "১১২",
+    "type": "single",
+    "question": "Agaricus-এর স্পোরের নাম কী?",
+    "statements": [],
+    "options": {
+      "a": "ব্যাসিডিওস্পোর",
+      "b": "স্পোরাঞ্জিওস্পোর",
+      "c": "জুস্পোর",
+      "d": "অটোস্পোর"
+    },
+    "answer": "a",
+    "explanation": "Agaricus-এর স্পোরের নাম ব্যাসিডিওস্পোর।"
+  },
+  {
+    "fact_id": "১১৩",
+    "type": "multiple_completion",
+    "question": "বিষাক্ত মাশরুম প্রজাতির বৈশিষ্ট্য হলো—",
+    "statements": [
+      "i. উজ্জ্বল বর্ণের হয়",
+      "ii. বর্ণহীন ও গন্ধহীন হয়",
+      "iii. অম্লগন্ধযুক্ত ও ঝাঁঝালো হয়"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "বিষাক্ত মাশরুম প্রজাতির বৈশিষ্ট্য হলো এরা উজ্জ্বল এবং অম্লগন্ধযুক্ত ঝাঁঝালো।"
+  },
+  {
+    "fact_id": "১১৪",
+    "type": "multiple_completion",
+    "question": "নিচের কোনগুলো বিষাক্ত মাশরুম প্রজাতি—",
+    "statements": [
+      "i. Agaricus xanthodermus",
+      "ii. Agaricus campestris",
+      "iii. Amanita virosa ও A. phalloides"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "Agaricus xanthodermus, Amanita virosa ও A. phalloides বিষাক্ত মাশরুম প্রজাতি; আর Agaricus campestris খাদ্য হিসেবে ব্যবহৃত হয়।"
+  },
+  {
+    "fact_id": "১১৫",
+    "type": "single",
+    "question": "মাশরুমে উপস্থিত কোন পদার্থটি কোলেস্টেরল কমায়?",
+    "statements": [],
+    "options": {
+      "a": "লাইকেনিন",
+      "b": "প্যারামাইলন",
+      "c": "ইরিটাডেনিন",
+      "d": "ফাইকোসায়ানিন"
+    },
+    "answer": "c",
+    "explanation": "মাশরুমে উপস্থিত ইরিটাডেনিন নামক পদার্থটি কোলেস্টেরল কমায়।"
+  },
+  {
+    "fact_id": "১১৬",
+    "type": "multiple_completion",
+    "question": "মাশরুম বিষয়ে সঠিক তথ্য হলো—",
+    "statements": [
+      "i. এতে প্রথম শ্রেণির আমিষ থাকে",
+      "ii. এতে স্টেরল উপস্থিত থাকে",
+      "iii. এতে পলিস্যাকারাইড থাকে"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "মাশরুমে প্রথম শ্রেণির আমিষ, স্টেরল এবং পলিস্যাকারাইড উপস্থিত থাকে।"
+  },
+  {
+    "fact_id": "১১৭",
+    "type": "single",
+    "question": "একশত গ্রাম মাশরুমে শর্করার পরিমাণ কত?",
+    "statements": [],
+    "options": {
+      "a": "1-2 gram",
+      "b": "4-5 gram",
+      "c": "8-10 gram",
+      "d": "12-15 gram"
+    },
+    "answer": "b",
+    "explanation": "একশত গ্রাম মাশরুমে শর্করার পরিমাণ 4-5 gram।"
+  },
+  {
+    "fact_id": "১১৮",
+    "type": "single",
+    "question": "মাশরুম কোন শ্রেণির অন্তর্ভুক্ত?",
+    "statements": [],
+    "options": {
+      "a": "Ascomycetes",
+      "b": "Zygomycetes",
+      "c": "Deuteromycetes",
+      "d": "Basidiomycetes"
+    },
+    "answer": "d",
+    "explanation": "মাশরুমের শ্রেণি হলো Basidiomycetes।"
+  },
+  {
+    "fact_id": "১১৯",
+    "type": "single",
+    "question": "অ্যাগারিকাসের জনন অংশ কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "ফ্রুট বডি",
+      "b": "হস্টোরিয়াম",
+      "c": "রাইজোমর্ফ",
+      "d": "হোল্ডফাস্ট"
+    },
+    "answer": "a",
+    "explanation": "অ্যাগারিকাসের জনন অংশ হলো ফ্রুট বডি।"
+  },
+  {
+    "fact_id": "১২০",
+    "type": "single",
+    "question": "কোন ছত্রাকটি খাদ্য হিসেবে ব্যবহৃত হয়?",
+    "statements": [],
+    "options": {
+      "a": "Agaricus xanthodermus",
+      "b": "Amanita virosa",
+      "c": "Agaricus campestris",
+      "d": "Amanita phalloides"
+    },
+    "answer": "c",
+    "explanation": "Agaricus campestris ছত্রাকটি খাদ্য হিসেবে ব্যবহৃত হয়।"
+  },
+  {
+    "fact_id": "১২১",
+    "type": "single",
+    "question": "অ্যাথলেট'স ফুট (Athlete's foot) রোগের কারণ কী?",
+    "statements": [],
+    "options": {
+      "a": "শৈবাল ও ভাইরাসের সংক্রমণ",
+      "b": "ছত্রাক ও ব্যাকটেরিয়ার সংক্রমণ",
+      "c": "কেবল ভাইরাসের সংক্রমণ",
+      "d": "প্রোটোজোয়া ও শৈবালের সংক্রমণ"
+    },
+    "answer": "b",
+    "explanation": "ছত্রাক ও ব্যাকটেরিয়ার সংক্রমণে অ্যাথলেট'স ফুট (Athlete's foot) রোগ হয়।"
+  },
+  {
+    "fact_id": "১২২",
+    "type": "single",
+    "question": "চিনিকে অ্যালকোহলে রূপান্তরিত করে কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "অ্যাসপারজিলাস (Aspergillus)",
+      "b": "পেনিসিলিয়াম (Penicillium)",
+      "c": "অ্যাগারিকাস (Agaricus)",
+      "d": "স্যাকারোমাইসেস (Saccharomyces)"
+    },
+    "answer": "d",
+    "explanation": "স্যাকারোমাইসেস (Saccharomyces) চিনিকে অ্যালকোহলে রূপান্তরিত করে।"
+  },
+  {
+    "fact_id": "১২৩",
+    "type": "single",
+    "question": "আলুর বিলম্বিত ধ্বসা রোগ সৃষ্টিকারী জীবাণু কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Phytophthora",
+      "b": "Helminthosporium",
+      "c": "Saprolegnia",
+      "d": "Puccinia"
+    },
+    "answer": "a",
+    "explanation": "আলুর বিলম্বিত ধ্বসা রোগ সৃষ্টিকারী জীবাণু হলো Phytophthora।"
+  },
+  {
+    "fact_id": "১২৪",
+    "type": "multiple_completion",
+    "question": "সিনোসাইটিক মাইসেলিয়াম হলো এমন হাইফা যা—",
+    "statements": [
+      "i. বহু নিউক্লিয়াসবিশিষ্ট",
+      "ii. প্রস্থপ্রাচীরবিহীন",
+      "iii. কেবল এককোষী শৈবালে দেখা যায়"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "বহু নিউক্লিয়াস বিশিষ্ট ও প্রস্থপ্রাচীরবিহীন হাইফাকে সিনোসাইটিক মাইসেলিয়াম বলে।"
+  },
+  {
+    "fact_id": "১২৫",
+    "type": "single",
+    "question": "মাইসেলিয়ামের প্রতিটি শাখাকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "ট্রাইকোম",
+      "b": "হাইফা",
+      "c": "হোল্ডফাস্ট",
+      "d": "ব্যাসিডিয়াম"
+    },
+    "answer": "b",
+    "explanation": "মাইসেলিয়ামের প্রতিটি শাখাকে হাইফা বলে।"
+  },
+  {
+    "fact_id": "১২৬",
+    "type": "single",
+    "question": "Agaricus-এর ব্যাসিডিয়াম কোন অংশে উৎপন্ন হয়?",
+    "statements": [],
+    "options": {
+      "a": "স্টাইপ",
+      "b": "রাইজোমর্ফ",
+      "c": "গিল",
+      "d": "অ্যানুলাস"
+    },
+    "answer": "c",
+    "explanation": "Agaricus-এর ব্যাসিডিয়াম গিলে উৎপন্ন হয়।"
+  },
+  {
+    "fact_id": "১২৭",
+    "type": "single",
+    "question": "Agaricus-এর প্রতিটি ব্যাসিডিয়াম থেকে কয়টি ব্যাসিডিওস্পোর উৎপন্ন হয়?",
+    "statements": [],
+    "options": {
+      "a": "২ টি",
+      "b": "৬ টি",
+      "c": "৮ টি",
+      "d": "৪ টি"
+    },
+    "answer": "d",
+    "explanation": "Agaricus-এর প্রতিটি ব্যাসিডিয়াম থেকে ৪ টি ব্যাসিডিওস্পোর উৎপন্ন হয়।"
+  },
+  {
+    "fact_id": "১২৮",
+    "type": "single",
+    "question": "Agaricus-এর ছাতার মতো অংশের নাম কী?",
+    "statements": [],
+    "options": {
+      "a": "পাইলিয়াস",
+      "b": "গিল",
+      "c": "স্টাইপ",
+      "d": "ব্যাসিডিয়াম"
+    },
+    "answer": "a",
+    "explanation": "Agaricus-এর ছাতার মতো অংশের নাম পাইলিয়াস।"
+  },
+  {
+    "fact_id": "১২৯",
+    "type": "single",
+    "question": "কোন ছত্রাক থেকে Ergot ওষুধ তৈরি হয়?",
+    "statements": [],
+    "options": {
+      "a": "Penicillium chrysogenum",
+      "b": "Claviceps purpurea",
+      "c": "Saccharomyces cerevisiae",
+      "d": "Agaricus campestris"
+    },
+    "answer": "b",
+    "explanation": "Claviceps purpurea ছত্রাক থেকে Ergot ওষুধ তৈরি হয়।"
+  },
+  {
+    "fact_id": "১৩০",
+    "type": "multiple_completion",
+    "question": "Aspergillus ছত্রাকটি ব্যবহৃত হয়—",
+    "statements": [
+      "i. ডায়াস্টেজ তৈরিতে",
+      "ii. পেনিসিলিন তৈরিতে",
+      "iii. জৈব এসিড তৈরিতে"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "ডায়াস্টেজ এবং জৈব এসিড তৈরিতে Aspergillus ব্যবহৃত হয়; পেনিসিলিন তৈরি হয় P. chrysogenum থেকে।"
+  },
+  {
+    "fact_id": "১৩১",
+    "type": "single",
+    "question": "সন্তান প্রসবের পর রক্তক্ষরণ বন্ধ করার ঔষধ কোনটি থেকে তৈরি হয়?",
+    "statements": [],
+    "options": {
+      "a": "Aspergillus",
+      "b": "Saprolegnia",
+      "c": "Claviceps",
+      "d": "Rhizopus"
+    },
+    "answer": "c",
+    "explanation": "সন্তান প্রসবের পর রক্তক্ষরণ বন্ধ করার ঔষধ Claviceps থেকে তৈরি হয়।"
+  },
+  {
+    "fact_id": "১৩২",
+    "type": "multiple_completion",
+    "question": "Penicillium ব্যবহৃত হয়—",
+    "statements": [
+      "i. অ্যান্টিবায়োটিক ওষুধ উৎপাদনে",
+      "ii. পনির উৎপাদনে",
+      "iii. জৈব এসিড তৈরিতে"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "অ্যান্টিবায়োটিক ওষুধ উৎপাদন, পনির উৎপাদন এবং জৈব এসিড তৈরিতে Penicillium ব্যবহৃত হয়।"
+  },
+  {
+    "fact_id": "১৩৩",
+    "type": "single",
+    "question": "কোন ছত্রাকের আক্রমণে মাছ মারা যায়?",
+    "statements": [],
+    "options": {
+      "a": "Phytophthora",
+      "b": "Claviceps",
+      "c": "Microsporum",
+      "d": "Saprolegnia"
+    },
+    "answer": "d",
+    "explanation": "Saprolegnia ছত্রাকের আক্রমণে মাছ মারা যায়।"
+  },
+  {
+    "fact_id": "১৩৪",
+    "type": "single",
+    "question": "ধানের পাতার বাদামি দাগ রোগ হয় কোনটির কারণে?",
+    "statements": [],
+    "options": {
+      "a": "H. oryzae",
+      "b": "P. infestans",
+      "c": "P. chrysogenum",
+      "d": "G. fujikuroi"
+    },
+    "answer": "a",
+    "explanation": "H. oryzae ছত্রাকের কারণে ধানের পাতার বাদামি দাগ রোগ হয়।"
+  },
+  {
+    "fact_id": "১৩৫",
+    "type": "single",
+    "question": "নিচের কোনটি থেকে স্টেরয়েড পাওয়া যায়?",
+    "statements": [],
+    "options": {
+      "a": "Claviceps",
+      "b": "Aspergillus",
+      "c": "Saprolegnia",
+      "d": "Trichophyton"
+    },
+    "answer": "b",
+    "explanation": "Aspergillus ছত্রাক থেকে স্টেরয়েড পাওয়া যায়।"
+  },
+  {
+    "fact_id": "১৩৬",
+    "type": "single",
+    "question": "ইনভারটেজ নামক এনজাইম পাওয়া যায় কোনটি থেকে?",
+    "statements": [],
+    "options": {
+      "a": "P. chrysogenum",
+      "b": "G. fujikuroi",
+      "c": "S. cerevisiae",
+      "d": "H. oryzae"
+    },
+    "answer": "c",
+    "explanation": "ইনভারটেজ নামক এনজাইম S. cerevisiae থেকে পাওয়া যায়।"
+  },
+  {
+    "fact_id": "১৩৭",
+    "type": "single",
+    "question": "পেনিসিলিন তৈরি করা হয় কোনটি থেকে?",
+    "statements": [],
+    "options": {
+      "a": "S. cerevisiae",
+      "b": "P. infestans",
+      "c": "A. corymbifera",
+      "d": "P. chrysogenum"
+    },
+    "answer": "d",
+    "explanation": "P. chrysogenum থেকে পেনিসিলিন তৈরি করা হয়।"
+  },
+  {
+    "fact_id": "১৩৮",
+    "type": "multiple_completion",
+    "question": "Saccharomyces থেকে প্রস্তুত করা হয়—",
+    "statements": [
+      "i. মদ ও পাউরুটি",
+      "ii. কেক ও পনির",
+      "iii. পেনিসিলিন অ্যান্টিবায়োটিক"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "Saccharomyces থেকে মদ, পাউরুটি, কেক, পনির প্রভৃতি প্রস্তুত করা হয়; পেনিসিলিন তৈরি হয় P. chrysogenum থেকে।"
+  },
+  {
+    "fact_id": "১৩৯",
+    "type": "single",
+    "question": "বৃদ্ধি সহায়ক হরমোন জিবেরিলিন উৎপাদন করা হয় কোন ছত্রাক থেকে?",
+    "statements": [],
+    "options": {
+      "a": "S. cerevisiae",
+      "b": "G. fujikuroi",
+      "c": "P. chrysogenum",
+      "d": "H. oryzae"
+    },
+    "answer": "b",
+    "explanation": "G. fujikuroi ছত্রাক থেকে বৃদ্ধি সহায়ক হরমোন জিবেরিলিন উৎপাদন করা হচ্ছে।"
+  },
+  {
+    "fact_id": "১৪০",
+    "type": "single",
+    "question": "কোন ছত্রাকটি মানুষের দেহে ব্রঙ্কোমাইকোসিস নামক রোগ সৃষ্টি করে?",
+    "statements": [],
+    "options": {
+      "a": "G. fujikuroi",
+      "b": "H. oryzae",
+      "c": "A. corymbifera",
+      "d": "P. infestans"
+    },
+    "answer": "c",
+    "explanation": "A. corymbifera ছত্রাকটি মানুষের দেহে ব্রঙ্কোমাইকোসিস নামক রোগ সৃষ্টি করে।"
+  },
+  {
+    "fact_id": "১৪১",
+    "type": "multiple_completion",
+    "question": "Microsporum ছত্রাকের আক্রমণে—",
+    "statements": [
+      "i. ব্রঙ্কোমাইকোসিস রোগ হয়",
+      "ii. চুল উঠে যায়",
+      "iii. মাথায় টাক পড়ে"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "c",
+    "explanation": "Microsporum ছত্রাকটির আক্রমণে চুল উঠে যায় ও মাথায় টাক পড়ে; ব্রঙ্কোমাইকোসিস সৃষ্টি করে A. corymbifera।"
+  },
+  {
+    "fact_id": "১৪২",
+    "type": "single",
+    "question": "P. infestans ছত্রাকের মাইসেলিয়াম কোন প্রকৃতির?",
+    "statements": [],
+    "options": {
+      "a": "প্রস্থপ্রাচীরযুক্ত",
+      "b": "সিনোবিয়াম প্রকৃতির",
+      "c": "একনিউক্লিয়াসবিশিষ্ট",
+      "d": "সিনোসাইটিক"
+    },
+    "answer": "d",
+    "explanation": "P. infestans ছত্রাকের মাইসেলিয়াম সিনোসাইটিক প্রকৃতির।"
+  },
+  {
+    "fact_id": "১৪৩",
+    "type": "single",
+    "question": "দাদমর্দন গাছ হিসেবে পরিচিত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Cassia alata",
+      "b": "Cetraria islandica",
+      "c": "Cladonia rangiferina",
+      "d": "Neurospora crassa"
+    },
+    "answer": "a",
+    "explanation": "Cassia alata দাদমর্দন গাছ হিসেবে পরিচিত।"
+  },
+  {
+    "fact_id": "১৪৪",
+    "type": "single",
+    "question": "ত্বকের দাদ চিকিৎসার জন্য কার্যকর কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Ergot",
+      "b": "Miconazole",
+      "c": "Cyclosporin",
+      "d": "Penicillin"
+    },
+    "answer": "b",
+    "explanation": "ত্বকের দাদ চিকিৎসার জন্য কার্যকর হলো Miconazole।"
+  },
+  {
+    "fact_id": "১৪৫",
+    "type": "multiple_completion",
+    "question": "ছত্রাকের ব্যবহারিক প্রয়োগ হলো—",
+    "statements": [
+      "i. আর্থাইটিস নিরাময়",
+      "ii. অঙ্গ ট্রান্সপ্ল্যান্ট",
+      "iii. রক্তক্ষরণ হ্রাস"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "ছত্রাকের ব্যবহারিক প্রয়োগের মধ্যে রয়েছে আর্থাইটিস নিরাময়, অঙ্গ ট্রান্সপ্ল্যান্ট এবং রক্তক্ষরণ হ্রাস।"
+  },
+  {
+    "fact_id": "১৪৬",
+    "type": "single",
+    "question": "শাখা-প্রশাখাবিশিষ্ট আকর্ষণীয় লাইকেন কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "ফোলিয়োজ",
+      "b": "লেপ্রোজ",
+      "c": "ফ্রুটিকোজ",
+      "d": "ক্রাস্টোজ"
+    },
+    "answer": "c",
+    "explanation": "শাখা-প্রশাখাবিশিষ্ট আকর্ষণীয় লাইকেন হলো ফ্রুটিকোজ।"
+  },
+  {
+    "fact_id": "১৪৭",
+    "type": "single",
+    "question": "বায়ু দূষণ বৃদ্ধি পেলে দূষক পদার্থ শোষণ করে নিয়ে মরে যায় কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "সবুজ শৈবাল",
+      "b": "মধু ছত্রাক",
+      "c": "সায়ানোব্যাকটেরিয়া",
+      "d": "লাইকেন"
+    },
+    "answer": "d",
+    "explanation": "বায়ু দূষণ বৃদ্ধি পেলে দূষক পদার্থ শোষণ করে নিয়ে লাইকেন মরে যায়।"
+  },
+  {
+    "fact_id": "১৪৮",
+    "type": "single",
+    "question": "লাইকেন কাদের সহাবস্থান?",
+    "statements": [],
+    "options": {
+      "a": "ছত্রাক-শৈবাল",
+      "b": "ছত্রাক-ব্যাকটেরিয়া",
+      "c": "শৈবাল-ভাইরাস",
+      "d": "ব্যাকটেরিয়া-ভাইরাস"
+    },
+    "answer": "a",
+    "explanation": "লাইকেন হলো ছত্রাক ও শৈবালের সহাবস্থান।"
+  },
+  {
+    "fact_id": "১৪৯",
+    "type": "single",
+    "question": "লাইকেনে শৈবাল ও ছত্রাকের সম্পর্ক কোন ধরনের?",
+    "statements": [],
+    "options": {
+      "a": "পরজীবিতা",
+      "b": "মিথোজীবিতা",
+      "c": "মৃতজীবিতা",
+      "d": "প্রতিযোগিতা"
+    },
+    "answer": "b",
+    "explanation": "লাইকেনে শৈবাল ও ছত্রাকের সম্পর্ক হলো মিথোজীবিতা।"
+  },
+  {
+    "fact_id": "১৫০",
+    "type": "multiple_completion",
+    "question": "লাইকেনের বৈশিষ্ট্য হলো—",
+    "statements": [
+      "i. স্বয়ংসম্পূর্ণ বিষমপৃষ্ঠ",
+      "ii. থ্যালয়েড ও অপুষ্পক",
+      "iii. সপুষ্পক ও পরজীবী"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "লাইকেন স্বয়ংসম্পূর্ণ বিষমপৃষ্ঠ, থ্যালয়েড এবং অপুষ্পক।"
+  },
+  {
+    "fact_id": "১৫১",
+    "type": "single",
+    "question": "লাইকেনের ছত্রাক সদস্যকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "ফাইকোবায়োন্ট",
+      "b": "রাইজোমর্ফ",
+      "c": "মাইকোবায়োন্ট",
+      "d": "হস্টোরিয়াম"
+    },
+    "answer": "c",
+    "explanation": "লাইকেনের ছত্রাক সদস্যকে মাইকোবায়োন্ট বলে।"
+  },
+  {
+    "fact_id": "১৫২",
+    "type": "single",
+    "question": "সবচেয়ে সরল প্রকৃতির লাইকেন কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "ফ্রুটিকোজ লাইকেন",
+      "b": "ফোলিয়োজ লাইকেন",
+      "c": "ক্রাস্টোজ লাইকেন",
+      "d": "লেপ্রোজ লাইকেন"
+    },
+    "answer": "d",
+    "explanation": "সবচেয়ে সরল প্রকৃতির লাইকেন হলো লেপ্রোজ লাইকেন।"
+  },
+  {
+    "fact_id": "১৫৩",
+    "type": "single",
+    "question": "লাইকেনের যৌনজনন কাজ নিয়ন্ত্রণ করে কে?",
+    "statements": [],
+    "options": {
+      "a": "ছত্রাক",
+      "b": "শৈবাল",
+      "c": "ব্যাকটেরিয়া",
+      "d": "ভাইরাস"
+    },
+    "answer": "a",
+    "explanation": "লাইকেনের যৌনজনন কাজ নিয়ন্ত্রণ করে ছত্রাক।"
+  },
+  {
+    "fact_id": "১৫৪",
+    "type": "single",
+    "question": "তুন্দ্রা অঞ্চলে বরফাচ্ছাদিত মাটি অথবা পাহাড়ের ঢালে বসবাসকারী লাইকেনের ঘন আস্তরণকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "কেল্প ফরেস্ট",
+      "b": "রেইনডিয়ার মস",
+      "c": "স্টোন মাশরুম",
+      "d": "মধু ছত্রাক"
+    },
+    "answer": "b",
+    "explanation": "তুন্দ্রা অঞ্চলে বরফাচ্ছাদিত মাটি অথবা পাহাড়ের ঢালে বসবাসকারী লাইকেনের ঘন আস্তরণকে রেইনডিয়ার মস বলে।"
+  },
+  {
+    "fact_id": "১৫৫",
+    "type": "single",
+    "question": "শৈবাল ও ছত্রাকের মিথোজীবিতার অপর নাম কী?",
+    "statements": [],
+    "options": {
+      "a": "প্লাজমোগ্যামি",
+      "b": "উগ্যামি",
+      "c": "হেলোটিজম",
+      "d": "আইসোগ্যামি"
+    },
+    "answer": "c",
+    "explanation": "শৈবাল ও ছত্রাকের মিথোজীবিতার অপর নাম হেলোটিজম।"
+  },
+  {
+    "fact_id": "১৫৬",
+    "type": "single",
+    "question": "বিষমপৃষ্ঠ পাতার ন্যায় দেখতে লাইকেন কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "ফ্রুটিকোজ",
+      "b": "লেপ্রোজ",
+      "c": "ক্রাস্টোজ",
+      "d": "ফোলিয়োজ"
+    },
+    "answer": "d",
+    "explanation": "বিষমপৃষ্ঠ পাতার ন্যায় দেখতে লাইকেন হলো ফোলিয়োজ।"
+  },
+  {
+    "fact_id": "১৫৭",
+    "type": "multiple_completion",
+    "question": "লাইকেনে শৈবালের প্রাপ্ত উপকার হলো—",
+    "statements": [
+      "i. আশ্রয় ও দৈহিক নিরাপত্তা",
+      "ii. ছত্রাক থেকে শর্করা খাদ্য গ্রহণ",
+      "iii. ছত্রাকের CO₂ ব্যবহার"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "লাইকেনে শৈবালের প্রাপ্ত উপকার হলো আশ্রয়, দৈহিক নিরাপত্তা এবং ছত্রাকের CO₂ ব্যবহার।"
+  },
+  {
+    "fact_id": "১৫৮",
+    "type": "single",
+    "question": "নিচের কোন শৈবালটি মানুষের খাদ্য হিসেবে ব্যবহৃত হয়?",
+    "statements": [],
+    "options": {
+      "a": "Chlorella",
+      "b": "Cephaleuros",
+      "c": "Gymnodinium",
+      "d": "Chaetophora"
+    },
+    "answer": "a",
+    "explanation": "Chlorella শৈবাল মানুষের খাদ্য হিসেবে ব্যবহৃত হয়।"
+  },
+  {
+    "fact_id": "১৫৯",
+    "type": "single",
+    "question": "Pithophora শৈবালের কোন উপাদানটির জন্য এটি ফিল্টার হিসেবে ব্যবহার হতে পারে?",
+    "statements": [],
+    "options": {
+      "a": "কাইটিন",
+      "b": "সেলুলোজ",
+      "c": "পেকটিন",
+      "d": "সিলিকা"
+    },
+    "answer": "b",
+    "explanation": "Pithophora শৈবালের সেলুলোজ উপাদানটির জন্য এটি ফিল্টার হিসেবে ব্যবহার হতে পারে।"
+  },
+  {
+    "fact_id": "১৬০",
+    "type": "single",
+    "question": "হুপিং কফ নিরাময়ের জন্য কোন লাইকেনটি ব্যবহৃত হয়?",
+    "statements": [],
+    "options": {
+      "a": "Rocella",
+      "b": "Parmelia",
+      "c": "Cladonia",
+      "d": "Cetraria"
+    },
+    "answer": "c",
+    "explanation": "হুপিং কফ নিরাময়ের জন্য Cladonia ব্যবহৃত হয়।"
+  },
+  {
+    "fact_id": "১৬১",
+    "type": "single",
+    "question": "'লাইকেনিন' নামক শর্করা কোনটির দেহে পাওয়া যায়?",
+    "statements": [],
+    "options": {
+      "a": "Cladonia rangiferina",
+      "b": "Cassia alata",
+      "c": "Neurospora crassa",
+      "d": "Cetraria islandica"
+    },
+    "answer": "d",
+    "explanation": "'লাইকেনিন' নামক শর্করা Cetraria islandica-এর দেহে পাওয়া যায়।"
+  },
+  {
+    "fact_id": "১৬২",
+    "type": "single",
+    "question": "কোন লাইকেন থেকে Erythrin পাওয়া যায়?",
+    "statements": [],
+    "options": {
+      "a": "Rocella",
+      "b": "Cladonia",
+      "c": "Parmelia",
+      "d": "Cetraria"
+    },
+    "answer": "a",
+    "explanation": "Rocella লাইকেন থেকে Erythrin পাওয়া যায়।"
+  },
+  {
+    "fact_id": "১৬৩",
+    "type": "single",
+    "question": "স্টোন মাশরুম নামে পরিচিত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "A. campestris",
+      "b": "E. miniatum",
+      "c": "A. virosa",
+      "d": "C. alata"
+    },
+    "answer": "b",
+    "explanation": "E. miniatum স্টোন মাশরুম নামে পরিচিত।"
+  },
+  {
+    "fact_id": "১৬৪",
+    "type": "single",
+    "question": "সমুদ্রের অলংকার বলা হয় কাকে?",
+    "statements": [],
+    "options": {
+      "a": "লোহিত শৈবালকে",
+      "b": "বাদামি শৈবালকে",
+      "c": "ডায়াটমকে",
+      "d": "নীলাভ-সবুজ শৈবালকে"
+    },
+    "answer": "c",
+    "explanation": "ডায়াটমকে সমুদ্রের অলংকার বলা হয়।"
+  },
+  {
+    "fact_id": "১৬৫",
+    "type": "single",
+    "question": "নিচের কোনটি ডায়াটমের উদাহরণ?",
+    "statements": [],
+    "options": {
+      "a": "Volvox",
+      "b": "Polysiphonia",
+      "c": "Sargassum",
+      "d": "Navicula"
+    },
+    "answer": "d",
+    "explanation": "Navicula হলো ডায়াটমের উদাহরণ।"
+  },
+  {
+    "fact_id": "১৬৬",
+    "type": "single",
+    "question": "সাইফোনয়েড শৈবালের বৈশিষ্ট্য কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "কোষপ্রাচীর বিহীন",
+      "b": "ক্লোরোফিলবিহীন",
+      "c": "একনিউক্লিয়াসবিশিষ্ট",
+      "d": "পরজীবী প্রকৃতির"
+    },
+    "answer": "a",
+    "explanation": "সাইফোনয়েড শৈবাল কোষপ্রাচীর বিহীন।"
+  },
+  {
+    "fact_id": "১৬৭",
+    "type": "single",
+    "question": "কেল্প ফরেস্ট গঠনকারী শৈবাল কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "লোহিত শৈবাল",
+      "b": "বাদামি শৈবাল",
+      "c": "সবুজ শৈবাল",
+      "d": "সোনালি হলুদ শৈবাল"
+    },
+    "answer": "b",
+    "explanation": "বাদামি শৈবাল কেল্প ফরেস্ট গঠনকারী শৈবাল।"
+  },
+  {
+    "fact_id": "১৬৮",
+    "type": "single",
+    "question": "প্রবাল প্রাচীর গঠনে সর্বাধিক গুরুত্বপূর্ণ কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "বাদামি শৈবাল",
+      "b": "সবুজ শৈবাল",
+      "c": "লোহিত শৈবাল",
+      "d": "নীলাভ-সবুজ শৈবাল"
+    },
+    "answer": "c",
+    "explanation": "প্রবাল প্রাচীর গঠনে সর্বাধিক গুরুত্বপূর্ণ হলো লোহিত শৈবাল।"
+  },
+  {
+    "fact_id": "১৬৯",
+    "type": "single",
+    "question": "ফাইটোপ্ল্যাঙ্কটন বলা হয় কোনটিকে?",
+    "statements": [],
+    "options": {
+      "a": "লোহিত শৈবালকে",
+      "b": "বাদামি শৈবালকে",
+      "c": "অগ্নিশৈবালকে",
+      "d": "সোনালি হলুদ শৈবালকে"
+    },
+    "answer": "d",
+    "explanation": "সোনালি হলুদ শৈবালকে ফাইটোপ্ল্যাঙ্কটন বলা হয়।"
+  },
+  {
+    "fact_id": "১৭০",
+    "type": "single",
+    "question": "হলুদ-সোনালি শৈবালের সঞ্চিত খাদ্য কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "ভলিউটিন",
+      "b": "ফ্লোরিডিয়ান স্টার্চ",
+      "c": "ম্যানিটল",
+      "d": "প্যারামাইলন"
+    },
+    "answer": "a",
+    "explanation": "হলুদ-সোনালি শৈবালের সঞ্চিত খাদ্য হলো ভলিউটিন।"
+  },
+  {
+    "fact_id": "১৭১",
+    "type": "single",
+    "question": "অ্যারামি ও ক্যুমবো কী হিসেবে ব্যবহৃত হয়?",
+    "statements": [],
+    "options": {
+      "a": "অ্যান্টিবায়োটিক ওষুধ",
+      "b": "মানুষের খাদ্য",
+      "c": "জৈব সার",
+      "d": "ফিল্টার উপাদান"
+    },
+    "answer": "b",
+    "explanation": "অ্যারামি ও ক্যুমবো মানুষের খাদ্য হিসেবে ব্যবহৃত হয়।"
+  },
+  {
+    "fact_id": "১৭২",
+    "type": "single",
+    "question": "ফল, রুটি এবং অন্যান্য খাদ্যের উপরে জন্মায় কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "মধু ছত্রাক",
+      "b": "জলজ ছত্রাক",
+      "c": "জাইগোট ছত্রাক",
+      "d": "অসম্পূর্ণ ছত্রাক"
+    },
+    "answer": "c",
+    "explanation": "জাইগোট ছত্রাক ফল, রুটি এবং অন্যান্য খাদ্যের উপরে জন্মায়।"
+  },
+  {
+    "fact_id": "১৭৩",
+    "type": "single",
+    "question": "নিচের কোনটি জলজ ছত্রাক?",
+    "statements": [],
+    "options": {
+      "a": "Agaricus",
+      "b": "Claviceps",
+      "c": "Trichophyton",
+      "d": "Saprolegnia"
+    },
+    "answer": "d",
+    "explanation": "Saprolegnia হলো জলজ ছত্রাক।"
+  },
+  {
+    "fact_id": "১৭৪",
+    "type": "single",
+    "question": "অন্ধকারে আলোক বিচ্ছুরণ ঘটায় কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Noctiluca",
+      "b": "Navicula",
+      "c": "Nostoc",
+      "d": "Chlorella"
+    },
+    "answer": "a",
+    "explanation": "Noctiluca অন্ধকারে আলোক বিচ্ছুরণ ঘটায়।"
+  },
+  {
+    "fact_id": "১৭৫",
+    "type": "single",
+    "question": "অয়ডিয়া সৃষ্টির মাধ্যমে অযৌন জনন ঘটায় কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Agaricus",
+      "b": "Rhizopus",
+      "c": "Saccharomyces",
+      "d": "Puccinia"
+    },
+    "answer": "b",
+    "explanation": "Rhizopus অয়ডিয়া সৃষ্টির মাধ্যমে অযৌন জনন ঘটায়।"
+  },
+  {
+    "fact_id": "১৭৬",
+    "type": "single",
+    "question": "অসম্পূর্ণ ছত্রাক নামে পরিচিত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Basidiomycota",
+      "b": "Ascomycota",
+      "c": "Deuteromycota",
+      "d": "Zygomycota"
+    },
+    "answer": "c",
+    "explanation": "Deuteromycota অসম্পূর্ণ ছত্রাক নামে পরিচিত।"
+  },
+  {
+    "fact_id": "১৭৭",
+    "type": "single",
+    "question": "নিউরাইটিস রোগের ক্ষেত্রে আক্রান্ত অঙ্গ কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "শ্বসনতন্ত্র",
+      "b": "পরিপাকতন্ত্র",
+      "c": "সংবহনতন্ত্র",
+      "d": "প্রান্তীয় স্নায়ুতন্ত্র"
+    },
+    "answer": "d",
+    "explanation": "নিউরাইটিস রোগের ক্ষেত্রে আক্রান্ত অঙ্গ হলো প্রান্তীয় স্নায়ুতন্ত্র।"
+  },
+  {
+    "fact_id": "১৭৮",
+    "type": "single",
+    "question": "ভেজিটেটিভ মাইসেলিয়ামের বিশেষ রূপ কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "রাইজোমর্ফ",
+      "b": "ব্যাসিডিয়াম",
+      "c": "গ্যামিট্যান্জিয়াম",
+      "d": "স্পোরাঞ্জিয়াম"
+    },
+    "answer": "a",
+    "explanation": "রাইজোমর্ফ হলো ভেজিটেটিভ মাইসেলিয়ামের বিশেষ রূপ।"
+  },
+  {
+    "fact_id": "১৭৯",
+    "type": "single",
+    "question": "Ecological indicator বলা হয় কোনটিকে?",
+    "statements": [],
+    "options": {
+      "a": "ডায়াটম",
+      "b": "লাইকেন",
+      "c": "অ্যাগারিকাস",
+      "d": "সায়ানোব্যাকটেরিয়া"
+    },
+    "answer": "b",
+    "explanation": "লাইকেনকে Ecological indicator বলা হয়।"
+  },
+  {
+    "fact_id": "১৮০",
+    "type": "single",
+    "question": "সাইক্লোস্পোরিন ওষুধ কোনটি থেকে তৈরি করা হয়?",
+    "statements": [],
+    "options": {
+      "a": "Claviceps",
+      "b": "Penicillium",
+      "c": "Tolypocladium",
+      "d": "Aspergillus"
+    },
+    "answer": "c",
+    "explanation": "Tolypocladium থেকে সাইক্লোস্পোরিন ওষুধ তৈরি করা হয়।"
+  },
+  {
+    "fact_id": "১৮১",
+    "type": "single",
+    "question": "ক্যানসার প্রতিরোধী অ্যান্টি অক্সিডেন্ট বিদ্যমান থাকে কোনটিতে?",
+    "statements": [],
+    "options": {
+      "a": "লোহিত শৈবালে",
+      "b": "সবুজ শৈবালে",
+      "c": "সোনালি হলুদ শৈবালে",
+      "d": "বাদামি শৈবালে"
+    },
+    "answer": "d",
+    "explanation": "বাদামি শৈবালে ক্যানসার প্রতিরোধী অ্যান্টি অক্সিডেন্ট বিদ্যমান থাকে।"
+  },
+  {
+    "fact_id": "১৮২",
+    "type": "single",
+    "question": "গলগণ্ড রোগের চিকিৎসায় কোন শৈবাল ব্যবহৃত হয়?",
+    "statements": [],
+    "options": {
+      "a": "Sargassum",
+      "b": "Chlorella",
+      "c": "Ulothrix",
+      "d": "Polysiphonia"
+    },
+    "answer": "a",
+    "explanation": "গলগণ্ড রোগের চিকিৎসায় Sargassum শৈবাল ব্যবহৃত হয়।"
+  },
+  {
+    "fact_id": "১৮৩",
+    "type": "single",
+    "question": "কোন লাইকেন থেকে লেকানরিক এসিড তৈরি করা হয়?",
+    "statements": [],
+    "options": {
+      "a": "Cladonia",
+      "b": "Parmelia",
+      "c": "Rocella",
+      "d": "Cetraria"
+    },
+    "answer": "b",
+    "explanation": "Parmelia লাইকেন থেকে লেকানরিক এসিড তৈরি করা হয়।"
+  },
+  {
+    "fact_id": "১৮৪",
+    "type": "single",
+    "question": "Jock Itch নামে পরিচিত রোগটি কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "হিস্টোপ্লাজমোসিস",
+      "b": "ব্রঙ্কোমাইকোসিস",
+      "c": "Tinea Cruris",
+      "d": "অ্যাথলেট'স ফুট"
+    },
+    "answer": "c",
+    "explanation": "Tinea Cruris রোগটি Jock Itch নামে পরিচিত।"
+  },
+  {
+    "fact_id": "১৮৫",
+    "type": "single",
+    "question": "সায়ানোব্যাকটেরিয়ার সঞ্চিত খাদ্য কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "ম্যানিটল",
+      "b": "প্যারামাইলন",
+      "c": "ভলিউটিন",
+      "d": "গ্লাইকোজেন"
+    },
+    "answer": "d",
+    "explanation": "সায়ানোব্যাকটেরিয়ার সঞ্চিত খাদ্য হলো গ্লাইকোজেন।"
+  },
+  {
+    "fact_id": "১৮৬",
+    "type": "single",
+    "question": "ইউলোথ্রিক্স-এ মায়োসিস ঘটে কোথায়?",
+    "statements": [],
+    "options": {
+      "a": "জাইগোটে",
+      "b": "হোল্ডফাস্টে",
+      "c": "জুস্পোরে",
+      "d": "গ্যামিটে"
+    },
+    "answer": "a",
+    "explanation": "ইউলোথ্রিক্স-এ মায়োসিস ঘটে জাইগোটে।"
+  },
+  {
+    "fact_id": "১৮৭",
+    "type": "single",
+    "question": "Ulothrix-এর কোষপ্রাচীরের ভিতরের ২টি স্তর কী দ্বারা নির্মিত?",
+    "statements": [],
+    "options": {
+      "a": "পেকটিন দ্বারা",
+      "b": "সেলুলোজ দ্বারা",
+      "c": "কাইটিন দ্বারা",
+      "d": "সিলিকা দ্বারা"
+    },
+    "answer": "b",
+    "explanation": "Ulothrix-এর কোষপ্রাচীরের ভিতরের ২টি স্তর সেলুলোজ দ্বারা নির্মিত।"
+  },
+  {
+    "fact_id": "১৮৮",
+    "type": "single",
+    "question": "Ulothrix-এর কোষপ্রাচীরের বাইরের স্তরটি কী দ্বারা নির্মিত?",
+    "statements": [],
+    "options": {
+      "a": "সেলুলোজ দ্বারা",
+      "b": "কাইটিন দ্বারা",
+      "c": "পেকটিন দ্বারা",
+      "d": "সিলিকা দ্বারা"
+    },
+    "answer": "c",
+    "explanation": "Ulothrix-এর কোষপ্রাচীরের বাইরের স্তরটি পেকটিন দ্বারা নির্মিত।"
+  },
+  {
+    "fact_id": "১৮৯",
+    "type": "single",
+    "question": "ছত্রাকের কনিডিয়ার সঞ্চিত বস্তু কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "স্টার্চ",
+      "b": "ম্যানিটল",
+      "c": "প্যারামাইলন",
+      "d": "তেলবিন্দু"
+    },
+    "answer": "d",
+    "explanation": "ছত্রাকের কনিডিয়ার সঞ্চিত বস্তু হলো তেলবিন্দু।"
+  },
+  {
+    "fact_id": "১৯০",
+    "type": "multiple_completion",
+    "question": "ইউরেডোস্পোর সম্পর্কে সঠিক তথ্য হলো—",
+    "statements": [
+      "i. এটি দ্বি-নিউক্লিয়াস বিশিষ্ট স্পোর",
+      "ii. রাস্ট ছত্রাকে (Puccinia) সৃষ্টি হয়",
+      "iii. Agaricus-এ উৎপন্ন হয়"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "ইউরেডোস্পোর হলো দ্বি-নিউক্লিয়াস বিশিষ্ট স্পোর, যা রাস্ট ছত্রাকে (Puccinia) সৃষ্টি হয়।"
+  },
+  {
+    "fact_id": "১৯১",
+    "type": "multiple_completion",
+    "question": "কনিডিয়া নামক নগ্ন ও নিশ্চল স্পোর উৎপন্ন হয়—",
+    "statements": [
+      "i. Agaricus ছত্রাকে",
+      "ii. Penicillium ও Aspergillus ছত্রাকে",
+      "iii. Alternaria ও Phytophthora ছত্রাকে"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "c",
+    "explanation": "Penicillium, Aspergillus, Alternaria ও Phytophthora ছত্রাকে কনিডিয়া নামক নগ্ন ও নিশ্চল স্পোর উৎপন্ন হয়; Agaricus-এর স্পোর হলো ব্যাসিডিওস্পোর।"
+  },
+  {
+    "fact_id": "১৯২",
+    "type": "single",
+    "question": "আলুর বিলম্বিত ধ্বসা রোগে কোনটি ব্যবহার করা হয়?",
+    "statements": [],
+    "options": {
+      "a": "৫% বোর্দো মিশ্রণ",
+      "b": "১% বোর্দো মিশ্রণ",
+      "c": "১০% বোর্দো মিশ্রণ",
+      "d": "০.১% বোর্দো মিশ্রণ"
+    },
+    "answer": "b",
+    "explanation": "আলুর বিলম্বিত ধ্বসা রোগে ১% বোর্দো মিশ্রণ ব্যবহার করা হয়।"
+  },
+  {
+    "fact_id": "১৯৩",
+    "type": "single",
+    "question": "দাদরোগের জন্য দায়ী ছত্রাক কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Phytophthora",
+      "b": "Saprolegnia",
+      "c": "Claviceps",
+      "d": "Trichophyton"
+    },
+    "answer": "d",
+    "explanation": "দাদরোগের জন্য দায়ী হলো Trichophyton।"
+  },
+  {
+    "fact_id": "১৯৪",
+    "type": "single",
+    "question": "নিচের কোনটি সিমবায়োটিক অ্যাসোসিয়েশনের উদাহরণ?",
+    "statements": [],
+    "options": {
+      "a": "Bean-bacteria",
+      "b": "Potato-Phytophthora",
+      "c": "Fish-Saprolegnia",
+      "d": "Tea-Cephaleuros"
+    },
+    "answer": "a",
+    "explanation": "Bean-bacteria হলো সিমবায়োটিক অ্যাসোসিয়েশনের উদাহরণ।"
+  },
+  {
+    "fact_id": "১৯৫",
+    "type": "multiple_completion",
+    "question": "লাইকেন থেকে পাওয়া যায়—",
+    "statements": [
+      "i. উসনিক অ্যাসিড",
+      "ii. জিবেরিলিন",
+      "iii. লিকানোরিক এসিড"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "লাইকেন থেকে উসনিক অ্যাসিড ও লিকানোরিক এসিড পাওয়া যায়; জিবেরিলিন পাওয়া যায় G. fujikuroi ছত্রাক থেকে।"
+  },
+  {
+    "fact_id": "১৯৬",
+    "type": "single",
+    "question": "চা গাছে রোগ সৃষ্টি করে কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Chlorella",
+      "b": "Ulothrix",
+      "c": "Cephaleuros",
+      "d": "Sargassum"
+    },
+    "answer": "c",
+    "explanation": "Cephaleuros চা গাছে রোগ সৃষ্টি করে।"
+  },
+  {
+    "fact_id": "১৯৭",
+    "type": "single",
+    "question": "রেইনডিয়ার মস নামে পরিচিত কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Cetraria islandica",
+      "b": "Cassia alata",
+      "c": "Neurospora crassa",
+      "d": "Cladonia rangiferina"
+    },
+    "answer": "d",
+    "explanation": "Cladonia rangiferina রেইনডিয়ার মস নামে পরিচিত।"
+  },
+  {
+    "fact_id": "১৯৮",
+    "type": "single",
+    "question": "ছিয়াত্তরের মন্বন্তর কোন ছত্রাকের জন্য হয়েছিল?",
+    "statements": [],
+    "options": {
+      "a": "Helminthosporium oryzae",
+      "b": "Phytophthora infestans",
+      "c": "Claviceps purpurea",
+      "d": "Gibberella fujikuroi"
+    },
+    "answer": "a",
+    "explanation": "ছিয়াত্তরের মন্বন্তর Helminthosporium oryzae ছত্রাকের জন্য হয়েছিল।"
+  },
+  {
+    "fact_id": "১৯৯",
+    "type": "single",
+    "question": "জিনতত্ত্বীয় গবেষণায় ব্যবহৃত হয় কোন ছত্রাক?",
+    "statements": [],
+    "options": {
+      "a": "Agaricus campestris",
+      "b": "Neurospora crassa",
+      "c": "Claviceps purpurea",
+      "d": "Helminthosporium oryzae"
+    },
+    "answer": "b",
+    "explanation": "জিনতত্ত্বীয় গবেষণায় Neurospora crassa ব্যবহৃত হয়।"
+  },
+  {
+    "fact_id": "২০০",
+    "type": "single",
+    "question": "পোডোজেনেসিসে ভূমিকা আছে কোনটির?",
+    "statements": [],
+    "options": {
+      "a": "ভাইরাসের",
+      "b": "ডায়াটমের",
+      "c": "লাইকেনের",
+      "d": "মধু ছত্রাকের"
+    },
+    "answer": "c",
+    "explanation": "পোডোজেনেসিসে লাইকেনের ভূমিকা আছে।"
+  },
+  {
+    "fact_id": "T-01",
+    "type": "multiple_completion",
+    "question": "সিনোবিয়াম ও সিনোসাইটিক গঠন সম্পর্কে সঠিক তথ্য হলো—",
+    "statements": [
+      "i. সিনোবিয়াম হলো শৈবালে বিশেষভাবে সজ্জিত নির্দিষ্ট সংখ্যক কোষের কলোনি",
+      "ii. Vaucheria, Botrydium ও Polysiphonia সিনোসাইটিক শৈবাল",
+      "iii. Saprolegnia sp. ছত্রাকে সিনোসাইটিক মাইসেলিয়াম থাকে"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "সিনোবিয়াম হলো শৈবালে বিশেষভাবে সজ্জিত নির্দিষ্ট সংখ্যক কোষের কলোনি; Vaucheria, Botrydium ও Polysiphonia (সাইফোনয়েড) হলো সিনোসাইটিক শৈবাল এবং Saprolegnia sp. ছত্রাকে সিনোসাইটিক মাইসেলিয়াম থাকে।"
+  },
+  {
+    "fact_id": "T-02",
+    "type": "multiple_completion",
+    "question": "শৈবালের স্পোর হলো—",
+    "statements": [
+      "i. জুস্পোর, অ্যাপ্লানোস্পোর ও অটোস্পোর",
+      "ii. অ্যাকাইনিটি, হিপনোস্পোর ও অক্সোস্পোর",
+      "iii. এন্ডোস্পোর ও সিস্ট"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "শৈবালের স্পোরগুলো হলো জুস্পোর, অ্যাপ্লানোস্পোর, অটোস্পোর, অ্যাকাইনিটি, হিপনোস্পোর, অক্সোস্পোর, এন্ডোস্পোর ও সিস্ট।"
+  },
+  {
+    "fact_id": "T-03",
+    "type": "multiple_completion",
+    "question": "Ulothrix-এর জুস্পোর সম্পর্কে সঠিক তথ্য হলো—",
+    "statements": [
+      "i. জুস্পোরাঞ্জিয়াম থেকে ১-৩২ টি জুস্পোর তৈরি হয়",
+      "ii. মাইক্রোজুস্পোরের সংখ্যা ১-৪টি",
+      "iii. মেগাজুস্পোর/ম্যাক্রোজুস্পোরের সংখ্যা ১-৪টি"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "Ulothrix-এর জুস্পোরাঞ্জিয়াম থেকে ১-৩২ টি জুস্পোর তৈরি হয়; এর মধ্যে মাইক্রোজুস্পোর ৮-৩২টি এবং মেগাজুস্পোর বা ম্যাক্রোজুস্পোর ১-৪টি।"
+  },
+  {
+    "fact_id": "T-04",
+    "type": "multiple_completion",
+    "question": "ছত্রাকের স্পোর সম্পর্কে সঠিক তথ্য হলো—",
+    "statements": [
+      "i. ছত্রাকের জুস্পোর ৪ ফ্ল্যাজেলা বিশিষ্ট",
+      "ii. অ্যাপ্লানোস্পোর, ক্ল্যামাইডোস্পোর, কনিডিয়া ও অয়ডিয়া ছত্রাকের স্পোর",
+      "iii. Agaricus-এর স্পোর হলো ব্যাসিডিওস্পোর"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "c",
+    "explanation": "ছত্রাকের স্পোরগুলো হলো অ্যাপ্লানোস্পোর, জুস্পোর (১-২ ফ্ল্যাজেলা বিশিষ্ট), ক্ল্যামাইডোস্পোর, কনিডিয়া ও অয়ডিয়া; আর Agaricus-এর স্পোর হলো ব্যাসিডিওস্পোর।"
+  }
+]

@@ -14,18 +14,586 @@
           "chapter_no": 1,
           "chapter_title": "কোষ ও এর গঠন",
           "reference_book": "হাসান স্যার",
-          "question_count": 10,
-          "single_count": 6,
-          "multiple_completion_count": 4,
+          "question_count": 189,
+          "single_count": 150,
+          "multiple_completion_count": 39,
+          "exam_tagged_count": 37,
+          "exam_type_counts": {
+            "MAT": 25,
+            "DAT": 15
+          },
+          "author_counts": {
+            "হাসান স্যার": 142,
+            "আজিবুর স্যার": 21,
+            "আলীম স্যার": 15
+          }
+        },
+        {
+          "chapter_id": "botany_ch02",
+          "file": "biology/botany_ch02.json",
+          "paper": "উদ্ভিদবিজ্ঞান",
+          "chapter_no": 2,
+          "chapter_title": "কোষ বিভাজন",
+          "reference_book": "হাসান স্যার",
+          "question_count": 140,
+          "single_count": 114,
+          "multiple_completion_count": 26,
+          "exam_tagged_count": 14,
+          "exam_type_counts": {
+            "MAT": 10,
+            "DAT": 6
+          },
+          "author_counts": {
+            "হাসান স্যার": 103,
+            "আজিবুর স্যার": 16,
+            "আলীম স্যার": 14
+          }
+        },
+        {
+          "chapter_id": "botany_ch03",
+          "file": "biology/botany_ch03.json",
+          "paper": "উদ্ভিদবিজ্ঞান",
+          "chapter_no": 3,
+          "chapter_title": "কোষ রসায়ন",
+          "reference_book": "হাসান স্যার",
+          "question_count": 161,
+          "single_count": 130,
+          "multiple_completion_count": 31,
+          "exam_tagged_count": 35,
+          "exam_type_counts": {
+            "MAT": 27,
+            "DAT": 11
+          },
+          "author_counts": {
+            "হাসান স্যার": 128,
+            "আলীম স্যার": 20,
+            "আজিবুর স্যার": 7
+          }
+        },
+        {
+          "chapter_id": "botany_ch04",
+          "file": "biology/botany_ch04.json",
+          "paper": "উদ্ভিদবিজ্ঞান",
+          "chapter_no": 4,
+          "chapter_title": "অণুজীব",
+          "reference_book": "হাসান স্যার",
+          "question_count": 228,
+          "single_count": 184,
+          "multiple_completion_count": 44,
+          "exam_tagged_count": 38,
+          "exam_type_counts": {
+            "MAT": 25,
+            "DAT": 16
+          },
+          "author_counts": {
+            "হাসান স্যার": 174,
+            "আজিবুর স্যার": 26,
+            "আলীম স্যার": 20
+          }
+        },
+        {
+          "chapter_id": "botany_ch05",
+          "file": "biology/botany_ch05.json",
+          "paper": "উদ্ভিদবিজ্ঞান",
+          "chapter_no": 5,
+          "chapter_title": "শৈবাল ও ছত্রাক",
+          "reference_book": "হাসান স্যার",
+          "question_count": 204,
+          "single_count": 167,
+          "multiple_completion_count": 37,
+          "exam_tagged_count": 23,
+          "exam_type_counts": {
+            "MAT": 19,
+            "DAT": 6
+          },
+          "author_counts": {
+            "হাসান স্যার": 163,
+            "আলীম স্যার": 21,
+            "আজিবুর স্যার": 16
+          }
+        },
+        {
+          "chapter_id": "botany_ch06",
+          "file": "biology/botany_ch06.json",
+          "paper": "উদ্ভিদবিজ্ঞান",
+          "chapter_no": 6,
+          "chapter_title": "ব্রায়োফাইটা ও টেরিডোফাইটা",
+          "reference_book": "হাসান স্যার",
+          "question_count": 124,
+          "single_count": 102,
+          "multiple_completion_count": 22,
           "exam_tagged_count": 6,
           "exam_type_counts": {
-            "MAT": 3,
+            "MAT": 4,
+            "DAT": 2
+          },
+          "author_counts": {
+            "হাসান স্যার": 91,
+            "আজিবুর স্যার": 18,
+            "আলীম স্যার": 9
+          }
+        },
+        {
+          "chapter_id": "botany_ch07",
+          "file": "biology/botany_ch07.json",
+          "paper": "উদ্ভিদবিজ্ঞান",
+          "chapter_no": 7,
+          "chapter_title": "নগ্নবীজী ও আবৃতবীজী উদ্ভিদ",
+          "reference_book": "হাসান স্যার",
+          "question_count": 179,
+          "single_count": 143,
+          "multiple_completion_count": 36,
+          "exam_tagged_count": 13,
+          "exam_type_counts": {
+            "MAT": 11,
+            "DAT": 5
+          },
+          "author_counts": {
+            "হাসান স্যার": 126,
+            "আজিবুর স্যার": 24,
+            "আলীম স্যার": 21
+          }
+        },
+        {
+          "chapter_id": "botany_ch08",
+          "file": "biology/botany_ch08.json",
+          "paper": "উদ্ভিদবিজ্ঞান",
+          "chapter_no": 8,
+          "chapter_title": "টিস্যু ও টিস্যুতন্ত্র",
+          "reference_book": "হাসান স্যার",
+          "question_count": 179,
+          "single_count": 141,
+          "multiple_completion_count": 38,
+          "exam_tagged_count": 17,
+          "exam_type_counts": {
+            "MAT": 9,
+            "DAT": 8
+          },
+          "author_counts": {
+            "হাসান স্যার": 141,
+            "আলীম স্যার": 22,
+            "আজিবুর স্যার": 9
+          }
+        },
+        {
+          "chapter_id": "botany_ch09",
+          "file": "biology/botany_ch09.json",
+          "paper": "উদ্ভিদবিজ্ঞান",
+          "chapter_no": 9,
+          "chapter_title": "উদ্ভিদ শারীরতত্ত্ব",
+          "reference_book": "হাসান স্যার",
+          "question_count": 270,
+          "single_count": 224,
+          "multiple_completion_count": 46,
+          "exam_tagged_count": 45,
+          "exam_type_counts": {
+            "MAT": 26,
+            "DAT": 21
+          },
+          "author_counts": {
+            "হাসান স্যার": 209,
+            "আজিবুর স্যার": 41,
+            "আলীম স্যার": 9
+          }
+        },
+        {
+          "chapter_id": "botany_ch10",
+          "file": "biology/botany_ch10.json",
+          "paper": "উদ্ভিদবিজ্ঞান",
+          "chapter_no": 10,
+          "chapter_title": "উদ্ভিদ প্রজনন",
+          "reference_book": "হাসান স্যার",
+          "question_count": 147,
+          "single_count": 114,
+          "multiple_completion_count": 33,
+          "exam_tagged_count": 17,
+          "exam_type_counts": {
+            "MAT": 12,
+            "DAT": 5
+          },
+          "author_counts": {
+            "হাসান স্যার": 109,
+            "আলীম স্যার": 19,
+            "আজিবুর স্যার": 16
+          }
+        },
+        {
+          "chapter_id": "botany_ch11",
+          "file": "biology/botany_ch11.json",
+          "paper": "উদ্ভিদবিজ্ঞান",
+          "chapter_no": 11,
+          "chapter_title": "জীব প্রযুক্তি",
+          "reference_book": "হাসান স্যার",
+          "question_count": 233,
+          "single_count": 193,
+          "multiple_completion_count": 40,
+          "exam_tagged_count": 26,
+          "exam_type_counts": {
+            "MAT": 18,
+            "DAT": 9
+          },
+          "author_counts": {
+            "হাসান স্যার": 137,
+            "আজিবুর স্যার": 57,
+            "আলীম স্যার": 33
+          }
+        },
+        {
+          "chapter_id": "botany_ch12",
+          "file": "biology/botany_ch12.json",
+          "paper": "উদ্ভিদবিজ্ঞান",
+          "chapter_no": 12,
+          "chapter_title": "জীবের পরিবেশ, বিস্তার ও সংরক্ষণ",
+          "reference_book": "হাসান স্যার",
+          "question_count": 204,
+          "single_count": 166,
+          "multiple_completion_count": 38,
+          "exam_tagged_count": 23,
+          "exam_type_counts": {
+            "MAT": 14,
+            "DAT": 11
+          },
+          "author_counts": {
+            "হাসান স্যার": 130,
+            "আজিবুর স্যার": 37,
+            "আলীম স্যার": 31
+          }
+        },
+        {
+          "chapter_id": "botany_rapid_review",
+          "file": "biology/botany_rapid_review.json",
+          "paper": "উদ্ভিদবিজ্ঞান",
+          "chapter_no": 91,
+          "chapter_title": "Rapid Review",
+          "reference_book": "",
+          "question_count": 300,
+          "single_count": 243,
+          "multiple_completion_count": 57,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
+          "author_counts": {}
+        },
+        {
+          "chapter_id": "zoology_ch01",
+          "file": "biology/zoology_ch01.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 1,
+          "chapter_title": "প্রাণীর বিভিন্নতা ও শ্রেণিবিন্যাস",
+          "reference_book": "আজমল স্যার",
+          "question_count": 191,
+          "single_count": 151,
+          "multiple_completion_count": 40,
+          "exam_tagged_count": 29,
+          "exam_type_counts": {
+            "MAT": 22,
+            "DAT": 7
+          },
+          "author_counts": {
+            "আজমল স্যার": 141,
+            "আলীম স্যার": 21,
+            "মাজেদা ম্যাডাম": 20,
+            "আশরাফ স্যার": 2
+          }
+        },
+        {
+          "chapter_id": "zoology_ch02_1",
+          "file": "biology/zoology_ch02_1.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 2,
+          "chapter_title": "প্রাণির পরিচিতি: হাইড্রা",
+          "reference_book": "আজমল স্যার",
+          "question_count": 143,
+          "single_count": 113,
+          "multiple_completion_count": 30,
+          "exam_tagged_count": 15,
+          "exam_type_counts": {
+            "MAT": 12,
             "DAT": 4
           },
+          "author_counts": {
+            "আজমল স্যার": 126,
+            "আলীম স্যার": 5,
+            "মাজেদা ম্যাডাম": 4
+          }
+        },
+        {
+          "chapter_id": "zoology_ch02_2",
+          "file": "biology/zoology_ch02_2.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 2,
+          "chapter_title": "প্রাণির পরিচিতি: ঘাসফড়িং",
+          "reference_book": "আজমল স্যার",
+          "question_count": 175,
+          "single_count": 141,
+          "multiple_completion_count": 34,
+          "exam_tagged_count": 11,
+          "exam_type_counts": {
+            "MAT": 7,
+            "DAT": 4
+          },
+          "author_counts": {
+            "আজমল স্যার": 154,
+            "আলীম স্যার": 8,
+            "মাজেদা ম্যাডাম": 5,
+            "আশরাফ স্যার": 1
+          }
+        },
+        {
+          "chapter_id": "zoology_ch02_3",
+          "file": "biology/zoology_ch02_3.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 2,
+          "chapter_title": "প্রাণির পরিচিতি: রুই মাছ",
+          "reference_book": "আজমল স্যার",
+          "question_count": 140,
+          "single_count": 112,
+          "multiple_completion_count": 28,
+          "exam_tagged_count": 8,
+          "exam_type_counts": {
+            "MAT": 4,
+            "DAT": 4
+          },
+          "author_counts": {
+            "আজমল স্যার": 120,
+            "আলীম স্যার": 7,
+            "মাজেদা ম্যাডাম": 5,
+            "আশরাফ স্যার": 1
+          }
+        },
+        {
+          "chapter_id": "zoology_ch03",
+          "file": "biology/zoology_ch03.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 3,
+          "chapter_title": "মানব শারীরতত্ত্ব: পরিপাক ও শোষণ",
+          "reference_book": "আজমল স্যার",
+          "question_count": 282,
+          "single_count": 225,
+          "multiple_completion_count": 57,
+          "exam_tagged_count": 64,
+          "exam_type_counts": {
+            "MAT": 34,
+            "DAT": 41
+          },
+          "author_counts": {
+            "আজমল স্যার": 255,
+            "মাজেদা ম্যাডাম": 9,
+            "আলীম স্যার": 8,
+            "আশরাফ স্যার": 2
+          }
+        },
+        {
+          "chapter_id": "zoology_ch04",
+          "file": "biology/zoology_ch04.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 4,
+          "chapter_title": "মানব শারীরতত্ত্ব: রক্ত সংবহন",
+          "reference_book": "আজমল স্যার",
+          "question_count": 260,
+          "single_count": 213,
+          "multiple_completion_count": 47,
+          "exam_tagged_count": 52,
+          "exam_type_counts": {
+            "MAT": 36,
+            "DAT": 23
+          },
+          "author_counts": {
+            "আজমল স্যার": 225,
+            "মাজেদা ম্যাডাম": 14,
+            "আলীম স্যার": 10,
+            "আশরাফ স্যার": 2
+          }
+        },
+        {
+          "chapter_id": "zoology_ch05",
+          "file": "biology/zoology_ch05.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 5,
+          "chapter_title": "মানব শারীরতত্ত্ব: শ্বসন ও শ্বাসক্রিয়া",
+          "reference_book": "আজমল স্যার",
+          "question_count": 163,
+          "single_count": 132,
+          "multiple_completion_count": 31,
+          "exam_tagged_count": 22,
+          "exam_type_counts": {
+            "MAT": 15,
+            "DAT": 9
+          },
+          "author_counts": {
+            "আজমল স্যার": 139,
+            "মাজেদা ম্যাডাম": 14,
+            "আলীম স্যার": 4,
+            "আশরাফ স্যার": 1
+          }
+        },
+        {
+          "chapter_id": "zoology_ch06",
+          "file": "biology/zoology_ch06.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 6,
+          "chapter_title": "মানব শারীরতত্ত্ব: বর্জ্য ও নিষ্কাশন",
+          "reference_book": "আজমল স্যার",
+          "question_count": 181,
+          "single_count": 149,
+          "multiple_completion_count": 32,
+          "exam_tagged_count": 18,
+          "exam_type_counts": {
+            "MAT": 11,
+            "DAT": 10
+          },
+          "author_counts": {
+            "আজমল স্যার": 158,
+            "আলীম স্যার": 8,
+            "মাজেদা ম্যাডাম": 5,
+            "আশরাফ স্যার": 2
+          }
+        },
+        {
+          "chapter_id": "zoology_ch07",
+          "file": "biology/zoology_ch07.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 7,
+          "chapter_title": "মানব শারীরতত্ত্বঃ চলন ও অঙ্গচালনা",
+          "reference_book": "আজমল স্যার",
+          "question_count": 250,
+          "single_count": 207,
+          "multiple_completion_count": 43,
+          "exam_tagged_count": 35,
+          "exam_type_counts": {
+            "MAT": 22,
+            "DAT": 13
+          },
+          "author_counts": {
+            "আজমল স্যার": 211,
+            "আলীম স্যার": 16,
+            "মাজেদা ম্যাডাম": 16,
+            "আশরাফ স্যার": 1
+          }
+        },
+        {
+          "chapter_id": "zoology_ch08",
+          "file": "biology/zoology_ch08.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 8,
+          "chapter_title": "মানব শারীরতত্ত্বঃ সমন্বয় ও নিয়ন্ত্রণ",
+          "reference_book": "আজমল স্যার",
+          "question_count": 338,
+          "single_count": 279,
+          "multiple_completion_count": 59,
+          "exam_tagged_count": 61,
+          "exam_type_counts": {
+            "MAT": 41,
+            "DAT": 26
+          },
+          "author_counts": {
+            "আজমল স্যার": 284,
+            "মাজেদা ম্যাডাম": 28,
+            "আলীম স্যার": 18,
+            "আশরাফ স্যার": 1
+          }
+        },
+        {
+          "chapter_id": "zoology_ch09",
+          "file": "biology/zoology_ch09.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 9,
+          "chapter_title": "মানব জীবনের ধারাবাহিকতা",
+          "reference_book": "আজমল স্যার",
+          "question_count": 203,
+          "single_count": 167,
+          "multiple_completion_count": 36,
+          "exam_tagged_count": 18,
+          "exam_type_counts": {
+            "MAT": 12,
+            "DAT": 8
+          },
+          "author_counts": {
+            "আজমল স্যার": 173,
+            "আলীম স্যার": 17,
+            "মাজেদা ম্যাডাম": 7,
+            "আশরাফ স্যার": 1
+          }
+        },
+        {
+          "chapter_id": "zoology_ch10",
+          "file": "biology/zoology_ch10.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 10,
+          "chapter_title": "মানবদেহের প্রতিরক্ষা (ইমিউনিটি)",
+          "reference_book": "আজমল স্যার",
+          "question_count": 214,
+          "single_count": 178,
+          "multiple_completion_count": 36,
+          "exam_tagged_count": 21,
+          "exam_type_counts": {
+            "MAT": 12,
+            "DAT": 13
+          },
+          "author_counts": {
+            "আজমল স্যার": 169,
+            "আলীম স্যার": 26,
+            "মাজেদা ম্যাডাম": 13
+          }
+        },
+        {
+          "chapter_id": "zoology_ch11",
+          "file": "biology/zoology_ch11.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 11,
+          "chapter_title": "জিনতত্ত্ব ও বিবর্তন",
+          "reference_book": "আজমল স্যার",
+          "question_count": 250,
+          "single_count": 209,
+          "multiple_completion_count": 41,
+          "exam_tagged_count": 29,
+          "exam_type_counts": {
+            "MAT": 21,
+            "DAT": 10
+          },
+          "author_counts": {
+            "আজমল স্যার": 188,
+            "মাজেদা ম্যাডাম": 27,
+            "আলীম স্যার": 25,
+            "আশরাফ স্যার": 2
+          }
+        },
+        {
+          "chapter_id": "zoology_ch12",
+          "file": "biology/zoology_ch12.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 12,
+          "chapter_title": "প্রাণির আচরণ",
+          "reference_book": "আজমল স্যার",
+          "question_count": 142,
+          "single_count": 118,
+          "multiple_completion_count": 24,
+          "exam_tagged_count": 3,
+          "exam_type_counts": {
+            "MAT": 2,
+            "DAT": 1
+          },
+          "author_counts": {
+            "আজমল স্যার": 121,
+            "আলীম স্যার": 10,
+            "মাজেদা ম্যাডাম": 6
+          }
+        },
+        {
+          "chapter_id": "zoology_rapid_review",
+          "file": "biology/zoology_rapid_review.json",
+          "paper": "প্রাণিবিজ্ঞান",
+          "chapter_no": 91,
+          "chapter_title": "Rapid Review",
+          "reference_book": "",
+          "question_count": 433,
+          "single_count": 349,
+          "multiple_completion_count": 84,
+          "exam_tagged_count": 0,
+          "exam_type_counts": {},
           "author_counts": {}
         }
       ],
-      "total_questions": 10
+      "total_questions": 5923
     },
     {
       "id": "chemistry",
@@ -1434,6 +2002,6 @@
       "total_questions": 0
     }
   ],
-  "total_questions": 10901,
-  "total_chapters": 75
+  "total_questions": 16814,
+  "total_chapters": 102
 }

@@ -55,9 +55,8 @@
         },
         {
           "fact_no": "১২৪",
-          "raw_text": "C₄ চক্রের প্রথম দুটি বিক্রিয়া সংঘটিত হয় → মেসোফিল টিস্যুর ক্লোরোপ্লাস্টে।",
-          "uncertain": true,
-          "uncertain_reason": "OCR dropped word before 'টিস্যুর ক্লোরোপ্লাস্টে' (expected 'মেসোফিল')"
+          "raw_text": "C₄ চক্রের প্রথম দুটি বিক্রিয়া সংঘটিত হয় → টিস্যুর ক্লোরোপ্লাস্টে।",
+          "resolution": "Verified against scan: book prints 'টিস্যুর ক্লোরোপ্লাস্টে' (omits 'মেসোফিল'). Frame MCQ around 'ক্লোরোপ্লাস্টে' strictly from printed text."
         },
         {
           "fact_no": "১২৫",

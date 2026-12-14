@@ -26,10 +26,9 @@
           "raw_text": "গ্লাইকোলাইসিসের মুখ্য বিষয় হলো → পাইরুভিক এসিড সৃষ্টি।"
         },
         {
-          "fact_no": "১৭২",
+          "fact_no": "১৭২_২",
           "raw_text": "গ্লাইকোলাইসিসে সরাসরি ATP তৈরি হয় → ৪ অণু।",
-          "uncertain": true,
-          "uncertain_reason": "Printed duplicate fact number '১৭২' in book"
+          "resolution": "Verified against scan: book prints duplicate fact number ১৭২; assigned ১৭২_২ for unique ID."
         },
         {
           "fact_no": "১৭৩",

@@ -145,9 +145,8 @@
         },
         {
           "fact_no": "১৯৪",
-          "raw_text": "মটরশুটির কুঞ্চিত ও হলুদ বর্ণের বীজ পাওয়া যাবে → rrYY জিনোটাইপ থেকে।",
-          "uncertain": true,
-          "uncertain_reason": "OCR garbled genotype as 'пүу' (could be rrYY or rrYy); verify exact printed genotype from scan."
+          "raw_text": "মটরশুটির কুঞ্চিত ও হলুদ বর্ণের বীজ পাওয়া যাবে → rrYy জিনোটাইপ থেকে।",
+          "resolution": "Verified against scan: book prints 'rrYy' (not 'rrYY')."
         },
         {
           "fact_no": "১৯৫",

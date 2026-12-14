@@ -252,8 +252,7 @@
         {
           "fact_no": "১৭৬",
           "raw_text": "DNA নিয়ে গবেষণা করে প্রথম নোবেল পুরস্কা পান → ড. জন কেনডু।",
-          "uncertain": true,
-          "uncertain_reason": "Printed typo in book: 'পুরস্কা' instead of 'পুরস্কার'"
+          "resolution": "Verified against scan: book prints typo 'পুরস্কা' for 'পুরস্কার'; write 'পুরস্কার' in MCQ stem."
         },
         {
           "fact_no": "১৭৭",

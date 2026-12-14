@@ -278,8 +278,7 @@
         {
           "fact_no": "২০০",
           "raw_text": "পোডোজেনেসিসে ভূমিকা আছে → লাইকেনের।",
-          "uncertain": true,
-          "uncertain_reason": "Printed typo in book: 'পোডোজেনেসিসে' instead of 'পেডোজেনেসিসে'"
+          "resolution": "Verified against scan: book prints 'পোডোজেনেসিসে' verbatim."
         }
       ],
       "columns": [],

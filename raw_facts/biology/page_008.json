@@ -185,9 +185,8 @@
         },
         {
           "fact_no": "৪১",
-          "raw_text": "আপেক্ষিক মিষ্টতা সবচেয়ে বেশি → মনেলিন (2000)।",
-          "uncertain": true,
-          "uncertain_reason": "OCR read 'মন্যালেলিন' (possible printed typo for 'মনেলিন')"
+          "raw_text": "আপেক্ষিক মিষ্টতা সবচেয়ে বেশি → মন্যালেলিন (2000)।",
+          "resolution": "Verified against scan: book prints 'মন্যালেলিন (2000)' verbatim."
         },
         {
           "fact_no": "৪২",

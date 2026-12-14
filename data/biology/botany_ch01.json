@@ -8,75 +8,283 @@
   "reference_book": "হাসান স্যার",
   "questions": [
     {
-      "id": "bio_b_01_001",
+      "id": "biology_botany_ch01_01",
       "type": "single",
-      "question": "'Cell' শব্দের উৎপত্তি কোন ল্যাটিন শব্দ থেকে হয়েছে?",
+      "question": "'Cell' শব্দটির উৎপত্তি হয়েছে কোন ভাষা ও শব্দ থেকে?",
       "statements": [],
       "question_footer": null,
       "options": {
-        "a": "Cellula",
-        "b": "Cytos",
-        "c": "Karyon",
-        "d": "Plastos"
+        "a": "গ্রিক Cellula থেকে",
+        "b": "ল্যাটিন Cellula থেকে",
+        "c": "ফরাসি Cellule থেকে",
+        "d": "জার্মান Zelle থেকে"
       },
-      "answer": "a",
-      "explanation": "'Cell' শব্দটির উৎপত্তি ল্যাটিন 'Cellula' শব্দ থেকে, যার অর্থ ক্ষুদ্র প্রকোষ্ঠ।",
+      "answer": "b",
+      "explanation": "Cell শব্দের উৎপত্তি হয়েছে ল্যাটিন শব্দ Cellula থেকে।",
       "exam_tags": [],
       "source": {
         "pdf": "Medi- Biology .pdf",
         "page": 2,
+        "book_page": null,
         "fact_no": "০১",
-        "raw_fact": "Cell শব্দের উৎপত্তি → ল্যাটিন Cellula থেকে।"
+        "raw_fact": "Cell শব্দের উৎপত্তি → ল্যাটিন Cellula থেকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
       }
     },
     {
-      "id": "bio_b_01_002",
+      "id": "biology_botany_ch01_02",
       "type": "single",
-      "question": "আধুনিক কোষবিদ্যার জনক কে?",
+      "question": "কোষবিদ্যার জনক ও 'Cell' (প্রকোষ্ঠ) নামকরণকারী বিজ্ঞানী কে?",
       "statements": [],
       "question_footer": null,
       "options": {
         "a": "Robert Hooke",
         "b": "Carl P. Swanson",
-        "c": "Antonie van Leeuwenhoek",
-        "d": "Theodor Schwann"
+        "c": "Antony van Leeuwenhoek",
+        "d": "Robert Brown"
       },
-      "answer": "b",
-      "explanation": "Robert Hooke কোষবিদ্যার জনক, কিন্তু আধুনিক কোষবিদ্যার জনক হলেন Carl P. Swanson।",
+      "answer": "a",
+      "explanation": "Robert Hooke কোষবিদ্যার জনক এবং তিনিই প্রথম Cell বা প্রকোষ্ঠ নামকরণ করেন।",
       "exam_tags": [],
       "source": {
         "pdf": "Medi- Biology .pdf",
         "page": 2,
-        "fact_no": "০৪",
-        "raw_fact": "আধুনিক কোষবিদ্যার জনক → Carl P. Swanson।"
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "কোষবিদ্যার জনক ও Cell/প্রকোষ্ঠ নামকরণ করেন → Robert Hooke.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
       }
     },
     {
-      "id": "bio_b_01_003",
+      "id": "biology_botany_ch01_03",
+      "type": "single",
+      "question": "'Micrographia' গ্রন্থের রচয়িতা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Carl P. Swanson",
+        "b": "Watson & Crick",
+        "c": "Robert Hooke",
+        "d": "S. J. Singer"
+      },
+      "answer": "c",
+      "explanation": "'Micrographia' গ্রন্থটির রচয়িতা হলেন Robert Hooke।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "'Micrographia' গ্রন্থের রচয়িতা → Robert Hooke.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_04",
+      "type": "single",
+      "question": "আধুনিক কোষবিদ্যার জনক বলা হয় কাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Robert Hooke",
+        "b": "Matthias Schleiden",
+        "c": "Theodor Schwann",
+        "d": "Carl P. Swanson"
+      },
+      "answer": "d",
+      "explanation": "আধুনিক কোষবিদ্যার জনক হলেন Carl P. Swanson।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "আধুনিক কোষবিদ্যার জনক → Carl P. Swanson.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_05",
       "type": "single",
       "question": "মানবদেহের দীর্ঘতম কোষ কোনটি?",
       "statements": [],
       "question_footer": null,
       "options": {
-        "a": "নেফ্রন",
-        "b": "পেশিকোষ",
-        "c": "নিউরন",
+        "a": "শুক্রাণু",
+        "b": "নিউরন",
+        "c": "অণুচক্রিকা",
         "d": "লোহিত রক্তকণিকা"
       },
-      "answer": "c",
-      "explanation": "মানবদেহের দীর্ঘতম কোষ হলো নিউরন (স্নায়ুকোষ)।",
-      "exam_tags": ["DAT: 24-25"],
+      "answer": "b",
+      "explanation": "নিউরন হলো মানবদেহের দীর্ঘতম কোষ।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
       "source": {
         "pdf": "Medi- Biology .pdf",
         "page": 2,
+        "book_page": null,
         "fact_no": "০৫",
-        "raw_fact": "মানবদেহের দীর্ঘতম কোষ → নিউরন। [DAT: 24-25]"
+        "raw_fact": "মানবদেহের দীর্ঘতম কোষ → নিউরন। [DAT: 24-25]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
       }
     },
     {
-      "id": "bio_b_01_004",
+      "id": "biology_botany_ch01_06",
       "type": "multiple_completion",
-      "question": "প্রোটোপ্লাজমের অংশ হলো—",
+      "question": "আদিকোষী বা প্রোক্যারিওটিক জীবের উদাহরণ হলো—",
+      "statements": [
+        "i. মাইকোপ্লাজমা ও E. coli",
+        "ii. সায়ানোব্যাকটেরিয়া (Blue Green Algae)",
+        "iii. ছত্রাক ও ব্রায়োফাইটস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "মাইকোপ্লাজমা, ব্যাকটেরিয়া (E. coli), সায়ানোব্যাকটেরিয়া (Blue Green Algae) এবং মনেরা রাজ্যের সব জীব আদিকোষী বা প্রোক্যারিওটিক; ছত্রাক ও ব্রায়োফাইটস প্রকৃতকোষী।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "মাইকোপ্লাজমা, ব্যাকটেরিয়া (E. coli) [MAT: 19-20], সায়ানোব্যাকটেরিয়া (Blue Green Algae), মনেরা রাজ্যের সব জীব → আদিকোষী/প্রোক্যারিওটিক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_07",
+      "type": "multiple_completion",
+      "question": "প্রকৃতকোষী বা ইউক্যারিওটিক কোষ দেখা যায়—",
+      "statements": [
+        "i. শৈবাল ও ছত্রাকে",
+        "ii. সায়ানোব্যাকটেরিয়া ও মাইকোপ্লাজমায়",
+        "iii. ব্রায়োফাইটস, টেরিডোফাইট্স ও সকল প্রাণিকোষে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "শৈবাল, ছত্রাক, ব্রায়োফাইটস, টেরিডোফাইট্স, জিমনোস্পার্মস, অ্যানজিওস্পার্মস এবং সকল প্রাণিকোষ প্রকৃতকোষী বা ইউক্যারিওটিক কোষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "শৈবাল, ছত্রাক, ব্রায়োফাইটস, টেরিডোফাইট্স, জিমনোস্পার্মস, অ্যানজিওস্পার্মস, সকল প্রাণিকোষ → প্রকৃতকোষী/ইউক্যারিওটিক কোষ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_08",
+      "type": "single",
+      "question": "প্রোক্যারিওটা বা আদিকোষে সুনির্দিষ্ট নিউক্লিয়াসের পরিবর্তে কোনটি থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউক্লিওলাস",
+        "b": "নিউক্লিওসোম",
+        "c": "নিউক্লিওয়েড",
+        "d": "নিউক্লিওপ্লাজম"
+      },
+      "answer": "c",
+      "explanation": "প্রোক্যারিওটাতে সুনির্দিষ্ট নিউক্লিয়াস থাকে না, এর পরিবর্তে নিউক্লিওয়েড থাকে।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "প্রোক্যারিওটাতে → সুনির্দিষ্ট নিউক্লিয়াস নেই, নিউক্লিওয়েড থাকে। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_09",
+      "type": "single",
+      "question": "সুকেন্দ্রিক কোষের DNA কোন আকৃতির হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃত্তাকার",
+        "b": "আংটি আকৃতির",
+        "c": "তারকাকার",
+        "d": "সূত্রাকার"
+      },
+      "answer": "d",
+      "explanation": "সুকেন্দ্রিক কোষের DNA সূত্রাকার হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "সুকেন্দ্রিক কোষের DNA → সূত্রাকার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_10",
+      "type": "single",
+      "question": "মানুষের জননকোষে ক্রোমোজোম সংখ্যা কতটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৩টি",
+        "b": "৪৬টি",
+        "c": "২৪টি",
+        "d": "৪২টি"
+      },
+      "answer": "a",
+      "explanation": "মানুষের জননকোষে ২৩টি ক্রোমোজোম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "মানুষের জননকোষে ক্রোমোজোম সংখ্যা → ২৩টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_11",
+      "type": "multiple_completion",
+      "question": "প্রোটোপ্লাজমের তিনটি অংশ হলো—",
       "statements": [
         "i. কোষ ঝিল্লি",
         "ii. সাইটোপ্লাজম",
@@ -90,23 +298,57 @@
         "d": "i, ii ও iii"
       },
       "answer": "d",
-      "explanation": "প্রোটোপ্লাজম তিনটি প্রধান অংশ নিয়ে গঠিত— কোষ ঝিল্লি, সাইটোপ্লাজম ও নিউক্লিয়াস।",
+      "explanation": "প্রোটোপ্লাজমের ৩টি অংশ হলো— কোষ ঝিল্লি, সাইটোপ্লাজম ও নিউক্লিয়াস।",
       "exam_tags": [],
       "source": {
         "pdf": "Medi- Biology .pdf",
         "page": 2,
+        "book_page": null,
         "fact_no": "১১",
-        "raw_fact": "প্রোটোপ্লাজমের ৩টি অংশ → i) কোষ ঝিল্লি ii) সাইটোপ্লাজম ও iii) নিউক্লিয়াস।"
+        "raw_fact": "প্রোটোপ্লাজমের ৩টি অংশ → i) কোষ ঝিল্লি ii) সাইটোপ্লাজম ও iii) নিউক্লিয়াস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
       }
     },
     {
-      "id": "bio_b_01_005",
+      "id": "biology_botany_ch01_12",
       "type": "multiple_completion",
-      "question": "কোষের বর্জ্য পদার্থের অন্তর্ভুক্ত কোনগুলো?",
+      "question": "নিচের কোনগুলো ঝিল্লিবিহীন কোষীয় অঙ্গাণু—",
       "statements": [
-        "i. রেজিন ও টেনিন",
-        "ii. গাম ও উদ্বায়ী তেল",
-        "iii. হরমোন ও পিগমেন্ট"
+        "i. মাইটোকন্ড্রিয়া ও প্লাস্টিড",
+        "ii. মাইক্রোফিলামেন্ট ও মাইক্রোটিউবিউলস",
+        "iii. রাইবোসোম, প্রোটিওসোম ও সেন্ট্রিওল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মাইক্রোফিলামেন্ট, মাইক্রোটিউবিউলস, রাইবোসোম, ইন্টারমিডিয়েট ফিলামেন্ট, প্রোটিওসোম ও সেন্ট্রিওল ঝিল্লিবিহীন অঙ্গাণু; মাইটোকন্ড্রিয়া ও প্লাস্টিড ঝিল্লিবদ্ধ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "মাইক্রোফিলামেন্ট, মাইক্রোটিউবিউলস, রাইবোসোম, ইন্টারমিডিয়েট ফিলামেন্ট, প্রোটিওসোম, সেন্ট্রিওল → ঝিল্লিবিহীন অঙ্গাণু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_13",
+      "type": "multiple_completion",
+      "question": "ঝিল্লিবদ্ধ কোষীয় অঙ্গাণু হলো—",
+      "statements": [
+        "i. মাইটোকন্ড্রিয়া ও প্লাস্টিড",
+        "ii. গলগি বডি ও এন্ডোপ্লাজমিক রেটিকুলাম",
+        "iii. রাইবোসোম ও সেন্ট্রিওল"
       ],
       "question_footer": "নিচের কোনটি সঠিক?",
       "options": {
@@ -116,67 +358,754 @@
         "d": "i, ii ও iii"
       },
       "answer": "a",
-      "explanation": "রেজিন, টেনিন, গাম ও উদ্বায়ী তেল হলো বর্জ্য পদার্থ। অন্যদিকে হরমোন, পিগমেন্ট, এনজাইম ও নেকটার হলো নিঃসৃত পদার্থ।",
-      "exam_tags": ["DAT: 09-10"],
+      "explanation": "মাইটোকন্ড্রিয়া, প্লাস্টিড, গলগি বডি ও এন্ডোপ্লাজমিক রেটিকুলাম ঝিল্লিবদ্ধ অঙ্গাণু; রাইবোসোম ও সেন্ট্রিওল ঝিল্লিবিহীন।",
+      "exam_tags": [],
       "source": {
         "pdf": "Medi- Biology .pdf",
         "page": 2,
-        "fact_no": "১৪",
-        "raw_fact": "রেজিন, টেনিন, গাম, উদ্বায়ী তেল → বর্জ্য পদার্থ। [DAT: 09-10]"
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "মাইটোকন্ড্রিয়া, প্লাস্টিড, গলগি বডি, এন্ডোপ্লাজমিক রেটিকুলাম → ঝিল্লিবদ্ধ অঙ্গাণু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
       }
     },
     {
-      "id": "bio_b_01_006",
+      "id": "biology_botany_ch01_14",
+      "type": "multiple_completion",
+      "question": "কোষের বর্জ্য পদার্থের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. রেজিন ও টেনিন",
+        "ii. হরমোন ও এনজাইম",
+        "iii. গাম ও উদ্বায়ী তেল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "রেজিন, টেনিন, গাম ও উদ্বায়ী তেল হলো কোষের বর্জ্য পদার্থ; হরমোন ও এনজাইম নিঃসৃত পদার্থ।",
+      "exam_tags": [
+        "DAT: 09-10"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "রেজিন, টেনিন, গাম, উদ্বায়ী তেল → বর্জ্য পদার্থ। [DAT: 09-10]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_15",
+      "type": "multiple_completion",
+      "question": "কোষের নিঃসৃত পদার্থ কোনগুলো—",
+      "statements": [
+        "i. রেজিন ও টেনিন",
+        "ii. হরমোন ও পিগমেন্ট",
+        "iii. এনজাইম ও নেকটার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "হরমোন, পিগমেন্ট, এনজাইম ও নেকটার হলো কোষের নিঃসৃত পদার্থ; রেজিন ও টেনিন বর্জ্য পদার্থ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "হরমোন, পিগমেন্ট, এনজাইম, নেকটার → নিঃসৃত পদার্থ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_16",
+      "type": "multiple_completion",
+      "question": "কোষের সঞ্চিত পদার্থের মধ্যে পড়ে—",
+      "statements": [
+        "i. কার্বোহাইড্রেট",
+        "ii. প্রোটিন",
+        "iii. লিপিড"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "কার্বোহাইড্রেট, প্রোটিন ও লিপিড হলো কোষের সঞ্চিত পদার্থ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "কার্বোহাইড্রেট, প্রোটিন, লিপিড → সঞ্চিত পদার্থ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_17",
+      "type": "multiple_completion",
+      "question": "উদ্ভিদ কোষের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. কোষ প্রাচীর শক্ত ও সেলুলোজ নির্মিত এবং কেন্দ্রে বড় কোষ গহ্বর থাকে",
+        "ii. লাইসোজোম, মাইক্রোভিলাই ও সেন্ট্রোসোম অনুপস্থিত",
+        "iii. সঞ্চিত খাদ্য চর্বি ও গ্লাইকোজেন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "উদ্ভিদ কোষে সেলুলোজ নির্মিত শক্ত কোষ প্রাচীর ও কেন্দ্রে বড় কোষ গহ্বর থাকে, লাইসোজোম, মাইক্রোভিলাই ও সেন্ট্রোসোম অনুপস্থিত থাকে এবং সঞ্চিত খাদ্য হলো শ্বেতসার (Starch)।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "কোষ প্রাচীর শক্ত ও সেলুলোজ নির্মিত; কেন্দ্রে বড় আকারের কোষ গহ্বর থাকে; লাইসোজোম, মাইক্রোভিলাই, সেন্ট্রোসোম অনুপস্থিত [MAT: 19-20]; সঞ্চিত খাদ্য শ্বেতসার (Starch) → উদ্ভিদ কোষ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_18",
+      "type": "multiple_completion",
+      "question": "প্রাণিকোষের ক্ষেত্রে প্রযোজ্য হলো—",
+      "statements": [
+        "i. কোষ প্রাচীর ও কোষ গহ্বর অনুপস্থিত",
+        "ii. সঞ্চিত খাদ্য শ্বেতসার (Starch)",
+        "iii. লাইসোজোম, মাইক্রোভিলাই ও সেন্ট্রোসোম থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "প্রাণিকোষে কোষ প্রাচীর ও কোষ গহ্বর অনুপস্থিত; লাইসোজোম, মাইক্রোভিলাই ও সেন্ট্রোসোম থাকে এবং সঞ্চিত খাদ্য চর্বি ও গ্লাইকোজেন।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "কোষ প্রাচীর ও কোষ গহ্বর অনুপস্থিত; লাইসোজোম, মাইক্রোভিলাই, সেন্ট্রোসোম থাকে [MAT: 23-24]; সঞ্চিত খাদ্য চর্বি ও গ্লাইকোজেন → প্রাণিকোষ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_19",
+      "type": "single",
+      "question": "উদ্ভিদের কোষ প্রাচীরের প্রধান উপাদান কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাইটিন",
+        "b": "লিপোপ্রোটিন",
+        "c": "সেলুলোজ",
+        "d": "গ্লাইকোজেন"
+      },
+      "answer": "c",
+      "explanation": "কোষ প্রাচীরের প্রধান উপাদান হলো সেলুলোজ।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "কোষ প্রাচীরের প্রধান উপাদান → সেলুলোজ। [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_20",
+      "type": "single",
+      "question": "ম্যাক্রোফাইব্রিলে হেমিসেলুলোজের পরিমাণ কত শতাংশ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০-৩০%",
+        "b": "৫-১৫%",
+        "c": "৪০-৫০%",
+        "d": "৭০-৯০%"
+      },
+      "answer": "b",
+      "explanation": "ম্যাক্রোফাইব্রিলে হেমিসেলুলোজ থাকে ৫-১৫%।",
+      "exam_tags": [
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "ম্যাক্রোফাইব্রিলে হেমিসেলুলোজ থাকে → ৫-১৫%। [DAT: 10-11]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_21",
       "type": "single",
       "question": "ছত্রাকের কোষ প্রাচীরের প্রধান উপাদান কোনটি?",
       "statements": [],
       "question_footer": null,
       "options": {
         "a": "সেলুলোজ",
-        "b": "কাইটিন",
-        "c": "পেপটিডোগ্লাইক্যান",
-        "d": "হেমিসেলুলোজ"
+        "b": "হেমিসেলুলোজ",
+        "c": "গ্লাইকোজেন",
+        "d": "কাইটিন"
       },
-      "answer": "b",
-      "explanation": "উদ্ভিদের কোষ প্রাচীরের প্রধান উপাদান সেলুলোজ, কিন্তু ছত্রাকের কোষ প্রাচীরের প্রধান উপাদান হলো কাইটিন।",
-      "exam_tags": ["MAT: 20-21", "MAT: 19-20", "MAT: 11-12", "DAT: 19-20"],
+      "answer": "d",
+      "explanation": "ছত্রাকের কোষ প্রাচীরের প্রধান উপাদান হলো কাইটিন।",
+      "exam_tags": [
+        "MAT: 20-21",
+        "MAT: 19-20",
+        "MAT: 11-12",
+        "DAT: 19-20"
+      ],
       "source": {
         "pdf": "Medi- Biology .pdf",
         "page": 2,
+        "book_page": null,
         "fact_no": "২১",
-        "raw_fact": "ছত্রাকের কোষ প্রাচীরের প্রধান উপাদান → কাইটিন। [MAT: 20-21; 19-20; 11-12; DAT: 19-20]"
+        "raw_fact": "ছত্রাকের কোষ প্রাচীরের প্রধান উপাদান → কাইটিন। [MAT: 20-21; 19-20; 11-12; DAT: 19-20]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
       }
     },
     {
-      "id": "bio_b_01_007",
+      "id": "biology_botany_ch01_22",
       "type": "single",
-      "question": "কোন অঙ্গাণুটিকে 'কোষের প্রোটিন ফ্যাক্টরি' বলা হয় এবং যা 'Translation' প্রক্রিয়ার সাথে জড়িত?",
+      "question": "কোষ প্রাচীরে মুখোমুখি অবস্থিত দুটি কূপকে একত্রে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পিট পেয়ার",
+        "b": "পিট মেমব্রেন",
+        "c": "প্লাজমোডেসমা",
+        "d": "ম্যাক্রোফাইব্রিল"
+      },
+      "answer": "a",
+      "explanation": "কোষ প্রাচীরে মুখোমুখি অবস্থিত দুটি কূপকে পিট পেয়ার বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "কোষ প্রাচীরে মুখোমুখি অবস্থিত দুটি কূপকে বলে → পিট পেয়ার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_23",
+      "type": "single",
+      "question": "কূপ পর্দার অতিসূক্ষ্ম ছিদ্র দিয়ে দুটি কোষের প্রোটোপ্লাজমকে সংযুক্তকারী সূত্রকের গুচ্ছকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পিট পেয়ার",
+        "b": "প্লাজমোডেসমাটা",
+        "c": "মাইক্রোভিলাই",
+        "d": "মাইক্রোফিলামেন্ট"
+      },
+      "answer": "b",
+      "explanation": "কূপ পর্দা বা পিট মেমব্রেন-এর অতিসূক্ষ্ম ছিদ্র দিয়ে উভয় কোষের প্রোটোপ্লাজম ক্ষুদ্র ক্ষুদ্র সূত্রক দ্বারা সংযুক্ত থাকে; প্রতিটি সূত্রককে প্লাজমোডেসমা এবং এদের গুচ্ছকে প্লাজমোডেসমাটা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "কূপ পর্দা/পিট মেমব্রেন-এ অতিসূক্ষ্ম অনেক ছিদ্র দিয়ে উভয় কোষের প্রোটোপ্লাজম ক্ষুদ্র ক্ষুদ্র সূত্রক দ্বারা সংযুক্ত থাকে → প্রতিটি সূত্রককে প্লাজমোডেসমা এবং এদের গুচ্ছকে প্লাজমোডেসমাটা বলে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_24",
+      "type": "single",
+      "question": "প্রোটোপ্লাজমে পানির পরিমাণ কত শতাংশ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪০-৬০%",
+        "b": "৫০-৬৫%",
+        "c": "৭০-৯০%",
+        "d": "৫-১৫%"
+      },
+      "answer": "c",
+      "explanation": "প্রোটোপ্লাজমে পানির পরিমাণ ৭০-৯০%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "প্রোটোপ্লাজমে পানির পরিমাণ → ৭০-৯০%।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_25",
+      "type": "single",
+      "question": "কোষের মধ্যে প্রোটোপ্লাজমের চক্রাকার ঘূর্ণনকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অটোলাইসিস",
+        "b": "ফ্যাগোসাইটোসিস",
+        "c": "সাইটোকাইনেসিস",
+        "d": "সাইক্লোসিস"
+      },
+      "answer": "d",
+      "explanation": "কোষের মধ্যে প্রোটোপ্লাজমের চক্রাকার ঘূর্ণনকে সাইক্লোসিস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "কোষের মধ্যে প্রোটোপ্লাজমের চক্রাকার ঘূর্ণনের নাম → সাইক্লোসিস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_26",
+      "type": "single",
+      "question": "নিচের কোন উদ্ভিদে প্রোটোপ্লাজমের একমুখী আবর্তন পরিলক্ষিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাতাঝাঁঝি",
+        "b": "গাজর",
+        "c": "পিঁয়াজ",
+        "d": "ভুট্টা"
+      },
+      "answer": "a",
+      "explanation": "পাতাঝাঁঝি উদ্ভিদে একমুখী আবর্তন পরিলক্ষিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "একমুখী আবর্তন পরিলক্ষিত হয় → পাতাঝাঁঝি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_27",
+      "type": "single",
+      "question": "সিঙ্গার ও নিকলসন কর্তৃক প্রবর্তিত এবং কোষঝিল্লির সবচেয়ে গ্রহণীয় মডেল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্যান্ডউইচ মডেল",
+        "b": "ফ্লুইড মোজাইক মডেল",
+        "c": "ইউনিট মেমব্রেন মডেল",
+        "d": "ডাবল হেলিক্স মডেল"
+      },
+      "answer": "b",
+      "explanation": "সিঙ্গার ও নিকলসন কর্তৃক প্রবর্তিত ও সবচেয়ে গ্রহণীয় মডেল হলো ফ্লুইড মোজাইক মডেল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "সিঙ্গার ও নিকলসন কর্তৃক প্রবর্তিত ও সবচেয়ে গ্রহণীয় মডেল → ফ্লুইড মোজাইক মডেল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_28",
+      "type": "single",
+      "question": "কোষঝিল্লিতে কত ধরনের প্রোটিন শনাক্ত করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ ধরনের",
+        "b": "৪ ধরনের",
+        "c": "৩ ধরনের",
+        "d": "৫ ধরনের"
+      },
+      "answer": "c",
+      "explanation": "কোষঝিল্লিতে ৩ ধরনের প্রোটিন শনাক্ত করা হয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "কোষঝিল্লিতে প্রোটিন শনাক্ত করা হয়েছে → ৩ ধরনের।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_29",
+      "type": "single",
+      "question": "কোষের যেসব পর্দা P-L-P (Protein-Lipid-Protein) তিনটি স্তর দিয়ে গঠিত, তাদের কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পিট মেমব্রেন",
+        "b": "নিউক্লিয়ার এনভেলপ",
+        "c": "সিজফেইস",
+        "d": "একক পর্দা"
+      },
+      "answer": "d",
+      "explanation": "P-L-P (Protein-Lipid-Protein) তিনটি স্তর দিয়ে গঠিত কোষীয় পর্দাকে একক পর্দা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "কোষের যেসব পর্দা P-L-P (Protein-Lipid-Protein) তিনটি স্তর দিয়ে গঠিত তাদের বলে → একক পর্দা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_30",
+      "type": "single",
+      "question": "কোষের অম্লত্ব ও ক্ষারত্ব নিয়ন্ত্রণ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইটোপ্লাজম",
+        "b": "কোষ গহ্বর",
+        "c": "নিউক্লিওপ্লাজম",
+        "d": "কোষ প্রাচীর"
+      },
+      "answer": "a",
+      "explanation": "সাইটোপ্লাজম কোষের অম্লত্ব ও ক্ষারত্ব নিয়ন্ত্রণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "কোষের অম্লত্ব ও ক্ষারত্ব নিয়ন্ত্রণ করে → সাইটোপ্লাজম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_31",
+      "type": "single",
+      "question": "কোষের প্রোটিন ফ্যাক্টরি বলা হয় এবং 'Translation' প্রক্রিয়ার সাথে জড়িত অঙ্গাণু কোনটি?",
       "statements": [],
       "question_footer": null,
       "options": {
         "a": "গলগি বডি",
-        "b": "লাইসোজোম",
-        "c": "মাইটোকন্ড্রিয়া",
-        "d": "রাইবোসোম"
+        "b": "Ribosome",
+        "c": "লাইসোজোম",
+        "d": "মাইটোকন্ড্রিয়া"
       },
-      "answer": "d",
-      "explanation": "রাইবোসোম প্রোটিন সংশ্লেষণ করে বলে একে কোষের প্রোটিন ফ্যাক্টরি বলা হয়; এটি Translation প্রক্রিয়ার সাথে জড়িত।",
-      "exam_tags": ["MAT: 18-19"],
+      "answer": "b",
+      "explanation": "Ribosome প্রোটিন সংশ্লেষণ করে বলে একে কোষের প্রোটিন ফ্যাক্টরি বলা হয় এবং এটি 'Translation' প্রক্রিয়ার সাথে জড়িত।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
       "source": {
         "pdf": "Medi- Biology .pdf",
         "page": 2,
+        "book_page": null,
         "fact_no": "৩১",
-        "raw_fact": "প্রোটিন সংশ্লেষণ করে/কোষের প্রোটিন ফ্যাক্টরি/ 'Translation' প্রক্রিয়ার সাথে জড়িত → Ribosome. [MAT: 18-19]"
+        "raw_fact": "প্রোটিন সংশ্লেষণ করে/কোষের প্রোটিন ফ্যাক্টরি/ 'Translation' প্রক্রিয়ার সাথে জড়িত → Ribosome. [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
       }
     },
     {
-      "id": "bio_b_01_008",
+      "id": "biology_botany_ch01_32",
+      "type": "single",
+      "question": "রাইবোসোমে rRNA ও প্রোটিনের অনুপাত ১:১ হলে এতে প্রোটিনের পরিমাণ কত শতাংশ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২২%",
+        "b": "৩০%",
+        "c": "৫০%",
+        "d": "৭০%"
+      },
+      "answer": "c",
+      "explanation": "রাইবোসোমে rRNA ও প্রোটিনের অনুপাত ১:১, অর্থাৎ প্রোটিন থাকে ৫০%।",
+      "exam_tags": [
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "রাইবোসোমে rRNA ও প্রোটিনের অনুপাতঃ ১:১ অর্থাৎ প্রোটিন → ৫০%। [DAT: 10-11]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_33",
+      "type": "single",
+      "question": "সব ধরনের কোষে পাওয়া যায় বলে কোনটিকে সর্বজনীন অঙ্গাণু বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Mitochondria",
+        "b": "সেন্ট্রিওল",
+        "c": "গলগি বডি",
+        "d": "Ribosome"
+      },
+      "answer": "d",
+      "explanation": "Ribosome সব ধরনের কোষে পাওয়া যায় বলে একে সর্বজনীন অঙ্গাণু বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "সব ধরনের কোষে পাওয়া যায়/সর্বজনীন অঙ্গাণু → Ribosome.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_34",
+      "type": "single",
+      "question": "আদিকোষী রাইবোসোমের উপ-একক দুটি কী কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "50S + 30S",
+        "b": "60S + 40S",
+        "c": "50S + 40S",
+        "d": "60S + 30S"
+      },
+      "answer": "a",
+      "explanation": "আদিকোষী রাইবোসোমের উপ-একক হলো 50S + 30S।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "আদিকোষী রাইবোসোমের উপ-একক → 50S + 30S.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_35",
+      "type": "single",
+      "question": "প্রকৃতকোষী রাইবোসোমের উপ-একক দুটি কী কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "50S + 30S",
+        "b": "60S + 40S",
+        "c": "70S + 30S",
+        "d": "60S + 50S"
+      },
+      "answer": "b",
+      "explanation": "প্রকৃতকোষী রাইবোসোমের উপ-একক হলো 60S + 40S।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "প্রকৃতকোষী রাইবোসোমের উপ-একক → 60S + 40S.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_36",
       "type": "multiple_completion",
-      "question": "রাইবোসোমের কাজ হলো—",
+      "question": "রাইবোসোমের কাজের অন্তর্ভুক্ত হলো—",
       "statements": [
-        "i. প্রোটিন সংশ্লেষণ ও স্নেহ বিপাক",
-        "ii. গ্লুকোজের ফসফোরাইলেশন ও সাইটোক্রোম উৎপাদন",
-        "iii. শুক্রাণুর অ্যাক্রোজোম তৈরি"
+        "i. ফ্যাগোসাইটোসিস ও অটোলাইসিস",
+        "ii. প্রোটিন সংশ্লেষণ ও স্নেহ বিপাক",
+        "iii. গ্লুকোজের ফসফোরাইলেশন ও সাইটোক্রোম উৎপাদন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "রাইবোসোমের কাজগুলো হলো প্রোটিন সংশ্লেষণ, স্নেহ বিপাক, গ্লুকোজের ফসফোরাইলেশন ও সাইটোক্রোম উৎপাদন; ফ্যাগোসাইটোসিস ও অটোলাইসিস লাইসোজোমের কাজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "রাইবোসোমের কাজ → প্রোটিন সংশ্লেষণ, স্নেহ বিপাক, গ্লুকোজের ফসফোরাইলেশন, সাইটোক্রোম উৎপাদন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_37",
+      "type": "single",
+      "question": "E. coli ব্যাকটেরিয়ার শুষ্ক ওজনের ২২ ভাগ গঠন করে কোন অঙ্গাণু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউক্লিওয়েড",
+        "b": "মেসোসোম",
+        "c": "মাইক্রোফিলামেন্ট",
+        "d": "রাইবোসোম"
+      },
+      "answer": "d",
+      "explanation": "E. coli এর শুষ্ক ওজনের ২২ ভাগ হলো রাইবোসোম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "E. coli এর শুষ্ক ওজনের ২২ ভাগ → রাইবোসোম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_38",
+      "type": "single",
+      "question": "লাইসোজোম, ভিটামিন ও কোষপ্লেট তৈরি করে কোন অঙ্গাণু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গলগি বডি",
+        "b": "রাইবোসোম",
+        "c": "সেন্ট্রিওল",
+        "d": "মাইটোকন্ড্রিয়া"
+      },
+      "answer": "a",
+      "explanation": "গলগি বডি লাইসোজোম, ভিটামিন ও কোষপ্লেট তৈরি করে।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "লাইসোজোম, ভিটামিন ও কোষপ্লেট তৈরি করে → গলগি বডি। [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_39",
+      "type": "multiple_completion",
+      "question": "লাইসোসোমের উল্লেখযোগ্য এনজাইম হলো—",
+      "statements": [
+        "i. DNAase ও RNAase",
+        "ii. এসিড লাইপেজ ও এস্টারেজ",
+        "iii. স্যাকারেজ, লাইসোজাইম ও ফসফোলাইপেজ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "DNAase, RNAase, এসিড লাইপেজ, এস্টারেজ, স্যাকারেজ, লাইসোজাইম ও ফসফোলাইপেজ হলো লাইসোসোমের উল্লেখযোগ্য এনজাইম।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "DNAase, RNAase, এসিড লাইপেজ, এস্টারেজ, স্যাকারেজ, লাইসোজাইম, ফসফোলাইপেজ → লাইসোসোমের উল্লেখযোগ্য এনজাইম। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_40",
+      "type": "multiple_completion",
+      "question": "গলগি বডির বিশেষ নাম কোনগুলো—",
+      "statements": [
+        "i. ডিকটায়োসোম ও ইডিওসোম",
+        "ii. লাইপোকন্ড্রিয়া ও কার্বোহাইড্রেট ফ্যাক্টরি",
+        "iii. কোষের রান্নাঘর ও প্রোটিন ফ্যাক্টরি"
       ],
       "question_footer": "নিচের কোনটি সঠিক?",
       "options": {
@@ -186,23 +1115,679 @@
         "d": "i, ii ও iii"
       },
       "answer": "a",
-      "explanation": "প্রোটিন সংশ্লেষণ, স্নেহ বিপাক, গ্লুকোজের ফসফোরাইলেশন ও সাইটোক্রোম উৎপাদন রাইবোসোমের কাজ। শুক্রাণুর অ্যাক্রোজোম তৈরি করে গলগি বডি।",
+      "explanation": "ডিকটায়োসোম, ইডিওসোম, লাইপোকন্ড্রিয়া ও কার্বোহাইড্রেট ফ্যাক্টরি হলো গলগি বডির বিশেষ নাম; কোষের রান্নাঘর হলো ক্লোরোপ্লাস্ট এবং প্রোটিন ফ্যাক্টরি হলো রাইবোসোম।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "ডিকটায়োসোম, ইডিওসোম, লাইপোকন্ড্রিয়া, কার্বোহাইড্রেট ফ্যাক্টরি [MAT: 13-14] → গলগি বডির বিশেষ নাম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_41",
+      "type": "single",
+      "question": "এনজাইম, প্রাণরস, পানি নির্গমন ও প্রোটিন ক্ষরণে ভূমিকা রাখে কোন অঙ্গাণু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাইবোসোম",
+        "b": "গলগি বডি",
+        "c": "সেন্ট্রিওল",
+        "d": "প্লাস্টিড"
+      },
+      "answer": "b",
+      "explanation": "গলগি বডি এনজাইম, প্রাণরস, পানি নির্গমন ও প্রোটিন ক্ষরণ করে।",
       "exam_tags": [],
       "source": {
         "pdf": "Medi- Biology .pdf",
         "page": 2,
-        "fact_no": "৩৬",
-        "raw_fact": "রাইবোসোমের কাজ → প্রোটিন সংশ্লেষণ, স্নেহ বিপাক, গ্লুকোজের ফসফোরাইলেশন, সাইটোক্রোম উৎপাদন।"
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "এনজাইম, প্রাণরস, পানি নির্গমন ও প্রোটিন ক্ষরণ → গলগি বডি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
       }
     },
     {
-      "id": "bio_b_01_009",
+      "id": "biology_botany_ch01_42",
+      "type": "single",
+      "question": "মাইটোকন্ড্রিয়ায় ATP সৃষ্টির জন্য প্রয়োজনীয় পদার্থ ক্ষরণ করে কোন অঙ্গাণু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাইসোজোম",
+        "b": "রাইবোসোম",
+        "c": "গলগি বডি",
+        "d": "ক্লোরোপ্লাস্ট"
+      },
+      "answer": "c",
+      "explanation": "গলগি বডি মাইটোকন্ড্রিয়ায় ATP সৃষ্টির জন্য প্রয়োজনীয় পদার্থ ক্ষরণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "মাইটোকন্ড্রিয়ায় ATP সৃষ্টির জন্য প্রয়োজনীয় পদার্থ ক্ষরণ → গলগি বডি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_43",
+      "type": "single",
+      "question": "শুক্রাণুর অ্যাক্রোজোম তৈরি করে কোন কোষীয় অঙ্গাণু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইটোকন্ড্রিয়া",
+        "b": "সেন্ট্রিওল",
+        "c": "লাইসোজোম",
+        "d": "গলগি বডি"
+      },
+      "answer": "d",
+      "explanation": "গলগি বডি শুক্রাণুর অ্যাক্রোজোম তৈরি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "শুক্রাণুর অ্যাক্রোজোম তৈরি → গলগি বডি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_44",
+      "type": "single",
+      "question": "নিচের কোন অঙ্গাণুকে 'কোষের প্যাকেজিং কেন্দ্র' বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গলগি বডি",
+        "b": "এন্ডোপ্লাজমিক রেটিকুলাম",
+        "c": "লাইসোজোম",
+        "d": "রাইবোসোম"
+      },
+      "answer": "a",
+      "explanation": "গলগি বডি লিপিড সংশ্লেষণ ও প্রোটিন ক্ষরণের সাথে জড়িত এবং একে কোষের প্যাকেজিং কেন্দ্র বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "লিপিড সংশ্লেষণ ও প্রোটিন ক্ষরণের সাথে জড়িত, কোষের প্যাকেজিং কেন্দ্র → গলগি বডি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_45",
       "type": "multiple_completion",
-      "question": "লাইসোজোমের ক্ষেত্রে প্রযোজ্য—",
+      "question": "লাইসোজোমের কাজের মধ্যে অন্তর্ভুক্ত—",
       "statements": [
-        "i. ফ্যাগোসাইটোসিস ও অন্তঃকোষীয় পরিপাক করে",
-        "ii. অটোফ্যাগী (স্ব-গ্রাস) ও অটোলাইসিস ঘটায়",
-        "iii. এন্ডোপ্লাজমিক রেটিকুলাম হতে উৎপন্ন ও গলগি বডি কর্তৃক প্যাকেজকৃত"
+        "i. ফ্যাগোসাইটোসিস ও অন্তঃকোষীয় পরিপাক",
+        "ii. ক্রেবস চক্র ও অক্সিডেটিভ ফসফোরাইলেশন",
+        "iii. স্ব-গ্রাস বা অটোফ্যাগী (Autophagy) ও অটোলাইসিস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "লাইসোজোম ফ্যাগোসাইটোসিস, অন্তঃকোষীয় পরিপাক, স্ব-গ্রাস বা অটোফ্যাগী (Autophagy) ও অটোলাইসিস করে; ক্রেবস চক্র ও অক্সিডেটিভ ফসফোরাইলেশন মাইটোকন্ড্রিয়ায় ঘটে।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "ফ্যাগোসাইটোসিস, অন্তঃকোষীয় পরিপাক, স্ব-গ্রাস বা অটোফ্যাগী (Autophagy), অটোলাইসিস করে → লাইসোজোম। [DAT: 20-21]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_46",
+      "type": "single",
+      "question": "এন্ডোপ্লাজমিক রেটিকুলাম থেকে উৎপন্ন ও গলগি বডি কর্তৃক প্যাকেজকৃত অঙ্গাণু কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাইবোসোম",
+        "b": "সেন্ট্রিওল",
+        "c": "লাইসোজোম",
+        "d": "মাইটোকন্ড্রিয়া"
+      },
+      "answer": "c",
+      "explanation": "লাইসোজোম এন্ডোপ্লাজমিক রেটিকুলাম থেকে উৎপন্ন হয় এবং গলগি বডি কর্তৃক প্যাকেজকৃত হয়।",
+      "exam_tags": [
+        "DAT: 09-10"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "এন্ডোপ্লাজমিক রেটিকুলাম থেকে উৎপন্ন ও গলগি বডি কর্তৃক প্যাকেজকৃত → লাইসোজোম। [DAT: 09-10]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_47",
+      "type": "single",
+      "question": "'Stabilizer' এবং 'Labilizer' কোন কোষীয় অঙ্গাণুর বৈশিষ্ট্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গলগি বডি",
+        "b": "মাইটোকন্ড্রিয়া",
+        "c": "ক্লোরোপ্লাস্ট",
+        "d": "লাইসোজোম"
+      },
+      "answer": "d",
+      "explanation": "Stabilizer এবং Labilizer হলো লাইসোজোমের বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "Stabilizer এবং Labilizer যে অঙ্গাণুর বৈশিষ্ট্য → লাইসোজোম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_48",
+      "type": "single",
+      "question": "মসৃণ বা অদানাদার এন্ডোপ্লাজমিক রেটিকুলাম (রাইবোসোম বিহীন) এর কাজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লিপিড, হরমোন সংশ্লেষণ",
+        "b": "প্রোটিন, এনজাইম সংশ্লেষণ",
+        "c": "ফ্যাগোসাইটোসিস, অটোলাইসিস",
+        "d": "ক্রেবস চক্র, ATP সিন্থেসিস"
+      },
+      "answer": "a",
+      "explanation": "মসৃণ বা অদানাদার এন্ডোপ্লাজমিক রেটিকুলাম (ER) লিপিড ও হরমোন সংশ্লেষণ করে।",
+      "exam_tags": [
+        "DAT: 09-10"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "মসৃণ/অদানাদার ER [রাইবোসোম বিহীন] এর কাজ → লিপিড, হরমোন সংশ্লেষণ। [DAT: 09-10]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_49",
+      "type": "single",
+      "question": "অমসৃণ বা দানাদার এন্ডোপ্লাজমিক রেটিকুলাম (রাইবোসোম যুক্ত) এর কাজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লিপিড, হরমোন সংশ্লেষণ",
+        "b": "প্রোটিন, এনজাইম সংশ্লেষণ",
+        "c": "শ্বেতসার, সেলুলোজ সংশ্লেষণ",
+        "d": "ভিটামিন, কোষপ্লেট তৈরি"
+      },
+      "answer": "b",
+      "explanation": "অমসৃণ বা দানাদার এন্ডোপ্লাজমিক রেটিকুলাম (রাইবোসোম যুক্ত) এর কাজ হলো প্রোটিন ও এনজাইম সংশ্লেষণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "অমসৃণ/দানাদার ER [রাইবোসোম যুক্ত] এর কাজ → প্রোটিন, এনজাইম সংশ্লেষণ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_50",
+      "type": "single",
+      "question": "প্রোটোপ্লাজমের কাঠামো গঠন এবং লিপিড ও প্রোটিনের অন্তঃবাহক হিসেবে কাজ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইন্টারমিডিয়েট ফিলামেন্ট",
+        "b": "মাইক্রোটিউবিউলস",
+        "c": "এন্ডোপ্লাজমিক রেটিকুলাম",
+        "d": "মাইক্রোফিলামেন্ট"
+      },
+      "answer": "c",
+      "explanation": "এন্ডোপ্লাজমিক রেটিকুলাম প্রোটোপ্লাজমের কাঠামো হিসেবে এবং লিপিড ও প্রোটিনের অন্তঃবাহক হিসেবে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "প্রোটোপ্লাজমের কাঠামো, লিপিড ও প্রোটিনের অন্তঃবাহক → এন্ডোপ্লাজমিক রেটিকুলাম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_51",
+      "type": "single",
+      "question": "রাইবোসোম ও গ্লাইঅক্সিসোমের ধারক হিসেবে কাজ করে কোন অঙ্গাণু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গলগি বডি",
+        "b": "মাইটোকন্ড্রিয়া",
+        "c": "প্লাস্টিড",
+        "d": "এন্ডোপ্লাজমিক রেটিকুলাম"
+      },
+      "answer": "d",
+      "explanation": "এন্ডোপ্লাজমিক রেটিকুলাম রাইবোসোম ও গ্লাইঅক্সিসোমের ধারক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "রাইবোসোম ও গ্লাইঅক্সিসোমের ধারক → এন্ডোপ্লাজমিক রেটিকুলাম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_52",
+      "type": "single",
+      "question": "ক্রেবস চক্র (Krebs cycle) কোন অঙ্গাণুতে সংঘটিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Mitochondria",
+        "b": "Ribosome",
+        "c": "ক্লোরোপ্লাস্ট",
+        "d": "গলগি বডি"
+      },
+      "answer": "a",
+      "explanation": "ক্রেবস চক্র (Krebs cycle) Mitochondria-তে সংঘটিত হয়।",
+      "exam_tags": [
+        "MAT: 20-21",
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "ক্রেবস চক্র (Krebs cycle) সংঘটিত হয় → Mitochondria. [MAT: 20-21; 12-13]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_53",
+      "type": "single",
+      "question": "'Biological Power House' বলা হয় এবং যেখানে অক্সিডেটিভ ফসফোরাইলেশন সংঘটিত হয়, সেই অঙ্গাণু কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্লোরোপ্লাস্ট",
+        "b": "Mitochondria",
+        "c": "লাইসোজোম",
+        "d": "এন্ডোপ্লাজমিক রেটিকুলাম"
+      },
+      "answer": "b",
+      "explanation": "Mitochondria-কে Biological Power House বলা হয়; এটি ATP (Energy currency) সিন্থেসিস করে এবং এখানে অক্সিডেটিভ ফসফোরাইলেশন সংঘটিত হয়।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "Biological Power House, ATP (Energy currency) সিন্থেসিস করে, অক্সিডেটিভ ফসফোরাইলেশন সংঘটিত হয় → Mitochondria. [DAT: 19-20]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_54",
+      "type": "single",
+      "question": "মানবদেহের কোন অঙ্গে মাইটোকন্ড্রিয়ার উপস্থিতি সবচেয়ে বেশি (প্রায় ১০০০) থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অগ্ন্যাশয়ে",
+        "b": "ফুসফুসে",
+        "c": "যকৃতে",
+        "d": "প্লীহায়"
+      },
+      "answer": "c",
+      "explanation": "যকৃতে মাইটোকন্ড্রিয়ার উপস্থিতি বেশি (প্রায় ১০০০) থাকে।",
+      "exam_tags": [
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "মাইটোকন্ড্রিয়ার উপস্থিতি বেশি (প্রায় ১০০০) থাকে → যকৃতে। [DAT: 16-17]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_55",
+      "type": "single",
+      "question": "নিচের কোন অঙ্গাণুদ্বয়ে নিজস্ব DNA থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাইবোসোম ও লাইসোজোম",
+        "b": "গলগি বডি ও সেন্ট্রিওল",
+        "c": "এন্ডোপ্লাজমিক রেটিকুলাম ও লাইসোজোম",
+        "d": "মাইটোকন্ড্রিয়া ও প্লাস্টিড"
+      },
+      "answer": "d",
+      "explanation": "মাইটোকন্ড্রিয়া ও প্লাস্টিডে নিজস্ব DNA থাকে।",
+      "exam_tags": [
+        "MAT: 11-12"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "নিজস্ব DNA থাকে → মাইটোকন্ড্রিয়া ও প্লাস্টিডে। [MAT: 11-12]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_56",
+      "type": "single",
+      "question": "শক্তি উৎপাদনের সাথে জড়িত কোষীয় অঙ্গাণু কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইটোকন্ড্রিয়া",
+        "b": "ক্লোরোপ্লাস্ট",
+        "c": "রাইবোসোম",
+        "d": "গলগি বডি"
+      },
+      "answer": "a",
+      "explanation": "মাইটোকন্ড্রিয়া হলো শক্তি উৎপাদনের সাথে জড়িত অঙ্গাণু (আর ক্লোরোপ্লাস্ট শক্তি রূপান্তরের অঙ্গাণু)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 2,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "শক্তি উৎপাদনের সাথে জড়িত অঙ্গাণু → মাইটোকন্ড্রিয়া।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_57",
+      "type": "single",
+      "question": "গাজরের শিকড়ে বা মূলে কোন ধরনের প্লাস্টিড থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্লোরোপ্লাস্ট",
+        "b": "ক্রোমোপ্লাস্ট",
+        "c": "অ্যামাইলোপ্লাস্ট",
+        "d": "অ্যালিউরোপ্লাস্ট"
+      },
+      "answer": "b",
+      "explanation": "গাজরের শিকড়ে বা মূলে ক্রোমোপ্লাস্ট থাকে।",
+      "exam_tags": [
+        "DAT: 20-21",
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "গাজরের শিকড়ে/মূলে আছে → ক্রোমোপ্লাস্ট। [DAT: 20-21; 17-18]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_58",
+      "type": "single",
+      "question": "প্রোটিন সঞ্চয়কারী লিউকোপ্লাস্টকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যামাইলোপ্লাস্ট",
+        "b": "ইলাইওপ্লাস্ট",
+        "c": "অ্যালিউরোপ্লাস্ট",
+        "d": "ক্রোমোপ্লাস্ট"
+      },
+      "answer": "c",
+      "explanation": "প্রোটিন সঞ্চয়কারী লিউকোপ্লাস্টকে অ্যালিউরোপ্লাস্ট বলে।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "প্রোটিন সঞ্চয়কারী লিউকোপ্লাস্টকে বলে → অ্যালিউরোপ্লাস্ট। [MAT: 16-17]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_59",
+      "type": "single",
+      "question": "Ulothrix শৈবালের ক্লোরোপ্লাস্টের আকৃতি কীরূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেয়ালাকৃতি",
+        "b": "সর্পিলাকার",
+        "c": "তারকাকার",
+        "d": "গার্ডল আকৃতির"
+      },
+      "answer": "d",
+      "explanation": "Ulothrix শৈবালের ক্লোরোপ্লাস্টের আকৃতি ফিতা বা আংটি আকৃতির অথবা গার্ডল আকৃতির।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "Ulothrix শৈবালের ক্লোরোপ্লাস্টের আকৃতি → ফিতা বা আংটি আকৃতির/ গার্ডল আকৃতির। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_60",
+      "type": "single",
+      "question": "Chlamydomonas শৈবালের ক্লোরোপ্লাস্টের আকৃতি কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেয়ালাকৃতি",
+        "b": "সর্পিলাকার",
+        "c": "তারকাকার",
+        "d": "গার্ডল আকৃতির"
+      },
+      "answer": "a",
+      "explanation": "Chlamydomonas শৈবালের ক্লোরোপ্লাস্টের আকৃতি পেয়ালাকৃতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "Chlamydomonas শৈবালের ক্লোরোপ্লাস্টের আকৃতি → পেয়ালাকৃতি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_61",
+      "type": "single",
+      "question": "Spirogyra শৈবালের ক্লোরোপ্লাস্টের আকৃতি কীরূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেয়ালাকৃতি",
+        "b": "সর্পিলাকার",
+        "c": "তারকাকার",
+        "d": "লেন্স আকৃতির"
+      },
+      "answer": "b",
+      "explanation": "Spirogyra শৈবালের ক্লোরোপ্লাস্টের আকৃতি সর্পিলাকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "Spirogyra শৈবালের ক্লোরোপ্লাস্টের আকৃতি → সর্পিলাকার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_62",
+      "type": "single",
+      "question": "Zygnema শৈবালের ক্লোরোপ্লাস্টের আকৃতি কীরূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সর্পিলাকার",
+        "b": "পেয়ালাকৃতি",
+        "c": "তারকাকার",
+        "d": "গার্ডল আকৃতির"
+      },
+      "answer": "c",
+      "explanation": "Zygnema শৈবালের ক্লোরোপ্লাস্টের আকৃতি তারকাকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "Zygnema শৈবালের ক্লোরোপ্লাস্টের আকৃতি → তারকাকার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_63",
+      "type": "single",
+      "question": "উচ্চশ্রেণির উদ্ভিদ কোষে ক্লোরোপ্লাস্টের আকৃতি কেমন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেয়ালাকৃতি",
+        "b": "সর্পিলাকার",
+        "c": "তারকাকার",
+        "d": "লেন্স আকৃতির"
+      },
+      "answer": "d",
+      "explanation": "উচ্চশ্রেণির উদ্ভিদ কোষে ক্লোরোপ্লাস্টের আকৃতি লেন্স আকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "উচ্চশ্রেণির উদ্ভিদ কোষে ক্লোরোপ্লাস্টের আকৃতি → লেন্স আকৃতির।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_64",
+      "type": "single",
+      "question": "কোষের রান্নাঘর, শর্করা জাতীয় খাদ্যের কারখানা ও শক্তি রূপান্তরের অঙ্গাণু বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্লোরোপ্লাস্ট",
+        "b": "মাইটোকন্ড্রিয়া",
+        "c": "গলগি বডি",
+        "d": "রাইবোসোম"
+      },
+      "answer": "a",
+      "explanation": "ক্লোরোপ্লাস্টকে কোষের রান্নাঘর, শর্করা জাতীয় খাদ্যের কারখানা এবং শক্তি রূপান্তরের অঙ্গাণু বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "কোষের রান্নাঘর, শর্করা জাতীয় খাদ্যের কারখানা, শক্তি রূপান্তরের অঙ্গাণু → ক্লোরোপ্লাস্ট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_65",
+      "type": "multiple_completion",
+      "question": "প্লাস্টিড নিচের কোন প্রক্রিয়াগুলোতে সাহায্য করে—",
+      "statements": [
+        "i. ফটোসিনথেসিস ও ফটোফসফোরাইলেশন",
+        "ii. ফটোরেসপিরেশন",
+        "iii. সাইটোপ্লাজমিক ইনহেরিটেন্স"
       ],
       "question_footer": "নিচের কোনটি সঠিক?",
       "options": {
@@ -212,35 +1797,3366 @@
         "d": "i, ii ও iii"
       },
       "answer": "d",
-      "explanation": "লাইসোজোম এন্ডোপ্লাজমিক রেটিকুলাম থেকে উৎপন্ন ও গলগি বডি কর্তৃক প্যাকেজকৃত হয় এবং ফ্যাগোসাইটোসিস, অন্তঃকোষীয় পরিপাক, অটোফ্যাগী ও অটোলাইসিস সম্পন্ন করে।",
-      "exam_tags": ["DAT: 20-21", "DAT: 09-10"],
+      "explanation": "প্লাস্টিড ফটোসিনথেসিস, ফটোফসফোরাইলেশন, ফটোরেসপিরেশন এবং সাইটোপ্লাজমিক ইনহেরিটেন্সে সাহায্য করে।",
+      "exam_tags": [],
       "source": {
         "pdf": "Medi- Biology .pdf",
-        "page": 2,
-        "fact_no": "৪৫",
-        "raw_fact": "ফ্যাগোসাইটোসিস, অন্তঃকোষীয় পরিপাক, স্ব-গ্রাস বা অটোফ্যাগী (Autophagy), অটোলাইসিস করে → লাইসোজোম। [DAT: 20-21]"
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "ফটোসিনথেসিস, ফটোফসফোরাইলেশন, ফটোরেসপিরেশন, সাইটোপ্লাজমিক ইনহেরিটেন্সে সাহায্য করে → প্লাস্টিড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
       }
     },
     {
-      "id": "bio_b_01_010",
+      "id": "biology_botany_ch01_66",
       "type": "single",
-      "question": "ক্রেবস চক্র (Krebs cycle) কোষের কোন অঙ্গাণুতে সংঘটিত হয়?",
+      "question": "ক্লোরোপ্লাস্টের থাইলাকয়েডে কোনগুলো বিদ্যমান থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রোমাটিন তন্তু ও হিস্টোন",
+        "b": "কোয়ান্টোসোম ও রঞ্জক পদার্থ",
+        "c": "সিস্টার্নি ও ভ্যাকুওল",
+        "d": "অ্যাকটিন ও মায়োসিন"
+      },
+      "answer": "b",
+      "explanation": "থাইলাকয়েডে কোয়ান্টোসোম ও রঞ্জক পদার্থ বিদ্যমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "থাইলাকয়েডে বিদ্যমান → কোয়ান্টোসোম ও রঞ্জক পদার্থ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_67",
+      "type": "single",
+      "question": "প্রতিটি ক্লোরোপ্লাস্টে সাধারণত কতটি গ্রানা থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০-৪০টি",
+        "b": "২৫-৬০টি",
+        "c": "৪০-৬০টি",
+        "d": "৭০-৯০টি"
+      },
+      "answer": "c",
+      "explanation": "প্রতি ক্লোরোপ্লাস্টে ৪০-৬০টি গ্রানা থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "প্রতি ক্লোরোপ্লাস্টে গ্রানা → ৪০-৬০টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_68",
+      "type": "single",
+      "question": "ক্লোরোপ্লাস্টে বিদ্যমান DNA (২০০টি) ও রাইবোসোম যথাক্রমে কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সূত্রাকার ও 80S",
+        "b": "বৃত্তাকার ও 80S",
+        "c": "সূত্রাকার ও 70S",
+        "d": "বৃত্তাকার ও 70S"
+      },
+      "answer": "d",
+      "explanation": "ক্লোরোপ্লাস্টে ২০০টি বৃত্তাকার DNA ও 70S রাইবোসোম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "ক্লোরোপ্লাস্টে DNA (২০০টি) ও রাইবোসোম → বৃত্তাকার ও 70S.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_69",
+      "type": "single",
+      "question": "স্ট্রোমা/ম্যাট্রিক্স, স্ট্রোমা ল্যামেলি/ইন্টারগ্রানাল ফ্রেটস, ফটোসিনথেটিক ইউনিট ও ATP Synthases কোন অঙ্গাণুর অংশ?",
       "statements": [],
       "question_footer": null,
       "options": {
         "a": "ক্লোরোপ্লাস্ট",
-        "b": "সাইটোপ্লাজম",
-        "c": "মাইটোকন্ড্রিয়া",
-        "d": "গলগি বডি"
+        "b": "মাইটোকন্ড্রিয়া",
+        "c": "গলগি বডি",
+        "d": "নিউক্লিয়াস"
       },
-      "answer": "c",
-      "explanation": "ক্রেবস চক্র এবং অক্সিডেটিভ ফসফোরাইলেশন মাইটোকন্ড্রিয়াতে সংঘটিত হয়।",
-      "exam_tags": ["MAT: 20-21", "MAT: 12-13"],
+      "answer": "a",
+      "explanation": "স্ট্রোমা/ম্যাট্রিক্স, স্ট্রোমা ল্যামেলি/ইন্টারগ্রানাল ফ্রেটস, ফটোসিনথেটিক ইউনিট এবং ATP Synthases হলো ক্লোরোপ্লাস্টের অংশ।",
+      "exam_tags": [],
       "source": {
         "pdf": "Medi- Biology .pdf",
-        "page": 2,
-        "fact_no": "৫২",
-        "raw_fact": "ক্রেবস চক্র (Krebs cycle) সংঘটিত হয় → Mitochondria. [MAT: 20-21; 12-13]"
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "স্ট্রোমা/ম্যাট্রিক্স, স্ট্রোমা ল্যামেলি/ইন্টারগ্রানাল ফ্রেটস, ফটোসিনথেটিক ইউনিট, ATP Synthases যে অঙ্গাণুর অংশ → ক্লোরোপ্লাস্ট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_70",
+      "type": "multiple_completion",
+      "question": "সেন্ট্রিওল অনুপস্থিত থাকে—",
+      "statements": [
+        "i. প্রাণিকোষে",
+        "ii. আদি কোষ ও ডায়াটমে",
+        "iii. ঈস্ট ও আবৃতবীজী উদ্ভিদে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "আদি কোষ, ডায়াটম, ঈস্ট ও আবৃতবীজী উদ্ভিদে সেন্ট্রিওল অনুপস্থিত; প্রাণিকোষে সেন্ট্রিওল থাকে।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "আদি কোষ, ডায়াটম, ঈস্ট, আবৃতবীজী উদ্ভিদে অনুপস্থিত → সেন্ট্রিওল। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_71",
+      "type": "single",
+      "question": "নিচের কোনটি স্ব-প্রজননক্ষম কোষীয় অঙ্গাণু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাইবোসোম",
+        "b": "সেন্ট্রিওল",
+        "c": "লাইসোজোম",
+        "d": "গলগি বডি"
+      },
+      "answer": "b",
+      "explanation": "সেন্ট্রিওল একটি স্ব-প্রজননক্ষম অঙ্গাণু।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "স্ব-প্রজননক্ষম অঙ্গাণু → সেন্ট্রিওল। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_72",
+      "type": "single",
+      "question": "আবরণী কলায় নড়াচড়ার কাজে কোনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লাজমোডেসমাটা",
+        "b": "মাইক্রোফাইব্রিল",
+        "c": "সিলিয়া",
+        "d": "সিস্টার্নি"
+      },
+      "answer": "c",
+      "explanation": "আবরণী কলায় নড়াচড়ার কাজে সিলিয়া ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 11-12"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "আবরণী কলায় নড়াচড়ার কাজে ব্যবহৃত হয় → সিলিয়া। [MAT: 11-12]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_73",
+      "type": "single",
+      "question": "সাইটোস্কেলিটনের সবচেয়ে স্থায়ী অংশ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইক্রোফিলামেন্ট",
+        "b": "মাইক্রোটিউবিউলস",
+        "c": "সেন্ট্রিওল",
+        "d": "ইন্টারমিডিয়েট ফিলামেন্ট"
+      },
+      "answer": "d",
+      "explanation": "সাইটোস্কেলিটনের সবচেয়ে স্থায়ী অংশ হলো ইন্টারমিডিয়েট ফিলামেন্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "সাইটোস্কেলিটনের সবচেয়ে স্থায়ী অংশ হলো → ইন্টারমিডিয়েট ফিলামেন্ট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_74",
+      "type": "multiple_completion",
+      "question": "ইন্টারমিডিয়েট ফিলামেন্টের উদাহরণ হলো—",
+      "statements": [
+        "i. কেরাটিন ও ল্যামিনিন",
+        "ii. নিউরোফিলামেন্ট ও ভাইমেন্টিন",
+        "iii. অ্যাকটিন ও মায়োসিন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "কেরাটিন, ল্যামিনিন, নিউরোফিলামেন্ট এবং ভাইমেন্টিন হলো ইন্টারমিডিয়েট ফিলামেন্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "কেরাটিন, ল্যামিনিন, নিউরোফিলামেন্ট এবং ভাইমেন্টিন → ইন্টারমিডিয়েট ফিলামেন্ট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_75",
+      "type": "multiple_completion",
+      "question": "মাইক্রোফিলামেন্টের কাজের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. কোষীয় অঙ্গাণুর অবস্থান পরিবর্তন ও সাইটোপ্লাজমীয় চলন",
+        "ii. ফ্যাগোসাইটোসিস ও পিনোসাইটোসিস নিয়ন্ত্রণ",
+        "iii. সাইটোকাইনেসিস ঘটিয়ে কোষ বিভাজনে সহায়তা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মাইক্রোফিলামেন্ট কোষীয় অঙ্গাণুর অবস্থান পরিবর্তন, সাইটোপ্লাজমীয় চলন, ফ্যাগোসাইটোসিস ও পিনোসাইটোসিস নিয়ন্ত্রণ এবং সাইটোকাইনেসিস ঘটিয়ে কোষ বিভাজনে সহায়তা করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "কোষীয় অঙ্গাণুর অবস্থান পরিবর্তন, সাইটোপ্লাজমীয় চলন, ফ্যাগোসাইটোসিস, পিনোসাইটোসিস নিয়ন্ত্রণ, সাইটোকাইনেসিস ঘটিয়ে কোষ বিভাজনে সহায়তা করে → মাইক্রোফিলামেন্ট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_76",
+      "type": "single",
+      "question": "কোষের সকল কার্যাবলি নিয়ন্ত্রণ করে কোন অঙ্গাণু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইটোকন্ড্রিয়া",
+        "b": "নিউক্লিয়াস",
+        "c": "গলগি বডি",
+        "d": "রাইবোসোম"
+      },
+      "answer": "b",
+      "explanation": "নিউক্লিয়াস কোষের কার্যাবলি নিয়ন্ত্রণ করে।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "কোষের কার্যাবলি নিয়ন্ত্রণ করে → নিউক্লিয়াস। [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_77",
+      "type": "multiple_completion",
+      "question": "নিউক্লিয়াসবিহীন জীবিত কোষের উদাহরণ হলো—",
+      "statements": [
+        "i. লেন্স ও Prokaryote",
+        "ii. নিউরন ও যকৃত কোষ",
+        "iii. Platelet, RBC, সিভকোষ ও ভেসেল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "লেন্স, Prokaryote, Platelet, RBC, সিভকোষ ও ভেসেল হলো নিউক্লিয়াসবিহীন জীবিত কোষ।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "লেন্স, Prokaryote, Platelet, RBC, সিভকোষ, ভেসেল → নিউক্লিয়াসবিহীন জীবিত কোষ [MAT: 16-17]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_78",
+      "type": "multiple_completion",
+      "question": "নিউক্লিয়াসের গঠনের অংশ হলো—",
+      "statements": [
+        "i. থাইলাকয়েড ও স্ট্রোমা",
+        "ii. নিউক্লিয়ার এনভেলপ ও নিউক্লিওপ্লাজম (ক্যারিওলিম্ফ)",
+        "iii. নিউক্লিওলাস ও নিউক্লিয়ার রেটিকুলাম (ক্রোমাটিন তন্তু)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "নিউক্লিয়াসের ৪টি অংশ হলো— নিউক্লিয়ার এনভেলপ, নিউক্লিওপ্লাজম/ক্যারিওলিম্ফ, নিউক্লিওলাস এবং নিউক্লিয়ার রেটিকুলাম/ক্রোমাটিন তন্তু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "নিউক্লিয়াসের গঠন → নিউক্লিয়ার এনভেলপ, নিউক্লিওপ্লাজম/ ক্যারিওলিম্ফ, নিউক্লিওলাস, নিউক্লিয়ার রেটিকুলাম/ ক্রোমাটিন তন্তু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_79",
+      "type": "single",
+      "question": "নিউক্লিয়ার এনভেলপ কী দিয়ে নির্মিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একস্তরী সেলুলোজ",
+        "b": "দ্বিস্তরী কাইটিন",
+        "c": "একস্তরী গ্লাইকোজেন",
+        "d": "দ্বিস্তরী লিপোপ্রোটিন"
+      },
+      "answer": "d",
+      "explanation": "নিউক্লিয়ার এনভেলপ দ্বিস্তরী লিপোপ্রোটিন নির্মিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "নিউক্লিয়ার এনভেলপ → দ্বিস্তরী লিপোপ্রোটিন নির্মিত।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_80",
+      "type": "single",
+      "question": "নিউক্লিয়াসের কোন অংশটি এনজাইমের কার্যকলাপের মূল ক্ষেত্র?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউক্লিওপ্লাজম",
+        "b": "নিউক্লিয়ার এনভেলপ",
+        "c": "নিউক্লিওলাস",
+        "d": "ক্রোমাটিন তন্তু"
+      },
+      "answer": "a",
+      "explanation": "নিউক্লিওপ্লাজম বা ক্যারিওলিম্ফ হলো এনজাইমের কার্যকলাপের মূল ক্ষেত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "নিউক্লিওপ্লাজম/ক্যারিওলিম্ফ → এনজাইমের কার্যকলাপের মূল ক্ষেত্র।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_81",
+      "type": "single",
+      "question": "কোষের মস্তিষ্ক, কোষের প্রাণ, প্রাণকেন্দ্র বা কেন্দ্রিকা বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটোপ্লাজমকে",
+        "b": "নিউক্লিয়াসকে",
+        "c": "সাইটোপ্লাজমকে",
+        "d": "মাইটোকন্ড্রিয়াকে"
+      },
+      "answer": "b",
+      "explanation": "নিউক্লিয়াসকে কোষের মস্তিষ্ক বা কোষের প্রাণ বা প্রাণকেন্দ্র বা কেন্দ্রিকা বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "কোষের মস্তিষ্ক বা কোষের প্রাণ বা প্রাণকেন্দ্র বা কেন্দ্রিকা বলা হয় → নিউক্লিয়াসকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_82",
+      "type": "single",
+      "question": "অভিব্যক্তির মূল উপাদান, বংশগতির ধারক ও বাহক এবং জীবনের ব্লু-প্রিন্ট হিসেবে কাজ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাইবোসোম",
+        "b": "লাইসোজোম",
+        "c": "ক্রোমোজোম",
+        "d": "সেন্ট্রোসোম"
+      },
+      "answer": "c",
+      "explanation": "ক্রোমোজোম অভিব্যক্তির মূল উপাদান, বংশগতির ধারক ও বাহক এবং জীবনের ব্লু-প্রিন্ট হিসেবে কাজ করে।",
+      "exam_tags": [
+        "MAT: 21-22",
+        "DAT: 09-10"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "অভিব্যক্তির মূল উপাদান, বংশগতির ধারক ও বাহক, জীবনের ব্লু-প্রিন্ট হিসেবে কাজ করে → ক্রোমোজোম। [MAT: 21-22; DAT: 09-10]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_83",
+      "type": "single",
+      "question": "ধান (Oryza sativa) উদ্ভিদের ক্রোমোসোম সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬",
+        "b": "৪২",
+        "c": "৪৬",
+        "d": "২৪"
+      },
+      "answer": "d",
+      "explanation": "ধান (Oryza sativa)-এর ক্রোমোসোম সংখ্যা ২৪।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "ধান (Oryza sativa)- ক্রোমোসোম সংখ্যা → ২৪।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_84",
+      "type": "single",
+      "question": "গম (Triticum aestivum) উদ্ভিদের ক্রোমোসোম সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪২",
+        "b": "২৪",
+        "c": "১৬",
+        "d": "৪৬"
+      },
+      "answer": "a",
+      "explanation": "গম (Triticum aestivum)-এর ক্রোমোসোম সংখ্যা ৪২।",
+      "exam_tags": [
+        "DAT: 21-22",
+        "DAT: 16-17",
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "গম (Triticum aestivum)-ক্রোমোসোম সংখ্যা → ৪২। [DAT: 21-22; DAT: 16-17; MAT: 15-16]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_85",
+      "type": "single",
+      "question": "পিঁয়াজ (Allium cepa) উদ্ভিদের ক্রোমোসোম সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৪",
+        "b": "১৬",
+        "c": "৪২",
+        "d": "৬৪"
+      },
+      "answer": "b",
+      "explanation": "পিঁয়াজ (Allium cepa)-এর ক্রোমোসোম সংখ্যা ১৬।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "পিঁয়াজ (Allium cepa)- ক্রোমোসোম সংখ্যা → ১৬।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_86",
+      "type": "single",
+      "question": "মানুষ (Homo sapiens) ও রেশম পোকা (Bombyx mori)-এর ক্রোমোসোম সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৩",
+        "b": "৪২",
+        "c": "৪৬",
+        "d": "৬৪"
+      },
+      "answer": "c",
+      "explanation": "মানুষ (Homo sapiens) ও রেশম পোকা (Bombyx mori)-এর ক্রোমোসোম সংখ্যা ৪৬।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "মানুষ (Homo sapiens) ও রেশম পোকা (Bombyx mori)- ক্রোমোসোম সংখ্যা → ৪৬।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_87",
+      "type": "single",
+      "question": "গিনিপিগ (Cavia porcellus)-এর ক্রোমোসোম সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৪",
+        "b": "৪২",
+        "c": "৪৬",
+        "d": "৬৪"
+      },
+      "answer": "d",
+      "explanation": "গিনিপিগ (Cavia porcellus)-এর ক্রোমোসোম সংখ্যা ৬৪।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "গিনিপিগ (Cavia porcellus)-ক্রোমোসোম সংখ্যা → ৬৪।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_88",
+      "type": "single",
+      "question": "ক্রোমোসোমের যে খাঁজে সেন্ট্রোমিয়ার থাকে, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুখ্যকুঞ্চন বা Primary constriction",
+        "b": "গৌণ কুঞ্চন বা Secondary constriction",
+        "c": "স্যাটেলাইট",
+        "d": "টেলোমিয়ার"
+      },
+      "answer": "a",
+      "explanation": "ক্রোমোসোমের যে খাঁজে সেন্ট্রোমিয়ার থাকে, তাকে মুখ্যকুঞ্চন বা Primary constriction বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "ক্রোমোসোমের যে খাঁজে সেন্ট্রোমিয়ার থাকে → মুখ্যকুঞ্চন বা Primary constriction.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_89",
+      "type": "single",
+      "question": "ক্রোমোসোমের অরঞ্জিত অঞ্চল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রোমাটিড",
+        "b": "সেন্ট্রোমিয়ার",
+        "c": "ক্রোমোনেমা",
+        "d": "ম্যাট্রিক্স"
+      },
+      "answer": "b",
+      "explanation": "সেন্ট্রোমিয়ার হলো ক্রোমোসোমের অরঞ্জিত অঞ্চল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "ক্রোমোসোমের অরঞ্জিত অঞ্চল → সেন্ট্রোমিয়ার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_90",
+      "type": "single",
+      "question": "ক্রোমোসোমের কোন অংশটি নিউক্লিওলাস পুনর্গঠন বা সংঘটন অঞ্চল (Nucleolar Organizer Region-NOR) হিসেবে পরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুখ্যকুঞ্চন",
+        "b": "সেন্ট্রোমিয়ার",
+        "c": "গৌণ কুঞ্চন",
+        "d": "পেলিকল"
+      },
+      "answer": "c",
+      "explanation": "গৌণ কুঞ্চন হলো নিউক্লিওলাস পুনর্গঠন বা সংঘটন অঞ্চল (Nucleolar Organizer Region-NOR)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "নিউক্লিওলাস পুনর্গঠন বা সংঘটন অঞ্চল (Nucleolar Organizer Region-NOR) → গৌণ কুঞ্চন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_91",
+      "type": "single",
+      "question": "উদ্ভিদকোষের প্রধান খনিজ ক্রিস্টাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যালসিয়াম কার্বনেট",
+        "b": "ক্যালসিয়াম ফসফেট",
+        "c": "সোডিয়াম ক্লোরাইড",
+        "d": "ক্যালসিয়াম অক্সালেট"
+      },
+      "answer": "d",
+      "explanation": "উদ্ভিদকোষের প্রধান খনিজ ক্রিস্টাল হলো ক্যালসিয়াম অক্সালেট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "প্রধান খনিজ ক্রিস্টাল → ক্যালসিয়াম অক্সালেট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_92",
+      "type": "single",
+      "question": "আঙ্গুরের থোকার মতো ক্যালসিয়াম কার্বনেটের ক্রিস্টালকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিস্টোলিথ",
+        "b": "র‍্যাফাইড",
+        "c": "সিস্টার্নি",
+        "d": "পিট পেয়ার"
+      },
+      "answer": "a",
+      "explanation": "আঙ্গুরের থোকার মতো ক্যালসিয়াম কার্বনেটের ক্রিস্টালকে সিস্টোলিথ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "আঙ্গুরের থোকার মতো ক্যালসিয়াম কার্বনেটের ক্রিস্টাল → সিস্টোলিথ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_93",
+      "type": "single",
+      "question": "এক অণু নাইট্রোজেন ঘটিত ক্ষারক ও এক অণু পেন্টোজ স্যুগার মিলে কী গঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউক্লিওটাইড",
+        "b": "নিউক্লিওসাইড",
+        "c": "নিউক্লিওসোম",
+        "d": "নিউক্লিক এসিড"
+      },
+      "answer": "b",
+      "explanation": "এক অণু নাইট্রোজেন ঘটিত ক্ষারক + এক অণু পেন্টোজ স্যুগার মিলে নিউক্লিওসাইড গঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "এক অণু নাইট্রোজেন ঘটিত ক্ষারক + এক অণু পেন্টোজ স্যুগার → নিউক্লিওসাইড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_94",
+      "type": "single",
+      "question": "নিউক্লিওসাইডের সাথে ফসফেট যুক্ত হয়ে কী গঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পলিনিউক্লিওটাইড",
+        "b": "নিউক্লিওসোম",
+        "c": "নিউক্লিওটাইড",
+        "d": "ডিঅক্সিরাইবোজ"
+      },
+      "answer": "c",
+      "explanation": "নিউক্লিওসাইড + ফসফেট মিলে নিউক্লিওটাইড গঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "নিউক্লিওসাইড + ফসফেট → নিউক্লিওটাইড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_95",
+      "type": "single",
+      "question": "অসংখ্য নিউক্লিওটাইড যুক্ত হয়ে কী গঠন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউক্লিওসাইড",
+        "b": "নিউক্লিওসোম",
+        "c": "হিস্টোন প্রোটিন",
+        "d": "পলিনিউক্লিওটাইড"
+      },
+      "answer": "d",
+      "explanation": "অসংখ্য নিউক্লিওটাইড যুক্ত হয়ে পলিনিউক্লিওটাইড বা নিউক্লিক এসিড গঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "অসংখ্য নিউক্লিওটাইড → পলিনিউক্লিওটাইড/ নিউক্লিক এসিড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_96",
+      "type": "multiple_completion",
+      "question": "নিউক্লিক এসিডের Purine ক্ষারক হলো—",
+      "statements": [
+        "i. Adenine",
+        "ii. Guanine",
+        "iii. Cytosine"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Adenine ও Guanine হলো Purine ক্ষারক; Cytosine হলো Pyrimidine ক্ষারক।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "Purine ক্ষারক → Adenine, Guanine. [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_97",
+      "type": "multiple_completion",
+      "question": "নিচের কোনগুলো Pyrimidine ক্ষারক—",
+      "statements": [
+        "i. Cytosine",
+        "ii. Thymine",
+        "iii. Uracil"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "Cytosine, Thymine ও Uracil তিনটিই Pyrimidine ক্ষারক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "Pyrimidine ক্ষারক → Cytosine, Thymine, Uracil.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_98",
+      "type": "single",
+      "question": "DNA-এর Double Helix মডেল কে প্রবর্তন করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Robert Hooke",
+        "b": "Watson & Crick",
+        "c": "Singer & Nicolson",
+        "d": "Carl P. Swanson"
+      },
+      "answer": "b",
+      "explanation": "Watson & Crick DNA-এর Double Helix মডেল প্রবর্তন করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "DNA এর Double Helix → Watson & Crick.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_99",
+      "type": "single",
+      "question": "DNA অণুতে ফসফেট ডিঅক্সিরাইবোজ স্যুগারের কোন কার্বনের সাথে যুক্ত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1' ও 3' কার্বন",
+        "b": "2' ও 4' কার্বন",
+        "c": "3' ও 5' কার্বন",
+        "d": "1' ও 5' কার্বন"
+      },
+      "answer": "c",
+      "explanation": "DNA-তে ফসফেট ডিঅক্সিরাইবোজ স্যুগারের 3' ও 5' কার্বনের সাথে যুক্ত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "ফসফেট যুক্ত থাকে → ডিঅক্সিরাইবোজ স্যুগারের 3' ও 5' কার্বনের সাথে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_100",
+      "type": "single",
+      "question": "DNA অণুতে নাইট্রোজেন ক্ষারকগুলো ডিঅক্সিরাইবোজ স্যুগারের কত নং কার্বনের সাথে যুক্ত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1' কার্বন",
+        "b": "2' কার্বন",
+        "c": "3' কার্বন",
+        "d": "5' কার্বন"
+      },
+      "answer": "a",
+      "explanation": "DNA-তে নাইট্রোজেন ক্ষারকগুলো ডিঅক্সিরাইবোজ স্যুগারের 1' কার্বনের সাথে যুক্ত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "ক্ষারকগুলো যুক্ত থাকে → ডিঅক্সিরাইবোজ স্যুগারের 1' কার্বনের সাথে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_101",
+      "type": "multiple_completion",
+      "question": "DNA-এর ক্ষারক জোড়ের হাইড্রোজেন বন্ধনীর ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. A এবং T-এর মাঝে দুটি হাইড্রোজেন বন্ধনী থাকে (A = T)",
+        "ii. A এবং C-এর মাঝে তিনটি হাইড্রোজেন বন্ধনী থাকে",
+        "iii. G এবং C-এর মাঝে তিনটি হাইড্রোজেন বন্ধনী থাকে (G ≡ C)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "DNA-তে A ও T-এর মধ্যে দুটি (A = T) এবং G ও C-এর মধ্যে তিনটি (G ≡ C) হাইড্রোজেন বন্ধনী থাকে।",
+      "exam_tags": [
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "দুটি হাইড্রোজেন বন্ধনী → A = T; তিনটি হাইড্রোজেন বন্ধনী → G ≡ C [MAT: 12-13]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_102",
+      "type": "single",
+      "question": "ডিএনএ সিঁড়ির প্রতি প্যাঁচের দৈর্ঘ্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3.4 Å (0.34 nm)",
+        "b": "20 Å (2 nm)",
+        "c": "34 Å (3.4 nm)",
+        "d": "10 Å (1 nm)"
+      },
+      "answer": "c",
+      "explanation": "ডিএনএ সিঁড়ির প্রতি প্যাঁচের দৈর্ঘ্য 34 Å বা 3.4 nm।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "ডিএনএ সিঁড়ির প্রতি প্যাঁচের দৈর্ঘ্য → 34 Å (3.4 nm).",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_103",
+      "type": "single",
+      "question": "ডিএনএ সিঁড়ির এক ধাপ থেকে অপর ধাপের দূরত্ব কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "34 Å (3.4 nm)",
+        "b": "20 Å (2 nm)",
+        "c": "17 Å (1.7 nm)",
+        "d": "3.4 Å (0.34 nm)"
+      },
+      "answer": "d",
+      "explanation": "ডিএনএ সিঁড়ির এক ধাপ থেকে অপর ধাপের দূরত্ব 3.4 Å বা 0.34 nm।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "সিঁড়ির এক ধাপ থেকে অপর ধাপের দূরত্ব → 3.4 Å (0.34 nm).",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_104",
+      "type": "single",
+      "question": "DNA ডাবল হেলিক্স-এর দুটি স্ট্র্যান্ড-এর মধ্যবর্তী দূরত্ব কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "20 Å (2 nm)",
+        "b": "34 Å (3.4 nm)",
+        "c": "3.4 Å (0.34 nm)",
+        "d": "10 Å (1 nm)"
+      },
+      "answer": "a",
+      "explanation": "DNA ডাবল হেলিক্স-এর দুটি স্ট্র্যান্ড-এর মধ্যবর্তী দূরত্ব 20 Å বা 2 nm।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "DNA ডাবল হেলিক্স-এর দুটি স্ট্র্যান্ড-এর মধ্যবর্তী দূরত্ব → 20 Å (2 nm).",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_105",
+      "type": "single",
+      "question": "কোন প্রক্রিয়ায় প্রাইমার তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রান্সক্রিপশন",
+        "b": "রেপ্লিকেশন",
+        "c": "ট্রান্সলেশন",
+        "d": "রিভার্স-ট্রান্সক্রিপশন"
+      },
+      "answer": "b",
+      "explanation": "DNA রেপ্লিকেশন প্রক্রিয়ায় প্রাইমার তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "প্রাইমার তৈরি হয় → রেপ্লিকেশন প্রক্রিয়ায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_106",
+      "type": "single",
+      "question": "হিস্টোন প্রোটিনের সাথে সংযুক্ত DNA-কে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউক্লিওসাইড",
+        "b": "নিউক্লিওটাইড",
+        "c": "নিউক্লিয়োজোম",
+        "d": "নিউক্লিওয়েড"
+      },
+      "answer": "c",
+      "explanation": "হিস্টোন প্রোটিনের সাথে সংযুক্ত DNA-কে নিউক্লিয়োজোম বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "হিস্টোন প্রোটিনের সাথে সংযুক্ত DNA-কে নিউক্লিয়োজোম বলা হয়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_107",
+      "type": "single",
+      "question": "ডিঅক্সিরাইবোজ স্যুগারের কত নং কার্বনে অক্সিজেন অনুপস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ নং কার্বনে",
+        "b": "৩ নং কার্বনে",
+        "c": "৫ নং কার্বনে",
+        "d": "২ নং কার্বনে"
+      },
+      "answer": "d",
+      "explanation": "ডিঅক্সিরাইবোজ স্যুগারের ২ নং কার্বনে অক্সিজেন নেই।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "ডিঅক্সিরাইবোজ এ ২নং কার্বনে অক্সিজেন নেই।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_108",
+      "type": "single",
+      "question": "DNA প্রতিলিপন কোন প্রক্রিয়ায় সম্পন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্ধসংরক্ষণশীল প্রক্রিয়ায়",
+        "b": "সংরক্ষণশীল প্রক্রিয়ায়",
+        "c": "বিচ্ছুরণশীল প্রক্রিয়ায়",
+        "d": "অসংরক্ষণশীল প্রক্রিয়ায়"
+      },
+      "answer": "a",
+      "explanation": "DNA প্রতিলিপন অর্ধসংরক্ষণশীল প্রক্রিয়ায় সম্পন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "DNA প্রতিলিপন সম্পন্ন হয় → অর্ধসংরক্ষণশীল প্রক্রিয়ায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_109",
+      "type": "single",
+      "question": "DNA-এর মনোমার নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাইবোনিউক্লিওটাইড",
+        "b": "ডিঅক্সিরাইবোনিউক্লিওটাইড",
+        "c": "নিউক্লিওসাইড",
+        "d": "অ্যামিনো এসিড"
+      },
+      "answer": "b",
+      "explanation": "ডিঅক্সিরাইবোনিউক্লিওটাইড হলো DNA-এর মনোমার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "DNA এর মনোমার → ডিঅক্সিরাইবোনিউক্লিওটাইড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_110",
+      "type": "single",
+      "question": "DNA-তে নাইট্রোজেন ক্ষারকের ক্রম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "AUGC",
+        "b": "UTGC",
+        "c": "ATGC",
+        "d": "AGUC"
+      },
+      "answer": "c",
+      "explanation": "DNA-তে নাইট্রোজেন ক্ষারকের ক্রম হলো ATGC।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "DNA তে নাইট্রোজেন ক্ষারকের ক্রম → ATGC.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_111",
+      "type": "single",
+      "question": "RNA-তে থাইমিনের পরিবর্তে কোন নাইট্রোজেন ক্ষারক থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাডেনিন",
+        "b": "গুয়ানিন",
+        "c": "সাইটোসিন",
+        "d": "ইউরাসিল"
+      },
+      "answer": "d",
+      "explanation": "RNA-তে থাইমিনের পরিবর্তে ইউরাসিল থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "RNA-তে থাইমিনের পরিবর্তে ইউরাসিল থাকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_112",
+      "type": "multiple_completion",
+      "question": "tRNA-এর গঠনের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. এর 3' প্রান্তে CCA লেজ থাকে",
+        "ii. এর অপর প্রান্তে এন্টিকোডন বিদ্যমান",
+        "iii. এর 5' প্রান্তে CCA লেজ থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "tRNA-এর 3' প্রান্তে CCA লেজ এবং অপর প্রান্তে এন্টিকোডন বিদ্যমান থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "tRNA এর 3' প্রান্তে CCA লেজ আছে, এর অপর প্রান্তে এন্টিকোডন বিদ্যমান।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_113",
+      "type": "single",
+      "question": "ইনিশিয়েটর tRNA কোন অ্যামিনো এসিড সংযুক্ত করে রাইবোসোমের ছোট খণ্ডের সাথে যুক্ত হয়ে ট্রান্সলেশন শুরু করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভ্যালিন",
+        "b": "মেথিওনিন",
+        "c": "ট্রিপটোফেন",
+        "d": "লিউসিন"
+      },
+      "answer": "b",
+      "explanation": "ইনিশিয়েটর tRNA মেথিওনিন অ্যামিনো এসিড সংযুক্ত করে রাইবোসোমের ছোট খণ্ডের সাথে যুক্ত হয়ে ট্রান্সলেশন শুরু করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "ইনিশিয়েটর tRNA যে অ্যামিনো এসিড সংযুক্ত করে রাইবোসোমের ছোট খণ্ডের সাথে যুক্ত হয়ে ট্রান্সলেশন শুরু করে → মেথিওনিন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_114",
+      "type": "single",
+      "question": "নিচের কোনটিতে রিভার্স-ট্রান্সক্রিপশন (RNA হতে DNA তৈরি) ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "E. coli",
+        "b": "Ulothrix",
+        "c": "HIV",
+        "d": "Spirogyra"
+      },
+      "answer": "c",
+      "explanation": "HIV-তে রিভার্স-ট্রান্সক্রিপশন অর্থাৎ RNA হতে DNA তৈরি ঘটে।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "রিভার্স-ট্রান্সক্রিপশন (RNA হতে DNA তৈরি) ঘটে → HIV তে। [DAT: 19-20]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_115",
+      "type": "single",
+      "question": "একটি এন্টিকোডনে কয়টি নাইট্রোজেন বেস থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ টি",
+        "b": "৪ টি",
+        "c": "৫ টি",
+        "d": "৩ টি"
+      },
+      "answer": "d",
+      "explanation": "একটি এন্টিকোডনে ৩ টি নাইট্রোজেন বেস থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "একটি এন্টি কোডনে নাইট্রোজেন বেস থাকে → ৩ টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_116",
+      "type": "single",
+      "question": "RNA তৈরির প্রক্রিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রান্সক্রিপশন",
+        "b": "ট্রান্সলেশন",
+        "c": "রেপ্লিকেশন",
+        "d": "মিউটেশন"
+      },
+      "answer": "a",
+      "explanation": "RNA তৈরির প্রক্রিয়াকে ট্রান্সক্রিপশন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "RNA তৈরির প্রক্রিয়া → ট্রান্সক্রিপশন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_117",
+      "type": "single",
+      "question": "DNA হতে mRNA তৈরির প্রক্রিয়াকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেপ্লিকেশন",
+        "b": "ট্রান্সক্রিপশন",
+        "c": "ট্রান্সলেশন",
+        "d": "রিভার্স-ট্রান্সক্রিপশন"
+      },
+      "answer": "b",
+      "explanation": "DNA হতে mRNA তৈরির প্রক্রিয়াকে ট্রান্সক্রিপশন বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "DNA হতে mRNA তৈরির প্রক্রিয়াকে বলা হয় → ট্রান্সক্রিপশন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_118",
+      "type": "single",
+      "question": "প্রি-mRNA-এর যে অংশে ট্রান্সলেশন হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Introns",
+        "b": "Codons",
+        "c": "Exons",
+        "d": "Operons"
+      },
+      "answer": "c",
+      "explanation": "প্রি-mRNA-এর যে অংশে ট্রান্সলেশন হয় তাকে Exons বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "প্রি mRNA এর যে অংশে ট্রান্সলেশন হয় তাকে বলে → Exons.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_119",
+      "type": "single",
+      "question": "প্রি-mRNA-এর যে অংশে ট্রান্সলেশন হয় না তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Exons",
+        "b": "Cistrons",
+        "c": "Replicons",
+        "d": "Introns"
+      },
+      "answer": "d",
+      "explanation": "প্রি-mRNA-এর যে অংশে ট্রান্সলেশন হয় না তাকে Introns বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "প্রি mRNA এর যে অংশে ট্রান্সলেশন হয় না তাকে বলে → Introns.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_120",
+      "type": "single",
+      "question": "DNA → mRNA → প্রোটিন — এই তথ্যপ্রবাহের প্রক্রিয়াটি কী নামে পরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Central Dogma",
+        "b": "Double Helix",
+        "c": "Fluid Mosaic Model",
+        "d": "Cell Theory"
+      },
+      "answer": "a",
+      "explanation": "DNA → mRNA → প্রোটিন প্রবাহকে Central Dogma বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "DNA → mRNA → প্রোটিনঃ Central Dogma.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_121",
+      "type": "single",
+      "question": "বংশগতির মূল একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউক্লিয়াস",
+        "b": "জিন",
+        "c": "রাইবোসোম",
+        "d": "অপেরন"
+      },
+      "answer": "b",
+      "explanation": "জিন হলো বংশগতির মূল একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "বংশগতির মূল একক → জিন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_122",
+      "type": "single",
+      "question": "মানব জিনোমে যে ৯৮ ভাগ জিন নিষ্ক্রিয় থাকে তাদের কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইনর RNA",
+        "b": "মাইক্রো RNA",
+        "c": "জাঙ্ক DNA",
+        "d": "রাইবোজাইম"
+      },
+      "answer": "c",
+      "explanation": "মানব জিনোমে ৯৮ ভাগ জিনই নিষ্ক্রিয় থাকে, এদের জাঙ্ক DNA (junk DNA) বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "মানব জিনোমে ৯৮ ভাগ জিনই নিষ্ক্রিয় থাকে এদের বলে → জাঙ্ক DNA (junk DNA).",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_123",
+      "type": "single",
+      "question": "জিন মিউটেশনের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেকন",
+        "b": "সিস্ট্রন",
+        "c": "রেপ্লিকন",
+        "d": "মিউটন"
+      },
+      "answer": "d",
+      "explanation": "জিন মিউটেশনের একক হলো মিউটন।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "জিন মিউটেশনের একক → মিউটন। [MAT: 16-17]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_124",
+      "type": "single",
+      "question": "জিন রিকম্বিনেশনের একক নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেকন",
+        "b": "মিউটন",
+        "c": "সিস্ট্রন",
+        "d": "রেপ্লিকন"
+      },
+      "answer": "a",
+      "explanation": "জিন রিকম্বিনেশনের একক হলো রেকন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "জিন রিকম্বিনেশনের একক → রেকন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_125",
+      "type": "single",
+      "question": "জিন কার্যের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিউটন",
+        "b": "সিস্ট্রন",
+        "c": "রেকন",
+        "d": "অপেরন"
+      },
+      "answer": "b",
+      "explanation": "জিন কার্যের একক হলো সিস্ট্রন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "জিন কার্যের একক → সিস্ট্রন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_126",
+      "type": "single",
+      "question": "রেপ্লিকেশনের একককে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিউটন",
+        "b": "রেকন",
+        "c": "রেপ্লিকন",
+        "d": "সিস্ট্রন"
+      },
+      "answer": "c",
+      "explanation": "রেপ্লিকেশনের একক হলো রেপ্লিকন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "রেপ্লিকেশনের একক → রেপ্লিকন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_127",
+      "type": "single",
+      "question": "আদিকোষে জিন প্রকাশের ইউনিট কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিস্ট্রন",
+        "b": "রেপ্লিকন",
+        "c": "নিউক্লিয়োজোম",
+        "d": "অপেরন"
+      },
+      "answer": "d",
+      "explanation": "আদিকোষে জিন প্রকাশের ইউনিট হলো অপেরন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 3,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "আদিকোষে জিন প্রকাশের ইউনিট → অপেরন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_128",
+      "type": "multiple_completion",
+      "question": "অপেরন-এর অংশগুলোর অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. গাঠনিক জিন",
+        "ii. প্রোমোটার/উদ্দীপক জিন",
+        "iii. অপারেটর/চালক জিন ও রেগুলেটর/নিয়ন্ত্রক জিন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "অপেরন-এর ৪টি অংশ হলো গাঠনিক জিন, প্রোমোটার/উদ্দীপক জিন, অপারেটর/চালক জিন এবং রেগুলেটর/নিয়ন্ত্রক জিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "অপেরন-এর অংশ ৪ টি → (i) গাঠনিক জিন; (ii) প্রোমোটার/উদ্দীপক জিন; (iii) অপারেটর/চালক জিন; (iv) রেগুলেটর/ নিয়ন্ত্রক জিন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_129",
+      "type": "single",
+      "question": "মেথিওনিন নির্দেশক সূচনা কোডন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "AUG",
+        "b": "UAA",
+        "c": "UGA",
+        "d": "UGG"
+      },
+      "answer": "a",
+      "explanation": "AUG (মেথিওনিন নির্দেশক) হলো সূচনা কোডন, যা দিয়ে পলিপেপটাইড চেইন শুরু হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "AUG (মেথিওনিন নির্দেশক) দিয়ে চেইন শুরু → সূচনা কোডন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_130",
+      "type": "multiple_completion",
+      "question": "পলিপেপটাইড চেইন শেষকারী সমাপ্তি কোডন হলো—",
+      "statements": [
+        "i. UAA",
+        "ii. AUG",
+        "iii. UAG ও UGA"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "UAA, UAG ও UGA হলো সমাপ্তি কোডন; AUG হলো সূচনা কোডন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "UAA, UAG ও UGA দিয়ে চেইন শেষ হয় → সমাপ্তি কোডন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_131",
+      "type": "single",
+      "question": "ট্রিপটোফেন নির্দেশকারী কোডন নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "AUG",
+        "b": "UAG",
+        "c": "UGG",
+        "d": "UGA"
+      },
+      "answer": "c",
+      "explanation": "ট্রিপটোফেন নির্দেশকারী কোডন হলো UGG।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "ট্রিপটোফেন নির্দেশকারী কোডন → UGG.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_132",
+      "type": "single",
+      "question": "ভ্যালিন অ্যামাইনো অ্যাসিডের জন্য কয়টি কোড রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১টি",
+        "b": "২টি",
+        "c": "৩টি",
+        "d": "৪টি"
+      },
+      "answer": "d",
+      "explanation": "ভ্যালিন অ্যামাইনো অ্যাসিডের জন্য ৪টি কোড রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "ভ্যালিন অ্যামাইনো অ্যাসিডের জন্য কোড রয়েছে → ৪টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_133",
+      "type": "single",
+      "question": "জিনের কোডিং সিকুয়েন্সে একটি অ্যামিনো এসিডের পরিবর্তনের ফলে সৃষ্ট মিউটেশনকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Missense mutation",
+        "b": "Non-sense mutation",
+        "c": "Silent mutation",
+        "d": "Frameshift mutation"
+      },
+      "answer": "a",
+      "explanation": "জিনের কোডিং সিকুয়েন্সে একটি অ্যামিনো এসিডের পরিবর্তনের ফলে সৃষ্ট মিউটেশনকে Missense mutation বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "জিনের কোডিং সিকুয়েন্সে একটি অ্যামিনো এসিডের পরিবর্তনের ফলে সৃষ্ট মিউটেশন → Missense mutation.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_134",
+      "type": "single",
+      "question": "যে মিউটেশনে প্রকৃত স্টপ কোডন আসার আগেই স্টপ কোডন চলে আসে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Missense mutation",
+        "b": "Non-sense mutation",
+        "c": "Silent mutation",
+        "d": "Point mutation"
+      },
+      "answer": "b",
+      "explanation": "যে মিউটেশনে প্রকৃত স্টপ কোডন আসার আগেই স্টপ কোডন চলে আসে তাকে Non-sense mutation বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩৪",
+        "raw_fact": "যে মিউটেশনে প্রকৃত স্টপ কোডন আসার আগেই স্টপ কোডন চলে আসে → Non-sense mutation.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_135",
+      "type": "single",
+      "question": "কত নং ক্রোমোজোমে মিউটেশন ঘটলে লাং ক্যান্সারের ঝুঁকি বাড়ে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২১ নং",
+        "b": "১৩ নং",
+        "c": "১৫ নং",
+        "d": "১৮ নং"
+      },
+      "answer": "c",
+      "explanation": "১৫ নং ক্রোমোজোমে মিউটেশন ঘটলে লাং ক্যান্সারের ঝুঁকি বাড়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩৫",
+        "raw_fact": "যে ক্রোমোজোমে মিউটেশন ঘটলে লাং ক্যান্সারের ঝুঁকি বাড়ে → ১৫ নং।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_136",
+      "type": "single",
+      "question": "মানবগোষ্ঠীর পরস্পরের বৈশিষ্ট্যের পার্থক্য নিচের কোনটি জনিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রোমোসোমাল মিউটেশন",
+        "b": "নন-সেন্স মিউটেশন",
+        "c": "ফ্রেমশিফট মিউটেশন",
+        "d": "পয়েন্ট মিউটেশন"
+      },
+      "answer": "d",
+      "explanation": "মানবগোষ্ঠীর পরস্পরের বৈশিষ্ট্যের পার্থক্য পয়েন্ট মিউটেশন জনিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩৬",
+        "raw_fact": "মানবগোষ্ঠীর পরস্পরের বৈশিষ্ট্যের পার্থক্য → পয়েন্ট মিউটেশন জনিত।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_137",
+      "type": "single",
+      "question": "পয়েন্ট মিউটেশনের জন্য মানুষের বৈশিষ্ট্যের যে বিভিন্নতা দেখা যায় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "SNPs (Single Nucleotide Polymorphism)",
+        "b": "NOR (Nucleolar Organizer Region)",
+        "c": "NP index",
+        "d": "Central Dogma"
+      },
+      "answer": "a",
+      "explanation": "পয়েন্ট মিউটেশনের জন্য মানুষের বৈশিষ্ট্যের যে বিভিন্নতা দেখা যায় তা হলো SNPs (Single Nucleotide Polymorphism)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩৭",
+        "raw_fact": "পয়েন্ট মিউটেশনের জন্য মানুষের বৈশিষ্টের যে বিভিন্নতা দেখা যায় → SNPs (Single Nucleotide Polymorphism).",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_138",
+      "type": "single",
+      "question": "পৃথিবীতে কোষের আবির্ভাব হয় কত বছর আগে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "2.5 বিলিয়ন বছর আগে",
+        "b": "3.5 বিলিয়ন বছর আগে",
+        "c": "4.5 বিলিয়ন বছর আগে",
+        "d": "1.5 বিলিয়ন বছর আগে"
+      },
+      "answer": "b",
+      "explanation": "পৃথিবীতে কোষের আবির্ভাব হয় 3.5 বিলিয়ন বছর আগে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩৮",
+        "raw_fact": "পৃথিবীতে কোষের আবির্ভাব হয় → 3.5 বিলিয়ন বছর আগে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_139",
+      "type": "single",
+      "question": "ইউক্যারিওটিক কোষের আকার প্রোক্যারিওটিক কোষ অপেক্ষা প্রায় কত গুণ বড়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ গুণ",
+        "b": "৫ গুণ",
+        "c": "১০ গুণ",
+        "d": "১০০ গুণ"
+      },
+      "answer": "c",
+      "explanation": "ইউক্যারিওটিক কোষের আকার প্রোক্যারিওটিক কোষ অপেক্ষা প্রায় ১০ গুণ বড়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৩৯",
+        "raw_fact": "ইউক্যারিওটিক কোষের আকার প্রোক্যারিওটিক কোষ অপেক্ষা প্রায় → ১০ গুণ বড়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_140",
+      "type": "single",
+      "question": "নিচের কোন কোষে সিনোসাইটিক গঠন বিদ্যমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আদিকোষে",
+        "b": "সিভকোষে",
+        "c": "শুক্রাণু কোষে",
+        "d": "সিলিয়েট কোষে"
+      },
+      "answer": "d",
+      "explanation": "সিলিয়েট কোষে সিনোসাইটিক গঠন বিদ্যমান থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৪০",
+        "raw_fact": "সিনোসাইটিক গঠন বিদ্যমান → সিলিয়েট কোষে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_141",
+      "type": "single",
+      "question": "প্লাজমামেমব্রেনে প্রায় কত ধরনের এনজাইম থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রায় 30 ধরনের",
+        "b": "প্রায় 10 ধরনের",
+        "c": "প্রায় 50 ধরনের",
+        "d": "প্রায় 20 ধরনের"
+      },
+      "answer": "a",
+      "explanation": "প্লাজমামেমব্রেনে প্রায় 30 ধরনের এনজাইম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৪১",
+        "raw_fact": "প্লাজমামেমব্রেনে এনজাইম থাকে → প্রায় 30 ধরনের।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_142",
+      "type": "single",
+      "question": "প্লাজমামেমব্রেনে সবচেয়ে গুরুত্বপূর্ণ এনজাইম নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাইসোজাইম",
+        "b": "transport ATPases",
+        "c": "স্যাকারেজ",
+        "d": "ফসফোলাইপেজ"
+      },
+      "answer": "b",
+      "explanation": "প্লাজমামেমব্রেনে সবচেয়ে গুরুত্বপূর্ণ এনজাইম হলো transport ATPases।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৪২",
+        "raw_fact": "প্লাজমামেমব্রেনে সবচেয়ে গুরুত্বপূর্ণ হলো → transport ATPases এনজাইম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_143",
+      "type": "multiple_completion",
+      "question": "শ্বেতসার সঞ্চয়কারী অ্যামাইলোপ্লাস্ট উপস্থিত থাকে—",
+      "statements": [
+        "i. আলু (টিউবার)-তে",
+        "ii. বীজপত্রে",
+        "iii. এন্ডোস্পার্মে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "আলু (টিউবার), বীজপত্র ও এন্ডোস্পার্মে শ্বেতসার সঞ্চয়কারী অ্যামাইলোপ্লাস্ট থাকে।",
+      "exam_tags": [
+        "MAT: 10-11"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৪৩",
+        "raw_fact": "আলু (টিউবার), বীজপত্র, এন্ডোস্পার্ম-এ থাকে → অ্যামাইলোপ্লাস্ট (শ্বেতসার সঞ্চয়কারী) [MAT: 10-11]",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_144",
+      "type": "single",
+      "question": "প্রাণিকোষে সেন্ট্রিওল গঠনে সাহায্য করে নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইক্রোফিলামেন্ট",
+        "b": "ইন্টারমিডিয়েট ফিলামেন্ট",
+        "c": "মাইক্রোটিউব্যুলস",
+        "d": "এন্ডোপ্লাজমিক রেটিকুলাম"
+      },
+      "answer": "c",
+      "explanation": "প্রাণিকোষে সেন্ট্রিওল গঠনে সাহায্য করে মাইক্রোটিউব্যুলস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৪৪",
+        "raw_fact": "প্রাণিকোষে সেন্ট্রিওল গঠনে সাহায্য করে → মাইক্রোটিউব্যুলস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_145",
+      "type": "single",
+      "question": "ঝিল্লি প্রোটিন ও সাইটোপ্লাজমীয় প্রোটিনের মধ্যে সংযোগ ঘটায় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইক্রোটিউব্যুলস",
+        "b": "ইন্টারমিডিয়েট ফিলামেন্ট",
+        "c": "রাইবোসোম",
+        "d": "মাইক্রোফিলামেন্ট"
+      },
+      "answer": "d",
+      "explanation": "মাইক্রোফিলামেন্ট ঝিল্লি প্রোটিন ও সাইটোপ্লাজমীয় প্রোটিনের মধ্যে সংযোগ ঘটায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৪৫",
+        "raw_fact": "ঝিল্লি প্রোটিন ও সাইটোপ্লাজমীয় প্রোটিনের মধ্যে সংযোগ ঘটায় → মাইক্রোফিলামেন্ট।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_146",
+      "type": "single",
+      "question": "কোষ বিভাজনে উদ্দীপনা সৃষ্টিতে ভূমিকা রাখে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "NP index",
+        "b": "NOR",
+        "c": "SNPs",
+        "d": "TATA box"
+      },
+      "answer": "a",
+      "explanation": "কোষ বিভাজনে উদ্দীপনা সৃষ্টিতে ভূমিকা রাখে NP index।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৪৬",
+        "raw_fact": "কোষ বিভাজনে উদ্দীপনা সৃষ্টিতে ভূমিকা রাখে → NP index.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_147",
+      "type": "single",
+      "question": "কোষে সর্বপ্রথম আবিষ্কৃত কোষীয় অঙ্গাণু কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইটোকন্ড্রিয়া",
+        "b": "নিউক্লিয়াস",
+        "c": "প্লাস্টিড",
+        "d": "গলগি বডি"
+      },
+      "answer": "b",
+      "explanation": "কোষে সর্বপ্রথম আবিষ্কৃত কোষীয় অঙ্গাণু হলো নিউক্লিয়াস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৪৭",
+        "raw_fact": "কোষে সর্বপ্রথম আবিষ্কৃত কোষীয় অঙ্গাণু হলো → নিউক্লিয়াস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_148",
+      "type": "single",
+      "question": "Escherichia coli ব্যাকটেরিয়ার ওকাজাকি খণ্ডকে কতটি নিউক্লিওটাইড থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "100-200 টি",
+        "b": "500-800 টি",
+        "c": "1000-2000 টি",
+        "d": "3000-4000 টি"
+      },
+      "answer": "c",
+      "explanation": "Escherichia coli ব্যাকটেরিয়ার ওকাজাকি খণ্ডকে 1000-2000 টি নিউক্লিওটাইড থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৪৮",
+        "raw_fact": "Escherichia coli ব্যাকটেরিয়ার ওকাজাকি খণ্ডকে নিউক্লিওটাইড থাকে → 1000-2000 টি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_149",
+      "type": "single",
+      "question": "DNA-এর হেলিক্স সাধারণত কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "A-DNA",
+        "b": "C-DNA",
+        "c": "Z-DNA",
+        "d": "B-DNA"
+      },
+      "answer": "d",
+      "explanation": "DNA-এর হেলিক্স হলো B-DNA ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৪৯",
+        "raw_fact": "DNA এর হেলিক্স → B-DNA ধরনের।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_150",
+      "type": "single",
+      "question": "DNA প্রতিলিপনে প্রুফ রিডিংয়ে ত্রুটির কারণে নিচের কোন রোগটি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোলোরেকটাল ক্যান্সার",
+        "b": "ডাউন সিনড্রোম",
+        "c": "লাং ক্যান্সার",
+        "d": "থ্যালাসেমিয়া"
+      },
+      "answer": "a",
+      "explanation": "প্রুফ রিডিংয়ে ত্রুটির কারণে কোলোরেকটাল ক্যান্সার হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৫০",
+        "raw_fact": "প্রুফ রিডিংয়ে ত্রুটির কারণে যে রোগটি হয় → কোলোরেকটাল ক্যান্সার।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_151",
+      "type": "single",
+      "question": "Goldberg-Hogness box-এর বেস-অনুক্রম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ATGC",
+        "b": "TATA",
+        "c": "CGTA",
+        "d": "GCTA"
+      },
+      "answer": "b",
+      "explanation": "Goldberg-Hogness box-এর বেস-অনুক্রম হলো TATA।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৫১",
+        "raw_fact": "Goldberg-Hogness box এর বেস-অনুক্রম → TATA.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_152",
+      "type": "single",
+      "question": "উর্বর বীজ উৎপাদনে বাধা প্রদান করে নিচের কোন জিন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোমোটার জিন",
+        "b": "অপারেটর জিন",
+        "c": "টারমিনেটর জিন",
+        "d": "রেগুলেটর জিন"
+      },
+      "answer": "c",
+      "explanation": "টারমিনেটর জিন উর্বর বীজ উৎপাদনে বাধা প্রদান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৫২",
+        "raw_fact": "উর্বর বীজ উৎপাদনে বাঁধা প্রদান করে → টারমিনেটর জিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_153",
+      "type": "single",
+      "question": "কোষীয় নির্জীব বস্তু বা Cell inclusions উদ্ভিদকোষে কী নামে পরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Plasmodesmata",
+        "b": "Protoplasm",
+        "c": "Cytoskeleton",
+        "d": "Ergastic substances"
+      },
+      "answer": "d",
+      "explanation": "কোষীয় নির্জীব বস্তু বা Cell inclusions উদ্ভিদকোষে Ergastic substances নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৫৩",
+        "raw_fact": "কোষীয় নির্জীব বস্তু বা Cell inclusions উদ্ভিদকোষে → Ergastic substances নামে পরিচিত।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_154",
+      "type": "multiple_completion",
+      "question": "প্লাজমামেমব্রেনের খাঁজ সৃষ্টির জন্য দায়ী প্রোটিন হলো—",
+      "statements": [
+        "i. অ্যাকটিন",
+        "ii. মায়োসিন",
+        "iii. কেরাটিন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "প্লাজমামেমব্রেনের খাঁজ সৃষ্টির জন্য অ্যাকটিন ও মায়োসিন দায়ী; কেরাটিন হলো ইন্টারমিডিয়েট ফিলামেন্টের উপাদান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৫৪",
+        "raw_fact": "প্লাজমামেমব্রেনের খাঁজ সৃষ্টির জন্য দায়ী → অ্যাকটিন ও মায়োসিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_155",
+      "type": "single",
+      "question": "কোষের কেন্দ্রের দিকে অবস্থিত গলগি বডির অংশকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রান্সফেইস",
+        "b": "সিজফেইস",
+        "c": "সিস্টার্নি",
+        "d": "ভ্যাকুওল"
+      },
+      "answer": "b",
+      "explanation": "কোষের কেন্দ্রের দিকে গলগি বডির অংশকে সিজফেইস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৫৫",
+        "raw_fact": "কোষের কেন্দ্রের দিকে গলগি বডির অংশকে বলে → সিজফেইস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_156",
+      "type": "single",
+      "question": "উদ্ভিদের কোষাভ্যন্তরে যোগাযোগ ও পরিবহনে সাহায্যকারী কোষীয় কঙ্কাল-সূত্রক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইক্রোফিলামেন্ট",
+        "b": "ইন্টারমিডিয়েট ফিলামেন্ট",
+        "c": "মাইক্রোটিউবিউলস",
+        "d": "ক্রোমাটিন তন্তু"
+      },
+      "answer": "c",
+      "explanation": "উদ্ভিদের কোষাভ্যন্তরে যোগাযোগ ও পরিবহনে সাহায্যকারী কোষীয় কঙ্কাল-সূত্রক হলো মাইক্রোটিউবিউলস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৫৬",
+        "raw_fact": "উদ্ভিদের কোষাভ্যন্তরে যোগাযোগ ও পরিবহনে সাহায্যকারী কোষীয় কঙ্কাল-সূত্রক হলো → মাইক্রোটিউবিউলস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_157",
+      "type": "multiple_completion",
+      "question": "প্রোটিন সঞ্চয়কারী অ্যালিউরোপ্লাস্ট নিচের কোনগুলোর বীজে থাকে—",
+      "statements": [
+        "i. ভূট্টা",
+        "ii. মসুর",
+        "iii. মটর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ভূট্টা, মসুর ও মটরের বীজে অ্যালিউরোপ্লাস্ট থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৫৭",
+        "raw_fact": "ভূট্টা, মসুর ও মটরের বীজে থাকে → অ্যালিউরোপ্লাস্ট।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_158",
+      "type": "multiple_completion",
+      "question": "নিচের কোন জীবগুলোতে প্লাস্টিড অনুপস্থিত—",
+      "statements": [
+        "i. ছত্রাক",
+        "ii. ব্যাকটেরিয়া",
+        "iii. নীলাভ-সবুজ শৈবাল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ছত্রাক, ব্যাকটেরিয়া ও নীলাভ-সবুজ শৈবালে প্লাস্টিড অনুপস্থিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৫৮",
+        "raw_fact": "ছত্রাক, ব্যাকটেরিয়া, নীলাভ-সবুজ শৈবালে অনুপস্থিত → প্লাস্টিড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_159",
+      "type": "single",
+      "question": "সাইটোপ্লাজমকে দৃঢ়তা প্রদান করে নিচের কোন অঙ্গাণুটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইক্রোটিউব্যুলস",
+        "b": "লাইসোজোম",
+        "c": "গলগি বডি",
+        "d": "রাইবোসোম"
+      },
+      "answer": "a",
+      "explanation": "মাইক্রোটিউব্যুলস সাইটোপ্লাজমকে দৃঢ়তা প্রদান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৫৯",
+        "raw_fact": "সাইটোপ্লাজমকে দৃঢ়তা প্রদান করে → মাইক্রোটিউব্যুলস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_160",
+      "type": "single",
+      "question": "রাইবোসোম সৃষ্টি করে নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গলগি বডি",
+        "b": "নিউক্লিওলাস",
+        "c": "মাইটোকন্ড্রিয়া",
+        "d": "সেন্ট্রিওল"
+      },
+      "answer": "b",
+      "explanation": "নিউক্লিওলাস রাইবোসোম সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৬০",
+        "raw_fact": "রাইবোসোম সৃষ্টি করে → নিউক্লিওলাস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_161",
+      "type": "multiple_completion",
+      "question": "নিচের কোন কোষগুলোতে নিউক্লিওলাস অনুপস্থিত থাকে—",
+      "statements": [
+        "i. শুক্রাণু",
+        "ii. ভাজক কোষ",
+        "iii. শ্বেতকণিকা ও বিভাজনোত্তর কোষ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "শুক্রাণু, শ্বেতকণিকা ও বিভাজনোত্তর কোষ প্রভৃতিতে নিউক্লিওলাস অনুপস্থিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৬১",
+        "raw_fact": "শুক্রাণু, শ্বেতকণিকা, বিভাজনোত্তর কোষ প্রভৃতিতে অনুপস্থিত → নিউক্লিওলাস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_162",
+      "type": "single",
+      "question": "মানুষের একটি মাত্র কোষে কতটি নিউক্লিওসোম থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3 × 10⁵ টি",
+        "b": "3 × 10⁶ টি",
+        "c": "3 × 10⁷ টি",
+        "d": "3 × 10⁸ টি"
+      },
+      "answer": "c",
+      "explanation": "মানুষের একটি মাত্র কোষে 3 × 10⁷ টি নিউক্লিওসোম থাকে।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৬২",
+        "raw_fact": "মানুষের একটি মাত্র কোষে নিউক্লিওসোম থাকে → 3 × 10⁷ টি। [MAT: 13-14]",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_163",
+      "type": "single",
+      "question": "নিচের কোন ধরনের RNA এনজাইম হিসেবে কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "mRNA",
+        "b": "tRNA",
+        "c": "rRNA",
+        "d": "মাইনর RNA"
+      },
+      "answer": "d",
+      "explanation": "মাইনর RNA এনজাইম হিসেবে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৬৩",
+        "raw_fact": "এনজাইম হিসেবে কাজ করে → মাইনর RNA.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_164",
+      "type": "multiple_completion",
+      "question": "মাইনর RNA-এর অপর নাম হলো—",
+      "statements": [
+        "i. নিউক্লীয় RNA",
+        "ii. Guide RNA",
+        "iii. রাইবোজাইম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মাইনর RNA-এর অপর নাম হলো নিউক্লীয় RNA, Guide RNA ও রাইবোজাইম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৬৪",
+        "raw_fact": "মাইনর RNA এর অপর নাম → নিউক্লীয় RNA/Guide RNA/ রাইবোজাইম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_165",
+      "type": "single",
+      "question": "নিচের কোন অণুতে হেয়ারপিন লুপ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আরএনএ অণুতে",
+        "b": "ডিএনএ অণুতে",
+        "c": "হিস্টোন প্রোটিনে",
+        "d": "সেলুলোজ অণুতে"
+      },
+      "answer": "a",
+      "explanation": "আরএনএ অণুতে হেয়ারপিন লুপ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৬৫",
+        "raw_fact": "হেয়ারপিন লুপ থাকে → আরএনএ অণুতে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_166",
+      "type": "single",
+      "question": "ল্যাক্টোজ অপেরনের গাঠনিক জিন কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ টি",
+        "b": "৩ টি",
+        "c": "৪ টি",
+        "d": "৫ টি"
+      },
+      "answer": "b",
+      "explanation": "ল্যাক্টোজ অপেরনের গাঠনিক জিন ৩ টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৬৬",
+        "raw_fact": "ল্যাক্টোজ অপেরনের গাঠনিক জিন → ৩ টি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_167",
+      "type": "single",
+      "question": "Solanum nigrum উদ্ভিদের সবগুলো ক্রোমোজোম কোন আকৃতির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাব-মেটাসেন্ট্রিক",
+        "b": "অ্যাক্রোসেন্ট্রিক",
+        "c": "মেটাসেন্ট্রিক",
+        "d": "টেলোসেন্ট্রিক"
+      },
+      "answer": "c",
+      "explanation": "Solanum nigrum উদ্ভিদের সবগুলো ক্রোমোজোম মেটাসেন্ট্রিক আকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৬৭",
+        "raw_fact": "Solanum nigrum উদ্ভিদের সবগুলো ক্রোমোজোম → মেটাসেন্ট্রিক আকৃতির।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_168",
+      "type": "single",
+      "question": "মসৃণ এন্ডোপ্লাজমিক জালিকা কোন প্রক্রিয়ায় কোষে অনুপ্রবেশকারী বিভিন্ন বিষাক্ত পদার্থকে নিষ্ক্রিয় করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফসফোরাইলেশন প্রক্রিয়ায়",
+        "b": "অটোলাইসিস প্রক্রিয়ায়",
+        "c": "ফ্যাগোসাইটোসিস প্রক্রিয়ায়",
+        "d": "হাইড্রোক্সাইলেটিং প্রক্রিয়ায়"
+      },
+      "answer": "d",
+      "explanation": "মসৃণ এন্ডোপ্লাজমিক জালিকা হাইড্রোক্সাইলেটিং প্রক্রিয়ায় কোষে অনুপ্রবেশকারী বিভিন্ন বিষাক্ত পদার্থকে নিষ্ক্রিয় করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৬৮",
+        "raw_fact": "মসৃণ এন্ডোপ্লাজমিক জালিকা কোষে অনুপ্রবেশকারী বিভিন্ন বিষাক্ত পদার্থকে নিষ্ক্রিয় করে → হাইড্রোক্সাইলেটিং প্রক্রিয়ায়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_169",
+      "type": "multiple_completion",
+      "question": "ক্রোমোসোমে বিদ্যমান ৫ ধরনের হিস্টোন প্রোটিনের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. H₁, H₂A ও H₂B",
+        "ii. H₃ ও H₄",
+        "iii. H₅ ও H₆"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ক্রোমোসোমে H₁, H₂A, H₂B, H₃ ও H₄ এই ৫ ধরনের হিস্টোন প্রোটিন থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৬৯",
+        "raw_fact": "ক্রোমোসোমে হিস্টোন প্রোটিন থাকে → H₁, H₂A, H₂B, H₃ ও H₄ এ ৫ ধরনের।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_170",
+      "type": "single",
+      "question": "কোনো মানুষের জাইগোটে ২১ নং ক্রোমোসোম তিন সেট থাকলে নিচের কোন রোগটি দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোলোরেকটাল ক্যান্সার",
+        "b": "ডাউন সিনড্রোম",
+        "c": "টার্নার সিনড্রোম",
+        "d": "ক্লাইনফেল্টার সিনড্রোম"
+      },
+      "answer": "b",
+      "explanation": "মানুষের জাইগোটে ২১ নং ক্রোমোসোম তিন সেট থাকলে ডাউন সিনড্রোম দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৭০",
+        "raw_fact": "কোনো মানুষের জাইগোটে ২১ নং ক্রোমোসোম তিন সেট থাকলে তার যে রোগ দেখা যায় → ডাউন সিনড্রোম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_171",
+      "type": "single",
+      "question": "মানুষের অগ্ন্যাশয় (Pancreas) কোষে কতটি রাইবোসোম থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কয়েক শত",
+        "b": "কয়েক হাজার",
+        "c": "কয়েক মিলিয়ন",
+        "d": "কয়েক বিলিয়ন"
+      },
+      "answer": "c",
+      "explanation": "মানুষের অগ্ন্যাশয় (Pancreas) কোষে কয়েক মিলিয়ন রাইবোসোম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৭১",
+        "raw_fact": "মানুষের অগ্ন্যাশয় (Pancreas) কোষে রাইবোসোম থাকে → কয়েক মিলিয়ন।",
+        "section": "আপডেট ইনফো (হাসান স্যার (চতুর্দশ সংস্করণ- ২০২৬))",
+        "author": "হাসান স্যার (চতুর্দশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_172",
+      "type": "multiple_completion",
+      "question": "মাইক্রো RNA-এর বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. ২২ নিউক্লিওটাইড বিশিষ্ট",
+        "ii. অতি ক্ষুদ্র নন-কোডিং",
+        "iii. এক সূত্রক RNA"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মাইক্রো RNA হলো ২২ নিউক্লিওটাইড বিশিষ্ট, অতি ক্ষুদ্র নন-কোডিং এবং এক সূত্রক RNA।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৭২",
+        "raw_fact": "মাইক্রো RNA → (i) ২২ নিউক্লিওটাইড বিশিষ্ট, (ii) অতি ক্ষুদ্র নন-কোডিং, (iii) এক সূত্রক RNA।",
+        "section": "আপডেট ইনফো (হাসান স্যার (চতুর্দশ সংস্করণ- ২০২৬))",
+        "author": "হাসান স্যার (চতুর্দশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_173",
+      "type": "single",
+      "question": "মানব জিনোমে মাইক্রো-RNA-এর জন্য কতটি জিন আছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রায় ৫০০",
+        "b": "প্রায় ১০০০",
+        "c": "প্রায় ২০০০",
+        "d": "প্রায় ১৫০০"
+      },
+      "answer": "d",
+      "explanation": "মানব জিনোমে মাইক্রো-RNA-এর জন্য প্রায় ১৫০০ জিন আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৭৩",
+        "raw_fact": "মানব জিনোমে মাইক্রো-RNA এর জন্য জিন আছে → প্রায় ১৫০০।",
+        "section": "আপডেট ইনফো (হাসান স্যার (চতুর্দশ সংস্করণ- ২০২৬))",
+        "author": "হাসান স্যার (চতুর্দশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_174",
+      "type": "single",
+      "question": "মানব জিনোমে প্রোটিন কোডিং DNA কত শতাংশ নিয়ন্ত্রণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাত্র ১.৫৭%",
+        "b": "মাত্র ৫.৫৭%",
+        "c": "মাত্র ১০.৫%",
+        "d": "মাত্র ১৫.৭%"
+      },
+      "answer": "a",
+      "explanation": "মানব জিনোমে প্রোটিন কোডিং DNA মাত্র ১.৫৭% নিয়ন্ত্রণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৭৪",
+        "raw_fact": "মানব জিনোমে প্রোটিন কোডিং DNA নিয়ন্ত্রণ করে → মাত্র ১.৫৭%।",
+        "section": "আপডেট ইনফো (হাসান স্যার (চতুর্দশ সংস্করণ- ২০২৬))",
+        "author": "হাসান স্যার (চতুর্দশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_175",
+      "type": "single",
+      "question": "Piwi-interacting RNA (pi-RNA) সাধারণত কত নিউক্লিওটাইড লম্বা হয়ে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৫-২০ নিউক্লিওটাইড",
+        "b": "২৪-৩১ নিউক্লিওটাইড",
+        "c": "৩৫-৪২ নিউক্লিওটাইড",
+        "d": "১০-১৪ নিউক্লিওটাইড"
+      },
+      "answer": "b",
+      "explanation": "Piwi-interacting RNA (pi-RNA) সাধারণত ২৪-৩১ নিউক্লিওটাইড লম্বা হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৭৫",
+        "raw_fact": "Piwi-interacting RNA (pi-RNA) → সাধারণত ২৪-৩১ নিউক্লিওটাইড লম্বা হয়ে থাকে।",
+        "section": "আপডেট ইনফো (হাসান স্যার (চতুর্দশ সংস্করণ- ২০২৬))",
+        "author": "হাসান স্যার (চতুর্দশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_176",
+      "type": "single",
+      "question": "DNA নিয়ে গবেষণা করে প্রথম নোবেল পুরস্কার কে পান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রবার্ট হুক",
+        "b": "ভিক্টর অ্যামব্রোস",
+        "c": "ড. জন কেনডু",
+        "d": "কার্ল পি. সোয়ানসন"
+      },
+      "answer": "c",
+      "explanation": "DNA নিয়ে গবেষণা করে প্রথম নোবেল পুরস্কার পান ড. জন কেনডু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৭৬",
+        "raw_fact": "DNA নিয়ে গবেষণা করে প্রথম নোবেল পুরস্কা পান → ড. জন কেনডু।",
+        "section": "আপডেট ইনফো (আজিবুর স্যার (ত্রয়োদশ সংস্করণ- আগস্ট ২০২৬))",
+        "author": "আজিবুর স্যার (ত্রয়োদশ সংস্করণ- আগস্ট ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_177",
+      "type": "single",
+      "question": "মাইক্রো RNA (Micro RNA) প্রায় কত নিউক্লিওটাইড দীর্ঘ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রায় ২৪-৩১ নিউক্লিওটাইড",
+        "b": "প্রায় ১০-১২ নিউক্লিওটাইড",
+        "c": "প্রায় ৩২-৪০ নিউক্লিওটাইড",
+        "d": "প্রায় ২১-২৩ নিউক্লিওটাইড"
+      },
+      "answer": "d",
+      "explanation": "মাইক্রো RNA (Micro RNA) হলো প্রায় ২১-২৩ নিউক্লিওটাইড দীর্ঘ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৭৭",
+        "raw_fact": "মাইক্রো RNA (Micro RNA) হলো → প্রায় ২১-২৩ নিউক্লিওটাইড দীর্ঘ।",
+        "section": "আপডেট ইনফো (আজিবুর স্যার (ত্রয়োদশ সংস্করণ- আগস্ট ২০২৬))",
+        "author": "আজিবুর স্যার (ত্রয়োদশ সংস্করণ- আগস্ট ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_178",
+      "type": "single",
+      "question": "মাইক্রো RNA ও জিন নিয়ন্ত্রণে ভূমিকা আবিষ্কারের জন্য ২০২৪ সালে চিকিৎসাবিজ্ঞানে নোবেল পুরস্কার পান কারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভিক্টর অ্যামব্রোস ও গ্যারি রাভকুন",
+        "b": "ওয়াটসন ও ক্রিক",
+        "c": "সিঙ্গার ও নিকলসন",
+        "d": "গোল্ডবার্গ ও হগনেস"
+      },
+      "answer": "a",
+      "explanation": "মাইক্রো RNA ও জিন নিয়ন্ত্রণে ভূমিকা আবিষ্কারের জন্য ২০২৪ সালে চিকিৎসাবিজ্ঞানে নোবেল পুরস্কার পান ভিক্টর অ্যামব্রোস ও গ্যারি রাভকুন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 4,
+        "book_page": null,
+        "fact_no": "১৭৮",
+        "raw_fact": "মাইক্রো RNA ও জিন নিয়ন্ত্রণে ভূমিকা আবিষ্কারের জন্য ২০২৪ সালে চিকিৎসাবিজ্ঞানে নোবেল পুরস্কার পান → ভিক্টর অ্যামব্রোস ও গ্যারি রাভকুন।",
+        "section": "আপডেট ইনফো (আজিবুর স্যার (ত্রয়োদশ সংস্করণ- আগস্ট ২০২৬))",
+        "author": "আজিবুর স্যার (ত্রয়োদশ সংস্করণ- আগস্ট ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_T01",
+      "type": "single",
+      "question": "মানবদেহের আয়তনের দিক থেকে সবচেয়ে ছোট কোষ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অণুচক্রিকা",
+        "b": "শুক্রাণু",
+        "c": "লোহিত রক্তকণিকা",
+        "d": "নিউরন"
+      },
+      "answer": "b",
+      "explanation": "মানবদেহের আয়তনের দিক থেকে সবচেয়ে ছোট কোষ হলো শুক্রাণু; তবে ক্ষুদ্রতম কোষ হলো অণুচক্রিকা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "মানবদেহের আয়তনের দিক থেকে সবচেয়ে ছোট কোষ → শুক্রাণু; তবে, ক্ষুদ্রতম কোষ → অণুচক্রিকা।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_T02",
+      "type": "multiple_completion",
+      "question": "কোষীয় অঙ্গাণুর কাজের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. সাইটোপ্লাজম কোষের পানির চাপ রক্ষা করে",
+        "ii. কোষ গহ্বর কোষের অভ্যন্তরের pH ও পানির চাপ রক্ষা করে",
+        "iii. সাইটোপ্লাজম কোষের অম্লত্ব ও ক্ষারত্ব নিয়ন্ত্রণ করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "কোষ গহ্বর কোষের অভ্যন্তরের pH ও পানির চাপ রক্ষা করে এবং সাইটোপ্লাজম কোষের অম্লত্ব ও ক্ষারত্ব নিয়ন্ত্রণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "কোষের অভ্যন্তরের pH ও পানির চাপ রক্ষা করে → কোষ গহ্বর; কোষের অম্লত্ব ও ক্ষারত্ব নিয়ন্ত্রণ করে → সাইটোপ্লাজম।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_T03",
+      "type": "single",
+      "question": "সাইটোপ্লাজমস্থ সর্ববৃহৎ অঙ্গাণু নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউক্লিয়াস",
+        "b": "মাইটোকন্ড্রিয়া",
+        "c": "গলগি বডি",
+        "d": "প্লাস্টিড/ক্লোরোপ্লাস্ট"
+      },
+      "answer": "d",
+      "explanation": "নিউক্লিয়াস প্রোটোপ্লাজমের অংশ, সাইটোপ্লাজমের নয়; তাই কোষীয় সর্ববৃহৎ অঙ্গাণু নিউক্লিয়াস হলেও সাইটোপ্লাজমস্থ সর্ববৃহৎ অঙ্গাণু হলো প্লাস্টিড/ক্লোরোপ্লাস্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "নিউক্লিয়াস প্রোটোপ্লাজমের অংশ, সাইটোপ্লাজমের নয়; তাই, কোষীয় সর্ববৃহৎ অঙ্গাণু → নিউক্লিয়াস; সাইটোপ্লাজমস্থ সর্ববৃহৎ অঙ্গাণু → প্লাস্টিড/ক্লোরোপ্লাস্ট।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_T04",
+      "type": "single",
+      "question": "পরিণত উদ্ভিদকোষে প্লাস্টিডের সংখ্যা সাধারণত কতটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৫-৬০ টি",
+        "b": "১০-৪০ টি",
+        "c": "৪০-৬০ টি",
+        "d": "৫-১৫ টি"
+      },
+      "answer": "a",
+      "explanation": "পরিণত উদ্ভিদকোষে প্লাস্টিড থাকে ২৫-৬০ টি; অপরদিকে ক্লোরোপ্লাস্টের সংখ্যা হলো ১০-৪০ টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "পরিণত উদ্ভিদকোষে প্লাস্টিড থাকে → ২৫-৬০ টি; ক্লোরোপ্লাস্ট সংখ্যা → ১০-৪০ টি।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_T05",
+      "type": "single",
+      "question": "নিচের কোন অঙ্গাণুটিকে শক্তি রূপান্তরের অঙ্গাণু বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইটোকন্ড্রিয়া",
+        "b": "ক্লোরোপ্লাস্ট",
+        "c": "রাইবোসোম",
+        "d": "গলগি বডি"
+      },
+      "answer": "b",
+      "explanation": "মাইটোকন্ড্রিয়া হলো শক্তি উৎপাদনের অঙ্গাণু; আর ক্লোরোপ্লাস্ট হলো শক্তি রূপান্তরের অঙ্গাণু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "মাইটোকন্ড্রিয়া → শক্তি উৎপাদনের অঙ্গাণু; ক্লোরোপ্লাস্ট → শক্তি রূপান্তরের অঙ্গাণু।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_T06",
+      "type": "multiple_completion",
+      "question": "জননকোষ গঠনে অঙ্গাণুর ভূমিকার ক্ষেত্রে সঠিক কোনগুলো—",
+      "statements": [
+        "i. গলগি বডি শুক্রাণুর অ্যাক্রোজোম তৈরি করে",
+        "ii. লাইসোজোম শুক্রাণু ও ডিম্বাণু তৈরি করে",
+        "iii. সেন্ট্রিওল শুক্রাণুর লেজ গঠন করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "শুক্রাণুর অ্যাক্রোজোম তৈরি করে গলগি বডি, শুক্রাণু ও ডিম্বাণু তৈরি করে মাইটোকন্ড্রিয়া এবং শুক্রাণুর লেজ গঠন করে সেন্ট্রিওল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "শুক্রাণুর অ্যাক্রোজোম তৈরি → গলগি বডি। তবে, শুক্রাণু ও ডিম্বাণু তৈরি → মাইটোকন্ড্রিয়া। আবার, শুক্রাণুর লেজ গঠন → সেন্ট্রিওল।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_T07",
+      "type": "multiple_completion",
+      "question": "কোষ বিভাজনে ক্রোমোসোমের চলনে অঙ্গাণুর ভূমিকার ক্ষেত্রে সঠিক—",
+      "statements": [
+        "i. সেন্ট্রিওল মাকুতন্তু গঠন করে ক্রোমোসোমের প্রান্তীয় গমনে সহায়তা করে",
+        "ii. মাইক্রোটিউব্যুলস/অণুনালিকা কোষ বিভাজনের সময় ক্রোমোসোমের বিপরীত মেরুতে চলতে সাহায্য করে",
+        "iii. রাইবোসোম মাকুতন্তু গঠন করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সেন্ট্রিওল মাকুতন্তু গঠন করে ক্রোমোসোমের প্রান্তীয় গমনে সহায়তা করে এবং মাইক্রোটিউব্যুলস/অণুনালিকা ক্রোমোসোমের বিপরীত মেরুতে চলতে সাহায্য করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "মাকুতন্তু গঠন করে ক্রোমোসোমের প্রান্তীয় গমনে সহায়তা করে → সেন্ট্রিওল; কোষ বিভাজনের সময় ক্রোমোসোমের বিপরীত মেরুতে চলতে সাহায্য করে → মাইক্রোটিউব্যুলস/অণুনালিকা।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_T08",
+      "type": "single",
+      "question": "ফ্ল্যাজেলা ও সিলিয়ার বিচলনে সাহায্য করে নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেন্ট্রিওল",
+        "b": "লাইসোজোম",
+        "c": "মাইক্রোটিউব্যুলস",
+        "d": "ইন্টারমিডিয়েট ফিলামেন্ট"
+      },
+      "answer": "c",
+      "explanation": "সিলিয়া এবং ফ্ল্যাজেলার সৃষ্টি করে সেন্ট্রিওল; কিন্তু ফ্ল্যাজেলা ও সিলিয়ার বিচলনে সাহায্য করে মাইক্রোটিউব্যুলস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "T-08",
+        "raw_fact": "সিলিয়া এবং ফ্ল্যাজেলার সৃষ্টি করে → সেন্ট্রিওল; ফ্ল্যাজেলা, সিলিয়ার বিচলনে সাহায্য করে → মাইক্রোটিউব্যুলস।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_T09",
+      "type": "multiple_completion",
+      "question": "অঙ্গাণুর গাঠনিক উপাদানের ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. সিস্টার্নি + ভেসিকল + ভ্যাকুওল = এন্ডোপ্লাজমিক রেটিকুলাম",
+        "ii. সিস্টার্নি + ভেসিকল + টিউবিউল = এন্ডোপ্লাজমিক রেটিকুলাম",
+        "iii. সিস্টার্নি + ভেসিকল + ভ্যাকুওল = গলগি বডি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সিস্টার্নি + ভেসিকল + টিউবিউল নিয়ে এন্ডোপ্লাজমিক রেটিকুলাম এবং সিস্টার্নি + ভেসিকল + ভ্যাকুওল নিয়ে গলগি বডি গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "T-09",
+        "raw_fact": "সিস্টার্নি + ভেসিকল + টিউবিউল = এন্ডোপ্লাজমিক রেটিকুলাম; সিস্টার্নি + ভেসিকল + ভ্যাকুওল = গলগি বডি।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_T10",
+      "type": "multiple_completion",
+      "question": "বংশগতির ভিত্তির ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. DNA হলো বংশগতির রাসায়নিক বা আণবিক ভিত্তি ও পরিবৃত্তির ভিত্তি",
+        "ii. ক্রোমোসোম হলো বংশগতির Biochemical ভিত্তি",
+        "iii. জেনেটিক কোড হলো বংশগতির Biochemical ভিত্তি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "DNA হলো বংশগতির রাসায়নিক/আণবিক ও পরিবৃত্তির ভিত্তি, ক্রোমোসোম বংশগতির ভৌত ভিত্তি (উভয়ই বংশগতির ধারক ও বাহক) এবং জেনেটিক কোড হলো বংশগতির Biochemical ভিত্তি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "T-10",
+        "raw_fact": "DNA → বংশগতির রাসায়নিক বা আণবিক ভিত্তি, পরিবৃত্তির ভিত্তি, ক্রোমোসোম → বংশগতির ভৌত ভিত্তি; আবার উভয়ই বংশগতির ধারক ও বাহক। অপরদিকে, জেনেটিক কোড → বংশগতির Biochemical ভিত্তি।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch01_T11",
+      "type": "single",
+      "question": "নিচের কোনটিকে মাস্টার ব্লু-প্রিন্ট বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "RNA",
+        "b": "জিন",
+        "c": "প্রোটিন",
+        "d": "জিনোম"
+      },
+      "answer": "d",
+      "explanation": "জিনোমকে মাস্টার ব্লু-প্রিন্ট, RNA-কে প্রোটিন তৈরির ব্লু-প্রিন্ট এবং জিনকে জীবনের ব্লু-প্রিন্ট বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "T-11",
+        "raw_fact": "জিনোম → মাস্টার ব্লু-প্রিন্ট, RNA → প্রোটিন তৈরির ব্লু-প্রিন্ট, জিন → জীবনের ব্লু-প্রিন্ট।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
       }
     }
   ]

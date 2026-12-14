@@ -1,0 +1,3787 @@
+{
+  "chapter_id": "botany_ch02",
+  "subject_id": "biology",
+  "subject_name": "জীববিজ্ঞান",
+  "paper": "উদ্ভিদবিজ্ঞান",
+  "chapter_no": 2,
+  "chapter_title": "কোষ বিভাজন",
+  "reference_book": "হাসান স্যার",
+  "questions": [
+    {
+      "id": "biology_botany_ch02_01",
+      "type": "single",
+      "question": "কোষ বিভাজন সর্বপ্রথম কোন প্রাণীতে লক্ষ্য করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সামুদ্রিক স্যালামান্ডার",
+        "b": "পরজীবী গোলকৃমি",
+        "c": "মিঠাপানির হাইড্রা",
+        "d": "সামুদ্রিক তারা মাছ"
+      },
+      "answer": "a",
+      "explanation": "কোষ বিভাজন সর্বপ্রথম সামুদ্রিক স্যালামান্ডার-এ লক্ষ্য করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "কোষ বিভাজন সর্বপ্রথম লক্ষ্য করা হয় → সামুদ্রিক স্যালামান্ডার-এ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_02",
+      "type": "single",
+      "question": "কোষ বিভাজন আবিষ্কার করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শ্লাইখার",
+        "b": "ওয়াল্টার ফ্লেমিং",
+        "c": "বোভেরী",
+        "d": "হুইটম্যান"
+      },
+      "answer": "b",
+      "explanation": "কোষ বিভাজন আবিষ্কার করেন ওয়াল্টার ফ্লেমিং।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "কোষ বিভাজন আবিষ্কার করেন → ওয়াল্টার ফ্লেমিং।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_03",
+      "type": "single",
+      "question": "কোষ বিভাজনের পদ্ধতি কয় প্রকার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ প্রকার",
+        "b": "৪ প্রকার",
+        "c": "৩ প্রকার",
+        "d": "৫ প্রকার"
+      },
+      "answer": "c",
+      "explanation": "কোষ বিভাজনের পদ্ধতি ৩ প্রকার (অ্যামাইটোসিস, মাইটোসিস ও মায়োসিস)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "কোষ বিভাজনের পদ্ধতি → ৩ প্রকার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_04",
+      "type": "multiple_completion",
+      "question": "যে সকল কোষ বিভাজিত হয় না—",
+      "statements": [
+        "i. RBC",
+        "ii. Neuron",
+        "iii. পেশিকোষ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "RBC, Neuron ও পেশিকোষ বিভাজিত হয় না।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "যে সকল কোষ বিভাজিত হয় না → RBC, Neuron, পেশিকোষ। [DAT: 21-22]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_05",
+      "type": "single",
+      "question": "লোহিত রক্তকোষের পুনরুৎপাদন কোন প্রক্রিয়ায় হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যামাইটোসিস",
+        "b": "মায়োসিস",
+        "c": "মাইটোসিস",
+        "d": "মুক্ত নিউক্লিয়ার বিভাজন"
+      },
+      "answer": "c",
+      "explanation": "লোহিত রক্তকোষের পুনরুৎপাদন মাইটোসিস প্রক্রিয়ায় হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "লোহিত রক্তকোষের পুনরুৎপাদন হয় → মাইটোসিস প্রক্রিয়ায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_06",
+      "type": "single",
+      "question": "অ্যামাইটোসিস কোষ বিভাজনকে কী ধরনের কোষ বিভাজন বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রত্যক্ষ কোষ বিভাজন",
+        "b": "সমীকরণিক কোষ বিভাজন",
+        "c": "হ্রাসমূলক কোষ বিভাজন",
+        "d": "মুক্ত নিউক্লিয়ার বিভাজন"
+      },
+      "answer": "a",
+      "explanation": "অ্যামাইটোসিস কোষ বিভাজন হলো প্রত্যক্ষ কোষ বিভাজন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "অ্যামাইটোসিস কোষ বিভাজন → প্রত্যক্ষ কোষ বিভাজন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_07",
+      "type": "single",
+      "question": "কোনো প্রকার জটিলতা ছাড়া মাতৃকোষের সরাসরি বিভাজন ঘটে কোন প্রক্রিয়ায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইটোসিস",
+        "b": "মায়োসিস",
+        "c": "ক্যারিওকাইনেসিস",
+        "d": "অ্যামাইটোসিস"
+      },
+      "answer": "d",
+      "explanation": "কোনো প্রকার জটিলতা ছাড়া মাতৃকোষের সরাসরি বিভাজন ঘটে অ্যামাইটোসিস প্রক্রিয়ায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "কোনো প্রকার জটিলতা ছাড়া মাতৃকোষের সরাসরি বিভাজন ঘটে → অ্যামাইটোসিস প্রক্রিয়ায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_08",
+      "type": "single",
+      "question": "কোষচক্র প্রস্তাব করেন কোন বিজ্ঞানীদ্বয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ককরাম ও ম্যাক-কলে",
+        "b": "Howard & Pelc",
+        "c": "ফ্লেমিং ও শ্লাইখার",
+        "d": "বোভেরী ও হুইটম্যান"
+      },
+      "answer": "b",
+      "explanation": "Howard & Pelc কোষচক্র প্রস্তাব করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "কোষচক্র প্রস্তাব করেন → Howard & Pelc.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_09",
+      "type": "single",
+      "question": "একটি সম্পূর্ণ কোষ চক্রে পর্যায়ক্রমে কয়টি দশা বিদ্যমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২টি",
+        "b": "৩টি",
+        "c": "৪টি",
+        "d": "৫টি"
+      },
+      "answer": "c",
+      "explanation": "একটি সম্পূর্ণ কোষ চক্রে পর্যায়ক্রমে ৪টি দশা বিদ্যমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "একটি সম্পূর্ণ কোষ চক্রে পর্যায়ক্রমে → ৪টি দশা বিদ্যমান।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_10",
+      "type": "single",
+      "question": "কোষচক্রের সঠিক পর্যায়ক্রম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "G₁ → G₂ → S → M",
+        "b": "S → G₁ → G₂ → M",
+        "c": "G₁ → S → M → G₂",
+        "d": "G₁ → S → G₂ → M"
+      },
+      "answer": "d",
+      "explanation": "কোষচক্রের পর্যায়ক্রম হলো G₁ → S → G₂ → M।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "কোষচক্রের পর্যায়ক্রম → G₁ → S → G₂ → M.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_11",
+      "type": "single",
+      "question": "Interphase পর্যায়ের নিউক্লিয়াসকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিপাকীয় নিউক্লিয়াস",
+        "b": "অপত্য নিউক্লিয়াস",
+        "c": "বিভাজনক্ষম নিউক্লিয়াস",
+        "d": "হ্যাপ্লয়েড নিউক্লিয়াস"
+      },
+      "answer": "a",
+      "explanation": "Interphase পর্যায়ের নিউক্লিয়াসকে বিপাকীয় নিউক্লিয়াস বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "Interphase পর্যায়ের নিউক্লিয়াসকে বলে → বিপাকীয় নিউক্লিয়াস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_12",
+      "type": "single",
+      "question": "একটি কোষ পর পর দু'বার বিভক্ত হবার মধ্যবর্তী পর্যায়কে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইন্টারকাইনেসিস",
+        "b": "ইন্টারফেজ",
+        "c": "প্রোফেজ",
+        "d": "সাইটোকাইনেসিস"
+      },
+      "answer": "b",
+      "explanation": "একটি কোষ পর পর দু'বার বিভক্ত হবার মধ্যবর্তী পর্যায়কে ইন্টারফেজ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "একটি কোষ পর পর দু'বার বিভক্ত হবার মধ্যবর্তী পর্যায়কে বলা হয় → ইন্টারফেজ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_13",
+      "type": "single",
+      "question": "কোষচক্রের কোন পর্যায়ে DNA এর প্রতিলিপি সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোফেজ",
+        "b": "মেটাফেজ",
+        "c": "ইন্টারফেজ",
+        "d": "অ্যানাফেজ"
+      },
+      "answer": "c",
+      "explanation": "কোষচক্রের ইন্টারফেজ পর্যায়ে DNA এর প্রতিলিপি সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "কোষচক্রের যে পর্যায়ে DNA এর প্রতিলিপি সৃষ্টি হয় → ইন্টারফেজ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_14",
+      "type": "multiple_completion",
+      "question": "কোষচক্রের G₁ ফেজে ঘটে—",
+      "statements": [
+        "i. সাইক্লিন তৈরি",
+        "ii. cdk ফসফোরাইলেশন",
+        "iii. DNA সংশ্লেষণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সাইক্লিন তৈরি ও cdk ফসফোরাইলেশন G₁ ফেজে ঘটে; আর DNA সংশ্লেষণ ঘটে S দশায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "সাইক্লিন তৈরি ও cdk ফসফোরাইলেশন ঘটে → G₁ ফেজ-এ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_15",
+      "type": "single",
+      "question": "কোষ চক্রের কোন দশায় DNA সংশ্লেষণ ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "G₁ দশায়",
+        "b": "G₂ দশায়",
+        "c": "M দশায়",
+        "d": "S দশায়"
+      },
+      "answer": "d",
+      "explanation": "কোষ চক্রের S দশায় DNA সংশ্লেষণ ঘটে।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "কোষ চক্রের যে দশায় DNA সংশ্লেষণ ঘটে → S দশায়। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_16",
+      "type": "single",
+      "question": "ইরাইথ্রোপোয়েটিন উৎপাদন করে কোন অঙ্গ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃক্ক",
+        "b": "যকৃত",
+        "c": "অস্থিমজ্জা",
+        "d": "প্লীহা"
+      },
+      "answer": "a",
+      "explanation": "বৃক্ক ইরাইথ্রোপোয়েটিন উৎপাদন করে।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "ইরাইথ্রোপোয়েটিন উৎপাদন করে → বৃক্ক। [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_17",
+      "type": "single",
+      "question": "জেনেটিকভাবে নিয়ন্ত্রিত কোষের মৃত্যুকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ন্যাক্রোসিস (Necrosis)",
+        "b": "অ্যাপোপটসিস (Apoptosis)",
+        "c": "মেটাস্টেসিস (Metastasis)",
+        "d": "অনকোজেনেসিস (Oncogenesis)"
+      },
+      "answer": "b",
+      "explanation": "জেনেটিকভাবে নিয়ন্ত্রিত কোষের মৃত্যুকে অ্যাপোপটসিস (Apoptosis) বলে।",
+      "exam_tags": [
+        "MAT: 24-25",
+        "MAT: 17-18",
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "জেনেটিকভাবে নিয়ন্ত্রিত কোষের মৃত্যুকে বলে → অ্যাপোপটসিস (Apoptosis). [MAT: 24-25, 17-18; DAT: 19-20]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_18",
+      "type": "single",
+      "question": "মাইটোসিস কোষ বিভাজন সর্বপ্রথম দেখতে পান কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ওয়াল্টার ফ্লেমিং",
+        "b": "হুইটম্যান",
+        "c": "শ্লাইখার",
+        "d": "বোভেরী"
+      },
+      "answer": "c",
+      "explanation": "মাইটোসিস কোষ বিভাজন সর্বপ্রথম দেখতে পান শ্লাইখার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "মাইটোসিস কোষ বিভাজন সর্বপ্রথম দেখতে পান → শ্লাইখার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_19",
+      "type": "single",
+      "question": "শ্লাইখার Mitosis বিভাজনের কী নাম দেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইটোকাইনেসিস",
+        "b": "মেটাকাইনেসিস",
+        "c": "ইন্টারকাইনেসিস",
+        "d": "ক্যারিওকাইনেসিস"
+      },
+      "answer": "d",
+      "explanation": "শ্লাইখার Mitosis বিভাজনের নাম দেন ক্যারিওকাইনেসিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "শ্লাইখার Mitosis বিভাজনের নাম দেন → ক্যারিওকাইনেসিস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_20",
+      "type": "single",
+      "question": "মাকুতন্তুর সাথে ক্রোমোসোমকে সংযুক্ত করে কোন অংশ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেন্ট্রোমিয়ার",
+        "b": "সেন্ট্রিওল",
+        "c": "ক্রোমাটিড",
+        "d": "ক্রোমোমিয়ার"
+      },
+      "answer": "a",
+      "explanation": "সেন্ট্রোমিয়ার মাকুতন্তুর সাথে ক্রোমোসোমকে সংযুক্ত করে।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "মাকুতন্তুর সাথে ক্রোমোসোমকে সংযুক্ত করে → সেন্ট্রোমিয়ার। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_21",
+      "type": "multiple_completion",
+      "question": "মাইটোটিক মেটাফেজে ক্রোমোসোমে ঘটে—",
+      "statements": [
+        "i. মেটাকাইনেসিস",
+        "ii. কনডেনসেশন",
+        "iii. জলযোজন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "মাইটোটিক মেটাফেজে ক্রোমোসোমে মেটাকাইনেসিস ও কনডেনসেশন ঘটে; জলযোজন ঘটে টেলোফেজ দশায়।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "ক্রোমোসোমে মেটাকাইনেসিস ও কনডেনসেশন ঘটে → মাইটোটিক মেটাফেজে। [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_22",
+      "type": "single",
+      "question": "মানবদেহের ক্ষত নিরাময়ে কোন প্রক্রিয়াটি অপরিহার্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যামাইটোসিস (amitosis)",
+        "b": "মাইটোসিস (mitosis)",
+        "c": "মায়োসিস (meiosis)",
+        "d": "সিন্যাপসিস (synapsis)"
+      },
+      "answer": "b",
+      "explanation": "মানবদেহের ক্ষত নিরাময়ে মাইটোসিস (mitosis) অপরিহার্য।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "মানবদেহের ক্ষত নিরাময়ে কোনটি অপরিহার্য → মাইটোসিস (mitosis). [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_23",
+      "type": "single",
+      "question": "নিউক্লিয়াসের বিভাজন হয় কোন প্রক্রিয়ায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cytokinesis",
+        "b": "Interkinesis",
+        "c": "Karyokinesis",
+        "d": "Diakinesis"
+      },
+      "answer": "c",
+      "explanation": "নিউক্লিয়াসের বিভাজন হয় Karyokinesis প্রক্রিয়ায়।",
+      "exam_tags": [
+        "MAT: 19-20",
+        "DAT: 21-22",
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "নিউক্লিয়াসের বিভাজন হয় → Karyokinesis প্রক্রিয়ায়। [MAT: 19-20; DAT: 21-22, 20-21]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_24",
+      "type": "single",
+      "question": "মাইটোসিস কোষ বিভাজনের কোন পর্যায়ে প্রতিটি ক্রোমাটিড একটি অপত্য ক্রোমোজোমে পরিণত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Prophase",
+        "b": "Pro-metaphase",
+        "c": "Metaphase",
+        "d": "Anaphase"
+      },
+      "answer": "d",
+      "explanation": "মাইটোসিস কোষ বিভাজনের Anaphase পর্যায়ে প্রতিটি ক্রোমাটিড একটি অপত্য ক্রোমোজোমে পরিণত হয়।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "মাইটোসিস কোষ বিভাজনের যে পর্যায়ে প্রতিটি ক্রোমাটিড একটি অপত্য ক্রোমোজোমে পরিণত হয় → Anaphase. [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_25",
+      "type": "single",
+      "question": "মাইটোসিস কোষ বিভাজনের সময় স্পিন্ডল যন্ত্রের বিষুবীয় অঞ্চলে ক্রোমোজোমের বিন্যস্ত হওয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেটাকাইনেসিস",
+        "b": "ক্যারিওকাইনেসিস",
+        "c": "সাইটোকাইনেসিস",
+        "d": "কনডেনসেশন"
+      },
+      "answer": "a",
+      "explanation": "মাইটোসিস কোষ বিভাজনের সময় স্পিন্ডল যন্ত্রের বিষুবীয় অঞ্চলে ক্রোমোজোমের বিন্যস্ত হওয়াকে মেটাকাইনেসিস বলে।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "মাইটোসিস কোষ বিভাজনের সময় স্পিন্ডল যন্ত্রের বিষুবীয় অঞ্চলে ক্রোমোজোমের বিন্যস্ত হওয়াকে বলে → মেটাকাইনেসিস। [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_26",
+      "type": "single",
+      "question": "মাইটোসিসের কোন ধাপে নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাসের বিলুপ্তি ঘটতে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেটাফেজ",
+        "b": "প্রোফেজ",
+        "c": "অ্যানাফেজ",
+        "d": "টেলোফেজ"
+      },
+      "answer": "b",
+      "explanation": "মাইটোসিসের প্রোফেজ ধাপে নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাসের বিলুপ্তি ঘটতে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "মাইটোসিসের যে ধাপে নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাসের বিলুপ্তি ঘটতে থাকে → প্রোফেজ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_27",
+      "type": "single",
+      "question": "মাইটোসিস কোষ বিভাজনে স্পিন্ডল যন্ত্রের সৃষ্টি হয় কোন ধাপে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোফেজ",
+        "b": "মেটাফেজ",
+        "c": "প্রো-মেটাফেজ",
+        "d": "অ্যানাফেজ"
+      },
+      "answer": "c",
+      "explanation": "মাইটোসিস কোষ বিভাজনে স্পিন্ডল যন্ত্রের সৃষ্টি হয় প্রো-মেটাফেজ ধাপে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "মাইটোসিস কোষ বিভাজনে স্পিন্ডল যন্ত্রের সৃষ্টি হয় → প্রো-মেটাফেজ ধাপে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_28",
+      "type": "single",
+      "question": "মাইটোসিস কোষ বিভাজনে কোষ প্লেটের সূচনা ঘটে কোন পর্যায়ে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোফেজ",
+        "b": "মেটাফেজ",
+        "c": "অ্যানাফেজ",
+        "d": "টেলোফেজ"
+      },
+      "answer": "d",
+      "explanation": "মাইটোসিস কোষ বিভাজনে কোষ প্লেটের সূচনা ঘটে টেলোফেজ পর্যায়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "মাইটোসিস কোষ বিভাজনে কোষ প্লেটের সূচনা ঘটে → টেলোফেজ পর্যায়ে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_29",
+      "type": "single",
+      "question": "2n = 8 হলে মাইটোসিস মেটাফেজ দশায় মোট কয়টি ক্রোমাটিড দেখা যাবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬ টি",
+        "b": "৮ টি",
+        "c": "৪ টি",
+        "d": "৩২ টি"
+      },
+      "answer": "a",
+      "explanation": "2n = 8 হলে প্রতিটি ক্রোমোসোমে ২টি করে ক্রোমাটিড থাকায় মাইটোসিস মেটাফেজ দশায় মোট ১৬ টি ক্রোমাটিড দেখা যাবে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "2n = 8 হলে মাইটোসিস মেটাফেজ দশায় মোট ক্রোমাটিড দেখা যাবে → ১৬ টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_30",
+      "type": "single",
+      "question": "ক্রোমোসোমের খাটো ও মোটা হওয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেটাকাইনেসিস",
+        "b": "কনডেনসেশন",
+        "c": "সিন্যাপসিস",
+        "d": "প্রান্তীয়করণ"
+      },
+      "answer": "b",
+      "explanation": "ক্রোমোসোমের খাটো ও মোটা হওয়াকে কনডেনসেশন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "ক্রোমোসোমের খাটো ও মোটা হওয়াকে বলে → কনডেনসেশন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_31",
+      "type": "single",
+      "question": "কোষপ্লেট তৈরি হয় কোন পর্যায়ে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যারিওকাইনেসিস",
+        "b": "ইন্টারকাইনেসিস",
+        "c": "সাইটোকাইনেসিস",
+        "d": "ডায়াকাইনেসিস"
+      },
+      "answer": "c",
+      "explanation": "কোষপ্লেট তৈরি হয় সাইটোকাইনেসিস পর্যায়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "কোষপ্লেট তৈরি হয় → সাইটোকাইনেসিস পর্যায়ে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_32",
+      "type": "single",
+      "question": "কোন কোষ বিভাজনকে সমীকরণিক বিভাজন বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যামাইটোসিস",
+        "b": "মায়োসিস-১",
+        "c": "মুক্ত নিউক্লিয়ার বিভাজন",
+        "d": "মাইটোসিস"
+      },
+      "answer": "d",
+      "explanation": "মাইটোসিস কোষ বিভাজনকে সমীকরণিক বিভাজন বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "সমীকরণিক বিভাজন বলা হয় → মাইটোসিস কোষ বিভাজনকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_33",
+      "type": "single",
+      "question": "মাইটোসিস কোষ বিভাজনের সবচেয়ে দীর্ঘস্থায়ী পর্যায় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোফেজ",
+        "b": "প্রো-মেটাফেজ",
+        "c": "মেটাফেজ",
+        "d": "টেলোফেজ"
+      },
+      "answer": "a",
+      "explanation": "মাইটোসিস কোষ বিভাজনের সবচেয়ে দীর্ঘস্থায়ী পর্যায় হলো প্রোফেজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "মাইটোসিস কোষ বিভাজনের সবচেয়ে দীর্ঘস্থায়ী পর্যায় → প্রোফেজ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_34",
+      "type": "single",
+      "question": "মাইটোসিসের কোন ধাপে নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাসের বিলুপ্তি ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোফেজ",
+        "b": "প্রো-মেটাফেজ",
+        "c": "অ্যানাফেজ",
+        "d": "টেলোফেজ"
+      },
+      "answer": "b",
+      "explanation": "মাইটোসিসের প্রো-মেটাফেজ ধাপে নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাসের বিলুপ্তি ঘটে।",
+      "exam_tags": [
+        "DAT: 09-08"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 5,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "মাইটোসিসের যে ধাপে নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাসের বিলুপ্তি ঘটে → প্রো-মেটাফেজ। [DAT: 09-08]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_35",
+      "type": "single",
+      "question": "মাইটোসিসের কোন ধাপে নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাস সম্পূর্ণ বিলুপ্ত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোফেজ",
+        "b": "প্রো-মেটাফেজ",
+        "c": "মেটাফেজ",
+        "d": "টেলোফেজ"
+      },
+      "answer": "c",
+      "explanation": "মাইটোসিসের মেটাফেজ ধাপে নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাস সম্পূর্ণ বিলুপ্ত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "মাইটোসিসের যে ধাপে নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাস সম্পূর্ণ বিলুপ্ত থাকে → মেটাফেজ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_36",
+      "type": "single",
+      "question": "কোষ বিভাজনের কোন পর্যায়ে ক্রোমোসোমগুলো বিষুবীয় অঞ্চলে অবস্থান করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোফেজ",
+        "b": "প্রো-মেটাফেজ",
+        "c": "অ্যানাফেজ",
+        "d": "মেটাফেজ"
+      },
+      "answer": "d",
+      "explanation": "কোষ বিভাজনের মেটাফেজ পর্যায়ে ক্রোমোসোমগুলো বিষুবীয় অঞ্চলে অবস্থান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "কোষ বিভাজনের যে পর্যায়ে ক্রোমোসোমগুলো বিষুবীয় অঞ্চলে অবস্থান করে → মেটাফেজ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_37",
+      "type": "single",
+      "question": "ক্রোমোসোমাল নৃত্য কোন দশায় দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রো-মেটাফেজ",
+        "b": "প্রোফেজ",
+        "c": "মেটাফেজ",
+        "d": "অ্যানাফেজ"
+      },
+      "answer": "a",
+      "explanation": "ক্রোমোসোমাল নৃত্য প্রো-মেটাফেজ দশায় দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "ক্রোমোসোমাল নৃত্য দেখা যায় → প্রো-মেটাফেজ দশায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_38",
+      "type": "single",
+      "question": "কোন দশায় ক্রোমোসোম গতিপ্রাপ্ত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রো-মেটাফেজ",
+        "b": "অ্যানাফেজ",
+        "c": "মেটাফেজ",
+        "d": "টেলোফেজ"
+      },
+      "answer": "b",
+      "explanation": "অ্যানাফেজ দশায় ক্রোমোসোম গতিপ্রাপ্ত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "ক্রোমোসোম গতিপ্রাপ্ত হয় → অ্যানাফেজ দশায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_39",
+      "type": "single",
+      "question": "মাইটোসিস কোষ বিভাজনের \"গতি পর্যায়\" নামে পরিচিত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোফেজ",
+        "b": "মেটাফেজ",
+        "c": "অ্যানাফেজ",
+        "d": "টেলোফেজ"
+      },
+      "answer": "c",
+      "explanation": "মাইটোসিস কোষ বিভাজনের \"গতি পর্যায়\" নামে পরিচিত অ্যানাফেজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "মাইটোসিস কোষ বিভাজনের \"গতি পর্যায়\" নামে পরিচিত → অ্যানাফেজ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_40",
+      "type": "single",
+      "question": "ক্রোমোসোমগুলো মেরুর কাছাকাছি পৌঁছালে কোন পর্যায়ের সমাপ্তি ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রো-মেটাফেজ",
+        "b": "মেটাফেজ",
+        "c": "টেলোফেজ",
+        "d": "অ্যানাফেজ"
+      },
+      "answer": "d",
+      "explanation": "ক্রোমোসোমগুলো মেরুর কাছাকাছি পৌঁছালে অ্যানাফেজ পর্যায়ের সমাপ্তি ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "ক্রোমোসোমগুলো মেরুর কাছাকাছি পৌঁছালে সমাপ্তি ঘটে → অ্যানাফেজ পর্যায়ের।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_41",
+      "type": "single",
+      "question": "মাইটোসিস বিভাজনে জলযোজন ঘটে কোন দশায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টেলোফেজ",
+        "b": "প্রোফেজ",
+        "c": "মেটাফেজ",
+        "d": "অ্যানাফেজ"
+      },
+      "answer": "a",
+      "explanation": "মাইটোসিস বিভাজনে টেলোফেজ দশায় জলযোজন ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "মাইটোসিস বিভাজনে জলযোজন ঘটে → টেলোফেজ দশায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_42",
+      "type": "single",
+      "question": "মাইটোসিস বিভাজনে স্পিন্ডল তন্তু সৃষ্টির সূচনা হয় কখন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোফেজের শুরুতে",
+        "b": "প্রোফেজের শেষে",
+        "c": "মেটাফেজের শুরুতে",
+        "d": "অ্যানাফেজের শেষে"
+      },
+      "answer": "b",
+      "explanation": "মাইটোসিস বিভাজনে স্পিন্ডল তন্তু সৃষ্টির সূচনা হয় প্রোফেজের শেষে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "মাইটোসিস বিভাজনে স্পিন্ডল তন্তু সৃষ্টির সূচনা হয় → প্রোফেজের শেষে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_43",
+      "type": "single",
+      "question": "ক্রোমোসোমের মেরুমুখী চলন ঘটে কোন দশায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রো-মেটাফেজ",
+        "b": "মেটাফেজ",
+        "c": "অ্যানাফেজ",
+        "d": "টেলোফেজ"
+      },
+      "answer": "c",
+      "explanation": "মেরুমুখী চলন ঘটে অ্যানাফেজ দশায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "মেরুমুখী চলন ঘটে → অ্যানাফেজ-এ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_44",
+      "type": "single",
+      "question": "নিচের কোনটি মাইটোসিসের সবচেয়ে দীর্ঘস্থায়ী পর্যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যানাফেজ",
+        "b": "মেটাফেজ",
+        "c": "প্রো-মেটাফেজ",
+        "d": "প্রোফেজ"
+      },
+      "answer": "d",
+      "explanation": "মাইটোসিসের সবচেয়ে দীর্ঘস্থায়ী পর্যায় হলো প্রোফেজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "মাইটোসিসের সবচেয়ে দীর্ঘস্থায়ী পর্যায় → প্রোফেজ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_45",
+      "type": "single",
+      "question": "প্রাণিকোষে দু'মেরু থেকে কোনটি বিচ্ছুরিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাস্টার তন্তু",
+        "b": "সেন্ট্রোমিয়ার",
+        "c": "ক্রোমাটিড",
+        "d": "কোষপ্লেট"
+      },
+      "answer": "a",
+      "explanation": "প্রাণিকোষে দু'মেরু থেকে অ্যাস্টার তন্তু বিচ্ছুরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "প্রাণিকোষে দু'মেরু থেকে বিচ্ছুরিত হয় → অ্যাস্টার তন্তু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_46",
+      "type": "single",
+      "question": "কোষ বিভাজনের সময় কোন অঙ্গাণুটি অ্যাস্টার রশ্মি সৃষ্টি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেন্ট্রোমিয়ার",
+        "b": "সেন্ট্রিওল",
+        "c": "নিউক্লিওলাস",
+        "d": "ক্রোমোমিয়ার"
+      },
+      "answer": "b",
+      "explanation": "কোষ বিভাজনের সময় সেন্ট্রিওল অ্যাস্টার রশ্মি সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "কোষ বিভাজনের সময় যে অঙ্গাণুটি অ্যাস্টার রশ্মি সৃষ্টি করে → সেন্ট্রিওল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_47",
+      "type": "single",
+      "question": "অ্যাস্টার রশ্মির সৃষ্টি হয় কোন ধাপে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোফেজ",
+        "b": "মেটাফেজ",
+        "c": "প্রো-মেটাফেজ",
+        "d": "অ্যানাফেজ"
+      },
+      "answer": "c",
+      "explanation": "অ্যাস্টার রশ্মির সৃষ্টি হয় প্রো-মেটাফেজ ধাপে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "অ্যাস্টার রশ্মির সৃষ্টি হয় → প্রো-মেটাফেজ ধাপে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_48",
+      "type": "single",
+      "question": "Mitosis-এ সেন্ট্রোমিয়ারের বিভাজন হয় কখন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোফেজের শেষ দিকে",
+        "b": "প্রো-মেটাফেজের শেষ দিকে",
+        "c": "টেলোফেজের শুরুতে",
+        "d": "মেটাফেজের শেষ দিকে"
+      },
+      "answer": "d",
+      "explanation": "Mitosis-এ সেন্ট্রোমিয়ারের বিভাজন হয় মেটাফেজের শেষ দিকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "Mitosis-এ সেন্ট্রোমিয়ারের বিভাজন হয় → মেটাফেজের শেষ দিকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_49",
+      "type": "single",
+      "question": "মাইটোসিস কোষ বিভাজনে ক্রোমোসোমের দ্বিত্বন হয় কোন পর্যায়ে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেটাফেজ",
+        "b": "প্রোফেজ",
+        "c": "অ্যানাফেজ",
+        "d": "টেলোফেজ"
+      },
+      "answer": "a",
+      "explanation": "মাইটোসিস কোষ বিভাজনে ক্রোমোসোমের দ্বিত্বন হয় মেটাফেজ পর্যায়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "মাইটোসিস কোষ বিভাজনে ক্রোমোসোমের দ্বিত্বন হয় → মেটাফেজ পর্যায়ে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_50",
+      "type": "multiple_completion",
+      "question": "কোষ বিভাজনের টেলোফেজ পর্যায়ে ক্রোমোসোমগুলো ক্রমশ—",
+      "statements": [
+        "i. সরু হয়",
+        "ii. লম্বা হয়",
+        "iii. অদৃশ্য হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "কোষ বিভাজনের টেলোফেজ পর্যায়ে ক্রোমোসোমগুলো ক্রমশ সরু, লম্বা ও অদৃশ্য হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "কোষ বিভাজনের যে পর্যায়ে ক্রোমোসোমগুলো ক্রমশ সরু লম্বা ও অদৃশ্য হয় → টেলোফেজ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_51",
+      "type": "single",
+      "question": "কোষ বিভাজনের কোন দশায় স্পিন্ডলযন্ত্র বা স্পিন্ডল ফাইবার অদৃশ্য হয়ে যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রো-মেটাফেজ",
+        "b": "টেলোফেজ",
+        "c": "মেটাফেজ",
+        "d": "অ্যানাফেজ"
+      },
+      "answer": "b",
+      "explanation": "কোষ বিভাজনের টেলোফেজ দশায় স্পিন্ডলযন্ত্র বা স্পিন্ডল ফাইবার অদৃশ্য হয়ে যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "কোষ বিভাজনের যে দশায় স্পিন্ডলযন্ত্র/ স্পিন্ডল ফাইবার অদৃশ্য হয়ে যায় → টেলোফেজ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_52",
+      "type": "multiple_completion",
+      "question": "Metaphase দশায় ক্রোমোসোম হয়—",
+      "statements": [
+        "i. সবচেয়ে বেশি মোটা",
+        "ii. সবচেয়ে বেশি খাটো",
+        "iii. সবচেয়ে বেশি স্পষ্ট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "Metaphase-এ ক্রোমোসোম সবচেয়ে বেশি মোটা, খাটো ও স্পষ্ট হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "ক্রোমোসোম সবচেয়ে বেশি মোটা, খাটো ও স্পষ্ট হয় → Metaphase-এ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_53",
+      "type": "single",
+      "question": "কোষ বিভাজনের কোন ধাপে ক্রোমোসোমগুলো V, L, J ও I এর আকার ধারণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোফেজ",
+        "b": "মেটাফেজ",
+        "c": "অ্যানাফেজ",
+        "d": "টেলোফেজ"
+      },
+      "answer": "c",
+      "explanation": "কোষ বিভাজনের অ্যানাফেজ ধাপে ক্রোমোসোমগুলো V, L, J ও I এর আকার ধারণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "কোষ বিভাজনের যে ধাপে ক্রোমোসোমগুলো V, L, J ও I এর আকার ধারণ করে → অ্যানাফেজ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_54",
+      "type": "single",
+      "question": "'Acrocentric chromosome'-এর আকৃতি কোন অক্ষরের মতো?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "V",
+        "b": "L",
+        "c": "I",
+        "d": "J"
+      },
+      "answer": "d",
+      "explanation": "'Acrocentric chromosome'-এর আকৃতি J অক্ষরের মতো।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "'Acrocentric chromosome'-এর আকৃতি → J অক্ষরের মতো।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_55",
+      "type": "single",
+      "question": "মেটাসেন্ট্রিক ক্রোমোসোমের আকৃতি ইংরেজি কোন অক্ষরের মতো দেখায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "V",
+        "b": "L",
+        "c": "J",
+        "d": "I"
+      },
+      "answer": "a",
+      "explanation": "মেটাসেন্ট্রিক ক্রোমোসোমের আকৃতি ইংরেজি V অক্ষরের মতো দেখায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "মেটাসেন্ট্রিক ক্রোমোসোমের আকৃতি → ইংরেজি V অক্ষরের মতো দেখায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_56",
+      "type": "single",
+      "question": "সাব মেটাসেন্ট্রিক ক্রোমোসোম কোষ বিভাজনের এনাফেজ দশায় ইংরেজি কোন অক্ষরের আকৃতি ধারণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "V",
+        "b": "L",
+        "c": "J",
+        "d": "I"
+      },
+      "answer": "b",
+      "explanation": "সাব মেটাসেন্ট্রিক ক্রোমোসোম কোষ বিভাজনের এনাফেজ দশায় ইংরেজি L অক্ষরের আকৃতি ধারণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "সাব মেটাসেন্ট্রিক ক্রোমোসোম কোষ বিভাজনের এনাফেজ দশায় → ইংরেজি L অক্ষরের আকৃতি ধারণ করে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_57",
+      "type": "single",
+      "question": "কোন পর্যায়ে ক্রোমোসোমগুলো ক্রোমাটিডে বিভক্ত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইন্টারফেজ",
+        "b": "মেটাফেজ",
+        "c": "প্রোফেজ",
+        "d": "টেলোফেজ"
+      },
+      "answer": "c",
+      "explanation": "প্রোফেজ পর্যায়ে ক্রোমোসোমগুলো ক্রোমাটিডে বিভক্ত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "প্রোফেজ পর্যায়ে ক্রোমোসোমগুলো ক্রোমাটিডে বিভক্ত হয়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_58",
+      "type": "single",
+      "question": "মাইটোসিস প্রক্রিয়ায় বংশ বিস্তার করে নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Vaucheria",
+        "b": "Botrydium",
+        "c": "অ্যামিবা",
+        "d": "Chlamydomonas"
+      },
+      "answer": "d",
+      "explanation": "Chlamydomonas মাইটোসিস প্রক্রিয়ায় বংশ বিস্তার করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "মাইটোসিস প্রক্রিয়ায় বংশ বিস্তার করে → Chlamydomonas.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_59",
+      "type": "multiple_completion",
+      "question": "মাইটোসিস প্রক্রিয়ার গুরুত্ব হলো—",
+      "statements": [
+        "i. দৈহিক বৃদ্ধি ও ক্ষতস্থান পূরণ",
+        "ii. ক্রোমোসোম সংখ্যা অর্ধেক করা",
+        "iii. জননাঙ্গ সৃষ্টি ও জননকোষের সংখ্যা বৃদ্ধি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "দৈহিক বৃদ্ধি, ক্ষতস্থান পূরণ, জননাঙ্গ সৃষ্টি ও জননকোষের সংখ্যা বৃদ্ধি মাইটোসিসের গুরুত্ব; ক্রোমোসোম সংখ্যা অর্ধেক হয় মায়োসিসে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "মাইটোসিস প্রক্রিয়ার গুরুত্ব → দৈহিক বৃদ্ধি, ক্ষতস্থান পূরণ, জননাঙ্গ সৃষ্টি, জননকোষের সংখ্যা বৃদ্ধি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_60",
+      "type": "single",
+      "question": "সাইটোকাইনেসিস বলতে কী বোঝায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইটোপ্লাজমের বিভাজন",
+        "b": "নিউক্লিয়াসের বিভাজন",
+        "c": "সেন্ট্রোমিয়ারের বিভাজন",
+        "d": "ক্রোমোসোমের বিভাজন"
+      },
+      "answer": "a",
+      "explanation": "সাইটোকাইনেসিস হলো সাইটোপ্লাজমের বিভাজন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "সাইটোকাইনেসিস হলো → সাইটোপ্লাজমের বিভাজন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_61",
+      "type": "single",
+      "question": "সাইটোকাইনেসিস না হলে বহু নিউক্লিয়াসের সৃষ্টি হওয়াকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যামাইটোসিস",
+        "b": "মুক্ত নিউক্লিয়ার বিভাজন",
+        "c": "প্রত্যক্ষ বিভাজন",
+        "d": "ইন্টারকাইনেসিস"
+      },
+      "answer": "b",
+      "explanation": "সাইটোকাইনেসিস না হলে বহু নিউক্লিয়াসের সৃষ্টি হওয়াকে মুক্ত নিউক্লিয়ার বিভাজন বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "সাইটোকাইনেসিস না হলে বহু নিউক্লিয়াসের সৃষ্টি হওয়াকে বলা হয় → মুক্ত নিউক্লিয়ার বিভাজন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_62",
+      "type": "single",
+      "question": "মায়োসিসের Prophase-1-এর কয়টি উপ-পর্যায় রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩টি",
+        "b": "৪টি",
+        "c": "৫টি",
+        "d": "৬টি"
+      },
+      "answer": "c",
+      "explanation": "মায়োসিসের Prophase-1-এর ৫টি উপ-পর্যায় রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "মায়োসিসের Prophase-1-এর উপ-পর্যায় রয়েছে → ৫টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_63",
+      "type": "single",
+      "question": "মায়োসিস প্রোফেজ-১ এর সঠিক ক্রম পর্যায় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লেপ্টোটিন → প্যাকাইটিন → জাইগোটিন → ডিপ্লোটিন → ডায়াকাইনেসিস",
+        "b": "জাইগোটিন → লেপ্টোটিন → প্যাকাইটিন → ডিপ্লোটিন → ডায়াকাইনেসিস",
+        "c": "লেপ্টোটিন → জাইগোটিন → ডিপ্লোটিন → প্যাকাইটিন → ডায়াকাইনেসিস",
+        "d": "লেপ্টোটিন → জাইগোটিন → প্যাকাইটিন → ডিপ্লোটিন → ডায়াকাইনেসিস"
+      },
+      "answer": "d",
+      "explanation": "মায়োসিস প্রোফেজ-১ এর সঠিক ক্রম পর্যায় হলো লেপ্টোটিন → জাইগোটিন → প্যাকাইটিন → ডিপ্লোটিন → ডায়াকাইনেসিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "মায়োসিস প্রোফেজ -১ এর সঠিক ক্রম পর্যায় → লেপ্টোটিন → জাইগোটিন → প্যাকাইটিন → ডিপ্লোটিন → ডায়াকাইনেসিস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_64",
+      "type": "single",
+      "question": "মিয়োসিস কোষ বিভাজনের কোন উপপর্যায়ে কায়াজমা তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যাকাইটিন",
+        "b": "লেপ্টোটিন",
+        "c": "জাইগোটিন",
+        "d": "ডায়াকাইনেসিস"
+      },
+      "answer": "a",
+      "explanation": "মিয়োসিস কোষ বিভাজনের প্যাকাইটিন উপপর্যায়ে কায়াজমা তৈরি হয়।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "মিয়োসিস কোষ বিভাজনের যে উপপর্যায়ে কায়াজমা তৈরি হয় → প্যাকাইটিন। [DAT: 17-18]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_65",
+      "type": "multiple_completion",
+      "question": "১ম মায়োসিসের মেটাফেজ-১ ধাপে ঘটে—",
+      "statements": [
+        "i. মাকুযন্ত্র তৈরি হয়",
+        "ii. ক্রোমোজোমের মধ্যে লুপ সৃষ্টি হয়",
+        "iii. ক্রোমোসোমের সেন্ট্রোমিয়ার বিভক্ত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "১ম মায়োসিসের মেটাফেজ-১ ধাপে মাকুযন্ত্র তৈরি হয় ও ক্রোমোজোমের মধ্যে লুপ সৃষ্টি হয়; সেন্ট্রোমিয়ার বিভক্ত হয় মেটাফেজ-২ দশায়।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "১ম মায়োসিসের মেটাফেজ-১ ধাপে → মাকুযন্ত্র তৈরি হয়, ক্রোমোজোমের মধ্যে লুপ সৃষ্টি হয়। [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_66",
+      "type": "single",
+      "question": "মিয়োসিস বিভাজনে ক্রোমোসোমের সেন্ট্রোমিয়ার বিভক্ত হয় কোন দশায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেটাফেজ-১",
+        "b": "মেটাফেজ-২",
+        "c": "অ্যানাফেজ-১",
+        "d": "প্রোফেজ-১"
+      },
+      "answer": "b",
+      "explanation": "মিয়োসিস বিভাজনে ক্রোমোসোমের সেন্ট্রোমিয়ার বিভক্ত হয় মেটাফেজ-২ দশায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "মিয়োসিস বিভাজনে ক্রোমোসোমের সেন্ট্রোমিয়ার বিভক্ত হয় → মেটাফেজ-২ দশায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_67",
+      "type": "single",
+      "question": "প্রোফেজ-১ এ লুপ তৈরি হয় কোন উপদশায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাইগোটিন",
+        "b": "প্যাকাইটিন",
+        "c": "ডিপ্লোটিন",
+        "d": "ডায়াকাইনেসিস"
+      },
+      "answer": "c",
+      "explanation": "প্রোফেজ-১ এ লুপ তৈরি হয় ডিপ্লোটিন উপদশায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "প্রোফেজ-১ এ লুপ তৈরি হয় → ডিপ্লোটিন উপদশায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_68",
+      "type": "single",
+      "question": "স্পোরোফাইটিক উদ্ভিদে মায়োসিস ঘটে কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাইগোটে",
+        "b": "দেহকোষে",
+        "c": "এন্ডোস্পার্মে",
+        "d": "জনন মাতৃকোষে"
+      },
+      "answer": "d",
+      "explanation": "স্পোরোফাইটিক উদ্ভিদে মায়োসিস ঘটে জনন মাতৃকোষে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "স্পোরোফাইটিক উদ্ভিদে মায়োসিস ঘটে → জনন মাতৃকোষে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_69",
+      "type": "single",
+      "question": "'Meiosis' কোষ বিভাজনের অপর নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হ্রাসমূলক বিভাজন",
+        "b": "সমীকরণিক বিভাজন",
+        "c": "প্রত্যক্ষ বিভাজন",
+        "d": "মুক্ত নিউক্লিয়ার বিভাজন"
+      },
+      "answer": "a",
+      "explanation": "'Meiosis' কোষ বিভাজনের অপর নাম হ্রাসমূলক বিভাজন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "'Meiosis'- কোষ বিভাজনের অপর নাম → হ্রাসমূলক বিভাজন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_70",
+      "type": "multiple_completion",
+      "question": "মায়োসিস কোষ বিভাজন সংগঠিত হয়—",
+      "statements": [
+        "i. দেহকোষে",
+        "ii. জনন মাতৃকোষে",
+        "iii. হ্যাপ্লয়েড জীবের জাইগোটে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মায়োসিস জনন মাতৃকোষে এবং হ্যাপ্লয়েড জীবের জাইগোটে সংগঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "মায়োসিস সংগঠিত হয় → জনন মাতৃকোষে, হ্যাপ্লয়েড জীবের জাইগোটে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_71",
+      "type": "single",
+      "question": "বোভেরী মায়োসিস পর্যবেক্ষণ করেন কোন জীবের জননাঙ্গে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সামুদ্রিক স্যালামান্ডারের",
+        "b": "গোলকৃমির",
+        "c": "ভুট্টা উদ্ভিদের",
+        "d": "অ্যামিবার"
+      },
+      "answer": "b",
+      "explanation": "বোভেরী গোলকৃমির জননাঙ্গে মায়োসিস পর্যবেক্ষণ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "বোভেরী মায়োসিস পর্যবেক্ষণ করেন → গোলকৃমির জননাঙ্গে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_72",
+      "type": "single",
+      "question": "দানাদার ক্রোমোমিয়ার দেখা যায় কোন উপপর্যায়ে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাইগোটিন",
+        "b": "প্যাকাইটিন",
+        "c": "লেপ্টোটিন",
+        "d": "ডিপ্লোটিন"
+      },
+      "answer": "c",
+      "explanation": "দানাদার ক্রোমোমিয়ার দেখা যায় লেপ্টোটিনে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "দানাদার ক্রোমোমিয়ার দেখা যায় → লেপ্টোটিনে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_73",
+      "type": "single",
+      "question": "ক্রোমোসোমের টেট্রাড লক্ষ করা যায় কোন উপদশায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লেপ্টোটিন",
+        "b": "জাইগোটিন",
+        "c": "ডিপ্লোটিন",
+        "d": "প্যাকাইটিন"
+      },
+      "answer": "d",
+      "explanation": "ক্রোমোসোমের টেট্রাড লক্ষ করা যায় প্যাকাইটিনে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "ক্রোমোসোমের টেট্রাড লক্ষ করা যায় → প্যাকাইটিনে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_74",
+      "type": "single",
+      "question": "প্রতিটি জোড় বাঁধা ক্রোমোসোম জোড়াকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাইভ্যালেন্ট",
+        "b": "টেট্রাড",
+        "c": "কায়াজমা",
+        "d": "সিস্টার ক্রোমাটিড"
+      },
+      "answer": "a",
+      "explanation": "প্রতিটি জোড় বাঁধা ক্রোমোসোম জোড়াকে বাইভ্যালেন্ট বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "প্রতিটি জোড় বাঁধা ক্রোমোসোম জোড়াকে বলা হয় → বাইভ্যালেন্ট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_75",
+      "type": "single",
+      "question": "একই ক্রোমোসোম থেকে প্রাপ্ত দুটি ক্রোমাটিডকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নন-সিস্টার ক্রোমাটিড",
+        "b": "সিস্টার ক্রোমাটিড",
+        "c": "বাইভ্যালেন্ট",
+        "d": "টেট্রাড"
+      },
+      "answer": "b",
+      "explanation": "একই ক্রোমোসোম থেকে প্রাপ্ত দুটি ক্রোমাটিডকে সিস্টার ক্রোমাটিড বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "একই ক্রোমোসোম থেকে প্রাপ্ত দুটি ক্রোমাটিডকে বলা হয় → সিস্টার ক্রোমাটিড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_76",
+      "type": "multiple_completion",
+      "question": "অ্যানাফেজ-২ ধাপে ক্রোমোসোমের ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. সেন্ট্রোমিয়ার অগ্রগামী থাকে",
+        "ii. সেন্ট্রোমিয়ার পশ্চাৎবর্তী থাকে",
+        "iii. বাহুগুলো পশ্চাৎবর্তী থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "অ্যানাফেজ-২ ধাপে ক্রোমোসোমের সেন্ট্রোমিয়ার অগ্রগামী ও বাহুগুলো পশ্চাৎবর্তী থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "অ্যানাফেজ-২ ধাপে ক্রোমোসোমের সেন্ট্রোমিয়ার অগ্রগামী ও বাহুগুলো পশ্চাৎবর্তী থাকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_77",
+      "type": "single",
+      "question": "দুটি কায়াজমা বিশিষ্ট হোমোলোগাস ক্রোমোসোমগুলো বাইভ্যালেন্টের মাঝে কত ডিগ্রি কোণ করে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪৫ ডিগ্রি",
+        "b": "৬০ ডিগ্রি",
+        "c": "৯০ ডিগ্রি",
+        "d": "১৮০ ডিগ্রি"
+      },
+      "answer": "c",
+      "explanation": "দুটি কায়াজমা বিশিষ্ট হোমোলোগাস ক্রোমোসোমগুলো বাইভ্যালেন্টের মাঝে ৯০ ডিগ্রি কোণ করে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "দুটি কায়াজমা বিশিষ্ট হোমোলোগাস ক্রোমোসোমগুলো বাইভ্যালেন্টের মাঝে ৯০ ডিগ্রি কোণ করে থাকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_78",
+      "type": "single",
+      "question": "ক্রসিংওভার শুরু হয় কোন পর্যায়ে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লেপ্টোটিন",
+        "b": "জাইগোটিন",
+        "c": "ডিপ্লোটিন",
+        "d": "প্যাকাইটিন"
+      },
+      "answer": "d",
+      "explanation": "ক্রসিংওভার শুরু হয় প্যাকাইটিন পর্যায়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "ক্রসিংওভার শুরু হয় → প্যাকাইটিন পর্যায়ে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_79",
+      "type": "single",
+      "question": "মায়োসিসে DNA অনুলিপন ঘটে কখন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোফেজ-১ এর পূর্বে",
+        "b": "প্রোফেজ-১ এর পরে",
+        "c": "মেটাফেজ-১ এর পরে",
+        "d": "প্রোফেজ-২ এর পূর্বে"
+      },
+      "answer": "a",
+      "explanation": "মায়োসিসের প্রোফেজ-১ এর পূর্বে DNA অনুলিপন ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "DNA অনুলিপন ঘটে মায়োসিসের → প্রোফেজ-১ এর পূর্বে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_80",
+      "type": "single",
+      "question": "পোলারাইজড বিন্যাস দেখা যায় মিয়োসিসের কোন উপপর্যায়ে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাইগোটিন",
+        "b": "লেপ্টোটিন",
+        "c": "প্যাকাইটিন",
+        "d": "ডিপ্লোটিন"
+      },
+      "answer": "b",
+      "explanation": "পোলারাইজড বিন্যাস দেখা যায় মিয়োসিসের লেপ্টোটিন উপপর্যায়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "পোলারাইজড বিন্যাস দেখা যায় মিয়োসিসের → লেপ্টোটিন উপপর্যায়ে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_81",
+      "type": "single",
+      "question": "কোন দশায় ক্রোমোসোমের রঞ্জক ধারণ ক্ষমতা সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাইগোটিন",
+        "b": "প্যাকাইটিন",
+        "c": "লেপ্টোটিন",
+        "d": "ডায়াকাইনেসিস"
+      },
+      "answer": "c",
+      "explanation": "লেপ্টোটিন দশায় রঞ্জক ধারণ ক্ষমতা সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "রঞ্জক ধারণ ক্ষমতা সৃষ্টি হয় → লেপ্টোটিন দশায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_82",
+      "type": "multiple_completion",
+      "question": "মায়োসিস-১ বিভাজনের প্রোফেজ-১ ধাপটি হলো—",
+      "statements": [
+        "i. সর্বাপেক্ষা দীর্ঘস্থায়ী",
+        "ii. সর্বাপেক্ষা গুরুত্বপূর্ণ",
+        "iii. সর্বাপেক্ষা ক্ষণস্থায়ী"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "মায়োসিস-১ বিভাজনের সর্বাপেক্ষা দীর্ঘস্থায়ী ও গুরুত্বপূর্ণ ধাপ হলো প্রোফেজ-১।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "মায়োসিস-১ বিভাজনের সর্বাপেক্ষা দীর্ঘস্থায়ী ও গুরুত্বপূর্ণ ধাপ → প্রোফেজ-১।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_83",
+      "type": "single",
+      "question": "ক্রোমোসোমের ভাঙ্গা প্রান্ত পরস্পর জোড়া লাগে কোন এনজাইম দ্বারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এন্ডোনিউক্লিয়েজ",
+        "b": "হেলিকেজ",
+        "c": "পলিমারেজ",
+        "d": "লাইগেজ"
+      },
+      "answer": "d",
+      "explanation": "ক্রোমোসোমের ভাঙ্গা প্রান্ত পরস্পর জোড়া লাগে লাইগেজ এনজাইম দ্বারা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "ক্রোমোসোমের ভাঙ্গা প্রান্ত পরস্পর জোড়া লাগে → লাইগেজ এনজাইম দ্বারা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_84",
+      "type": "single",
+      "question": "কায়াজমা তৈরি হয় কোন এনজাইমের কারণে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ligase",
+        "b": "Endonuclease",
+        "c": "Helicase",
+        "d": "Primase"
+      },
+      "answer": "a",
+      "explanation": "কায়াজমা তৈরি হয় Ligase এনজাইমের কারণে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "কায়াজমা তৈরি হয় যে এনজাইমের কারণে → Ligase.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_85",
+      "type": "single",
+      "question": "কায়াজমার সংখ্যা হ্রাস পায় কোন উপদশার শেষ পর্যায়ে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যাকাইটিন",
+        "b": "ডিপ্লোটিন",
+        "c": "জাইগোটিন",
+        "d": "লেপ্টোটিন"
+      },
+      "answer": "b",
+      "explanation": "কায়াজমার সংখ্যা হ্রাস পায় ডিপ্লোটিন উপদশার শেষ পর্যায়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "কায়াজমার সংখ্যা হ্রাস পায় → ডিপ্লোটিন উপদশার শেষ পর্যায়ে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_86",
+      "type": "single",
+      "question": "মায়োসিসের প্রোফেজ-১-এ প্রান্তীয়করণ দেখা যায় কোন উপদশায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লেপ্টোটিন",
+        "b": "প্যাকাইটিন",
+        "c": "ডিপ্লোটিন",
+        "d": "জাইগোটিন"
+      },
+      "answer": "c",
+      "explanation": "মায়োসিসের প্রোফেজ-১-এ প্রান্তীয়করণ দেখা যায় ডিপ্লোটিন উপদশায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "মায়োসিসের প্রোফেজ-১-এ প্রান্তীয়করণ দেখা যায় → ডিপ্লোটিন উপদশায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_87",
+      "type": "single",
+      "question": "জাইগোটিন উপদশায় কোনটি বাইভ্যালেন্ট সৃষ্টি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপত্য ক্রোমোসোম",
+        "b": "সিস্টার ক্রোমাটিড",
+        "c": "অ্যাস্টার তন্তু",
+        "d": "হোমোলোগাস ক্রোমোসোম"
+      },
+      "answer": "d",
+      "explanation": "জাইগোটিন উপদশায় হোমোলোগাস ক্রোমোসোম বাইভ্যালেন্ট সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "জাইগোটিন উপদশায় বাইভ্যালেন্ট সৃষ্টি করে → হোমোলোগাস ক্রোমোসোম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_88",
+      "type": "single",
+      "question": "প্রতি জোড়া হোমোলোগাস ক্রোমোসোমে চারটি ক্রোমাটিডকে একত্রে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Tetrad",
+        "b": "Bivalent",
+        "c": "Chiasma",
+        "d": "Chromomere"
+      },
+      "answer": "a",
+      "explanation": "প্রতি জোড়া হোমোলোগাস ক্রোমোসোমে চারটি ক্রোমাটিডকে একত্রে Tetrad বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "প্রতি জোড়া হোমোলোগাস ক্রোমোসোমে চারটি ক্রোমাটিডকে একত্রে বলে → Tetrad.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_89",
+      "type": "single",
+      "question": "প্রোফেজ-১ এর কোন উপপর্যায়ে নিউক্লিয়ার মেমব্রেনের অবলুপ্তি ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডিপ্লোটিন",
+        "b": "ডায়াকাইনেসিস",
+        "c": "প্যাকাইটিন",
+        "d": "জাইগোটিন"
+      },
+      "answer": "b",
+      "explanation": "প্রোফেজ-১ এর ডায়াকাইনেসিস উপপর্যায়ে নিউক্লিয়ার মেমব্রেনের অবলুপ্তি ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "প্রোফেজ-১ এর যে উপপর্যায়ে নিউক্লিয়ার মেমব্রেনের অবলুপ্তি ঘটে → ডায়াকাইনেসিস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_90",
+      "type": "single",
+      "question": "মিয়োসিসের কোন উপদশায় বাইভ্যালেন্ট সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লেপ্টোটিন",
+        "b": "প্যাকাইটিন",
+        "c": "জাইগোটিন",
+        "d": "ডিপ্লোটিন"
+      },
+      "answer": "c",
+      "explanation": "মিয়োসিসের জাইগোটিন উপদশায় বাইভ্যালেন্ট সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "বাইভ্যালেন্ট সৃষ্টি হয় মিয়োসিসের → জাইগোটিন উপদশায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_91",
+      "type": "single",
+      "question": "মায়োসিস কোষ বিভাজনে সিন্যাপসিস ঘটে কোন উপদশায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লেপ্টোটিন",
+        "b": "প্যাকাইটিন",
+        "c": "ডিপ্লোটিন",
+        "d": "জাইগোটিন"
+      },
+      "answer": "d",
+      "explanation": "মায়োসিস কোষ বিভাজনে সিন্যাপসিস ঘটে জাইগোটিন উপদশায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "মায়োসিস কোষ বিভাজনে সিন্যাপসিস ঘটে → জাইগোটিন উপদশায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_92",
+      "type": "single",
+      "question": "মায়োসিস কোষ বিভাজনের কোন উপদশায় কায়াজমাটার প্রান্তবর্তন ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডিপ্লোটিন",
+        "b": "প্যাকাইটিন",
+        "c": "জাইগোটিন",
+        "d": "লেপ্টোটিন"
+      },
+      "answer": "a",
+      "explanation": "মায়োসিস কোষ বিভাজনের ডিপ্লোটিন উপদশায় কায়াজমাটার প্রান্তবর্তন ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "কায়াজমাটার প্রান্তবর্তন ঘটে মায়োসিস কোষ বিভাজনের যে দশায় → ডিপ্লোটিন উপদশায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_93",
+      "type": "multiple_completion",
+      "question": "কায়াজমা সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. মায়োসিসের প্রোফেজ-১ এর প্যাকাইটিন উপদশায় দৃশ্যমান হয়",
+        "ii. এটি 'X' আকৃতির অংশ",
+        "iii. এটি দুটি নন-সিস্টার ক্রোমাটিডের জোড়া স্থান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মায়োসিসের প্রোফেজ-১ এর প্যাকাইটিন উপদশায় দুটি নন-সিস্টার ক্রোমাটিডের 'X' আকৃতির জোড়া স্থানকে কায়াজমা বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "মায়োসিসের প্রোফেজ-১ এর প্যাকাইটিন উপদশায় দৃশ্যমান 'X' আকৃতির অংশকে বলা হয়/দুটি নন সিস্টার ক্রোমাটিডের 'X' আকৃতির মতো জোড়া স্থানকে বলা হয় → কায়াজমা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_94",
+      "type": "single",
+      "question": "ক্রোমোসোম সংখ্যা মাতৃকোষের অর্ধেক হয় কোন ধাপে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেটাফেজ-১",
+        "b": "অ্যানাফেজ-১",
+        "c": "মেটাফেজ-২",
+        "d": "অ্যানাফেজ-২"
+      },
+      "answer": "b",
+      "explanation": "অ্যানাফেজ-১ ধাপে ক্রোমোসোম সংখ্যা মাতৃকোষের অর্ধেক হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "ক্রোমোসোম সংখ্যা মাতৃকোষের অর্ধেক হয় যে ধাপে → অ্যানাফেজ-১।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_95",
+      "type": "single",
+      "question": "দুটি হোমোলোগাস ক্রোমোসোমের মধ্যে জোড় সৃষ্টি হওয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রসিংওভার",
+        "b": "কায়াজমা",
+        "c": "সিন্যাপসিস",
+        "d": "প্রান্তীয়করণ"
+      },
+      "answer": "c",
+      "explanation": "দুটি হোমোলোগাস ক্রোমোসোমের মধ্যে জোড় সৃষ্টি হওয়াকে সিন্যাপসিস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "দুটি হোমোলোগাস ক্রোমোসোমের মধ্যে জোড় সৃষ্টি হওয়াকে বলে → সিন্যাপসিস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_96",
+      "type": "single",
+      "question": "মায়োসিস কোষবিভাজন প্রক্রিয়ায় নিউক্লিয়াসের প্রথম ও দ্বিতীয় বিভাজনের মধ্যবর্তী সময়কে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইন্টারফেজ",
+        "b": "ক্যারিওকাইনেসিস",
+        "c": "ডায়াকাইনেসিস",
+        "d": "ইন্টারকাইনেসিস"
+      },
+      "answer": "d",
+      "explanation": "মায়োসিস কোষবিভাজন প্রক্রিয়ায় নিউক্লিয়াসের প্রথম ও দ্বিতীয় বিভাজনের মধ্যবর্তী সময়কে ইন্টারকাইনেসিস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 6,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "মায়োসিস কোষবিভাজন প্রক্রিয়ায় নিউক্লিয়াসের প্রথম ও দ্বিতীয় বিভাজনের মধ্যবর্তী সময়কে বলে → ইন্টারকাইনেসিস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_97",
+      "type": "single",
+      "question": "ক্রোমোসোমের অংশের বিনিময়কে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রসিংওভার",
+        "b": "সিন্যাপসিস",
+        "c": "কনডেনসেশন",
+        "d": "মেটাকাইনেসিস"
+      },
+      "answer": "a",
+      "explanation": "ক্রোমোসোমের অংশের বিনিময়কে ক্রসিংওভার বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "ক্রোমোসোমের অংশের বিনিময়কে বলে → ক্রসিংওভার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_98",
+      "type": "single",
+      "question": "কোন এনজাইমের কারণে ননসিস্টার ক্রোমাটিড দুটি এক বা একাধিক স্থানে এবং একই তলে আড়াআড়িভাবে ভেঙ্গে যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাইগেজ",
+        "b": "এন্ডোনিউক্লিয়েজ",
+        "c": "হেলিকেজ",
+        "d": "পলিমারেজ"
+      },
+      "answer": "b",
+      "explanation": "এন্ডোনিউক্লিয়েজ এনজাইমের কারণে ননসিস্টার ক্রোমাটিড দুটি এক বা একাধিক স্থানে এবং একই তলে আড়াআড়িভাবে ভেঙ্গে যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "ননসিস্টার ক্রোমাটিড দুটি এক বা একাধিক স্থানে এবং একই তলে আড়াআড়িভাবে ভেঙ্গে যায় → এন্ডোনিউক্লিয়েজ এনজাইমের কারণে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_99",
+      "type": "multiple_completion",
+      "question": "মিয়োসিসের গুরুত্ব হলো—",
+      "statements": [
+        "i. ক্ষতস্থান পূরণ ও দৈহিক বৃদ্ধি",
+        "ii. অভিব্যক্তি ও বৈচিত্র্য সৃষ্টি",
+        "iii. প্রজাতির স্বকীয়তা রক্ষা ও ক্রোমোসোম সংখ্যা ধ্রুব রাখা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "অভিব্যক্তি, প্রজাতির স্বকীয়তা রক্ষা, বৈচিত্র্য সৃষ্টি, জনুক্রম ও জননকোষ সৃষ্টি, ক্রোমোসোম সংখ্যা ধ্রুব রাখা ও বংশবৃদ্ধি মিয়োসিসের গুরুত্ব; ক্ষতস্থান পূরণ ও দৈহিক বৃদ্ধি মাইটোসিসের গুরুত্ব।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "মিয়োসিসের গুরুত্ব → অভিব্যক্তি, প্রজাতির স্বকীয়তা রক্ষা করা, বৈচিত্র্য সৃষ্টি, জনুক্রম ও জননকোষ সৃষ্টি, ক্রোমোসোম সংখ্যা ধ্রুব রাখা ও বংশবৃদ্ধি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_100",
+      "type": "multiple_completion",
+      "question": "মায়োসিস দ্বারা ব্যাখ্যা করা যায়—",
+      "statements": [
+        "i. মেন্ডেলবাদ",
+        "ii. মেন্ডেলবাদের আপাত ব্যতিক্রমগুলো",
+        "iii. মুক্ত নিউক্লিয়ার বিভাজন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "মেন্ডেলবাদ ও এর আপাত ব্যতিক্রমগুলো মায়োসিস দ্বারা ব্যাখ্যা করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "মেন্ডেলবাদ ও আপাত ব্যতিক্রমগুলো ব্যাখ্যা করা যায় → মায়োসিস দ্বারা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_101",
+      "type": "single",
+      "question": "জীবের বংশ পরম্পরায় ক্রোমোসোম সংখ্যা নিয়ন্ত্রণে দায়ী কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যামাইটোসিস",
+        "b": "মাইটোসিস",
+        "c": "মায়োসিস",
+        "d": "মুক্ত নিউক্লিয়ার বিভাজন"
+      },
+      "answer": "c",
+      "explanation": "জীবের বংশ পরম্পরায় ক্রোমোসোম সংখ্যা নিয়ন্ত্রণে দায়ী মায়োসিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "জীবের বংশ পরম্পরায় ক্রোমোসোম সংখ্যা নিয়ন্ত্রণে দায়ী → মায়োসিস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_102",
+      "type": "single",
+      "question": "থমাস হান্ট মর্গান প্রথম ক্রসিং ওভারের ধারণা দেন কোন উদ্ভিদে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মটরশুঁটি",
+        "b": "ধান",
+        "c": "গম",
+        "d": "ভুট্টা"
+      },
+      "answer": "d",
+      "explanation": "থমাস হান্ট মর্গান প্রথম ক্রসিং ওভারের ধারণা দেন ভুট্টা উদ্ভিদে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "থমাস হান্ট মর্গান প্রথম ক্রসিং ওভারের ধারণা দেন → ভুট্টা উদ্ভিদে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_103",
+      "type": "single",
+      "question": "জেনেটিক ম্যাপ তৈরি করা হয় কিসের শতকরা হার থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রসিংওভারের",
+        "b": "সিন্যাপসিসের",
+        "c": "প্রান্তীয়করণের",
+        "d": "কনডেনসেশনের"
+      },
+      "answer": "a",
+      "explanation": "ক্রসিংওভারের শতকরা হার থেকে জেনেটিক ম্যাপ তৈরি করা হয়।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "জেনেটিক ম্যাপ তৈরি করা হয় → ক্রসিংওভারের শতকরা হার থেকে। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_104",
+      "type": "multiple_completion",
+      "question": "অ্যামাইটোসিস কোষ বিভাজন ঘটে—",
+      "statements": [
+        "i. মেরুদণ্ডী প্রাণির তরুণাস্থি ও ব্যাকটেরিয়ায়",
+        "ii. মানবদেহের লোহিত রক্তকোষে",
+        "iii. অ্যামিবা, কিছু ছত্রাক ও বীজের এন্ডোস্পার্মে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "অ্যামাইটোসিস ঘটে মেরুদণ্ডী প্রাণির তরুণাস্থি, ব্যাকটেরিয়া (বাইনারি ফিশন), কিছু ছত্রাক, অ্যামিবা ও বীজের এন্ডোস্পার্মে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "অ্যামাইটোসিস ঘটে → মেরুদণ্ডী প্রাণির তরুণাস্থি, ব্যাকটেরিয়া (বাইনারি ফিশন), কিছু ছত্রাক, অ্যামিবা, বীজের এন্ডোস্পার্ম এ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_105",
+      "type": "single",
+      "question": "মানুষের জীবনকালে কোষগুলো প্রায় কতবার বিভাজিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "10¹⁴",
+        "b": "10¹⁵",
+        "c": "10¹²",
+        "d": "10¹⁶"
+      },
+      "answer": "b",
+      "explanation": "মানুষের জীবনকালে কোষগুলো প্রায় 10¹⁵ বার বিভাজিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "মানুষের জীবনকালে কোষগুলো → 10¹⁵ প্রায় বিভাজিত হয়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_106",
+      "type": "single",
+      "question": "কোষে কোন প্রোটিন উচ্চ মাত্রায় থাকলে মহিলাদের স্তন ক্যান্সার সৃষ্টি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "P53",
+        "b": "সাইক্লিন",
+        "c": "P27",
+        "d": "অ্যাকটিন"
+      },
+      "answer": "c",
+      "explanation": "P27 প্রোটিন কোষে উচ্চ মাত্রায় থাকলে মহিলাদের স্তন ক্যান্সার সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "মহিলাদের স্তন ক্যান্সার সৃষ্টি করে → P27 প্রোটিন কোষে উচ্চ মাত্রায় থাকলে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_107",
+      "type": "single",
+      "question": "দেহের বিভিন্ন স্থানে ক্যান্সার কোষের বিস্তার হওয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাপোপটোসিস (Apoptosis)",
+        "b": "ন্যাক্রোসিস (Necrosis)",
+        "c": "অনকোজেনেসিস (Oncogenesis)",
+        "d": "মেটাস্টেসিস (Metastasis)"
+      },
+      "answer": "d",
+      "explanation": "দেহের বিভিন্ন স্থানে ক্যান্সার কোষের বিস্তার হওয়াকে মেটাস্টেসিস (Metastasis) বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "দেহের বিভিন্ন স্থানে ক্যান্সার কোষের বিস্তার হওয়াকে বলে → মেটাস্টেসিস (Metastasis)।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_108",
+      "type": "single",
+      "question": "ভ্রূণের লিঙ্গ নির্ধারণের সময় উলফিয়ান নালি (Wolffian ducts) কোন পদ্ধতিতে অপসারিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাপোপটোসিস",
+        "b": "ন্যাক্রোসিস",
+        "c": "মেটাস্টেসিস",
+        "d": "অনকোজেনেসিস"
+      },
+      "answer": "a",
+      "explanation": "ভ্রূণের লিঙ্গ নির্ধারণের সময় উলফিয়ান নালি (Wolffian ducts) অ্যাপোপটোসিস পদ্ধতিতে অপসারিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "ভ্রূণের লিঙ্গ নির্ধারণের সময় উলফিয়ান নালি (Wolffian ducts) অপসারিত হয় → অ্যাপোপটোসিস পদ্ধতিতে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_109",
+      "type": "single",
+      "question": "ভ্রূণীয় বিকাশের সময় নাভিরজ্জু ও থলির মাঝে বিদ্যমান টিস্যুর অবশিষ্টাংশ দেহ হতে অপসারিত হয় কোন পদ্ধতিতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ন্যাক্রোসিস",
+        "b": "অ্যাপোপটসিস",
+        "c": "অনকোজেনেসিস",
+        "d": "মেটাস্টেসিস"
+      },
+      "answer": "b",
+      "explanation": "ভ্রূণীয় বিকাশের সময় নাভিরজ্জু ও থলির মাঝে বিদ্যমান টিস্যুর অবশিষ্টাংশ দেহ হতে অ্যাপোপটসিস পদ্ধতিতে অপসারিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "ভ্রূণীয় বিকাশের সময় নাভিরজ্জু ও থলির মাঝে বিদ্যমান টিস্যুর অবশিষ্টাংশ দেহ হতে অপসারিত হয় → অ্যাপোপটসিস পদ্ধতিতে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_110",
+      "type": "single",
+      "question": "কোষের অনির্ধারিত মৃত্যুকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাপোপটোসিস (Apoptosis)",
+        "b": "মেটাস্টেসিস (Metastasis)",
+        "c": "ন্যাক্রোসিস (Necrosis)",
+        "d": "অনকোজেনেসিস (Oncogenesis)"
+      },
+      "answer": "c",
+      "explanation": "কোষের অনির্ধারিত মৃত্যুকে ন্যাক্রোসিস (Necrosis) বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "কোষের অনির্ধারিত মৃত্যুকে বলা হয় → ন্যাক্রোসিস (Necrosis)।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_111",
+      "type": "single",
+      "question": "নিচের কোনটি প্রোটো অনকোজিন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "P⁵³ gene",
+        "b": "P²⁷ gene",
+        "c": "LH gene",
+        "d": "CDK gene"
+      },
+      "answer": "d",
+      "explanation": "CDK gene হলো প্রোটো অনকোজিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "প্রোটো অনকোজিন → CDK gene.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_112",
+      "type": "single",
+      "question": "সাইটোকাইনেসিস শব্দটি সর্বপ্রথম ব্যবহার করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হুইটম্যান",
+        "b": "শ্লাইখার",
+        "c": "ওয়াল্টার ফ্লেমিং",
+        "d": "বোভেরী"
+      },
+      "answer": "a",
+      "explanation": "সাইটোকাইনেসিস শব্দটি সর্বপ্রথম ব্যবহার করেন হুইটম্যান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "সাইটোকাইনেসিস শব্দটি সর্বপ্রথম ব্যবহার করেন → হুইটম্যান।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_113",
+      "type": "single",
+      "question": "মাইটোসিস কোষ বিভাজনের রাসায়নিক প্রকৃতি ব্যাখ্যা করেন কারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Howard & Pelc",
+        "b": "ককরাম ও ম্যাক-কলে",
+        "c": "ফ্লেমিং ও শ্লাইখার",
+        "d": "বোভেরী ও হুইটম্যান"
+      },
+      "answer": "b",
+      "explanation": "মাইটোসিস কোষ বিভাজনের রাসায়নিক প্রকৃতি ব্যাখ্যা করেন ককরাম ও ম্যাক-কলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "মাইটোসিস কোষ বিভাজনের রাসায়নিক প্রকৃতি ব্যাখ্যা করেন → ককরাম ও ম্যাক-কলে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_114",
+      "type": "single",
+      "question": "মায়োসিস-২ কে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রিডাকশনাল ডিভিশন",
+        "b": "প্রত্যক্ষ ডিভিশন",
+        "c": "ইকোয়েশনাল ডিভিশন",
+        "d": "মুক্ত নিউক্লিয়ার ডিভিশন"
+      },
+      "answer": "c",
+      "explanation": "মায়োসিস-২ কে ইকোয়েশনাল ডিভিশন বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "মায়োসিস-২ কে বলা হয় → ইকোয়েশনাল ডিভিশন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_115",
+      "type": "single",
+      "question": "মানুষের ডিম্বাণুজনন প্রক্রিয়ায় বিকাশমান উওসাইটগুলো কোন দশায় থেমে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লেপ্টোটিন",
+        "b": "জাইগোটিন",
+        "c": "প্যাকাইটিন",
+        "d": "ডিপ্লোটিন"
+      },
+      "answer": "d",
+      "explanation": "মানুষের ডিম্বাণুজনন প্রক্রিয়ায় বিকাশমান উওসাইটগুলো ডিপ্লোটিন দশায় থেমে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "মানুষের ডিম্বাণুজনন প্রক্রিয়ায় বিকাশমান উওসাইটগুলো ডিপ্লোটিন দশায় থেমে থাকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_116",
+      "type": "single",
+      "question": "বয়ঃসন্ধিকালে ডিকটায়োটেন দশা সমাপ্ত হয় কোন হরমোনের প্রভাবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "LH",
+        "b": "FSH",
+        "c": "ইরাইথ্রোপোয়েটিন",
+        "d": "অক্সিটোসিন"
+      },
+      "answer": "a",
+      "explanation": "বয়ঃসন্ধিকালে LH হরমোনের প্রভাবে ডিকটায়োটেন দশা সমাপ্ত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "বয়ঃসন্ধিকালে ডিকটায়োটেন দশা সমাপ্ত হয় → LH হরমোনের প্রভাবে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_117",
+      "type": "single",
+      "question": "নিচের কোনটি ক্রসিং ওভার হ্রাস করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইক্লিন",
+        "b": "কলচিসিন",
+        "c": "ইরাইথ্রোপোয়েটিন",
+        "d": "লাইগেজ"
+      },
+      "answer": "b",
+      "explanation": "কলচিসিন ক্রসিং ওভার হ্রাস করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "ক্রসিং ওভার হ্রাস করে → কলচিসিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_118",
+      "type": "single",
+      "question": "তরল এন্ডোস্পার্মের উদাহরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভুট্টার দানা",
+        "b": "নারিকেলের শাঁস",
+        "c": "ডাবের পানি",
+        "d": "মটরশুঁটির বীজপত্র"
+      },
+      "answer": "c",
+      "explanation": "ডাবের পানি হলো তরল এন্ডোস্পার্ম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "তরল এন্ডোস্পার্ম → ডাবের পানি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_119",
+      "type": "multiple_completion",
+      "question": "মাইটোসিসের ফলে মূলোৎপাদন ও টিস্যু সংযোজন ঘটে যে অঙ্গজ জননে—",
+      "statements": [
+        "i. কাটিং",
+        "ii. লেয়ারিং",
+        "iii. গ্রাফটিং"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "কাটিং, লেয়ারিং ও গ্রাফটিং নামক অঙ্গজ জননে মূলোৎপাদন ও টিস্যু সংযোজন মাইটোসিসের ফল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "কাটিং, লেয়ারিং ও গ্রাফটিং নামক অঙ্গজ জননে মূলোৎপাদন ও টিস্যু সংযোজন কীসের ফল → মাইটোসিসের।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_120",
+      "type": "single",
+      "question": "টিউমার সৃষ্টি হয় কোন প্রক্রিয়ায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Metastasis",
+        "b": "Apoptosis",
+        "c": "Necrosis",
+        "d": "Oncogenesis"
+      },
+      "answer": "d",
+      "explanation": "টিউমার সৃষ্টি হয় Oncogenesis প্রক্রিয়ায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "টিউমার সৃষ্টি হয় → Oncogenesis প্রক্রিয়ায়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_121",
+      "type": "single",
+      "question": "P⁵³ প্রোটিনের ভূমিকা কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোষকে বিভাজন হতে বিরত রাখা",
+        "b": "কোষের অনির্ধারিত মৃত্যু ঘটানো",
+        "c": "স্তন ক্যান্সার সৃষ্টি করা",
+        "d": "ক্যান্সার কোষের বিস্তার ঘটানো"
+      },
+      "answer": "a",
+      "explanation": "P⁵³ প্রোটিনের ভূমিকা হলো কোষকে বিভাজন হতে বিরত রাখা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "P⁵³ প্রোটিনের ভূমিকা হলো → কোষকে বিভাজন হতে বিরত রাখা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_122",
+      "type": "single",
+      "question": "প্রোগ্রামড সেল ডেথ বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ন্যাক্রোসিস",
+        "b": "অ্যাপোপটোসিস",
+        "c": "মেটাস্টেসিস",
+        "d": "অনকোজেনেসিস"
+      },
+      "answer": "b",
+      "explanation": "অ্যাপোপটোসিসকে প্রোগ্রামড সেল ডেথ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "প্রোগ্রামড সেল ডেথ → অ্যাপোপটোসিস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_123",
+      "type": "multiple_completion",
+      "question": "প্রাণিকোষে সাইটোকাইনেসিস ঘটাতে সাহায্য করে—",
+      "statements": [
+        "i. সাইক্লিন",
+        "ii. অ্যাকটিন",
+        "iii. মায়োসিন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "প্রাণিকোষে সাইটোকাইনেসিস ঘটাতে সাহায্য করে অ্যাকটিন ও মায়োসিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "প্রাণিকোষে সাইটোকাইনেসিস ঘটাতে সাহায্য করে → অ্যাকটিন ও মায়োসিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_124",
+      "type": "single",
+      "question": "একাধিক নিউক্লিয়াসযুক্ত স্লাইম মোল্ডের কোষকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিনোসাইট",
+        "b": "টেট্রাড",
+        "c": "বাইভ্যালেন্ট",
+        "d": "প্লাজমোডিয়াম"
+      },
+      "answer": "d",
+      "explanation": "একাধিক নিউক্লিয়াসযুক্ত স্লাইম মোল্ডের কোষকে প্লাজমোডিয়াম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "একাধিক নিউক্লিয়াসযুক্ত স্লাইম মোল্ডের কোষকে বলে → প্লাজমোডিয়াম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_125",
+      "type": "multiple_completion",
+      "question": "সিনোসাইটিক শৈবালের উদাহরণ হলো—",
+      "statements": [
+        "i. Vaucheria",
+        "ii. Botrydium",
+        "iii. Chlamydomonas"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Vaucheria এবং Botrydium হলো সিনোসাইটিক শৈবাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "সিনোসাইটিক শৈবাল → Vaucheria, Botrydium.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_126",
+      "type": "single",
+      "question": "নিচের কোনটি হ্যাপ্লয়েড দেহ গঠন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শৈবাল",
+        "b": "ফার্ন",
+        "c": "ভুট্টা",
+        "d": "গোলকৃমি"
+      },
+      "answer": "a",
+      "explanation": "শৈবাল হ্যাপ্লয়েড দেহ গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "হ্যাপ্লয়েড দেহ গঠন করে → শৈবাল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_127",
+      "type": "multiple_completion",
+      "question": "জাইগোটিক মিয়োসিস সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. থ্যালোফাইটে (শৈবাল) ঘটে",
+        "ii. স্পোরোফাইটিক উদ্ভিদের জনন মাতৃকোষে ঘটে",
+        "iii. অঙ্কুরোদগমের সময় ঘটে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "জাইগোটিক মিয়োসিস থ্যালোফাইটে (শৈবাল) অঙ্কুরোদগমের সময় ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "জাইগোটিক মিয়োসিস ঘটে → থ্যালোফাইটে (শৈবাল), অঙ্কুরোদগমের সময়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_128",
+      "type": "single",
+      "question": "হ্যাপ্লয়েড জীবে মিয়োসিস কোষ বিভাজন হয় কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দেহকোষে",
+        "b": "জাইগোটে",
+        "c": "এন্ডোস্পার্মে",
+        "d": "তরুণাস্থিতে"
+      },
+      "answer": "b",
+      "explanation": "হ্যাপ্লয়েড জীবে মিয়োসিস কোষ বিভাজন হয় জাইগোটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "হ্যাপ্লয়েড জীবে মিয়োসিস কোষ বিভাজন হয় → জাইগোটে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_129",
+      "type": "single",
+      "question": "শৈবালের জাইগোটে ক্রোমোসোম সংখ্যা কীরূপ হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্ধেক হয়",
+        "b": "অপরিবর্তিত থাকে",
+        "c": "দ্বিগুণ হয়",
+        "d": "তিনগুণ হয়"
+      },
+      "answer": "c",
+      "explanation": "শৈবালের জাইগোটে ক্রোমোসোম সংখ্যা দ্বিগুণ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "শৈবালের জাইগোটে ক্রোমোসোম সংখ্যা → দ্বিগুণ হয়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_130",
+      "type": "single",
+      "question": "জীবের বৈচিত্র্য সৃষ্টির সূচনা হয় কোন ধাপে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লেপ্টোটিন",
+        "b": "জাইগোটিন",
+        "c": "ডিপ্লোটিন",
+        "d": "প্যাকাইটিন"
+      },
+      "answer": "d",
+      "explanation": "জীবের বৈচিত্র্য সৃষ্টির সূচনা হয় প্যাকাইটিন ধাপে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "জীবের বৈচিত্র্য সৃষ্টির সূচনা হয় → প্যাকাইটিন ধাপে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_131",
+      "type": "multiple_completion",
+      "question": "স্পোরোজেনিক মায়োসিস দেখা যায়—",
+      "statements": [
+        "i. শৈবালে",
+        "ii. মসে",
+        "iii. ফার্নে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "স্পোরোজেনিক মায়োসিস মস ও ফার্ন-এ দেখা যায়; শৈবালে জাইগোটিক মিয়োসিস ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "স্পোরোজেনিক মায়োসিস দেখা যায় → মস ও ফার্ন-এ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_132",
+      "type": "single",
+      "question": "প্লাজমোডিয়ামের কোষ বিভাজনের ধরন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইটোসিস",
+        "b": "অ্যামাইটোসিস",
+        "c": "মায়োসিস",
+        "d": "বাইনারি ফিশন"
+      },
+      "answer": "a",
+      "explanation": "প্লাজমোডিয়ামের কোষ বিভাজনের ধরন হলো মাইটোসিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "প্লাজমোডিয়ামের কোষ বিভাজনের ধরন → মাইটোসিস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_133",
+      "type": "single",
+      "question": "কোষ বিভাজনের ATP তৈরি হয় কোন দশায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোফেজ",
+        "b": "ইন্টারফেজ",
+        "c": "মেটাফেজ",
+        "d": "অ্যানাফেজ"
+      },
+      "answer": "b",
+      "explanation": "কোষ বিভাজনের ATP তৈরি হয় ইন্টারফেজ দশায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "কোষ বিভাজনের ATP তৈরি হয় → ইন্টারফেজ দশায়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_T01",
+      "type": "multiple_completion",
+      "question": "লোহিত রক্তকোষ (RBC) সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. একবার তৈরি হওয়ার পর আর বিভাজিত হয় না",
+        "ii. অস্থিমজ্জা থেকে অ্যামাইটোসিস পদ্ধতিতে পুনরুৎপাদিত হয়",
+        "iii. অস্থিমজ্জা থেকে পুনরুৎপাদনের সময় মাইটোসিস পদ্ধতিতে তৈরি হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "RBC একবার তৈরি হওয়ার পর আর বিভাজিত হয় না; তবে অস্থিমজ্জা থেকে পুনরুৎপাদনের সময় মাইটোসিস পদ্ধতিতে তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "RBC একবার তৈরি হওয়ার পর আর বিভাজিত হয় না; তবে অস্থিমজ্জা থেকে পুনরুৎপাদনের সময় মাইটোসিস পদ্ধতিতে তৈরি হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_T02",
+      "type": "multiple_completion",
+      "question": "কোষ বিভাজনের আবিষ্কার ও নামকরণ সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. মাইটোসিস সর্বপ্রথম দেখতে পান ওয়াল্টার ফ্লেমিং",
+        "ii. মাইটোসিস নামকরণ করেন ওয়াল্টার ফ্লেমিং",
+        "iii. Mitosis বিভাজনের ক্যারিওকাইনেসিস নামকরণ করেন শ্লাইখার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "কোষ বিভাজন আবিষ্কার ও মাইটোসিস নামকরণ করেন ওয়াল্টার ফ্লেমিং; মাইটোসিস সর্বপ্রথম দেখতে পান এবং ক্যারিওকাইনেসিস নামকরণ করেন শ্লাইখার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "কোষ বিভাজন আবিষ্কার করেন → ওয়াল্টার ফ্লেমিং। মাইটোসিস কোষ বিভাজন সর্বপ্রথম দেখতে পান শ্লাইখার, কিন্তু নামকরণ করেন ফ্লেমিং; আবার, Mitosis বিভাজনের ক্যারিওকাইনেসিস নামকরণ করেন শ্লাইখার।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_T03",
+      "type": "multiple_completion",
+      "question": "মানবদেহের কোষ ও কোষ বিভাজন সম্পর্কে সঠিক হলো—",
+      "statements": [
+        "i. মানবদেহে ১০০ ট্রিলিয়ন (10¹⁴) কোষ থাকে",
+        "ii. মানুষের জীবনকালে কোষগুলো প্রায় 10¹⁵ বার বিভাজিত হয়",
+        "iii. মানুষের জীবনকালে কোষগুলো প্রায় 10¹⁴ বার বিভাজিত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "মানবদেহে ১০০ ট্রিলিয়ন (10¹⁴) কোষ থাকে, আর মানুষের জীবনকালে কোষগুলো প্রায় 10¹⁵ বার বিভাজিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "মানবদেহে ১০০ ট্রিলিয়ন (10¹⁴) কোষ থাকে, আর মানুষের জীবনকালে কোষগুলো → 10¹⁵ প্রায় বিভাজিত হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_T04",
+      "type": "multiple_completion",
+      "question": "মাইটোসিসে নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাসের বিলুপ্তির ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. প্রোফেজ ধাপে বিলুপ্তি ঘটতে থাকে",
+        "ii. প্রো-মেটাফেজ ধাপে বিলুপ্তি ঘটে",
+        "iii. মেটাফেজ ধাপে সম্পূর্ণ বিলুপ্ত থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মাইটোসিসের প্রোফেজে নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাসের বিলুপ্তি ঘটতে থাকে, প্রো-মেটাফেজে বিলুপ্তি ঘটে এবং মেটাফেজে সম্পূর্ণ বিলুপ্ত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "মাইটোসিসের যে ধাপে নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাসের বিলুপ্তি ঘটতে থাকে → প্রোফেজ; নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাসের বিলুপ্তি ঘটে → প্রো-মেটাফেজ; নিউক্লিয়ার মেমব্রেন ও নিউক্লিওলাস সম্পূর্ণ বিলুপ্ত থাকে → মেটাফেজ।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_T05",
+      "type": "multiple_completion",
+      "question": "জননকোষ সম্পর্কিত বিভাজনের ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. জননকোষ বা গ্যামিট সৃষ্টি হয় মাইটোসিস প্রক্রিয়ায়",
+        "ii. জননকোষ বা গ্যামিট সৃষ্টি হয় মিয়োসিস প্রক্রিয়ায়",
+        "iii. জননকোষের সংখ্যা বৃদ্ধি হয় মাইটোসিস প্রক্রিয়ায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "জননকোষ বা গ্যামিট সৃষ্টি হয় মিয়োসিস প্রক্রিয়ায়, আর জননকোষের সংখ্যা বৃদ্ধি হয় মাইটোসিস প্রক্রিয়ায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "জননকোষ/গ্যামিট সৃষ্টি → মিয়োসিস; জননকোষের সংখ্যা বৃদ্ধি → মাইটোসিস।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_T06",
+      "type": "multiple_completion",
+      "question": "টিউমার সম্পর্কিত প্রক্রিয়ার ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. টিউমার সৃষ্টি হয় Oncogenesis প্রক্রিয়ায়",
+        "ii. টিউমার ছড়িয়ে পড়ে Metastasis প্রক্রিয়ায়",
+        "iii. টিউমার সৃষ্টি হয় Apoptosis প্রক্রিয়ায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "টিউমার সৃষ্টি হয় Oncogenesis প্রক্রিয়ায় এবং ছড়িয়ে পড়ে Metastasis প্রক্রিয়ায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "টিউমার সৃষ্টি হয় → Oncogenesis প্রক্রিয়ায়; ছড়িয়ে পড়ে → Metastasis প্রক্রিয়ায়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch02_T07",
+      "type": "multiple_completion",
+      "question": "মাইটোসিস কোষ বিভাজনের ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. অপত্য সেন্ট্রোমিয়ার তৈরি হয় মেটাফেজ পর্যায়ে",
+        "ii. অপত্য ক্রোমোজোম তৈরি হয় মেটাফেজ পর্যায়ে",
+        "iii. অপত্য ক্রোমোজোম তৈরি হয় অ্যানাফেজ পর্যায়ে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "অপত্য সেন্ট্রোমিয়ার তৈরি হয় মাইটোসিসের মেটাফেজ পর্যায়ে, তবে অপত্য ক্রোমোজোম তৈরি হয় মাইটোসিসের অ্যানাফেজ পর্যায়ে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 7,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "অপত্য সেন্ট্রোমিয়ার তৈরি হয় মাইটোসিসের মেটাফেজ পর্যায়ে, তবে অপত্য ক্রোমোজোম তৈরি হয় মাইটোসিসের অ্যানাফেজ পর্যায়ে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

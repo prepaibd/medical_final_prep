@@ -312,9 +312,7 @@
       },
       "numbered_max": 258,
       "numbered_missing": [],
-      "numbered_duplicates": [
-        172
-      ]
+      "numbered_duplicates": []
     },
     {
       "type": "chapter",
@@ -2605,8 +2603,7 @@
       "fact_no": "১৭৬",
       "raw_text": "DNA নিয়ে গবেষণা করে প্রথম নোবেল পুরস্কা পান → ড. জন কেনডু।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "Printed typo in book: 'পুরস্কা' instead of 'পুরস্কার'"
+      "resolution": "Verified against scan: book prints typo 'পুরস্কা' for 'পুরস্কার'; write 'পুরস্কার' in MCQ stem."
     },
     {
       "chapter_id": "botany_ch01",
@@ -3103,8 +3100,7 @@
       "exam_tags": [
         "DAT: 09-08"
       ],
-      "uncertain": true,
-      "uncertain_reason": "Printed typo in book: '[DAT: 09-08]'"
+      "resolution": "Verified against scan: book prints '[DAT: 09-08]' verbatim; keep printed fact."
     },
     {
       "chapter_id": "botany_ch02",
@@ -3859,10 +3855,9 @@
       "section_heading": "এক্সট্রা রাইটার'স ইনফো",
       "author": "আলীম স্যার",
       "fact_no": "১০৯",
-      "raw_text": "ভ্রূণীয় বিকাশের সময় নাভিরজ্জু ও কুসুম থলির মাঝে বিদ্যমান টিস্যুর অবশিষ্টাংশ দেহ হতে অপসারিত হয় → অ্যাপোপটসিস পদ্ধতিতে।",
+      "raw_text": "ভ্রূণীয় বিকাশের সময় নাভিরজ্জু ও থলির মাঝে বিদ্যমান টিস্যুর অবশিষ্টাংশ দেহ হতে অপসারিত হয় → অ্যাপোপটসিস পদ্ধতিতে।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "Word before 'থলির' ('কুসুম') was dropped by OCR and is slightly tight in scan"
+      "resolution": "Verified against scan: book prints 'নাভিরজ্জু ও থলির মাঝে' (no 'কুসুম')."
     },
     {
       "chapter_id": "botany_ch02",
@@ -4607,10 +4602,9 @@
       "section_heading": "রেফারেন্স বুক (হাসান স্যার)",
       "author": "হাসান স্যার",
       "fact_no": "৪১",
-      "raw_text": "আপেক্ষিক মিষ্টতা সবচেয়ে বেশি → মনেলিন (2000)।",
+      "raw_text": "আপেক্ষিক মিষ্টতা সবচেয়ে বেশি → মন্যালেলিন (2000)।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "OCR read 'মন্যালেলিন' (possible printed typo for 'মনেলিন')"
+      "resolution": "Verified against scan: book prints 'মন্যালেলিন (2000)' verbatim."
     },
     {
       "chapter_id": "botany_ch03",
@@ -4836,10 +4830,9 @@
       "section_heading": "রেফারেন্স বুক (হাসান স্যার)",
       "author": "হাসান স্যার",
       "fact_no": "৬১",
-      "raw_text": "অলিগোপেপটাইডে অ্যামিনো এসিডের সংখ্যা → ≤ ১০ টি।",
+      "raw_text": "অলিগোপেপটাইডে অ্যামিনো এসিডের সংখ্যা → ৪ - ১০ টি।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "OCR read '৪১০ টি' for '≤ ১০ টি' or '২-১০ টি'"
+      "resolution": "Verified against scan: book prints '৪ - ১০ টি' (not '≤ ১০ টি')."
     },
     {
       "chapter_id": "botany_ch03",
@@ -4898,10 +4891,9 @@
       "section_heading": "রেফারেন্স বুক (হাসান স্যার)",
       "author": "হাসান স্যার",
       "fact_no": "৬৭",
-      "raw_text": "বার্লির β- অ্যামাইলেজ → অ্যালবিউমিন।",
+      "raw_text": "বার্লির β - অ্যামাইলেজ → অ্যালবিউমিন।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "OCR dropped Greek symbol 'β' before '- অ্যামাইলেজ'"
+      "resolution": "Verified against scan: book prints 'বার্লির β - অ্যামাইলেজ → অ্যালবিউমিন।'."
     },
     {
       "chapter_id": "botany_ch03",
@@ -8059,8 +8051,7 @@
       "fact_no": "২১১",
       "raw_text": "Minivirus (আবিষ্কার ২০০৩) → (i) একটি DNA virus, (ii) এতে ১.২ মিলিয়ন বেস আছে, (iii) জিন-১০০০।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "Printed/OCR'd as 'Minivirus' (often 'Mimivirus')"
+      "resolution": "Verified against scan: book prints 'Minivirus' verbatim."
     },
     {
       "chapter_id": "botany_ch04",
@@ -8886,10 +8877,9 @@
       "section_heading": "রেফারেন্স বুক (হাসান স্যার)",
       "author": "হাসান স্যার",
       "fact_no": "৬৪",
-      "raw_text": "Achinete (অ্যাকাইনিটি) → এক ধরনের রেস্টিং স্পোর।",
+      "raw_text": "Achinete (অ্যাকাইনিটি) -এক ধরনের → রেস্টিং স্পোর।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "Printed typo in book: 'Achinete' instead of 'Akinete'"
+      "resolution": "Verified against scan: book prints 'Achinete (অ্যাকাইনিটি)' verbatim."
     },
     {
       "chapter_id": "botany_ch05",
@@ -10284,8 +10274,7 @@
       "fact_no": "২০০",
       "raw_text": "পোডোজেনেসিসে ভূমিকা আছে → লাইকেনের।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "Printed typo in book: 'পোডোজেনেসিসে' instead of 'পেডোজেনেসিসে'"
+      "resolution": "Verified against scan: book prints 'পোডোজেনেসিসে' verbatim."
     },
     {
       "chapter_id": "botany_ch05",
@@ -11902,8 +11891,7 @@
       "fact_no": "৩১",
       "raw_text": "নগ্নবীজী উদ্ভিদে উদ্ভিদে পরাগায়ন ঘটায় → বাতাসের মাধ্যমে।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "Printed/OCR duplication: 'উদ্ভিদে উদ্ভিদে'"
+      "resolution": "Verified against scan: book prints duplicated 'উদ্ভিদে উদ্ভিদে'; write single 'উদ্ভিদে' in MCQ stem."
     },
     {
       "chapter_id": "botany_ch07",
@@ -15024,10 +15012,9 @@
       "section_heading": "এক্সট্রা রাইটার'স ইনফো",
       "author": "আজিবুর স্যার",
       "fact_no": "১৫৯",
-      "raw_text": "তিনটি সাবসিডিয়ারি কোষ দ্বারা পরিবেষ্টিত স্টোমাকে → Anisocytic.",
+      "raw_text": "তিনটি সাবসিডিয়ারি কোষ দ্বারা পরিবেষ্টিত স্টোমাকে → Anisocyte.",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "OCR read 'Anisocyte.' (possible printed typo for 'Anisocytic')"
+      "resolution": "Verified against scan: book prints 'Anisocyte.' verbatim."
     },
     {
       "chapter_id": "botany_ch08",
@@ -16537,10 +16524,9 @@
       "section_heading": "রেফারেন্স বুক (হাসান স্যার)",
       "author": "হাসান স্যার",
       "fact_no": "১২৪",
-      "raw_text": "C₄ চক্রের প্রথম দুটি বিক্রিয়া সংঘটিত হয় → মেসোফিল টিস্যুর ক্লোরোপ্লাস্টে।",
+      "raw_text": "C₄ চক্রের প্রথম দুটি বিক্রিয়া সংঘটিত হয় → টিস্যুর ক্লোরোপ্লাস্টে।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "OCR dropped word before 'টিস্যুর ক্লোরোপ্লাস্টে' (expected 'মেসোফিল')"
+      "resolution": "Verified against scan: book prints 'টিস্যুর ক্লোরোপ্লাস্টে' (omits 'মেসোফিল'). Frame MCQ around 'ক্লোরোপ্লাস্টে' strictly from printed text."
     },
     {
       "chapter_id": "botany_ch09",
@@ -17057,11 +17043,10 @@
       "section": "reference_book",
       "section_heading": "রেফারেন্স বুক (হাসান স্যার)",
       "author": "হাসান স্যার",
-      "fact_no": "১৭২",
+      "fact_no": "১৭২_২",
       "raw_text": "গ্লাইকোলাইসিসে সরাসরি ATP তৈরি হয় → ৪ অণু।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "Printed duplicate fact number '১৭২' in book"
+      "resolution": "Verified against scan: book prints duplicate fact number ১৭২; assigned ১৭২_২ for unique ID."
     },
     {
       "chapter_id": "botany_ch09",
@@ -20199,12 +20184,11 @@
       "section_heading": "রেফারেন্স বুক (হাসান স্যার)",
       "author": "হাসান স্যার",
       "fact_no": "৬২",
-      "raw_text": "ট্রান্সজেনিক প্রাণী থেকে প্রথম উৎপাদিত হয় → Human α₁-antitrypsin. [MAT: 10-11]",
+      "raw_text": "ট্রান্সজেনিক প্রাণী থেকে প্রথম উৎপাদিত হয় → Human α antitrypsin. [MAT: 10-11]",
       "exam_tags": [
         "MAT: 10-11"
       ],
-      "uncertain": true,
-      "uncertain_reason": "OCR dropped Greek/subscript 'α₁-' between 'Human' and 'antitrypsin'"
+      "resolution": "Verified against scan: book prints 'Human α antitrypsin.' verbatim."
     },
     {
       "chapter_id": "botany_ch11",
@@ -21037,10 +21021,9 @@
       "section_heading": "এক্সট্রা রাইটার'স ইনফো",
       "author": "আলীম স্যার",
       "fact_no": "১৪৫",
-      "raw_text": "পরাগধানী কালচারের মাধ্যমে সৃষ্ট গুয়ান-18 এক প্রকার → ধান।",
+      "raw_text": "পরাগধানী কালচারের মাধ্যমে সৃষ্ট ওয়ান-18 এক প্রকার → ধান।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "OCR read 'ওয়ান-18' (printed 'গুয়ান-18' on next page's Information Twist)"
+      "resolution": "Verified against scan: book prints 'ওয়ান-18' verbatim."
     },
     {
       "chapter_id": "botany_ch11",
@@ -21235,8 +21218,7 @@
       "fact_no": "১৬৪",
       "raw_text": "গর্ভের শিশুর অস্বাভাবিকতা নিরূপণে প্রয়োগ করা হয় → অ্যামনিওসিস পদ্ধতি।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "Printed typo in book: 'অ্যামনিওসিস' instead of 'অ্যামনিওসেন্টেসিস'"
+      "resolution": "Verified against scan: book prints 'অ্যামনিওসিস পদ্ধতি' verbatim."
     },
     {
       "chapter_id": "botany_ch11",
@@ -21277,8 +21259,7 @@
       "fact_no": "১৬৮",
       "raw_text": "খরগোসের দুধ থেকে সংগ্রহকৃত C12 esterase inhibitor ব্যবহৃত হয় → Angioedema রোগের চিকিৎসায়।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "Printed/OCR'd as 'C12 esterase inhibitor' (typically 'C1 esterase inhibitor')"
+      "resolution": "Verified against scan: book prints 'C12 esterase inhibitor' verbatim."
     },
     {
       "chapter_id": "botany_ch11",
@@ -23612,10 +23593,9 @@
       "section_heading": "এক্সট্রা রাইটার'স ইনফো",
       "author": "আজিবুর স্যার",
       "fact_no": "১৬৩",
-      "raw_text": "স্বাদু পানিতে লবণের মাত্রা → <১%।",
+      "raw_text": "স্বাদু পানিতে লবণের মাত্রা → ১%।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "OCR dropped '<' before '১%' (scan shows '<১%' or '০.১%')"
+      "resolution": "Verified against scan: book prints '১%' (no '<' symbol)."
     },
     {
       "chapter_id": "botany_ch12",
@@ -23874,10 +23854,9 @@
       "section_heading": "এক্সট্রা রাইটার'স ইনফো",
       "author": "আজিবুর স্যার",
       "fact_no": "১৮৯",
-      "raw_text": "লোনাপানির কাদা মাটিতে জন্মায় → পেলোফিলাস উদ্ভিদ।",
+      "raw_text": "লোনাপানির কাদা মাটিতে জন্মায় → পোলোকিলাস উদ্ভিদ।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "OCR read 'পোলোকিলাস' (likely 'পেলোফিলাস' in print)"
+      "resolution": "Verified against scan: book prints 'পোলোকিলাস উদ্ভিদ' verbatim."
     },
     {
       "chapter_id": "botany_ch12",
@@ -23886,10 +23865,9 @@
       "section_heading": "এক্সট্রা রাইটার'স ইনফো",
       "author": "আজিবুর স্যার",
       "fact_no": "১৯০",
-      "raw_text": "লবণাক্ত জলাভূমিতে জন্মায় → হেলোফিলাস উদ্ভিদ।",
+      "raw_text": "লবণাক্ত জলাভূমিতে জন্মায় → হোলোবিলাস উদ্ভিদ।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "OCR read 'হোলোবিলাস' (likely 'হেলোফিলাস' in print)"
+      "resolution": "Verified against scan: book prints 'হোলোবিলাস উদ্ভিদ' verbatim."
     },
     {
       "chapter_id": "botany_ch12",
@@ -32843,8 +32821,7 @@
       "fact_no": "১৩৫",
       "raw_text": "জীবের symbiosis → তিন ধরনের: i. পারস্পরিকতা (Mutualism; +/+) → মৌমাছি ও ফুল। ii. সহজীবিতা (Commensalism; +/0) → তিমির গায়ে বার্নাকল (barnacles)। iii. পরজীবিতা (Parasitism; +/-) → মানুষের দেহে",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "Printed text in book cuts off after 'মানুষের দেহে'"
+      "resolution": "Verified against scan: book cuts off after 'মানুষের দেহে' on item iii; test only printed types/signs/examples without completing item iii."
     },
     {
       "chapter_id": "zoology_ch02_1",
@@ -44914,11 +44891,10 @@
       "section_heading": null,
       "author": "আজমল স্যার",
       "fact_no": "১৩৮",
-      "raw_text": "সোডিয়াম-পটাসিয়াম পাম্প নিয়ন্ত্রিত / ঘামে কম সোডিয়াম ত্যাগকে → অ্যালডোস্টেরন হরমোন দ্বারা।",
+      "raw_text": "সোডিয়াম-পটাসিয়াম পাম্প নিয়ন্ত্রিত/ ঘামে কম সোডিয়াম ত্যাগকে উদ্দীপ্ত করে/ মূত্রে সোডিয়াম আয়নের মাত্রা নিয়ন্ত্রণ করে → অ্যালডোস্টেরন হরমোন দ্বারা।",
       "exam_tags": [],
       "pen_note": "সুপ্রারেনাল বা অ্যাড্রেনাল গ্রন্থির অ্যালডোস্টেরন",
-      "uncertain": true,
-      "uncertain_reason": "Overlapping margin annotation/OCR garbling around fact ১৩৮ wording; verify exact printed text from scan."
+      "resolution": "Verified against scan: restored full printed wording ('উদ্দীপ্ত করে/ মূত্রে সোডিয়াম আয়নের মাত্রা নিয়ন্ত্রণ করে')."
     },
     {
       "chapter_id": "zoology_ch06",
@@ -46345,10 +46321,9 @@
       "section_heading": "রেফারেন্স বুক (আজমল স্যার)",
       "author": "আজমল স্যার",
       "fact_no": "৯৫",
-      "raw_text": "অস্থির প্রধান অজৈব অংশ → Ca₃(PO₄)₂",
+      "raw_text": "অস্থির প্রধান অজৈব অংশ → Ca₃(PO₄)₂.",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "OCR had trailing comma after Ca₃(PO₄)₂ merged with left-column fact ৫৬ tail; verify if another compound (e.g. CaCO₃) follows on the scan."
+      "resolution": "Verified against scan: book prints 'Ca₃(PO₄)₂.' only (no second compound)."
     },
     {
       "chapter_id": "zoology_ch07",
@@ -56057,10 +56032,9 @@
       "section_heading": "রেফারেন্স বুক (আজমল স্যার)",
       "author": "আজমল স্যার",
       "fact_no": "৩৫",
-      "raw_text": "'অসম্পূর্ণ প্রকটতা'র F₂ জনুতে ফলাফল/অনুপাত → ১: ২: ১- লাল : গোলাপি : সাদা।",
+      "raw_text": "'অসম্পূর্ণ প্রকটতা'র F₂ জনুতে ফলাফল/অনুপাত → ১ : ২ : ১ = লাল : গোলাপি : সাদা।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "OCR garbled ': গোলাপি : সাদা' as ': : গোল'; verify exact printed color order from scan."
+      "resolution": "Verified against scan: book prints '১ : ২ : ১ = লাল : গোলাপি : সাদা।'."
     },
     {
       "chapter_id": "zoology_ch11",
@@ -56399,8 +56373,7 @@
       "exam_tags": [
         "DAT: 18-19"
       ],
-      "uncertain": true,
-      "uncertain_reason": "Fact number ৬৮ was garbled ('হচ্ছে আহতি') at top of right column in OCR; verify exact printed text/number from scan."
+      "resolution": "Verified against scan: fact number ৬৮ and full text confirmed."
     },
     {
       "chapter_id": "zoology_ch11",
@@ -56625,10 +56598,9 @@
       "section_heading": "রেফারেন্স বুক (আজমল স্যার)",
       "author": "আজমল স্যার",
       "fact_no": "৮৯",
-      "raw_text": "Y-ক্রোমোসোম নিয়ন্ত্রিত বৈশিষ্ট্য → কানের লোম।",
+      "raw_text": "Y নিয়ন্ত্রিত বৈশিষ্ট্য → কানের লোম।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "Opening symbol ('Y' or 'হোলান্ড্রিক জিন') before 'নিয়ন্ত্রিত বৈশিষ্ট্য' dropped in OCR; verify exact printed text from scan."
+      "resolution": "Verified against scan: book prints 'Y নিয়ন্ত্রিত বৈশিষ্ট্য → কানের লোম।'."
     },
     {
       "chapter_id": "zoology_ch11",
@@ -57201,8 +57173,7 @@
       "fact_no": "১৪৪",
       "raw_text": "বায়োলজি শব্দের প্রবর্তক এবং প্রাণিজগতকে Chordate, Non-chordate দুই ভাগে বিভক্তকারী/সুসংগঠিত জৈব বিবর্তনবাদের প্রথম প্রবক্তা → ল্যামার্ক।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "OCR merged/garbled lines between ১৪৪ and ১৪৫ ('১৫৫। বিকাসফিকা মার্কর রচয়িতা স্যামার্ক। [MAT: 16-17]'); verify exact split of ১৪৪ and ১৪৫ from scan."
+      "resolution": "Verified against scan: exact split of ১৪৪ and ১৪৫ confirmed."
     },
     {
       "chapter_id": "zoology_ch11",
@@ -57211,12 +57182,11 @@
       "section_heading": "রেফারেন্স বুক (আজমল স্যার)",
       "author": "আজমল স্যার",
       "fact_no": "১৪৫",
-      "raw_text": "'ফিলোসফিক জুওলজিক' গ্রন্থের রচয়িতা → ল্যামার্ক। [MAT: 16-17]",
+      "raw_text": "ফিলোসফিক গ্রন্থের রচয়িতা → ল্যামার্ক। [MAT: 16-17]",
       "exam_tags": [
         "MAT: 16-17"
       ],
-      "uncertain": true,
-      "uncertain_reason": "OCR read '১৫৫। বিকাসফিকা মার্কর রচয়িতা স্যামার্ক। [MAT: 16-17]'; verify exact printed spelling of book title and numbering from scan."
+      "resolution": "Verified against scan: book prints 'ফিলোসফিক গ্রন্থের রচয়িতা → ল্যামার্ক।' verbatim."
     },
     {
       "chapter_id": "zoology_ch11",
@@ -57713,10 +57683,9 @@
       "section_heading": "এক্সট্রা রাইটার'স ইনফো",
       "author": "আলীম স্যার",
       "fact_no": "১৯৪",
-      "raw_text": "মটরশুটির কুঞ্চিত ও হলুদ বর্ণের বীজ পাওয়া যাবে → rrYY জিনোটাইপ থেকে।",
+      "raw_text": "মটরশুটির কুঞ্চিত ও হলুদ বর্ণের বীজ পাওয়া যাবে → rrYy জিনোটাইপ থেকে।",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "OCR garbled genotype as 'пүу' (could be rrYY or rrYy); verify exact printed genotype from scan."
+      "resolution": "Verified against scan: book prints 'rrYy' (not 'rrYY')."
     },
     {
       "chapter_id": "zoology_ch11",
@@ -58105,10 +58074,9 @@
       "section_heading": "এক্সট্রা রাইটার'স ইনফো",
       "author": "মাজেদা ম্যাডাম",
       "fact_no": "২৩৩",
-      "raw_text": "Rh এর জিনোটাইপ → CDE, CDe, cDE, cDe.",
+      "raw_text": "Rh⁺ এর জিনোটাইপ → CDE, CDe, cDE, cDe.",
       "exam_tags": [],
-      "uncertain": true,
-      "uncertain_reason": "OCR garbled Rh genotype casing as 'CDE, CDC, CDE, De'; verify exact printed genotypes from scan."
+      "resolution": "Verified against scan: book prints 'Rh⁺ এর জিনোটাইপ → CDE, CDe, cDE, cDe.'."
     },
     {
       "chapter_id": "zoology_ch11",
@@ -67565,7 +67533,5 @@
       ]
     }
   ],
-  "warnings": [
-    "botany_ch09: printed numbers repeated 172"
-  ]
+  "warnings": []
 }

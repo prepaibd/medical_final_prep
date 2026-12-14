@@ -1,0 +1,3335 @@
+{
+  "chapter_id": "botany_ch06",
+  "subject_id": "biology",
+  "subject_name": "জীববিজ্ঞান",
+  "paper": "উদ্ভিদবিজ্ঞান",
+  "chapter_no": 6,
+  "chapter_title": "ব্রায়োফাইটা ও টেরিডোফাইটা",
+  "reference_book": "হাসান স্যার",
+  "questions": [
+    {
+      "id": "biology_botany_ch06_01",
+      "type": "single",
+      "question": "মস (Bryophytes)-এর স্ত্রী জননাঙ্গের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Antheridium",
+        "b": "Archegonium",
+        "c": "Sporangium",
+        "d": "Oogonium"
+      },
+      "answer": "b",
+      "explanation": "মস (Bryophytes)-এর স্ত্রী জননাঙ্গের নাম Archegonium।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "মস (Bryophytes) এর স্ত্রী জননাঙ্গের নাম → Archegonium. [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_02",
+      "type": "single",
+      "question": "'প্রোটোনেমা' নিচের কোন উদ্ভিদে পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মস",
+        "b": "ফার্ন",
+        "c": "শৈবাল",
+        "d": "ছত্রাক"
+      },
+      "answer": "a",
+      "explanation": "মস উদ্ভিদে 'প্রোটোনেমা' পাওয়া যায়।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "'প্রোটোনেমা' পাওয়া যায় → মস-এ। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_03",
+      "type": "single",
+      "question": "ব্রায়োফাইটের নিষেকের জন্য কোন মাধ্যম প্রয়োজন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বায়বীয়",
+        "b": "কঠিন",
+        "c": "তরল",
+        "d": "শুষ্ক"
+      },
+      "answer": "c",
+      "explanation": "ব্রায়োফাইটের নিষেকের জন্য তরল মাধ্যম (পানি) প্রয়োজন।",
+      "exam_tags": [
+        "MAT: 14-15"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "ব্রায়োফাইটের নিষেকের জন্য যে মাধ্যম প্রয়োজন → তরল। [MAT: 14-15]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_04",
+      "type": "single",
+      "question": "নিচের কোন উদ্ভিদে ভ্রূণ উৎপন্ন হয় না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রায়োফাইটা উদ্ভিদে",
+        "b": "টেরিডোফাইটা উদ্ভিদে",
+        "c": "নগ্নবীজী উদ্ভিদে",
+        "d": "সমাঙ্গবর্গ উদ্ভিদে"
+      },
+      "answer": "d",
+      "explanation": "সমাঙ্গবর্গ উদ্ভিদে ভ্রূণ উৎপন্ন হয় না।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "ভ্রূণ উৎপন্ন হয় না → সমাঙ্গবর্গ উদ্ভিদে। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_05",
+      "type": "multiple_completion",
+      "question": "Lower cryptogamous উদ্ভিদের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. শৈবাল",
+        "ii. ছত্রাক",
+        "iii. টেরিডোফাইটা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "শৈবাল ও ছত্রাক হলো Lower cryptogamous উদ্ভিদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "Lower cryptogamous → শৈবাল, ছত্রাক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_06",
+      "type": "single",
+      "question": "গ্রিক 'Bryon' শব্দের অর্থ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফার্ন",
+        "b": "মস",
+        "c": "পাতা",
+        "d": "উদ্ভিদ"
+      },
+      "answer": "b",
+      "explanation": "গ্রিক শব্দ 'Bryon'-এর অর্থ মস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "গ্রিক Bryon অর্থ → মস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_07",
+      "type": "single",
+      "question": "ব্রায়োফাইটার জীবনচক্রে প্রকট দশা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পোরোফাইটিক",
+        "b": "ডিপ্লয়েড",
+        "c": "গ্যামিটোফাইটিক",
+        "d": "রেণুধর"
+      },
+      "answer": "c",
+      "explanation": "ব্রায়োফাইটার জীবনচক্রে গ্যামিটোফাইটিক দশা প্রকট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "ব্রায়োফাইটার জীবনচক্রে প্রকট দশা → গ্যামিটোফাইটিক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_08",
+      "type": "single",
+      "question": "নিচের কোন শ্রেণিকে লিভারওয়ার্ট বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Anthocerotae",
+        "b": "Musci",
+        "c": "Filicinae",
+        "d": "Hepaticae"
+      },
+      "answer": "d",
+      "explanation": "Hepaticae শ্রেণির ব্রায়োফাইটদের লিভারওয়ার্ট বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "লিভারওয়ার্ট বলা হয় → Hepaticae কে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_09",
+      "type": "single",
+      "question": "Riccia তথা ব্রায়োফাইটের পুংজননাঙ্গের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যান্থেরিডিয়াম",
+        "b": "আর্কিগোনিয়াম",
+        "c": "স্পোরাঞ্জিয়াম",
+        "d": "ক্যাপসুল"
+      },
+      "answer": "a",
+      "explanation": "Riccia-র তথা ব্রায়োফাইটের পুংজননাঙ্গের নাম অ্যান্থেরিডিয়াম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "Riccia-র পুংজনন অঙ্গ/ব্রায়োফাইটের পুংজননাঙ্গের নাম → অ্যান্থেরিডিয়াম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_10",
+      "type": "single",
+      "question": "Riccia-র স্ত্রী জননাঙ্গের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যান্থেরিডিয়াম",
+        "b": "আর্কিগোনিয়াম",
+        "c": "স্পোরাঞ্জিয়াম",
+        "d": "উগোনিয়াম"
+      },
+      "answer": "b",
+      "explanation": "Riccia-র স্ত্রী জনন অঙ্গের নাম আর্কিগোনিয়াম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "Riccia-র স্ত্রী জনন অঙ্গ → আর্কিগোনিয়াম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_11",
+      "type": "single",
+      "question": "Riccia-র রেণুধর উদ্ভিদটি কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হ্যাপ্লয়েড (n)",
+        "b": "ট্রিপ্লয়েড (3n)",
+        "c": "ডিপ্লয়েড (2n)",
+        "d": "টেট্রাপ্লয়েড (4n)"
+      },
+      "answer": "c",
+      "explanation": "Riccia-র রেণুধর (স্পোরোফাইট) উদ্ভিদটি ডিপ্লয়েড (2n)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "Riccia-র রেণুধর উদ্ভিদটি → ডিপ্লয়েড (2n).",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_12",
+      "type": "single",
+      "question": "Riccia-এর প্রধান উদ্ভিদদেহটি কোন প্রকৃতির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পোরোফাইট",
+        "b": "রেণুধর",
+        "c": "ডিপ্লয়েড",
+        "d": "গ্যামিটোফাইট"
+      },
+      "answer": "d",
+      "explanation": "Riccia-এর প্রধান উদ্ভিদদেহটি গ্যামিটোফাইট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "Riccia এর প্রধান উদ্ভিদদেহটি → গ্যামিটোফাইট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_13",
+      "type": "multiple_completion",
+      "question": "ব্রায়োফাইটার অ্যান্থেরিডিয়ামের আকৃতি হতে পারে—",
+      "statements": [
+        "i. বেলনাকার বা সিলিন্ড্রিক্যাল",
+        "ii. ফ্লাস্ক আকৃতির",
+        "iii. গদাকার বা নাশপাতি আকৃতির"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ব্রায়োফাইটার অ্যান্থেরিডিয়ামের আকৃতি সিলিন্ড্রিক্যাল/বেলনাকার, গদাকার, গোলাকার বা নাশপাতি আকৃতির হয়; ফ্লাস্ক আকৃতির হয় আর্কিগোনিয়াম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "ব্রায়োফাইটার অ্যান্থেরিডিয়ামের আকৃতি → সিলিন্ড্রিক্যাল/ বেলনাকার/গদাকার/গোলাকার/নাশপাতি আকৃতি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_14",
+      "type": "single",
+      "question": "উদ্ভিদজগতের উভচর উদ্ভিদ বলা হয় কোন গোষ্ঠীকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রায়োফাইটা",
+        "b": "টেরিডোফাইটা",
+        "c": "সমাঙ্গবর্গ",
+        "d": "নগ্নবীজী"
+      },
+      "answer": "a",
+      "explanation": "ব্রায়োফাইটা হলো উভচর উদ্ভিদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "ব্রায়োফাইটা হলো → উভচর উদ্ভিদ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_15",
+      "type": "single",
+      "question": "কোন উদ্ভিদের স্পোরোফাইট থ্যালাসে নিমজ্জিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Pteris",
+        "b": "Riccia",
+        "c": "Dryopteris",
+        "d": "Equisetum"
+      },
+      "answer": "b",
+      "explanation": "Riccia উদ্ভিদের স্পোরোফাইট থ্যালাসে নিমজ্জিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "যে উদ্ভিদের স্পোরোফাইট থ্যালাসে নিমজ্জিত থাকে → Riccia.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_16",
+      "type": "multiple_completion",
+      "question": "Riccia-র স্কেলের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. এটি এককোষী",
+        "ii. এটি বহুকোষী",
+        "iii. এটি থ্যালাসের নিচের পৃষ্ঠ হতে সৃষ্টি হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "থ্যালাসের নিচের পৃষ্ঠ হতে বহুকোষী স্কেল সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "থ্যালাসের নিচের পৃষ্ঠ হতে সৃষ্টি হয় → বহুকোষী স্কেল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_17",
+      "type": "single",
+      "question": "Riccia-র রাইজয়েড কত প্রকার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ প্রকার",
+        "b": "৩ প্রকার",
+        "c": "২ প্রকার",
+        "d": "৪ প্রকার"
+      },
+      "answer": "c",
+      "explanation": "রাইজয়েড ২ প্রকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "রাইজয়েড → ২ প্রকার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_18",
+      "type": "single",
+      "question": "প্রস্থচ্ছেদে Riccia-র থ্যালাসকে কয়টি অঞ্চলে বিভক্ত দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২টি অঞ্চলে",
+        "b": "৪টি অঞ্চলে",
+        "c": "৫টি অঞ্চলে",
+        "d": "৩টি অঞ্চলে"
+      },
+      "answer": "d",
+      "explanation": "প্রস্থচ্ছেদে থ্যালাসকে ৩টি অঞ্চলে বিভক্ত দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "প্রস্থচ্ছেদে থ্যালাসকে বিভক্ত দেখা যায় → ৩ টি অঞ্চলে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_19",
+      "type": "single",
+      "question": "থ্যালাসের উপর কোন উপবৃদ্ধি হতে নতুন Riccia উদ্ভিদ সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টিউবার",
+        "b": "স্কেল",
+        "c": "রাইজয়েড",
+        "d": "সোরাস"
+      },
+      "answer": "a",
+      "explanation": "থ্যালাসের উপর সৃষ্ট টিউবার নামক উপবৃদ্ধি হতে নতুন Riccia উদ্ভিদ সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "থ্যালাসের উপর যে উপবৃদ্ধি হতে নতুন Riccia উদ্ভিদ সৃষ্টি হয় → টিউবার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_20",
+      "type": "multiple_completion",
+      "question": "Riccia থ্যালাসের নিম্নত্বক হতে নির্গত হয়—",
+      "statements": [
+        "i. এককোষী রাইজয়েড",
+        "ii. বহুকোষী স্কেল",
+        "iii. বায়ুপ্রকোষ্ঠ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "থ্যালাসের নিম্নত্বক হতে এককোষী রাইজয়েড ও বহুকোষী স্কেল নির্গত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "এককোষী রাইজয়েড ও বহুকোষী স্কেল নির্গত হয় → নিম্নত্বক হতে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_21",
+      "type": "single",
+      "question": "Riccia থ্যালাসের কোন অঞ্চলে প্রচুর শ্বেতসার কণা থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সালোকসংশ্লেষণকারী অঞ্চলে",
+        "b": "সঞ্চয়ী অঞ্চলে",
+        "c": "নিম্নত্বক অঞ্চলে",
+        "d": "ঊর্ধ্বত্বক অঞ্চলে"
+      },
+      "answer": "b",
+      "explanation": "সঞ্চয়ী অঞ্চলে প্রচুর শ্বেতসার কণা থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "প্রচুর শ্বেতসার কণা থাকে → সঞ্চয়ী অঞ্চলে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_22",
+      "type": "single",
+      "question": "Riccia-এর কোন দশাতে কেবল ক্যাপসুল থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যামিটোফাইটিক",
+        "b": "হ্যাপ্লয়েড",
+        "c": "স্পোরোফাইটিক",
+        "d": "অঙ্গজ"
+      },
+      "answer": "c",
+      "explanation": "Riccia-এর স্পোরোফাইটিক দশাতে কেবল ক্যাপসুল থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "Riccia এর যে দশাতে কেবল ক্যাপসুল থাকে → স্পোরোফাইটিক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_23",
+      "type": "single",
+      "question": "Riccia-এর থ্যালাস কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অশাখ",
+        "b": "জালিকাকার",
+        "c": "একপক্ষল",
+        "d": "দ্ব্যাগ্র-শাখান্বিত"
+      },
+      "answer": "d",
+      "explanation": "Riccia-এর থ্যালাস দ্ব্যাগ্র-শাখান্বিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "Riccia এর থ্যালাস → দ্ব্যাগ্র-শাখান্বিত।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_24",
+      "type": "single",
+      "question": "Riccia-এর থ্যালাসের কোন অঞ্চলে বায়ুপ্রকোষ্ঠ নেই?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সঞ্চয়ী অঞ্চলে",
+        "b": "সালোকসংশ্লেষণকারী অঞ্চলে",
+        "c": "আত্তীকরণ অঞ্চলে",
+        "d": "পৃষ্ঠীয় অঞ্চলে"
+      },
+      "answer": "a",
+      "explanation": "Riccia-এর থ্যালাসের সঞ্চয়ী অঞ্চলে বায়ুপ্রকোষ্ঠ নেই।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "Riccia এর থ্যালাসের যে অঞ্চলে বায়ুপ্রকোষ্ঠ নেই → সঞ্চয়ী অঞ্চলে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_25",
+      "type": "single",
+      "question": "Riccia-র যৌন জননে শুক্রাণুর ফ্ল্যাজেলা সংখ্যা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১টি",
+        "b": "২টি",
+        "c": "৪টি",
+        "d": "বহু"
+      },
+      "answer": "b",
+      "explanation": "Riccia-র যৌন জননে শুক্রাণুর ফ্ল্যাজেলা সংখ্যা ২টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "Riccia-র যৌন জননে শুক্রাণুর ফ্ল্যাজেলা সংখ্যা → ২টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_26",
+      "type": "single",
+      "question": "নিচের কোন উদ্ভিদে অসীম বৃদ্ধি পরিলক্ষিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Riccia",
+        "b": "Semibarbula",
+        "c": "Anthoceros",
+        "d": "Pteris"
+      },
+      "answer": "c",
+      "explanation": "Anthoceros-এ অসীম বৃদ্ধি পরিলক্ষিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "অসীম বৃদ্ধি পরিলক্ষিত হয় → Anthoceros তে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_27",
+      "type": "single",
+      "question": "উদ্ভিদজগতের বিবর্তনিক ধারায় প্রাথমিক স্থলজ উদ্ভিদের বৈশিষ্ট্য প্রদর্শন করে কোন গোষ্ঠী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Algae",
+        "b": "Fungi",
+        "c": "Pteridophyte",
+        "d": "Bryophyte"
+      },
+      "answer": "d",
+      "explanation": "উদ্ভিদজগতের বিবর্তনিক ধারায় Bryophyte প্রাথমিক স্থলজ উদ্ভিদের বৈশিষ্ট্য প্রদর্শন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "উদ্ভিদজগতের বিবর্তনিক ধারায় প্রাথমিক স্থলজ উদ্ভিদের বৈশিষ্ট্য প্রদর্শন করে → Bryophyte.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_28",
+      "type": "multiple_completion",
+      "question": "ব্রায়োফাইটার উন্নত বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. হর্নওয়াটের ক্যাপসিউলে কলুমেলার উপস্থিতি",
+        "ii. পরিবহন টিস্যুর অনুপস্থিতি",
+        "iii. ক্যাপসিউলে ভাজক টিস্যুর উপস্থিতি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "হর্নওয়াটের ক্যাপসিউলে কলুমেলার উপস্থিতি ও ক্যাপসিউলে ভাজক টিস্যুর উপস্থিতি ব্রায়োফাইটার উন্নত বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "হর্নওয়াটের ক্যাপসিউলে কলুমেলার উপস্থিতি, ক্যাপসিউলে ভাজক টিস্যুর উপস্থিতি → ব্রায়োফাইটার উন্নত বৈশিষ্ট্য।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_29",
+      "type": "single",
+      "question": "নিচের কোনটি একটি অন্যতম জলজ ব্রায়োফাইট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Riccia fluitans",
+        "b": "Semibarbula",
+        "c": "Pteris",
+        "d": "Dryopteris"
+      },
+      "answer": "a",
+      "explanation": "Riccia fluitans একটি অন্যতম জলজ ব্রায়োফাইট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "একটি অন্যতম জলজ ব্রায়োফাইট হলো → Riccia fluitans.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_30",
+      "type": "single",
+      "question": "বাংলাদেশে প্রাপ্ত Riccia-এর প্রজাতি সংখ্যা কতটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩০",
+        "b": "৪৫",
+        "c": "৬৪",
+        "d": "৩০০"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশে প্রাপ্ত Riccia-এর প্রজাতি সংখ্যা ৪৫।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "বাংলাদেশে প্রাপ্ত Riccia-এর প্রজাতি সংখ্যা → ৪৫।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_31",
+      "type": "multiple_completion",
+      "question": "থ্যালাসের সঞ্চয়ী অঞ্চলের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. এটি থ্যালাসের নিম্নাংশে অবস্থিত",
+        "ii. এটি বর্ণহীন অঞ্চল",
+        "iii. এটি সবুজ বর্ণের অঞ্চল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সঞ্চয়ী অঞ্চল হলো থ্যালাসের নিম্নাংশের বর্ণহীন অঞ্চল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "থ্যালাসের নিম্নাংশের বর্ণহীন অঞ্চল → সঞ্চয়ী অঞ্চল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_32",
+      "type": "single",
+      "question": "নিচের কোন উদ্ভিদটি পরিবেশ দূষণের সূচক হিসেবে পরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Pteris",
+        "b": "Dryopteris",
+        "c": "Riccia",
+        "d": "Equisetum"
+      },
+      "answer": "c",
+      "explanation": "Riccia পরিবেশ দূষণের সূচক হিসেবে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "পরিবেশ দূষণের সূচক → Riccia.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_33",
+      "type": "single",
+      "question": "Riccia-র স্পোরোফাইট পর্যায়ের সূচনা করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পোর",
+        "b": "শুক্রাণু",
+        "c": "ডিম্বাণু",
+        "d": "উস্পোর"
+      },
+      "answer": "d",
+      "explanation": "উস্পোর Riccia-র স্পোরোফাইট পর্যায়ের সূচনা করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "Riccia-র স্পোরোফাইট পর্যায়ের সূচনা করে → উস্পোর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_34",
+      "type": "multiple_completion",
+      "question": "Riccia-র স্পোরোফাইটের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. এটি স্বাধীন ও স্বভোজী",
+        "ii. এটি আদি প্রকৃতির",
+        "iii. এটি থ্যালাসের মধ্যে নিমজ্জিত থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "Riccia-তে স্পোরোফাইট আদি প্রকৃতির এবং থ্যালাসের মধ্যে নিমজ্জিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "স্পোরোফাইট আদি প্রকৃতির এবং থ্যালাসের মধ্যে নিমজ্জিত থাকে → Riccia-তে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_35",
+      "type": "single",
+      "question": "Riccia থ্যালাসকে প্রতিকূল অবস্থায় বাঁচিয়ে রাখে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শল্ক",
+        "b": "রাইজয়েড",
+        "c": "বায়ুপ্রকোষ্ঠ",
+        "d": "ক্যাপসুল"
+      },
+      "answer": "a",
+      "explanation": "শল্ক থ্যালাসকে প্রতিকূল অবস্থায় বাঁচিয়ে রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "থ্যালাসকে প্রতিকূল অবস্থায় বাঁচিয়ে রাখে → শল্ক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_36",
+      "type": "single",
+      "question": "Riccia থ্যালাসে নিচের কোনটি উপস্থিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রকৃত মূল",
+        "b": "রাইজয়েড",
+        "c": "রাইজোম",
+        "d": "র‍্যামেন্টা"
+      },
+      "answer": "b",
+      "explanation": "Riccia থ্যালাসে রাইজয়েড থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "Riccia থ্যালাসে থাকে → রাইজয়েড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_37",
+      "type": "multiple_completion",
+      "question": "থ্যালাসের রাইজয়েডের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. এটি এককোষী",
+        "ii. এটি রোমের মতো অংশ",
+        "iii. এটি বহুকোষী"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "থ্যালাসের এককোষী রোমের মতো অংশকে রাইজয়েড বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "থ্যালাসের এককোষী রোমের মতো অংশ → রাইজয়েড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_38",
+      "type": "single",
+      "question": "Riccia-তে কোন ধরনের জনুক্রম দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আইসোমরফিক",
+        "b": "হ্যাপ্লোবায়োন্টিক",
+        "c": "হেটারোমরফিক",
+        "d": "ডিপ্লোবায়োন্টিক"
+      },
+      "answer": "c",
+      "explanation": "Riccia-তে হেটারোমরফিক জনুক্রম দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "Riccia তে জনুক্রম → হেটারোমরফিক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_39",
+      "type": "single",
+      "question": "টেরিস উদ্ভিদের স্পোর কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হেটারোস্পোরাস",
+        "b": "মাইক্রোস্পোরাস",
+        "c": "মেগাস্পোরাস",
+        "d": "হোমোস্পোরাস"
+      },
+      "answer": "d",
+      "explanation": "টেরিস উদ্ভিদের স্পোর হোমোস্পোরাস।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "টেরিস উদ্ভিদের স্পোর → হোমোস্পোরাস। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_40",
+      "type": "single",
+      "question": "Pteris-এর প্রতিটি পত্রখণ্ডককে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পিনা",
+        "b": "ফ্রন্ড",
+        "c": "ক্রোজিয়ার",
+        "d": "র‍্যামেন্টা"
+      },
+      "answer": "a",
+      "explanation": "Pteris-এর প্রতিটি পত্রখণ্ডককে পিনা বলা হয়।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "Pteris এর প্রতিটি পত্রখণ্ডককে বলা হয় → পিনা। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_41",
+      "type": "single",
+      "question": "নিচের কোন উদ্ভিদে পরিবহন টিস্যু আছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মস",
+        "b": "ফার্ন",
+        "c": "শৈবাল",
+        "d": "ছত্রাক"
+      },
+      "answer": "b",
+      "explanation": "ফার্ন উদ্ভিদে পরিবহন টিস্যু আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "পরিবহন টিস্যু আছে → ফার্ন এ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_42",
+      "type": "single",
+      "question": "অপুষ্পক উদ্ভিদের মধ্যে সর্বাপেক্ষা উন্নত গোষ্ঠী কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শৈবাল",
+        "b": "ব্রায়োফাইটা",
+        "c": "টেরিডোফাইটা",
+        "d": "ছত্রাক"
+      },
+      "answer": "c",
+      "explanation": "অপুষ্পক উদ্ভিদের মধ্যে টেরিডোফাইটা সর্বাপেক্ষা উন্নত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "অপুষ্পক উদ্ভিদের মধ্যে সর্বাপেক্ষা উন্নত → টেরিডোফাইটা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_43",
+      "type": "single",
+      "question": "ব্রায়োফাইটা ও ফ্যানারোগ্যামস উদ্ভিদের মধ্যবর্তী যোগসূত্রকারী উদ্ভিদগোষ্ঠী কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমাঙ্গবর্গ",
+        "b": "শৈবাল",
+        "c": "মসবর্গ",
+        "d": "টেরিডোফাইটা"
+      },
+      "answer": "d",
+      "explanation": "টেরিডোফাইটা হলো ব্রায়োফাইটা ও ফ্যানারোগ্যামস উদ্ভিদের মধ্যবর্তী যোগসূত্রকারী উদ্ভিদগোষ্ঠী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "ব্রায়োফাইটা ও ফ্যানারোগ্যামস উদ্ভিদের মধ্যবর্তী যোগসূত্রকারী উদ্ভিদগোষ্ঠী → টেরিডোফাইটা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_44",
+      "type": "single",
+      "question": "Pteris-এর অঙ্গজ জনন কিসের মাধ্যমে হতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাইজোমের মাধ্যমে",
+        "b": "স্পোরের মাধ্যমে",
+        "c": "টিউবারের মাধ্যমে",
+        "d": "প্রোটোনেমার মাধ্যমে"
+      },
+      "answer": "a",
+      "explanation": "Pteris-এর অঙ্গজ জনন রাইজোমের মাধ্যমে হতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "Pteris এর অঙ্গজ জনন হতে পারে → রাইজোমের মাধ্যমে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_45",
+      "type": "single",
+      "question": "Pteris-এর অযৌন জনন কিসের মাধ্যমে সম্পন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাইজোমের মাধ্যমে",
+        "b": "স্পোরের মাধ্যমে",
+        "c": "গ্যামিটের মাধ্যমে",
+        "d": "টিউবারের মাধ্যমে"
+      },
+      "answer": "b",
+      "explanation": "Pteris-এর অযৌন জনন স্পোরের মাধ্যমে সম্পন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "Pteris এর অযৌন জনন সম্পন্ন হয় → স্পোরের মাধ্যমে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_46",
+      "type": "single",
+      "question": "স্পোরাঞ্জিয়ামের গুচ্ছকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যানুলাস",
+        "b": "প্লাসেন্টা",
+        "c": "সোরাস",
+        "d": "স্টোমিয়াম"
+      },
+      "answer": "c",
+      "explanation": "স্পোরাঞ্জিয়ামের গুচ্ছকে সোরাস বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "স্পোরাঞ্জিয়ামের গুচ্ছকে বলা হয় → সোরাস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_47",
+      "type": "single",
+      "question": "যে টিস্যু থেকে স্পোরাঞ্জিয়াম উৎপন্ন হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যানুলাস",
+        "b": "স্টোমিয়াম",
+        "c": "র‍্যামেন্টা",
+        "d": "প্লাসেন্টা"
+      },
+      "answer": "d",
+      "explanation": "যে টিস্যু থেকে স্পোরাঞ্জিয়াম উৎপন্ন হয় তাকে প্লাসেন্টা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "যে টিস্যু থেকে স্পোরাঞ্জিয়াম উৎপন্ন হয় তাকে বলে → প্লাসেন্টা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_48",
+      "type": "single",
+      "question": "ক্যাপসুল প্রাচীরের পুরু আবরণকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যানুলাস",
+        "b": "স্টোমিয়াম",
+        "c": "প্লাসেন্টা",
+        "d": "পেরিস্টোম"
+      },
+      "answer": "a",
+      "explanation": "ক্যাপসুল প্রাচীরের পুরু আবরণকে অ্যানুলাস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "ক্যাপসুল প্রাচীরের পুরু আবরণকে বলে → অ্যানুলাস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_49",
+      "type": "single",
+      "question": "স্পোরাঞ্জিয়ামের গোড়ায় কোন অংশটি অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Annulus",
+        "b": "Stalk",
+        "c": "Stomium",
+        "d": "Calyptra"
+      },
+      "answer": "b",
+      "explanation": "স্পোরাঞ্জিয়ামের গোড়ায় Stalk অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "স্পোরাঞ্জিয়ামের গোড়ায় অবস্থিত → Stalk.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_50",
+      "type": "multiple_completion",
+      "question": "ফার্নের প্রোথ্যালাসের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. এটি হৃৎপিণ্ডাকার",
+        "ii. এটি স্পোরোফাইট",
+        "iii. এটি সবুজ গ্যামিটোফাইট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ফার্নের হৃৎপিণ্ডাকার সবুজ গ্যামিটোফাইটকে প্রোথ্যালাস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "ফার্নের হৃৎপিণ্ডাকার সবুজ গ্যামিটোফাইটকে বলে → প্রোথ্যালাস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_51",
+      "type": "single",
+      "question": "হ্যাপ্লয়েড স্পোর ক্রমাগত মাইটোটিক বিভাজনের মাধ্যমে কোনটি তৈরি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোরাস",
+        "b": "স্পোরাঞ্জিয়াম",
+        "c": "প্রোথ্যালাস",
+        "d": "উস্পোর"
+      },
+      "answer": "c",
+      "explanation": "হ্যাপ্লয়েড স্পোর ক্রমাগত মাইটোটিক বিভাজনের মাধ্যমে প্রোথ্যালাস তৈরি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "হ্যাপ্লয়েড স্পোর ক্রমাগত মাইটোটিক বিভাজনের মাধ্যমে তৈরি করে → প্রোথ্যালাস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_52",
+      "type": "multiple_completion",
+      "question": "ফার্নের প্রোথ্যালাসের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. সবুজ বর্ণের ও বহুকোষী",
+        "ii. স্বতন্ত্র ও স্বভোজী",
+        "iii. উভলিঙ্গ ও সহবাসী"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "সবুজ বর্ণের, বহুকোষী, স্বতন্ত্র ও স্বভোজী এবং উভলিঙ্গ ও সহবাসী হওয়া প্রোথ্যালাসের বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "সবুজ বর্ণের, বহুকোষী, স্বতন্ত্র ও স্বভোজী, উভলিঙ্গ ও সহবাসী → প্রোথ্যালাসের বৈশিষ্ট্য।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_53",
+      "type": "single",
+      "question": "ফার্নের অ্যান্থেরিডিয়ামের আকৃতি কীরূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্লাস্ক আকৃতির",
+        "b": "হৃৎপিণ্ডাকার",
+        "c": "সূত্রাকার",
+        "d": "গোলাকৃতির"
+      },
+      "answer": "d",
+      "explanation": "ফার্নের অ্যান্থেরিডিয়াম গোলাকৃতির হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "অ্যান্থেরিডিয়ামের আকৃতি → গোলাকৃতির।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_54",
+      "type": "single",
+      "question": "আর্কিগোনিয়ামের আকৃতি কীরূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্লাস্ক আকৃতির",
+        "b": "গোলাকৃতির",
+        "c": "হৃৎপিণ্ডাকার",
+        "d": "সূত্রাকার"
+      },
+      "answer": "a",
+      "explanation": "আর্কিগোনিয়ামের আকৃতি ফ্লাস্ক আকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "আর্কিগোনিয়ামের আকৃতি → ফ্লাস্ক আকৃতির।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_55",
+      "type": "single",
+      "question": "ফার্নের অ্যান্থেরিডিয়ামের অভ্যন্তরে কতটি শুক্রাণু মাতৃকোষ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০-২০টি",
+        "b": "২০-৫০টি",
+        "c": "৫০-৮০টি",
+        "d": "৬৪-১০০টি"
+      },
+      "answer": "b",
+      "explanation": "অ্যান্থেরিডিয়ামের অভ্যন্তরে ২০-৫০টি শুক্রাণু মাতৃকোষ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "অ্যান্থেরিডিয়ামের অভ্যন্তরে শুক্রাণু মাতৃকোষ থাকে → ২০-৫০ টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_56",
+      "type": "single",
+      "question": "আর্কিগোনিয়াম কর্তৃক নিঃসৃত এসিড কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইট্রিক এসিড",
+        "b": "অক্সালিক এসিড",
+        "c": "ম্যালিক এসিড",
+        "d": "অ্যাসিটিক এসিড"
+      },
+      "answer": "c",
+      "explanation": "আর্কিগোনিয়াম কর্তৃক নিঃসৃত এসিড হলো ম্যালিক এসিড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "আর্কিগোনিয়াম কর্তৃক নিঃসৃত এসিড → ম্যালিক এসিড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_57",
+      "type": "multiple_completion",
+      "question": "ফার্নের ডিপ্লয়েড (2n) অংশ হলো—",
+      "statements": [
+        "i. সোরাস",
+        "ii. স্পোরাঞ্জিয়াম",
+        "iii. স্পোর মাতৃকোষ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "সোরাস, স্পোরাঞ্জিয়াম ও স্পোর মাতৃকোষ প্রতিটিই ডিপ্লয়েড (2n)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "ডিপ্লয়েড (2n) → সোরাস, স্পোরাঞ্জিয়াম, স্পোর মাতৃকোষ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_58",
+      "type": "single",
+      "question": "পরিণত পত্রকের নিম্নতলের কিনারায় কোনটি উৎপন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোরাই",
+        "b": "প্রোথ্যালাস",
+        "c": "র‍্যামেন্টা",
+        "d": "রাইজয়েড"
+      },
+      "answer": "a",
+      "explanation": "পরিণত পত্রকের নিম্নতলের কিনারায় সোরাই উৎপন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "পরিণত পত্রকের নিম্নতলের কিনারায় উৎপন্ন হয় → সোরাই।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_59",
+      "type": "single",
+      "question": "Pteris উদ্ভিদের গ্যামিটোফাইটে কোন ধরনের জনন সম্পন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অঙ্গজ জনন",
+        "b": "যৌন জনন",
+        "c": "অযৌন জনন",
+        "d": "স্পোর জনন"
+      },
+      "answer": "b",
+      "explanation": "Pteris উদ্ভিদের গ্যামিটোফাইটে যৌন জনন সম্পন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "Pteris উদ্ভিদের গ্যামিটোফাইটে সম্পন্ন হয় → যৌন জননে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_60",
+      "type": "single",
+      "question": "স্পোর মাতৃকোষ (2n) কোন প্রক্রিয়ায় স্পোর সৃষ্টি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইটোসিস",
+        "b": "অ্যামাইটোসিস",
+        "c": "মায়োসিস",
+        "d": "দ্বিবিভাজন"
+      },
+      "answer": "c",
+      "explanation": "স্পোর মাতৃকোষ (2n) মায়োসিস প্রক্রিয়ায় স্পোর সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "স্পোর মাতৃকোষ (2n) যে প্রক্রিয়ায় স্পোর সৃষ্টি করে → মায়োসিস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_61",
+      "type": "single",
+      "question": "কোন ধরনের জনুক্রমে রেণুধর এবং লিঙ্গধর দুটি দশাই সমান হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হ্যাপ্লোবায়োন্টিক জনুক্রমে",
+        "b": "হেটারোমরফিক জনুক্রমে",
+        "c": "হ্যাপ্লন্টিক জনুক্রমে",
+        "d": "ডিপ্লোবায়োন্টিক জনুক্রমে"
+      },
+      "answer": "d",
+      "explanation": "ডিপ্লোবায়োন্টিক জনুক্রমে রেণুধর এবং লিঙ্গধর দুটি দশাই সমান হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "রেণুধর এবং লিঙ্গধর দুটি দশাই সমান → ডিপ্লোবায়োন্টিক জনুক্রমে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_62",
+      "type": "single",
+      "question": "Pteris-এ কোন ধরনের জনুক্রম বিদ্যমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হেটারোমরফিক",
+        "b": "আইসোমরফিক",
+        "c": "হ্যাপ্লোবায়োন্টিক",
+        "d": "ডিপ্লোবায়োন্টিক"
+      },
+      "answer": "a",
+      "explanation": "Pteris-এ হেটারোমরফিক ধরনের জনুক্রম বিদ্যমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "Pteris এ যে ধরনের জনুক্রম বিদ্যমান → হেটারোমরফিক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_63",
+      "type": "single",
+      "question": "Pteris গণের উদ্ভিদের গোত্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ricciaceae",
+        "b": "Polypodiaceae",
+        "c": "Anthocerotaceae",
+        "d": "Equisetaceae"
+      },
+      "answer": "b",
+      "explanation": "Pteris গণের উদ্ভিদের গোত্র হলো Polypodiaceae।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "Pteris গণের উদ্ভিদের গোত্র → Polypodiaceae.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_64",
+      "type": "multiple_completion",
+      "question": "Pteris-এর গ্যামিটোফাইটিক জনুর ধাপসমূহের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. স্পোর ও প্রোথ্যালাস",
+        "ii. জননাঙ্গ (♂ ও ♀)",
+        "iii. গ্যামিট (শুক্রাণু, ডিম্বাণু)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "Pteris-এর গ্যামিটোফাইটিক জনুর ধাপসমূহ হলো: স্পোর → প্রোথ্যালাস → জননাঙ্গ (♂ ও ♀) → গ্যামিট (শুক্রাণু, ডিম্বাণু)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "Pteris- এর গ্যামিটোফাইটিক জনুর ক্ষেত্রে ধাপসমূহ → স্পোর → প্রোথ্যালাস → জননাঙ্গ (♂ ও ♀) → গ্যামিট (শুক্রাণু, ডিম্বাণু)।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_65",
+      "type": "single",
+      "question": "Pteris-এর পাতাকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পিনা",
+        "b": "র‍্যামেন্টা",
+        "c": "ফ্রন্ড",
+        "d": "ফাইলয়েড"
+      },
+      "answer": "c",
+      "explanation": "Pteris-এর পাতাকে ফ্রন্ড বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "Pteris এর পাতা → ফ্রন্ড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_66",
+      "type": "single",
+      "question": "ফার্ন উদ্ভিদের রাইজোম যে শল্কপত্র দ্বারা আবৃত থাকে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্রন্ড",
+        "b": "পিনা",
+        "c": "ক্রোজিয়ার",
+        "d": "র‍্যামেন্টা"
+      },
+      "answer": "d",
+      "explanation": "ফার্ন উদ্ভিদের রাইজোম যে শল্কপত্র দ্বারা আবৃত থাকে তাকে র‍্যামেন্টা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 18,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "ফার্ন উদ্ভিদের রাইজোম যে শল্কপত্র দ্বারা আবৃত থাকে তাকে বলে → র‍্যামেন্টা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_67",
+      "type": "multiple_completion",
+      "question": "Pteris-এর হোমোস্পোরাস বৈশিষ্ট্যের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. এটি ভিন্ন আকৃতির স্পোর উৎপন্ন করে",
+        "ii. এটি সম আকৃতির স্পোর উৎপন্ন করে",
+        "iii. এটি সমগুণ সম্পন্ন স্পোর উৎপন্ন করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "Pteris সম আকৃতির ও সমগুণ সম্পন্ন স্পোর উৎপন্ন করে, এরূপ বৈশিষ্ট্যকে হোমোস্পোরাস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "Pteris সম আকৃতির ও সমগুণ সম্পন্ন স্পোর উৎপন্ন করে, এরূপ বৈশিষ্ট্যকে বলে → হোমোস্পোরাস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_68",
+      "type": "single",
+      "question": "Pteris-কে সানফার্ন বলার কারণ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এটি রৌদ্রে জন্মাতে পারে",
+        "b": "এর পাতা সূর্যের মতো হলুদ",
+        "c": "এটি কেবল ছায়ায় জন্মায়",
+        "d": "এটি সূর্যালোক ছাড়া সালোকসংশ্লেষণ করে"
+      },
+      "answer": "a",
+      "explanation": "Pteris রৌদ্রে জন্মাতে পারে বলে একে সানফার্ন বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "Pteris কে সানফার্ন বলার কারণ → এটি রৌদ্রে জন্মাতে পারে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_69",
+      "type": "single",
+      "question": "Pteris-এর কুণ্ডলিত পাতার বিন্যাসকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রোজিয়ার",
+        "b": "সারসিনেট ভার্নেশন",
+        "c": "সচূড় পক্ষল",
+        "d": "ফ্রন্ড"
+      },
+      "answer": "b",
+      "explanation": "Pteris-এর কুণ্ডলিত পাতার বিন্যাসকে সারসিনেট ভার্নেশন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "Pteris এর কুণ্ডলিত পাতার বিন্যাস → সারসিনেট ভার্নেশন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_70",
+      "type": "single",
+      "question": "Pteris-এর কচি পাতাকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পিনা",
+        "b": "র‍্যামেন্টা",
+        "c": "ক্রোজিয়ার",
+        "d": "স্পোরোফিল"
+      },
+      "answer": "c",
+      "explanation": "Pteris-এর কচি পাতাকে ক্রোজিয়ার বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "Pteris এর কচি পাতাকে বলা হয় → ক্রোজিয়ার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_71",
+      "type": "single",
+      "question": "নিচের কোন উদ্ভিদটি ঢেঁকিশাক নামে পরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Pteris",
+        "b": "Equisetum",
+        "c": "Azolla",
+        "d": "Dryopteris"
+      },
+      "answer": "d",
+      "explanation": "Dryopteris ঢেঁকিশাক নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "ঢেঁকিশাক নামে পরিচিত → Dryopteris.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_72",
+      "type": "single",
+      "question": "নিচের কোনটি স্পোরোফাইটিক উদ্ভিদ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টেরিডোফাইট",
+        "b": "ব্রায়োফাইট",
+        "c": "শৈবাল",
+        "d": "ছত্রাক"
+      },
+      "answer": "a",
+      "explanation": "টেরিডোফাইট হলো স্পোরোফাইটিক উদ্ভিদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "স্পোরোফাইটিক উদ্ভিদ → টেরিডোফাইট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_73",
+      "type": "single",
+      "question": "ভাস্কুলার ক্রিপ্টোগ্যামস বলা হয় কোন উদ্ভিদগোষ্ঠীকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রায়োফাইটা",
+        "b": "টেরিডোফাইটা",
+        "c": "শৈবাল",
+        "d": "ছত্রাক"
+      },
+      "answer": "b",
+      "explanation": "টেরিডোফাইটা উদ্ভিদগোষ্ঠীকে ভাস্কুলার ক্রিপ্টোগ্যামস বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "ভাস্কুলার ক্রিপ্টোগ্যামস → টেরিডোফাইটা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_74",
+      "type": "single",
+      "question": "টেরিডোফাইটের স্পোরোফাইট দশার প্রথম কোষ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পোর",
+        "b": "শুক্রাণু",
+        "c": "উস্পোর",
+        "d": "স্পোর মাতৃকোষ"
+      },
+      "answer": "c",
+      "explanation": "টেরিডোফাইটের স্পোরোফাইট দশার প্রথম কোষ হলো উস্পোর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "টেরিডোফাইটের স্পোরোফাইট দশার প্রথম কোষ → উস্পোর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_75",
+      "type": "multiple_completion",
+      "question": "টেরিডোফাইটা উদ্ভিদের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. পরিবহনতন্ত্র আছে",
+        "ii. ফুল উৎপন্ন হয়",
+        "iii. ফুল হয় না"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "টেরিডোফাইটা উদ্ভিদের পরিবহনতন্ত্র আছে, কিন্তু ফুল হয় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "পরিবহনতন্ত্র আছে, কিন্তু ফুল হয় না → টেরিডোফাইটা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_76",
+      "type": "single",
+      "question": "কোন উদ্ভিদের জীবাশ্ম হতে পরবর্তীতে কয়লা সৃষ্টি হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লিভারওয়ার্ট",
+        "b": "হর্নওয়ার্ট",
+        "c": "প্রকৃত মস",
+        "d": "ট্রি ফার্ন"
+      },
+      "answer": "d",
+      "explanation": "ট্রি ফার্নের জীবাশ্ম হতে পরবর্তীতে কয়লা সৃষ্টি হয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "জীবাশ্ম হতে পরবর্তীতে কয়লা সৃষ্টি হয়েছে → ট্রি ফার্ন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_77",
+      "type": "single",
+      "question": "নিচের কোন উদ্ভিদটি সায়ানোব্যাকটেরিয়ার সাথে মিথোজীবীতায় অংশগ্রহণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Azolla",
+        "b": "Pteris",
+        "c": "Dryopteris",
+        "d": "Equisetum"
+      },
+      "answer": "a",
+      "explanation": "Azolla সায়ানোব্যাকটেরিয়ার সাথে মিথোজীবীতায় অংশগ্রহণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "সায়ানোব্যাকটেরিয়ার সাথে মিথোজীবীতায় অংশগ্রহণ করে → Azolla.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_78",
+      "type": "single",
+      "question": "নিচের কোন উদ্ভিদে স্টোমিয়াম থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Riccia",
+        "b": "Pteris",
+        "c": "Anthoceros",
+        "d": "Semibarbula"
+      },
+      "answer": "b",
+      "explanation": "Pteris-এ স্টোমিয়াম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "স্টোমিয়াম থাকে → Pteris এ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_79",
+      "type": "single",
+      "question": "নিচের কোন উদ্ভিদে র‍্যামেন্টাম থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Riccia",
+        "b": "Anthoceros",
+        "c": "Pteris",
+        "d": "Semibarbula"
+      },
+      "answer": "c",
+      "explanation": "Pteris-এ র‍্যামেন্টাম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "র‍্যামেন্টাম থাকে → Pteris এ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_80",
+      "type": "single",
+      "question": "রাইজোম জাতীয় কাণ্ড নিচের কোন উদ্ভিদে দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Riccia",
+        "b": "Anthoceros",
+        "c": "Semibarbula",
+        "d": "Pteris"
+      },
+      "answer": "d",
+      "explanation": "Pteris-এর কাণ্ড রাইজোম জাতীয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "রাইজোম জাতীয় কাণ্ড → Pteris এর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_81",
+      "type": "single",
+      "question": "Pteris-এর পরিবহণ কলাগুচ্ছ কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হ্যাড্রোসেন্ট্রিক",
+        "b": "লেপ্টোসেন্ট্রিক",
+        "c": "অরীয়",
+        "d": "মুক্ত সমপার্শ্বীয়"
+      },
+      "answer": "a",
+      "explanation": "Pteris-এর পরিবহণ কলাগুচ্ছ হ্যাড্রোসেন্ট্রিক ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "Pteris এর পরিবহণ কলাগুচ্ছ → হ্যাড্রোসেন্ট্রিক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_82",
+      "type": "single",
+      "question": "রেণুধর পর্যায়ের প্রথম কোষ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পোর",
+        "b": "জাইগোট",
+        "c": "শুক্রাণু",
+        "d": "ডিম্বাণু"
+      },
+      "answer": "b",
+      "explanation": "জাইগোট হলো রেণুধর পর্যায়ের প্রথম কোষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "রেণুধর পর্যায়ের প্রথম কোষ → জাইগোট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_83",
+      "type": "single",
+      "question": "ফার্নের ভ্রূণ অঙ্কুরিত হয়ে কী উৎপন্ন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোথ্যালাস",
+        "b": "লিঙ্গধর",
+        "c": "রেণুধর",
+        "d": "প্রোটোনেমা"
+      },
+      "answer": "c",
+      "explanation": "ফার্নের ভ্রূণ অঙ্কুরিত হয়ে রেণুধর উদ্ভিদ উৎপন্ন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "ফার্নের ভ্রূণ অঙ্কুরিত হয়ে উৎপন্ন করে → রেণুধর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_84",
+      "type": "single",
+      "question": "ফার্নের ডিপ্লয়েড পর্যায়ের বা স্পোরোফাইটের ১ম কোষ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পোর",
+        "b": "শুক্রাণু",
+        "c": "স্পোর মাতৃকোষ",
+        "d": "উস্পোর"
+      },
+      "answer": "d",
+      "explanation": "উস্পোর হলো ফার্নের ডিপ্লয়েড পর্যায়ের বা স্পোরোফাইটের প্রথম কোষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "ফার্নের ডিপ্লয়েড পর্যায়ের/ স্পোরোফাইটের ১ম কোষ → উস্পোর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_85",
+      "type": "single",
+      "question": "ফার্নের গ্যামিটোফাইট উদ্ভিদে কোন প্রক্রিয়া ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যৌন জনন",
+        "b": "অযৌন জনন",
+        "c": "অঙ্গজ জনন",
+        "d": "মায়োসিস"
+      },
+      "answer": "a",
+      "explanation": "ফার্নের গ্যামিটোফাইট উদ্ভিদে যৌন জনন ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "ফার্নের গ্যামিটোফাইট উদ্ভিদে ঘটে → যৌন জনন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_86",
+      "type": "single",
+      "question": "ফার্নের একটি স্পোরাঞ্জিয়াম থেকে কতটি স্পোর সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬টি",
+        "b": "৬৪টি",
+        "c": "৩২টি",
+        "d": "১২৮টি"
+      },
+      "answer": "b",
+      "explanation": "একটি স্পোরাঞ্জিয়াম থেকে ৬৪টি স্পোর সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "একটি স্পোরাঞ্জিয়াম থেকে স্পোর সৃষ্টি হয় → ৬৪টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_87",
+      "type": "single",
+      "question": "ফার্ন উদ্ভিদে মিয়োসিস ঘটে কোন কোষে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উস্পোরে",
+        "b": "প্রোথ্যালাস কোষে",
+        "c": "স্পোর মাতৃকোষে",
+        "d": "শুক্রাণু মাতৃকোষে"
+      },
+      "answer": "c",
+      "explanation": "ফার্ন উদ্ভিদে স্পোর মাতৃকোষে মিয়োসিস ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "ফার্ন উদ্ভিদে মিয়োসিস ঘটে → স্পোর মাতৃকোষে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_88",
+      "type": "single",
+      "question": "Pteris-এর পাতায় অবস্থিত স্পোরাঞ্জিয়ামের গুচ্ছকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যানুলাস",
+        "b": "প্লাসেন্টা",
+        "c": "স্টোমিয়াম",
+        "d": "সোরাস"
+      },
+      "answer": "d",
+      "explanation": "Pteris-এর পাতায় অবস্থিত স্পোরাঞ্জিয়ামের গুচ্ছকে সোরাস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "Pteris এর পাতায় অবস্থিত স্পোরাঞ্জিয়ামের গুচ্ছকে বলে → সোরাস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_89",
+      "type": "single",
+      "question": "পুষ্টিগত দিক থেকে ফার্নের প্রোথ্যালাস কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বভোজী",
+        "b": "পরজীবী",
+        "c": "মৃতজীবী",
+        "d": "মিথোজীবী"
+      },
+      "answer": "a",
+      "explanation": "ফার্নের প্রোথ্যালাস স্বভোজী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "ফার্নের প্রোথ্যালাস → স্বভোজী।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_90",
+      "type": "single",
+      "question": "স্পোর উৎপন্নকারী পাতাকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফাইলয়েড",
+        "b": "স্পোরোফিল",
+        "c": "র‍্যামেন্টা",
+        "d": "ক্রোজিয়ার"
+      },
+      "answer": "b",
+      "explanation": "স্পোর উৎপন্নকারী পাতাকে স্পোরোফিল বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "স্পোর উৎপন্নকারী পাতাকে বলা হয় → স্পোরোফিল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_91",
+      "type": "single",
+      "question": "প্রতিটি স্পোর মাতৃকোষ মায়োসিস বিভাজনের মাধ্যমে কী সৃষ্টি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোরাস",
+        "b": "প্রোথ্যালাস",
+        "c": "টেট্রাড",
+        "d": "উস্পোর"
+      },
+      "answer": "c",
+      "explanation": "প্রতিটি স্পোর মাতৃকোষ মায়োসিস বিভাজনের মাধ্যমে টেট্রাড (৪টি স্পোর) সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "প্রতিটি স্পোর মাতৃকোষ মায়োসিস বিভাজনের মাধ্যমে সৃষ্টি করে → টেট্রাড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_92",
+      "type": "single",
+      "question": "ব্রায়োফাইটার মূলদেহের পাতার ন্যায় অংশকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কলয়েড",
+        "b": "রাইজয়েড",
+        "c": "ফ্রন্ড",
+        "d": "ফাইলয়েড"
+      },
+      "answer": "d",
+      "explanation": "ব্রায়োফাইটার মূলদেহের পাতার ন্যায় অংশকে ফাইলয়েড বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "ব্রায়োফাইটার মূলদেহের পাতার ন্যায় অংশ → ফাইলয়েড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_93",
+      "type": "single",
+      "question": "ব্রায়োফাইটার মূলদেহের কাণ্ডের ন্যায় অংশকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কলয়েড",
+        "b": "ফাইলয়েড",
+        "c": "রাইজয়েড",
+        "d": "রাইজোম"
+      },
+      "answer": "a",
+      "explanation": "ব্রায়োফাইটার মূলদেহের কাণ্ডের ন্যায় অংশকে কলয়েড বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "ব্রায়োফাইটার মূলদেহের কাণ্ডের ন্যায় অংশকে বলে → কলয়েড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_94",
+      "type": "single",
+      "question": "ব্রায়োফাইটা উদ্ভিদে মূলের মতো কাজ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফাইলয়েড",
+        "b": "রাইজয়েড",
+        "c": "কলয়েড",
+        "d": "স্কেল"
+      },
+      "answer": "b",
+      "explanation": "ব্রায়োফাইটা উদ্ভিদে রাইজয়েড মূলের মতো কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "ব্রায়োফাইটার উদ্ভিদের মূলের মতো কাজ করে → রাইজয়েড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_95",
+      "type": "single",
+      "question": "পৃথিবীর সকল আর্দ্র পরিবেশে নিচের কোনটি পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Azolla",
+        "b": "Equisetum",
+        "c": "Hornwort",
+        "d": "Lycopodium"
+      },
+      "answer": "c",
+      "explanation": "পৃথিবীর সকল আর্দ্র পরিবেশে Hornwort পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "পৃথিবীর সকল আর্দ্র পরিবেশে পাওয়া যায় → Hornwort.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_96",
+      "type": "single",
+      "question": "পেরিস্টোম নিচের কোন উদ্ভিদে পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লিভারওয়ার্টে",
+        "b": "হর্নওয়ার্টে",
+        "c": "ফার্নে",
+        "d": "প্রকৃত মসে"
+      },
+      "answer": "d",
+      "explanation": "প্রকৃত মসে পেরিস্টোম পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "পেরিস্টোম পাওয়া যায় → প্রকৃত মসে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_97",
+      "type": "single",
+      "question": "মেরু অঞ্চলের মাটির পারমাফ্রস্ট (Permafrost) স্তরের আবরণ সৃষ্টিতে ভূমিকা রাখে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মস",
+        "b": "ফার্ন",
+        "c": "ছত্রাক",
+        "d": "ট্রি ফার্ন"
+      },
+      "answer": "a",
+      "explanation": "মেরু অঞ্চলের মাটির পারমাফ্রস্ট (Permafrost) স্তরের আবরণ সৃষ্টিতে মস ভূমিকা রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "মেরু অঞ্চলের মাটির পারমাফ্রস্ট (Permafrost) স্তরের আবরণ সৃষ্টিতে ভূমিকা রাখে → মস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_98",
+      "type": "single",
+      "question": "Riccia-এর যৌন জনন দশায় উৎপন্ন জাইগোট যে ক্যাপসুলে আবৃত থাকে, তার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Annulus",
+        "b": "Calyptra",
+        "c": "Stomium",
+        "d": "Peristome"
+      },
+      "answer": "b",
+      "explanation": "Riccia-এর যৌন জনন দশায় উৎপন্ন জাইগোট Calyptra নামক ক্যাপসুলে আবৃত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "Riccia-এর যৌন জনন দশায় উৎপন্ন জাইগোট যে ক্যাপসুলে আবৃত থাকে, তার নাম → Calyptra.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_99",
+      "type": "single",
+      "question": "ফার্নের পত্রকের মধ্যশিরাতে অবস্থিত কোন ধরনের ভাস্কুলার বান্ডল পরিচক্র ও অন্তঃত্বককে পরিবৃত্ত করে রাখে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাম্ফিভ্যাসাল",
+        "b": "অরীয়",
+        "c": "অ্যাম্ফিক্রাইবাল",
+        "d": "সমদ্বিপার্শ্বীয়"
+      },
+      "answer": "c",
+      "explanation": "ফার্নের পত্রকের মধ্যশিরাতে অবস্থিত অ্যাম্ফিক্রাইবাল ভাস্কুলার বান্ডল পরিচক্র ও অন্তঃত্বককে পরিবৃত্ত করে রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "ফার্নের পত্রকের মধ্যশিরাতে অবস্থিত যে ধরনের ভাস্কুলার বান্ডল পরিচক্র ও অন্তঃত্বককে পরিবৃত্ত করে রাখে → অ্যাম্ফিক্রাইবাল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_100",
+      "type": "single",
+      "question": "নিচের কোন উদ্ভিদটি কৃমিনাশক হিসেবে ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Riccia",
+        "b": "Azolla",
+        "c": "Lycopodium",
+        "d": "Pteris"
+      },
+      "answer": "d",
+      "explanation": "Pteris কৃমিনাশক হিসেবে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "কৃমিনাশক হিসেবে ব্যবহৃত হয় → Pteris.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_101",
+      "type": "single",
+      "question": "নিচের কোনটি প্রকৃত মস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Semibarbula",
+        "b": "Riccia",
+        "c": "Anthoceros",
+        "d": "Pteris"
+      },
+      "answer": "a",
+      "explanation": "Semibarbula হলো একটি প্রকৃত মস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "প্রকৃত মস → Semibarbula.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_102",
+      "type": "single",
+      "question": "স্পোরোজেনাস কোষ কোনটি থেকে উৎপন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাম্ফিথেসিয়াম",
+        "b": "এন্ডোথেসিয়াম",
+        "c": "এপিডার্মিস",
+        "d": "প্লাসেন্টা"
+      },
+      "answer": "b",
+      "explanation": "এন্ডোথেসিয়াম থেকে স্পোরোজেনাস কোষ উৎপন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "স্পোরোজেনাস কোষ উৎপন্ন হয় → এন্ডোথেসিয়াম থেকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_103",
+      "type": "multiple_completion",
+      "question": "মসের স্পোর অঙ্কুরিত হয়ে সৃষ্ট প্রোটোনেমার বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. এটি রাইজয়েড বিশিষ্ট",
+        "ii. এটি সবুজ ও সূত্রাকার",
+        "iii. এটি শাখান্বিত দেহ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মসের স্পোর অঙ্কুরিত হয়ে রাইজয়েড বিশিষ্ট যে সবুজ সূত্রাকার শাখান্বিত দেহ সৃষ্টি করে তাকে প্রোটোনেমা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "মসের স্পোর অঙ্কুরিত হয়ে রাইজয়েড বিশিষ্ট যে সবুজ সূত্রাকার শাখান্বিত দেহ সৃষ্টি করে তাকে বলে → প্রোটোনেমা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_104",
+      "type": "single",
+      "question": "গ্যামিটোফাইটিক মস উদ্ভিদের সৃষ্টি হয় কোনটি থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোথ্যালাস থেকে",
+        "b": "সোরাস থেকে",
+        "c": "প্রোটোনেমা থেকে",
+        "d": "উস্পোর থেকে"
+      },
+      "answer": "c",
+      "explanation": "প্রোটোনেমা থেকে গ্যামিটোফাইটিক মস উদ্ভিদের সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "গ্যামিটোফাইটিক মস উদ্ভিদের সৃষ্টি হয় → প্রোটোনেমা থেকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_105",
+      "type": "single",
+      "question": "ব্রায়োফাইটার যে সকল উদ্ভিদের গঠন শিং আকৃতির তাদের কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লিভারওয়ার্ট (Liverwort)",
+        "b": "প্রকৃত মস (True moss)",
+        "c": "সানফার্ন (Sunfern)",
+        "d": "হর্নওয়ার্ট (Hornwort)"
+      },
+      "answer": "d",
+      "explanation": "ব্রায়োফাইটার যে সকল উদ্ভিদের গঠন শিং আকৃতির তাদের হর্নওয়ার্ট (Hornwort) বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "ব্রায়োফাইটার যে সকল উদ্ভিদের গঠন শিং আকৃতির তাদের বলে → হর্নওয়ার্ট (Hornwort)।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_106",
+      "type": "single",
+      "question": "নিচের কোন প্রজাতিটি হোমিওপ্যাথিক ঔষধ তৈরিতে ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Equisetum",
+        "b": "Azolla",
+        "c": "Riccia",
+        "d": "Semibarbula"
+      },
+      "answer": "a",
+      "explanation": "Equisetum হোমিওপ্যাথিক ঔষধ তৈরিতে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "প্রজাতিটি হোমিওপ্যাথিক ঔষধ তৈরিতে ব্যবহৃত হয় → Equisetum.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_107",
+      "type": "single",
+      "question": "কোন টেরিডোফাইটের স্পোর আতশবাজি তৈরিতে ব্যবহার হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Equisetum",
+        "b": "Lycopodium",
+        "c": "Dryopteris",
+        "d": "Pteris"
+      },
+      "answer": "b",
+      "explanation": "Lycopodium টেরিডোফাইটের স্পোর আতশবাজি তৈরিতে ব্যবহার হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "যে টেরিডোফাইটের স্পোর আতশবাজি তৈরিতে ব্যবহার হয় → Lycopodium.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_108",
+      "type": "single",
+      "question": "নিচের কোনটি পটাশের উৎস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Equisetum",
+        "b": "Lycopodium",
+        "c": "Dryopteris",
+        "d": "Azolla"
+      },
+      "answer": "c",
+      "explanation": "Dryopteris হলো পটাশের উৎস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "পটাশ এর উৎস → Dryopteris.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_109",
+      "type": "single",
+      "question": "নিচের কোনটি সিলিকনের উৎস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Dryopteris",
+        "b": "Lycopodium",
+        "c": "Pteris",
+        "d": "Equisetum"
+      },
+      "answer": "d",
+      "explanation": "Equisetum হলো সিলিকনের উৎস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "সিলিকনের উৎস → Equisetum.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_110",
+      "type": "single",
+      "question": "Pteris-এর গ্যামিটোফাইটিক পর্যায়ের প্রথম প্রতিনিধি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পোর",
+        "b": "উস্পোর",
+        "c": "প্রোথ্যালাস",
+        "d": "জাইগোট"
+      },
+      "answer": "a",
+      "explanation": "Pteris-এর গ্যামিটোফাইটিক পর্যায়ের প্রথম প্রতিনিধি হলো স্পোর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "Pteris এর গ্যামিটোফাইটিক পর্যায়ের প্রথম প্রতিনিধি → স্পোর।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_111",
+      "type": "single",
+      "question": "স্পোরাঞ্জিয়ামের ভেতরে কতটি স্পোর মাতৃকোষ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮টি",
+        "b": "১৬টি",
+        "c": "৩২টি",
+        "d": "৬৪টি"
+      },
+      "answer": "b",
+      "explanation": "স্পোরাঞ্জিয়ামের ভেতরে ১৬টি স্পোর মাতৃকোষ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "স্পোরাঞ্জিয়ামের ভেতরে স্পোর মাতৃকোষ থাকে → ১৬টি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_112",
+      "type": "single",
+      "question": "হর্নওয়ার্টের প্রজাতি সংখ্যা কতটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪৫",
+        "b": "১৫০",
+        "c": "৩০০",
+        "d": "৫০০"
+      },
+      "answer": "c",
+      "explanation": "হর্নওয়ার্টের প্রজাতি সংখ্যা ৩০০।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "হর্নওয়ার্টের প্রজাতি সংখ্যা → ৩০০।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_113",
+      "type": "single",
+      "question": "সোরাস কোন পদ্ধতিতে তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যৌন পদ্ধতিতে",
+        "b": "অঙ্গজ পদ্ধতিতে",
+        "c": "মিথোজীবী পদ্ধতিতে",
+        "d": "অযৌন পদ্ধতিতে"
+      },
+      "answer": "d",
+      "explanation": "সোরাস অযৌন পদ্ধতিতে তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "সোরাস তৈরি হয় → অযৌন পদ্ধতিতে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_114",
+      "type": "single",
+      "question": "স্পোরাঞ্জিয়াম থেকে স্পোরের বিস্তারে সাহায্য করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যানুলাস",
+        "b": "প্লাসেন্টা",
+        "c": "র‍্যামেন্টা",
+        "d": "প্রোথ্যালাস"
+      },
+      "answer": "a",
+      "explanation": "অ্যানুলাস স্পোরাঞ্জিয়াম থেকে স্পোরের বিস্তারে সাহায্য করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "স্পোরাঞ্জিয়াম থেকে স্পোরের বিস্তারে সাহায্য করে → অ্যানুলাস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_115",
+      "type": "single",
+      "question": "পাশাপাশি অবস্থিত সোরাইগুলো পরস্পর মিলে কী গঠন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পোরোফিল",
+        "b": "সিনোসোরাস",
+        "c": "প্রোথ্যালাস",
+        "d": "অ্যানুলাস"
+      },
+      "answer": "b",
+      "explanation": "পাশাপাশি অবস্থিত সোরাইগুলো পরস্পর মিলে সিনোসোরাস গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "পাশাপাশি অবস্থিত সোরাইগুলো পরস্পর মিলে গঠন করে → সিনোসোরাস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_116",
+      "type": "single",
+      "question": "Pteris-এর রাইজোমের ভাস্কুলার বান্ডলের প্রকৃতি কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটোস্টিলি",
+        "b": "সাইফোনোস্টিলি",
+        "c": "ডিক্টিওস্টিলি",
+        "d": "সোলেনোস্টিলি"
+      },
+      "answer": "c",
+      "explanation": "Pteris-এর রাইজোমের ভাস্কুলার বান্ডলের প্রকৃতি ডিক্টিওস্টিলি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "Pteris-এর রাইজোমের ভাস্কুলার বান্ডলের প্রকৃতি → ডিক্টিওস্টিলি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_117",
+      "type": "multiple_completion",
+      "question": "Pteris-এর পাতার বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. এটি সচূড়",
+        "ii. এটি পক্ষল যৌগিক",
+        "iii. এটি সরল পাতা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Pteris-এর পাতা সচূড় পক্ষল যৌগিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "Pteris এর পাতা → সচূড় পক্ষল যৌগিক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_118",
+      "type": "single",
+      "question": "Pteris-এর পরিণত উদ্ভিদের পত্রকের নিম্নতলে সোরাই উৎপাদনের সাধারণ সময় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শীতের শুরুতে",
+        "b": "বর্ষার শেষে",
+        "c": "শরতের শেষে",
+        "d": "গ্রীষ্মের শুরুতে"
+      },
+      "answer": "d",
+      "explanation": "Pteris-এর পরিণত উদ্ভিদের পত্রকের নিম্নতলে সোরাই উৎপাদনের সাধারণ সময় গ্রীষ্মের শুরুতে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "Pteris- এর পরিণত উদ্ভিদের পত্রকের নিম্নতলে সোরাই উৎপাদনের সাধারণ সময় → গ্রীষ্মের শুরুতে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_T01",
+      "type": "multiple_completion",
+      "question": "রাইজয়েড ও স্কেলের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. রাইজয়েড এককোষী",
+        "ii. স্কেল এককোষী",
+        "iii. স্কেল বহুকোষী"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "রাইজয়েড এককোষী; কিন্তু স্কেল বহুকোষী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "রাইজয়েড এককোষী; কিন্তু স্কেল বহুকোষী।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_T02",
+      "type": "multiple_completion",
+      "question": "ফার্নের পাতা ও শল্কপত্রের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. কুণ্ডলিত কচি পাতাকে ক্রোজিয়ার বলে",
+        "ii. প্রতিটি পত্রক খণ্ডকে পিনা বলে",
+        "iii. শল্কপত্রকে র‍্যামেন্টাম বলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "কুণ্ডলিত কচি পাতাকে ক্রোজিয়ার বলে, প্রতিটি পত্রক খণ্ডকে পিনা বলে এবং শল্কপত্রকে র‍্যামেন্টাম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "কুণ্ডলিত কচি পাতাকে ক্রোজিয়ার বলে; প্রতিটি পত্রক খণ্ডকে পিনা বলে; শল্ক পত্রকে র‍্যামেন্টাম বলে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_T03",
+      "type": "multiple_completion",
+      "question": "ফার্নের পাতার ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. ফার্নের পাতাকে ক্রোজিয়ার বলে",
+        "ii. মুকুল অবস্থায় কুণ্ডলি পাকানো অবস্থায় পাতাকে সারসিনেট ভার্নেশন বলে",
+        "iii. ফার্নের পাতাকে ফ্রন্ড বলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মুকুল অবস্থায় কুণ্ডলি পাকানো অবস্থায় পাতাকে সারসিনেট ভার্নেশন বলে; তবে ফার্নের পাতাকে ফ্রন্ড বলে (আর কুণ্ডলিত কচি পাতাকে ক্রোজিয়ার বলে)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "মুকুল অবস্থায় কুণ্ডলি পাকানো অবস্থায় পাতাকে বলে সারসিনেট ভার্নেশন; তবে, ফার্নের পাতাকে ফ্রন্ড বলে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_T04",
+      "type": "multiple_completion",
+      "question": "ব্রায়োফাইটা ও টেরিডোফাইটার জীবনচক্রের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. ব্রায়োফাইটার জীবনচক্রে স্পোরোফাইট দশা প্রধান",
+        "ii. ব্রায়োফাইটার জীবনচক্রে গ্যামেটোফাইট দশা প্রধান",
+        "iii. টেরিডোফাইটার জীবনচক্রে স্পোরোফাইট দশা প্রধান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ব্রায়োফাইটার জীবনচক্রে গ্যামেটোফাইট দশা প্রধান; কিন্তু টেরিডোফাইটার জীবনচক্রে স্পোরোফাইট দশা প্রধান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "ব্রায়োফাইটার জীবনচক্রে গ্যামেটোফাইট দশা প্রধান; টেরিডোফাইটার জীবনচক্রে স্পোরোফাইট দশা প্রধান।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_T05",
+      "type": "multiple_completion",
+      "question": "Pteris-এর স্পোরাঞ্জিয়ামের ক্যাপসুলের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. ভেতরে ১৬টি ডিপ্লয়েড স্পোর মাতৃকোষ থাকে",
+        "ii. হ্যাপ্লয়েড স্পোর সংখ্যা ৬৪টি",
+        "iii. ভেতরে ৬৪টি ডিপ্লয়েড স্পোর মাতৃকোষ থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Pteris-এ স্পোরাঞ্জিয়ামের ক্যাপসুলের ভেতর ১৬টি ডিপ্লয়েড স্পোর মাতৃকোষ থাকে এবং হ্যাপ্লয়েড স্পোর ৬৪টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "Pteris এ স্পোরাঞ্জিয়ামের ক্যাপসুলের ভেতর ১৬টি ডিপ্লয়েড স্পোর মাতৃকোষ থাকে এবং হ্যাপ্লয়েড স্পোর ৬৪টি।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch06_T06",
+      "type": "multiple_completion",
+      "question": "টেরিডোফাইটার অর্থনৈতিক গুরুত্বের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. Dryopteris হলো পটাশের উৎস",
+        "ii. Equisetum হলো পটাশের উৎস",
+        "iii. Equisetum হলো সিলিকনের উৎস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "পটাশের উৎস হলো Dryopteris এবং সিলিকনের উৎস হলো Equisetum।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 19,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "পটাশ এর উৎস → Dryopteris; সিলিকনের উৎস → Equisetum.",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

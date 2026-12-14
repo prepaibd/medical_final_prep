@@ -146,8 +146,7 @@
         {
           "fact_no": "৩১",
           "raw_text": "নগ্নবীজী উদ্ভিদে উদ্ভিদে পরাগায়ন ঘটায় → বাতাসের মাধ্যমে।",
-          "uncertain": true,
-          "uncertain_reason": "Printed/OCR duplication: 'উদ্ভিদে উদ্ভিদে'"
+          "resolution": "Verified against scan: book prints duplicated 'উদ্ভিদে উদ্ভিদে'; write single 'উদ্ভিদে' in MCQ stem."
         },
         {
           "fact_no": "৩২",

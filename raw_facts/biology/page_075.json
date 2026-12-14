@@ -175,9 +175,8 @@
         },
         {
           "fact_no": "৯৫",
-          "raw_text": "অস্থির প্রধান অজৈব অংশ → Ca₃(PO₄)₂",
-          "uncertain": true,
-          "uncertain_reason": "OCR had trailing comma after Ca₃(PO₄)₂ merged with left-column fact ৫৬ tail; verify if another compound (e.g. CaCO₃) follows on the scan."
+          "raw_text": "অস্থির প্রধান অজৈব অংশ → Ca₃(PO₄)₂.",
+          "resolution": "Verified against scan: book prints 'Ca₃(PO₄)₂.' only (no second compound)."
         },
         {
           "fact_no": "৯৬",

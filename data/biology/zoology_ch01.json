@@ -1,0 +1,5195 @@
+{
+  "chapter_id": "zoology_ch01",
+  "subject_id": "biology",
+  "subject_name": "জীববিজ্ঞান",
+  "paper": "প্রাণিবিজ্ঞান",
+  "chapter_no": 1,
+  "chapter_title": "প্রাণীর বিভিন্নতা ও শ্রেণিবিন্যাস",
+  "reference_book": "আজমল স্যার",
+  "questions": [
+    {
+      "id": "biology_zoology_ch01_01",
+      "type": "single",
+      "question": "দ্বিপার্শ্বীয় ক্লিভেজ পরিলক্ষিত হয় কোন পর্বের প্রাণীদের ক্ষেত্রে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chordata",
+        "b": "Arthropoda",
+        "c": "Annelida",
+        "d": "Mollusca"
+      },
+      "answer": "a",
+      "explanation": "Chordata পর্বের প্রাণীদের ক্ষেত্রে দ্বিপার্শ্বীয় ক্লিভেজ পরিলক্ষিত হয়।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "দ্বিপার্শ্বীয় ক্লিভেজ পরিলক্ষিত হয় → Chordata পর্বের প্রাণিদের। [MAT: 25-26]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_02",
+      "type": "single",
+      "question": "জেলিফিশ নিচের কোন পর্বের প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরিফেরা",
+        "b": "নিডারিয়া",
+        "c": "মলাস্কা",
+        "d": "একাইনোডার্মাটা"
+      },
+      "answer": "b",
+      "explanation": "জেলিফিশ নিডারিয়া পর্বের অন্তর্গত প্রাণী।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "জেলিফিশ → নিডারিয়া পর্বের প্রাণী। [MAT: 25-26]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_03",
+      "type": "single",
+      "question": "বায়ুগহ্বরপূর্ণ অস্থিসম্পন্ন প্রাণিসমূহের অন্তর্গত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উভচর",
+        "b": "সরীসৃপ",
+        "c": "পাখি",
+        "d": "স্তন্যপায়ী"
+      },
+      "answer": "c",
+      "explanation": "পাখি বায়ুগহ্বরপূর্ণ অস্থিসম্পন্ন প্রাণিসমূহের অন্তর্গত।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "বায়ুগহ্বরপূর্ণ অস্থিসম্পন্ন প্রাণিসমূহের অন্তর্গত → পাখি। [MAT: 25-26]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_04",
+      "type": "single",
+      "question": "জীববৈচিত্র্যের জনক (Father of biodiversity) বলা হয় কাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যারোলাস লিনিয়াস",
+        "b": "রবার্ট হুইটেকার",
+        "c": "হারম্যান শ্লেগেল",
+        "d": "এডওয়ার্ড ওসবোর্ন উইলসন"
+      },
+      "answer": "d",
+      "explanation": "এডওয়ার্ড ওসবোর্ন উইলসনকে জীববৈচিত্র্যের জনক (Father of biodiversity) বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "Father of biodiversity / জীববৈচিত্র্যের জনক → এডওয়ার্ড ওসবোর্ন উইলসন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_05",
+      "type": "multiple_completion",
+      "question": "প্রাণী বৈচিত্র্যের প্রকারভেদ হলো—",
+      "statements": [
+        "i. জিনগত বৈচিত্র্য",
+        "ii. প্রজাতিগত বৈচিত্র্য",
+        "iii. বাস্তুতান্ত্রিক বৈচিত্র্য"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "প্রাণী বৈচিত্র্য ৩ প্রকার— জিনগত, প্রজাতিগত এবং বাস্তুতান্ত্রিক বৈচিত্র্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "প্রাণী বৈচিত্র্য ৩ প্রকার → জিনগত, প্রজাতিগত, বাস্তুতান্ত্রিক।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_06",
+      "type": "single",
+      "question": "পৃথিবীর আদিপ্রাণী কোন পর্বের অন্তর্ভুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটোজোয়া",
+        "b": "পরিফেরা",
+        "c": "নিডারিয়া",
+        "d": "প্লাটিহেলমিনথেস"
+      },
+      "answer": "a",
+      "explanation": "পৃথিবীর আদিপ্রাণী প্রোটোজোয়া পর্বের অন্তর্ভুক্ত।",
+      "exam_tags": [
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "পৃথিবীর আদিপ্রাণী যে পর্বের অন্তর্ভুক্ত তা হলো → প্রোটোজোয়া। [MAT: 12-13]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_07",
+      "type": "single",
+      "question": "নিচের কোনটি আণুবীক্ষণিক প্রোটিস্টান প্রাণী (আমাশয় জীবাণু)?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Fasciola hepatica",
+        "b": "Entamoeba histolytica",
+        "c": "Ascaris lumbricoides",
+        "d": "Taenia solium"
+      },
+      "answer": "b",
+      "explanation": "প্রোটিস্টান জীবাণু Plasmodium vivax (ম্যালেরিয়া জীবাণু) ও Entamoeba histolytica (আমাশয় জীবাণু) হলো আণুবীক্ষণিক প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "আণুবীক্ষণিক প্রাণী → প্রোটিস্টান জীবাণু Plasmodium vivax (ম্যালেরিয়া জীবাণু), Entamoeba histolytica (আমাশয় জীবাণু)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_08",
+      "type": "multiple_completion",
+      "question": "সংগঠন মাত্রার উপর ভিত্তি করে প্রাণিগোষ্ঠীর প্রকারভেদের অন্তর্ভুক্ত—",
+      "statements": [
+        "i. কোষীয় মাত্রা",
+        "ii. কোষ-টিস্যু মাত্রা",
+        "iii. অকোষীয় মাত্রা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সংগঠন মাত্রার উপর ভিত্তি করে প্রাণিগোষ্ঠী ৪ প্রকার— কোষীয় মাত্রা, কোষ-টিস্যু মাত্রা, টিস্যু-অঙ্গ মাত্রা এবং অঙ্গ-তন্ত্র মাত্রা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "সংগঠন মাত্রার উপর ভিত্তি করে প্রাণিগোষ্ঠী ৪ প্রকার → কোষীয় মাত্রা, কোষ-টিস্যু মাত্রা, টিস্যু-অঙ্গ মাত্রা, অঙ্গ-তন্ত্র মাত্রা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_09",
+      "type": "single",
+      "question": "কোষীয় সংগঠন মাত্রা দেখা যায় কোন পর্বের সকল প্রাণীতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cnidaria",
+        "b": "Platyhelminthes",
+        "c": "Porifera",
+        "d": "Nematoda"
+      },
+      "answer": "c",
+      "explanation": "Porifera পর্বের সকল প্রাণীতে কোষীয় সংগঠন মাত্রা দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "কোষীয় সংগঠন মাত্রা → Porifera পর্বের সকল প্রাণী।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_10",
+      "type": "multiple_completion",
+      "question": "কোষ-টিস্যু সংগঠন মাত্রা দেখা যায়—",
+      "statements": [
+        "i. Cnidaria পর্বের সকল প্রাণীতে",
+        "ii. Porifera পর্বের সকল প্রাণীতে",
+        "iii. Ctenophora পর্বে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "Cnidaria পর্বের সকল প্রাণী এবং Ctenophora পর্বে কোষ-টিস্যু মাত্রা দেখা যায়; Porifera পর্বে কোষীয় মাত্রা দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "কোষ-টিস্যু মাত্রা → Cnidaria পর্বের সকল প্রাণী, Ctenophora পর্ব।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_11",
+      "type": "single",
+      "question": "টিস্যু-অঙ্গ সংগঠন মাত্রা কোন পর্বের সকল প্রাণীতে পরিলক্ষিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Porifera",
+        "b": "Cnidaria",
+        "c": "Ctenophora",
+        "d": "Platyhelminthes"
+      },
+      "answer": "d",
+      "explanation": "Platyhelminthes পর্বের সকল প্রাণীতে টিস্যু-অঙ্গ মাত্রা দেখা যায় (যেমন— চক্ষুবিন্দু, প্রোবোসিস, জননাঙ্গ ইত্যাদি)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "টিস্যু-অঙ্গ মাত্রা → Platyhelminthes পর্বের সকল প্রাণিতে, চক্ষুবিন্দু, প্রোবোসিস, জননাঙ্গ ইত্যাদি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_12",
+      "type": "single",
+      "question": "অঙ্গ-তন্ত্র মাত্রার সংগঠন সর্বপ্রথম কোন প্রাণিগোষ্ঠীতে দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নেমার্টিয়ান (Nemertean)",
+        "b": "নিডারিয়ান (Cnidarian)",
+        "c": "পরিফেরান (Poriferan)",
+        "d": "টিনোফোরান (Ctenophoran)"
+      },
+      "answer": "a",
+      "explanation": "অঙ্গ-তন্ত্র মাত্রা সর্বপ্রথম নেমার্টিয়ান (Nemertean) সামুদ্রিক প্রাণিগোষ্ঠীতে দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "অঙ্গ-তন্ত্র মাত্রা সর্বপ্রথম দেখা যায় → নেমার্টিয়ান (Nemertean) সামুদ্রিক প্রাণিগোষ্ঠীতে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_13",
+      "type": "multiple_completion",
+      "question": "এন্টারোসিলিক সিলোম উপস্থিত থাকে—",
+      "statements": [
+        "i. Mollusca পর্বে",
+        "ii. Echinodermata পর্বে",
+        "iii. Chordata পর্বে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "Echinodermata ও Chordata পর্বে এন্টারোসিলিক সিলোম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "এন্টারোসিলিক সিলোম থাকে → Echinodermata ও Chordata পর্বে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_14",
+      "type": "single",
+      "question": "নিচের কোনটি খণ্ডকায়নবিহীন প্রাণীর উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেঁচো",
+        "b": "সমুদ্রতারা",
+        "c": "জোঁক",
+        "d": "তেলাপোকা"
+      },
+      "answer": "b",
+      "explanation": "সমুদ্রতারা ও ঝিনুক হলো খণ্ডকায়নবিহীন প্রাণীর উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "খণ্ডকায়নবিহীন প্রাণির উদাহরণ → সমুদ্রতারা, ঝিনুক।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_15",
+      "type": "multiple_completion",
+      "question": "বিভাজন তলের উপর ভিত্তি করে ক্লিভেজের প্রকারভেদ হলো—",
+      "statements": [
+        "i. অরীয় ক্লিভেজ",
+        "ii. দ্বিপার্শ্বীয় ক্লিভেজ",
+        "iii. সর্পিল ক্লিভেজ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "বিভাজন তলের উপর ভিত্তি করে ক্লিভেজ ৩ প্রকার— অরীয় ক্লিভেজ, দ্বিপার্শ্বীয় ক্লিভেজ ও সর্পিল ক্লিভেজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "বিভাজন তলের উপর ভিত্তি করে ক্লিভেজ ৩ প্রকার → অরীয় ক্লিভেজ, দ্বিপার্শ্বীয় ক্লিভেজ, সর্পিল ক্লিভেজ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_16",
+      "type": "single",
+      "question": "অরীয় ক্লিভেজ দেখা যায় কোন পর্বের প্রাণীতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Annelida",
+        "b": "Mollusca",
+        "c": "Arthropoda",
+        "d": "Chordata"
+      },
+      "answer": "c",
+      "explanation": "Arthropoda পর্বের প্রাণীতে অরীয় ক্লিভেজ দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "অরীয় ক্লিভেজ → Arthropoda পর্বের প্রাণী।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_17",
+      "type": "single",
+      "question": "মানুষের ভ্রূণীয় পরিস্ফুটনে কোন ধরনের ক্লিভেজ ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অরীয় ক্লিভেজ",
+        "b": "সর্পিল ক্লিভেজ",
+        "c": "গোলীয় ক্লিভেজ",
+        "d": "দ্বিপার্শ্বীয় ক্লিভেজ"
+      },
+      "answer": "d",
+      "explanation": "Chordata পর্বের প্রাণী তথা মানুষের ক্ষেত্রে দ্বিপার্শ্বীয় ক্লিভেজ দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "দ্বিপার্শ্বীয় ক্লিভেজ → Chordata পর্বের প্রাণী, মানুষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_18",
+      "type": "multiple_completion",
+      "question": "সর্পিল ক্লিভেজ পরিলক্ষিত হয়—",
+      "statements": [
+        "i. Annelida পর্বের প্রাণীদের",
+        "ii. Mollusca পর্বের প্রাণীদের",
+        "iii. Arthropoda পর্বের প্রাণীদের"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Annelida ও Mollusca পর্বের প্রাণীদের সর্পিল ক্লিভেজ দেখা যায়; Arthropoda পর্বের প্রাণীতে অরীয় ক্লিভেজ দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "সর্পিল ক্লিভেজ → Annelida ও Mollusca পর্বের প্রাণিদের।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_19",
+      "type": "single",
+      "question": "গ্যাস্ট্রুলা কত স্তরবিশিষ্ট হয়ে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩ স্তর",
+        "b": "২ স্তর",
+        "c": "১ স্তর",
+        "d": "৪ স্তর"
+      },
+      "answer": "a",
+      "explanation": "গ্যাস্ট্রুলা ৩ স্তরবিশিষ্ট হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "গ্যাস্ট্রুলা → ৩ স্তর বিশিষ্ট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_20",
+      "type": "single",
+      "question": "নিচের কোন পর্বের সকল প্রাণী দ্বিস্তরী বা ডিপ্লোব্লাস্টিক (Diploblastic)?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Platyhelminthes",
+        "b": "Cnidaria",
+        "c": "Nematoda",
+        "d": "Annelida"
+      },
+      "answer": "b",
+      "explanation": "Cnidaria (হাইড্রা) ও Ctenophora পর্বের সকল প্রাণী দ্বিস্তরী বা ডিপ্লোব্লাস্টিক (Diploblastic)।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "দ্বিস্তরী / ডিপ্লোব্লাস্টিক (Diploblastic) → Cnidaria (হাইড্রা), Ctenophora পর্বের সকল প্রাণী। [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_21",
+      "type": "single",
+      "question": "হাইড্রার অকোষীয় স্তরটির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেসেনকাইম",
+        "b": "কিউটিকল",
+        "c": "মেসোগ্লিয়া",
+        "d": "ম্যান্টল"
+      },
+      "answer": "c",
+      "explanation": "হাইড্রার অকোষীয় স্তর হলো মেসোগ্লিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "হাইড্রার অকোষীয় স্তর → মেসোগ্লিয়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_22",
+      "type": "multiple_completion",
+      "question": "গোলীয় প্রতিসাম্য দেখা যায় যে এককোষী প্রোটিস্টান জীবে—",
+      "statements": [
+        "i. Volvox globator",
+        "ii. Ceoloplana",
+        "iii. Radiolaria"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "Volvox globator, Radiolaria ও Heliozoa প্রভৃতি এককোষী প্রোটিস্টান জীবে গোলীয় প্রতিসাম্য দেখা যায়; Ceoloplana-তে দ্বিঅরীয় প্রতিসাম্য দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "গোলীয় প্রতিসাম্য → Volvox globator (ফটোসিন্থেটিক প্রোটিস্টা), Radiolaria, Heliozoa প্রভৃতি এককোষী প্রোটিস্টান জীব।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_23",
+      "type": "multiple_completion",
+      "question": "অরীয় প্রতিসাম্য দেখা যায়—",
+      "statements": [
+        "i. প্রজাপতিতে",
+        "ii. হাইড্রায়",
+        "iii. জেলিফিশে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "হাইড্রা, জেলিফিশ ও সি-অ্যানিমন প্রভৃতিতে অরীয় প্রতিসাম্য দেখা যায়; প্রজাপতি দ্বিপার্শ্বীয় প্রতিসম।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "অরীয় প্রতিসাম্য → হাইড্রা, জেলিফিশ, সি-অ্যানিমন প্রভৃতি। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_24",
+      "type": "single",
+      "question": "Ctenophora জাতীয় প্রাণী (যেমন— Ceoloplana)-তে কোন ধরনের প্রতিসাম্য দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গোলীয় প্রতিসাম্য",
+        "b": "অরীয় প্রতিসাম্য",
+        "c": "দ্বিপার্শ্বীয় প্রতিসাম্য",
+        "d": "দ্বিঅরীয় প্রতিসাম্য"
+      },
+      "answer": "d",
+      "explanation": "Ctenophora জাতীয় প্রাণীতে (যেমন— Ceoloplana) দ্বিঅরীয় প্রতিসাম্য দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "দ্বিঅরীয় প্রতিসাম্য → Ctenophora জাতীয় প্রাণী (যেমন- Ceoloplana)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_25",
+      "type": "multiple_completion",
+      "question": "দ্বিপার্শ্বীয় প্রতিসাম্য দেখা যায়—",
+      "statements": [
+        "i. প্রজাপতি",
+        "ii. ব্যাঙ",
+        "iii. মানুষ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "প্রজাপতি, ব্যাঙ ও মানুষ প্রভৃতি প্রাণীতে দ্বিপার্শ্বীয় প্রতিসাম্য দেখা যায়।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "দ্বিপার্শ্বীয় প্রতিসাম্য → প্রজাপতি, ব্যাঙ, মানুষ। [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_26",
+      "type": "single",
+      "question": "নিচের কোন প্রাণীতে অপ্রতিসাম্যতা দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আপেল শামুক",
+        "b": "জেলিফিশ",
+        "c": "প্রজাপতি",
+        "d": "সি-অ্যানিমন"
+      },
+      "answer": "a",
+      "explanation": "স্পঞ্জ ও আপেল শামুক প্রভৃতি প্রাণীতে অপ্রতিসাম্যতা দেখা যায়।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "অপ্রতিসাম্য → স্পঞ্জ, আপেল শামুক প্রভৃতি। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_27",
+      "type": "single",
+      "question": "কর্ডাটা পর্বে কোন ধরনের খণ্ডায়ন দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমখণ্ডায়ন",
+        "b": "অসমখণ্ডায়ন",
+        "c": "খণ্ডায়ন অনুপস্থিত",
+        "d": "বাহ্যিক সমখণ্ডায়ন"
+      },
+      "answer": "b",
+      "explanation": "কর্ডাটা পর্বের প্রাণীতে অসমখণ্ডায়ন দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "কর্ডাটা পর্বে দেখা যায় → অসমখণ্ডায়ন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_28",
+      "type": "multiple_completion",
+      "question": "অ্যাসিলোমেট বা সিলোমবিহীন পর্ব হলো—",
+      "statements": [
+        "i. Porifera",
+        "ii. Platyhelminthes",
+        "iii. Nematoda"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Porifera, Cnidaria, Platyhelminthes ও Nemertea পর্বের প্রাণীরা অ্যাসিলোমেট; Nematoda হলো স্যুডোসিলোমেট।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "অ্যাসিলোমেট বা সিলোমবিহীন → Porifera, Cnidaria, Platyhelminthes (Fasciola hepatica, Taenia solium), Nemertea প্রভৃতি পর্বের প্রাণী। [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_29",
+      "type": "multiple_completion",
+      "question": "স্যুডোসিলোমেট বা অপ্রকৃত-সিলোমেট পর্বের অন্তর্ভুক্ত—",
+      "statements": [
+        "i. Nematoda",
+        "ii. Annelida",
+        "iii. Rotifera"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "Nematoda, Rotifera ও Kinorhyncha পর্বের প্রাণীরা স্যুডোসিলোমেট বা অপ্রকৃত-সিলোমেট; Annelida প্রকৃত সিলোমেট।",
+      "exam_tags": [
+        "MAT: 14-15"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "স্যুডোসিলোমেট বা অপ্রকৃত-সিলোমেট → Nematoda (Ascaris lumbricoides), Rotifera, Kinorhyncha প্রভৃতি পর্বের প্রাণী। [MAT: 14-15]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_30",
+      "type": "single",
+      "question": "কোন পর্ব থেকে Chordata পর্ব পর্যন্ত প্রাণীরা ইউসিলোমেট বা প্রকৃত সিলোমেট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cnidaria",
+        "b": "Platyhelminthes",
+        "c": "Mollusca",
+        "d": "Nematoda"
+      },
+      "answer": "c",
+      "explanation": "Mollusca থেকে Chordata পর্বের প্রাণীরা ইউসিলোমেট বা প্রকৃত সিলোমেট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "ইউসিলোমেট বা প্রকৃত সিলোমেট → Mollusca থেকে Chordata পর্বের প্রাণী।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_31",
+      "type": "single",
+      "question": "বন্ধ সংবহনতন্ত্র বহন করে কোন পর্বের প্রাণীরা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Arthropoda ও Mollusca",
+        "b": "Porifera ও Cnidaria",
+        "c": "Platyhelminthes ও Nematoda",
+        "d": "Annelida ও Chordata"
+      },
+      "answer": "d",
+      "explanation": "Annelida ও Chordata পর্বের প্রাণীরা বন্ধ সংবহনতন্ত্র বহন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "বন্ধ সংবহনতন্ত্র বহন করে → Annelida, Chordata।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_32",
+      "type": "single",
+      "question": "মুক্ত সংবহনতন্ত্র বহন করে কোন পর্বের প্রাণীরা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Arthropoda ও Mollusca",
+        "b": "Annelida ও Chordata",
+        "c": "Platyhelminthes ও Nematoda",
+        "d": "Porifera ও Echinodermata"
+      },
+      "answer": "a",
+      "explanation": "Arthropoda ও Mollusca পর্বের প্রাণীরা মুক্ত সংবহনতন্ত্র বহন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "মুক্ত সংবহনতন্ত্র বহন করে → Arthropoda, Mollusca।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_33",
+      "type": "single",
+      "question": "কোন পর্ব থেকে Chordata পর্যন্ত সকল প্রাণী ইউমেটাজোয়া (Eumetazoa)-র অন্তর্ভুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Porifera",
+        "b": "Cnidaria",
+        "c": "Platyhelminthes",
+        "d": "Mollusca"
+      },
+      "answer": "b",
+      "explanation": "Cnidaria থেকে Chordata পর্যন্ত সকল প্রাণী ইউমেটাজোয়া-র অন্তর্ভুক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "ইউমেটাজোয়া → Cnidaria থেকে Chordata পর্যন্ত সকল প্রাণী।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_34",
+      "type": "single",
+      "question": "পাঁচ রাজ্য শ্রেণিবিভাগ প্রবর্তন করেন কোন বিজ্ঞানী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লিনিয়াস",
+        "b": "শ্লেগেল",
+        "c": "হুইটেকার",
+        "d": "হিকম্যান"
+      },
+      "answer": "c",
+      "explanation": "বিজ্ঞানী হুইটেকার পাঁচ রাজ্য শ্রেণিবিভাগ প্রবর্তন করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "পাঁচ রাজ্য শ্রেণিবিভাগ করেন → হুইটেকার।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_35",
+      "type": "single",
+      "question": "শ্রেণিবিন্যাসের সার্বজনীন সর্বোচ্চ স্তর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পর্ব",
+        "b": "শ্রেণি",
+        "c": "বর্গ",
+        "d": "জগৎ"
+      },
+      "answer": "d",
+      "explanation": "শ্রেণিবিন্যাসের সার্বজনীন সর্বোচ্চ স্তর হলো জগৎ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "শ্রেণিবিন্যাসের সার্বজনীন স্তর (সর্বোচ্চ) → জগৎ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_36",
+      "type": "single",
+      "question": "শ্রেণিবিন্যাসের মূল একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রজাতি",
+        "b": "গণ",
+        "c": "গোত্র",
+        "d": "পর্ব"
+      },
+      "answer": "a",
+      "explanation": "প্রজাতি হলো শ্রেণিবিন্যাসের মূল একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "শ্রেণিবিন্যাসের মূল একক → প্রজাতি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_37",
+      "type": "single",
+      "question": "দ্বিপদ নামকরণের জনক বলা হয় কাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শ্লেগেল",
+        "b": "লিনিয়াস",
+        "c": "হুইটেকার",
+        "d": "উইলসন"
+      },
+      "answer": "b",
+      "explanation": "লিনিয়াসকে দ্বিপদ নামকরণের জনক বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "দ্বিপদ নামকরণের জনক → লিনিয়াস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_38",
+      "type": "single",
+      "question": "ত্রিপদ নামকরণের জনক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লিনিয়াস",
+        "b": "হুইটেকার",
+        "c": "শ্লেগেল",
+        "d": "হিকম্যান"
+      },
+      "answer": "c",
+      "explanation": "ত্রিপদ নামকরণের জনক হলেন শ্লেগেল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "ত্রিপদ নামকরণের জনক → শ্লেগেল।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_39",
+      "type": "single",
+      "question": "কোনো জীবের গণ ও প্রজাতির নাম একই হলে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হোমোনিম",
+        "b": "সিনোনিম",
+        "c": "অ্যান্টোনিম",
+        "d": "টটোনিম"
+      },
+      "answer": "d",
+      "explanation": "গণ ও প্রজাতির নাম একই হলে তাকে টটোনিম বলে (যেমন— Catla catla)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "গণ, প্রজাতি নাম একই হলে তাকে বলে → টটোনিম।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_40",
+      "type": "single",
+      "question": "বিজ্ঞানী হিকম্যান প্রাণিজগৎকে কয়টি পর্বে ভাগ করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩৩টি",
+        "b": "৯টি",
+        "c": "২৪টি",
+        "d": "৩৫টি"
+      },
+      "answer": "a",
+      "explanation": "বিজ্ঞানী হিকম্যান প্রাণিজগৎকে ৩৩টি পর্বে ভাগ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "হিকম্যান প্রাণিজগতকে ভাগ করেন → ৩৩ পর্বে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_41",
+      "type": "single",
+      "question": "প্রাণিজগতে মেজর পর্বের সংখ্যা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭টি",
+        "b": "৯টি",
+        "c": "১১টি",
+        "d": "৩৩টি"
+      },
+      "answer": "b",
+      "explanation": "প্রাণিজগতে মেজর পর্বের সংখ্যা ৯টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "মেজর পর্ব → ৯টি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_42",
+      "type": "single",
+      "question": "নন-কর্ডেট প্রাণীদের হৃৎপিণ্ডের অবস্থান দেহের কোন দিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অঙ্কীয়দেশে",
+        "b": "পার্শ্বদেশে",
+        "c": "পৃষ্ঠদেশে",
+        "d": "সম্মুখদেশে"
+      },
+      "answer": "c",
+      "explanation": "নন-কর্ডেট প্রাণীদের হৃৎপিণ্ডের অবস্থান দেহের পৃষ্ঠদেশে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "নন-কর্ডেট প্রাণিদের হৃৎপিণ্ডের অবস্থান → পৃষ্ঠদেশে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_43",
+      "type": "single",
+      "question": "পরিফেরা পর্বের প্রাণীদের ফ্ল্যাজেলাযুক্ত কোষটির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিডোসাইট",
+        "b": "শিখাকোষ",
+        "c": "অ্যামিবোসাইট",
+        "d": "কোয়ানোসাইট"
+      },
+      "answer": "d",
+      "explanation": "পরিফেরা পর্বের প্রাণীদের ফ্ল্যাজেলাযুক্ত কোষ হলো কোয়ানোসাইট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "পরিফেরা পর্বের প্রাণিদের কোন কোষটি ফ্ল্যাজেলাযুক্ত → কোয়ানোসাইট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_44",
+      "type": "single",
+      "question": "পরিফেরা পর্বের প্রাণীদের দেহের অসংখ্য ছিদ্রকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অস্টিয়া",
+        "b": "অসফ্রাডিয়াম",
+        "c": "স্পিকিউল",
+        "d": "সাইফন"
+      },
+      "answer": "a",
+      "explanation": "পরিফেরা পর্বের প্রাণীদের দেহের ছিদ্রকে অস্টিয়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "পরিফেরার দেহের ছিদ্রকে বলে → অস্টিয়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_45",
+      "type": "single",
+      "question": "অযৌন গেমিউল সৃষ্টি হয় কোন পর্বের প্রাণীতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cnidaria",
+        "b": "Porifera",
+        "c": "Platyhelminthes",
+        "d": "Nematoda"
+      },
+      "answer": "b",
+      "explanation": "Porifera পর্বের প্রাণীতে অযৌন গেমিউল সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "অযৌন গেমিউল সৃষ্টি হয় → Porifera পর্বের প্রাণিতে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_46",
+      "type": "single",
+      "question": "সংবহনতন্ত্রের বিকল্প হিসেবে পানি প্রবাহের জন্য বৈশিষ্ট্যপূর্ণ নালিতন্ত্র দেখা যায় কোন পর্বের প্রাণীদের দেহে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cnidaria",
+        "b": "Echinodermata",
+        "c": "Porifera",
+        "d": "Mollusca"
+      },
+      "answer": "c",
+      "explanation": "Porifera পর্বের প্রাণীদের দেহে সংবহনতন্ত্রের বিকল্প হিসেবে পানি প্রবাহের জন্য বৈশিষ্ট্যপূর্ণ নালিতন্ত্র দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "সংবহনতন্ত্রের বিকল্প হিসেবে পানি প্রবাহের জন্য বৈশিষ্ট্যপূর্ণ নালিতন্ত্র দেখা যায় → Porifera পর্বের প্রাণিদের দেহে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_47",
+      "type": "multiple_completion",
+      "question": "পরিফেরা পর্বের প্রাণীর বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. সিলেন্টেরন গহ্বর উপস্থিত",
+        "ii. স্পঞ্জোসিল গহ্বর ও কোয়ানোসাইট উপস্থিত",
+        "iii. স্পিকিউল বা স্পঞ্জিন উপস্থিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "কোষীয় মাত্রা, অস্টিয়া, নালিতন্ত্র, কোয়ানোসাইট, স্পঞ্জোসিল গহ্বর ও স্পিকিউল বা স্পঞ্জিন পরিফেরা পর্বের বৈশিষ্ট্য; সিলেন্টেরন Cnidaria পর্বের বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "কোষীয় মাত্রা, অস্টিয়া, নালিতন্ত্র, কোয়ানোসাইট, স্পঞ্জোসিল গহ্বর, স্পিকিউল বা স্পঞ্জিন → পরিফেরা পর্বের বৈশিষ্ট্য।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_48",
+      "type": "multiple_completion",
+      "question": "Cnidaria পর্বের প্রাণীদের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. নিডোসাইট কোষ ও সিলেন্টেরন গহ্বর",
+        "ii. বহুরূপিতা এবং পলিপ ও মেডুসা দশা",
+        "iii. কোষ-টিস্যু মাত্রা ও দ্বিস্তরী দেহ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "কোষ-টিস্যু মাত্রা, দ্বিস্তরী, অরীয় প্রতিসম, নিডোসাইট, সিলেন্টেরন গহ্বর, বহুরূপিতা এবং পলিপ ও মেডুসা দশা Cnidaria পর্বের বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "কোষ-টিস্যু মাত্রা, দ্বিস্তরী, অরীয় প্রতিসম, নিডোসাইট, সিলেন্টেরন গহ্বর, বহুরূপিতা, পলিপ এবং মেডুসা দশা → Cnidaria পর্বের বৈশিষ্ট্য।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_49",
+      "type": "single",
+      "question": "পরপিটা (নীল বোতাম), সমুদ্র পালক ও সমুদ্রের কলম কোন পর্বের প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Porifera",
+        "b": "Echinodermata",
+        "c": "Mollusca",
+        "d": "Cnidaria"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রা, জেলিফিশ (Aurelia aurita), বক্স জেলিফিশ, সমুদ্র পালক, সমুদ্রের কলম, সাগর পাখা ও পরপিটা (নীল বোতাম) Cnidaria পর্বের প্রাণী।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "হাইড্রা, জেলিফিশ (Aurelia aurita), বক্স জেলিফিশ, সমুদ্র পালক, সমুদ্রের কলম, সাগর পাখা, পরপিটা (নীল বোতাম) প্রভৃতি → Cnidaria পর্বের প্রাণী। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_50",
+      "type": "single",
+      "question": "কোন পর্বের প্রাণীদের 'সমুদ্রের ফুল' বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cnidaria",
+        "b": "Echinodermata",
+        "c": "Porifera",
+        "d": "Mollusca"
+      },
+      "answer": "a",
+      "explanation": "Cnidaria পর্বের প্রাণীদের সমুদ্রের ফুল বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "সমুদ্রের ফুল বলা হয় → Cnidaria পর্বের প্রাণিদের।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_51",
+      "type": "single",
+      "question": "দেহপ্রাচীর ডিপ্লোব্লাস্টিক এবং মেসোগ্লিয়া উপস্থিত থাকে কোন পর্বের প্রাণীর দেহে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Porifera",
+        "b": "Cnidaria",
+        "c": "Platyhelminthes",
+        "d": "Nematoda"
+      },
+      "answer": "b",
+      "explanation": "Cnidaria পর্বের প্রাণীর দেহপ্রাচীর ডিপ্লোব্লাস্টিক ও মেসোগ্লিয়া উপস্থিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "দেহপ্রাচীর ডিপ্লোব্লাস্টিক ও মেসোগ্লিয়া উপস্থিত → Cnidaria পর্বের প্রাণির দেহে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_52",
+      "type": "single",
+      "question": "প্রবাল প্রাচীর গঠন করে কোন পর্বের প্রাণীরা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরিফেরা",
+        "b": "একাইনোডার্মাটা",
+        "c": "নিডারিয়া",
+        "d": "মলাস্কা"
+      },
+      "answer": "c",
+      "explanation": "নিডারিয়া পর্বের প্রাণীরা প্রবাল প্রাচীর গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "প্রবাল প্রাচীর গঠন করে → নিডারিয়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_53",
+      "type": "single",
+      "question": "সিলেন্টেরন নামক দেহগহ্বর পাওয়া যায় কোন পর্বে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরিফেরা",
+        "b": "মলাস্কা",
+        "c": "প্লাটিহেলমিনথেস",
+        "d": "নিডারিয়া"
+      },
+      "answer": "d",
+      "explanation": "নিডারিয়া পর্বের প্রাণীদের দেহে সিলেন্টেরন নামক দেহগহ্বর পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "সিলেন্টেরন নামক দেহ গহ্বর পাওয়া যায় → নিডারিয়া পর্বে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_54",
+      "type": "single",
+      "question": "অরীয় প্রতিসাম্য দেখা যায় নিচের কোন পর্বের প্রাণীতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cnidaria",
+        "b": "Platyhelminthes",
+        "c": "Annelida",
+        "d": "Arthropoda"
+      },
+      "answer": "a",
+      "explanation": "Cnidaria পর্বের প্রাণীতে অরীয় প্রতিসাম্য দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "অরীয় প্রতিসাম্য দেখা যায় → Cnidaria পর্বের প্রাণিতে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_55",
+      "type": "single",
+      "question": "নেম্যাটোসিস্ট থাকে কোন কোষে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোয়ানোসাইট কোষে",
+        "b": "নিডোসাইট কোষে",
+        "c": "শিখাকোষে",
+        "d": "অ্যামিবোসাইট কোষে"
+      },
+      "answer": "b",
+      "explanation": "নিডোসাইট কোষে নেম্যাটোসিস্ট থাকে।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "নেম্যাটোসিস্ট থাকে → নিডোসাইট কোষে। [MAT: 17-18]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_56",
+      "type": "single",
+      "question": "চ্যাপ্টা কৃমি নামে পরিচিত এবং মেসেনকাইম ও প্রোগ্লোটিড দেখা যায় কোন পর্বে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নেমাটোডা",
+        "b": "অ্যানিলিডা",
+        "c": "প্লাটিহেলমিনথেস",
+        "d": "মলাস্কা"
+      },
+      "answer": "c",
+      "explanation": "প্লাটিহেলমিনথেস পর্ব চ্যাপ্টা কৃমি নামে পরিচিত এবং এ পর্বে মেসেনকাইম ও প্রোগ্লোটিড দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "চ্যাপ্টা কৃমি নামে পরিচিত পর্ব / মেসেনকাইম দেখা যায় / প্রোগ্লোটিড দেখা যায় → প্লাটিহেলমিনথেস পর্বে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_57",
+      "type": "single",
+      "question": "স্বনিষেক সম্পন্ন হয় কোন পর্বের প্রাণীদের মধ্যে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Nematoda",
+        "b": "Arthropoda",
+        "c": "Echinodermata",
+        "d": "Platyhelminthes"
+      },
+      "answer": "d",
+      "explanation": "Platyhelminthes পর্বের প্রাণীদের ক্ষেত্রে স্বনিষেক হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "স্বনিষেক হয় → Platyhelminthes পর্বের প্রাণিদের।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_58",
+      "type": "multiple_completion",
+      "question": "প্লাটিহেলমিনথেস পর্বের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. প্রথম ত্রিস্তরী ও অ্যাসিলোমেট প্রাণী",
+        "ii. রেচনতন্ত্র শিখাকোষ",
+        "iii. রক্ত সংবহনতন্ত্র বদ্ধ প্রকৃতির"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "প্লাটিহেলমিনথেস প্রথম ত্রিস্তরী ও অ্যাসিলোমেট প্রাণী, এদের রেচনতন্ত্র শিখাকোষ এবং রক্ত সংবহন ও শ্বসনতন্ত্র অনুপস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "প্রথম ত্রিস্তরী প্রাণী, টিস্যু-অঙ্গ মাত্রা, দ্বিপার্শ্বীয় প্রতিসম, কিউটিকল, অ্যাসিলোমেট (সিলোমহীন), রক্ত সংবহন ও শ্বসনতন্ত্র অনুপস্থিত, রেচনতন্ত্র শিখাকোষ → প্লাটিহেলমিনথেস পর্বের বৈশিষ্ট্য।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_59",
+      "type": "multiple_completion",
+      "question": "প্লাটিহেলমিনথেস পর্বভুক্ত প্রাণী হলো—",
+      "statements": [
+        "i. যকৃত কৃমি (Fasciola hepatica)",
+        "ii. গোলকৃমি (Ascaris lumbricoides)",
+        "iii. রক্ত কৃমি (Schistosoma mansoni)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "যকৃত কৃমি, ফিতা কৃমি, স্যালমন কৃমি ও রক্ত কৃমি প্লাটিহেলমিনথেস পর্বভুক্ত; গোলকৃমি Nematoda পর্বের প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "প্লাটিহেলমিনথেস পর্বভুক্ত প্রাণী → যকৃত কৃমি (Fasciola hepatica), ফিতা কৃমি (Taenia solium), স্যালমন কৃমি, রক্ত কৃমি (Schistosoma mansoni)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_60",
+      "type": "single",
+      "question": "সুতা কৃমি বা গোল কৃমি নামে পরিচিত পর্ব কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নেমাটোডা",
+        "b": "প্লাটিহেলমিনথেস",
+        "c": "অ্যানিলিডা",
+        "d": "মলাস্কা"
+      },
+      "answer": "a",
+      "explanation": "নেমাটোডা পর্ব সুতা কৃমি বা গোল কৃমি নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "সুতা কৃমি / গোল কৃমি নামে পরিচিত পর্ব → নেমাটোডা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_61",
+      "type": "multiple_completion",
+      "question": "Nematoda পর্বের প্রাণীদের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. প্রকৃত সিলোমেট প্রাণী",
+        "ii. ইলাস্টিন নির্মিত কিউটিকল",
+        "iii. 'নলের ভেতর নল' ধরনের গঠন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "Nematoda পর্বের প্রাণীরা স্যুডোসিলোমেট, এদের ইলাস্টিন নির্মিত কিউটিকল এবং 'নলের ভেতর নল' ধরনের গঠন দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 48,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "ত্রিস্তরী, দ্বিপার্শ্বীয় প্রতিসম, স্যুডোসিলোমেট, ইলাস্টিন নির্মিত কিউটিকল, 'নলের ভেতর নল' ধরনের গঠন, শ্বসনতন্ত্র ও সংবহনতন্ত্র অনুপস্থিত → Nematoda পর্বের বৈশিষ্ট্য।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_62",
+      "type": "single",
+      "question": "চোখ কৃমি (Loa loa) এবং চাবুক কৃমি (Trichuris trichiura) কোন পর্বের অন্তর্গত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Platyhelminthes",
+        "b": "Nematoda",
+        "c": "Annelida",
+        "d": "Mollusca"
+      },
+      "answer": "b",
+      "explanation": "চোখ কৃমি (Loa loa), গোলকৃমি (Ascaris lumbricoides), চাবুক কৃমি (Trichuris trichiura), সুতাকৃমি ও ফাইলেরিয়া কৃমি Nematoda পর্বের অন্তর্গত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "চোখ কৃমি (Loa loa), গোলকৃমি (Ascaris lumbricoides), চাবুক কৃমি (Trichuris trichiura), সুতাকৃমি, ফাইলেরিয়া কৃমি প্রভৃতি → Nematoda পর্বের অন্তর্গত।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_63",
+      "type": "single",
+      "question": "র‍্যাবডিটিফর্ম লার্ভা দশা কোন পর্বের প্রাণীতে দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Annelida",
+        "b": "Platyhelminthes",
+        "c": "Nematoda",
+        "d": "Arthropoda"
+      },
+      "answer": "c",
+      "explanation": "Nematoda পর্বের প্রাণীতে র‍্যাবডিটিফর্ম লার্ভা দশা দেখা যায়।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "র‍্যাবডিটিফর্ম লার্ভা দশা দেখা যায় → Nematoda পর্বের প্রাণিতে। [MAT: 23-24]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_64",
+      "type": "single",
+      "question": "যৌন দ্বিরূপতা প্রদর্শন করে কোন পর্বের প্রাণী (যেমন— ফাইলেরিয়া কৃমি)?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Porifera",
+        "b": "Cnidaria",
+        "c": "Platyhelminthes",
+        "d": "Nematoda"
+      },
+      "answer": "d",
+      "explanation": "Nematoda পর্বের প্রাণীরা (যেমন— ফাইলেরিয়া কৃমি) যৌন দ্বিরূপতা প্রদর্শন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "যৌন দ্বিরূপতা প্রদর্শন করে → Nematoda পর্বের প্রাণী (ফাইলেরিয়া কৃমি)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_65",
+      "type": "multiple_completion",
+      "question": "Mollusca পর্বের প্রাণীদের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. দেহ ম্যান্টল আবরণে আবৃত",
+        "ii. মুখবিবরে রেতি-জিহ্বা বা র‍্যাডুলা থাকে",
+        "iii. ফুলকা, ফুসফুস বা ম্যান্টল দিয়ে শ্বসন সম্পন্ন হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ত্রিস্তরী, দ্বিপার্শ্বীয় প্রতিসম, সিলোমেট, ম্যান্টল আবরণ, হিমোসিল, র‍্যাডুলা এবং ফুলকা বা ফুসফুস বা ম্যান্টল দিয়ে শ্বসন Mollusca পর্বের বৈশিষ্ট্য।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "ত্রিস্তরী, দ্বিপার্শ্বীয় প্রতিসম, সিলোমেট, ম্যান্টল আবরণ, দেহগহ্বর হিমোসিল, মুখবিবরে রেতি-জিহ্বা বা র‍্যাডুলা, ফুলকা বা ফুসফুস বা ম্যান্টল দিয়ে শ্বসন → Mollusca পর্বের বৈশিষ্ট্য। [MAT: 18-19]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_66",
+      "type": "single",
+      "question": "চকচকে কৃমি, কাইটন ও সেপিয়া কোন পর্বের অন্তর্গত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Mollusca",
+        "b": "Platyhelminthes",
+        "c": "Nematoda",
+        "d": "Annelida"
+      },
+      "answer": "a",
+      "explanation": "চকচকে কৃমি, কাইটন, আপেল শামুক, ঝিনুক, অক্টোপাস, কড়ি ও সেপিয়া Mollusca পর্বের অন্তর্গত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "চকচকে কৃমি, কাইটন, আপেল শামুক (Pila globosa), ঝিনুক (Bivalvia শ্রেণিভুক্ত), অক্টোপাস (Octopus macropus), কড়ি, সেপিয়া প্রভৃতি → Mollusca পর্বের অন্তর্গত।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_67",
+      "type": "single",
+      "question": "অর্ধমুক্ত ধরনের সংবহনতন্ত্র দেখা যায় কোন পর্বের প্রাণীতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Annelida",
+        "b": "Mollusca",
+        "c": "Chordata",
+        "d": "Arthropoda"
+      },
+      "answer": "b",
+      "explanation": "Mollusca পর্বের প্রাণীতে অর্ধমুক্ত ধরনের সংবহনতন্ত্র দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "অর্ধমুক্ত ধরনের সংবহনতন্ত্র দেখা যায় → Mollusca পর্বের প্রাণিতে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_68",
+      "type": "single",
+      "question": "শামুকের দেহ যে পাতলা আবরণ দিয়ে আবৃত থাকে তার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কিউটিকল",
+        "b": "মেসোগ্লিয়া",
+        "c": "ম্যান্টল",
+        "d": "মেসেনকাইম"
+      },
+      "answer": "c",
+      "explanation": "শামুক যে পাতলা আবরণ দিয়ে আবৃত থাকে তার নাম ম্যান্টল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "শামুক যে পাতলা আবরণ দিয়ে আবৃত তার নাম → ম্যান্টল।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_69",
+      "type": "single",
+      "question": "মলাস্কা পর্বের প্রাণীদের দেহগহ্বরকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিলেন্টেরন",
+        "b": "স্পঞ্জোসিল",
+        "c": "স্যুডোসিলোম",
+        "d": "হিমোসিল"
+      },
+      "answer": "d",
+      "explanation": "মলাস্কা পর্বের প্রাণীদের দেহগহ্বরকে হিমোসিল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "মলাস্কার দেহ গহ্বরকে বলে → হিমোসিল।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_70",
+      "type": "single",
+      "question": "কোন পর্বের প্রাণীদের দেহ নরম ও অখণ্ডায়িত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Mollusca",
+        "b": "Annelida",
+        "c": "Arthropoda",
+        "d": "Chordata"
+      },
+      "answer": "a",
+      "explanation": "Mollusca পর্বের প্রাণীদের দেহ নরম ও অখণ্ডায়িত।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "Mollusca এর দেহ নরম ও অখণ্ডায়িত। [MAT: 22-23]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_71",
+      "type": "single",
+      "question": "কোন পর্বের প্রাণীর মুখবিবরে রেতি-জিহ্বা থাকে এবং রক্তে হিমোসায়ানিন ও অ্যামিবোসাইট কণিকা পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Annelida",
+        "b": "Mollusca",
+        "c": "Arthropoda",
+        "d": "Echinodermata"
+      },
+      "answer": "b",
+      "explanation": "Mollusca পর্বের প্রাণীতে রেতি-জিহ্বা পাওয়া যায়, দেহগহ্বর হিমোসিলে পরিণত হয় এবং রক্তে হিমোসায়ানিন ও অ্যামিবোসাইট কণিকা থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "রেতি জিহ্বা পাওয়া যায়/ দেহগহ্বর সংক্ষিপ্ত ও হিমোসিলে পরিণত হয়/ রক্তে হিমোসায়ানিন ও অ্যামিবোসাইট কণিকা থাকে → Mollusca পর্বের প্রাণির।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_72",
+      "type": "single",
+      "question": "মলাস্কা পর্বের প্রাণীদের রেতি-জিহ্বা কী দিয়ে তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইলাস্টিন",
+        "b": "স্পঞ্জিন",
+        "c": "কাইটিন",
+        "d": "মেসোগ্লিয়া"
+      },
+      "answer": "c",
+      "explanation": "রেতি-জিহ্বা কাইটিন দিয়ে তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "রেতি জিহ্বা তৈরি হয় → কাইটিন দিয়ে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_73",
+      "type": "multiple_completion",
+      "question": "Annelida পর্বের প্রাণীদের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. চলন অঙ্গ কাইটিনময় সিটি বা পেশল প্যারাপোডিয়া",
+        "ii. নেফ্রিডিয়া রেচন অঙ্গ ও ট্রোকোফোর লার্ভা দশা",
+        "iii. রক্ত সংবহনতন্ত্র উন্মুক্ত প্রকৃতির"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Annelida পর্বের চলন অঙ্গ সিটি বা প্যারাপোডিয়া, রেচন অঙ্গ নেফ্রিডিয়া, ট্রোকোফোর লার্ভা দেখা যায় এবং রক্ত সংবহনতন্ত্র বদ্ধ প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "দ্বিপার্শ্বীয় প্রতিসম, কিউটিকল-এ আবৃত, চলন অঙ্গ কাইটিনময় সিটি বা পেশল প্যারাপোডিয়া, নেফ্রিডিয়া রেচন অঙ্গ, রক্ত সংবহনতন্ত্র বদ্ধ প্রকৃতির, ট্রোকোফোর লার্ভা দশা → Annelida পর্বের বৈশিষ্ট্য।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_74",
+      "type": "single",
+      "question": "প্রকৃত খণ্ডকায়ন দেখা যায় কোন পর্বে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মলাস্কা",
+        "b": "নেমাটোডা",
+        "c": "প্লাটিহেলমিনথেস",
+        "d": "অ্যানিলিডা"
+      },
+      "answer": "d",
+      "explanation": "অ্যানিলিডা পর্বের প্রাণীতে প্রকৃত খণ্ডকায়ন দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "প্রকৃত খণ্ডকায়ন দেখা যায় → অ্যানিলিডা পর্বে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_75",
+      "type": "single",
+      "question": "সেগমেন্টাল অর্গান বা খণ্ডীয় অঙ্গ বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নেফ্রিডিয়া",
+        "b": "শিখাকোষ",
+        "c": "ম্যালপিজিয়ান নালিকা",
+        "d": "নালিকা পদ"
+      },
+      "answer": "a",
+      "explanation": "নেফ্রিডিয়াকে সেগমেন্টাল অর্গান বা খণ্ডীয় অঙ্গ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "সেগমেন্টাল অর্গান বা খণ্ডীয় অঙ্গ বলা হয় → নেফ্রিডিয়াকে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_76",
+      "type": "single",
+      "question": "কেঁচো কিসের মাধ্যমে শ্বাস-প্রশ্বাস গ্রহণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফুলকা",
+        "b": "ত্বক",
+        "c": "ট্রাকিয়া",
+        "d": "ফুসফুস"
+      },
+      "answer": "b",
+      "explanation": "কেঁচো ত্বকের মাধ্যমে শ্বাস-প্রশ্বাস নেয়।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "কেঁচো শ্বাস-প্রশ্বাস নেয় → ত্বক এর মাধ্যমে। [MAT: 21-22]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_77",
+      "type": "single",
+      "question": "দর্শনীয় কীট (Amphitrite figulus) কোন পর্বের প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Arthropoda",
+        "b": "Mollusca",
+        "c": "Annelida",
+        "d": "Nematoda"
+      },
+      "answer": "c",
+      "explanation": "কেঁচো (Metaphire posthuma), জোঁক (Hirudinaria granulosa) ও দর্শনীয় কীট (Amphitrite figulus) Annelida পর্বের প্রাণী।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "কেঁচো (Metaphire posthuma), জোঁক (Hirudinaria granulosa), দর্শনীয় কীট (Amphitrite figulus) → Annelida পর্বের প্রাণী। [MAT: 13-14]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_78",
+      "type": "single",
+      "question": "প্রাণিজগতের বৃহত্তম পর্ব কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মলাস্কা",
+        "b": "কর্ডাটা",
+        "c": "অ্যানিলিডা",
+        "d": "আর্থ্রোপোডা"
+      },
+      "answer": "d",
+      "explanation": "আর্থ্রোপোডা হলো প্রাণিজগতের বৃহত্তম পর্ব।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "প্রাণিজগতের বৃহত্তম পর্ব → আর্থ্রোপোডা। [MAT: 20-21]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_79",
+      "type": "single",
+      "question": "অন্তঃনিষেক সম্পন্ন হয় এবং প্রায় ক্ষেত্রেই রূপান্তর ঘটে কোন পর্বের প্রাণীদের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Arthropoda",
+        "b": "Porifera",
+        "c": "Cnidaria",
+        "d": "Echinodermata"
+      },
+      "answer": "a",
+      "explanation": "Arthropoda পর্বের প্রাণীদের অন্তঃনিষেক সম্পন্ন হয় এবং প্রায় ক্ষেত্রেই রূপান্তর ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "অন্তঃনিষেক সম্পন্ন হয় এবং প্রায় ক্ষেত্রেই রূপান্তর ঘটে → Arthropoda পর্বের প্রাণিদের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_80",
+      "type": "multiple_completion",
+      "question": "আর্থ্রোপোডা পর্বের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. দেহ সন্ধিযুক্ত উপাঙ্গবিশিষ্ট ও এক জোড়া পুঞ্জাক্ষি",
+        "ii. রেচন অঙ্গ নেফ্রিডিয়া",
+        "iii. রক্ত সংবহনতন্ত্র উন্মুক্ত ও হিমোসিল গহ্বর উপস্থিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "আর্থ্রোপোডা পর্বের প্রাণীতে সন্ধিযুক্ত উপাঙ্গ, পুঞ্জাক্ষি, অ্যান্টেনা, হিমোসিল, উন্মুক্ত সংবহনতন্ত্র ও ম্যালপিজিয়ান নালিকা থাকে; নেফ্রিডিয়া Annelida-র রেচন অঙ্গ।",
+      "exam_tags": [
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "আর্থ্রোপোডা পর্বের বৈশিষ্ট্য → দেহ সন্ধিযুক্ত উপাঙ্গবিশিষ্ট, এক জোড়া পুঞ্জাক্ষি, এক বা দু জোড়া অ্যান্টেনা, হিমোসিল গহ্বর, রক্ত-সংবহনতন্ত্র উন্মুক্ত, রেচন অঙ্গ ম্যালপিজিয়ান নালিকা, রূপান্তর। [MAT: 12-13]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_81",
+      "type": "single",
+      "question": "আর্থ্রোপোডা পর্বের প্রাণীদের বহিঃকঙ্কাল কী দিয়ে তৈরি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পঞ্জিন",
+        "b": "কাইটিন",
+        "c": "ইলাস্টিন",
+        "d": "সেলুলোজ"
+      },
+      "answer": "b",
+      "explanation": "আর্থ্রোপোডার বহিঃকঙ্কাল কাইটিন দিয়ে তৈরি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "আর্থ্রোপোডার বহিঃকঙ্কাল তৈরি → কাইটিন দিয়ে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_82",
+      "type": "single",
+      "question": "সিলভারফিস (বইপোকা) ও রাজ কাঁকড়া কোন পর্বের অন্তর্গত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chordata",
+        "b": "Mollusca",
+        "c": "Arthropoda",
+        "d": "Echinodermata"
+      },
+      "answer": "c",
+      "explanation": "তেলাপোকা, গৃহ মাছি, চিংড়ি, শতপদী, রাজ কাঁকড়া, মাকড়সা, সিলভারফিস (বইপোকা), মশা ও ঘাসফড়িং প্রভৃতি Arthropoda পর্বের অন্তর্গত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "তেলাপোকা (Periplaneta americana), গৃহ মাছি (Musca domestica), চিংড়ি, শতপদী, রাজ কাঁকড়া, কাঁকড়া, মাকড়সা, প্রজাপতি, সিলভারফিস (বইপোকা), তাপসী কাঁকড়া, মশা/ Culex pipiens, ঘাসফড়িং (Poekilocerus pictus), সহস্রপদী কীড়া প্রভৃতি → Arthropoda পর্বের অন্তর্গত।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_83",
+      "type": "single",
+      "question": "আর্থ্রোপোডা পর্বের প্রাণীর প্রধান রেচন অঙ্গ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নেফ্রিডিয়া",
+        "b": "শিখাকোষ",
+        "c": "ম্যালপিজিয়ান বডি",
+        "d": "মালপিজিয়ান নালিকা"
+      },
+      "answer": "d",
+      "explanation": "আর্থ্রোপোডা পর্বের প্রাণীর প্রধান রেচন অঙ্গ হলো মালপিজিয়ান নালিকা।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "আর্থ্রোপোডা পর্বের প্রাণির প্রধান রেচন অঙ্গ → মালপিজিয়ান নালিকা। [MAT: 23-24]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_84",
+      "type": "single",
+      "question": "মানুষের কিডনিতে নিচের কোনটি পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যালপিজিয়ান বডি",
+        "b": "মালপিজিয়ান নালিকা",
+        "c": "শিখাকোষ",
+        "d": "মেটানেফ্রিডিয়া"
+      },
+      "answer": "a",
+      "explanation": "মানুষের কিডনিতে ম্যালপিজিয়ান বডি পাওয়া যায় (আর মালপিজিয়ান নালিকা আর্থ্রোপোডার রেচন অঙ্গ)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "মানুষের কিডনিতে পাওয়া যায় → ম্যালপিজিয়ান বডি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_85",
+      "type": "single",
+      "question": "কোন পর্বের প্রাণীদের কণ্টক ত্বক প্রাণী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরিফেরা",
+        "b": "একাইনোডার্মাটা",
+        "c": "নিডারিয়া",
+        "d": "মলাস্কা"
+      },
+      "answer": "b",
+      "explanation": "একাইনোডার্মাটা পর্বের প্রাণীদের কণ্টক ত্বক প্রাণী বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "কণ্টক ত্বক প্রাণী বলা হয় → একাইনোডার্মাটা পর্বের প্রাণিদের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_86",
+      "type": "single",
+      "question": "পেরিহিমালতন্ত্র দেখা যায় কোন পর্বের প্রাণীতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Arthropoda",
+        "b": "Mollusca",
+        "c": "Echinodermata",
+        "d": "Annelida"
+      },
+      "answer": "c",
+      "explanation": "Echinodermata পর্বের প্রাণীতে পেরিহিমালতন্ত্র দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "পেরিহিমালতন্ত্র দেখা যায় → Echinodermata পর্বের প্রাণিতে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_87",
+      "type": "multiple_completion",
+      "question": "একাইনোডার্মাটা পর্বের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. রক্ত সংবহনতন্ত্র বদ্ধ প্রকৃতির",
+        "ii. পঞ্চঅরীয় প্রতিসম ও সামুদ্রিক",
+        "iii. পানি সংবহনতন্ত্র ও নালিকা পদ উপস্থিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "একাইনোডার্মাটা পর্বের প্রাণীরা পঞ্চঅরীয় প্রতিসম ও সামুদ্রিক; এদের পানি সংবহনতন্ত্র ও নালিকা পদ থাকে কিন্তু রক্ত সংবহনতন্ত্র ও রেচনতন্ত্র অনুপস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "পঞ্চঅরীয় প্রতিসম, দেহ মৌখিক ও বিমৌখিক তলে বিন্যস্ত ও কণ্টকময়, পানি সংবহনতন্ত্র, নালিকা পদ, রক্ত সংবহনতন্ত্র ও রেচনতন্ত্র অনুপস্থিত, সামুদ্রিক → একাইনোডার্মাটা পর্বের বৈশিষ্ট্য।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_88",
+      "type": "single",
+      "question": "সমুদ্র পদ্ম, সাগর ডেইজি ও সমুদ্র শসা (Holothuria impatiens) কোন পর্বের প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিডারিয়া",
+        "b": "পরিফেরা",
+        "c": "মলাস্কা",
+        "d": "একাইনোডার্মাটা"
+      },
+      "answer": "d",
+      "explanation": "সমুদ্র পদ্ম, সাগর ডেইজি, ব্রিটল তারা, পালক স্টার, সমুদ্র তারা ও সমুদ্র শসা একাইনোডার্মাটা পর্বের প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "সমুদ্র পদ্ম, সাগর ডেইজি, ব্রিটল তারা, পালক স্টার, সমুদ্র তারা (Asterias rubens), সমুদ্র শসা (Holothuria impatiens) প্রভৃতি → একাইনোডার্মাটা পর্বের প্রাণী।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_89",
+      "type": "single",
+      "question": "পেডিসিলারি দেখা যায় কোন পর্বের প্রাণীদের দেহে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একাইনোডার্মাটা",
+        "b": "নিডারিয়া",
+        "c": "আর্থ্রোপোডা",
+        "d": "অ্যানিলিডা"
+      },
+      "answer": "a",
+      "explanation": "একাইনোডার্মাটা পর্বের প্রাণীদের দেহে পেডিসিলারি দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "পেডিসিলারি দেখা যায় → একাইনোডার্মাটা পর্বের প্রাণিদের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_90",
+      "type": "single",
+      "question": "Echinodermata পর্বের প্রাণীর মৌখিক তলে কয়টি অ্যাম্বুল্যাক্রাল খাদ উপস্থিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তিনটি",
+        "b": "পাঁচটি",
+        "c": "সাতটি",
+        "d": "আটটি"
+      },
+      "answer": "b",
+      "explanation": "Echinodermata পর্বের প্রাণীর মৌখিক তলে পাঁচটি অ্যাম্বুল্যাক্রাল খাদ উপস্থিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "Echinodermata পর্বের প্রাণির মৌখিক তলে অ্যাম্বুল্যাক্রাল খাদ উপস্থিত → পাঁচটি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_91",
+      "type": "single",
+      "question": "কোন প্রাণীর মুখছিদ্র ৮টি মৌখিক বাহুতে পরিবৃত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমুদ্র তারা",
+        "b": "জেলিফিশ",
+        "c": "অক্টোপাস",
+        "d": "আপেল শামুক"
+      },
+      "answer": "c",
+      "explanation": "অক্টোপাসের মুখছিদ্র ৮টি মৌখিক বাহুতে পরিবৃত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "মুখছিদ্র ৮টি মৌখিক বাহুতে পরিবৃত থাকে → অক্টোপাস এ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_92",
+      "type": "single",
+      "question": "মাইক্রোফাইলেরিয়া লার্ভা দশা দেখা যায় কোন পর্বের প্রাণীতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Platyhelminthes",
+        "b": "Annelida",
+        "c": "Arthropoda",
+        "d": "Nematoda"
+      },
+      "answer": "d",
+      "explanation": "র‍্যাবডিটিফর্ম বা মাইক্রোফাইলেরিয়া লার্ভা দশা Nematoda পর্বের প্রাণীতে দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "র‍্যাবডিটিফর্ম বা মাইক্রোফাইলেরিয়া লার্ভা → Nematoda।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_93",
+      "type": "single",
+      "question": "লার্ভা, পিউপা বা নিম্ফ দশা দেখা যায় কোন পর্বে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Arthropoda",
+        "b": "Annelida",
+        "c": "Nematoda",
+        "d": "Mollusca"
+      },
+      "answer": "a",
+      "explanation": "Arthropoda পর্বের প্রাণীদের জীবনচক্রে লার্ভা, পিউপা বা নিম্ফ দশা দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "লার্ভা, পিউপা বা নিম্ফ দশা → Arthropoda।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_94",
+      "type": "single",
+      "question": "এন্ডোস্টাইল গ্রন্থি মেরুদণ্ডী প্রাণীতে কিসে পরিণত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পিটুইটারিতে",
+        "b": "থাইরয়েডে",
+        "c": "অ্যাড্রেনালে",
+        "d": "প্যারাথাইরয়েডে"
+      },
+      "answer": "b",
+      "explanation": "এন্ডোস্টাইল গ্রন্থি মেরুদণ্ডী প্রাণীতে থাইরয়েড গ্রন্থিতে পরিণত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "এন্ডোস্টাইল গ্রন্থি মেরুদণ্ডী প্রাণিতে পরিণত হয় → থাইরয়েডে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_95",
+      "type": "single",
+      "question": "হৃৎপিণ্ড দেহের অঙ্কীয়দেশে অবস্থান করে কোন পর্বের প্রাণীদের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যানিলিডা",
+        "b": "আর্থ্রোপোডা",
+        "c": "কর্ডাটা",
+        "d": "মলাস্কা"
+      },
+      "answer": "c",
+      "explanation": "কর্ডাটা পর্বের প্রাণীদের হৃৎপিণ্ড অঙ্কীয়দেশে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "হৃৎপিণ্ড অঙ্কীয়দেশে থাকে → কর্ডাটা পর্বের প্রাণিদের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_96",
+      "type": "single",
+      "question": "গলবিলীয় ফুলকা ছিদ্র নিচের কোন পর্বের বৈশিষ্ট্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মলাস্কা",
+        "b": "একাইনোডার্মাটা",
+        "c": "অ্যানিলিডা",
+        "d": "কর্ডাটা"
+      },
+      "answer": "d",
+      "explanation": "গলবিলীয় ফুলকা ছিদ্র কর্ডাটা পর্বের অন্যতম বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "গলবিলীয় ফুলকা ছিদ্র → কর্ডাটার বৈশিষ্ট্য।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_97",
+      "type": "single",
+      "question": "নিচের কোন উপপর্বের প্রাণীদের দেহে সাইফন দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরোকর্ডাটা",
+        "b": "সেফালোকর্ডাটা",
+        "c": "ভার্টিব্রাটা",
+        "d": "হেমিকর্ডাটা"
+      },
+      "answer": "a",
+      "explanation": "ইউরোকর্ডাটা উপপর্বের প্রাণীদের দেহে সাইফন দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "সাইফন দেখা যায় → ইউরোকর্ডাটায়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_98",
+      "type": "single",
+      "question": "'সমুদ্র ফোয়ারা' নামে পরিচিত প্রাণীগুলো কোন শ্রেণির অন্তর্ভুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থ্যালিয়াসিয়া",
+        "b": "এসিডিয়াসিয়া",
+        "c": "মিক্সিনি",
+        "d": "বাইভালভিয়া"
+      },
+      "answer": "b",
+      "explanation": "ইউরোকর্ডাটা উপপর্বের এসিডিয়াসিয়া শ্রেণির প্রাণীদের 'সমুদ্র ফোয়ারা' বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "সমুদ্র ফোয়ারা → ইউরোকর্ডাটা উপপর্বের এসিডিয়াসিয়া শ্রেণি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_99",
+      "type": "single",
+      "question": "ওরাল হুড ও ওরাল সিরি নিচের কোন উপপর্বের প্রাণীতে পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Urochordata",
+        "b": "Vertebrata",
+        "c": "Cephalochordata",
+        "d": "Hexapoda"
+      },
+      "answer": "c",
+      "explanation": "Cephalochordata উপপর্বের প্রাণীদের দেহে ওরাল হুড ও ওরাল সিরি পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "ওরাল হুড ও ওরাল সিরি পাওয়া যায় → Cephalochordata উপপর্বে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_100",
+      "type": "multiple_completion",
+      "question": "সেফালোকর্ডাটা উপপর্বের প্রাণীদের ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. এদের বল্লামাকার প্রাণী বলা হয়",
+        "ii. এদের দেহে মায়োটম পেশি দেখা যায়",
+        "iii. এদের দেহে সাইফন দেখা যায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সেফালোকর্ডাটা উপপর্বের প্রাণীদের বল্লামাকার প্রাণী বলা হয় এবং এদের দেহে মায়োটম পেশি দেখা যায়। সাইফন দেখা যায় ইউরোকর্ডাটায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "বল্লামাকার প্রাণী বলা হয়/ মায়োটম পেশি দেখা যায় → সেফালোকর্ডাটা উপপর্বের প্রাণিদের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_101",
+      "type": "multiple_completion",
+      "question": "Myxini শ্রেণির প্রাণীদের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. এরা দেখতে বাইন মাছের মতো",
+        "ii. এদের হ্যাগফিশ বলা হয়",
+        "iii. এদের স্লাইম ঈল নামে পরিচিতি আছে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "Myxini শ্রেণির প্রাণীরা দেখতে বাইন মাছের মতো এবং এদের হ্যাগফিশ বা স্লাইম ঈল বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "দেখতে বাইন মাছের মতো/ হ্যাগফিশ বলা হয়/ স্লাইম ঈল → Myxini।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_102",
+      "type": "single",
+      "question": "ল্যামপ্রের নাসিকাথলি সম্পর্কে নিচের কোন তথ্যটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুখবিবরে সরাসরি উন্মুক্ত থাকে",
+        "b": "গলবিলে উন্মুক্ত থাকে",
+        "c": "ফুলকারন্ধ্রে উন্মুক্ত থাকে",
+        "d": "মুখবিবরে উন্মুক্ত নয়"
+      },
+      "answer": "d",
+      "explanation": "ল্যামপ্রের নাসিকাথলি মুখবিবরে উন্মুক্ত নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "ল্যামপ্রের নাসিকাথলি → মুখবিবরে উন্মুক্ত নয়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_103",
+      "type": "single",
+      "question": "Myxini শ্রেণির প্রাণীর দেহ কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আঁইশবিহীন",
+        "b": "প্ল্যাকয়েড আঁইশযুক্ত",
+        "c": "সাইক্লয়েড আঁইশযুক্ত",
+        "d": "গ্যানয়েড আঁইশযুক্ত"
+      },
+      "answer": "a",
+      "explanation": "Myxini শ্রেণির প্রাণীদের দেহ আঁইশবিহীন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "Myxini এর দেহ → আঁইশবিহীন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_104",
+      "type": "single",
+      "question": "কন্ড্রিকথিস শ্রেণির মাছের পুচ্ছ পাখনা কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হোমোসার্কাল",
+        "b": "হেটারোসার্কাল",
+        "c": "ডাইফিসার্কাল",
+        "d": "আইসোসার্কাল"
+      },
+      "answer": "b",
+      "explanation": "কন্ড্রিকথিস মাছের পুচ্ছ পাখনা হেটারোসার্কাল ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "কন্ড্রিকথিস মাছের পুচ্ছ পাখনা → হেটারোসার্কাল।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_105",
+      "type": "single",
+      "question": "কন্ড্রিকথিস মাছের আঁইশের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইক্লয়েড",
+        "b": "টিনয়েড",
+        "c": "প্ল্যাকয়েড",
+        "d": "গ্যানয়েড"
+      },
+      "answer": "c",
+      "explanation": "কন্ড্রিকথিস শ্রেণির মাছের আঁইশকে প্ল্যাকয়েড আঁইশ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "কন্ড্রিকথিস মাছের আঁইশ এর নাম → প্ল্যাকয়েড।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_106",
+      "type": "single",
+      "question": "সারকোপটেরিজি শ্রেণির মাছের পুচ্ছ পাখনা কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হেটারোসার্কাল",
+        "b": "হোমোসার্কাল",
+        "c": "প্রোটোসার্কাল",
+        "d": "ডাইফিসার্কাল"
+      },
+      "answer": "d",
+      "explanation": "সারকোপটেরিজি মাছের পুচ্ছ পাখনা ডাইফিসার্কাল ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "সারকোপটেরিজি মাছের পুচ্ছ পাখনা → ডাইফিসার্কাল।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_107",
+      "type": "single",
+      "question": "সারকোপটেরিজি শ্রেণির মাছের আঁইশের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যানয়েড",
+        "b": "প্ল্যাকয়েড",
+        "c": "সাইক্লয়েড",
+        "d": "টিনয়েড"
+      },
+      "answer": "a",
+      "explanation": "সারকোপটেরিজি মাছের আঁইশের নাম গ্যানয়েড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "সারকোপটেরিজি মাছের আঁইশ এর নাম → গ্যানয়েড।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_108",
+      "type": "multiple_completion",
+      "question": "Actinopterygii শ্রেণির মাছের উদাহরণ হলো—",
+      "statements": [
+        "i. ইলিশ মাছ (Tenualosa ilisha)",
+        "ii. হাতুড়ী হাঙ্গর",
+        "iii. সমুদ্র ঘোড়া (Hippocampus erectus)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ইলিশ মাছ (Tenualosa ilisha), রুই মাছ, টাকি মাছ, চিতল মাছ, উডুক্কু মাছ, পটকা মাছ ও সমুদ্র ঘোড়া (Hippocampus erectus) Actinopterygii শ্রেণির মাছ এবং এদের আঁইশ সাইক্লয়েড। হাতুড়ী হাঙ্গর Chondrichthyes শ্রেণির মাছ।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "ইলিশ মাছ (Tenualosa ilisha), রুই মাছ, টাকি মাছ, চিতল মাছ, উডুক্কু মাছ, পটকা মাছ, সমুদ্র ঘোড়া (Hippocampus erectus) মাছের আঁইশ সাইক্লয়েড → Actinopterygii শ্রেণির মাছ। [MAT: 15-16]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_109",
+      "type": "multiple_completion",
+      "question": "Chondrichthyes শ্রেণির মাছের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. চিতল মাছ",
+        "ii. স্টিং রে ও র‍্যাটফিশ",
+        "iii. করাত মাছ ও ইলেকট্রিক মাছ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "র‍্যাটফিশ, স্টিং রে, থুট্রি হাঙ্গর, হাতুড়ী হাঙ্গর, করাত মাছ, ইলেকট্রিক মাছ ও গিটার মাছ Chondrichthyes শ্রেণির মাছ। চিতল মাছ Actinopterygii শ্রেণির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "র‍্যাটফিশ, স্টিং রে, থুট্রি হাঙ্গর, হাতুড়ী হাঙ্গর, করাত মাছ, ইলেকট্রিক মাছ, গিটার মাছ → Chondrichthyes শ্রেণির মাছ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_110",
+      "type": "single",
+      "question": "কোন শ্রেণির মাছের ত্বক গ্রন্থিময় এবং সাধারণত সাইক্লয়েড বা টিনয়েড ধরনের আঁইশে আবৃত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chondrichthyes",
+        "b": "Actinopterygii",
+        "c": "Sarcopterygii",
+        "d": "Myxini"
+      },
+      "answer": "b",
+      "explanation": "Actinopterygii শ্রেণির মাছের ত্বক গ্রন্থিময় এবং সাধারণত সাইক্লয়েড বা টিনয়েড ধরনের আঁইশে আবৃত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "ত্বক গ্রন্থিময় এবং সাধারণত সাইক্লয়েড বা টিনয়েড ধরনের আঁইশে আবৃত → Actinopterygii শ্রেণির।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_111",
+      "type": "single",
+      "question": "ল্যামপ্রে (Petromyzon marinus)-তে কয় জোড়া গলবিলীয় ফুলকারন্ধ্র পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪ জোড়া",
+        "b": "৫ জোড়া",
+        "c": "৭ জোড়া",
+        "d": "১২ জোড়া"
+      },
+      "answer": "c",
+      "explanation": "ল্যামপ্রে (Petromyzon marinus) প্রাণীতে ৭ জোড়া গলবিলীয় ফুলকারন্ধ্র পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "৭ জোড়া গলবিলীয় ফুলকারন্ধ্র পাওয়া যায় → ল্যামপ্রে, Petromyzon marinus প্রাণিতে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_112",
+      "type": "single",
+      "question": "পিণ্ডাকার পাখনাবিশিষ্ট মাছ বলা হয় কোন শ্রেণির মাছকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Actinopterygii",
+        "b": "Chondrichthyes",
+        "c": "Myxini",
+        "d": "Sarcopterygii"
+      },
+      "answer": "d",
+      "explanation": "Sarcopterygii শ্রেণির মাছকে পিণ্ডাকার পাখনাবিশিষ্ট মাছ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "পিণ্ডাকার পাখনাবিশিষ্ট মাছ বলে → Sarcopterygii শ্রেণির মাছকে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_113",
+      "type": "multiple_completion",
+      "question": "Actinopterygii শ্রেণির বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. চার জোড়া ফুলকা আছে ও লেজ হোমোসার্কাল",
+        "ii. অন্তঃকঙ্কাল অস্থিময় ও আঁইশ সাইক্লয়েড বা টিনয়েড",
+        "iii. পুচ্ছ পাখনা হেটারোসার্কাল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Actinopterygii শ্রেণির মাছের আঁইশ সাইক্লয়েড বা টিনয়েড, চার জোড়া ফুলকা আছে, লেজ হোমোসার্কাল এবং অন্তঃকঙ্কাল অস্থিময়। হেটারোসার্কাল পুচ্ছ পাখনা Chondrichthyes-এর বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "আঁইশ সাইক্লয়েড বা টিনয়েড, চার জোড়া ফুলকা আছে, লেজ হোমোসার্কাল, অন্তঃকঙ্কাল অস্থিময় → Actinopterygii শ্রেণির বৈশিষ্ট্য।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_114",
+      "type": "single",
+      "question": "Myxini বা হ্যাগফিশের গলবিলের দুপাশে কত জোড়া ফুলকারন্ধ্র থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫-১৫ জোড়া",
+        "b": "৩-৫ জোড়া",
+        "c": "৪-৬ জোড়া",
+        "d": "১৭-২০ জোড়া"
+      },
+      "answer": "a",
+      "explanation": "Myxini বা হ্যাগফিশের গলবিলের দুপাশে ৫-১৫ জোড়া ফুলকারন্ধ্র থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "গলবিলের দুপাশে ৫-১৫ জোড়া ফুলকারন্ধ্র থাকে → Myxini বা হ্যাগফিশে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_115",
+      "type": "single",
+      "question": "সরীসৃপের যুগ বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যালিওজয়িক",
+        "b": "মেসোজয়িক",
+        "c": "সেনোজয়িক",
+        "d": "প্রোটেরোজয়িক"
+      },
+      "answer": "b",
+      "explanation": "মেসোজয়িক যুগকে সরীসৃপের যুগ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "সরীসৃপ এর যুগ → মেসোজয়িক।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_116",
+      "type": "single",
+      "question": "কুমিরের হৃৎপিণ্ডে কয়টি প্রকোষ্ঠ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২টি",
+        "b": "৩টি",
+        "c": "৪টি",
+        "d": "৫টি"
+      },
+      "answer": "c",
+      "explanation": "কুমিরের হৃৎপিণ্ডে ৪টি প্রকোষ্ঠ থাকে।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "কুমিরের হৃৎপিণ্ড প্রকোষ্ঠ → ৪টি। [DAT: 21-22]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_117",
+      "type": "single",
+      "question": "নিচের কোন শ্রেণির প্রাণীর হৃৎপিণ্ড তিন প্রকোষ্ঠবিশিষ্ট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Aves",
+        "b": "Mammalia",
+        "c": "Actinopterygii",
+        "d": "Amphibia"
+      },
+      "answer": "d",
+      "explanation": "Amphibia শ্রেণির প্রাণীর হৃৎপিণ্ড তিন প্রকোষ্ঠবিশিষ্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "হৃৎপিণ্ড তিন প্রকোষ্ঠ বিশিষ্ট → Amphibia।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_118",
+      "type": "single",
+      "question": "সাধারণত সরীসৃপ প্রাণীর হৃৎপিণ্ডে প্রকোষ্ঠের সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অসম্পূর্ণ ৪টি",
+        "b": "২টি",
+        "c": "৩টি",
+        "d": "সম্পূর্ণ ৪টি"
+      },
+      "answer": "a",
+      "explanation": "সরীসৃপ প্রাণীর হৃৎপিণ্ডে অসম্পূর্ণ ৪টি প্রকোষ্ঠ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "সরীসৃপ প্রাণির হৃৎপিণ্ডে প্রকোষ্ঠ → অসম্পূর্ণ ৪টি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_119",
+      "type": "single",
+      "question": "Reptilia শ্রেণির প্রাণীর পায়ে নখরযুক্ত আঙ্গুল থাকে কয়টি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩টি করে",
+        "b": "৫টি করে",
+        "c": "৪টি করে",
+        "d": "৬টি করে"
+      },
+      "answer": "b",
+      "explanation": "Reptilia শ্রেণির প্রাণীর পায়ে ৫টি করে নখরযুক্ত আঙ্গুল থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "Reptilia শ্রেণির প্রাণির পায়ে নখরযুক্ত আঙ্গুল থাকে → ৫ টি করে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_120",
+      "type": "single",
+      "question": "নিচের কোন শ্রেণির প্রাণীতে রেনাল পোর্টাল সিস্টেম উন্নত ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্তন্যপায়ী",
+        "b": "পাখি",
+        "c": "সরীসৃপ",
+        "d": "মৎস্য"
+      },
+      "answer": "c",
+      "explanation": "সরীসৃপ প্রাণীতে রেনাল পোর্টাল সিস্টেম উন্নত ধরনের।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "রেনাল পোর্টাল সিস্টেম উন্নত ধরনের → সরীসৃপে। [DAT: 24-25]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_121",
+      "type": "single",
+      "question": "বাংলাদেশের জাতীয় পাখির বৈজ্ঞানিক নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Columba livia",
+        "b": "Tenualosa ilisha",
+        "c": "Hippocampus erectus",
+        "d": "Copsychus saularis"
+      },
+      "answer": "d",
+      "explanation": "আমাদের জাতীয় পাখি দোয়েলের বৈজ্ঞানিক নাম Copsychus saularis।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "আমাদের জাতীয় পাখির বৈজ্ঞানিক নাম → Copsychus saularis। [DAT: 21-22]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_122",
+      "type": "single",
+      "question": "'কবুতর' নিচের কোন শ্রেণির প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Aves",
+        "b": "Reptilia",
+        "c": "Amphibia",
+        "d": "Mammalia"
+      },
+      "answer": "a",
+      "explanation": "কবুতর Aves শ্রেণির প্রাণী।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "'কবুতর' → Aves শ্রেণির প্রাণী। [MAT: 19-20]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_123",
+      "type": "single",
+      "question": "বাংলাদেশে প্রাপ্ত স্থায়ী পাখি প্রজাতির সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫৫০",
+        "b": "৬৫০",
+        "c": "৭৫০",
+        "d": "৪৫০"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশে প্রাপ্ত স্থায়ী পাখি প্রজাতির সংখ্যা ৬৫০।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "বাংলাদেশে প্রাপ্ত স্থায়ী পাখি প্রজাতির সংখ্যা → ৬৫০।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_124",
+      "type": "multiple_completion",
+      "question": "Aves শ্রেণির অন্তর্ভুক্ত প্রাণী হলো—",
+      "statements": [
+        "i. তিতির ও বন মুরগি",
+        "ii. হংসচঞ্চু প্লাটিপাস",
+        "iii. উটপাখি ও অস্ট্রেলিয়ান পেলিকান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "তিতির, বন মুরগি, কবুতর (Columba livia), উটপাখি, অস্ট্রেলিয়ান পেলিকান প্রভৃতি Aves শ্রেণির অন্তর্গত। হংসচঞ্চু প্লাটিপাস Prototheria উপশ্রেণির স্তন্যপায়ী প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "তিতির, বন মুরগি, কবুতর (Columba livia), উটপাখি, অস্ট্রেলিয়ান পেলিকান প্রভৃতি → Aves শ্রেণির অন্তর্গত।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_125",
+      "type": "multiple_completion",
+      "question": "স্তন্যপায়ী প্রাণীদের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. কোরিওন ও অ্যালানটয়েস পাওয়া যায়",
+        "ii. পরিণত স্ত্রী প্রাণীতে কার্যকরী স্তনগ্রন্থি থাকে",
+        "iii. দ্বি-চক্রীয় সংবহন দেখা যায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "স্তন্যপায়ী প্রাণীতে কোরিওন ও অ্যালানটয়েস পাওয়া যায়, পরিণত স্ত্রী প্রাণীতে কার্যকরী স্তনগ্রন্থি থাকে এবং দ্বি-চক্রীয় সংবহন দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "কোরিওন ও অ্যালানটয়েস পাওয়া যায়/ পরিণত স্ত্রী প্রাণিতে কার্যকরী স্তনগ্রন্থি থাকে/ দ্বি-চক্রীয় সংবহন দেখা যায় → স্তন্যপায়ীতে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_126",
+      "type": "single",
+      "question": "প্রথম এন্ডোথার্মিক প্রাণী বলা হয় কাদের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সরীসৃপদের",
+        "b": "উভচরদের",
+        "c": "পাখিদের",
+        "d": "মাছদের"
+      },
+      "answer": "c",
+      "explanation": "পাখিদের প্রথম এন্ডোথার্মিক প্রাণী বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "প্রথম এন্ডোথার্মিক প্রাণী বলা হয় → পাখিদের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_127",
+      "type": "single",
+      "question": "নিচের কোনটি এন্ডোথার্মিক প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Scoliodon",
+        "b": "Petromyzon",
+        "c": "Hippocampus",
+        "d": "Panthera"
+      },
+      "answer": "d",
+      "explanation": "Panthera একটি এন্ডোথার্মিক প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "এন্ডোথার্মিক প্রাণী → Panthera।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_128",
+      "type": "single",
+      "question": "মধ্যচ্ছদার উপস্থিতি (Presence of diaphragm) কোন শ্রেণির বৈশিষ্ট্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Mammalia",
+        "b": "Aves",
+        "c": "Reptilia",
+        "d": "Amphibia"
+      },
+      "answer": "a",
+      "explanation": "মধ্যচ্ছদার উপস্থিতি বা Presence of diaphragm Mammalia শ্রেণির বৈশিষ্ট্য।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "মধ্যচ্ছদার উপস্থিতি বা Presence of diaphragm যে শ্রেণির বৈশিষ্ট্য → Mammalia। [DAT: 18-19]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_129",
+      "type": "single",
+      "question": "Hirudinaria manillensis-এর দেহ কয়টি খণ্ডে বিভক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৫টি",
+        "b": "৩৩টি",
+        "c": "২২টি",
+        "d": "৪০টি"
+      },
+      "answer": "b",
+      "explanation": "Hirudinaria manillensis-এর দেহ ৩৩টি খণ্ডে বিভক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "Hirudinaria manillensis বিভক্ত → ৩৩ টি খণ্ডে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_130",
+      "type": "single",
+      "question": "নিচের কোন শ্রেণির প্রাণীর পরিণত লোহিত রক্তকণিকা নিউক্লিয়াসবিহীন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Amphibia",
+        "b": "Reptilia",
+        "c": "Mammalia",
+        "d": "Aves"
+      },
+      "answer": "c",
+      "explanation": "Mammalia শ্রেণির প্রাণীদের পরিণত লোহিত রক্তকণিকা নিউক্লিয়াসবিহীন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 49,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "পরিণত লোহিত রক্তকণিকা নিউক্লিয়াসবিহীন → Mammalia শ্রেণির।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_131",
+      "type": "single",
+      "question": "Mammalia শ্রেণিকে কয়টি Subclass-এ ভাগ করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২টি",
+        "b": "৪টি",
+        "c": "৫টি",
+        "d": "৩টি"
+      },
+      "answer": "d",
+      "explanation": "Mammalia শ্রেণিকে ৩টি Subclass-এ ভাগ করা হয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "Mammalia ভাগ করা হয়েছে → ৩ টি Subclass এ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_132",
+      "type": "single",
+      "question": "Mammalia-র কোন Subclass-এর প্রাণীদের দেহে মারসুপিয়াম নামক থলি থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Metatheria",
+        "b": "Prototheria",
+        "c": "Eutheria",
+        "d": "Gnathostomata"
+      },
+      "answer": "a",
+      "explanation": "Mammalia শ্রেণির Metatheria Subclass-এর প্রাণীদের দেহে মারসুপিয়াম নামক থলি থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "মারসুপিয়াম নামক থলি থাকে → Mammalia এর Metatheria Subclass এর প্রাণিদের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_133",
+      "type": "single",
+      "question": "কোয়ালার স্ত্রী প্রাণীতে নবজাতক পূর্ণতা না পাওয়া পর্যন্ত যে থলিতে অবস্থান করে, তার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যামনিয়ন",
+        "b": "মারসুপিয়াম",
+        "c": "অ্যালানটয়েস",
+        "d": "কোরিওন"
+      },
+      "answer": "b",
+      "explanation": "কোয়ালার স্ত্রী প্রাণীতে মারসুপিয়াম নামক থলি থাকে, যেখানে নবজাতক পূর্ণতা না পাওয়া পর্যন্ত অবস্থান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "নবজাতক পূর্ণতা না পাওয়া পর্যন্ত যাতে অবস্থান করে, কোয়ালার স্ত্রী প্রাণিতে থাকে → মারসুপিয়াম নামক থলি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_134",
+      "type": "multiple_completion",
+      "question": "মারসুপিয়াল স্তন্যপায়ী প্রাণীর উদাহরণ হলো—",
+      "statements": [
+        "i. লাল ক্যাঙ্গারু",
+        "ii. কোয়ালা",
+        "iii. ভার্জিনিয়া অপোসাম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "লাল ক্যাঙ্গারু, কোয়ালা ও ভার্জিনিয়া অপোসাম মারসুপিয়াল স্তন্যপায়ী প্রাণী।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৩৪",
+        "raw_fact": "মারসুপিয়াল স্তন্যপায়ী প্রাণী → লাল ক্যাঙ্গারু, কোয়ালা, ভার্জিনিয়া অপোসাম। [DAT: 19-20]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_135",
+      "type": "single",
+      "question": "প্রকৃত ধরনের অমরাবিশিষ্ট স্তন্যপায়ী প্রাণী কোন উপশ্রেণির অন্তর্ভুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Prototheria",
+        "b": "Metatheria",
+        "c": "Eutheria",
+        "d": "Cyclostomata"
+      },
+      "answer": "c",
+      "explanation": "Eutheria উপশ্রেণির প্রাণীরা প্রকৃত ধরনের অমরাবিশিষ্ট স্তন্যপায়ী প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৩৫",
+        "raw_fact": "প্রকৃত ধরনের অমরাবিশিষ্ট স্তন্যপায়ী প্রাণী → Eutheria।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_136",
+      "type": "multiple_completion",
+      "question": "'মনোট্রিম' প্রাণীদের ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. এরা Prototheria উপশ্রেণির অন্তর্ভুক্ত",
+        "ii. হংসচঞ্চু প্লাটিপাস ও খাটোতুণ্ড একিডনা এর উদাহরণ",
+        "iii. লাল ক্যাঙ্গারু ও কোয়ালা এর উদাহরণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "'মনোট্রিম' প্রাণীরা Prototheria উপশ্রেণির অন্তর্ভুক্ত; এর উদাহরণ হলো হংসচঞ্চু প্লাটিপাস ও খাটোতুণ্ড একিডনা। লাল ক্যাঙ্গারু ও কোয়ালা মারসুপিয়াল প্রাণী।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৩৬",
+        "raw_fact": "'মনোট্রিম' প্রাণী → Prototheria উপশ্রেণি। উদাহরণ: হংসচঞ্চু প্লাটিপাস, খাটোতুণ্ড একিডনা। [DAT: 21-22]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_137",
+      "type": "single",
+      "question": "প্রাণিজগতের দ্বিতীয় বৃহত্তম পর্ব কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আর্থ্রোপোডা",
+        "b": "অ্যানিলিডা",
+        "c": "নিডারিয়া",
+        "d": "মলাস্কা"
+      },
+      "answer": "d",
+      "explanation": "মলাস্কা প্রাণিজগতের দ্বিতীয় বৃহত্তম পর্ব।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৩৭",
+        "raw_fact": "প্রাণিজগতের দ্বিতীয় বৃহত্তম পর্ব → মলাস্কা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_138",
+      "type": "single",
+      "question": "ICZN-এর পূর্ণরূপ নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "International Commission on Zoological Nomenclature",
+        "b": "International Council of Zoological Nomenclature",
+        "c": "International Committee for Zoological Naming",
+        "d": "International Congress on Zoological Nomenclature"
+      },
+      "answer": "a",
+      "explanation": "ICZN-এর পূর্ণরূপ International Commission on Zoological Nomenclature বা International Code of Zoological Nomenclature।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৩৮",
+        "raw_fact": "ICZN এর সংক্ষিপ্ত রূপ → International Commission on Zoological Nomenclature/ International Code of Zoological Nomenclature।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_139",
+      "type": "single",
+      "question": "মাকড়শাতে কয়টি ট্যাগমা থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একটি",
+        "b": "দুইটি",
+        "c": "তিনটি",
+        "d": "চারটি"
+      },
+      "answer": "b",
+      "explanation": "মাকড়শাতে দুইটি ট্যাগমা থাকে; অ্যারাকনয়েড শ্রেণির প্রাণীদের দেহ প্রোসোমা ও অপিসথোসোমা নামক ২টি ট্যাগমায় বিভক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৩৯",
+        "raw_fact": "মাকড়শাতে ট্যাগমা থাকে → দুইটি [অ্যারাকনয়েড শ্রেণির প্রাণিদের দেহ ২টি (প্রোসোমা + অপিসথোসোমা) ট্যাগমায় বিভক্ত]।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_140",
+      "type": "single",
+      "question": "প্রাণিদেহে সদৃশ একাধিক অংশের রৈখিক বা অনুদৈর্ঘ্যিক পুনরাবৃত্তিকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রতিসাম্যতা",
+        "b": "সিলোম",
+        "c": "খণ্ডায়ন",
+        "d": "ক্লিভেজ"
+      },
+      "answer": "c",
+      "explanation": "প্রাণিদেহে সদৃশ একাধিক অংশের রৈখিক বা অনুদৈর্ঘ্যিক পুনরাবৃত্তিকে খণ্ডায়ন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৪০",
+        "raw_fact": "প্রাণিদেহে সদৃশ একাধিক অংশের রৈখিক বা অনুদৈর্ঘ্যিক পুনরাবৃত্তিকে বলে → খণ্ডায়ন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_141",
+      "type": "multiple_completion",
+      "question": "বাস্তুতান্ত্রিক বৈচিত্র্যের উদাহরণ হলো—",
+      "statements": [
+        "i. মরুভূমি",
+        "ii. বনভূমি",
+        "iii. তৃণভূমি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মরুভূমি, বনভূমি, তৃণভূমি ইত্যাদি বাস্তুতান্ত্রিক বৈচিত্র্যের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৪১",
+        "raw_fact": "মরুভূমি, বনভূমি, তৃণভূমি ইত্যাদি → বাস্তুতান্ত্রিক বৈচিত্র্য।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_142",
+      "type": "single",
+      "question": "অক্ষের সাথে সামঞ্জস্য রেখে প্রাণিদেহের বিভিন্ন অংশের বিভাজন প্রকৃতিকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খণ্ডায়ন",
+        "b": "ক্লিভেজ",
+        "c": "অঞ্চলায়ন",
+        "d": "প্রতিসাম্যতা"
+      },
+      "answer": "d",
+      "explanation": "অক্ষের সাথে সামঞ্জস্য রেখে প্রাণিদেহের বিভিন্ন অংশের বিভাজন প্রকৃতিকে প্রতিসাম্যতা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৪২",
+        "raw_fact": "অক্ষের সাথে সামঞ্জস্য রেখে প্রাণিদেহের বিভিন্ন অংশের বিভাজন প্রকৃতিকে বলে → প্রতিসাম্যতা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_143",
+      "type": "single",
+      "question": "শ্রেণিবিন্যাস স্তরের সর্বনিম্ন ধাপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Species",
+        "b": "Genus",
+        "c": "Family",
+        "d": "Order"
+      },
+      "answer": "a",
+      "explanation": "শ্রেণিবিন্যাস স্তরের সর্বনিম্ন ধাপ হলো Species।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৪৩",
+        "raw_fact": "শ্রেণিবিন্যাস স্তরের সর্বনিম্ন ধাপ → Species।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_144",
+      "type": "single",
+      "question": "বাংলাদেশ কোন জীববৈচিত্র্য হট-স্পটের অন্তর্গত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুন্দাল্যান্ড",
+        "b": "ইন্দো-বার্মা",
+        "c": "পশ্চিমঘাট",
+        "d": "হিমালয়"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশ ইন্দো-বার্মা জীববৈচিত্র্য হট-স্পটের অন্তর্গত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৪৪",
+        "raw_fact": "বাংলাদেশ যে জীববৈচিত্র্য হট-স্পটের অন্তর্গত → ইন্দো-বার্মা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_145",
+      "type": "single",
+      "question": "Echinodermata ও Chordata পর্বের প্রাণীদের কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটোস্টোম",
+        "b": "অ্যাসিলোমেট",
+        "c": "ডিউটারোস্টোম",
+        "d": "স্যুডোসিলোমেট"
+      },
+      "answer": "c",
+      "explanation": "Echinodermata ও Chordata পর্বের প্রাণীরা ডিউটারোস্টোম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৪৫",
+        "raw_fact": "Echinodermata, Chordata পর্বের প্রাণী → ডিউটারোস্টোম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_146",
+      "type": "single",
+      "question": "রেডিয়াটা এবং বাইলেটারিয়া উভয়েরই বৈশিষ্ট্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিলোম",
+        "b": "নটোকর্ড",
+        "c": "মেসোগ্লিয়া",
+        "d": "কর্ষিকা"
+      },
+      "answer": "d",
+      "explanation": "কর্ষিকা রেডিয়াটা এবং বাইলেটারিয়া উভয়েরই বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৪৬",
+        "raw_fact": "রেডিয়াটা এবং বাইলেটারিয়া উভয়েরই বৈশিষ্ট্য → কর্ষিকা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_147",
+      "type": "single",
+      "question": "Nemertea কোন ধরনের পর্ব?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিসেলেনিয়াস বা গৌণ পর্ব",
+        "b": "মেজর বা প্রধান পর্ব",
+        "c": "ডিউটারোস্টোম পর্ব",
+        "d": "উপপর্ব"
+      },
+      "answer": "a",
+      "explanation": "Nemertea একটি মিসেলেনিয়াস বা গৌণ পর্ব।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৪৭",
+        "raw_fact": "Nemertea একটি → মিসেলেনিয়াস বা গৌণ পর্ব।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_148",
+      "type": "single",
+      "question": "নিচের কোনটি টটোনিমের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Tenualosa ilisha",
+        "b": "Catla catla",
+        "c": "Pila globosa",
+        "d": "Columba livia"
+      },
+      "answer": "b",
+      "explanation": "গণ ও প্রজাতির নাম একই হলে তাকে টটোনিম বলে; Catla catla টটোনিমের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৪৮",
+        "raw_fact": "টটোনিম এর উদাহরণ → Catla catla।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_149",
+      "type": "single",
+      "question": "কোনো প্রজাতি তার বাস্তুতন্ত্রে যে গুরুত্বপূর্ণ ভূমিকা রাখে, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Biome",
+        "b": "Habitat",
+        "c": "Ecological niche",
+        "d": "Biosphere"
+      },
+      "answer": "c",
+      "explanation": "কোনো প্রজাতি তার বাস্তুতন্ত্রে যে গুরুত্বপূর্ণ ভূমিকা রাখে তাকে Ecological niche বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৪৯",
+        "raw_fact": "কোনো প্রজাতি তার বাস্তুতন্ত্রে যে গুরুত্বপূর্ণ ভূমিকা রাখে তাকে বলে → Ecological niche।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_150",
+      "type": "single",
+      "question": "প্রজাতির বৈচিত্র্য পরিমাপে সর্বাধিক ব্যবহৃত সূচক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেনল্ডস ইনডেক্স",
+        "b": "বডি মাস ইনডেক্স",
+        "c": "হুইটেকার ইনডেক্স",
+        "d": "সিম্পসন ডাইভার্সিটি ইনডেক্স"
+      },
+      "answer": "d",
+      "explanation": "প্রজাতির বৈচিত্র্য পরিমাপে সর্বাধিক ব্যবহৃত সূচক হলো সিম্পসন ডাইভার্সিটি ইনডেক্স।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৫০",
+        "raw_fact": "প্রজাতির বৈচিত্র্য পরিমাপে সর্বাধিক ব্যবহৃত সূচক → সিম্পসন ডাইভার্সিটি ইনডেক্স।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_151",
+      "type": "single",
+      "question": "এন্ডোস্টাইলের সমসংস্থ অঙ্গ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থাইরয়েড গ্রন্থি",
+        "b": "পিটুইটারি গ্রন্থি",
+        "c": "অ্যাড্রেনাল গ্রন্থি",
+        "d": "প্যারাথাইরয়েড গ্রন্থি"
+      },
+      "answer": "a",
+      "explanation": "এন্ডোস্টাইলের সমসংস্থ অঙ্গ হলো থাইরয়েড গ্রন্থি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৫১",
+        "raw_fact": "এন্ডোস্টাইল এর সমসংস্থ অঙ্গ → থাইরয়েড গ্রন্থি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_152",
+      "type": "single",
+      "question": "কোয়ানোসাইট কোষ কোন পর্বে দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিডারিয়া",
+        "b": "পরিফেরা",
+        "c": "মলাস্কা",
+        "d": "অ্যানিলিডা"
+      },
+      "answer": "b",
+      "explanation": "কোয়ানোসাইট পরিফেরা পর্বে দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৫২",
+        "raw_fact": "কোয়ানোসাইট দেখা যায় → পরিফেরা পর্বে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_153",
+      "type": "single",
+      "question": "পৃথিবীর সবচেয়ে বিষাক্ত জেলিফিশ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Aurelia",
+        "b": "Hydra",
+        "c": "Chironex",
+        "d": "Obelia"
+      },
+      "answer": "c",
+      "explanation": "Chironex পৃথিবীর সবচেয়ে বিষাক্ত জেলিফিশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৫৩",
+        "raw_fact": "পৃথিবীর সবচেয়ে বিষাক্ত জেলিফিশ → Chironex।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_154",
+      "type": "single",
+      "question": "শিরোবক্ষ (Cephalothorax) নিচের কোন জাতীয় প্রাণীদের দেহে দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মলাস্কা (শামুক, ঝিনুক)",
+        "b": "অ্যানিলিডা (কেঁচো, জোঁক)",
+        "c": "একাইনোডার্মাটা (সমুদ্র তারা)",
+        "d": "ক্রাস্টাসিয়া (চিংড়ি, কাঁকড়া)"
+      },
+      "answer": "d",
+      "explanation": "ক্রাস্টাসিয়া জাতীয় প্রাণীদের (যেমন: চিংড়ি, কাঁকড়া) দেহে শিরোবক্ষ (Cephalothorax) দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৫৪",
+        "raw_fact": "শিরোবক্ষ (Cephalothorax) দেখা যায় → ক্রাস্টাসিয়া জাতীয় প্রাণিদের যেমন: চিংড়ি, কাঁকড়া।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_155",
+      "type": "single",
+      "question": "নিচের কোন পর্বটি রেডিয়াটার অন্তর্ভুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cnidaria",
+        "b": "Annelida",
+        "c": "Mollusca",
+        "d": "Arthropoda"
+      },
+      "answer": "a",
+      "explanation": "Cnidaria পর্বটি রেডিয়াটার অন্তর্ভুক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৫৫",
+        "raw_fact": "রেডিয়াটার অন্তর্ভুক্ত পর্ব → Cnidaria।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_156",
+      "type": "single",
+      "question": "বোম্বে ডাক নিচের কোন শ্রেণির প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chondrichthyes",
+        "b": "Actinopterygii",
+        "c": "Sarcopterygii",
+        "d": "Aves"
+      },
+      "answer": "b",
+      "explanation": "বোম্বে ডাক Actinopterygii শ্রেণির প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৫৬",
+        "raw_fact": "বোম্বে ডাক যে শ্রেণির প্রাণী → Actinopterygii।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_157",
+      "type": "single",
+      "question": "'লুমিনাস অঙ্গ' নিচের কোন শ্রেণির প্রাণীতে দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এসিডিয়াসিয়া",
+        "b": "হেক্সাপোডা",
+        "c": "থ্যালিয়াসিয়া",
+        "d": "বাইভালভিয়া"
+      },
+      "answer": "c",
+      "explanation": "থ্যালিয়াসিয়া শ্রেণির প্রাণীতে 'লুমিনাস অঙ্গ' দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৫৭",
+        "raw_fact": "'লুমিনাস অঙ্গ' দেখা যায় → থ্যালিয়াসিয়া শ্রেণির প্রাণিতে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_158",
+      "type": "multiple_completion",
+      "question": "ইউরোকর্ডাটা (যেমন: Ascidia, Salpa, Doliolum)-র বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. মায়োটম পেশি উপস্থিত",
+        "ii. প্রতীপ রূপান্তর ঘটে",
+        "iii. রিভার্স পেরিস্ট্যালসিস দেখা যায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "প্রতীপ রূপান্তর ও রিভার্স পেরিস্ট্যালসিস ইউরোকর্ডাটা (Ascidia, Salpa, Doliolum)-র বৈশিষ্ট্য। মায়োটম পেশি সেফালোকর্ডাটায় দেখা যায়।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৫৮",
+        "raw_fact": "প্রতীপ রূপান্তর, রিভার্স পেরিস্ট্যালসিস → ইউরোকর্ডাটা পর্বের বৈশিষ্ট্য (Ascidia, Salpa, Doliolum)। [DAT: 23-24]",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_159",
+      "type": "multiple_completion",
+      "question": "Nematoda পর্বের অন্তর্ভুক্ত পরজীবী কৃমি হলো—",
+      "statements": [
+        "i. হুকওয়ার্ম (Ancylostoma duodenale)",
+        "ii. গোদ রোগ সৃষ্টিকারী ফাইলেরিয়া কৃমি (Wuchereria bancrofti)",
+        "iii. যকৃত কৃমি (Fasciola hepatica)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "হুকওয়ার্ম (Ancylostoma duodenale) এবং মানবদেহে গোদ রোগ বা ফাইলেরিয়াসিস সৃষ্টিকারী ফাইলেরিয়া কৃমি (Wuchereria bancrofti) Nematoda পর্বের অন্তর্গত। যকৃত কৃমি (Fasciola hepatica) Platyhelminthes পর্বের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৫৯",
+        "raw_fact": "হুকওয়ার্ম (Ancylostoma duodenale), মানবদেহে গোদ রোগ বা ফাইলেরিয়াসিস সৃষ্টিকারী জীবাণু ফাইলেরিয়া কৃমি (Wuchereria bancrofti) প্রভৃতি → Nematoda পর্বের অন্তর্গত।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_160",
+      "type": "single",
+      "question": "সর্প তারা (Ophiura ciliaris) ও সাগর আর্চিন (Echinus esculentus) কোন পর্বের প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিডারিয়া",
+        "b": "মলাস্কা",
+        "c": "আর্থ্রোপোডা",
+        "d": "একাইনোডার্মাটা"
+      },
+      "answer": "d",
+      "explanation": "সর্প তারা (Ophiura ciliaris) ও সাগর আর্চিন (Echinus esculentus) প্রভৃতি একাইনোডার্মাটা পর্বের প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৬০",
+        "raw_fact": "সর্প তারা (Ophiura ciliaris), সাগর আর্চিন (Echinus esculentus) প্রভৃতি → একাইনোডার্মাটা পর্বের প্রাণী।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_161",
+      "type": "single",
+      "question": "নিজের খাদ্য নিজে তৈরি করতে পারে না কোন ধরনের প্রাণীরা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হলোজয়িক প্রাণীরা",
+        "b": "হলোফাইটিক জীবেরা",
+        "c": "স্বভোজী জীবেরা",
+        "d": "সালোকসংশ্লেষী জীবেরা"
+      },
+      "answer": "a",
+      "explanation": "হলোজয়িক প্রাণীরা নিজের খাদ্য নিজে তৈরি করতে পারে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৬১",
+        "raw_fact": "নিজের খাদ্য নিজে তৈরি করতে পারে না → হলোজয়িক প্রাণিরা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_162",
+      "type": "single",
+      "question": "প্রাণিদেহের বিভিন্ন অঙ্গ-প্রত্যঙ্গ সৃষ্টি হয় কোনটি থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেসোগ্লিয়া থেকে",
+        "b": "ভ্রূণস্তর থেকে",
+        "c": "হিমোসিল থেকে",
+        "d": "কিউটিকল থেকে"
+      },
+      "answer": "b",
+      "explanation": "প্রাণিদেহের বিভিন্ন অঙ্গ-প্রত্যঙ্গ ভ্রূণস্তর থেকে সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৬২",
+        "raw_fact": "প্রাণিদেহের বিভিন্ন অঙ্গ-প্রত্যঙ্গ সৃষ্টি হয় → ভ্রূণস্তর থেকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_163",
+      "type": "single",
+      "question": "সমুদ্রের rain forest নামে পরিচিত কোন পর্বের প্রাণীরা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Porifera",
+        "b": "Echinodermata",
+        "c": "Cnidaria",
+        "d": "Mollusca"
+      },
+      "answer": "c",
+      "explanation": "Cnidaria পর্বের প্রাণীরা সমুদ্রের rain forest নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৬৩",
+        "raw_fact": "সমুদ্রের rain forest নামে পরিচিত → Cnidaria পর্বের প্রাণিরা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_164",
+      "type": "single",
+      "question": "শামুক জ্বর সৃষ্টি করে কোন পর্বের প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নেমাটোডা",
+        "b": "মলাস্কা",
+        "c": "অ্যানিলিডা",
+        "d": "প্লাটিহেলমিনথেস"
+      },
+      "answer": "d",
+      "explanation": "প্লাটিহেলমিনথেস পর্বের প্রাণী শামুক জ্বর সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৬৪",
+        "raw_fact": "শামুক জ্বর সৃষ্টি করে → প্লাটিহেলমিনথেস পর্বের প্রাণী।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_165",
+      "type": "single",
+      "question": "'কম্বোজ প্রাণী' নামে পরিচিত কোন পর্বের প্রাণীগুলো?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মলাস্কা",
+        "b": "অ্যানিলিডা",
+        "c": "আর্থ্রোপোডা",
+        "d": "পরিফেরা"
+      },
+      "answer": "a",
+      "explanation": "মলাস্কা পর্বের প্রাণীগুলো 'কম্বোজ প্রাণী' নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৬৫",
+        "raw_fact": "'কম্বোজ প্রাণী' নামে পরিচিত → মলাস্কা পর্বের প্রাণিগুলো।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_166",
+      "type": "single",
+      "question": "ম্যান্টল পর্দা কোন প্রক্রিয়ায় সহায়তা করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেচন প্রক্রিয়ায়",
+        "b": "শ্বসন প্রক্রিয়ায়",
+        "c": "জনন প্রক্রিয়ায়",
+        "d": "চলন প্রক্রিয়ায়"
+      },
+      "answer": "b",
+      "explanation": "ম্যান্টল পর্দা শ্বসন প্রক্রিয়ায় সহায়তা করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৬৬",
+        "raw_fact": "ম্যান্টল পর্দা সহায়তা করে → শ্বসন প্রক্রিয়ায়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_167",
+      "type": "single",
+      "question": "'আংটি কীট' বলা হয়ে থাকে কোন পর্বের প্রাণীগুলোকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নেমাটোডা",
+        "b": "প্লাটিহেলমিনথেস",
+        "c": "অ্যানিলিডা",
+        "d": "মলাস্কা"
+      },
+      "answer": "c",
+      "explanation": "অ্যানিলিডা পর্বের প্রাণীগুলোকে 'আংটি কীট' বলা হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৬৭",
+        "raw_fact": "'আংটি কীট' বলা হয়ে থাকে → অ্যানিলিডা পর্বের প্রাণিগুলোকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_168",
+      "type": "single",
+      "question": "অ্যানিলিডা পর্বের প্রাণীদের রক্ত সংবহনতন্ত্রে কোনটি অনুপস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রক্তরস",
+        "b": "হিমোগ্লোবিন",
+        "c": "রক্তনালি",
+        "d": "লোহিত রক্তকণিকা"
+      },
+      "answer": "d",
+      "explanation": "অ্যানিলিডা পর্বের প্রাণীদের রক্ত সংবহনতন্ত্রে লোহিত রক্তকণিকা অনুপস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৬৮",
+        "raw_fact": "অ্যানিলিডা পর্বের প্রাণিদের রক্ত সংবহনতন্ত্রে অনুপস্থিত → লোহিত রক্তকণিকা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_169",
+      "type": "single",
+      "question": "'আর্থ্রোপোডা' পর্বের কোন শ্রেণিতে সবচেয়ে বেশি প্রাণী আছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Hexapoda",
+        "b": "Arachnida",
+        "c": "Crustacea",
+        "d": "Myriapoda"
+      },
+      "answer": "a",
+      "explanation": "আর্থ্রোপোডা পর্বের Hexapoda শ্রেণিতে সবচেয়ে বেশি প্রাণী আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৬৯",
+        "raw_fact": "'আর্থ্রোপোডা' পর্বের যে শ্রেণিতে সবচেয়ে বেশি প্রাণী আছে → Hexapoda।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_170",
+      "type": "single",
+      "question": "হিমাল ও পেরিহিমাল তন্ত্র থাকে কোন পর্বের প্রাণীদের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মলাস্কা",
+        "b": "একাইনোডার্মাটা",
+        "c": "আর্থ্রোপোডা",
+        "d": "পরিফেরা"
+      },
+      "answer": "b",
+      "explanation": "একাইনোডার্মাটা পর্বের প্রাণীদের হিমাল ও পেরিহিমাল তন্ত্র থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৭০",
+        "raw_fact": "হিমাল, পেরিহিমাল তন্ত্র থাকে → একাইনোডার্মাটা পর্বের প্রাণিদের।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_171",
+      "type": "single",
+      "question": "Scoliodon laticaudus-এর আঁইশ কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইক্লয়েড",
+        "b": "টিনয়েড",
+        "c": "প্ল্যাকয়েড",
+        "d": "গ্যানয়েড"
+      },
+      "answer": "c",
+      "explanation": "Scoliodon laticaudus-এর আঁইশ প্ল্যাকয়েড ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৭১",
+        "raw_fact": "Scoliodon laticaudus এর আঁইশ → প্ল্যাকয়েড ধরনের।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_172",
+      "type": "single",
+      "question": "নিচের কোনটি ডিম্ব-জরায়ুজ প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রুই মাছ",
+        "b": "কবুতর",
+        "c": "ব্যাঙ",
+        "d": "হাঙ্গর"
+      },
+      "answer": "d",
+      "explanation": "হাঙ্গর একটি ডিম্ব-জরায়ুজ প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৭২",
+        "raw_fact": "ডিম্ব-জরায়ুজ প্রাণী → হাঙ্গর।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_173",
+      "type": "single",
+      "question": "নিচের কোন শ্রেণির প্রাণীর জীবনচক্রে লার্ভা দশায় ফুলকা শ্বসন বিদ্যমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Amphibia",
+        "b": "Reptilia",
+        "c": "Aves",
+        "d": "Mammalia"
+      },
+      "answer": "a",
+      "explanation": "Amphibia-র প্রাণীদের জীবনচক্রে লার্ভা দশায় ফুলকা শ্বসন বিদ্যমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৭৩",
+        "raw_fact": "জীবনচক্রে লার্ভা দশায় ফুলকা শ্বসন বিদ্যমান → Amphibia পর্বভুক্ত প্রাণিতে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_174",
+      "type": "multiple_completion",
+      "question": "শীতল রক্তবিশিষ্ট প্রাণী হলো—",
+      "statements": [
+        "i. মৎস্য",
+        "ii. উভচর",
+        "iii. সরীসৃপ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মৎস্য, উভচর ও সরীসৃপ শীতল রক্তবিশিষ্ট প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৭৪",
+        "raw_fact": "শীতল রক্তবিশিষ্ট প্রাণী → মৎস্য, উভচর, সরীসৃপ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_175",
+      "type": "single",
+      "question": "'রশ্মিময় পাখনাবিশিষ্ট মাছ' (Ray finned fishes) নামে পরিচিত কোন শ্রেণি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Sarcopterygii",
+        "b": "Actinopterygii",
+        "c": "Chondrichthyes",
+        "d": "Myxini"
+      },
+      "answer": "b",
+      "explanation": "Actinopterygii শ্রেণি 'রশ্মিময় পাখনাবিশিষ্ট মাছ' (Ray finned fishes) নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৭৫",
+        "raw_fact": "'রশ্মিময় পাখনাবিশিষ্ট মাছ' (Ray finned fishes) নামে পরিচিত → Actinopterygii।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_176",
+      "type": "single",
+      "question": "প্রকৃত চোয়াল ও জোড় উপাঙ্গবিশিষ্ট এবং তরুণাস্থিময় মৎস্যগোষ্ঠী কোন শ্রেণির অন্তর্গত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Actinopterygii",
+        "b": "Sarcopterygii",
+        "c": "Chondrichthyes",
+        "d": "Myxini"
+      },
+      "answer": "c",
+      "explanation": "প্রকৃত চোয়াল ও জোড় উপাঙ্গবিশিষ্ট এবং তরুণাস্থিময় মৎস্যগোষ্ঠী Chondrichthyes শ্রেণির অন্তর্গত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৭৬",
+        "raw_fact": "প্রকৃত চোয়াল ও জোড় উপাঙ্গবিশিষ্ট এবং তরুণাস্থিময় মৎস্যগোষ্ঠী → Chondrichthyes শ্রেণির অন্তর্গত।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_177",
+      "type": "multiple_completion",
+      "question": "'ক্রেনিয়াটা'-র অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. Cyclostomata",
+        "ii. Cephalochordata",
+        "iii. Gnathostomata"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "Cyclostomata ও Gnathostomata 'ক্রেনিয়াটা'-র অন্তর্ভুক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৭৭",
+        "raw_fact": "'ক্রেনিয়াটা' এর অন্তর্ভুক্ত → Cyclostomata ও Gnathostomata।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_178",
+      "type": "single",
+      "question": "Buccal funnel নিচের কোন প্রাণীর বৈশিষ্ট্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হ্যাগফিশ",
+        "b": "হাঙ্গর",
+        "c": "রুই মাছ",
+        "d": "পরিণত ল্যামপ্রে"
+      },
+      "answer": "d",
+      "explanation": "Buccal funnel পরিণত ল্যামপ্রের বৈশিষ্ট্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৭৮",
+        "raw_fact": "Buccal funnel → পরিণত ল্যামপ্রের বৈশিষ্ট্য।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_179",
+      "type": "multiple_completion",
+      "question": "Annelida পর্বের প্রাণীর উদাহরণ হলো—",
+      "statements": [
+        "i. চোখ কৃমি",
+        "ii. লাং ওয়ার্ম ও সামুদ্রিক চোষক",
+        "iii. রক্তকীট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "লাং ওয়ার্ম, সামুদ্রিক চোষক ও রক্তকীট Annelida পর্বের প্রাণী। চোখ কৃমি Nematoda পর্বের প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৭৯",
+        "raw_fact": "লাং ওয়ার্ম, সামুদ্রিক চোষক, রক্তকীট → Annelida পর্বের প্রাণী।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_180",
+      "type": "single",
+      "question": "নিচের কোন প্রাণীর পরিপাকতন্ত্রে পাকস্থলি থাকে না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Petromyzon",
+        "b": "Scoliodon",
+        "c": "Columba",
+        "d": "Panthera"
+      },
+      "answer": "a",
+      "explanation": "Petromyzon প্রাণীর পরিপাকতন্ত্রে পাকস্থলি থাকে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৮০",
+        "raw_fact": "পরিপাকতন্ত্রে পাকস্থলি থাকে না → Petromyzon প্রাণির।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_181",
+      "type": "multiple_completion",
+      "question": "মিথোজীবী প্রাণী (Symbiont)-এর উদাহরণ হলো—",
+      "statements": [
+        "i. ক্লাউনফিশ (Clownfish)",
+        "ii. সি অ্যানিমোন (Sea anemone)",
+        "iii. যকৃত কৃমি (Fasciola hepatica)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ক্লাউনফিশ (Clownfish) ও সি অ্যানিমোন (Sea anemone) মিথোজীবী প্রাণী (Symbiont)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৮১",
+        "raw_fact": "মিথোজীবী প্রাণী (Symbiont) → ক্লাউনফিশ (Clownfish) ও সি অ্যানিমোন (Sea anemone)।",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ-২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ-২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_182",
+      "type": "single",
+      "question": "অধিকাংশ মলাস্কা প্রাণীতে বিদ্যমান একজোড়া বিশেষায়িত নেফ্রিডিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যালপিজিয়ান নালিকা",
+        "b": "মেটানেফ্রিডিয়া (metanephridia)",
+        "c": "শিখাকোষ",
+        "d": "অসফ্রাডিয়াম"
+      },
+      "answer": "b",
+      "explanation": "অধিকাংশ মলাস্কা প্রাণীতে বিদ্যমান একজোড়া বিশেষায়িত নেফ্রিডিয়াকে মেটানেফ্রিডিয়া (metanephridia) বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৮২",
+        "raw_fact": "একজোড়া করে বিশেষায়িত নেফ্রিডিয়া বহনকারী অধিকাংশ মলাস্কাকে বলে → মেটানেফ্রিডিয়া (metanephridia)।",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ-২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ-২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_183",
+      "type": "single",
+      "question": "মেটাজেনেসিস ও পলিমরফিজম (polymorphism) নিচের কোন পর্বে দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরিফেরা",
+        "b": "নেমাটোডা",
+        "c": "নিডারিয়া",
+        "d": "একাইনোডার্মাটা"
+      },
+      "answer": "c",
+      "explanation": "মেটাজেনেসিস ও পলিমরফিজম (polymorphism) নিডারিয়া পর্বে দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৮৩",
+        "raw_fact": "মেটাজেনেসিস ও পলিমরফিজম (polymorphism) দেখা যায় → নিডারিয়ায়।",
+        "section": "আপডেট ইনফো (আশরাফ স্যার (সম্পূর্ণ নতুন সংস্করণ- আগস্ট, ২০২৬))",
+        "author": "আশরাফ স্যার (সম্পূর্ণ নতুন সংস্করণ- আগস্ট, ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_184",
+      "type": "single",
+      "question": "প্রকৃত ট্যাগমাটা পাওয়া যায় কোন পর্বের প্রাণীতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মলাস্কা",
+        "b": "নেমাটোডা",
+        "c": "পরিফেরা",
+        "d": "আর্থ্রোপোডা"
+      },
+      "answer": "d",
+      "explanation": "প্রকৃত ট্যাগমাটা আর্থ্রোপোডা পর্বের প্রাণীতে পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 50,
+        "book_page": null,
+        "fact_no": "১৮৪",
+        "raw_fact": "প্রকৃত ট্যাগমাটা পাওয়া যায় → আর্থ্রোপোডা পর্বের প্রাণিতে।",
+        "section": "আপডেট ইনফো (আশরাফ স্যার (সম্পূর্ণ নতুন সংস্করণ- আগস্ট, ২০২৬))",
+        "author": "আশরাফ স্যার (সম্পূর্ণ নতুন সংস্করণ- আগস্ট, ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_T01",
+      "type": "single",
+      "question": "কাইটিনময় সিটি কোন পর্বের প্রাণীর চলন অঙ্গ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Annelida",
+        "b": "Mollusca",
+        "c": "Arthropoda",
+        "d": "Nematoda"
+      },
+      "answer": "a",
+      "explanation": "কাইটিন নির্মিত র‍্যাডুলা পাওয়া যায় Mollusca পর্বে; কিন্তু কাইটিনময় সিটি হলো Annelida-র চলন অঙ্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "কাইটিন নির্মিত র‍্যাডুলা → Mollusca; কিন্তু কাইটিনময় সিটি → Annelida'র চলন অঙ্গ।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_T02",
+      "type": "multiple_completion",
+      "question": "Cnidaria ও Echinodermata পর্বের সামুদ্রিক প্রাণীদের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. সমুদ্র পালক, সমুদ্রের কলম, সাগর পাখা ও সাগর কুসুম Cnidaria পর্বের প্রাণী",
+        "ii. সমুদ্র পদ্ম, সাগর ডেইজি ও সমুদ্র তারা Cnidaria পর্বের প্রাণী",
+        "iii. সমুদ্র শসা ও সাগর আর্চিন Echinodermata পর্বের প্রাণী"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সমুদ্রের ফুল ও সমুদ্রের Rain Forest হলো Cnidaria-র বিশেষ নাম এবং সমুদ্র পালক, সমুদ্রের কলম, সাগর পাখা, সাগর কুসুম Cnidaria পর্বের প্রাণী। অন্যদিকে সমুদ্র পদ্ম, সাগর ডেইজি, সমুদ্র তারা, সমুদ্র শসা ও সাগর আর্চিন Echinodermata পর্বের প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "সমুদ্রের ফুল (Flower of Sea), সমুদ্রের Rain Forest → Cnidaria পর্বের বিশেষ নাম। সমুদ্র পালক, সমুদ্রের কলম, সাগর পাখা, সাগর কুসুম → Cnidaria পর্বের প্রাণি; আবার, সমুদ্র পদ্ম, সাগর ডেইজি, সমুদ্র তারা, সমুদ্র শসা, সাগর আর্চিন → Echinodermata পর্বের প্রাণী।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_T03",
+      "type": "multiple_completion",
+      "question": "বিভিন্ন পর্বের প্রাণীতে তন্ত্রের অনুপস্থিতি সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. Platyhelminthes ও Nematoda পর্বের প্রাণীতে রক্ত সংবহনতন্ত্র ও রেচনতন্ত্র নেই",
+        "ii. Platyhelminthes ও Nematoda পর্বের প্রাণীতে রক্ত সংবহনতন্ত্র ও শ্বসনতন্ত্র নেই",
+        "iii. Echinodermata পর্বের প্রাণীতে রক্ত সংবহনতন্ত্র ও রেচনতন্ত্র নেই"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "Platyhelminthes ও Nematoda পর্বের প্রাণীতে রক্ত সংবহনতন্ত্র ও শ্বসনতন্ত্র নেই; অন্যদিকে Echinodermata পর্বের প্রাণীতে রক্ত সংবহনতন্ত্র ও রেচনতন্ত্র নেই।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "রক্ত সংবহনতন্ত্র ও শ্বসনতন্ত্র নেই → Platyhelminthes ও Nematoda পর্বের প্রাণিতে; রক্তসংবহনতন্ত্র ও রেচনতন্ত্র নেই → Echinodermata পর্বের প্রাণিতে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_T04",
+      "type": "multiple_completion",
+      "question": "বিভিন্ন পর্বের সাধারণ নামের ক্ষেত্রে সঠিক জোড়া হলো—",
+      "statements": [
+        "i. আংটি কীট বা রিং ওয়ার্ম — Annelida",
+        "ii. সুতাকৃমি বা গোলকৃমি — Nematoda",
+        "iii. ফিতাকৃমি বা Ribbon worm — Nematoda"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "আংটি কীট/খণ্ডায়িত কীট/রিং ওয়ার্ম হলো Annelida; সুতাকৃমি/Thread worm/গোলকৃমি হলো Nematoda; এবং চ্যাপ্টা কৃমি/Flat worm/ফিতাকৃমি/Ribbon worm হলো Platyhelminthes।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "আংটি কীট/খণ্ডায়িত কীট/রিং ওয়ার্ম → Annelida; সুতাকৃমি/Thread worm/গোলকৃমি → Nematoda; চ্যাপ্টা কৃমি/Flat worm/ফিতাকৃমি/Ribbon worm → Platyhelminthes।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_T05",
+      "type": "multiple_completion",
+      "question": "বিভিন্ন কৃমি ও তাদের পর্বের সঠিক বিন্যাস হলো—",
+      "statements": [
+        "i. কুকুরের ফিতাকৃমি (Echinococcus granulosus) ও রক্তকৃমি (Schistosoma mansoni) — Platyhelminthes",
+        "ii. চাবুক কৃমি (Trichuris trichiura) ও হুকওয়ার্ম (Ankylostoma duodenale) — Mollusca",
+        "iii. চকচকে কৃমি — Mollusca"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "যকৃত কৃমি, ফিতা কৃমি, স্যালমন কৃমি, রক্তকৃমি ও কুকুরের ফিতাকৃমি Platyhelminthes পর্বের; চোখ কৃমি, গোলকৃমি, চাবুক কৃমি, ফাইলেরিয়া কৃমি ও হুকওয়ার্ম Nematoda পর্বের; কিন্তু চকচকে কৃমি Mollusca পর্বের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "যকৃত কৃমি (Fasciola hepatica), ফিতা কৃমি (Taenia solium), স্যালমন কৃমি, রক্তকৃমি (Schistosoma mansoni), কুকুরের ফিতাকৃমি (Echinococcus granulosus) → Platyhelminthes। চোখ কৃমি (Loa loa), গোলকৃমি (Ascaris lumbricoides), চাবুক কৃমি (Trichuris trichiura), ফাইলেরিয়া কৃমি (Wuchereria bancrofti), হুকওয়ার্ম (Ankylostoma duodenale) → Nematoda; কিন্তু, চকচকে কৃমি → Mollusca।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_T06",
+      "type": "single",
+      "question": "অসফ্রাডিয়াম নিচের কোন পর্বের প্রাণীতে পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Porifera",
+        "b": "Mollusca",
+        "c": "Cnidaria",
+        "d": "Annelida"
+      },
+      "answer": "b",
+      "explanation": "অস্টিয়া পাওয়া যায় Porifera পর্বে; আর অসফ্রাডিয়াম পাওয়া যায় Mollusca পর্বে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "অস্টিয়া → Porifera; অসফ্রাডিয়াম → Mollusca।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch01_T07",
+      "type": "single",
+      "question": "নালিকা পদ নিচের কোন পর্বের প্রাণীতে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Porifera",
+        "b": "Cnidaria",
+        "c": "Echinodermata",
+        "d": "Mollusca"
+      },
+      "answer": "c",
+      "explanation": "নালিতন্ত্র দেখা যায় Porifera পর্বে; আর নালিকা পদ থাকে Echinodermata পর্বে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "নালিতন্ত্র দেখা যায় → Porifera; নালিকা পদ থাকে → Echinodermata।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

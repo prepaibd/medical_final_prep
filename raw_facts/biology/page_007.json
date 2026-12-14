@@ -74,9 +74,8 @@
         },
         {
           "fact_no": "১০৯",
-          "raw_text": "ভ্রূণীয় বিকাশের সময় নাভিরজ্জু ও কুসুম থলির মাঝে বিদ্যমান টিস্যুর অবশিষ্টাংশ দেহ হতে অপসারিত হয় → অ্যাপোপটসিস পদ্ধতিতে।",
-          "uncertain": true,
-          "uncertain_reason": "Word before 'থলির' ('কুসুম') was dropped by OCR and is slightly tight in scan"
+          "raw_text": "ভ্রূণীয় বিকাশের সময় নাভিরজ্জু ও থলির মাঝে বিদ্যমান টিস্যুর অবশিষ্টাংশ দেহ হতে অপসারিত হয় → অ্যাপোপটসিস পদ্ধতিতে।",
+          "resolution": "Verified against scan: book prints 'নাভিরজ্জু ও থলির মাঝে' (no 'কুসুম')."
         },
         {
           "fact_no": "১১০",

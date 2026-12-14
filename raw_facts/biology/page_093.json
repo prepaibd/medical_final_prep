@@ -83,9 +83,8 @@
         },
         {
           "fact_no": "২৩৩",
-          "raw_text": "Rh এর জিনোটাইপ → CDE, CDe, cDE, cDe.",
-          "uncertain": true,
-          "uncertain_reason": "OCR garbled Rh genotype casing as 'CDE, CDC, CDE, De'; verify exact printed genotypes from scan."
+          "raw_text": "Rh⁺ এর জিনোটাইপ → CDE, CDe, cDE, cDe.",
+          "resolution": "Verified against scan: book prints 'Rh⁺ এর জিনোটাইপ → CDE, CDe, cDE, cDe.'."
         },
         {
           "fact_no": "২৩৪",

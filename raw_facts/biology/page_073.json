@@ -103,10 +103,9 @@
         },
         {
           "fact_no": "১৩৮",
-          "raw_text": "সোডিয়াম-পটাসিয়াম পাম্প নিয়ন্ত্রিত / ঘামে কম সোডিয়াম ত্যাগকে → অ্যালডোস্টেরন হরমোন দ্বারা।",
+          "raw_text": "সোডিয়াম-পটাসিয়াম পাম্প নিয়ন্ত্রিত/ ঘামে কম সোডিয়াম ত্যাগকে উদ্দীপ্ত করে/ মূত্রে সোডিয়াম আয়নের মাত্রা নিয়ন্ত্রণ করে → অ্যালডোস্টেরন হরমোন দ্বারা।",
           "pen_note": "সুপ্রারেনাল বা অ্যাড্রেনাল গ্রন্থির অ্যালডোস্টেরন",
-          "uncertain": true,
-          "uncertain_reason": "Overlapping margin annotation/OCR garbling around fact ১৩৮ wording; verify exact printed text from scan."
+          "resolution": "Verified against scan: restored full printed wording ('উদ্দীপ্ত করে/ মূত্রে সোডিয়াম আয়নের মাত্রা নিয়ন্ত্রণ করে')."
         },
         {
           "fact_no": "১৩৯",

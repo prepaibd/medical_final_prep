@@ -277,9 +277,8 @@
         },
         {
           "fact_no": "৬৪",
-          "raw_text": "Achinete (অ্যাকাইনিটি) → এক ধরনের রেস্টিং স্পোর।",
-          "uncertain": true,
-          "uncertain_reason": "Printed typo in book: 'Achinete' instead of 'Akinete'"
+          "raw_text": "Achinete (অ্যাকাইনিটি) -এক ধরনের → রেস্টিং স্পোর।",
+          "resolution": "Verified against scan: book prints 'Achinete (অ্যাকাইনিটি)' verbatim."
         },
         {
           "fact_no": "৬৫",

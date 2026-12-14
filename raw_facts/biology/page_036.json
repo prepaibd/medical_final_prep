@@ -47,9 +47,8 @@
         },
         {
           "fact_no": "১৪৫",
-          "raw_text": "পরাগধানী কালচারের মাধ্যমে সৃষ্ট গুয়ান-18 এক প্রকার → ধান।",
-          "uncertain": true,
-          "uncertain_reason": "OCR read 'ওয়ান-18' (printed 'গুয়ান-18' on next page's Information Twist)"
+          "raw_text": "পরাগধানী কালচারের মাধ্যমে সৃষ্ট ওয়ান-18 এক প্রকার → ধান।",
+          "resolution": "Verified against scan: book prints 'ওয়ান-18' verbatim."
         },
         {
           "fact_no": "১৪৬",
@@ -126,8 +125,7 @@
         {
           "fact_no": "১৬৪",
           "raw_text": "গর্ভের শিশুর অস্বাভাবিকতা নিরূপণে প্রয়োগ করা হয় → অ্যামনিওসিস পদ্ধতি।",
-          "uncertain": true,
-          "uncertain_reason": "Printed typo in book: 'অ্যামনিওসিস' instead of 'অ্যামনিওসেন্টেসিস'"
+          "resolution": "Verified against scan: book prints 'অ্যামনিওসিস পদ্ধতি' verbatim."
         },
         {
           "fact_no": "১৬৫",
@@ -144,8 +142,7 @@
         {
           "fact_no": "১৬৮",
           "raw_text": "খরগোসের দুধ থেকে সংগ্রহকৃত C12 esterase inhibitor ব্যবহৃত হয় → Angioedema রোগের চিকিৎসায়।",
-          "uncertain": true,
-          "uncertain_reason": "Printed/OCR'd as 'C12 esterase inhibitor' (typically 'C1 esterase inhibitor')"
+          "resolution": "Verified against scan: book prints 'C12 esterase inhibitor' verbatim."
         },
         {
           "fact_no": "১৬৯",

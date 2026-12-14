@@ -1,0 +1,1502 @@
+[
+  {
+    "fact_id": "০১",
+    "type": "single",
+    "question": "নিচের কোন শৈবালটি কোরাল প্রাচীর গঠন করে?",
+    "statements": [],
+    "options": {
+      "a": "বাদামি শৈবাল",
+      "b": "লোহিত শৈবাল",
+      "c": "সবুজ শৈবাল",
+      "d": "নীলাভ-সবুজ শৈবাল"
+    },
+    "answer": "b",
+    "explanation": "লোহিত শৈবাল কোরাল প্রাচীর গঠন করে।"
+  },
+  {
+    "fact_id": "০২",
+    "type": "single",
+    "question": "গবেষকগণ কোন শৈবাল থেকে ন্যানোফিল্টার তৈরি করেছেন?",
+    "statements": [],
+    "options": {
+      "a": "Chlorella",
+      "b": "Sargassum",
+      "c": "Pithophora",
+      "d": "Macrocystis"
+    },
+    "answer": "c",
+    "explanation": "গবেষকগণ Pithophora শৈবাল থেকে ন্যানোফিল্টার তৈরি করেছেন।"
+  },
+  {
+    "fact_id": "০৩",
+    "type": "single",
+    "question": "জলজ বাস্তুতন্ত্রের উৎপাদক হিসেবে পরিচিত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "ডায়াটম",
+      "b": "লাইকেন",
+      "c": "ছত্রাক",
+      "d": "মাশরুম"
+    },
+    "answer": "a",
+    "explanation": "ডায়াটম জলজ বাস্তুতন্ত্রের উৎপাদক।"
+  },
+  {
+    "fact_id": "০৪",
+    "type": "multiple_completion",
+    "question": "শৈবালের বৈশিষ্ট্য হলো—",
+    "statements": [
+      "i. স্বভোজী",
+      "ii. এককোষী হতে পারে",
+      "iii. বহুকোষী হতে পারে"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "শৈবাল হলো স্বভোজী এককোষী বা বহুকোষী জীব।"
+  },
+  {
+    "fact_id": "০৫",
+    "type": "single",
+    "question": "শ্যাওলাগুলোর (algae) অযৌন প্রজনন কিসের দ্বারা সম্পন্ন হয়?",
+    "statements": [],
+    "options": {
+      "a": "Gamete",
+      "b": "Spore",
+      "c": "Zygote",
+      "d": "Tuber"
+    },
+    "answer": "b",
+    "explanation": "শ্যাওলাগুলোর (algae) অযৌন প্রজনন Spore দ্বারা সম্পন্ন হয়।"
+  },
+  {
+    "fact_id": "০৬",
+    "type": "single",
+    "question": "\"ফ্ল্যাজেলাযুক্ত স্পোর\"-কে কী বলা হয়?",
+    "statements": [],
+    "options": {
+      "a": "Zoospore",
+      "b": "Aplanospore",
+      "c": "Hypnospore",
+      "d": "Autospore"
+    },
+    "answer": "a",
+    "explanation": "ফ্ল্যাজেলাযুক্ত স্পোরকে Zoospore বলা হয়।"
+  },
+  {
+    "fact_id": "০৭",
+    "type": "single",
+    "question": "অগ্নিশৈবাল (Fire Algae) নামে পরিচিত নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Chlorophyta",
+      "b": "Phaeophyta",
+      "c": "Rhodophyta",
+      "d": "Pyrrophyta"
+    },
+    "answer": "d",
+    "explanation": "Pyrrophyta অগ্নিশৈবাল (Fire Algae) নামে পরিচিত।"
+  },
+  {
+    "fact_id": "০৮",
+    "type": "multiple_completion",
+    "question": "বাদামি শৈবালের (Phaeophyta) সঞ্চিত খাদ্য হলো—",
+    "statements": [
+      "i. ম্যানিটল ও ল্যামিনারিন",
+      "ii. এলগিন",
+      "iii. ফ্লোরিডিয়ান স্টার্চ"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "বাদামি শৈবালের (Phaeophyta) সঞ্চিত খাদ্য হলো ম্যানিটল, ল্যামিনারিন ও এলগিন; ফ্লোরিডিয়ান স্টার্চ লোহিত শৈবালের সঞ্চিত খাদ্য।"
+  },
+  {
+    "fact_id": "০৯",
+    "type": "single",
+    "question": "শৈবাল বিষয়ে আলোচনা ও গবেষণা করাকে কী বলা হয়?",
+    "statements": [],
+    "options": {
+      "a": "মাইকোলজি",
+      "b": "ব্রায়োলজি",
+      "c": "ফাইকোলজি",
+      "d": "সাইটোলজি"
+    },
+    "answer": "c",
+    "explanation": "শৈবাল বিষয়ে আলোচনা ও গবেষণা করাকে ফাইকোলজি বলা হয়।"
+  },
+  {
+    "fact_id": "১০",
+    "type": "single",
+    "question": "যে শৈবাল পানির নিচে মাটির সাথে আবদ্ধ থাকে তাকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "এপিফাইট",
+      "b": "বেনথিক",
+      "c": "লিথোফাইট",
+      "d": "ফাইটোপ্ল্যাঙ্কটন"
+    },
+    "answer": "b",
+    "explanation": "যে শৈবাল পানির নিচে মাটির সাথে আবদ্ধ থাকে তাকে বেনথিক শৈবাল বলে।"
+  },
+  {
+    "fact_id": "১১",
+    "type": "multiple_completion",
+    "question": "Chlamydomonas শৈবালের বৈশিষ্ট্য হলো—",
+    "statements": [
+      "i. ফ্ল্যাজেলাযুক্ত",
+      "ii. সচল",
+      "iii. শাখান্বিত ফিলামেন্টযুক্ত"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "Chlamydomonas হলো ফ্ল্যাজেলাযুক্ত ও সচল শৈবাল; শাখান্বিত ফিলামেন্টযুক্ত শৈবাল হলো Chaetophora।"
+  },
+  {
+    "fact_id": "১২",
+    "type": "multiple_completion",
+    "question": "Chlorella শৈবালের বৈশিষ্ট্য হলো—",
+    "statements": [
+      "i. নিশ্চল",
+      "ii. সাইফোন আকৃতির",
+      "iii. ফ্ল্যাজেলাবিহীন"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "Chlorella হলো নিশ্চল ও ফ্ল্যাজেলাবিহীন শৈবাল; সাইফোন আকৃতির শৈবাল হলো Vaucheria।"
+  },
+  {
+    "fact_id": "১৩",
+    "type": "single",
+    "question": "শাখান্বিত ফিলামেন্টযুক্ত শৈবাল নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Chlorella",
+      "b": "Volvox",
+      "c": "Chlamydomonas",
+      "d": "Chaetophora"
+    },
+    "answer": "d",
+    "explanation": "Chaetophora হলো শাখান্বিত ফিলামেন্টযুক্ত শৈবাল।"
+  },
+  {
+    "fact_id": "১৪",
+    "type": "multiple_completion",
+    "question": "সামুদ্রিক শৈবাল Sargassum-এর দেহকে বাহ্যিকভাবে যে অংশের ন্যায় বিভক্ত করা যায়—",
+    "statements": [
+      "i. মূল",
+      "ii. কাণ্ড",
+      "iii. পাতা"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "Sargassum সামুদ্রিক শৈবালের দেহকে বাহ্যিকভাবে মূল, কাণ্ড ও পাতার ন্যায় অংশে বিভক্ত করা যায়।"
+  },
+  {
+    "fact_id": "১৫",
+    "type": "single",
+    "question": "নীল বর্ণের রঞ্জক পদার্থ কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "ফাইকোইরিথ্রিন",
+      "b": "ফিউকোজ্যান্থিন",
+      "c": "ফাইকোসায়ানিন",
+      "d": "ক্যারোটিনয়েড"
+    },
+    "answer": "c",
+    "explanation": "ফাইকোসায়ানিন হলো নীল বর্ণের রঞ্জক পদার্থ।"
+  },
+  {
+    "fact_id": "১৬",
+    "type": "single",
+    "question": "সিনোবিয়াম সংগঠন নিচের কোন শৈবালে দেখা যায়?",
+    "statements": [],
+    "options": {
+      "a": "Volvox",
+      "b": "Ulothrix",
+      "c": "Vaucheria",
+      "d": "Polysiphonia"
+    },
+    "answer": "a",
+    "explanation": "Volvox শৈবালে সিনোবিয়াম সংগঠন দেখা যায়।"
+  },
+  {
+    "fact_id": "১৭",
+    "type": "single",
+    "question": "লোহিত শৈবালের সঞ্চিত খাদ্য কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "প্যারামাইলন",
+      "b": "ফ্লোরিডিয়ান শ্বেতসার",
+      "c": "ম্যানিটল",
+      "d": "ভলিউটিন"
+    },
+    "answer": "b",
+    "explanation": "লোহিত শৈবালের সঞ্চিত খাদ্য হলো ফ্লোরিডিয়ান শ্বেতসার।"
+  },
+  {
+    "fact_id": "১৮",
+    "type": "single",
+    "question": "সাইফোন আকৃতির শৈবাল কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Chara",
+      "b": "Ulva",
+      "c": "Vaucheria",
+      "d": "Prasinocladus"
+    },
+    "answer": "c",
+    "explanation": "Vaucheria হলো সাইফোন আকৃতির শৈবাল।"
+  },
+  {
+    "fact_id": "১৯",
+    "type": "single",
+    "question": "নীলাভ-সবুজ শৈবালের দেহের যে অংশটি খণ্ডিত হয়ে সচল খণ্ড তৈরি হয় তাকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "হোল্ডফাস্ট",
+      "b": "পাইরিনয়েড",
+      "c": "ফ্রুস্টিউল",
+      "d": "ট্রাইকোম"
+    },
+    "answer": "d",
+    "explanation": "নীলাভ-সবুজ শৈবালের দেহের যে অংশটি খণ্ডিত হয়ে সচল খণ্ড তৈরি হয় তাকে ট্রাইকোম বলে।"
+  },
+  {
+    "fact_id": "২০",
+    "type": "multiple_completion",
+    "question": "শৈবাল ফিলামেন্টের হোল্ডফাস্ট কোষের বৈশিষ্ট্য হলো—",
+    "statements": [
+      "i. ফিলামেন্টের পাদদেশে অবস্থিত",
+      "ii. ক্লোরোপ্লাস্টসমৃদ্ধ ও সবুজ",
+      "iii. লম্বাকৃতির ও বর্ণহীন"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "শৈবাল ফিলামেন্টের পাদদেশে অবস্থিত লম্বাকৃতির বর্ণহীন কোষের নাম হোল্ডফাস্ট।"
+  },
+  {
+    "fact_id": "২১",
+    "type": "single",
+    "question": "সিনোবিয়াম বলতে কী বোঝায়?",
+    "statements": [],
+    "options": {
+      "a": "সচল কলোনি",
+      "b": "নিশ্চল রেণু",
+      "c": "সিলিকাময় প্রাচীর",
+      "d": "শাখান্বিত ফিলামেন্ট"
+    },
+    "answer": "a",
+    "explanation": "সিনোবিয়াম হলো শৈবালের সচল কলোনি।"
+  },
+  {
+    "fact_id": "২২",
+    "type": "multiple_completion",
+    "question": "শৈবালের অযৌন জনন সম্পন্ন হয়—",
+    "statements": [
+      "i. জুস্পোর ও অ্যাপ্লানোস্পোরের মাধ্যমে",
+      "ii. হিপনোস্পোর, অটোস্পোর ও অক্সোস্পোরের মাধ্যমে",
+      "iii. ব্যাসিডিওস্পোরের মাধ্যমে"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "শৈবালের অযৌন জনন জুস্পোর, অ্যাপ্লানোস্পোর, হিপনোস্পোর, অটোস্পোর ও অক্সোস্পোরের মাধ্যমে সম্পন্ন হয়; ব্যাসিডিওস্পোর Agaricus ছত্রাকের স্পোর।"
+  },
+  {
+    "fact_id": "২৩",
+    "type": "single",
+    "question": "কুঁড়ি সৃষ্টির মাধ্যমে অঙ্গজ জনন ঘটে কোন শৈবালে?",
+    "statements": [],
+    "options": {
+      "a": "Chara",
+      "b": "Oscillatoria",
+      "c": "Protosiphon",
+      "d": "Nostoc"
+    },
+    "answer": "c",
+    "explanation": "Protosiphon শৈবালে কুঁড়ি সৃষ্টির মাধ্যমে অঙ্গজ জনন ঘটে।"
+  },
+  {
+    "fact_id": "২৪",
+    "type": "single",
+    "question": "Bioluminescence-এর জন্য দায়ী নিচের কোন শৈবাল গোষ্ঠী?",
+    "statements": [],
+    "options": {
+      "a": "Phaeophyta",
+      "b": "Rhodophyta",
+      "c": "Chlorophyta",
+      "d": "Pyrrophyta"
+    },
+    "answer": "d",
+    "explanation": "Bioluminescence-এর জন্য দায়ী হলো Pyrrophyta।"
+  },
+  {
+    "fact_id": "২৫",
+    "type": "multiple_completion",
+    "question": "অ্যাপ্ল্যানোস্পোরের বৈশিষ্ট্য হলো—",
+    "statements": [
+      "i. স্থূল প্রাচীরবেষ্টিত",
+      "ii. ফ্ল্যাজেলাবিহীন",
+      "iii. নিশ্চল"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "c",
+    "explanation": "স্পোর ফ্ল্যাজেলাবিহীন ও নিশ্চল হলে তাকে অ্যাপ্ল্যানোস্পোর বলে; স্থূল প্রাচীরবেষ্টিত হলে তাকে হিপনোস্পোর বলে।"
+  },
+  {
+    "fact_id": "২৬",
+    "type": "single",
+    "question": "বিরূপ পরিবেশে অ্যাপ্ল্যানোস্পোর পুরু প্রাচীর বেষ্টিত হলে তাকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "অটোস্পোর",
+      "b": "হিপনোস্পোর",
+      "c": "অক্সোস্পোর",
+      "d": "জুস্পোর"
+    },
+    "answer": "b",
+    "explanation": "বিরূপ পরিবেশে অ্যাপ্ল্যানোস্পোর পুরু প্রাচীর বেষ্টিত হলে তাকে হিপনোস্পোর বলে।"
+  },
+  {
+    "fact_id": "২৭",
+    "type": "single",
+    "question": "উন্নত প্রকৃতির যৌন জনন কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "আইসোগ্যামি",
+      "b": "অ্যানাইসোগ্যামি",
+      "c": "প্লাজমোগ্যামি",
+      "d": "উগ্যামি"
+    },
+    "answer": "d",
+    "explanation": "উগ্যামি হলো উন্নত প্রকৃতির যৌন জনন।"
+  },
+  {
+    "fact_id": "২৮",
+    "type": "single",
+    "question": "খণ্ডায়নের মাধ্যমে জনন সম্পন্ন করে নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Oscillatoria",
+      "b": "Chlorella",
+      "c": "Chlamydomonas",
+      "d": "Protosiphon"
+    },
+    "answer": "a",
+    "explanation": "Oscillatoria খণ্ডায়নের মাধ্যমে জনন সম্পন্ন করে।"
+  },
+  {
+    "fact_id": "২৯",
+    "type": "single",
+    "question": "জনন কোষের ভিত্তিতে যৌন জনন কত প্রকার?",
+    "statements": [],
+    "options": {
+      "a": "দুই প্রকার",
+      "b": "তিন প্রকার",
+      "c": "চার প্রকার",
+      "d": "পাঁচ প্রকার"
+    },
+    "answer": "b",
+    "explanation": "জনন কোষের ভিত্তিতে যৌন জনন তিন প্রকার।"
+  },
+  {
+    "fact_id": "৩০",
+    "type": "single",
+    "question": "অ্যাগার-অ্যাগার পাওয়া যায় কোন শৈবাল থেকে?",
+    "statements": [],
+    "options": {
+      "a": "সবুজ শৈবাল",
+      "b": "বাদামি শৈবাল",
+      "c": "লোহিত শৈবাল",
+      "d": "সোনালি-হলুদ শৈবাল"
+    },
+    "answer": "c",
+    "explanation": "লোহিত শৈবালে অ্যাগার-অ্যাগার পাওয়া যায়।"
+  },
+  {
+    "fact_id": "৩১",
+    "type": "single",
+    "question": "Chlamydomonas-এর ক্লোরোপ্লাস্টের আকৃতি কেমন?",
+    "statements": [],
+    "options": {
+      "a": "পেয়ালাকৃতির",
+      "b": "গার্ডেলাকৃতির",
+      "c": "আংটি আকৃতির",
+      "d": "নাশপাতি আকৃতির"
+    },
+    "answer": "a",
+    "explanation": "Chlamydomonas-এর ক্লোরোপ্লাস্ট পেয়ালাকৃতির।"
+  },
+  {
+    "fact_id": "৩২",
+    "type": "single",
+    "question": "সবুজ শৈবালে খাদ্য হিসেবে কী সঞ্চিত থাকে?",
+    "statements": [],
+    "options": {
+      "a": "গ্লাইকোজেন",
+      "b": "ম্যানিটল",
+      "c": "প্যারামাইলন",
+      "d": "স্টার্চ"
+    },
+    "answer": "d",
+    "explanation": "সবুজ শৈবালে খাদ্য হিসেবে স্টার্চ সঞ্চিত থাকে।"
+  },
+  {
+    "fact_id": "৩৩",
+    "type": "single",
+    "question": "বহুকোষী ফিলামেন্টাস শৈবালের অঙ্গজ জনন কোন প্রক্রিয়ায় ঘটে?",
+    "statements": [],
+    "options": {
+      "a": "কুঁড়ি সৃষ্টি",
+      "b": "খণ্ডায়ন",
+      "c": "দ্বিভাজন",
+      "d": "টিউবার সৃষ্টি"
+    },
+    "answer": "b",
+    "explanation": "বহুকোষী ফিলামেন্টাস শৈবালের অঙ্গজ জনন খণ্ডায়ন প্রক্রিয়ায় ঘটে।"
+  },
+  {
+    "fact_id": "৩৪",
+    "type": "multiple_completion",
+    "question": "Nostoc শৈবালে পাওয়া যায়—",
+    "statements": [
+      "i. অ্যাকিনিটি",
+      "ii. হেটারোসিস্ট",
+      "iii. ব্যাসিডিয়াম"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "Nostoc-এ অ্যাকিনিটি এবং হেটারোসিস্ট পাওয়া যায়; ব্যাসিডিয়াম Agaricus ছত্রাকে থাকে।"
+  },
+  {
+    "fact_id": "৩৫",
+    "type": "single",
+    "question": "নিচের কোনটিতে হরমোগোনিয়া থাকে?",
+    "statements": [],
+    "options": {
+      "a": "Chlorella",
+      "b": "Ulothrix",
+      "c": "Oscillatoria",
+      "d": "Volvox"
+    },
+    "answer": "c",
+    "explanation": "Oscillatoria-তে হরমোগোনিয়া থাকে।"
+  },
+  {
+    "fact_id": "৩৬",
+    "type": "single",
+    "question": "সিনোসাইটিক শৈবালের উদাহরণ নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Volvox",
+      "b": "Ulothrix",
+      "c": "Chlorella",
+      "d": "Botrydium"
+    },
+    "answer": "d",
+    "explanation": "Botrydium হলো সিনোসাইটিক শৈবালের উদাহরণ।"
+  },
+  {
+    "fact_id": "৩৭",
+    "type": "single",
+    "question": "টিউবার সৃষ্টির মাধ্যমে অঙ্গজ জনন সম্পন্নকারী শৈবাল কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Protosiphon",
+      "b": "Chara",
+      "c": "Oscillatoria",
+      "d": "Ulva"
+    },
+    "answer": "b",
+    "explanation": "Chara হলো টিউবার সৃষ্টির মাধ্যমে অঙ্গজ জনন সম্পন্নকারী শৈবাল।"
+  },
+  {
+    "fact_id": "৩৮",
+    "type": "single",
+    "question": "প্যারামাইলন কোন শৈবালের সঞ্চিত খাদ্য?",
+    "statements": [],
+    "options": {
+      "a": "Phaeophyta",
+      "b": "Rhodophyta",
+      "c": "Pyrrhophyta",
+      "d": "Chlorophyta"
+    },
+    "answer": "c",
+    "explanation": "প্যারামাইলন হলো Pyrrhophyta শৈবালের সঞ্চিত খাদ্য।"
+  },
+  {
+    "fact_id": "৩৯",
+    "type": "single",
+    "question": "Chlorella-তে কোন প্রক্রিয়ার মাধ্যমে জনন দেখা যায়?",
+    "statements": [],
+    "options": {
+      "a": "অটোস্পোর সৃষ্টি",
+      "b": "টিউবার সৃষ্টি",
+      "c": "হরমোগোনিয়া সৃষ্টি",
+      "d": "খণ্ডায়ন"
+    },
+    "answer": "a",
+    "explanation": "Chlorella-তে অটোস্পোর সৃষ্টির মাধ্যমে জনন দেখা যায়।"
+  },
+  {
+    "fact_id": "৪০",
+    "type": "single",
+    "question": "Ulothrix-এর ম্যাক্রোচলরেণুতে কয়টি ফ্ল্যাজেলা থাকে?",
+    "statements": [],
+    "options": {
+      "a": "১টি",
+      "b": "২টি",
+      "c": "৩টি",
+      "d": "৪টি"
+    },
+    "answer": "d",
+    "explanation": "Ulothrix-এর ম্যাক্রোচলরেণুতে ৪টি ফ্ল্যাজেলা থাকে।"
+  },
+  {
+    "fact_id": "৪১",
+    "type": "single",
+    "question": "ট্রাইকোম খণ্ডিত হয়ে যে সচল খণ্ড তৈরি করে তাকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "সিনোবিয়াম",
+      "b": "হরমোগোনিয়াম",
+      "c": "হোল্ডফাস্ট",
+      "d": "হেটারোসিস্ট"
+    },
+    "answer": "b",
+    "explanation": "ট্রাইকোম খণ্ডিত হয়ে যে সচল খণ্ড তৈরি করে তাকে হরমোগোনিয়াম বলে।"
+  },
+  {
+    "fact_id": "৪২",
+    "type": "multiple_completion",
+    "question": "অটোস্পোরের বৈশিষ্ট্য হলো—",
+    "statements": [
+      "i. ফ্ল্যাজেলাযুক্ত ও সচল",
+      "ii. মাতৃকোষের অনুরূপ আকৃতিবিশিষ্ট",
+      "iii. অচল রেণু"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "c",
+    "explanation": "মাতৃকোষের অনুরূপ আকৃতিবিশিষ্ট অচল রেণুকে অটোস্পোর বলে।"
+  },
+  {
+    "fact_id": "৪৩",
+    "type": "multiple_completion",
+    "question": "জুস্পোরের বৈশিষ্ট্য হলো—",
+    "statements": [
+      "i. ফ্ল্যাজেলাবিশিষ্ট",
+      "ii. স্থূল প্রাচীরবেষ্টিত ও অচল",
+      "iii. সচল"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "স্পোর ফ্ল্যাজেলাবিশিষ্ট ও সচল হলে তাকে জুস্পোর বলা হয়।"
+  },
+  {
+    "fact_id": "৪৪",
+    "type": "multiple_completion",
+    "question": "অচল রেণু উৎপন্নকারী শৈবাল হলো—",
+    "statements": [
+      "i. Microspora",
+      "ii. Chlorella",
+      "iii. Oscillatoria"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "a",
+    "explanation": "Microspora ও Chlorella অচল রেণু উৎপন্ন করে।"
+  },
+  {
+    "fact_id": "৪৫",
+    "type": "single",
+    "question": "অটোস্পোর উৎপন্ন করে নিচের কোন শৈবালটি?",
+    "statements": [],
+    "options": {
+      "a": "Oscillatoria",
+      "b": "Sargassum",
+      "c": "Vaucheria",
+      "d": "Chlorella"
+    },
+    "answer": "d",
+    "explanation": "Chlorella অটোস্পোর উৎপন্ন করে।"
+  },
+  {
+    "fact_id": "৪৬",
+    "type": "single",
+    "question": "পাথরের গায়ে জন্মানো শৈবালকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "বেনথিক",
+      "b": "এপিফাইট",
+      "c": "লিথোফাইট",
+      "d": "ফাইটোপ্ল্যাঙ্কটন"
+    },
+    "answer": "c",
+    "explanation": "পাথরের গায়ে জন্মানো শৈবালকে লিথোফাইট বলে।"
+  },
+  {
+    "fact_id": "৪৭",
+    "type": "single",
+    "question": "নিচের কোন স্পোরে স্থূল প্রাচীর বিদ্যমান?",
+    "statements": [],
+    "options": {
+      "a": "হিপনোস্পোর",
+      "b": "জুস্পোর",
+      "c": "অটোস্পোর",
+      "d": "অক্সোস্পোর"
+    },
+    "answer": "a",
+    "explanation": "হিপনোস্পোরে স্থূল প্রাচীর বিদ্যমান থাকে।"
+  },
+  {
+    "fact_id": "৪৮",
+    "type": "single",
+    "question": "পৃথিবীর সালোকসংশ্লেষণের সিংহভাগ কিসের দ্বারা সংঘটিত হয়?",
+    "statements": [],
+    "options": {
+      "a": "ছত্রাক",
+      "b": "শৈবাল",
+      "c": "মস",
+      "d": "লাইকেন"
+    },
+    "answer": "b",
+    "explanation": "পৃথিবীর সালোকসংশ্লেষণের সিংহভাগ শৈবাল দ্বারা হয়।"
+  },
+  {
+    "fact_id": "৪৯",
+    "type": "single",
+    "question": "Red tide সৃষ্টি করে নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Navicula",
+      "b": "Volvox",
+      "c": "Pithophora",
+      "d": "Gymnodinium"
+    },
+    "answer": "d",
+    "explanation": "Gymnodinium শৈবাল Red tide সৃষ্টি করে।"
+  },
+  {
+    "fact_id": "৫০",
+    "type": "single",
+    "question": "এককোষী নিশ্চল শৈবাল নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Chlamydomonas",
+      "b": "Volvox",
+      "c": "Chlorella",
+      "d": "Ulothrix"
+    },
+    "answer": "c",
+    "explanation": "Chlorella হলো এককোষী নিশ্চল শৈবাল।"
+  },
+  {
+    "fact_id": "৫১",
+    "type": "single",
+    "question": "পাতা সদৃশ শৈবাল কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Ulva",
+      "b": "Chara",
+      "c": "Vaucheria",
+      "d": "Botrydium"
+    },
+    "answer": "a",
+    "explanation": "Ulva হলো পাতা সদৃশ শৈবাল।"
+  },
+  {
+    "fact_id": "৫২",
+    "type": "single",
+    "question": "নিচের কোনটি লোহিত শৈবাল?",
+    "statements": [],
+    "options": {
+      "a": "Sargassum",
+      "b": "Polysiphonia",
+      "c": "Macrocystis",
+      "d": "Ulothrix"
+    },
+    "answer": "b",
+    "explanation": "Polysiphonia হলো একটি লোহিত শৈবাল।"
+  },
+  {
+    "fact_id": "৫৩",
+    "type": "single",
+    "question": "কেল্প ফরেস্ট গঠনকারী শৈবাল কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Polysiphonia",
+      "b": "Pithophora",
+      "c": "Gymnodinium",
+      "d": "Macrocystis"
+    },
+    "answer": "d",
+    "explanation": "Macrocystis হলো কেল্প ফরেস্ট গঠনকারী শৈবাল।"
+  },
+  {
+    "fact_id": "৫৪",
+    "type": "single",
+    "question": "ডেনড্রয়েড গঠন বিশিষ্ট শৈবাল কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Chaetophora",
+      "b": "Protosiphon",
+      "c": "Prasinocladus",
+      "d": "Microspora"
+    },
+    "answer": "c",
+    "explanation": "Prasinocladus হলো ডেনড্রয়েড গঠন বিশিষ্ট শৈবাল।"
+  },
+  {
+    "fact_id": "৫৫",
+    "type": "single",
+    "question": "একটি পূর্ণাঙ্গ ডায়াটমের সিলিকাময় কোষপ্রাচীরকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "ফ্রুস্টিউল",
+      "b": "হোল্ডফাস্ট",
+      "c": "ট্রাইকোম",
+      "d": "পাইরিনয়েড"
+    },
+    "answer": "a",
+    "explanation": "একটি পূর্ণাঙ্গ ডায়াটমের সিলিকাময় কোষপ্রাচীরকে ফ্রুস্টিউল বলে।"
+  },
+  {
+    "fact_id": "৫৬",
+    "type": "single",
+    "question": "শৈবালের লাল বর্ণের জন্য দায়ী রঞ্জক পদার্থ কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "ফাইকোসায়ানিন",
+      "b": "ফাইকোইরিথ্রিন",
+      "c": "ফিউকোজ্যান্থিন",
+      "d": "ক্লোরোফিল"
+    },
+    "answer": "b",
+    "explanation": "শৈবালের লাল বর্ণের জন্য দায়ী পদার্থ হলো ফাইকোইরিথ্রিন।"
+  },
+  {
+    "fact_id": "৫৭",
+    "type": "single",
+    "question": "শৈবালের বাদামী বর্ণের জন্য দায়ী রঞ্জক পদার্থ কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "ফাইকোইরিথ্রিন",
+      "b": "ফাইকোসায়ানিন",
+      "c": "পাইরিনয়েড",
+      "d": "ফিউকোজ্যান্থিন"
+    },
+    "answer": "d",
+    "explanation": "শৈবালের বাদামী বর্ণের জন্য দায়ী পদার্থ হলো ফিউকোজ্যান্থিন।"
+  },
+  {
+    "fact_id": "৫৮",
+    "type": "single",
+    "question": "লাল বর্ণের শৈবালের সঞ্চিত খাদ্য কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "ম্যানিটল",
+      "b": "ল্যামিনারিন",
+      "c": "ফ্লোরিডিয়ান স্টার্চ",
+      "d": "প্যারামাইলন"
+    },
+    "answer": "c",
+    "explanation": "লাল বর্ণের শৈবালের সঞ্চিত খাদ্য হলো ফ্লোরিডিয়ান স্টার্চ।"
+  },
+  {
+    "fact_id": "৫৯",
+    "type": "single",
+    "question": "হরমোগোনিয়া দ্বারা অঙ্গজ জনন ঘটায় নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "Nostoc",
+      "b": "Chara",
+      "c": "Protosiphon",
+      "d": "Chlorella"
+    },
+    "answer": "a",
+    "explanation": "Nostoc হরমোগোনিয়া দ্বারা অঙ্গজ জনন ঘটায়।"
+  },
+  {
+    "fact_id": "৬০",
+    "type": "single",
+    "question": "পামেলা দশা নিচের কোন শৈবালে দেখা যায়?",
+    "statements": [],
+    "options": {
+      "a": "Oscillatoria",
+      "b": "Chlamydomonas",
+      "c": "Sargassum",
+      "d": "Polysiphonia"
+    },
+    "answer": "b",
+    "explanation": "Chlamydomonas শৈবালে পামেলা দশা দেখা যায়।"
+  },
+  {
+    "fact_id": "৬১",
+    "type": "multiple_completion",
+    "question": "Chara শৈবালের দেহে উপস্থিত—",
+    "statements": [
+      "i. পর্ব",
+      "ii. ফ্রুস্টিউল",
+      "iii. মধ্যপর্ব"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "Chara হলো পর্ব ও মধ্যপর্ববিশিষ্ট শৈবাল; ফ্রুস্টিউল হলো ডায়াটমের সিলিকাময় কোষপ্রাচীর।"
+  },
+  {
+    "fact_id": "৬২",
+    "type": "multiple_completion",
+    "question": "আইসোগ্যামি লক্ষ্য করা যায়—",
+    "statements": [
+      "i. Chlamydomonas-এ",
+      "ii. Ulothrix-এ",
+      "iii. Spirogyra-তে"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "Chlamydomonas, Ulothrix এবং Spirogyra শৈবালে আইসোগ্যামি লক্ষ্য করা যায়।"
+  },
+  {
+    "fact_id": "৬৩",
+    "type": "single",
+    "question": "অন্য শৈবালের দেহের উপর আশ্রয় গ্রহণকারী শৈবালকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "লিথোফাইট",
+      "b": "বেনথিক",
+      "c": "এপিফাইট",
+      "d": "থ্যালোফাইট"
+    },
+    "answer": "c",
+    "explanation": "অন্য শৈবালের দেহের উপর আশ্রয় গ্রহণকারী শৈবালকে এপিফাইট বলে।"
+  },
+  {
+    "fact_id": "৬৪",
+    "type": "single",
+    "question": "Achinete (অ্যাকাইনিটি) এক ধরনের কী?",
+    "statements": [],
+    "options": {
+      "a": "রেস্টিং স্পোর",
+      "b": "ফ্ল্যাজেলাযুক্ত স্পোর",
+      "c": "যৌন স্পোর",
+      "d": "গ্যামিট"
+    },
+    "answer": "a",
+    "explanation": "Achinete (অ্যাকাইনিটি) হলো এক ধরনের রেস্টিং স্পোর।"
+  },
+  {
+    "fact_id": "৬৫",
+    "type": "single",
+    "question": "Ulothrix শৈবালের ক্লোরোপ্লাস্টের আকৃতি কেমন?",
+    "statements": [],
+    "options": {
+      "a": "পেয়ালাকৃতির",
+      "b": "নাশপাতি আকৃতির",
+      "c": "সাইফোন আকৃতির",
+      "d": "গার্ডেলাকৃতির"
+    },
+    "answer": "d",
+    "explanation": "Ulothrix শৈবালের ক্লোরোপ্লাস্টের আকৃতি গার্ডেলাকৃতির।"
+  },
+  {
+    "fact_id": "৬৬",
+    "type": "single",
+    "question": "Ulothrix-এর অঙ্গজ বংশবৃদ্ধি কিসের দ্বারা হয়ে থাকে?",
+    "statements": [],
+    "options": {
+      "a": "কুঁড়ি সৃষ্টি",
+      "b": "টিউবার সৃষ্টি",
+      "c": "খণ্ডায়ন",
+      "d": "দ্বিভাজন"
+    },
+    "answer": "c",
+    "explanation": "Ulothrix-এর অঙ্গজ বংশবৃদ্ধি খণ্ডায়ন দ্বারা হয়ে থাকে।"
+  },
+  {
+    "fact_id": "৬৭",
+    "type": "single",
+    "question": "Ulothrix-এর অযৌন জনন নিচের কোনটির মাধ্যমে সম্পন্ন হয়?",
+    "statements": [],
+    "options": {
+      "a": "ব্যাসিডিওস্পোর",
+      "b": "অ্যাপ্লানোস্পোর",
+      "c": "কনিডিয়া",
+      "d": "অয়ডিয়া"
+    },
+    "answer": "b",
+    "explanation": "Ulothrix-এর অযৌন জনন অ্যাপ্লানোস্পোরের মাধ্যমে সম্পন্ন হয়।"
+  },
+  {
+    "fact_id": "৬৮",
+    "type": "single",
+    "question": "জুস্পোরের আকৃতি কেমন?",
+    "statements": [],
+    "options": {
+      "a": "নাশপাতি আকৃতির",
+      "b": "পেয়ালাকৃতির",
+      "c": "আংটি আকৃতির",
+      "d": "মুগুর আকৃতির"
+    },
+    "answer": "a",
+    "explanation": "জুস্পোর নাশপাতি আকৃতির হয়ে থাকে।"
+  },
+  {
+    "fact_id": "৬৯",
+    "type": "single",
+    "question": "প্রতিকূল পরিবেশে জুস্পোরগুলো চারদিকে প্রাচীর গঠন করে কোনটিতে পরিণত হয়?",
+    "statements": [],
+    "options": {
+      "a": "অটোস্পোর",
+      "b": "অক্সোস্পোর",
+      "c": "ব্যাসিডিওস্পোর",
+      "d": "অ্যাপ্ল্যানোস্পোর"
+    },
+    "answer": "d",
+    "explanation": "প্রতিকূল পরিবেশে জুস্পোরগুলো চারদিকে প্রাচীর গঠন করে অ্যাপ্ল্যানোস্পোরে পরিণত হয়।"
+  },
+  {
+    "fact_id": "৭০",
+    "type": "single",
+    "question": "আংটি আকৃতির ক্লোরোপ্লাস্ট নিচের কোন শৈবালে পাওয়া যায়?",
+    "statements": [],
+    "options": {
+      "a": "Chlamydomonas",
+      "b": "Spirogyra",
+      "c": "Ulothrix",
+      "d": "Chlorella"
+    },
+    "answer": "c",
+    "explanation": "Ulothrix-এ আংটি আকৃতির ক্লোরোপ্লাস্ট পাওয়া যায়।"
+  },
+  {
+    "fact_id": "৭১",
+    "type": "single",
+    "question": "নিচের কোন শৈবালটির ক্লোরোপ্লাস্টে পাইরিনয়েড থাকে?",
+    "statements": [],
+    "options": {
+      "a": "Nostoc",
+      "b": "Ulothrix",
+      "c": "Oscillatoria",
+      "d": "Polysiphonia"
+    },
+    "answer": "b",
+    "explanation": "Ulothrix-এর ক্লোরোপ্লাস্টে পাইরিনয়েড থাকে।"
+  },
+  {
+    "fact_id": "৭২",
+    "type": "single",
+    "question": "Ulothrix-এর যৌন মিলন কোন প্রকৃতির?",
+    "statements": [],
+    "options": {
+      "a": "আইসোগ্যামাস",
+      "b": "অ্যানাইসোগ্যামাস",
+      "c": "উগ্যামাস",
+      "d": "হলোকার্পিক"
+    },
+    "answer": "a",
+    "explanation": "Ulothrix-এর যৌন মিলন আইসোগ্যামাস প্রকৃতির।"
+  },
+  {
+    "fact_id": "৭৩",
+    "type": "single",
+    "question": "দুটি গ্যামিট মিলনের মাধ্যমে সৃষ্ট ডিপ্লয়েড জাইগোটের ফ্ল্যাজেলার সংখ্যা কয়টি?",
+    "statements": [],
+    "options": {
+      "a": "১টি",
+      "b": "২টি",
+      "c": "৪টি",
+      "d": "৮টি"
+    },
+    "answer": "c",
+    "explanation": "দুটি গ্যামিট মিলনের মাধ্যমে সৃষ্ট ডিপ্লয়েড জাইগোটের ফ্ল্যাজেলার সংখ্যা ৪টি।"
+  },
+  {
+    "fact_id": "৭৪",
+    "type": "single",
+    "question": "Ulothrix-এর জীবনচক্র কোন ধরনের?",
+    "statements": [],
+    "options": {
+      "a": "ডিপ্লোন্টিক (Diplontic)",
+      "b": "হ্যাপ্লো-ডিপ্লোন্টিক (Haplo-diplontic)",
+      "c": "ডিপ্লোবায়োন্টিক (Diplobiontic)",
+      "d": "হ্যাপ্লোন্টিক (Haplontic)"
+    },
+    "answer": "d",
+    "explanation": "Ulothrix-এর জীবনচক্র হ্যাপ্লোন্টিক (Haplontic) ধরনের।"
+  },
+  {
+    "fact_id": "৭৫",
+    "type": "single",
+    "question": "শুষ্কতা থেকে রক্ষা পাওয়ার জন্য Ulothrix-এর বিশেষ অবস্থাকে কী বলা হয়?",
+    "statements": [],
+    "options": {
+      "a": "সিনোবিয়াম অবস্থা",
+      "b": "পামেলা অবস্থা",
+      "c": "হলোকার্পিক অবস্থা",
+      "d": "ডাইক্যারিওটিক অবস্থা"
+    },
+    "answer": "b",
+    "explanation": "শুষ্কতা থেকে রক্ষা পাওয়ার জন্য Ulothrix-এর বিশেষ অবস্থাকে পামেলা অবস্থা বলা হয়।"
+  },
+  {
+    "fact_id": "৭৬",
+    "type": "single",
+    "question": "শ্বেতসারের আবরণী বেষ্টিত ক্ষুদ্র প্রোটিন দানাকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "পাইরিনয়েড",
+      "b": "ফ্রুস্টিউল",
+      "c": "লোমোজোম",
+      "d": "রাইজোমর্ফ"
+    },
+    "answer": "a",
+    "explanation": "শ্বেতসারের আবরণী বেষ্টিত ক্ষুদ্র প্রোটিন দানাকে পাইরিনয়েড বলে।"
+  },
+  {
+    "fact_id": "৭৭",
+    "type": "multiple_completion",
+    "question": "Ulothrix-এ উপস্থিত রঞ্জক পদার্থ হলো—",
+    "statements": [
+      "i. ক্লোরোফিল A",
+      "ii. ক্লোরোফিল B",
+      "iii. ক্যারোটিনয়েড"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "d",
+    "explanation": "Ulothrix-এ ক্লোরোফিল A, ক্লোরোফিল B এবং ক্যারোটিনয়েড উপস্থিত থাকে।"
+  },
+  {
+    "fact_id": "৭৮",
+    "type": "single",
+    "question": "বাংলাদেশে এন্ডেমিক শৈবাল কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "C. islandica",
+      "b": "E. miniatum",
+      "c": "U. simplex",
+      "d": "G. fujikuroi"
+    },
+    "answer": "c",
+    "explanation": "বাংলাদেশে এন্ডেমিক শৈবাল হলো U. simplex।"
+  },
+  {
+    "fact_id": "৭৯",
+    "type": "single",
+    "question": "নিচের কোনটিকে Second generation biofuel বলা হয়?",
+    "statements": [],
+    "options": {
+      "a": "ছত্রাক",
+      "b": "শৈবাল",
+      "c": "লাইকেন",
+      "d": "মাশরুম"
+    },
+    "answer": "b",
+    "explanation": "শৈবাল হলো Second generation biofuel।"
+  },
+  {
+    "fact_id": "৮০",
+    "type": "multiple_completion",
+    "question": "ছত্রাকের বৈশিষ্ট্য হলো—",
+    "statements": [
+      "i. কোষপ্রাচীর সেলুলোজ নির্মিত",
+      "ii. সুকেন্দ্রিক কোষ ও জননাঙ্গ এককোষী",
+      "iii. ক্লোরোফিলবিহীন ও সালোকসংশ্লেষণে অক্ষম"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "c",
+    "explanation": "ছত্রাক ক্লোরোফিলবিহীন, সালোকসংশ্লেষণে অক্ষম, সুকেন্দ্রিক কোষবিশিষ্ট, জননাঙ্গ এককোষী এবং এদের কোষপ্রাচীর কাইটিন নির্মিত।"
+  },
+  {
+    "fact_id": "৮১",
+    "type": "single",
+    "question": "পরজীবী ছত্রাক যে বিশেষ হাইফার মাধ্যমে পোষক দেহ থেকে খাদ্য শোষণ করে তাকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "হস্টোরিয়াম",
+      "b": "রাইজোমর্ফ",
+      "c": "ব্যাসিডিয়াম",
+      "d": "গ্যামিট্যান্জিয়াম"
+    },
+    "answer": "a",
+    "explanation": "পরজীবী ছত্রাকের খাদ্য শোষণকারী বিশেষ হাইফা বা চোষক অঙ্গকে হস্টোরিয়াম বলে।"
+  },
+  {
+    "fact_id": "৮২",
+    "type": "single",
+    "question": "বর্ণাধার নেই এমন উদ্ভিদ নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "শৈবাল",
+      "b": "ডায়াটম",
+      "c": "মস",
+      "d": "ছত্রাক"
+    },
+    "answer": "d",
+    "explanation": "ছত্রাক হলো বর্ণাধারবিহীন উদ্ভিদ।"
+  },
+  {
+    "fact_id": "৮৩",
+    "type": "multiple_completion",
+    "question": "ছত্রাকের সঞ্চিত খাদ্য হলো—",
+    "statements": [
+      "i. স্টার্চ",
+      "ii. গ্লাইকোজেন",
+      "iii. তৈল বিন্দু"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "c",
+    "explanation": "ছত্রাকের সঞ্চিত খাদ্য হলো গ্লাইকোজেন ও তৈল বিন্দু; স্টার্চ সবুজ শৈবালের সঞ্চিত খাদ্য।"
+  },
+  {
+    "fact_id": "৮৪",
+    "type": "single",
+    "question": "অ্যাগারিকাসের জনন দেহকে কী বলা হয়?",
+    "statements": [],
+    "options": {
+      "a": "মাইসেলিয়াম",
+      "b": "ফ্রুটবডি",
+      "c": "হস্টোরিয়াম",
+      "d": "রাইজোমর্ফ"
+    },
+    "answer": "b",
+    "explanation": "অ্যাগারিকাসের জনন দেহ হলো ফ্রুটবডি।"
+  },
+  {
+    "fact_id": "৮৫",
+    "type": "single",
+    "question": "ছত্রাক সম্বন্ধে অধ্যায়ন ও গবেষণা করাকে কী বলা হয়?",
+    "statements": [],
+    "options": {
+      "a": "মাইকোলজি",
+      "b": "ফাইকোলজি",
+      "c": "ব্যাকটেরিওলজি",
+      "d": "ভাইরোলজি"
+    },
+    "answer": "a",
+    "explanation": "ছত্রাক সম্বন্ধে স্টাডি করাকে মাইকোলজি বলা হয়।"
+  },
+  {
+    "fact_id": "৮৬",
+    "type": "single",
+    "question": "মারগুলিস কিংডম ফানজাইকে কয়টি ফাইলামে বিভক্ত করেন?",
+    "statements": [],
+    "options": {
+      "a": "২টি",
+      "b": "৩টি",
+      "c": "৪টি",
+      "d": "৫টি"
+    },
+    "answer": "d",
+    "explanation": "মারগুলিস কিংডম ফানজাইকে ৫টি ফাইলামে বিভক্ত করেন।"
+  },
+  {
+    "fact_id": "৮৭",
+    "type": "single",
+    "question": "পৃথিবীর সবচেয়ে বড় ছত্রাক কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "স্টোন মাশরুম",
+      "b": "রাস্ট ছত্রাক",
+      "c": "মধু ছত্রাক",
+      "d": "জাইগোট ছত্রাক"
+    },
+    "answer": "c",
+    "explanation": "পৃথিবীর সবচেয়ে বড় ছত্রাক হলো মধু ছত্রাক।"
+  },
+  {
+    "fact_id": "৮৮",
+    "type": "single",
+    "question": "উচ্চশ্রেণির ছত্রাকে শক্ত রশির মতো গঠন সৃষ্টিকারী মাইসেলিয়ামকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "হস্টোরিয়াম",
+      "b": "রাইজোমর্ফ",
+      "c": "লোমোজোম",
+      "d": "সিনোসাইট"
+    },
+    "answer": "b",
+    "explanation": "উচ্চশ্রেণির ছত্রাকে শক্ত রশির মতো গঠন সৃষ্টিকারী মাইসেলিয়ামকে রাইজোমর্ফ বলে।"
+  },
+  {
+    "fact_id": "৮৯",
+    "type": "single",
+    "question": "যে ছত্রাকের দৈহিক ও জনন অঙ্গের মধ্যে কোনো পার্থক্য থাকে না তাকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "হলোকার্পিক",
+      "b": "ইউকার্পিক",
+      "c": "সিনোসাইটিক",
+      "d": "ডাইক্যারিওটিক"
+    },
+    "answer": "a",
+    "explanation": "যে ছত্রাকের দৈহিক ও জনন অঙ্গের মধ্যে কোনো পার্থক্য থাকে না তাকে হলোকার্পিক বলে।"
+  },
+  {
+    "fact_id": "৯০",
+    "type": "single",
+    "question": "দ্বিভাজন প্রক্রিয়া নিচের কোন ছত্রাকে লক্ষ্য করা যায়?",
+    "statements": [],
+    "options": {
+      "a": "Agaricus",
+      "b": "Penicillium",
+      "c": "Aspergillus",
+      "d": "Saccharomyces"
+    },
+    "answer": "d",
+    "explanation": "Saccharomyces ছত্রাকে দ্বিভাজন প্রক্রিয়া লক্ষ্য করা যায়।"
+  },
+  {
+    "fact_id": "৯১",
+    "type": "single",
+    "question": "ছত্রাকের অযৌন জননের প্রধান প্রক্রিয়া কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "খণ্ডায়ন",
+      "b": "দ্বিভাজন",
+      "c": "স্পোর উৎপাদন",
+      "d": "প্লাজমোগ্যামি"
+    },
+    "answer": "c",
+    "explanation": "ছত্রাকের অযৌন জননের প্রধান প্রক্রিয়া হলো স্পোর উৎপাদন।"
+  },
+  {
+    "fact_id": "৯২",
+    "type": "single",
+    "question": "ছত্রাকের স্পোর উৎপাদন অঙ্গকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "গ্যামিট্যান্জিয়াম",
+      "b": "স্পোরাঞ্জিয়া",
+      "c": "হস্টোরিয়াম",
+      "d": "পাইলিয়াস"
+    },
+    "answer": "b",
+    "explanation": "ছত্রাকের স্পোর উৎপাদন অঙ্গকে স্পোরাঞ্জিয়া বলে।"
+  },
+  {
+    "fact_id": "৯৩",
+    "type": "single",
+    "question": "স্পোরাঞ্জিয়ামের ভেতরে কী উৎপন্ন হয়?",
+    "statements": [],
+    "options": {
+      "a": "স্পোরাঞ্জিওস্পোর",
+      "b": "কনিডিয়া",
+      "c": "ব্যাসিডিওস্পোর",
+      "d": "অয়ডিয়া"
+    },
+    "answer": "a",
+    "explanation": "স্পোরাঞ্জিয়ামের ভেতরে স্পোরাঞ্জিওস্পোর উৎপন্ন হয়।"
+  },
+  {
+    "fact_id": "৯৪",
+    "type": "single",
+    "question": "হাইফার মাথায় স্পোর উৎপন্ন হলে তাকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "স্পোরাঞ্জিওস্পোর",
+      "b": "জুস্পোর",
+      "c": "হিপনোস্পোর",
+      "d": "কনিডিয়া"
+    },
+    "answer": "d",
+    "explanation": "হাইফার মাথায় স্পোর উৎপন্ন হলে তাকে কনিডিয়া বলে।"
+  },
+  {
+    "fact_id": "৯৫",
+    "type": "single",
+    "question": "ছত্রাকের জননাঙ্গকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "স্পোরাঞ্জিয়াম",
+      "b": "হস্টোরিয়াম",
+      "c": "গ্যামিট্যান্জিয়াম",
+      "d": "রাইজোমর্ফ"
+    },
+    "answer": "c",
+    "explanation": "ছত্রাকের জননাঙ্গকে গ্যামিট্যান্জিয়াম বলে।"
+  },
+  {
+    "fact_id": "৯৬",
+    "type": "single",
+    "question": "পুং ও স্ত্রী গ্যামিট একই রকম হলে তাকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "আইসোগ্যামিট",
+      "b": "অ্যানাইসোগ্যামিট",
+      "c": "হেটারোগ্যামিট",
+      "d": "উগ্যামিট"
+    },
+    "answer": "a",
+    "explanation": "পুং ও স্ত্রী গ্যামিট একই রকম হলে তাকে আইসোগ্যামিট বলে।"
+  },
+  {
+    "fact_id": "৯৭",
+    "type": "single",
+    "question": "বহুকোষী ছত্রাকের দেহ কিসের দ্বারা গঠিত?",
+    "statements": [],
+    "options": {
+      "a": "ট্রাইকোম",
+      "b": "হাইফি",
+      "c": "রাইজয়েড",
+      "d": "হোল্ডফাস্ট"
+    },
+    "answer": "b",
+    "explanation": "বহুকোষী ছত্রাকের দেহ হাইফি দ্বারা গঠিত।"
+  },
+  {
+    "fact_id": "৯৮",
+    "type": "single",
+    "question": "Coenocytic মাইসেলিয়াম নিচের কোন ছত্রাকে থাকে?",
+    "statements": [],
+    "options": {
+      "a": "Agaricus",
+      "b": "Penicillium",
+      "c": "Saccharomyces",
+      "d": "Saprolegnia"
+    },
+    "answer": "d",
+    "explanation": "Saprolegnia ছত্রাকে Coenocytic মাইসেলিয়াম থাকে।"
+  },
+  {
+    "fact_id": "৯৯",
+    "type": "single",
+    "question": "মুগুর আকৃতির আণুবীক্ষণিক জনন অঙ্গ ব্যাসিডিয়াম কোনটিতে থাকে?",
+    "statements": [],
+    "options": {
+      "a": "Penicillium",
+      "b": "Saprolegnia",
+      "c": "Agaricus",
+      "d": "Saccharomyces"
+    },
+    "answer": "c",
+    "explanation": "Agaricus-এ মুগুর আকৃতির আণুবীক্ষণিক জনন অঙ্গ ব্যাসিডিয়াম থাকে।"
+  },
+  {
+    "fact_id": "১০০",
+    "type": "single",
+    "question": "ছত্রাকের হাইফি জট পাকানো অবস্থাকে কী বলে?",
+    "statements": [],
+    "options": {
+      "a": "মাইসেলিয়াম",
+      "b": "ব্যাসিডিওকার্প",
+      "c": "হস্টোরিয়াম",
+      "d": "লোমোজোম"
+    },
+    "answer": "a",
+    "explanation": "ছত্রাকের জট পাকানোর অবস্থাকে মাইসেলিয়াম বলে।"
+  },
+  {
+    "fact_id": "১০১",
+    "type": "multiple_completion",
+    "question": "সিনোসাইট মাইসেলিয়ামের বৈশিষ্ট্য হলো—",
+    "statements": [
+      "i. প্রস্থপ্রাচীরবিহীন",
+      "ii. সালোকসংশ্লেষণে সক্ষম",
+      "iii. বহুনিউক্লিয়াসযুক্ত"
+    ],
+    "options": {
+      "a": "i ও ii",
+      "b": "i ও iii",
+      "c": "ii ও iii",
+      "d": "i, ii ও iii"
+    },
+    "answer": "b",
+    "explanation": "প্রস্থপ্রাচীরবিহীন বহুনিউক্লিয়াসযুক্ত ছত্রাকের মাইসেলিয়ামকে সিনোসাইট বলে।"
+  },
+  {
+    "fact_id": "১০২",
+    "type": "single",
+    "question": "ছত্রাকের যৌন জনন প্রক্রিয়া নিচের কোনটি?",
+    "statements": [],
+    "options": {
+      "a": "কোরকোদগম",
+      "b": "খণ্ডায়ন",
+      "c": "দ্বিভাজন",
+      "d": "প্লাজমোগ্যামি"
+    },
+    "answer": "d",
+    "explanation": "প্লাজমোগ্যামি হলো ছত্রাকের যৌন জনন প্রক্রিয়া।"
+  }
+]

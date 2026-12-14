@@ -1,0 +1,6072 @@
+{
+ "chapter_id": "botany_rapid_review",
+ "chapter_title": "Rapid Review",
+ "paper": "উদ্ভিদবিজ্ঞান",
+ "reference_book": "",
+ "facts": [
+  {
+   "fact_id": "R1.01",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "কোষঝিল্লি → প্লাজমা মেমব্রেন/ প্লাজমালেমা/ সাইটোমেমব্রেন/ বায়োমেমব্রেন",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "কোষঝিল্লি",
+    "প্লাজমা মেমব্রেন/ প্লাজমালেমা/ সাইটোমেমব্রেন/ বায়োমেমব্রেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.02",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "প্রোটোপ্লাজম → জীবনের ভৌত ভিত্তি",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "প্রোটোপ্লাজম",
+    "জীবনের ভৌত ভিত্তি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.03",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "সাইটোপ্লাজমীয় মাতৃকা → ভিত্তি পদার্থ/ হায়ালোপ্লাজম/ সাইটোসোল",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "সাইটোপ্লাজমীয় মাতৃকা",
+    "ভিত্তি পদার্থ/ হায়ালোপ্লাজম/ সাইটোসোল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.04",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "গলগি বডি → গলগি যন্ত্র/ ডিকটায়োসোম/ লাইপোকন্ড্রিয়া/ ইডিওসোম/ কোষের ট্রাফিক পুলিশ/ কার্বোহাইড্রেট ফ্যাক্টরি/ প্যাকেজিং সেন্টার",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "গলগি বডি",
+    "গলগি যন্ত্র/ ডিকটায়োসোম/ লাইপোকন্ড্রিয়া/ ইডিওসোম/ কোষের ট্রাফিক পুলিশ/ কার্বোহাইড্রেট ফ্যাক্টরি/ প্যাকেজিং সেন্টার"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.05",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "মাইটোকন্ড্রিয়া → 'পাওয়ার হাউস' বা শক্তিঘর/ Biological Power House",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "মাইটোকন্ড্রিয়া",
+    "'পাওয়ার হাউস' বা শক্তিঘর/ Biological Power House"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.06",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "লোয়ার ক্রিপ্টোগ্যামস → শৈবাল ও ছত্রাক",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "লোয়ার ক্রিপ্টোগ্যামস",
+    "শৈবাল ও ছত্রাক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.07",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "রাইবোসোম → প্রোটিন ফ্যাক্টরি",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "রাইবোসোম",
+    "প্রোটিন ফ্যাক্টরি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.08",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "এন্ডোপ্লাজমিক রেটিকুলাম → কোষের পরিবহনতন্ত্র / আর্গেস্টোপ্লাজম",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "এন্ডোপ্লাজমিক রেটিকুলাম",
+    "কোষের পরিবহনতন্ত্র / আর্গেস্টোপ্লাজম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.09",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "নিউক্লিয়াস → কোষের মস্তিষ্ক/ প্রাণকেন্দ্র/ কেন্দ্রিকা",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "নিউক্লিয়াস",
+    "কোষের মস্তিষ্ক/ প্রাণকেন্দ্র/ কেন্দ্রিকা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.10",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "নিউক্লিওপ্লাজম → ক্যারিওলিম্ফ",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "নিউক্লিওপ্লাজম",
+    "ক্যারিওলিম্ফ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.11",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "গৌণ কুঞ্চন → নিউক্লিয়োলাস পুনর্গঠন অঞ্চল/ নিউক্লিওলার সংগঠক",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "গৌণ কুঞ্চন",
+    "নিউক্লিয়োলাস পুনর্গঠন অঞ্চল/ নিউক্লিওলার সংগঠক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.12",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "প্রোটিন → জীবনের ভাষা/ Language of life/ কর্মী অণু",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "প্রোটিন",
+    "জীবনের ভাষা/ Language of life/ কর্মী অণু"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.13",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "অ্যামিনো এসিড → প্রোটিন তৈরির কাঁচামাল/ জীবনের একক",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "অ্যামিনো এসিড",
+    "প্রোটিন তৈরির কাঁচামাল/ জীবনের একক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.14",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "লাইসোসোম → হাইড্রোলাইটিক এনজাইমের আধার/ কোষের পাকস্থলি/ আত্মঘাতী থলিকা/ Suicidal squad or bag",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "লাইসোসোম",
+    "হাইড্রোলাইটিক এনজাইমের আধার/ কোষের পাকস্থলি/ আত্মঘাতী থলিকা/ Suicidal squad or bag"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.15",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "মাইক্রোটিউবিউলস → কোষের অন্তঃকঙ্কাল",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "মাইক্রোটিউবিউলস",
+    "কোষের অন্তঃকঙ্কাল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.16",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "প্রোটিয়োসোম → কোষের মেইন সুইচ",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "প্রোটিয়োসোম",
+    "কোষের মেইন সুইচ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.17",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "ক্রোমোসোম → বংশগতির ভৌত ভিত্তি/ ধারক ও বাহক",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "ক্রোমোসোম",
+    "বংশগতির ভৌত ভিত্তি/ ধারক ও বাহক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.18",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "DNA → বংশগতির রাসায়নিক ভিত্তি/ আণবিক ভিত্তি",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "DNA",
+    "বংশগতির রাসায়নিক ভিত্তি/ আণবিক ভিত্তি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.19",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "জেনেটিক কোড → বংশগতির Biochemical ভিত্তি",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "জেনেটিক কোড",
+    "বংশগতির Biochemical ভিত্তি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.20",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "জিনোম → মাস্টার ব্লু-প্রিন্ট",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "জিনোম",
+    "মাস্টার ব্লু-প্রিন্ট"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.21",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "নিউক্লিক এসিড/DNA → মাস্টার মলিকিউল",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "নিউক্লিক এসিড/DNA",
+    "মাস্টার মলিকিউল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.22",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "নিউক্লিওলেমা → নিউক্লিয়ার এনভেলাপ",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "নিউক্লিওলেমা",
+    "নিউক্লিয়ার এনভেলাপ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.23",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "Rhodophyta → লোহিত শৈবাল",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "Rhodophyta",
+    "লোহিত শৈবাল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.24",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "ব্যাসিডিওমাইকোটা → ক্লাব ফানজাই",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "ব্যাসিডিওমাইকোটা",
+    "ক্লাব ফানজাই"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.25",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "অ্যাসকোমাইকোটা → স্যাক ফানজাই",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "অ্যাসকোমাইকোটা",
+    "স্যাক ফানজাই"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.26",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "ক্রেবস চক্র → সাইট্রিক এসিড চক্র (CAC)/ ট্রাইকার্বক্সিলিক এসিড চক্র/ টিসিএ (TCA) চক্র",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "ক্রেবস চক্র",
+    "সাইট্রিক এসিড চক্র (CAC)/ ট্রাইকার্বক্সিলিক এসিড চক্র/ টিসিএ (TCA) চক্র"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.27",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "Agaricus এর জননাঙ্গ → ব্যাসিডিওকার্প",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "Agaricus এর জননাঙ্গ",
+    "ব্যাসিডিওকার্প"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.28",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "Agaricus → ব্যাঙের ছাতা বা মাশরুম",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "Agaricus",
+    "ব্যাঙের ছাতা বা মাশরুম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.29",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "হায়ার ক্রিপ্টোগ্যামস → ব্রায়োফাইটা ও টেরিডোফাইটা",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "হায়ার ক্রিপ্টোগ্যামস",
+    "ব্রায়োফাইটা ও টেরিডোফাইটা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.30",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "ভাস্কুলার ক্রিপ্টোগ্যামস → টেরিডোফাইটা",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "ভাস্কুলার ক্রিপ্টোগ্যামস",
+    "টেরিডোফাইটা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.31",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "উভচর (Amphibious) উদ্ভিদ → ব্রায়োফাইটা",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "উভচর (Amphibious) উদ্ভিদ",
+    "ব্রায়োফাইটা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.32",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "ঢেঁকিশাক → Dryopteris, ফার্ন",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "ঢেঁকিশাক",
+    "Dryopteris, ফার্ন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.33",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "সান ফার্ন → Pteris",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "সান ফার্ন",
+    "Pteris"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.34",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "পামফার্ন → Cycas",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "পামফার্ন",
+    "Cycas"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.35",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "লিভারওয়ার্ট → Hepaticae শ্রেণির সদস্যরা",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "লিভারওয়ার্ট",
+    "Hepaticae শ্রেণির সদস্যরা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.36",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "ক্লোরোপ্লাস্ট → কোষের রান্নাঘর (Kitchen of cell) / শর্করা জাতীয় খাদ্যের কারখানা (Factory of synthesis of sugar)",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "ক্লোরোপ্লাস্ট",
+    "কোষের রান্নাঘর (Kitchen of cell) / শর্করা জাতীয় খাদ্যের কারখানা (Factory of synthesis of sugar)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.37",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "ATP → জৈব মুদ্রা বা শক্তি মুদ্রা/ Biological coin/ Energy coin",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "ATP",
+    "জৈব মুদ্রা বা শক্তি মুদ্রা/ Biological coin/ Energy coin"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.38",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "সালোকসংশ্লেষণ → ফটোসিনথেসিস/ কার্বন আত্তীকরণ",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "সালোকসংশ্লেষণ",
+    "ফটোসিনথেসিস/ কার্বন আত্তীকরণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.39",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "আলোক পর্যায় → ফটোফসফোরাইলেশন",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "আলোক পর্যায়",
+    "ফটোফসফোরাইলেশন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.40",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "আলোক নিরপেক্ষ অধ্যায় → কার্বোহাইড্রেট তৈরি বা কার্বন বিজারণ পদ্ধতি/ অন্ধকার অধ্যায়",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "আলোক নিরপেক্ষ অধ্যায়",
+    "কার্বোহাইড্রেট তৈরি বা কার্বন বিজারণ পদ্ধতি/ অন্ধকার অধ্যায়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.41",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "ATP, NADPH + H+ → আত্তীকরণ শক্তি/ assimilatory power",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "ATP, NADPH + H+",
+    "আত্তীকরণ শক্তি/ assimilatory power"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.42",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "অক্সালো অ্যাসিটিক এসিড → আবাসিক অণু",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "অক্সালো অ্যাসিটিক এসিড",
+    "আবাসিক অণু"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.43",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "কো-এনজাইম Q → Ubiquinone",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "কো-এনজাইম Q",
+    "Ubiquinone"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R1.44",
+   "page": 41,
+   "section": "table",
+   "section_heading": "বিশেষ নাম",
+   "author": null,
+   "raw_text": "C3 চক্র → কেলভিন ও ব্যাশাম চক্র/ কেলভিন চক্র",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "C3 চক্র",
+    "কেলভিন ও ব্যাশাম চক্র/ কেলভিন চক্র"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.01",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "জিন → কণা/ ফ্যাক্টর/ সিসট্রন/ জীবনের ব্লু-প্রিন্ট/ বংশগতির বাহক/ মূল একক",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "জিন",
+    "কণা/ ফ্যাক্টর/ সিসট্রন/ জীবনের ব্লু-প্রিন্ট/ বংশগতির বাহক/ মূল একক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.02",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "RNA → প্রোটিন তৈরির ব্লু প্রিন্ট",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "RNA",
+    "প্রোটিন তৈরির ব্লু প্রিন্ট"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.03",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "গ্লুকোজ → গ্রেইপ সুগার/ আঙ্গুরের শর্করা/ কর্ন সুগার/ ব্লাড সুগার",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "গ্লুকোজ",
+    "গ্রেইপ সুগার/ আঙ্গুরের শর্করা/ কর্ন সুগার/ ব্লাড সুগার"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.04",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "ফ্রুক্টোজ → ফ্রুট সুগার/ ফলের শর্করা",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "ফ্রুক্টোজ",
+    "ফ্রুট সুগার/ ফলের শর্করা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.05",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "সুকরোজ → উদ্ভিদের প্রধান ডাইস্যাকারাইড/ ইক্ষু চিনি/ বীট চিনি",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "সুকরোজ",
+    "উদ্ভিদের প্রধান ডাইস্যাকারাইড/ ইক্ষু চিনি/ বীট চিনি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.06",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "ম্যালটোজ → আংশিক রিডিউসিং সুগার",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "ম্যালটোজ",
+    "আংশিক রিডিউসিং সুগার"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.07",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "সেলুলোজ → উদ্ভিদের প্রধান গাঠনিক পদার্থ",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "সেলুলোজ",
+    "উদ্ভিদের প্রধান গাঠনিক পদার্থ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.08",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "হাইড্রোক্সিপ্রোলিন → বিরল অ্যামিনো অ্যাসিড",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "হাইড্রোক্সিপ্রোলিন",
+    "বিরল অ্যামিনো অ্যাসিড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.09",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "প্রোটিন → অ্যাম্ফোটেরিক অণু",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "প্রোটিন",
+    "অ্যাম্ফোটেরিক অণু"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.10",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "Pyrrophyta → অগ্নি শৈবাল (Fire algae)",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "Pyrrophyta",
+    "অগ্নি শৈবাল (Fire algae)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.11",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "Chrysophyta → গোল্ডেন ব্রাউন (সোনালি-বাদামি) শৈবাল",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "Chrysophyta",
+    "গোল্ডেন ব্রাউন (সোনালি-বাদামি) শৈবাল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.12",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "C4 চক্র → হ্যাচ ও স্ল্যাক চক্র/ ডাই-কার্বোক্সিলিক চক্র/ বিটা-কার্বক্সিলেশন পথ/ কোঅপারেটিভ-ফটোসিনথেসিস",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "C4 চক্র",
+    "হ্যাচ ও স্ল্যাক চক্র/ ডাই-কার্বোক্সিলিক চক্র/ বিটা-কার্বক্সিলেশন পথ/ কোঅপারেটিভ-ফটোসিনথেসিস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.13",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "গ্লাইকোলাইসিস → EMP পাথওয়ে/ শ্বসনের সাধারণ গতিপথ/ সাইটোপ্লাজমিক শ্বসন",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "গ্লাইকোলাইসিস",
+    "EMP পাথওয়ে/ শ্বসনের সাধারণ গতিপথ/ সাইটোপ্লাজমিক শ্বসন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.14",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "ইলেকট্রন ট্রান্সপোর্ট সিস্টেম (ETS) → অক্সিডেটিভ ফসফোরাইলেশন/ ইলেকট্রন ট্রান্সপোর্ট চেইন (ETC)",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "ইলেকট্রন ট্রান্সপোর্ট সিস্টেম (ETS)",
+    "অক্সিডেটিভ ফসফোরাইলেশন/ ইলেকট্রন ট্রান্সপোর্ট চেইন (ETC)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.15",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "অচক্রীয় ফটোফসফোরাইলেশন → 'Z' স্কিম বিক্রিয়া",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "অচক্রীয় ফটোফসফোরাইলেশন",
+    "'Z' স্কিম বিক্রিয়া"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.16",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "রেস্ট্রিকশন এনজাইম → রেস্ট্রিকশন এন্ডোনিউক্লিয়েসেস/ আণবিক কাঁচি/ বায়োলজিক্যাল নাইফ/ সূক্ষ্ম ছুরিকা",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "রেস্ট্রিকশন এনজাইম",
+    "রেস্ট্রিকশন এন্ডোনিউক্লিয়েসেস/ আণবিক কাঁচি/ বায়োলজিক্যাল নাইফ/ সূক্ষ্ম ছুরিকা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.17",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "ডিম্বাণু → এগ/ ওভাম/ উস্ফিয়ার",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "ডিম্বাণু",
+    "এগ/ ওভাম/ উস্ফিয়ার"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.18",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "টিস্যু কালচার → মাইক্রোপ্রোপাগেশন/ ক্লোনিং প্রযুক্তি/ In-vitro culture",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "টিস্যু কালচার",
+    "মাইক্রোপ্রোপাগেশন/ ক্লোনিং প্রযুক্তি/ In-vitro culture"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.19",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "ট্রান্সজেনিকস্ → GMO (Genetically Modified Organism)/ GEO (Genetically Engineered Organism)",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "ট্রান্সজেনিকস্",
+    "GMO (Genetically Modified Organism)/ GEO (Genetically Engineered Organism)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.20",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "নিষেক ক্রিয়া → ফার্টিলাইজেশন/ নিষেক/ গর্ভাধান",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "নিষেক ক্রিয়া",
+    "ফার্টিলাইজেশন/ নিষেক/ গর্ভাধান"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R2.21",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিশেষ নাম (চলমান)",
+   "author": null,
+   "raw_text": "DNA fingerprint → DNA profile",
+   "table_columns": [
+    "নাম",
+    "বিশেষ নাম/অপর নাম"
+   ],
+   "table_row": [
+    "DNA fingerprint",
+    "DNA profile"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.01",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "গ্রেগর যোহান মেন্ডেল → জীবের বৈশিষ্ট্যের বাহককে কণা বা ফ্যাক্টর বলে উল্লেখ করেন",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "গ্রেগর যোহান মেন্ডেল",
+    "জীবের বৈশিষ্ট্যের বাহককে কণা বা ফ্যাক্টর বলে উল্লেখ করেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.02",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "যোহানসেন → ফ্যাক্টরকে জিন হিসেবে অভিহিত করেন",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "যোহানসেন",
+    "ফ্যাক্টরকে জিন হিসেবে অভিহিত করেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.03",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "Walter Flemming → সামুদ্রিক সালামান্ডার (Triturus maculosa) কোষে প্রথম কোষ বিভাজন লক্ষ্য করেন",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "Walter Flemming",
+    "সামুদ্রিক সালামান্ডার (Triturus maculosa) কোষে প্রথম কোষ বিভাজন লক্ষ্য করেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.04",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "স্ট্রাসবুর্গার → পুষ্পক উদ্ভিদের জনন মাতৃকোষের ক্রোমোসোমে হ্রাসমূলক বিভাজন লক্ষ্য করেন",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "স্ট্রাসবুর্গার",
+    "পুষ্পক উদ্ভিদের জনন মাতৃকোষের ক্রোমোসোমে হ্রাসমূলক বিভাজন লক্ষ্য করেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.05",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "ফার্মার ও মুর → সর্বপ্রথম হ্রাসমূলক বিভাজনকে Miosis (মিয়োসিস) বলেন",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "ফার্মার ও মুর",
+    "সর্বপ্রথম হ্রাসমূলক বিভাজনকে Miosis (মিয়োসিস) বলেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.06",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "বোভেরী → সর্বপ্রথম গোলকৃমির (Round worm) জননাঙ্গে মায়োসিস কোষ বিভাজন প্রত্যক্ষ করেন",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "বোভেরী",
+    "সর্বপ্রথম গোলকৃমির (Round worm) জননাঙ্গে মায়োসিস কোষ বিভাজন প্রত্যক্ষ করেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.07",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "থমাস হান্ট মর্গান → ভুট্টা উদ্ভিদে প্রথম ক্রসিং ওভার সম্পর্কে ধারণা দেন।",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "থমাস হান্ট মর্গান",
+    "ভুট্টা উদ্ভিদে প্রথম ক্রসিং ওভার সম্পর্কে ধারণা দেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.08",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "সামনার → প্রথম ইউরিয়েজ নামক এনজাইম কোষ হতে পৃথক করেন",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "সামনার",
+    "প্রথম ইউরিয়েজ নামক এনজাইম কোষ হতে পৃথক করেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.09",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "এডওয়ার্ড বুচনার → চিনির ফার্মেন্টেশনের জন্য দায়ী পদার্থকে এনজাইম হিসেবে শনাক্ত করেন",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "এডওয়ার্ড বুচনার",
+    "চিনির ফার্মেন্টেশনের জন্য দায়ী পদার্থকে এনজাইম হিসেবে শনাক্ত করেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.10",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "অ্যাডোলফ মায়ার → সর্বপ্রথম ভাইরাস সৃষ্ট টোবাকো মোজাইক রোগের বর্ণনা দেন",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "অ্যাডোলফ মায়ার",
+    "সর্বপ্রথম ভাইরাস সৃষ্ট টোবাকো মোজাইক রোগের বর্ণনা দেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.11",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "ব্যাডেন ও পিরি → ভাইরাসের রাসায়নিক প্রকৃতি (দেহ নিউক্লিক এসিড ও প্রোটিন দিয়ে গঠিত) বর্ণনা করেন।",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "ব্যাডেন ও পিরি",
+    "ভাইরাসের রাসায়নিক প্রকৃতি (দেহ নিউক্লিক এসিড ও প্রোটিন দিয়ে গঠিত) বর্ণনা করেন।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.12",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "Morgan → টটিপোটেন্সি সম্পর্কে প্রথম অভিহিত করেন",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "Morgan",
+    "টটিপোটেন্সি সম্পর্কে প্রথম অভিহিত করেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.13",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "ব্ল্যাকম্যান → সালোকসংশ্লেষণ প্রক্রিয়াকে দুটি অধ্যায়ে ভাগ করেন",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "ব্ল্যাকম্যান",
+    "সালোকসংশ্লেষণ প্রক্রিয়াকে দুটি অধ্যায়ে ভাগ করেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.14",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "লিবিগ → 'ল অব মিনিমাম' সূত্রের প্রবর্তক।",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "লিবিগ",
+    "'ল অব মিনিমাম' সূত্রের প্রবর্তক।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.15",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "ব্ল্যাকম্যান → 'ল অব লিমিটিং ফ্যাক্টর সূত্র' বা সীমাবদ্ধতা ফ্যাক্টর সূত্র।",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "ব্ল্যাকম্যান",
+    "'ল অব লিমিটিং ফ্যাক্টর সূত্র' বা সীমাবদ্ধতা ফ্যাক্টর সূত্র।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.16",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "Lederberg → সর্বপ্রথম E. coli ব্যাকটেরিয়া কোষে প্লাসমিডের সন্ধান পান।",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "Lederberg",
+    "সর্বপ্রথম E. coli ব্যাকটেরিয়া কোষে প্লাসমিডের সন্ধান পান।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R3.17",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — অবদান",
+   "author": null,
+   "raw_text": "এডওয়ার্ড জেনার → প্রথম ভাইরাসঘটিত বসন্ত রোগের কথা উল্লেখ করেন",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "অবদান"
+   ],
+   "table_row": [
+    "এডওয়ার্ড জেনার",
+    "প্রথম ভাইরাসঘটিত বসন্ত রোগের কথা উল্লেখ করেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R4.01",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন",
+   "author": null,
+   "raw_text": "রবার্ট হুক → মৃতকোষ ও কোষ প্রাচীর (১৬৬৫)",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "রবার্ট হুক",
+    "মৃতকোষ ও কোষ প্রাচীর (১৬৬৫)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R4.02",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন",
+   "author": null,
+   "raw_text": "কার্ল নাগেলি → প্লাজমা মেমব্রেন",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "কার্ল নাগেলি",
+    "প্লাজমা মেমব্রেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R4.03",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন",
+   "author": null,
+   "raw_text": "শিম্পার → প্লাস্টিড",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "শিম্পার",
+    "প্লাস্টিড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R4.04",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন",
+   "author": null,
+   "raw_text": "কলিকার → মাইটোকন্ড্রিয়া (পতঙ্গের পেশিকোষে)",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "কলিকার",
+    "মাইটোকন্ড্রিয়া (পতঙ্গের পেশিকোষে)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R4.05",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন",
+   "author": null,
+   "raw_text": "প্যালেড → রাইবোসোম",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "প্যালেড",
+    "রাইবোসোম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R4.06",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন",
+   "author": null,
+   "raw_text": "ক্যামিলো গলগি → গলগি বডি (পেঁচা ও বিড়ালের স্নায়ুকোষে)",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "ক্যামিলো গলগি",
+    "গলগি বডি (পেঁচা ও বিড়ালের স্নায়ুকোষে)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R4.07",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন",
+   "author": null,
+   "raw_text": "রবার্ট ব্রাউন → নিউক্লিয়াস (রাস্না/অর্কিড পাতার কোষে)",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "রবার্ট ব্রাউন",
+    "নিউক্লিয়াস (রাস্না/অর্কিড পাতার কোষে)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R4.08",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন",
+   "author": null,
+   "raw_text": "গ্যালো → HIV ভাইরাস",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "গ্যালো",
+    "HIV ভাইরাস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R4.09",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন",
+   "author": null,
+   "raw_text": "মার্টিনাস বিজারিঙ্ক → TMV",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "মার্টিনাস বিজারিঙ্ক",
+    "TMV"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R4.10",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন",
+   "author": null,
+   "raw_text": "শেফারম্যান ও মরিস → সায়ানোফায",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "শেফারম্যান ও মরিস",
+    "সায়ানোফায"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R4.11",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন",
+   "author": null,
+   "raw_text": "Twort → T₂ ভাইরাস",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "Twort",
+    "T₂ ভাইরাস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R4.12",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন",
+   "author": null,
+   "raw_text": "Felix d'Herelle → ব্যাকটেরিওফায",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "Felix d'Herelle",
+    "ব্যাকটেরিওফায"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R4.13",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন",
+   "author": null,
+   "raw_text": "Robert Koch → Mycobacterium tuberculosis ও কলেরা জীবাণু",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "Robert Koch",
+    "Mycobacterium tuberculosis ও কলেরা জীবাণু"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R4.14",
+   "page": 42,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন",
+   "author": null,
+   "raw_text": "Charles Laveran → ম্যালেরিয়ার পরজীবী",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "Charles Laveran",
+    "ম্যালেরিয়ার পরজীবী"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R5.01",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন (চলমান)",
+   "author": null,
+   "raw_text": "ফন্টানা → নিউক্লিওলাস",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "ফন্টানা",
+    "নিউক্লিওলাস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R5.02",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন (চলমান)",
+   "author": null,
+   "raw_text": "দ্য দু'বে → লাইসোসোম",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "দ্য দু'বে",
+    "লাইসোসোম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R5.03",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন (চলমান)",
+   "author": null,
+   "raw_text": "দিমিত্রি আইভানোভসকি → ভাইরাস",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "দিমিত্রি আইভানোভসকি",
+    "ভাইরাস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R5.04",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন (চলমান)",
+   "author": null,
+   "raw_text": "রবার্টিস ও ফ্রানচি → মাইক্রোটিউবিউলস",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "রবার্টিস ও ফ্রানচি",
+    "মাইক্রোটিউবিউলস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R5.05",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন (চলমান)",
+   "author": null,
+   "raw_text": "Sir Ronald Ross → Anopheles মশকী ম্যালেরিয়ার বিস্তার ঘটায়",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "Sir Ronald Ross",
+    "Anopheles মশকী ম্যালেরিয়ার বিস্তার ঘটায়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R5.06",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন (চলমান)",
+   "author": null,
+   "raw_text": "Sir Sharpey-Schafer → ইনসুলিন আবিষ্কার ও নামকরণ",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "Sir Sharpey-Schafer",
+    "ইনসুলিন আবিষ্কার ও নামকরণ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R5.07",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন (চলমান)",
+   "author": null,
+   "raw_text": "Alick Isaacs & Jean Lindemann → ইন্টারফেরন",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "Alick Isaacs & Jean Lindemann",
+    "ইন্টারফেরন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R5.08",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — আবিষ্কার করেন (চলমান)",
+   "author": null,
+   "raw_text": "ড. মাকসুদুল আলম → তোষা পাটের জিনোম সিকোয়েন্সিং",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "আবিষ্কার করেন"
+   ],
+   "table_row": [
+    "ড. মাকসুদুল আলম",
+    "তোষা পাটের জিনোম সিকোয়েন্সিং"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R6.01",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — নামকরণ করেন",
+   "author": null,
+   "raw_text": "কার্ল বেন্ডা → মাইটোকন্ড্রিয়া",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "নামকরণ করেন"
+   ],
+   "table_row": [
+    "কার্ল বেন্ডা",
+    "মাইটোকন্ড্রিয়া"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R6.02",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — নামকরণ করেন",
+   "author": null,
+   "raw_text": "Altman → মাইটোকন্ড্রিয়াকে বায়োপ্লাস্ট",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "নামকরণ করেন"
+   ],
+   "table_row": [
+    "Altman",
+    "মাইটোকন্ড্রিয়াকে বায়োপ্লাস্ট"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R6.03",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — নামকরণ করেন",
+   "author": null,
+   "raw_text": "রবার্টস → Ribosome",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "নামকরণ করেন"
+   ],
+   "table_row": [
+    "রবার্টস",
+    "Ribosome"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R6.04",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — নামকরণ করেন",
+   "author": null,
+   "raw_text": "প্যালেড → রাইবোসোমকে Ribonucleoprotein",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "নামকরণ করেন"
+   ],
+   "table_row": [
+    "প্যালেড",
+    "রাইবোসোমকে Ribonucleoprotein"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R6.05",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — নামকরণ করেন",
+   "author": null,
+   "raw_text": "Walter Flemming → মাইটোসিস",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "নামকরণ করেন"
+   ],
+   "table_row": [
+    "Walter Flemming",
+    "মাইটোসিস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R6.06",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — নামকরণ করেন",
+   "author": null,
+   "raw_text": "শ্লাইখার → ক্যারিওকাইনেসিস",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "নামকরণ করেন"
+   ],
+   "table_row": [
+    "শ্লাইখার",
+    "ক্যারিওকাইনেসিস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R6.07",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — নামকরণ করেন",
+   "author": null,
+   "raw_text": "Felix d'Herelle → ব্যাকটেরিওফায",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "নামকরণ করেন"
+   ],
+   "table_row": [
+    "Felix d'Herelle",
+    "ব্যাকটেরিওফায"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R6.08",
+   "page": 43,
+   "section": "table",
+   "section_heading": "বিজ্ঞানী — নামকরণ করেন",
+   "author": null,
+   "raw_text": "এরেনবার্গ → ব্যাকটেরিয়া",
+   "table_columns": [
+    "বিজ্ঞানী",
+    "নামকরণ করেন"
+   ],
+   "table_row": [
+    "এরেনবার্গ",
+    "ব্যাকটেরিয়া"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R7.01",
+   "page": 43,
+   "section": "table",
+   "section_heading": "শব্দ — প্রথম ব্যবহার করেন",
+   "author": null,
+   "raw_text": "প্লাজমালেমা → J.Q Plower",
+   "table_columns": [
+    "শব্দ",
+    "প্রথম ব্যবহার করেন"
+   ],
+   "table_row": [
+    "প্লাজমালেমা",
+    "J.Q Plower"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R7.02",
+   "page": 43,
+   "section": "table",
+   "section_heading": "শব্দ — প্রথম ব্যবহার করেন",
+   "author": null,
+   "raw_text": "প্রোটোপ্লাজম → পার্কিনজে",
+   "table_columns": [
+    "শব্দ",
+    "প্রথম ব্যবহার করেন"
+   ],
+   "table_row": [
+    "প্রোটোপ্লাজম",
+    "পার্কিনজে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R7.03",
+   "page": 43,
+   "section": "table",
+   "section_heading": "শব্দ — প্রথম ব্যবহার করেন",
+   "author": null,
+   "raw_text": "জিনোম → Hans Winkler",
+   "table_columns": [
+    "শব্দ",
+    "প্রথম ব্যবহার করেন"
+   ],
+   "table_row": [
+    "জিনোম",
+    "Hans Winkler"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R7.04",
+   "page": 43,
+   "section": "table",
+   "section_heading": "শব্দ — প্রথম ব্যবহার করেন",
+   "author": null,
+   "raw_text": "অ্যামাইটোসিস → ওয়াল্টার ফ্লেমিং",
+   "table_columns": [
+    "শব্দ",
+    "প্রথম ব্যবহার করেন"
+   ],
+   "table_row": [
+    "অ্যামাইটোসিস",
+    "ওয়াল্টার ফ্লেমিং"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R7.05",
+   "page": 43,
+   "section": "table",
+   "section_heading": "শব্দ — প্রথম ব্যবহার করেন",
+   "author": null,
+   "raw_text": "প্রোটিন → জি. মুল্ডার",
+   "table_columns": [
+    "শব্দ",
+    "প্রথম ব্যবহার করেন"
+   ],
+   "table_row": [
+    "প্রোটিন",
+    "জি. মুল্ডার"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R7.06",
+   "page": 43,
+   "section": "table",
+   "section_heading": "শব্দ — প্রথম ব্যবহার করেন",
+   "author": null,
+   "raw_text": "এনজাইম → কুন",
+   "table_columns": [
+    "শব্দ",
+    "প্রথম ব্যবহার করেন"
+   ],
+   "table_row": [
+    "এনজাইম",
+    "কুন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R7.07",
+   "page": 43,
+   "section": "table",
+   "section_heading": "শব্দ — প্রথম ব্যবহার করেন",
+   "author": null,
+   "raw_text": "Malaria → Torti",
+   "table_columns": [
+    "শব্দ",
+    "প্রথম ব্যবহার করেন"
+   ],
+   "table_row": [
+    "Malaria",
+    "Torti"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R7.08",
+   "page": 43,
+   "section": "table",
+   "section_heading": "শব্দ — প্রথম ব্যবহার করেন",
+   "author": null,
+   "raw_text": "বায়োটেকনোলজি → কার্ল এরেকি",
+   "table_columns": [
+    "শব্দ",
+    "প্রথম ব্যবহার করেন"
+   ],
+   "table_row": [
+    "বায়োটেকনোলজি",
+    "কার্ল এরেকি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.01",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "হায়ালিউরোনিডেজ → শুক্রাণুর লাইসোজোম নিঃসৃত এই এনজাইম ডিম্বাণুর আবরণের বিগলন ঘটায়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "হায়ালিউরোনিডেজ",
+    "শুক্রাণুর লাইসোজোম নিঃসৃত এই এনজাইম ডিম্বাণুর আবরণের বিগলন ঘটায়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.02",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "Adenylate cyclase → ATP থেকে সাইক্লিক AMP সংশ্লেষ করে",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "Adenylate cyclase",
+    "ATP থেকে সাইক্লিক AMP সংশ্লেষ করে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.03",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "এসিড ফসফেটেজ → টিস্যু বিগলনকারী এনজাইম",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "এসিড ফসফেটেজ",
+    "টিস্যু বিগলনকারী এনজাইম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.04",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "রিভার্স ট্রান্সক্রিপ্টেজ → ভাইরাল RNA কে ছাঁচ (template) হিসেবে ধরে নিয়ে কমপ্লিমেন্টারি DNA তৈরি করে। PCR পরীক্ষায় রোগ শনাক্ত (+/-) করার কাজে ব্যবহার করা হয়।",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "রিভার্স ট্রান্সক্রিপ্টেজ",
+    "ভাইরাল RNA কে ছাঁচ (template) হিসেবে ধরে নিয়ে কমপ্লিমেন্টারি DNA তৈরি করে। PCR পরীক্ষায় রোগ শনাক্ত (+/-) করার কাজে ব্যবহার করা হয়।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.05",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "টপোআইসোমারেজ → DNA অণুকে অতিমাত্রায় প্যাঁচানো অবস্থা থেকে মুক্ত করে থাকে",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "টপোআইসোমারেজ",
+    "DNA অণুকে অতিমাত্রায় প্যাঁচানো অবস্থা থেকে মুক্ত করে থাকে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.06",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "টেলোমারেজ → মানুষের জরা রোধে কাজ করে",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "টেলোমারেজ",
+    "মানুষের জরা রোধে কাজ করে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.07",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "DNA হেলিকেজ → রেপ্লিকেশন ফর্কে DNA ডাবল হেলিক্স প্যাঁচগুলো খুলে দেয়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "DNA হেলিকেজ",
+    "রেপ্লিকেশন ফর্কে DNA ডাবল হেলিক্স প্যাঁচগুলো খুলে দেয়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.08",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "DNA পলিমারেজ-III → নিউক্লিয়োটাইড অণু যুক্ত করে 5' প্রান্ত-3' প্রান্ত নির্দেশিত পরিপূরক স্ট্র্যান্ড বা শিকল গঠন করে থাকে। DNA প্রুফ রিডিং করে।",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "DNA পলিমারেজ-III",
+    "নিউক্লিয়োটাইড অণু যুক্ত করে 5' প্রান্ত-3' প্রান্ত নির্দেশিত পরিপূরক স্ট্র্যান্ড বা শিকল গঠন করে থাকে। DNA প্রুফ রিডিং করে।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.09",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "সিঙ্গেল স্ট্র্যান্ড বাইন্ডিং প্রোটিন (SSBP) → DNA অণুর একক স্ট্র্যান্ডে সংযুক্ত হয় যাতে এরা পুনরায় দ্বি-তন্ত্রী অবস্থায় ফিরে না আসে",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "সিঙ্গেল স্ট্র্যান্ড বাইন্ডিং প্রোটিন (SSBP)",
+    "DNA অণুর একক স্ট্র্যান্ডে সংযুক্ত হয় যাতে এরা পুনরায় দ্বি-তন্ত্রী অবস্থায় ফিরে না আসে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.10",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "লাইগেজ → ওকাজাকি খণ্ডকে পরিপূরক স্ট্র্যান্ডে যুক্ত করে, শিকলের DNA সিকুয়েন্স প্রলম্বন রহিত করে",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "লাইগেজ",
+    "ওকাজাকি খণ্ডকে পরিপূরক স্ট্র্যান্ডে যুক্ত করে, শিকলের DNA সিকুয়েন্স প্রলম্বন রহিত করে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.11",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "প্রাইমেজ → RNA প্রাইমারকে স্ট্র্যান্ডের প্রান্তে যুক্ত করে",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "প্রাইমেজ",
+    "RNA প্রাইমারকে স্ট্র্যান্ডের প্রান্তে যুক্ত করে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.12",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "DNA পলিমারেজ-I → প্রাইমারকে DNA দ্বারা প্রতিস্থাপন করে দেয়।",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "DNA পলিমারেজ-I",
+    "প্রাইমারকে DNA দ্বারা প্রতিস্থাপন করে দেয়।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.13",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "এক্সোনিউক্লিয়েজ → শিকল থেকে প্রাইমারগুলো অপসারিত করে",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "এক্সোনিউক্লিয়েজ",
+    "শিকল থেকে প্রাইমারগুলো অপসারিত করে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.14",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "নিউক্লিয়েজ → পরিপূরক শিকলের ভুল নিউক্লিওটাইড অপসারণ করে",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "নিউক্লিয়েজ",
+    "পরিপূরক শিকলের ভুল নিউক্লিওটাইড অপসারণ করে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.15",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "গাইরেজ → DNA অণুর প্রতিলিপনের শেষে সুপার কয়েল সৃষ্টি করে",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "গাইরেজ",
+    "DNA অণুর প্রতিলিপনের শেষে সুপার কয়েল সৃষ্টি করে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.16",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "Cdk (Cyclin dependent kinase) → ফসফোরাইলেশন প্রক্রিয়া নিয়ন্ত্রণ করে",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "Cdk (Cyclin dependent kinase)",
+    "ফসফোরাইলেশন প্রক্রিয়া নিয়ন্ত্রণ করে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.17",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "এন্ডোনিউক্লিয়েজ → ননসিস্টার ক্রোমাটিড/ডিএনএ কে ভেঙ্গে দেয়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "এন্ডোনিউক্লিয়েজ",
+    "ননসিস্টার ক্রোমাটিড/ডিএনএ কে ভেঙ্গে দেয়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.18",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "লাইগেজ → ভাঙ্গা ননসিস্টার ক্রোমাটিড/ডিএনএ কে একসাথে জোড়া লাগায়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "লাইগেজ",
+    "ভাঙ্গা ননসিস্টার ক্রোমাটিড/ডিএনএ কে একসাথে জোড়া লাগায়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.19",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "সেলুলেজ → সেলুলোজকে হাইড্রোলাইসিস করে সেলোবায়োজ উৎপন্ন করে। কফি প্রক্রিয়াজাতকরণ, কাগজে মসৃণতা আনতে এবং বস্ত্রশিল্পে ব্যবহৃত হয়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "সেলুলেজ",
+    "সেলুলোজকে হাইড্রোলাইসিস করে সেলোবায়োজ উৎপন্ন করে। কফি প্রক্রিয়াজাতকরণ, কাগজে মসৃণতা আনতে এবং বস্ত্রশিল্পে ব্যবহৃত হয়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.20",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "প্রোটিয়েজ (পেপসিন, ট্রিপসিন, প্যাপেইন) → বেকারি শিল্প, রক্ত তঞ্চন নিয়ন্ত্রণ, ফটোফিল্মের জেলাটিন পরিষ্কার করতে ব্যবহৃত হয়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "প্রোটিয়েজ (পেপসিন, ট্রিপসিন, প্যাপেইন)",
+    "বেকারি শিল্প, রক্ত তঞ্চন নিয়ন্ত্রণ, ফটোফিল্মের জেলাটিন পরিষ্কার করতে ব্যবহৃত হয়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.21",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "অ্যামাইলেজ → স্টার্চ থেকে বিয়ার ও মদ উৎপাদন শিল্পে অ্যামাইলেজ ব্যবহার হয়। ডিটারজেন্টে অ্যামাইলেজ ব্যবহার করা হয়। প্যানক্রিয়েটিক এনজাইম রিপ্লেসমেন্ট থেরাপি চিকিৎসায় এ এনজাইম ব্যবহার করা হয়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "অ্যামাইলেজ",
+    "স্টার্চ থেকে বিয়ার ও মদ উৎপাদন শিল্পে অ্যামাইলেজ ব্যবহার হয়। ডিটারজেন্টে অ্যামাইলেজ ব্যবহার করা হয়। প্যানক্রিয়েটিক এনজাইম রিপ্লেসমেন্ট থেরাপি চিকিৎসায় এ এনজাইম ব্যবহার করা হয়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.22",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "জাইমেজ → শর্করাকে ফার্মেন্টেশন প্রক্রিয়ায় ইথাইল অ্যালকোহল ও কার্বন ডাই-অক্সাইডে পরিণত করে। বদহজম হওয়া রোগীদের ওষুধ হিসেবে দেওয়া হয়।",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "জাইমেজ",
+    "শর্করাকে ফার্মেন্টেশন প্রক্রিয়ায় ইথাইল অ্যালকোহল ও কার্বন ডাই-অক্সাইডে পরিণত করে। বদহজম হওয়া রোগীদের ওষুধ হিসেবে দেওয়া হয়।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.23",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "ল্যাকটেজ → নরম, মোলায়েম আইসক্রীম তৈরি করা হয়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "ল্যাকটেজ",
+    "নরম, মোলায়েম আইসক্রীম তৈরি করা হয়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R8.24",
+   "page": 43,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম",
+   "author": null,
+   "raw_text": "পেকটিন → ফলের রসের ঘোলাটে অবস্থা দূর করে",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "পেকটিন",
+    "ফলের রসের ঘোলাটে অবস্থা দূর করে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.01",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "ইউরিয়েজ ও ইউরিকেজ → রক্তে ইউরিয়া ও ইউরিক এসিড শনাক্তকরণে ব্যবহৃত হয়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "ইউরিয়েজ ও ইউরিকেজ",
+    "রক্তে ইউরিয়া ও ইউরিক এসিড শনাক্তকরণে ব্যবহৃত হয়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.02",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "ইউরোকাইনেজ → মস্তিষ্ক ও ধমনির জমাট রক্ত গলাতে ব্যবহৃত হয়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "ইউরোকাইনেজ",
+    "মস্তিষ্ক ও ধমনির জমাট রক্ত গলাতে ব্যবহৃত হয়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.03",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "রেনিন → দুধের প্রোটিন কেসিনকে প্যারাকেসিনে পরিণত করে। পনির তৈরিতে ব্যবহৃত হয়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "রেনিন",
+    "দুধের প্রোটিন কেসিনকে প্যারাকেসিনে পরিণত করে। পনির তৈরিতে ব্যবহৃত হয়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.04",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "ট্রিপসিন → আমেরিকার চক্ষু চিকিৎসক ড. যোসেফ স্পিনা ট্রিপসিন প্রয়োগ করে চোখের ছানির অস্ত্রোপচার করেন",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "ট্রিপসিন",
+    "আমেরিকার চক্ষু চিকিৎসক ড. যোসেফ স্পিনা ট্রিপসিন প্রয়োগ করে চোখের ছানির অস্ত্রোপচার করেন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.05",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "ইনভার্টেজ → ক্যান্ডি তৈরি করা হয়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "ইনভার্টেজ",
+    "ক্যান্ডি তৈরি করা হয়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.06",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "পেপসিন, পেপেইন, অ্যামাইলেজ → হজম সংশোধনে",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "পেপসিন, পেপেইন, অ্যামাইলেজ",
+    "হজম সংশোধনে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.07",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "গ্লুকোজ অক্সিডেজ ও পারঅক্সিডেজ → ডায়াবেটিস রোগীর রক্তে শর্করার পরিমাণ কত, তা নির্ণয়ের জন্য ব্যবহার করা হয়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "গ্লুকোজ অক্সিডেজ ও পারঅক্সিডেজ",
+    "ডায়াবেটিস রোগীর রক্তে শর্করার পরিমাণ কত, তা নির্ণয়ের জন্য ব্যবহার করা হয়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.08",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "অ্যালডোলেজ → ফ্রুক্টোজ-১,৬-বিসফসফেট → ৩-ফসফোগ্লিসার‍্যালডিহাইড ও ডাইহাইড্রক্সিঅ্যাসিটোন-ফসফেট",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "অ্যালডোলেজ",
+    "ফ্রুক্টোজ-১,৬-বিসফসফেট → ৩-ফসফোগ্লিসার‍্যালডিহাইড ও ডাইহাইড্রক্সিঅ্যাসিটোন-ফসফেট"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.09",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "জাইলানেজ → কাগজ শিল্পে ব্লিচিংয়ের পরিমাণ কমাতে।",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "জাইলানেজ",
+    "কাগজ শিল্পে ব্লিচিংয়ের পরিমাণ কমাতে।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.10",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "নিউক্লিয়েজ → ব্যাকটেরিয়ার DNA কে একটি জায়গায় কেটে ফেলে।",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "নিউক্লিয়েজ",
+    "ব্যাকটেরিয়ার DNA কে একটি জায়গায় কেটে ফেলে।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.11",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "ইন্ট্রিগ্রেজ → কাটা স্থানে ফায DNA কে সংযুক্ত করে",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "ইন্ট্রিগ্রেজ",
+    "কাটা স্থানে ফায DNA কে সংযুক্ত করে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.12",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "Streptokinase → জমাট বাঁধা রক্ত গলিয়ে দেয়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "Streptokinase",
+    "জমাট বাঁধা রক্ত গলিয়ে দেয়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.13",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "মাইরোসিন → ক্রুসিফেরি (সরিষা, রাই, মূলা) গোত্রের উদ্ভিদের পাতার ত্বকে থাকে।",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "মাইরোসিন",
+    "ক্রুসিফেরি (সরিষা, রাই, মূলা) গোত্রের উদ্ভিদের পাতার ত্বকে থাকে।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.14",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "রুবিস্কো → CO₂ কে RuBP এর সাথে যুক্ত করতে সাহায্য করে।",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "রুবিস্কো",
+    "CO₂ কে RuBP এর সাথে যুক্ত করতে সাহায্য করে।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.15",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "PEP কার্বক্সিলেজ → C₄ উদ্ভিদের CO₂ সংবন্ধনে সাহায্য করে",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "PEP কার্বক্সিলেজ",
+    "C₄ উদ্ভিদের CO₂ সংবন্ধনে সাহায্য করে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.16",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "ল্যাকটেট ডিহাইড্রোজিনেজ → ব্যাকটেরিয়ার ফার্মেন্টেশনে সহায়তা করে।",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "ল্যাকটেট ডিহাইড্রোজিনেজ",
+    "ব্যাকটেরিয়ার ফার্মেন্টেশনে সহায়তা করে।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.17",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "রেসট্রিকশন এনজাইম → DNA অণুর কাঙ্ক্ষিত অংশ কর্তন করা হয়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "রেসট্রিকশন এনজাইম",
+    "DNA অণুর কাঙ্ক্ষিত অংশ কর্তন করা হয়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.18",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "লাইগেজ ও পলিমারেজ → লাইগেজ এনজাইমের সহায়তায় জোড়া লাগানো ও পলিমারেজ এনজাইমের সহায়তায় DNA এর সংখ্যা বৃদ্ধি করা হয়।",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "লাইগেজ ও পলিমারেজ",
+    "লাইগেজ এনজাইমের সহায়তায় জোড়া লাগানো ও পলিমারেজ এনজাইমের সহায়তায় DNA এর সংখ্যা বৃদ্ধি করা হয়।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.19",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "ফাইসিন → কৃমিনাশক এনজাইম",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "ফাইসিন",
+    "কৃমিনাশক এনজাইম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.20",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "ক্যাটালেজ → ক্যাটালেজ হাইড্রোজেন পার-অক্সাইডকে ভেঙে পানি ও অক্সিজেন উৎপন্ন করে। চোখের কন্টাক্ট লেন্স (Contact lens) পরিষ্কারের কাজে এ এনজাইম ব্যবহার করা হয়",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "ক্যাটালেজ",
+    "ক্যাটালেজ হাইড্রোজেন পার-অক্সাইডকে ভেঙে পানি ও অক্সিজেন উৎপন্ন করে। চোখের কন্টাক্ট লেন্স (Contact lens) পরিষ্কারের কাজে এ এনজাইম ব্যবহার করা হয়"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R9.21",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে সকল এনজাইম (চলমান)",
+   "author": null,
+   "raw_text": "লাইপেজ → দই ও পনির শিল্প, বেকারি শিল্প, ডিটারজেন্ট শিল্প ও জৈব অণুঘটক হিসেবে এ এনজাইম ব্যবহৃত হয়। অগ্ন্যাশয়ের বিভিন্ন রোগ নির্ণয়ে রক্তের লাইপেজ পরীক্ষা করা হয়।",
+   "table_columns": [
+    "এনজাইম",
+    "কাজ"
+   ],
+   "table_row": [
+    "লাইপেজ",
+    "দই ও পনির শিল্প, বেকারি শিল্প, ডিটারজেন্ট শিল্প ও জৈব অণুঘটক হিসেবে এ এনজাইম ব্যবহৃত হয়। অগ্ন্যাশয়ের বিভিন্ন রোগ নির্ণয়ে রক্তের লাইপেজ পরীক্ষা করা হয়।"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R10.01",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে বিভিন্ন উদ্ভিদের জননাঙ্গ",
+   "author": null,
+   "raw_text": "পুংজননাঙ্গ → ছত্রাক: অ্যান্থেরিডিয়াম; লাইকেন: স্পার্মাগোনিয়াম; ব্রায়োফাইটা: অ্যান্থেরিডিয়াম; টেরিডোফাইটা: অ্যান্থেরিডিয়াম; নগ্নবীজী উদ্ভিদ: মাইক্রোস্পোরোফিল; আবৃতবীজী উদ্ভিদ: অ্যানড্রিসিয়াম বা পুংস্তবক",
+   "table_columns": [
+    "উদ্ভিদ",
+    "ছত্রাক",
+    "লাইকেন",
+    "ব্রায়োফাইটা",
+    "টেরিডোফাইটা",
+    "নগ্নবীজী উদ্ভিদ",
+    "আবৃতবীজী উদ্ভিদ"
+   ],
+   "table_row": [
+    "পুংজননাঙ্গ",
+    "অ্যান্থেরিডিয়াম",
+    "স্পার্মাগোনিয়াম",
+    "অ্যান্থেরিডিয়াম",
+    "অ্যান্থেরিডিয়াম",
+    "মাইক্রোস্পোরোফিল",
+    "অ্যানড্রিসিয়াম বা পুংস্তবক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R10.02",
+   "page": 44,
+   "section": "table",
+   "section_heading": "একত্রে বিভিন্ন উদ্ভিদের জননাঙ্গ",
+   "author": null,
+   "raw_text": "স্ত্রীজননাঙ্গ → ছত্রাক: উগোনিয়াম; লাইকেন: স্পার্মাগোনিয়াম; ব্রায়োফাইটা: আর্কিগোনিয়াম; টেরিডোফাইটা: আর্কিগোনিয়াম; নগ্নবীজী উদ্ভিদ: মেগাস্পোরোফিল; আবৃতবীজী উদ্ভিদ: গাইনিসিয়াম বা স্ত্রীস্তবক",
+   "table_columns": [
+    "উদ্ভিদ",
+    "ছত্রাক",
+    "লাইকেন",
+    "ব্রায়োফাইটা",
+    "টেরিডোফাইটা",
+    "নগ্নবীজী উদ্ভিদ",
+    "আবৃতবীজী উদ্ভিদ"
+   ],
+   "table_row": [
+    "স্ত্রীজননাঙ্গ",
+    "উগোনিয়াম",
+    "স্পার্মাগোনিয়াম",
+    "আর্কিগোনিয়াম",
+    "আর্কিগোনিয়াম",
+    "মেগাস্পোরোফিল",
+    "গাইনিসিয়াম বা স্ত্রীস্তবক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.01",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "ক্ষুদ্রতম গাঠনিক একক → মাইসেলি",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "ক্ষুদ্রতম গাঠনিক একক",
+    "মাইসেলি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.02",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "সবচেয়ে ছোট কোষ → Mycoplasma gallisepticum/PPLO",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "সবচেয়ে ছোট কোষ",
+    "Mycoplasma gallisepticum/PPLO"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.03",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "সবচেয়ে বড় কোষ → উটপাখির ডিম",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "সবচেয়ে বড় কোষ",
+    "উটপাখির ডিম"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.04",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "সবচেয়ে বড় উদ্ভিদ কোষ → এককোষী শৈবাল Acetabularia",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "সবচেয়ে বড় উদ্ভিদ কোষ",
+    "এককোষী শৈবাল Acetabularia"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.05",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "দীর্ঘতম কোষ (মানবদেহ) → মোটর নিউরন",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "দীর্ঘতম কোষ (মানবদেহ)",
+    "মোটর নিউরন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.06",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "সবচেয়ে ছোট কোষ (মানবদেহ) → শুক্রাণু (আয়তন অনুযায়ী)",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "সবচেয়ে ছোট কোষ (মানবদেহ)",
+    "শুক্রাণু (আয়তন অনুযায়ী)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.07",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "সবচেয়ে বড় কোষ (মানবদেহ) → ডিম্বাণু (আয়তন অনুযায়ী)",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "সবচেয়ে বড় কোষ (মানবদেহ)",
+    "ডিম্বাণু (আয়তন অনুযায়ী)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.08",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "ক্ষুদ্রতম কোষ (মানবদেহ) → অণুচক্রিকা",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "ক্ষুদ্রতম কোষ (মানবদেহ)",
+    "অণুচক্রিকা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.09",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "সর্ববৃহৎ সাইটোপ্লাজমীয় অঙ্গাণু → প্লাস্টিড",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "সর্ববৃহৎ সাইটোপ্লাজমীয় অঙ্গাণু",
+    "প্লাস্টিড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.10",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "কোষের সবচেয়ে বড় অঙ্গাণু → নিউক্লিয়াস",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "কোষের সবচেয়ে বড় অঙ্গাণু",
+    "নিউক্লিয়াস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.11",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "ক্ষুদ্রতম কার্বোহাইড্রেট → ট্রায়োজ",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "ক্ষুদ্রতম কার্বোহাইড্রেট",
+    "ট্রায়োজ"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.12",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "সবচেয়ে ক্ষুদ্র প্রোটিন → ইনসুলিন",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "সবচেয়ে ক্ষুদ্র প্রোটিন",
+    "ইনসুলিন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.13",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "সবচেয়ে বৃহৎ প্রোটিন → প্রায় ৪০,০০০ অ্যামিনো অ্যাসিড বিশিষ্ট",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "সবচেয়ে বৃহৎ প্রোটিন",
+    "প্রায় ৪০,০০০ অ্যামিনো অ্যাসিড বিশিষ্ট"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.14",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "ক্ষুদ্রতম জিন → ৭৫টি নিউক্লিওটাইড বিশিষ্ট",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "ক্ষুদ্রতম জিন",
+    "৭৫টি নিউক্লিওটাইড বিশিষ্ট"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.15",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "ক্ষুদ্রতম প্রাণী ভাইরাস → গবাদিপশুর ফুট অ্যান্ড মাউথ ভাইরাস",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "ক্ষুদ্রতম প্রাণী ভাইরাস",
+    "গবাদিপশুর ফুট অ্যান্ড মাউথ ভাইরাস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.16",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "সবচেয়ে বড় প্রাণী ভাইরাস → গুটি বসন্তের ভ্যারিওলা ভাইরাস",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "সবচেয়ে বড় প্রাণী ভাইরাস",
+    "গুটি বসন্তের ভ্যারিওলা ভাইরাস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.17",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "দীর্ঘতম শৈবাল → বাদামী শৈবাল (Macrocystis)",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "দীর্ঘতম শৈবাল",
+    "বাদামী শৈবাল (Macrocystis)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.18",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "সর্বাপেক্ষা উন্নত অপুষ্পক উদ্ভিদ → টেরিডোফাইটা (ফার্ন)",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "সর্বাপেক্ষা উন্নত অপুষ্পক উদ্ভিদ",
+    "টেরিডোফাইটা (ফার্ন)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.19",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "পৃথিবীর সবচেয়ে উঁচু বৃক্ষ → Sequoia sempervirens",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "পৃথিবীর সবচেয়ে উঁচু বৃক্ষ",
+    "Sequoia sempervirens"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.20",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "ক্ষুদ্রতম নগ্নবীজী উদ্ভিদ → Zamia pygmaea",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "ক্ষুদ্রতম নগ্নবীজী উদ্ভিদ",
+    "Zamia pygmaea"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.21",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "দীর্ঘতম নগ্নবীজী বৃক্ষ → Sequoiadendron giganteum",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "দীর্ঘতম নগ্নবীজী বৃক্ষ",
+    "Sequoiadendron giganteum"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.22",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "বৃহৎ শুক্রাণু → সাইকাস-এর শুক্রাণু",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "বৃহৎ শুক্রাণু",
+    "সাইকাস-এর শুক্রাণু"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.23",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "বৃহত্তম আবৃতবীজী বৃক্ষ → Eucalyptus marginata",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "বৃহত্তম আবৃতবীজী বৃক্ষ",
+    "Eucalyptus marginata"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.24",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "ক্ষুদ্রতম আবৃতবীজী উদ্ভিদ → Wolffia microscopica",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "ক্ষুদ্রতম আবৃতবীজী উদ্ভিদ",
+    "Wolffia microscopica"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.25",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "ক্ষুদ্রতম আবৃতবীজী (বাংলাদেশ) → Wolffia arrhiza",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "ক্ষুদ্রতম আবৃতবীজী (বাংলাদেশ)",
+    "Wolffia arrhiza"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.26",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "পৃথিবীর সবচেয়ে বয়স্ক উদ্ভিদ → ব্রিসলকোন পাইন",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "পৃথিবীর সবচেয়ে বয়স্ক উদ্ভিদ",
+    "ব্রিসলকোন পাইন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R11.27",
+   "page": 44,
+   "section": "table",
+   "section_heading": "যত বৃহত্তম ও ক্ষুদ্রতম",
+   "author": null,
+   "raw_text": "সর্বাধিক প্রাচুর্যময় এনজাইম → রুবিস্কো",
+   "table_columns": [
+    "তথ্যের ধরন",
+    "বিষয়বস্তু ও পরিমাপ"
+   ],
+   "table_row": [
+    "সর্বাধিক প্রাচুর্যময় এনজাইম",
+    "রুবিস্কো"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.01",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "কোষ প্রাচীর → কার আবরণী: উদ্ভিদ কোষ; গাঠনিক উপাদান ও প্রকৃতি: সেলুলোজ, হেমি সেলুলোজ ও পেকটিন",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "কোষ প্রাচীর",
+    "উদ্ভিদ কোষ",
+    "সেলুলোজ, হেমি সেলুলোজ ও পেকটিন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.02",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "কোষ প্রাচীর → কার আবরণী: ব্যাকটেরিয়া; গাঠনিক উপাদান ও প্রকৃতি: পেপটিডোগ্লাইক্যান বা মিউরিন বা মিউকোপেপটাইড",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "কোষ প্রাচীর",
+    "ব্যাকটেরিয়া",
+    "পেপটিডোগ্লাইক্যান বা মিউরিন বা মিউকোপেপটাইড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.03",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "কোষ প্রাচীর → কার আবরণী: ছত্রাক; গাঠনিক উপাদান ও প্রকৃতি: কাইটিন",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "কোষ প্রাচীর",
+    "ছত্রাক",
+    "কাইটিন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.04",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "কোষ প্রাচীর → কার আবরণী: শৈবাল; গাঠনিক উপাদান ও প্রকৃতি: গ্লাইকোপ্রোটিন ও পলিস্যাকারাইড ক্যারাজিনান (ও অ্যাগার)",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "কোষ প্রাচীর",
+    "শৈবাল",
+    "গ্লাইকোপ্রোটিন ও পলিস্যাকারাইড ক্যারাজিনান (ও অ্যাগার)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.05",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "কোষ প্রাচীর → কার আবরণী: এককোষী শৈবাল (ডায়াটম); গাঠনিক উপাদান ও প্রকৃতি: সিলিসিক অ্যাসিড",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "কোষ প্রাচীর",
+    "এককোষী শৈবাল (ডায়াটম)",
+    "সিলিসিক অ্যাসিড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.06",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "কোষ প্রাচীর → কার আবরণী: আর্কিয়া; গাঠনিক উপাদান ও প্রকৃতি: গ্লাইকোপ্রোটিন স্তর ও সিউডোপেপটাইডোগ্লাইকেন বা পলিস্যাকারাইড",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "কোষ প্রাচীর",
+    "আর্কিয়া",
+    "গ্লাইকোপ্রোটিন স্তর ও সিউডোপেপটাইডোগ্লাইকেন বা পলিস্যাকারাইড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.07",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "ক্যাপসুল বা স্লাইম স্তর → কার আবরণী: ব্যাকটেরিয়ার কোষ প্রাচীরের বাইরের আবরণ; গাঠনিক উপাদান ও প্রকৃতি: পলিপেপটাইড বা পলিস্যাকারাইড",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "ক্যাপসুল বা স্লাইম স্তর",
+    "ব্যাকটেরিয়ার কোষ প্রাচীরের বাইরের আবরণ",
+    "পলিপেপটাইড বা পলিস্যাকারাইড"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.08",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "কোষঝিল্লি/Plasmalemma → কার আবরণী: প্রোটোপ্লাজম; গাঠনিক উপাদান ও প্রকৃতি: ফসফোলিপিড বাইলেয়ার, মেমব্রেন প্রোটিন, গ্লাইকোক্যালিক্স ও কোলেস্টেরল",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "কোষঝিল্লি/Plasmalemma",
+    "প্রোটোপ্লাজম",
+    "ফসফোলিপিড বাইলেয়ার, মেমব্রেন প্রোটিন, গ্লাইকোক্যালিক্স ও কোলেস্টেরল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.09",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "কোষঝিল্লি/Plasmalemma → কার আবরণী: ছত্রাক; গাঠনিক উপাদান ও প্রকৃতি: আরগেস্টেরল",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "কোষঝিল্লি/Plasmalemma",
+    "ছত্রাক",
+    "আরগেস্টেরল"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.10",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "দ্বিস্তরী ঝিল্লি → কার আবরণী: মাইটোকন্ড্রিয়া, প্লাস্টিড, নিউক্লিয়াস, এন্ডোপ্লাজমিক রেটিকুলাম; গাঠনিক উপাদান ও প্রকৃতি: (লিপিড ও প্রোটিন) নির্মিত দ্বিস্তরী ঝিল্লি",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "দ্বিস্তরী ঝিল্লি",
+    "মাইটোকন্ড্রিয়া, প্লাস্টিড, নিউক্লিয়াস, এন্ডোপ্লাজমিক রেটিকুলাম",
+    "(লিপিড ও প্রোটিন) নির্মিত দ্বিস্তরী ঝিল্লি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.11",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "একস্তরী ঝিল্লি → কার আবরণী: লাইসোসোম, গলজি বডি, ভ্যাকুওল, পারঅক্সিসোম, গ্লাইঅক্সিসোম; গাঠনিক উপাদান ও প্রকৃতি: ",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "একস্তরী ঝিল্লি",
+    "লাইসোসোম, গলজি বডি, ভ্যাকুওল, পারঅক্সিসোম, গ্লাইঅক্সিসোম",
+    ""
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.12",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "নিউক্লিয়ার এনভেলাপ → কার আবরণী: নিউক্লিয়াস; গাঠনিক উপাদান ও প্রকৃতি: লাইপোপ্রোটিন",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "নিউক্লিয়ার এনভেলাপ",
+    "নিউক্লিয়াস",
+    "লাইপোপ্রোটিন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.13",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "টনোপ্লাস্ট → কার আবরণী: কোষ গহ্বর; গাঠনিক উপাদান ও প্রকৃতি: ",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "টনোপ্লাস্ট",
+    "কোষ গহ্বর",
+    ""
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.14",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "ক্যাপসিড → কার আবরণী: ভাইরাসের নিউক্লিক অ্যাসিডের আবরণী; গাঠনিক উপাদান ও প্রকৃতি: প্রোটিন সাব-ইউনিট (ক্যাপসোমিয়ার)",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "ক্যাপসিড",
+    "ভাইরাসের নিউক্লিক অ্যাসিডের আবরণী",
+    "প্রোটিন সাব-ইউনিট (ক্যাপসোমিয়ার)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.15",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "এনভেলাপ/পেপলোস → কার আবরণী: লিপোভাইরাসের বাহ্যিক আবরণী; গাঠনিক উপাদান ও প্রকৃতি: লিপিড, লাইপোপ্রোটিন ও শর্করা",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "এনভেলাপ/পেপলোস",
+    "লিপোভাইরাসের বাহ্যিক আবরণী",
+    "লিপিড, লাইপোপ্রোটিন ও শর্করা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.16",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "কিউটিকল → কার আবরণী: কাণ্ড ও পাতার এপিডার্মিসের বহিঃস্থ আবরণ; গাঠনিক উপাদান ও প্রকৃতি: কিউটিন ও মোমের সমন্বয়ে গঠিত নির্জীব স্তর",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "কিউটিকল",
+    "কাণ্ড ও পাতার এপিডার্মিসের বহিঃস্থ আবরণ",
+    "কিউটিন ও মোমের সমন্বয়ে গঠিত নির্জীব স্তর"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.17",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "এপিডার্মিস → কার আবরণী: কাণ্ড, পাতা; গাঠনিক উপাদান ও প্রকৃতি: ",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "এপিডার্মিস",
+    "কাণ্ড, পাতা",
+    ""
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.18",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "এপিব্লেমা → কার আবরণী: মূলের এপিডার্মিস; গাঠনিক উপাদান ও প্রকৃতি: ",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "এপিব্লেমা",
+    "মূলের এপিডার্মিস",
+    ""
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.19",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "অধঃত্বক (Hypodermis) → কার আবরণী: ত্বকের নিচে অবস্থিত স্তর; গাঠনিক উপাদান ও প্রকৃতি: দ্বিবীজপত্রী কাণ্ডে কোলেনকাইমা এবং একবীজপত্রী কাণ্ডে স্ক্লেরেনকাইমা",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "অধঃত্বক (Hypodermis)",
+    "ত্বকের নিচে অবস্থিত স্তর",
+    "দ্বিবীজপত্রী কাণ্ডে কোলেনকাইমা এবং একবীজপত্রী কাণ্ডে স্ক্লেরেনকাইমা"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.20",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "অন্তঃত্বক → কার আবরণী: কর্টেক্স ও ভাস্কুলার বান্ডলের মধ্যবর্তী আবরণ; গাঠনিক উপাদান ও প্রকৃতি: এর প্রাচীরে সুবেরিন ও লিগনিন জমে ক্যাসপেরিয়ান স্ট্রিপ তৈরি করে",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "অন্তঃত্বক",
+    "কর্টেক্স ও ভাস্কুলার বান্ডলের মধ্যবর্তী আবরণ",
+    "এর প্রাচীরে সুবেরিন ও লিগনিন জমে ক্যাসপেরিয়ান স্ট্রিপ তৈরি করে"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.21",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "এক্সাইন → কার আবরণী: পরাগরেণুর বাইরের স্তর; গাঠনিক উপাদান ও প্রকৃতি: বাইরের পুরু, শক্ত, কিউটিনযুক্ত ও অলংকৃত স্তর",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "এক্সাইন",
+    "পরাগরেণুর বাইরের স্তর",
+    "বাইরের পুরু, শক্ত, কিউটিনযুক্ত ও অলংকৃত স্তর"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R12.22",
+   "page": 45,
+   "section": "table",
+   "section_heading": "একত্রে সকল আবরণী/ঝিল্লি",
+   "author": null,
+   "raw_text": "ইনটাইন → কার আবরণী: পরাগরেণুর ভেতরের স্তর; গাঠনিক উপাদান ও প্রকৃতি: ভেতরের পাতলা ও সেলুলোজ নির্মিত স্তর",
+   "table_columns": [
+    "আবরণী/ঝিল্লির নাম",
+    "কার আবরণী",
+    "গাঠনিক উপাদান ও প্রকৃতি"
+   ],
+   "table_row": [
+    "ইনটাইন",
+    "পরাগরেণুর ভেতরের স্তর",
+    "ভেতরের পাতলা ও সেলুলোজ নির্মিত স্তর"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R13.01",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — তাপমাত্রা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "Cryogenic পদ্ধতিতে তরল N₂ দ্বারা টিস্যু সংরক্ষণ → -১৯৬°C",
+   "table_columns": [
+    "বিবরণ",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "Cryogenic পদ্ধতিতে তরল N₂ দ্বারা টিস্যু সংরক্ষণ",
+    "-১৯৬°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R13.02",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — তাপমাত্রা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "বীজকে অঙ্কুরোদগম ক্ষমতাসহ সংরক্ষণ → -২০°C",
+   "table_columns": [
+    "বিবরণ",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "বীজকে অঙ্কুরোদগম ক্ষমতাসহ সংরক্ষণ",
+    "-২০°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R13.03",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — তাপমাত্রা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "ব্যাকটেরিয়ার বেঁচে থাকার সর্বনিম্ন তাপমাত্রা → -১৭°C",
+   "table_columns": [
+    "বিবরণ",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "ব্যাকটেরিয়ার বেঁচে থাকার সর্বনিম্ন তাপমাত্রা",
+    "-১৭°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R13.04",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — তাপমাত্রা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "ক্যালভিন চক্র/প্রস্বেদন প্রক্রিয়ার অপটিমাম তাপমাত্রা → ১০°-২৫°C",
+   "table_columns": [
+    "বিবরণ",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "ক্যালভিন চক্র/প্রস্বেদন প্রক্রিয়ার অপটিমাম তাপমাত্রা",
+    "১০°-২৫°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R13.05",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — তাপমাত্রা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "ক্যালাস সৃষ্টির জন্য কালচার কক্ষের নিয়ন্ত্রিত তাপমাত্রা → ১৭°-২০°C",
+   "table_columns": [
+    "বিবরণ",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "ক্যালাস সৃষ্টির জন্য কালচার কক্ষের নিয়ন্ত্রিত তাপমাত্রা",
+    "১৭°-২০°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R13.06",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — তাপমাত্রা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "শ্বসন প্রক্রিয়ার অপটিমাম তাপমাত্রা → ২০°-৩৫°C",
+   "table_columns": [
+    "বিবরণ",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "শ্বসন প্রক্রিয়ার অপটিমাম তাপমাত্রা",
+    "২০°-৩৫°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R13.07",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — তাপমাত্রা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "সালোকসংশ্লেষণ প্রক্রিয়ার অপটিমাম তাপমাত্রা → ২৫°-৩৫°C",
+   "table_columns": [
+    "বিবরণ",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "সালোকসংশ্লেষণ প্রক্রিয়ার অপটিমাম তাপমাত্রা",
+    "২৫°-৩৫°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R13.08",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — তাপমাত্রা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "উদ্ভিদের বৃদ্ধির অপটিমাম তাপমাত্রা → ২৫°-৩০°C",
+   "table_columns": [
+    "বিবরণ",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "উদ্ভিদের বৃদ্ধির অপটিমাম তাপমাত্রা",
+    "২৫°-৩০°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R13.09",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — তাপমাত্রা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "হ্যাচ ও স্ল্যাক চক্রের অপটিমাম তাপমাত্রা → ৩০°-৪৫°C",
+   "table_columns": [
+    "বিবরণ",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "হ্যাচ ও স্ল্যাক চক্রের অপটিমাম তাপমাত্রা",
+    "৩০°-৪৫°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R13.10",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — তাপমাত্রা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "এনজাইমের কার্যকারিতার অপটিমাম তাপমাত্রা → ৩৫°-৪০°C",
+   "table_columns": [
+    "বিবরণ",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "এনজাইমের কার্যকারিতার অপটিমাম তাপমাত্রা",
+    "৩৫°-৪০°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R13.11",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — তাপমাত্রা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "দই উৎপাদনের অপটিমাম তাপমাত্রা → ৩৭°-৩৮°C",
+   "table_columns": [
+    "বিবরণ",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "দই উৎপাদনের অপটিমাম তাপমাত্রা",
+    "৩৭°-৩৮°C"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R13.12",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — তাপমাত্রা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "সাধারণ ডেঙ্গু জ্বরে মানবদেহের তাপমাত্রা → ১০৩°-১০৫°F",
+   "table_columns": [
+    "বিবরণ",
+    "তাপমাত্রা"
+   ],
+   "table_row": [
+    "সাধারণ ডেঙ্গু জ্বরে মানবদেহের তাপমাত্রা",
+    "১০৩°-১০৫°F"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R14.01",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — শতকরা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "বাতাসে CO₂-এর স্বাভাবিক ঘনত্ব → ০.০৩% - ০.০৪%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "বাতাসে CO₂-এর স্বাভাবিক ঘনত্ব",
+    "০.০৩% - ০.০৪%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R14.02",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — শতকরা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "মানুষের রক্তে কোলেস্টেরলের স্বাভাবিক মাত্রা → ০.১৫% - ১.২০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "মানুষের রক্তে কোলেস্টেরলের স্বাভাবিক মাত্রা",
+    "০.১৫% - ১.২০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R14.03",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — শতকরা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "লেন্টিকুলার প্রস্বেদনের হার → ১%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "লেন্টিকুলার প্রস্বেদনের হার",
+    "১%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R14.04",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — শতকরা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "মানব জিনোমে সক্রিয়/বৈশিষ্ট্য প্রকাশকারী জিন → ২%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "মানব জিনোমে সক্রিয়/বৈশিষ্ট্য প্রকাশকারী জিন",
+    "২%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R14.05",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — শতকরা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "কিউটিকুলার প্রস্বেদনের শতকরা হার → ২% - ৫%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "কিউটিকুলার প্রস্বেদনের শতকরা হার",
+    "২% - ৫%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R14.06",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — শতকরা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "কোষচক্রে এম-ফেজ (মাইটোসিস)-এ ব্যয়িত সময় → ৫% - ১০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "কোষচক্রে এম-ফেজ (মাইটোসিস)-এ ব্যয়িত সময়",
+    "৫% - ১০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R14.07",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — শতকরা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "ক্লোরোফিলের মধ্যে ক্লোরোফিল-b এর পরিমাণ → ২৫%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "ক্লোরোফিলের মধ্যে ক্লোরোফিল-b এর পরিমাণ",
+    "২৫%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R14.08",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — শতকরা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "কোষচক্রের Gap-1 উপপর্যায়ে ব্যয়িত সময় → ৩০% - ৪০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "কোষচক্রের Gap-1 উপপর্যায়ে ব্যয়িত সময়",
+    "৩০% - ৪০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R14.09",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — শতকরা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "এন্ডোপ্লাজমিক রেটিকুলামের গঠনে লিপিডের পরিমাণ → ৩০% - ৪০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "এন্ডোপ্লাজমিক রেটিকুলামের গঠনে লিপিডের পরিমাণ",
+    "৩০% - ৪০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R14.10",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — শতকরা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "কোষচক্রের Synthesis (S) উপপর্যায়ে ব্যয়িত সময় → ৩০% - ৫০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "কোষচক্রের Synthesis (S) উপপর্যায়ে ব্যয়িত সময়",
+    "৩০% - ৫০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R14.11",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — শতকরা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "ক্রোমোসোমে DNA-এর শতকরা পরিমাণ → ৪৫%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "ক্রোমোসোমে DNA-এর শতকরা পরিমাণ",
+    "৪৫%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R14.12",
+   "page": 45,
+   "section": "table",
+   "section_heading": "সকল সংখ্যামূলক তথ্য একসাথে — শতকরা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "ক্রোমোসোমে প্রোটিনের শতকরা পরিমাণ → ৫৫%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "ক্রোমোসোমে প্রোটিনের শতকরা পরিমাণ",
+    "৫৫%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.01",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "লাইকেনে শৈবালের ভরের শতকরা হার → ৫% - ১০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "লাইকেনে শৈবালের ভরের শতকরা হার",
+    "৫% - ১০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.02",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "কোষপ্রাচীরে গ্লাইকোপ্রোটিনের শতকরা পরিমাণ → ১০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "কোষপ্রাচীরে গ্লাইকোপ্রোটিনের শতকরা পরিমাণ",
+    "১০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.03",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "বাংলাদেশে বর্তমানে বনাঞ্চলের শতকরা পরিমাণ → ১০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "বাংলাদেশে বর্তমানে বনাঞ্চলের শতকরা পরিমাণ",
+    "১০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.04",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "কোষে নিউক্লিয়াসের দখলকৃত স্থানের শতকরা হার → ১০% - ১৫%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "কোষে নিউক্লিয়াসের দখলকৃত স্থানের শতকরা হার",
+    "১০% - ১৫%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.05",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "ক্লোরোপ্লাস্টের শুষ্ক ওজনে লিপিডের পরিমাণ → ১০% - ২০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "ক্লোরোপ্লাস্টের শুষ্ক ওজনে লিপিডের পরিমাণ",
+    "১০% - ২০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.06",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "কোষচক্রের Gap-2 উপপর্যায়ে ব্যয়িত সময় → ১০% - ২০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "কোষচক্রের Gap-2 উপপর্যায়ে ব্যয়িত সময়",
+    "১০% - ২০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.07",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "পাকা আঙ্গুরে গ্লুকোজের শতকরা পরিমাণ → ১২% - ৩০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "পাকা আঙ্গুরে গ্লুকোজের শতকরা পরিমাণ",
+    "১২% - ৩০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.08",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "ইক্ষুর রসে সুক্রোজের শতকরা পরিমাণ → ১৫%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "ইক্ষুর রসে সুক্রোজের শতকরা পরিমাণ",
+    "১৫%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.09",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "নিউক্লিক এসিডে নাইট্রোজেনের শতকরা পরিমাণ → ১৫%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "নিউক্লিক এসিডে নাইট্রোজেনের শতকরা পরিমাণ",
+    "১৫%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.10",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "কোষঝিল্লির রাসায়নিক গঠনে লিপিডের পরিমাণ → ২০% - ৪০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "কোষঝিল্লির রাসায়নিক গঠনে লিপিডের পরিমাণ",
+    "২০% - ৪০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.11",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "E. coli কোষের শুষ্ক ওজনে রাইবোসোমের পরিমাণ → ২২%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "E. coli কোষের শুষ্ক ওজনে রাইবোসোমের পরিমাণ",
+    "২২%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.12",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "কাঠে সেলুলোজের শতকরা পরিমাণ → ৬০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "কাঠে সেলুলোজের শতকরা পরিমাণ",
+    "৬০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.13",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "এন্ডোপ্লাজমিক রেটিকুলামের গঠনে প্রোটিনের পরিমাণ → ৬০% - ৭০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "এন্ডোপ্লাজমিক রেটিকুলামের গঠনে প্রোটিনের পরিমাণ",
+    "৬০% - ৭০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.14",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "কোষঝিল্লির মোট শুষ্ক ওজনে লিপিডের পরিমাণ → ৭৫%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "কোষঝিল্লির মোট শুষ্ক ওজনে লিপিডের পরিমাণ",
+    "৭৫%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.15",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "ক্লোরোফিলের মধ্যে ক্লোরোফিল-a → ৭৫%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "ক্লোরোফিলের মধ্যে ক্লোরোফিল-a",
+    "৭৫%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.16",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "মনোস্পোরিক প্রক্রিয়ায় গঠিত ভ্রূণথলি → ৭৫%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "মনোস্পোরিক প্রক্রিয়ায় গঠিত ভ্রূণথলি",
+    "৭৫%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.17",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "স্পার্ম বা শুক্রাণুর নিউক্লিয়াসের দখলকৃত স্থান → ৯০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "স্পার্ম বা শুক্রাণুর নিউক্লিয়াসের দখলকৃত স্থান",
+    "৯০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.18",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "সাইটোপ্লাজমে অবস্থান করে মোট RNA এর → ৯০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "সাইটোপ্লাজমে অবস্থান করে মোট RNA এর",
+    "৯০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.19",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "উদ্ভিদের তন্তুকোষে এবং লিনেনে সেলুলোজের পরিমাণ → ৯০%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "উদ্ভিদের তন্তুকোষে এবং লিনেনে সেলুলোজের পরিমাণ",
+    "৯০%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.20",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "তুলায় সেলুলোজের শতকরা পরিমাণ → ৯৪%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "তুলায় সেলুলোজের শতকরা পরিমাণ",
+    "৯৪%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.21",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "মানুষের জিনোমের সাথে গরিলা জিনোমের মিল → ৯৭%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "মানুষের জিনোমের সাথে গরিলা জিনোমের মিল",
+    "৯৭%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R15.22",
+   "page": 46,
+   "section": "table",
+   "section_heading": "শতকরা সংক্রান্ত তথ্য (চলমান)",
+   "author": null,
+   "raw_text": "মানুষের জিনোমের সাথে শিম্পাঞ্জি জিনোমের মিল/ মানব জিনোমে নিষ্ক্রিয় বা জাঙ্ক DNA এর শতকরা হার → ৯৮%",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "মানুষের জিনোমের সাথে শিম্পাঞ্জি জিনোমের মিল/ মানব জিনোমে নিষ্ক্রিয় বা জাঙ্ক DNA এর শতকরা হার",
+    "৯৮%"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R16.01",
+   "page": 46,
+   "section": "table",
+   "section_heading": "সময়কাল সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "মশকীর লালাগ্রন্থিতে স্পোরোজয়েটগুলোর অবস্থানের সময়কাল → ২ মাস",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "মশকীর লালাগ্রন্থিতে স্পোরোজয়েটগুলোর অবস্থানের সময়কাল",
+    "২ মাস"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R16.02",
+   "page": 46,
+   "section": "table",
+   "section_heading": "সময়কাল সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "P. falciparum ম্যালেরিয়া জীবাণুর সুপ্তাবস্থার সময়কাল → ৮-১৫ দিন",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "P. falciparum ম্যালেরিয়া জীবাণুর সুপ্তাবস্থার সময়কাল",
+    "৮-১৫ দিন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R16.03",
+   "page": 46,
+   "section": "table",
+   "section_heading": "সময়কাল সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "ম্যালেরিয়া পরজীবীর উওসিস্ট পরিণত হতে প্রয়োজনীয় দিন → ১০-২০ দিন",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "ম্যালেরিয়া পরজীবীর উওসিস্ট পরিণত হতে প্রয়োজনীয় দিন",
+    "১০-২০ দিন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R16.04",
+   "page": 46,
+   "section": "table",
+   "section_heading": "সময়কাল সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "P. ovale ম্যালেরিয়া জীবাণুর সুপ্তাবস্থার সময়কাল → ১১-১৬ দিন",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "P. ovale ম্যালেরিয়া জীবাণুর সুপ্তাবস্থার সময়কাল",
+    "১১-১৬ দিন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R16.05",
+   "page": 46,
+   "section": "table",
+   "section_heading": "সময়কাল সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "P. vivax ম্যালেরিয়া জীবাণুর সুপ্তাবস্থার সময়কাল → ১২-২০ দিন",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "P. vivax ম্যালেরিয়া জীবাণুর সুপ্তাবস্থার সময়কাল",
+    "১২-২০ দিন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R16.06",
+   "page": 46,
+   "section": "table",
+   "section_heading": "সময়কাল সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "P. malariae ম্যালেরিয়া জীবাণুর সুপ্তাবস্থার সময়কাল → ১৮-৪০ দিন",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "P. malariae ম্যালেরিয়া জীবাণুর সুপ্তাবস্থার সময়কাল",
+    "১৮-৪০ দিন"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R16.07",
+   "page": 46,
+   "section": "table",
+   "section_heading": "সময়কাল সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "E. coli DNA অনুলিপনে প্রয়োজনীয় সময় / ব্যাকটেরিয়ার দ্বিবিভাজনে সময় → ২০-৩০ মিনিট",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যামূলক তথ্য"
+   ],
+   "table_row": [
+    "E. coli DNA অনুলিপনে প্রয়োজনীয় সময় / ব্যাকটেরিয়ার দ্বিবিভাজনে সময়",
+    "২০-৩০ মিনিট"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.01",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "ব্যাকটেরিয়া ও ঈস্টে প্রতি কোষে অবস্থিত প্লাসমিড সংখ্যা → ১-১,০০০টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "ব্যাকটেরিয়া ও ঈস্টে প্রতি কোষে অবস্থিত প্লাসমিড সংখ্যা",
+    "১-১,০০০টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.02",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "দ্বিবীজপত্রী উদ্ভিদের মূলে জাইলেম/ফ্লোয়েম গুচ্ছের সংখ্যা → ২-৪টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "দ্বিবীজপত্রী উদ্ভিদের মূলে জাইলেম/ফ্লোয়েম গুচ্ছের সংখ্যা",
+    "২-৪টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.03",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "বাংলাদেশে প্রাপ্ত নগ্নবীজী উদ্ভিদ প্রজাতি → ৫টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "বাংলাদেশে প্রাপ্ত নগ্নবীজী উদ্ভিদ প্রজাতি",
+    "৫টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.04",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "একবীজপত্রী উদ্ভিদের মূলে জাইলেম/ফ্লোয়েম গুচ্ছের সংখ্যা → ছয়ের অধিক",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "একবীজপত্রী উদ্ভিদের মূলে জাইলেম/ফ্লোয়েম গুচ্ছের সংখ্যা",
+    "ছয়ের অধিক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.05",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "অত্যাবশ্যকীয় অ্যামিনো অ্যাসিডের সংখ্যা → ৮টি/১০টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "অত্যাবশ্যকীয় অ্যামিনো অ্যাসিডের সংখ্যা",
+    "৮টি/১০টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.06",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "উদ্ভিদের জন্য অত্যাবশ্যকীয় মাইক্রোমৌলের সংখ্যা → ৮টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "উদ্ভিদের জন্য অত্যাবশ্যকীয় মাইক্রোমৌলের সংখ্যা",
+    "৮টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.07",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "উদ্ভিদের জন্য অত্যাবশ্যকীয় ম্যাক্রোমৌলের সংখ্যা → ৯টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "উদ্ভিদের জন্য অত্যাবশ্যকীয় ম্যাক্রোমৌলের সংখ্যা",
+    "৯টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.08",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "ইনসুলিনের জেনেটিক কোড বহনকারী ক্রোমোজোম → ১১ নং",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "ইনসুলিনের জেনেটিক কোড বহনকারী ক্রোমোজোম",
+    "১১ নং"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.09",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "এন্ডোপ্লাজমিক রেটিকুলামে এনজাইম পাওয়া যায় → ১৫ ধরনের",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "এন্ডোপ্লাজমিক রেটিকুলামে এনজাইম পাওয়া যায়",
+    "১৫ ধরনের"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.10",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "উদ্ভিদ ও প্রাণিদেহে থাকা অত্যাবশ্যকীয় মৌলিক উপাদান → ১৭টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "উদ্ভিদ ও প্রাণিদেহে থাকা অত্যাবশ্যকীয় মৌলিক উপাদান",
+    "১৭টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.11",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "প্রোটিন অ্যামিনো এসিডের সংখ্যা → ২০টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "প্রোটিন অ্যামিনো এসিডের সংখ্যা",
+    "২০টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.12",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "ইনসুলিনের চেইন-A তে অ্যামিনো অ্যাসিডের সংখ্যা → ২১টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "ইনসুলিনের চেইন-A তে অ্যামিনো অ্যাসিডের সংখ্যা",
+    "২১টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.13",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "স্টেরয়েডে বিদ্যমান কার্বন পরমাণুর সংখ্যা → ২৭-২৯টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "স্টেরয়েডে বিদ্যমান কার্বন পরমাণুর সংখ্যা",
+    "২৭-২৯টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.14",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "ইনসুলিনের চেইন-B তে অ্যামিনো অ্যাসিডের সংখ্যা → ৩০টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "ইনসুলিনের চেইন-B তে অ্যামিনো অ্যাসিডের সংখ্যা",
+    "৩০টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.15",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "একটি মশকীর ক্রপে উওসিস্টের সংখ্যা → ৫০-৫০০টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "একটি মশকীর ক্রপে উওসিস্টের সংখ্যা",
+    "৫০-৫০০টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.16",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "ইনসুলিনে থাকা অ্যামিনো অ্যাসিডের সংখ্যা → ৫১টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "ইনসুলিনে থাকা অ্যামিনো অ্যাসিডের সংখ্যা",
+    "৫১টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.17",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "ক্ষুদ্রতম জিনের নিউক্লিওটাইড সংখ্যা → ৭৫টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "ক্ষুদ্রতম জিনের নিউক্লিওটাইড সংখ্যা",
+    "৭৫টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.18",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "পৃথিবীতে নগ্নবীজী উদ্ভিদের গণ সংখ্যা → ৮৩টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "পৃথিবীতে নগ্নবীজী উদ্ভিদের গণ সংখ্যা",
+    "৮৩টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.19",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "মাইটোকন্ড্রিয়াতে থাকা এনজাইম ও কো-এনজাইম → ১০০ প্রকার",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "মাইটোকন্ড্রিয়াতে থাকা এনজাইম ও কো-এনজাইম",
+    "১০০ প্রকার"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.20",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "ইনসুলিনে নাইট্রোজেন-বেস সংখ্যা → ১৫৩টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "ইনসুলিনে নাইট্রোজেন-বেস সংখ্যা",
+    "১৫৩টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.21",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "মানুষের Y ক্রোমোজোমে জিনের সংখ্যা → ২৩১টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "মানুষের Y ক্রোমোজোমে জিনের সংখ্যা",
+    "২৩১টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.22",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "দ্বিবীজপত্রী উদ্ভিদের মোট গোত্র সংখ্যা → ৩১৫টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "দ্বিবীজপত্রী উদ্ভিদের মোট গোত্র সংখ্যা",
+    "৩১৫টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.23",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "আবৃতবীজী উদ্ভিদের মোট গোত্র সংখ্যা → ৩৮০টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "আবৃতবীজী উদ্ভিদের মোট গোত্র সংখ্যা",
+    "৩৮০টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.24",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "পৃথিবীতে নগ্নবীজী উদ্ভিদের প্রজাতি সংখ্যা → ৭২১টি",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "পৃথিবীতে নগ্নবীজী উদ্ভিদের প্রজাতি সংখ্যা",
+    "৭২১টি"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.25",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "যকৃত কোষে থাকা মাইটোকন্ড্রিয়ার সংখ্যা → ১,০০০ বা ততোধিক",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "যকৃত কোষে থাকা মাইটোকন্ড্রিয়ার সংখ্যা",
+    "১,০০০ বা ততোধিক"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.26",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "পাতার প্রতি এক বর্গ সেন্টিমিটারে পত্ররন্ধ্রের সংখ্যা → ১,০০০-৬০,০০০",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "পাতার প্রতি এক বর্গ সেন্টিমিটারে পত্ররন্ধ্রের সংখ্যা",
+    "১,০০০-৬০,০০০"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.27",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "E. coli এর ১টি কোষে থাকা প্রোটিনের ধরন → ৩,০০০ ধরনের",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "E. coli এর ১টি কোষে থাকা প্রোটিনের ধরন",
+    "৩,০০০ ধরনের"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.28",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "বৃহত্তম জিনের নিউক্লিওটাইড সংখ্যা → ৪০,০০০",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "বৃহত্তম জিনের নিউক্লিওটাইড সংখ্যা",
+    "৪০,০০০"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.29",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "মানুষের দেহে থাকা জিনের সংখ্যা → ১,০০,০০০",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "মানুষের দেহে থাকা জিনের সংখ্যা",
+    "১,০০,০০০"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.30",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "মানুষের DNA-তে মোট ক্ষার জোড়ের সংখ্যা → ৩০০ কোটি (৩ বিলিয়ন)",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "মানুষের DNA-তে মোট ক্ষার জোড়ের সংখ্যা",
+    "৩০০ কোটি (৩ বিলিয়ন)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  },
+  {
+   "fact_id": "R17.31",
+   "page": 46,
+   "section": "table",
+   "section_heading": "গণনা সংক্রান্ত তথ্য",
+   "author": null,
+   "raw_text": "প্রাপ্তবয়স্ক ব্যক্তির দেহে মোট কোষের সংখ্যা → ১০০ ট্রিলিয়ন (10¹⁴)",
+   "table_columns": [
+    "বিবরণ",
+    "সংখ্যা"
+   ],
+   "table_row": [
+    "প্রাপ্তবয়স্ক ব্যক্তির দেহে মোট কোষের সংখ্যা",
+    "১০০ ট্রিলিয়ন (10¹⁴)"
+   ],
+   "resolution": null,
+   "pen_note": null,
+   "user_note": null,
+   "correction": null
+  }
+ ]
+}

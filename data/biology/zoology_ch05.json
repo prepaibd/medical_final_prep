@@ -1,0 +1,4425 @@
+{
+  "chapter_id": "zoology_ch05",
+  "subject_id": "biology",
+  "subject_name": "জীববিজ্ঞান",
+  "paper": "প্রাণিবিজ্ঞান",
+  "chapter_no": 5,
+  "chapter_title": "মানব শারীরতত্ত্ব: শ্বসন ও শ্বাসক্রিয়া",
+  "reference_book": "আজমল স্যার",
+  "questions": [
+    {
+      "id": "biology_zoology_ch05_01",
+      "type": "single",
+      "question": "কোন সাইনাসের প্রদাহের কারণে দুই চোখের মাঝখানে ব্যথা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাক্সিলারি সাইনাস",
+        "b": "ফ্রন্টাল সাইনাস",
+        "c": "এথময়েড সাইনাস",
+        "d": "স্ফেনয়েড সাইনাস"
+      },
+      "answer": "c",
+      "explanation": "এথময়েড সাইনাস দুই চোখের মাঝখানে অবস্থিত হওয়ায় এর প্রদাহে দুই চোখের মাঝখানে ব্যথা হয়।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "যে সাইনাসের প্রদাহের কারণে দুই চোখের মাঝখানে ব্যথা হয় → এথময়েড সাইনাস। [MAT: 25-26]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_02",
+      "type": "multiple_completion",
+      "question": "মানুষের শ্বসনতন্ত্রের অংশগুলোকে বিভক্ত করা তিনটি অঞ্চল হলো—",
+      "statements": [
+        "i. বায়ু গ্রহণ ও ত্যাগ অঞ্চল",
+        "ii. বায়ু পরিবহন অঞ্চল",
+        "iii. শ্বসন অঞ্চল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মানুষের শ্বসনতন্ত্রের অংশগুলোকে ৩টি অঞ্চলে ভাগ করা যায়: বায়ু গ্রহণ ও ত্যাগ অঞ্চল, বায়ু পরিবহন অঞ্চল এবং শ্বসন অঞ্চল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "মানুষের শ্বসনতন্ত্রের অংশগুলোকে ৩টি অঞ্চলে ভাগ করা যায় → বায়ু গ্রহণ ও ত্যাগ অঞ্চল, বায়ু পরিবহন অঞ্চল, শ্বসন অঞ্চল।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_03",
+      "type": "multiple_completion",
+      "question": "মানুষের শ্বসনতন্ত্রের শ্বসন অঞ্চলের অন্তর্ভুক্ত অংশ হলো—",
+      "statements": [
+        "i. শ্বসন ব্রঙ্কিওল ও অ্যালভিওলার নালি",
+        "ii. অ্যাট্রিয়াম ও অ্যালভিওলাস",
+        "iii. প্রান্তীয় ব্রঙ্কিওল ও ট্রাকিয়া"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "শ্বসন অঞ্চলের অংশগুলো হলো শ্বসন ব্রঙ্কিওল, অ্যালভিওলার নালি, অ্যাট্রিয়াম, অ্যালভিওলার থলি ও অ্যালভিওলাস; ট্রাকিয়া ও প্রান্তীয় ব্রঙ্কিওল বায়ু পরিবহন অঞ্চলের অংশ।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "শ্বসন অঞ্চলের অংশ → শ্বসন ব্রঙ্কিওল, অ্যালভিওলার নালি, অ্যাট্রিয়াম, অ্যালভিওলার থলি, অ্যালভিওলাস। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_04",
+      "type": "multiple_completion",
+      "question": "বায়ু গ্রহণ ও ত্যাগ অঞ্চলের অন্তর্ভুক্ত অংশ হলো—",
+      "statements": [
+        "i. সম্মুখ নাসারন্ধ্র ও ভেস্টিবিউল",
+        "ii. ট্রাকিয়া ও ব্রঙ্কাই",
+        "iii. নাসাগলবিল ও স্বরযন্ত্র"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সম্মুখ নাসারন্ধ্র, ভেস্টিবিউল, নাসাগহ্বর, পশ্চাৎ নাসারন্ধ্র, নাসাগলবিল ও স্বরযন্ত্র বায়ু গ্রহণ ও ত্যাগ অঞ্চলের অংশ; ট্রাকিয়া ও ব্রঙ্কাই বায়ু পরিবহন অঞ্চলের অন্তর্ভুক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "বায়ু গ্রহণ ও ত্যাগ অঞ্চলের অংশ → সম্মুখ নাসারন্ধ্র, ভেস্টিবিউল, নাসাগহ্বর, পশ্চাৎ নাসারন্ধ্র, নাসাগলবিল, স্বরযন্ত্র।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_05",
+      "type": "multiple_completion",
+      "question": "মানুষের শ্বসনতন্ত্রের বায়ু পরিবহন অঞ্চলের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. নাসাগহ্বর ও স্বরযন্ত্র",
+        "ii. ট্রাকিয়া ও ব্রঙ্কাই",
+        "iii. প্রান্তীয় ব্রঙ্কিওল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ট্রাকিয়া, ব্রঙ্কাই এবং প্রান্তীয় ব্রঙ্কিওল বায়ু পরিবহন অঞ্চলের অন্তর্ভুক্ত; নাসাগহ্বর ও স্বরযন্ত্র বায়ু গ্রহণ ও ত্যাগ অঞ্চলের অংশ।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "বায়ু পরিবহন অঞ্চলের অন্তর্ভুক্ত → ট্রাকিয়া, ব্রঙ্কাই, প্রান্তীয় ব্রঙ্কিওল। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_06",
+      "type": "single",
+      "question": "মুখ থেকে অন্ননালিতে খাদ্য চলনের করিডোর হিসেবে কাজ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুখগলবিল",
+        "b": "নাসাগহ্বর",
+        "c": "ভেস্টিবিউল",
+        "d": "স্বরযন্ত্র"
+      },
+      "answer": "a",
+      "explanation": "মুখগলবিল মুখ থেকে অন্ননালিতে খাদ্য চলনের করিডোর হিসেবে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "মুখ থেকে অন্ননালিতে খাদ্য চলনের করিডোর হিসেবে কাজ করে → মুখগলবিল।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_07",
+      "type": "single",
+      "question": "ঘ্রাণ উদ্দীপনা গ্রহণে সাহায্য করে কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেপ্টাল কোষ",
+        "b": "অলফ্যাক্টরি কোষ",
+        "c": "অ্যালভিওলার ম্যাক্রোফেজ",
+        "d": "স্কোয়ামাস আবরণী কোষ"
+      },
+      "answer": "b",
+      "explanation": "নাসাগহ্বরের প্রাচীরে থাকা অলফ্যাক্টরি কোষ ঘ্রাণ উদ্দীপনা গ্রহণে সাহায্য করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "ঘ্রাণ উদ্দীপনা গ্রহণে সাহায্য করে → অলফ্যাক্টরি কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_08",
+      "type": "single",
+      "question": "সিলিয়াযুক্ত মিউকাস নিঃস্রাবী ও অলফ্যাক্টরি কোষ কোথায় থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বরযন্ত্রের প্রাচীরে",
+        "b": "অ্যালভিওলাসের প্রাচীরে",
+        "c": "ট্রাকিয়ার প্রাচীরে",
+        "d": "নাসাগহ্বরের প্রাচীরে"
+      },
+      "answer": "d",
+      "explanation": "নাসাগহ্বরের প্রাচীরে সিলিয়াযুক্ত মিউকাস নিঃস্রাবী ও অলফ্যাক্টরি কোষ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "সিলিয়াযুক্ত মিউকাস নিঃস্রাবী ও অলফ্যাক্টরি কোষ থাকে → নাসাগহ্বর এর প্রাচীরে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_09",
+      "type": "multiple_completion",
+      "question": "নাসাগহ্বরের কাজ হলো—",
+      "statements": [
+        "i. শব্দ উৎপাদন করা",
+        "ii. গৃহীত বায়ুকে পরিশ্রুত করা",
+        "iii. বায়ুকে গরম ও সিক্ত করা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "নাসাগহ্বর গৃহীত বায়ুকে পরিশ্রুত, গরম ও সিক্ত করে; শব্দ উৎপাদন করে স্বরযন্ত্রের ভোকাল কর্ড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "নাসাগহ্বরের কাজ → বায়ুকে পরিশ্রুত, গরম ও সিক্ত করে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_10",
+      "type": "single",
+      "question": "মানুষের স্বরযন্ত্র প্রধানত কী দিয়ে তৈরি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অস্থি দিয়ে",
+        "b": "তরুণাস্থি দিয়ে",
+        "c": "মসৃণ পেশি দিয়ে",
+        "d": "টেন্ডন দিয়ে"
+      },
+      "answer": "b",
+      "explanation": "মানুষের স্বরযন্ত্র তরুণাস্থি দিয়ে তৈরি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "স্বরযন্ত্র তৈরি → তরুণাস্থি দিয়ে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_11",
+      "type": "single",
+      "question": "স্বরযন্ত্রের সবচেয়ে বড় তরুণাস্থি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রিকয়েড",
+        "b": "অ্যারিটিনয়েড",
+        "c": "থাইরয়েড",
+        "d": "কর্নিকুলেট"
+      },
+      "answer": "c",
+      "explanation": "থাইরয়েড হলো স্বরযন্ত্রের সবচেয়ে বড় তরুণাস্থি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "স্বরযন্ত্রের সবচেয়ে বড় তরুণাস্থি → থাইরয়েড।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_12",
+      "type": "single",
+      "question": "Adam's Apple কোথায় থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বরযন্ত্রের থাইরয়েড তরুণাস্থিতে",
+        "b": "স্বরযন্ত্রের ক্রিকয়েড তরুণাস্থিতে",
+        "c": "স্বরযন্ত্রের কিউনিফর্ম তরুণাস্থিতে",
+        "d": "স্বরযন্ত্রের অ্যারিটিনয়েড তরুণাস্থিতে"
+      },
+      "answer": "a",
+      "explanation": "স্বরযন্ত্রের থাইরয়েড তরুণাস্থিতে Adam's Apple থাকে।",
+      "exam_tags": [
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "Adam's Apple থাকে → স্বরযন্ত্রের থাইরয়েড তরুণাস্থিতে। [DAT: 16-17]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_13",
+      "type": "single",
+      "question": "স্বর সৃষ্টিকারী ভোকাল কর্ড বা স্বররজ্জু কোথায় যুক্ত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নাসাগলবিলে",
+        "b": "ট্রাকিয়ায়",
+        "c": "ব্রঙ্কাসে",
+        "d": "স্বরযন্ত্রে"
+      },
+      "answer": "d",
+      "explanation": "স্বর সৃষ্টিকারী ভোকাল কর্ড বা স্বররজ্জু স্বরযন্ত্রে যুক্ত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "স্বর সৃষ্টিকারী ভোকাল কর্ড বা স্বররজ্জু যুক্ত থাকে → স্বরযন্ত্রে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_14",
+      "type": "single",
+      "question": "খাদ্য গলাধঃকরণের সময় স্বরযন্ত্রের মুখ বন্ধ করে দেয় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্লটিস",
+        "b": "এপিগ্লটিস",
+        "c": "ভোকাল কর্ড",
+        "d": "ক্রিকয়েড"
+      },
+      "answer": "b",
+      "explanation": "খাদ্য গলাধঃকরণের সময় এপিগ্লটিস স্বরযন্ত্রের মুখ বন্ধ করে দেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "খাদ্য গলাধঃকরণের সময় স্বরযন্ত্রের মুখ বন্ধ করে দেয় → এপিগ্লটিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_15",
+      "type": "single",
+      "question": "স্বরযন্ত্র গলবিলের সাথে যে ছিদ্র দিয়ে উন্মুক্ত থাকে, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইলাম",
+        "b": "ভেস্টিবিউল",
+        "c": "গ্লটিস",
+        "d": "অ্যাট্রিয়াম"
+      },
+      "answer": "c",
+      "explanation": "স্বরযন্ত্র গলবিলের সাথে গ্লটিস নামক একটি ছিদ্র দিয়ে উন্মুক্ত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "স্বরযন্ত্র গলবিলের সাথে একটি ছিদ্র দিয়ে উন্মুক্ত থাকে, একে বলে → গ্লটিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_16",
+      "type": "single",
+      "question": "খাদ্যদ্রব্য শ্বাসনালিতে প্রবেশে বাধা দান করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উপজিহ্বা",
+        "b": "নাসাগলবিল",
+        "c": "ভোকাল কর্ড",
+        "d": "থাইরয়েড তরুণাস্থি"
+      },
+      "answer": "a",
+      "explanation": "উপজিহ্বা (এপিগ্লটিস) খাদ্যদ্রব্য শ্বাসনালিতে প্রবেশে বাধা দান করে।",
+      "exam_tags": [
+        "MAT: 11-12",
+        "MAT: 08-09"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "খাদ্যদ্রব্য শ্বাসনালিতে প্রবেশে বাঁধা দান করে → উপজিহ্বা। [MAT: 11-12; MAT: 08-09]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_17",
+      "type": "single",
+      "question": "মানুষের ট্রাকিয়ার দৈর্ঘ্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫-৭ সেমি",
+        "b": "১০-১২ সেমি",
+        "c": "১৫-১৮ সেমি",
+        "d": "২০-২৫ সেমি"
+      },
+      "answer": "b",
+      "explanation": "মানুষের ট্রাকিয়ার দৈর্ঘ্য ১০-১২ সেমি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "ট্রাকিয়ার দৈর্ঘ্য → ১০-১২ সেমি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_18",
+      "type": "single",
+      "question": "মানুষের স্বরযন্ত্রে মোট কয়টি তরুণাস্থি রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩টি",
+        "b": "৬টি",
+        "c": "১২টি",
+        "d": "৯টি"
+      },
+      "answer": "d",
+      "explanation": "মানুষের স্বরযন্ত্রে ৩টি জোড় ও ৩টি বিজোড় মিলিয়ে মোট ৯টি তরুণাস্থি রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "স্বরযন্ত্রে তরুণাস্থি রয়েছে → ৯টি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_19",
+      "type": "multiple_completion",
+      "question": "স্বরযন্ত্রের জোড় তরুণাস্থি হলো—",
+      "statements": [
+        "i. অ্যারিটিনয়েড",
+        "ii. কর্নিকুলেট ও কিউনিফর্ম",
+        "iii. থাইরয়েড ও ক্রিকয়েড"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "স্বরযন্ত্রে ৩টি জোড় তরুণাস্থি থাকে—অ্যারিটিনয়েড, কর্নিকুলেট ও কিউনিফর্ম; থাইরয়েড ও ক্রিকয়েড বিজোড় তরুণাস্থি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "স্বরযন্ত্রে জোড় তরুণাস্থি → ৩টি (অ্যারিটিনয়েড, কর্নিকুলেট, কিউনিফর্ম)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_20",
+      "type": "multiple_completion",
+      "question": "স্বরযন্ত্রের বিজোড় তরুণাস্থি হলো—",
+      "statements": [
+        "i. থাইরয়েড ও ক্রিকয়েড",
+        "ii. অ্যারিটিনয়েড ও কিউনিফর্ম",
+        "iii. এপিগ্লটিস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "স্বরযন্ত্রে ৩টি বিজোড় তরুণাস্থি থাকে—থাইরয়েড, ক্রিকয়েড ও এপিগ্লটিস; অ্যারিটিনয়েড ও কিউনিফর্ম জোড় তরুণাস্থি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "স্বরযন্ত্রে বিজোড় তরুণাস্থি → ৩টি (থাইরয়েড, ক্রিকয়েড, এপিগ্লটিস)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_21",
+      "type": "single",
+      "question": "মানুষের স্বরযন্ত্রে স্বররজ্জু বা ভোকাল কর্ড কয়টি থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২টি",
+        "b": "৬টি",
+        "c": "৪টি",
+        "d": "৮টি"
+      },
+      "answer": "c",
+      "explanation": "স্বররজ্জু বা ভোকাল কর্ড ৪টি, যার মধ্যে ২টি true vocal cord এবং ২টি false vocal cord।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "স্বররজ্জু বা ভোকাল কর্ড → ৪টি (২টি true, ২টি false vocal cord)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_22",
+      "type": "single",
+      "question": "মানুষের শ্বাসনালিতে কয়টি তরুণাস্থি থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০-১২টি",
+        "b": "১৫-২০টি",
+        "c": "২২-২৫টি",
+        "d": "২৫-৩০টি"
+      },
+      "answer": "b",
+      "explanation": "শ্বাসনালিতে ১৫-২০টি তরুণাস্থি থাকে (আশরাফ স্যারের মতে ১৬-২০টি)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "শ্বাসনালিতে তরুণাস্থি থাকে → ১৫-২০ টি [১৬-২০ টি (আশরাফ স্যার)]।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_23",
+      "type": "single",
+      "question": "ট্রাকিয়ার তরুণাস্থিগুলোর প্রকৃতি কীরূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হায়ালিন",
+        "b": "স্থিতিস্থাপক",
+        "c": "শ্বেত তন্তুময়",
+        "d": "চুনময়"
+      },
+      "answer": "a",
+      "explanation": "ট্রাকিয়ার তরুণাস্থিগুলোর প্রকৃতি হায়ালিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "ট্রাকিয়ার তরুণাস্থিগুলোর প্রকৃতি → হায়ালিন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_24",
+      "type": "single",
+      "question": "নিচের কোনটি শ্বসনতন্ত্রে বায়ু ফিল্টার করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যালভিওলাস",
+        "b": "অ্যাট্রিয়াম",
+        "c": "গ্লটিস",
+        "d": "ব্রঙ্কাস"
+      },
+      "answer": "d",
+      "explanation": "ব্রঙ্কাস শ্বসনতন্ত্রে বায়ু ফিল্টার করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "বায়ু ফিল্টার করে → ব্রঙ্কাস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_25",
+      "type": "single",
+      "question": "ব্রঙ্কাই দুইটি ফুসফুসের কোন অংশ দিয়ে প্রবেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্লটিস দিয়ে",
+        "b": "ভেস্টিবিউল দিয়ে",
+        "c": "হাইলাম দিয়ে",
+        "d": "প্লিউরা দিয়ে"
+      },
+      "answer": "c",
+      "explanation": "ব্রঙ্কাই দুইটি হাইলাম দিয়ে ফুসফুসে প্রবেশ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "ব্রঙ্কাই দুইটি ফুসফুসে প্রবেশ করে → হাইলাম দিয়ে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_26",
+      "type": "multiple_completion",
+      "question": "ডান ব্রঙ্কাসের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. এটি দুইভাগে বিভক্ত",
+        "ii. এটি ছোট ও চওড়া",
+        "iii. এটি তিনভাগে বিভক্ত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ডান ব্রঙ্কাস ছোট, চওড়া এবং তিনভাগে বিভক্ত; বাম ব্রঙ্কাস দু'ভাগে বিভক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "ডান ব্রঙ্কাস → ছোট, চওড়া, তিনভাগে বিভক্ত।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_27",
+      "type": "single",
+      "question": "বাম ব্রঙ্কাস কয় ভাগে বিভক্ত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দু'ভাগে",
+        "b": "তিনভাগে",
+        "c": "চারভাগে",
+        "d": "পাঁচভাগে"
+      },
+      "answer": "a",
+      "explanation": "বাম ব্রঙ্কাস দু'ভাগে বিভক্ত হয় (বাম ফুসফুসের দুটি লোবের জন্য)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "বাম ব্রঙ্কাস → দু'ভাগে বিভক্ত।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_28",
+      "type": "single",
+      "question": "ট্রাকিয়ার দ্বিবিভাজনে সৃষ্ট যে ব্রঙ্কাস ফুসফুসে প্রবেশ করে, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লোবার ব্রঙ্কাস",
+        "b": "সেগমেন্টাল ব্রঙ্কাস",
+        "c": "টার্শিয়ারি ব্রঙ্কাস",
+        "d": "প্রাইমারি ব্রঙ্কাস"
+      },
+      "answer": "d",
+      "explanation": "ট্রাকিয়ার দ্বিবিভাজনে সৃষ্ট যে ব্রঙ্কাস ফুসফুসে প্রবেশ করে তাকে প্রাইমারি ব্রঙ্কাস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "ট্রাকিয়া দ্বিবিভাজনে সৃষ্ট যে ব্রঙ্কাস ফুসফুসে প্রবেশ করে তাকে বলে → প্রাইমারি ব্রঙ্কাস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_29",
+      "type": "single",
+      "question": "ফুসফুসের প্রত্যেক লোবে কোনটি প্রবেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রাইমারি ব্রঙ্কাস",
+        "b": "সেকেন্ডারি বা লোবার ব্রঙ্কাস",
+        "c": "টার্শিয়ারি বা সেগমেন্টাল ব্রঙ্কাস",
+        "d": "প্রান্তীয় ব্রঙ্কিওল"
+      },
+      "answer": "b",
+      "explanation": "ফুসফুসের প্রত্যেক লোবে সেকেন্ডারি বা লোবার ব্রঙ্কাস প্রবেশ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "প্রত্যেক লোবে প্রবেশ করে → সেকেন্ডারি/লোবার ব্রঙ্কাস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_30",
+      "type": "single",
+      "question": "শ্বসনতন্ত্রে বায়ু প্রবাহের সঠিক গতিপথ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রাকিয়া → প্রাইমারি ব্রঙ্কাস → সেকেন্ডারি ব্রঙ্কাস → টার্শিয়ারি ব্রঙ্কাস → প্রান্তীয় ব্রঙ্কিওল → শ্বসন ব্রঙ্কিওল → অ্যালভিওলার নালি → অ্যাট্রিয়াম → অ্যালভিওলার থলি → অ্যালভিওলাস",
+        "b": "ট্রাকিয়া → সেকেন্ডারি ব্রঙ্কাস → প্রাইমারি ব্রঙ্কাস → টার্শিয়ারি ব্রঙ্কাস → প্রান্তীয় ব্রঙ্কিওল → শ্বসন ব্রঙ্কিওল → অ্যালভিওলার নালি → অ্যাট্রিয়াম → অ্যালভিওলার থলি → অ্যালভিওলাস",
+        "c": "ট্রাকিয়া → প্রাইমারি ব্রঙ্কাস → সেকেন্ডারি ব্রঙ্কাস → টার্শিয়ারি ব্রঙ্কাস → শ্বসন ব্রঙ্কিওল → প্রান্তীয় ব্রঙ্কিওল → অ্যালভিওলার নালি → অ্যাট্রিয়াম → অ্যালভিওলার থলি → অ্যালভিওলাস",
+        "d": "ট্রাকিয়া → প্রাইমারি ব্রঙ্কাস → সেকেন্ডারি ব্রঙ্কাস → টার্শিয়ারি ব্রঙ্কাস → প্রান্তীয় ব্রঙ্কিওল → শ্বসন ব্রঙ্কিওল → অ্যাট্রিয়াম → অ্যালভিওলার নালি → অ্যালভিওলাস → অ্যালভিওলার থলি"
+      },
+      "answer": "a",
+      "explanation": "শ্বসনতন্ত্রে বায়ু প্রবাহের সঠিক গতিপথ হলো: ট্রাকিয়া → প্রাইমারি ব্রঙ্কাস → সেকেন্ডারি/লোবার ব্রঙ্কাস → টার্শিয়ারি/সেগমেন্টাল ব্রঙ্কাস → প্রান্তীয় ব্রঙ্কিওল → শ্বসন ব্রঙ্কিওল → অ্যালভিওলার নালি → অ্যাট্রিয়াম → অ্যালভিওলার থলি → অ্যালভিওলাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "শ্বসনতন্ত্রে বায়ু প্রবাহের গতিপথ হলোঃ ট্রাকিয়া → প্রাইমারি ব্রঙ্কাস → সেকেন্ডারি/ লোবার ব্রঙ্কাস → টার্শিয়ারি/ সেগমেন্টাল ব্রঙ্কাস → প্রান্তীয় ব্রঙ্কিওল → শ্বসন ব্রঙ্কিওল → অ্যালভিওলার নালি → অ্যাট্রিয়াম → অ্যালভিওলার থলি → অ্যালভিওলাস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_31",
+      "type": "single",
+      "question": "ফুসফুসের দ্বিস্তরী আবরণকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেরিকার্ডিয়াম",
+        "b": "পেরিটোনিয়াম",
+        "c": "প্লিউরা",
+        "d": "মেনিনজেস"
+      },
+      "answer": "c",
+      "explanation": "ফুসফুসের দ্বিস্তরী আবরণকে প্লিউরা বলে।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "ফুসফুসের দ্বিস্তরী আবরণকে বলে → প্লিউরা। [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_32",
+      "type": "single",
+      "question": "ফুসফুসের দ্বিস্তরী আবরণের ভিতরের পর্দার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারাইটাল প্লিউরা",
+        "b": "ভিসেরাল প্লিউরা",
+        "c": "ট্রাবেকুলি",
+        "d": "ডায়াফ্রাম"
+      },
+      "answer": "b",
+      "explanation": "ফুসফুসের দ্বিস্তরী আবরণ প্লিউরার ভিতরের পর্দার নাম ভিসেরাল প্লিউরা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "ফুসফুসের দ্বিস্তরী আবরণের ভিতরের পর্দার নাম → ভিসেরাল প্লিউরা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_33",
+      "type": "single",
+      "question": "ফুসফুস আবরণীর দুটি স্তরের মাঝে কী থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সারফ্যাকট্যান্ট",
+        "b": "মিউকাস",
+        "c": "রক্তরস",
+        "d": "প্লিউরাল রস বা সেরাস ফ্লুইড"
+      },
+      "answer": "d",
+      "explanation": "ফুসফুস আবরণী প্লিউরার দুটি স্তরের মাঝে প্লিউরাল রস বা সেরাস ফ্লুইড থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 68,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "ফুসফুস আবরণীর দুটি স্তরের মাঝে থাকে → প্লিউরাল রস বা সেরাস ফ্লুইড।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_34",
+      "type": "multiple_completion",
+      "question": "ফুসফুসের আবরণী প্লিউরার কাজ হলো—",
+      "statements": [
+        "i. ফুসফুসের বহিঃপৃষ্ঠকে রক্ষা করা",
+        "ii. প্রকোষ্ঠে বিভক্ত করা",
+        "iii. ফুসফুসের পৃষ্ঠকে পিচ্ছিল রাখা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ফুসফুসের বহিঃপৃষ্ঠকে রক্ষা করা, প্রকোষ্ঠে বিভক্ত করা এবং পৃষ্ঠকে পিচ্ছিলকরণ প্লিউরার কাজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "ফুসফুসের বহিঃপৃষ্ঠকে রক্ষা, প্রকোষ্ঠে বিভক্ত করা, পৃষ্ঠকে পিচ্ছিলকরণ → প্লিউরার কাজ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_35",
+      "type": "single",
+      "question": "মানুষের ডান ও বাম ফুসফুসে যথাক্রমে কয়টি করে লোব থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুইটি ও তিনটি",
+        "b": "তিনটি ও দুইটি",
+        "c": "তিনটি ও তিনটি",
+        "d": "চারটি ও দুইটি"
+      },
+      "answer": "b",
+      "explanation": "মানুষের ডান ফুসফুসে তিনটি এবং বাম ফুসফুসে দুইটি লোব থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "ডান ফুসফুসে লোব → তিনটি (বাম ফুসফুসে দুইটি)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_36",
+      "type": "single",
+      "question": "প্রতিটি ফুসফুসের যে স্থান দিয়ে ক্লোমনালি (Bronchi), রক্তনালি ও লসিকানালি প্রবেশ করে, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইলাম",
+        "b": "গ্লটিস",
+        "c": "ট্রাবেকুলি",
+        "d": "অ্যাট্রিয়াম"
+      },
+      "answer": "a",
+      "explanation": "প্রতিটি ফুসফুসের যে স্থান দিয়ে ক্লোমনালি (Bronchi), রক্তনালি ও লসিকানালি প্রবেশ করে তাকে হাইলাম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "প্রতিটি ফুসফুসের যে স্থান দিয়ে ক্লোমনালি (Bronchi), রক্তনালি ও লসিকানালি প্রবেশ করে তাকে বলে → হাইলাম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_37",
+      "type": "single",
+      "question": "মানুষের বাম ফুসফুসে কয়টি সেগমেন্ট থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫টি",
+        "b": "৬টি",
+        "c": "১০টি",
+        "d": "৮টি"
+      },
+      "answer": "d",
+      "explanation": "মানুষের বাম ফুসফুসে ৮টি সেগমেন্ট থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "বাম ফুসফুসে সেগমেন্ট → ৮টি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_38",
+      "type": "single",
+      "question": "মানুষের ডান ফুসফুসে কয়টি সেগমেন্ট থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬টি",
+        "b": "৮টি",
+        "c": "১০টি",
+        "d": "১২টি"
+      },
+      "answer": "c",
+      "explanation": "মানুষের ডান ফুসফুসে ১০টি সেগমেন্ট থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "ডান ফুসফুসে সেগমেন্ট থাকে → ১০ টি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_39",
+      "type": "multiple_completion",
+      "question": "মানুষের ফুসফুসের কাজের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. দেহের তাপমাত্রা নিয়ন্ত্রণ ও পানি সাম্যতা রক্ষা",
+        "ii. ইমিউনোগ্লোবিন ক্ষরণ ও অম্ল-ক্ষারের ভারসাম্য রক্ষা",
+        "iii. ঘ্রাণ উদ্দীপনা গ্রহণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ফুসফুসের কাজের মধ্যে রয়েছে প্রধান শ্বসন অঙ্গ হিসেবে কাজ করা, প্রোটিন-ফ্যাট-কার্বোহাইড্রেট সংশ্লেষ, তাপমাত্রা নিয়ন্ত্রণ, পানি সাম্যতা রক্ষা, শব্দ সৃষ্টি, ইমিউনোগ্লোবিন ক্ষরণ ও অম্ল-ক্ষারের ভারসাম্য রক্ষা; ঘ্রাণ উদ্দীপনা গ্রহণ করে নাসাগহ্বরের অলফ্যাক্টরি কোষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "ফুসফুসের কাজ → প্রধান শ্বসন অঙ্গ, বিভিন্ন ধরনের প্রোটিন, ফ্যাট ও কার্বোহাইড্রেট সংশ্লেষ, দেহের তাপমাত্রা নিয়ন্ত্রণ, পানি সাম্যতা রক্ষা, শব্দ সৃষ্টি, ইমিউনোগ্লোবিন ক্ষরণ, অম্ল ক্ষারের ভারসাম্য রক্ষা, [নরঅ্যাড্রিনালিন ও অ্যাড্রিনালিনকে নিষ্ক্রিয় করা (আলীম স্যার)]।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_40",
+      "type": "single",
+      "question": "ফুসফুসীয় টিস্যু কর্তৃক নিচের কোনটি ক্ষরিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রাডিকিনিন ও প্রোস্টাগ্লান্ডিন",
+        "b": "সেরোটোনিন ও হিস্টামিন",
+        "c": "অ্যাড্রিনালিন ও নরঅ্যাড্রিনালিন",
+        "d": "ইনসুলিন ও গ্লুকাগন"
+      },
+      "answer": "b",
+      "explanation": "ফুসফুসীয় টিস্যু কর্তৃক সেরোটোনিন ও হিস্টামিন ক্ষরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "ফুসফুসীয় টিস্যু কর্তৃক ক্ষরিত হয় → সেরোটোনিন ও হিস্টামিন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_41",
+      "type": "single",
+      "question": "ফুসফুসীয় টিস্যু কর্তৃক নিচের কোনটি তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেরোটোনিন ও হিস্টামিন",
+        "b": "থাইরক্সিন ও ক্যালসিটোনিন",
+        "c": "ব্রাডিকিনিন ও প্রোস্টাগ্লান্ডিন",
+        "d": "হিমোগ্লোবিন ও হিমোসায়ানিন"
+      },
+      "answer": "c",
+      "explanation": "ফুসফুসীয় টিস্যু কর্তৃক ব্রাডিকিনিন ও প্রোস্টাগ্লান্ডিন তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "ফুসফুসীয় টিস্যু কর্তৃক তৈরি হয় → ব্রাডিকিনিন ও প্রোস্টাগ্লান্ডিন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_42",
+      "type": "single",
+      "question": "ফুসফুসে জীবাণুর আক্রমণ প্রতিরোধ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যালভিওলার ম্যাক্রোফেজ",
+        "b": "অলফ্যাক্টরি কোষ",
+        "c": "সেপ্টাল কোষ",
+        "d": "স্কোয়ামাস আবরণী কোষ"
+      },
+      "answer": "a",
+      "explanation": "অ্যালভিওলার ম্যাক্রোফেজ ফুসফুসে জীবাণুর আক্রমণ প্রতিরোধ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "ফুসফুসে জীবাণুর আক্রমণ প্রতিরোধ করে → অ্যালভিওলার ম্যাক্রোফেজ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_43",
+      "type": "single",
+      "question": "ফুসফুসের গঠন ও কাজের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রঙ্কিওল",
+        "b": "ট্রাবেকুলি",
+        "c": "লোবিউল",
+        "d": "অ্যালভিওলাস"
+      },
+      "answer": "d",
+      "explanation": "অ্যালভিওলাস হলো ফুসফুসের গঠন ও কাজের একক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "ফুসফুসের গঠন ও কাজের একক → অ্যালভিওলাস।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_44",
+      "type": "single",
+      "question": "মানুষের দুটি ফুসফুসে অ্যালভিওলাইয়ের সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১২০ মিলিয়ন",
+        "b": "২৫০ মিলিয়ন",
+        "c": "৪৮০ মিলিয়ন",
+        "d": "৯৫০ মিলিয়ন"
+      },
+      "answer": "c",
+      "explanation": "মানুষের দুটি ফুসফুসে প্রায় ৪৮০ মিলিয়ন (৩০০-৫০০ মিলিয়ন) অ্যালভিওলাই থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "দুটি ফুসফুসে অ্যালভিওলাই থাকে → ৪৮০ মিলিয়ন (৩০০-৫০০ মিলিয়ন)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_45",
+      "type": "single",
+      "question": "শ্বসন একক (respiratory unit) বলতে কোন অংশকে বোঝায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রাকিয়া থেকে ব্রঙ্কাস পর্যন্ত অংশ",
+        "b": "শ্বসন ব্রঙ্কিওল থেকে অ্যালভিওলাস পর্যন্ত অংশ",
+        "c": "প্রাইমারি ব্রঙ্কাস থেকে প্রান্তীয় ব্রঙ্কিওল পর্যন্ত অংশ",
+        "d": "নাসাগহ্বর থেকে স্বরযন্ত্র পর্যন্ত অংশ"
+      },
+      "answer": "b",
+      "explanation": "শ্বসন ব্রঙ্কিওল থেকে অ্যালভিওলাস পর্যন্ত অংশকে শ্বসন একক (respiratory unit) বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "শ্বসন একক (respiratory unit) হলো → শ্বসন ব্রঙ্কিওল থেকে অ্যালভিওলাস পর্যন্ত অংশ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_46",
+      "type": "single",
+      "question": "শ্বসনতন্ত্রের কোন অংশে অক্সিজেন ও কার্বন ডাই-অক্সাইডের বিনিময় হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যালভিওলাস",
+        "b": "ট্রাকিয়া",
+        "c": "ব্রঙ্কাস",
+        "d": "স্বরযন্ত্র"
+      },
+      "answer": "a",
+      "explanation": "শ্বসনতন্ত্রের অ্যালভিওলাসে অক্সিজেন ও কার্বন ডাই-অক্সাইডের বিনিময় হয়।",
+      "exam_tags": [
+        "MAT: 19-20",
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "শ্বসনতন্ত্রের যে অংশে অক্সিজেন ও কার্বন ডাই অক্সাইডের বিনিময় হয় → অ্যালভিওলাস। [MAT: 19-20; DAT: 23-24]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_47",
+      "type": "single",
+      "question": "অ্যালভিওলাইয়ে শ্বসন গ্যাস O₂ ও CO₂ এর বিনিময় কোন প্রক্রিয়ায় ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অভিস্রবণ প্রক্রিয়ায়",
+        "b": "সক্রিয় পরিবহন প্রক্রিয়ায়",
+        "c": "ইমবাইবিশন প্রক্রিয়ায়",
+        "d": "ব্যাপন প্রক্রিয়ায়"
+      },
+      "answer": "d",
+      "explanation": "অ্যালভিওলাইয়ে শ্বসন গ্যাস O₂ ও CO₂ এর বিনিময় ব্যাপন প্রক্রিয়ায় ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "অ্যালভিওলাই এ শ্বসন গ্যাস O₂ ও CO₂ এর বিনিময় ঘটে → ব্যাপন প্রক্রিয়ায়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_48",
+      "type": "single",
+      "question": "অ্যালভিওলাসে উপস্থিত আবরণী কোষের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কিউবয়ডাল আবরণী কোষ",
+        "b": "কলামনার আবরণী কোষ",
+        "c": "স্কোয়ামাস আবরণী কোষ",
+        "d": "সিউডোস্ট্র্যাটিফাইড আবরণী কোষ"
+      },
+      "answer": "c",
+      "explanation": "অ্যালভিওলাসে স্কোয়ামাস আবরণী কোষ উপস্থিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "অ্যালভিওলাসে উপস্থিত আবরণী কোষের নাম → স্কোয়ামাস আবরণী কোষ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_49",
+      "type": "single",
+      "question": "অ্যালভিওলাসের প্রাচীরের বহিরাগত অনাকাঙ্ক্ষিত বস্তু কী দ্বারা বিনষ্ট হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাক্রোফেজ দ্বারা",
+        "b": "সেপ্টাল কোষ দ্বারা",
+        "c": "অলফ্যাক্টরি কোষ দ্বারা",
+        "d": "প্লিউরাল রস দ্বারা"
+      },
+      "answer": "a",
+      "explanation": "অ্যালভিওলাসের প্রাচীরের বহিরাগত অনাকাঙ্ক্ষিত বস্তু ম্যাক্রোফেজ দ্বারা বিনষ্ট হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "অ্যালভিওলাসের প্রাচীরের বহিরাগত অনাকাঙ্ক্ষিত বস্তু বিনষ্ট হয় → ম্যাক্রোফেজ দ্বারা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_50",
+      "type": "single",
+      "question": "অ্যালভিওলাসে কয় ধরনের আবরণী কোষ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ ধরনের",
+        "b": "২ ধরনের",
+        "c": "৩ ধরনের",
+        "d": "৪ ধরনের"
+      },
+      "answer": "b",
+      "explanation": "অ্যালভিওলাসে ২ ধরনের আবরণী কোষ থাকে—টাইপ-১ এবং টাইপ-২।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "অ্যালভিওলাসে ২ ধরনের আবরণী কোষ থাকে → টাইপ-১, টাইপ-২।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_51",
+      "type": "single",
+      "question": "সারফেকট্যান্ট নামক পদার্থ নিঃসৃত করে কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টাইপ I অ্যালভিওলার কোষ",
+        "b": "অলফ্যাক্টরি কোষ",
+        "c": "অ্যালভিওলার ম্যাক্রোফেজ",
+        "d": "টাইপ II অ্যালভিওলার কোষ বা সেপ্টাল কোষ"
+      },
+      "answer": "d",
+      "explanation": "টাইপ II অ্যালভিওলার কোষ বা সেপ্টাল কোষ সারফেকট্যান্ট নামক পদার্থ নিঃসৃত করে।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "সারফেকট্যান্ট নামক পদার্থ নিঃসৃত করে → টাইপ II অ্যালভিওলার কোষ/ সেপ্টাল কোষ। [MAT: 17-18]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_52",
+      "type": "multiple_completion",
+      "question": "সারফেকট্যান্টের প্রকৃতি হলো—",
+      "statements": [
+        "i. এটি ডিটারজেন্ট জাতীয় পদার্থ",
+        "ii. এটি ফসফোলিপিড",
+        "iii. এটি শর্করা জাতীয় পদার্থ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সারফেকট্যান্ট হলো ফসফোলিপিড সমৃদ্ধ ডিটারজেন্ট জাতীয় পদার্থ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "সারফেকট্যান্ট → ডিটারজেন্ট জাতীয় পদার্থ, ফসফোলিপিড।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_53",
+      "type": "single",
+      "question": "অ্যালভিওলাসের প্রাচীরের তরল পদার্থের পৃষ্ঠটান কমিয়ে দেয় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হিস্টামিন",
+        "b": "সেরোটোনিন",
+        "c": "সারফ্যাকট্যান্ট",
+        "d": "প্লিউরাল রস"
+      },
+      "answer": "c",
+      "explanation": "সারফ্যাকট্যান্ট অ্যালভিওলাসের প্রাচীরের তরল পদার্থের পৃষ্ঠটান কমিয়ে দেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "অ্যালভিওলাসের প্রাচীরের তরল পদার্থের পৃষ্ঠটান কমিয়ে দেয় → সারফ্যাকট্যান্ট।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_54",
+      "type": "single",
+      "question": "মানবভ্রূণে প্রথম সারফ্যাকটেন্ট ক্ষরণ শুরু হয় কত সপ্তাহে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১২-১৪ সপ্তাহে",
+        "b": "১৬-১৮ সপ্তাহে",
+        "c": "২৮-৩০ সপ্তাহে",
+        "d": "২০-২২ সপ্তাহে"
+      },
+      "answer": "d",
+      "explanation": "মানবভ্রূণে ২০-২২ সপ্তাহে প্রথম সারফ্যাকটেন্ট ক্ষরণ শুরু হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "মানবভ্রূণে প্রথম সারফ্যাকটেন্ট ক্ষরণ শুরু হয় → ২০-২২ সপ্তাহে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_55",
+      "type": "single",
+      "question": "কত সপ্তাহের আগে মানবভ্রূণকে স্বাধীন অস্তিত্বের অধিকারী গণ্য করা হয় না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬ সপ্তাহের আগে",
+        "b": "২৪ সপ্তাহের আগে",
+        "c": "২৮ সপ্তাহের আগে",
+        "d": "৩২ সপ্তাহের আগে"
+      },
+      "answer": "b",
+      "explanation": "২৪ সপ্তাহের আগে মানবভ্রূণকে স্বাধীন অস্তিত্বের অধিকারী গণ্য করা হয় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "মানবভ্রূণকে স্বাধীন অস্তিত্বের অধিকারী গণ্য করা হয় না → ২৪ সপ্তাহের আগে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_56",
+      "type": "single",
+      "question": "ট্র্যাবেকুলি কোথায় পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফুসফুসে",
+        "b": "স্বরযন্ত্রে",
+        "c": "নাসাগহ্বরে",
+        "d": "ট্রাকিয়ায়"
+      },
+      "answer": "a",
+      "explanation": "ট্র্যাবেকুলি ফুসফুসে পাওয়া যায়, যা অ্যালভিওলাই পৃথককারী ব্যবধায়ক পর্দা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "ট্র্যাবেকুলি পাওয়া যায় → ফুসফুসে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_57",
+      "type": "single",
+      "question": "মানবদেহের শ্বাসপেশি কোনগুলো?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাইসেপস ও ট্রাইসেপস পেশি",
+        "b": "ডেল্টয়েড ও পেক্টোরালিস পেশি",
+        "c": "ডায়াফ্রাম ও ইন্টারকোস্টাল পেশি",
+        "d": "হৃৎপেশি ও মসৃণ পেশি"
+      },
+      "answer": "c",
+      "explanation": "ডায়াফ্রাম ও ইন্টারকোস্টাল পেশি হলো মানবদেহের শ্বাসপেশি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "শ্বাসপেশি → ডায়াফ্রাম ও ইন্টারকোস্টাল পেশি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_58",
+      "type": "single",
+      "question": "শ্বাসগ্রহণের জন্য বক্ষগহ্বরকে বিস্তৃত করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লিউরা",
+        "b": "ট্রাবেকুলি",
+        "c": "এপিগ্লটিস",
+        "d": "ডায়াফ্রাম"
+      },
+      "answer": "d",
+      "explanation": "ডায়াফ্রাম শ্বাসগ্রহণের জন্য বক্ষগহ্বরকে বিস্তৃত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "শ্বাসগ্রহণের জন্য বক্ষগহ্বরকে বিস্তৃত করে → ডায়াফ্রাম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_59",
+      "type": "single",
+      "question": "কিসের সংকোচন ও প্রসারণের ফলে বক্ষগহ্বরের আয়তনের হ্রাস-বৃদ্ধি ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লিউরা আবরণীর",
+        "b": "ডায়াফ্রাম পেশির",
+        "c": "স্বরযন্ত্রের তরুণাস্থির",
+        "d": "ট্রাকিয়ার তরুণাস্থির"
+      },
+      "answer": "b",
+      "explanation": "ডায়াফ্রাম পেশির সংকোচন ও প্রসারণের ফলে বক্ষগহ্বরের আয়তনের হ্রাস-বৃদ্ধি ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "বক্ষগহ্বরের আয়তনের হ্রাস-বৃদ্ধি ঘটে → ডায়াফ্রাম পেশির সঙ্কোচন ও প্রসারণের ফলে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_60",
+      "type": "single",
+      "question": "নিঃশ্বাসের মাধ্যমে প্রতিদিন কতটুকু পানি অপসারণ হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪০০-৬০০ মিলিলিটার",
+        "b": "১০০-২০০ মিলিলিটার",
+        "c": "২০০-৩৫০ মিলিলিটার",
+        "d": "১০০০-১২০০ মিলিলিটার"
+      },
+      "answer": "a",
+      "explanation": "নিঃশ্বাসের মাধ্যমে প্রতিদিন ৪০০-৬০০ মিলিলিটার পানি অপসারণ হয় (আলীম স্যারের মতে ৬০০-৮০০ মিলিলিটার)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "নিঃশ্বাসের মাধ্যমে প্রতিদিন পানি অপসারণ হয় → ৪০০-৬০০ মিলিলিটার [৬০০-৮০০ মিলি. (আলীম স্যার)]।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_61",
+      "type": "multiple_completion",
+      "question": "মানুষের শ্বসনতন্ত্রের কাজ হলো—",
+      "statements": [
+        "i. শ্বসন গ্যাসের বিনিময় ও শক্তি উৎপাদন",
+        "ii. পিত্তরস উৎপাদন ও খাদ্য পরিপাক",
+        "iii. হোমিওস্ট্যাসিস ও সংবহনতন্ত্রের জড়তা রোধ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "শ্বসনতন্ত্রের কাজের মধ্যে রয়েছে শ্বসন গ্যাসের বিনিময়, শক্তি উৎপাদন, পানি সাম্য, তাপ নিয়ন্ত্রণ, এসিড-ক্ষারের সাম্যতা, শব্দ উৎপাদন, হোমিওস্ট্যাসিস, দূষিত পদার্থের প্রবেশ রোধ, উদ্বায়ী গ্যাস নিষ্কাশন, হরমোন ও আয়ন ঘনত্ব নিয়ন্ত্রণ এবং সংবহনতন্ত্রের জড়তা রোধ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "শ্বসনতন্ত্রের কাজ → শ্বসন গ্যাসের বিনিময়, শক্তি উৎপাদন, পানি সাম্য, তাপ নিয়ন্ত্রণ, এসিড ক্ষারের সাম্যতা, শব্দ উৎপাদন, হোমিওস্ট্যাসিস, দূষিত পদার্থের প্রবেশ রোধ, উদ্বায়ী গ্যাস নিষ্কাশন, হরমোন ও আয়ন ঘনত্ব নিয়ন্ত্রণ, সংবহনতন্ত্রের জড়তা রোধ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_62",
+      "type": "single",
+      "question": "অ্যালভিওলাই পৃথককারী ব্যবধায়ক পর্দাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লিউরা",
+        "b": "হাইলাম",
+        "c": "ট্রাবেকুলি",
+        "d": "ডায়াফ্রাম"
+      },
+      "answer": "c",
+      "explanation": "অ্যালভিওলাই পৃথককারী ব্যবধায়ক পর্দাকে ট্রাবেকুলি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "অ্যালভিওলাই পৃথককারী ব্যবধায়ক পর্দা → ট্রাবেকুলি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_63",
+      "type": "single",
+      "question": "পূর্ণবয়স্ক সুস্থ মানুষের বিশ্রামকালে প্রতি মিনিটে কতবার শ্বাসক্রিয়া সংঘটিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮-১২ বার",
+        "b": "২০-২৫ বার",
+        "c": "২৬-৩০ বার",
+        "d": "১৪-১৮ বার"
+      },
+      "answer": "d",
+      "explanation": "পূর্ণবয়স্ক সুস্থ মানুষের বিশ্রামকালে প্রতি মিনিটে ১৪-১৮ বার শ্বাসক্রিয়া সংঘটিত হয়।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "পূর্ণবয়স্ক সুস্থ মানুষের বিশ্রামকালে শ্বাসক্রিয়া সংঘটিত হয় প্রতি মিনিটে → ১৪-১৮ বার। [DAT: 17-18]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_64",
+      "type": "multiple_completion",
+      "question": "সক্রিয় প্রক্রিয়া প্রশ্বাসের সময় ঘটে—",
+      "statements": [
+        "i. ইন্টারকোস্টাল পেশির প্রসারণ",
+        "ii. বক্ষগহ্বরের অগ্র-পশ্চাৎ ও অনুপ্রস্থ ব্যাস বৃদ্ধি",
+        "iii. ফুসফুসের প্রসারণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সক্রিয় প্রক্রিয়া প্রশ্বাসের সময় ইন্টারকোস্টাল পেশির সংকোচনের ফলে বক্ষগহ্বরের অগ্র-পশ্চাৎ ব্যাসসহ অনুপ্রস্থ ব্যাস বৃদ্ধি পায় এবং ফুসফুস প্রসারিত হয়।",
+      "exam_tags": [
+        "MAT: 11-12",
+        "MAT: 08-09"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "সক্রিয় প্রক্রিয়া প্রশ্বাসের সময় → ইন্টারকোস্টাল পেশির সংকোচনের ফলে বক্ষগহ্বরের অগ্র-পশ্চাৎ ব্যাসসহ অনুপ্রস্থ ব্যাস বৃদ্ধি পায়, ফুসফুস প্রসারিত হয়। [MAT: 11-12; MAT: 08-09]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_65",
+      "type": "multiple_completion",
+      "question": "নিষ্ক্রিয় পদ্ধতি নিঃশ্বাসের সময়—",
+      "statements": [
+        "i. বক্ষগহ্বরের আয়তন হ্রাস পায়",
+        "ii. ফুসফুসের আয়তন হ্রাস পায়",
+        "iii. ডায়াফ্রাম ও ইন্টারকোস্টাল পেশির প্রসারণ ঘটে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "নিষ্ক্রিয় পদ্ধতি নিঃশ্বাসের সময় বক্ষগহ্বর ও ফুসফুস দুটির আয়তন হ্রাস পায় এবং ডায়াফ্রাম ও ইন্টারকোস্টাল পেশির প্রসারণ ঘটে।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "নিষ্ক্রিয় পদ্ধতি নিঃশ্বাসের সময় → বক্ষগহ্বর ও ফুসফুস দুটির আয়তন হ্রাস পায়, ডায়াফ্রাম ও ইন্টারকোস্টাল পেশির প্রসারণ ঘটে। [DAT: 24-25]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_66",
+      "type": "single",
+      "question": "প্রতিবার প্রশ্বাস-নিশ্বাসের সময় যে পরিমাণ বায়ু ফুসফুসে ঢুকে কিংবা বের হয়, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টাইডাল ভলিউম বা বায়ুমাত্রা",
+        "b": "ভাইটাল ক্যাপাসিটি বা বায়ুধারণ ক্ষমতা",
+        "c": "রেসিডুয়াল ভলিউম",
+        "d": "ফুসফুসীয় চাপ"
+      },
+      "answer": "a",
+      "explanation": "প্রতিবার প্রশ্বাস-নিশ্বাসের সময় যে পরিমাণ বায়ু ফুসফুসে ঢুকে কিংবা বের হয় তাকে টাইডাল ভলিউম বা বায়ুমাত্রা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "প্রতিবার প্রশ্বাস-নিশ্বাসের সময় যে পরিমাণ বায়ু ফুসফুসে ঢুকে কিংবা বের হয় তাকে বলে → টাইডাল ভলিউম/ বায়ুমাত্রা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_67",
+      "type": "single",
+      "question": "ফুসফুসের সর্বোচ্চ বায়ুধারণ ক্ষমতাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টাইডাল ভলিউম",
+        "b": "ভাইটাল ক্যাপাসিটি বা বায়ুধারণ ক্ষমতা",
+        "c": "রেসিডুয়াল ভলিউম",
+        "d": "শ্বসন একক"
+      },
+      "answer": "b",
+      "explanation": "ফুসফুসের সর্বোচ্চ বায়ুধারণ ক্ষমতাকে ভাইটাল ক্যাপাসিটি বা বায়ুধারণ ক্ষমতা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "ফুসফুসের সর্বোচ্চ বায়ুধারণ ক্ষমতাকে বলে → ভাইটাল ক্যাপাসিটি/ বায়ুধারণ ক্ষমতা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_68",
+      "type": "single",
+      "question": "বিশ্রামরত অবস্থায় একজন পূর্ণবয়স্ক সুস্থ মানুষের Tidal Volume এর পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৫০ মি.লি",
+        "b": "১৫০০ মি.লি",
+        "c": "৫০০ মি.লি",
+        "d": "৪৫০০ মি.লি"
+      },
+      "answer": "c",
+      "explanation": "বিশ্রামরত অবস্থায় একজন পূর্ণবয়স্ক সুস্থ মানুষের Tidal Volume এর পরিমাণ ৫০০ মি.লি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "বিশ্রামরত অবস্থায় একজন পূর্ণবয়স্ক সুস্থ মানুষের Tidal Volume এর পরিমাণ → ৫০০ মি.লি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_69",
+      "type": "single",
+      "question": "স্বাভাবিক মানুষ ও দৌড়বিদের ফুসফুসের Vital Capacity এর পরিমাণ যথাক্রমে কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩৫০০ মি.লি ও ৫০০০ মি.লি",
+        "b": "৪০০০ মি.লি ও ৫৫০০ মি.লি",
+        "c": "৫০০০ মি.লি ও ৭০০০ মি.লি",
+        "d": "৪৫০০ মি.লি ও ৬০০০ মি.লি"
+      },
+      "answer": "d",
+      "explanation": "ফুসফুসের Vital Capacity স্বাভাবিক অবস্থায় ৪৫০০ মি.লি এবং দৌড়বিদের ক্ষেত্রে ৬০০০ মি.লি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "ফুসফুসের Vital Capacity এর পরিমাণঃ স্বাভাবিক ৪৫০০ মি.লি; দৌড়বিদ ৬০০০ মি.লি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_70",
+      "type": "single",
+      "question": "মানুষের প্রশ্বাস-নিঃশ্বাস কার্যক্রম কয় ভাবে নিয়ন্ত্রিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ ভাবে",
+        "b": "৩ ভাবে",
+        "c": "৪ ভাবে",
+        "d": "৫ ভাবে"
+      },
+      "answer": "a",
+      "explanation": "মানুষের প্রশ্বাস-নিঃশ্বাস কার্যক্রম ২ ভাবে নিয়ন্ত্রিত হয়—স্নায়বিক ও রাসায়নিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "মানুষের প্রশ্বাস নিঃশ্বাস কার্যক্রম নিয়ন্ত্রণ হয় → ২ ভাবে (স্নায়বিক ও রাসায়নিক)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_71",
+      "type": "single",
+      "question": "মস্তিষ্কের শ্বাসক্রিয়া কয়টি কেন্দ্র দ্বারা নিয়ন্ত্রিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুইটি কেন্দ্র দ্বারা",
+        "b": "তিনটি কেন্দ্র দ্বারা",
+        "c": "চারটি কেন্দ্র দ্বারা",
+        "d": "ছয়টি কেন্দ্র দ্বারা"
+      },
+      "answer": "c",
+      "explanation": "মস্তিষ্কের শ্বাসক্রিয়া চারটি কেন্দ্র দ্বারা নিয়ন্ত্রিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "মস্তিষ্কের শ্বাসক্রিয়া নিয়ন্ত্রিত হয় → চারটি কেন্দ্র দ্বারা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_72",
+      "type": "single",
+      "question": "শ্বসনের কেন্দ্র মস্তিষ্কের কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেরেবেলামে",
+        "b": "মেডুলায়",
+        "c": "থ্যালামাসে",
+        "d": "হাইপোথ্যালামাসে"
+      },
+      "answer": "b",
+      "explanation": "শ্বসনের কেন্দ্র মস্তিষ্কের মেডুলায় অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "শ্বসনের কেন্দ্র অবস্থিত মস্তিষ্কের → মেডুলায়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_73",
+      "type": "single",
+      "question": "মস্তিষ্কের পনসে অবস্থিত শ্বসনের স্নায়ুকেন্দ্র কোন দুটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রশ্বাস কেন্দ্র ও নিঃশ্বাস কেন্দ্র",
+        "b": "অলফ্যাক্টরি কেন্দ্র ও গ্যাগ কেন্দ্র",
+        "c": "হাইপোথ্যালামিক ও সেরেব্রাল কেন্দ্র",
+        "d": "নিউমোট্যাক্সিক ও অ্যাপনিউস্টিক"
+      },
+      "answer": "d",
+      "explanation": "পনসে অবস্থিত শ্বসনের স্নায়ুকেন্দ্র দুটি হলো নিউমোট্যাক্সিক ও অ্যাপনিউস্টিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "পনসে অবস্থিত শ্বসনের স্নায়ুকেন্দ্র → নিউমোট্যাক্সিক ও অ্যাপনিউস্টিক।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_74",
+      "type": "single",
+      "question": "রক্তে CO₂ এর উপস্থিতির উদ্দীপনা কীভাবে প্রশ্বাস কেন্দ্রে পৌঁছায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাপনিউস্টিক কেন্দ্র হয়ে",
+        "b": "নিউমোট্যাক্সিক কেন্দ্র হয়ে",
+        "c": "অলফ্যাক্টরি স্নায়ু হয়ে",
+        "d": "গ্লসোফ্যারিঞ্জিয়াল স্নায়ু হয়ে"
+      },
+      "answer": "a",
+      "explanation": "রক্তে CO₂ এর উপস্থিতির উদ্দীপনা অ্যাপনিউস্টিক কেন্দ্র হয়ে প্রশ্বাস কেন্দ্রে পৌঁছায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "রক্তে CO₂ এর উপস্থিতির উদ্দীপনা পৌঁছায় → অ্যাপনিউস্টিক কেন্দ্র হয়ে প্রশ্বাস কেন্দ্রে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_75",
+      "type": "single",
+      "question": "ফুসফুসের স্ফীতি ও সংকোচনের ফলে সৃষ্ট প্রতিক্রিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যাগ প্রতিবর্ত ক্রিয়া",
+        "b": "হেরিং-ব্রয়ার প্রতিবর্ত ক্রিয়া",
+        "c": "কাশি প্রতিবর্ত ক্রিয়া",
+        "d": "হাঁচি প্রতিবর্ত ক্রিয়া"
+      },
+      "answer": "b",
+      "explanation": "ফুসফুসের স্ফীতি ও সংকোচনের ফলে সৃষ্ট প্রতিক্রিয়াকে হেরিং-ব্রয়ার প্রতিবর্ত ক্রিয়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "ফুসফুসের স্ফীতি ও সংকোচনের ফলে সৃষ্ট প্রতিক্রিয়াকে বলে → হেরিং-ব্রয়ার প্রতিবর্ত ক্রিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_76",
+      "type": "single",
+      "question": "কোন প্রতিবর্ত ক্রিয়ার মাধ্যমে শ্বাসক্রিয়ার ছন্দ নিয়ন্ত্রিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গলবিলীয় প্রতিবর্ত ক্রিয়া",
+        "b": "হাঁচি প্রতিবর্ত ক্রিয়া",
+        "c": "হেরিং-ব্রয়ার প্রতিবর্ত ক্রিয়া",
+        "d": "কাশি প্রতিবর্ত ক্রিয়া"
+      },
+      "answer": "c",
+      "explanation": "হেরিং-ব্রয়ার প্রতিবর্ত ক্রিয়ার মাধ্যমে শ্বাসক্রিয়ার ছন্দ নিয়ন্ত্রিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "শ্বাসক্রিয়ার ছন্দ নিয়ন্ত্রণ হয় → হেরিং-ব্রয়ার প্রতিবর্ত ক্রিয়ার মাধ্যমে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_77",
+      "type": "single",
+      "question": "নাসাগহ্বরের প্রাচীরে মিউকাস পর্দার উদ্দীপনা কোন স্নায়ুর মাধ্যমে হাঁচির উদ্ভব ঘটায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অলফ্যাক্টরি স্নায়ুর মাধ্যমে",
+        "b": "ভেগাস স্নায়ুর মাধ্যমে",
+        "c": "গ্লসোফ্যারিঞ্জিয়াল স্নায়ুর মাধ্যমে",
+        "d": "অপটিক স্নায়ুর মাধ্যমে"
+      },
+      "answer": "a",
+      "explanation": "নাসাগহ্বরের প্রাচীরে মিউকাস পর্দার উদ্দীপনা অলফ্যাক্টরি স্নায়ুর মাধ্যমে হাঁচির উদ্ভব ঘটায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "নাসাগহ্বরের প্রাচীরে মিউকাস পর্দার উদ্দীপনা হাঁচির উদ্ভব ঘটায় → অলফ্যাক্টরি স্নায়ুর মাধ্যমে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_78",
+      "type": "single",
+      "question": "ট্রাকিয়ায় বহিরাগত পদার্থ প্রবেশ করলে মিউকাস পর্দা উদ্দীপিত হয়ে কোন প্রতিবর্ত ক্রিয়ার উদ্ভব ঘটায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাঁচি",
+        "b": "গ্যাগ প্রতিবর্ত ক্রিয়া",
+        "c": "হেরিং-ব্রয়ার প্রতিবর্ত ক্রিয়া",
+        "d": "কাশি"
+      },
+      "answer": "d",
+      "explanation": "ট্রাকিয়ায় বহিরাগত পদার্থ প্রবেশ করলে মিউকাস পর্দা উদ্দীপিত হয়ে কাশি প্রতিবর্ত ক্রিয়ার উদ্ভব ঘটায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "ট্রাকিয়ায় বহিরাগত পদার্থ প্রবেশ করলে মিউকাস পর্দা উদ্দীপিত হয়ে উদ্ভব ঘটায় প্রতিবর্ত ক্রিয়া → কাশি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_79",
+      "type": "single",
+      "question": "খাদ্য গলাধঃকরণ বাধাগ্রস্ত হলে কোন স্নায়ুর মাধ্যমে গলবিলীয় বা গ্যাগ প্রতিবর্ত ক্রিয়া সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অলফ্যাক্টরি স্নায়ু",
+        "b": "গ্লসোফ্যারিঞ্জিয়াল স্নায়ু",
+        "c": "ভ্যাগাস স্নায়ু",
+        "d": "ট্রকলিয়ার স্নায়ু"
+      },
+      "answer": "b",
+      "explanation": "খাদ্য গলাধঃকরণ বাধাগ্রস্ত হলে গ্লসোফ্যারিঞ্জিয়াল স্নায়ুর মাধ্যমে স্নায়ুতাড়না গলবিলীয় বা গ্যাগ প্রতিবর্ত ক্রিয়া সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "খাদ্য গলাধঃকরণ বাধাগ্রস্ত হলে স্নায়ুতাড়না গলবিলীয়/গ্যাগ প্রতিবর্ত ক্রিয়া সৃষ্টি করে → গ্লসোফ্যারিঞ্জিয়াল স্নায়ুর মাধ্যমে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_80",
+      "type": "multiple_completion",
+      "question": "পনস ও মেডুলা ব্যতীত শ্বাসক্রিয়া প্রভাবিত হয়—",
+      "statements": [
+        "i. হাইপোথ্যালামাস ও সেরেব্রাল কর্টেক্স দ্বারা",
+        "ii. সুষুম্নাকাণ্ড দ্বারা",
+        "iii. মধ্যমস্তিষ্ক দ্বারা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "পনস ও মেডুলা ব্যতীত হাইপোথ্যালামাস, সেরেব্রাল কর্টেক্স ও মধ্যমস্তিষ্ক দ্বারা শ্বাসক্রিয়া প্রভাবিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "পনস ও মেডুলা ব্যতীত শ্বাসক্রিয়া প্রভাবিত হয় → হাইপোথ্যালামাস, সেরেব্রাল কর্টেক্স, মধ্যমস্তিষ্ক দ্বারা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_81",
+      "type": "multiple_completion",
+      "question": "কেমোরিসেপ্টর উদ্দীপ্ত হবার কারণ হলো—",
+      "statements": [
+        "i. রক্তে CO₂ এর মাত্রা বৃদ্ধি",
+        "ii. রক্তে O₂ এর অভাব",
+        "iii. H⁺ আয়নের আধিক্য"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "রক্তে CO₂ এর মাত্রা বৃদ্ধি, O₂ এর অভাব এবং H⁺ আয়নের আধিক্যের কারণে কেমোরিসেপ্টর উদ্দীপ্ত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "কেমোরিসেপ্টর উদ্দীপ্ত হবার কারণ → রক্তে CO₂ এর মাত্রা বৃদ্ধি, O₂ এর অভাব, H⁺ আয়নের আধিক্য।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_82",
+      "type": "single",
+      "question": "ফুসফুসের অভ্যন্তরে সংঘটিত যে ভৌত-রাসায়নিক প্রক্রিয়ায় শক্তি উৎপাদিত হয় না এবং এনজাইমের ভূমিকা নেই, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অন্তঃশ্বসন",
+        "b": "গ্লাইকোলাইসিস",
+        "c": "বহিঃশ্বসন",
+        "d": "ক্রেবস চক্র"
+      },
+      "answer": "c",
+      "explanation": "বহিঃশ্বসন একটি ভৌত-রাসায়নিক প্রক্রিয়া, যা ফুসফুসের অভ্যন্তরে সংঘটিত হয়; এতে শক্তি উৎপাদিত হয় না এবং এনজাইমের কোনো ভূমিকা নেই।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "ভৌত রাসায়নিক প্রক্রিয়া, ফুসফুসের অভ্যন্তরে সংঘটিত হয়, শক্তি উৎপাদিত হয় না, এনজাইমের ভূমিকা নেই → বহিঃশ্বসন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_83",
+      "type": "multiple_completion",
+      "question": "অন্তঃশ্বসনের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. এটি একটি জৈব রাসায়নিক প্রক্রিয়া",
+        "ii. এটি কোষ ও রক্তে সংঘটিত হয় এবং নির্দিষ্ট পরিমাণ শক্তি উৎপন্ন করে",
+        "iii. এতে এনজাইমের কোনো ভূমিকা নেই"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "অন্তঃশ্বসন একটি জৈব রাসায়নিক প্রক্রিয়া যা কোষ ও রক্তে সংঘটিত হয়, নির্দিষ্ট পরিমাণ শক্তি উৎপন্ন করে এবং এনজাইম দ্বারা প্রভাবিত হয়; এনজাইমের ভূমিকা না থাকা বহিঃশ্বসনের বৈশিষ্ট্য।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "জৈব রাসায়নিক প্রক্রিয়া, কোষ ও রক্তে সংঘটিত হয়, নির্দিষ্ট পরিমাণ শক্তি উৎপন্ন করে, এনজাইম দ্বারা প্রভাবিত হয় → অন্তঃশ্বসন। [MAT: 22-23]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_84",
+      "type": "single",
+      "question": "প্রশ্বাসের সময় ফুসফুসের অ্যালভিওলাইয়ে O₂-এর আংশিক চাপ কত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "40 mmHg",
+        "b": "46 mmHg",
+        "c": "104 mmHg",
+        "d": "95 mmHg"
+      },
+      "answer": "c",
+      "explanation": "প্রশ্বাসের সময় ফুসফুসের অ্যালভিওলাইয়ে O₂-এর চাপ 104 mmHg থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "প্রশ্বাসের সময় ফুসফুসে অ্যালভিওলাইয়ে O₂ এর চাপ → 104 mmHg।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_85",
+      "type": "single",
+      "question": "অ্যালভিওলাইয়ে O₂ ও CO₂-এর আংশিক চাপ যথাক্রমে কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "40 mmHg ও 46 mmHg",
+        "b": "104 mmHg ও 40 mmHg",
+        "c": "104 mmHg ও 46 mmHg",
+        "d": "46 mmHg ও 40 mmHg"
+      },
+      "answer": "b",
+      "explanation": "অ্যালভিওলাইয়ে O₂-এর চাপ 104 mmHg এবং CO₂-এর চাপ 40 mmHg।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "অ্যালভিওলাই-তে O₂ ও CO₂ এর চাপ → 104 mmHg, 40 mmHg।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_86",
+      "type": "single",
+      "question": "কৈশিক জালিকায় O₂ ও CO₂-এর আংশিক চাপ যথাক্রমে কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "104 mmHg ও 40 mmHg",
+        "b": "46 mmHg ও 40 mmHg",
+        "c": "100 mmHg ও 46 mmHg",
+        "d": "40 mmHg ও 46 mmHg"
+      },
+      "answer": "d",
+      "explanation": "কৈশিক জালিকায় O₂-এর চাপ 40 mmHg এবং CO₂-এর চাপ 46 mmHg।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "কৈশিক জালিকায় O₂ ও CO₂ এর চাপ → 40 mmHg, 46 mmHg।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_87",
+      "type": "single",
+      "question": "ফুসফুসের কৈশিকজালিকায় দেহ থেকে আগত রক্তে O₂-এর চাপ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "40 mmHg",
+        "b": "46 mmHg",
+        "c": "104 mmHg",
+        "d": "80 mmHg"
+      },
+      "answer": "a",
+      "explanation": "ফুসফুসের কৈশিকজালিকায় দেহ থেকে আগত রক্তে O₂-এর চাপ 40 mmHg থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "ফুসফুসের কৈশিকজালিকায় দেহ থেকে আগত রক্তে O₂ চাপ → 40 mmHg।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_88",
+      "type": "multiple_completion",
+      "question": "শর্করা জাতীয় খাদ্যের জারণের ধাপগুলোর অন্তর্ভুক্ত—",
+      "statements": [
+        "i. গ্লাইকোলাইসিস ও পাইরুভেট অক্সিডেশন",
+        "ii. ক্রেবস চক্র",
+        "iii. ইলেকট্রন ট্রান্সপোর্ট সিস্টেম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "শর্করা জাতীয় খাদ্যের জারণ ৪টি ধাপে ঘটে— গ্লাইকোলাইসিস, পাইরুভেট অক্সিডেশন, ক্রেবস চক্র এবং ইলেকট্রন ট্রান্সপোর্ট সিস্টেম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "শর্করা জাতীয় খাদ্যের জারণ ৪টি ধাপে ঘটে → গ্লাইকোলাইসিস, পাইরুভেট অক্সিডেশন, ক্রেবস চক্র, ইলেকট্রন ট্রান্সপোর্ট সিস্টেম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_89",
+      "type": "single",
+      "question": "রক্তে অক্সিজেন প্রধানত কোন দুই রূপে পরিবাহিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাইকার্বনেট ও কার্বামিনো যৌগরূপে",
+        "b": "ভৌত দ্রবণরূপে ও রাসায়নিক দ্রবণরূপে",
+        "c": "কার্বনিক এসিড ও ভৌত দ্রবণরূপে",
+        "d": "কার্বামিনো যৌগ ও রাসায়নিক দ্রবণরূপে"
+      },
+      "answer": "b",
+      "explanation": "রক্তে অক্সিজেন ভৌত দ্রবণরূপে ও রাসায়নিক দ্রবণরূপে পরিবাহিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "রক্তে অক্সিজেন পরিবাহিত হয় → ভৌত দ্রবণরূপে ও রাসায়নিক দ্রবণরূপে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_90",
+      "type": "single",
+      "question": "ক্লোরাইড শিফটিং কোথায় সংঘটিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শ্বেত রক্তকণিকা ও অণুচক্রিকায়",
+        "b": "অ্যালভিওলাস ও ব্রঙ্কিওলে",
+        "c": "লোহিত রক্তকণিকা ও প্লাজমায়",
+        "d": "প্লিউরা ও ডায়াফ্রামে"
+      },
+      "answer": "c",
+      "explanation": "ক্লোরাইড শিফটিং লোহিত রক্তকণিকা ও প্লাজমায় সংঘটিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "ক্লোরাইড শিফটিং হয় → লোহিত রক্ত কণিকা ও প্লাজমায়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_91",
+      "type": "single",
+      "question": "রক্তে অক্সিজেন ভৌত দ্রবণরূপে এবং রাসায়নিক যৌগরূপে যথাক্রমে শতকরা কত ভাগ পরিবাহিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রায় ৫% ও ৯৫%",
+        "b": "প্রায় ১০% ও ৯০%",
+        "c": "প্রায় ১৫% ও ৮৫%",
+        "d": "প্রায় ২% ও ৯৮%"
+      },
+      "answer": "d",
+      "explanation": "রক্তে অক্সিজেন ভৌত দ্রবণরূপে প্রায় ২% এবং রাসায়নিক যৌগরূপে প্রায় ৯৮% পরিবাহিত হয়।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "অক্সিজেন ভৌত দ্রবণরূপে এবং রাসায়নিক যৌগরূপে পরিবাহিত হয় → প্রায় ২% ও ৯৮%। [DAT: 24-25]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_92",
+      "type": "single",
+      "question": "অক্সিজেন অ্যালভিওলাস বা বায়ুথলি থেকে কৈশিক নালির রক্তে কোন প্রক্রিয়ায় প্রবেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যাপন প্রক্রিয়ায়",
+        "b": "অভিস্রবণ প্রক্রিয়ায়",
+        "c": "সক্রিয় পরিবহন প্রক্রিয়ায়",
+        "d": "ইমবাইবিশন প্রক্রিয়ায়"
+      },
+      "answer": "a",
+      "explanation": "অক্সিজেন অ্যালভিওলাস বা বায়ুথলি থেকে কৈশিক নালির রক্তে ব্যাপন প্রক্রিয়ায় প্রবেশ করে।",
+      "exam_tags": [
+        "MAT: 08-09",
+        "MAT: 11-12",
+        "MAT: 20-21",
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "অক্সিজেন Alveolus বা বায়ুথলি থেকে কৈশিক নালির রক্তে প্রবেশ করে → ব্যাপন প্রক্রিয়ায়। [MAT: 08-09; MAT: 11-12; MAT: 20-21; DAT: 24-25]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_93",
+      "type": "single",
+      "question": "ফুসফুসের কৈশিক নালিতে অক্সিজেন লোহিত রক্তকণিকার হিমোগ্লোবিনের সাথে যুক্ত হয়ে কোন শিথিল বা অস্থায়ী যৌগ তৈরি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কার্বামিনোহিমোগ্লোবিন",
+        "b": "অক্সি-হিমোগ্লোবিন",
+        "c": "হিমোসায়ানিন",
+        "d": "হিমোইরিথ্রিন"
+      },
+      "answer": "b",
+      "explanation": "ফুসফুসের কৈশিক নালিতে অক্সিজেন লোহিত রক্তকণিকার হিমোগ্লোবিনের সাথে যুক্ত হয়ে অক্সি-হিমোগ্লোবিন নামক শিথিল বা অস্থায়ী যৌগ তৈরি করে।",
+      "exam_tags": [
+        "MAT: 11-12",
+        "MAT: 08-09"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "ফুসফুসের কৈশিক নালিতে অক্সিজেন লোহিত রক্তকণিকার হিমোগ্লোবিনের সাথে যুক্ত হয়ে তৈরি করে শিথিল বা অস্থায়ী যৌগ → অক্সি-হিমোগ্লোবিন। [MAT: 11-12; MAT: 08-09]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_94",
+      "type": "single",
+      "question": "প্রশ্বাস বায়ুতে কার্বন ডাইঅক্সাইড (CO₂)-এর পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "0.40%",
+        "b": "4.0%",
+        "c": "0.04%",
+        "d": "0.004%"
+      },
+      "answer": "c",
+      "explanation": "প্রশ্বাস বায়ুতে কার্বন ডাইঅক্সাইড (CO₂)-এর পরিমাণ 0.04%।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 69,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "প্রশ্বাস বায়ুতে কার্বন ডাইঅক্সাইড (CO₂) এর পরিমাণ → 0.04%। [MAT: 20-21]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_95",
+      "type": "multiple_completion",
+      "question": "রক্তে কার্বন ডাই-অক্সাইড পরিবহণের পদ্ধতিগুলোর মধ্যে রয়েছে—",
+      "statements": [
+        "i. কার্বনিক এসিড রূপে",
+        "ii. অক্সি-হিমোগ্লোবিন রূপে",
+        "iii. বাইকার্বনেট ও কার্বামিনো যৌগরূপে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কার্বন ডাই-অক্সাইড পরিবহণের ৩টি পদ্ধতি হলো কার্বনিক এসিড, বাইকার্বনেট যৌগ এবং কার্বামিনো যৌগ; অক্সি-হিমোগ্লোবিন অক্সিজেন পরিবহণে গঠিত হয়।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "কার্বন ডাই-অক্সাইড পরিবহণ পদ্ধতি ৩ টি (কার্বনিক এসিড, বাইকার্বনেট যৌগ, কার্বামিনো যৌগ)। [MAT: 18-19]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_96",
+      "type": "single",
+      "question": "রক্তে বাইকার্বোনেট রূপে মোট CO₂-এর শতকরা কত ভাগ পরিবাহিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৭%",
+        "b": "৫৫%",
+        "c": "৬৫%",
+        "d": "৮৫%"
+      },
+      "answer": "d",
+      "explanation": "রক্তে বাইকার্বোনেট রূপে মোট CO₂-এর ৮৫% পরিবাহিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "রক্তে বাইকার্বোনেট রূপে পরিবাহিত হয় → CO₂ এর ৮৫%।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_97",
+      "type": "single",
+      "question": "লোহিত রক্তকণিকার হিমোগ্লোবিনের গ্লোবিন অংশের অ্যামিনো গ্রুপের (-NH₂) সাথে কার্বন ডাই-অক্সাইডের বিক্রিয়ায় গঠিত যৌগের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কার্বামিনোহিমোগ্লোবিন",
+        "b": "অক্সি-হিমোগ্লোবিন",
+        "c": "কার্বনিক এসিড",
+        "d": "সোডিয়াম বাইকার্বনেট"
+      },
+      "answer": "a",
+      "explanation": "লোহিত রক্তকণিকার হিমোগ্লোবিনের গ্লোবিন (প্রোটিন) অংশের অ্যামিনো গ্রুপের (-NH₂) সাথে কার্বন ডাই-অক্সাইড যুক্ত হয়ে কার্বামিনোহিমোগ্লোবিন গঠন করে।",
+      "exam_tags": [
+        "MAT: 09-10",
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "লোহিত রক্তকণিকার হিমোগ্লোবিনের গ্লোবিন (প্রোটিন) অংশের অ্যামিনো গ্রুপের (-NH₂) সাথে কার্বন ডাই-অক্সাইড এর গঠিত যৌগের নাম → কার্বামিনোহিমোগ্লোবিন। [MAT: 09-10; MAT: 23-24]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_98",
+      "type": "single",
+      "question": "কার্বামিনো যৌগরূপে মোট কার্বন ডাই-অক্সাইডের শতকরা কত ভাগ পরিবাহিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৫ ভাগ",
+        "b": "২৭ ভাগ",
+        "c": "৪৫ ভাগ",
+        "d": "৮৫ ভাগ"
+      },
+      "answer": "b",
+      "explanation": "কার্বামিনো যৌগরূপে মোট কার্বন ডাই-অক্সাইডের শতকরা ২৭ ভাগ পরিবাহিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "কার্বামিনো যৌগরূপে পরিবাহিত হয় → মোট কার্বন ডাই-অক্সাইড এর শতকরা ২৭ ভাগ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_99",
+      "type": "single",
+      "question": "কোন এনজাইমের প্রভাবে CO₂ রক্তরসের পানির সাথে বিক্রিয়া করে কার্বনিক এসিড গঠন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কার্বক্সিলেজ",
+        "b": "ডিহাইড্রোজিনেজ",
+        "c": "কার্বনিক অ্যানহাইড্রেজ",
+        "d": "ফসফোরাইলেজ"
+      },
+      "answer": "c",
+      "explanation": "কার্বনিক অ্যানহাইড্রেজ এনজাইমের প্রভাবে CO₂ রক্তরসের পানির সাথে বিক্রিয়া করে কার্বনিক এসিড গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "CO₂ রক্তরসের পানির সাথে বিক্রিয়া করে কার্বনিক এসিড গঠন করে → কার্বনিক অ্যানহাইড্রেজ এনজাইমের প্রভাবে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_100",
+      "type": "single",
+      "question": "লোহিত রক্তকণিকা থেকে HCO₃⁻ বেরিয়ে Cl⁻ প্রবেশ করে ঋণাত্মক আয়নের ঘাটতি পূরণ করাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হেরিং-ব্রয়ার প্রতিবর্ত ক্রিয়া",
+        "b": "গ্যাগ প্রতিবর্ত ক্রিয়া",
+        "c": "অন্তঃশ্বসন",
+        "d": "ক্লোরাইড/হ্যামবার্গার শিফট"
+      },
+      "answer": "d",
+      "explanation": "লোহিত রক্তকণিকা থেকে HCO₃⁻ বেরিয়ে Cl⁻ প্রবেশ করে ঋণাত্মক আয়নের ঘাটতি পূরণকে ক্লোরাইড/হ্যামবার্গার শিফট বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "লোহিত রক্তকণিকা থেকে HCO₃⁻ বেরিয়ে Cl⁻ প্রবেশ করে ঋণাত্মক আয়নের ঘাটতি পূরণকে বলে → ক্লোরাইড/হ্যামবার্গার শিফট।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_101",
+      "type": "single",
+      "question": "প্রাণিদেহে কত ধরনের শ্বাসরঞ্জক পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চার ধরনের",
+        "b": "দুই ধরনের",
+        "c": "তিন ধরনের",
+        "d": "পাঁচ ধরনের"
+      },
+      "answer": "a",
+      "explanation": "প্রাণিদেহে চার ধরনের শ্বাসরঞ্জক পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "প্রাণিদেহে শ্বাসরঞ্জক পাওয়া যায় → চার ধরনের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_102",
+      "type": "single",
+      "question": "Mollusca ও Arthropoda পর্বের প্রাণীদের শ্বাসরঞ্জক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হিমোগ্লোবিন",
+        "b": "হিমোসায়ানিন",
+        "c": "হিমোইরিথ্রিন",
+        "d": "ক্লোরোক্রুওরিন"
+      },
+      "answer": "b",
+      "explanation": "Mollusca ও Arthropoda-দের শ্বাসরঞ্জক হলো নীল বর্ণের হিমোসায়ানিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "Mollusca, Arthropoda দের শ্বাসরঞ্জক → হিমোসায়ানিন (নীল)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_103",
+      "type": "single",
+      "question": "মেরুদণ্ডী ও অমেরুদণ্ডী প্রাণীদের দেহে হিমোগ্লোবিনের অবস্থান যথাক্রমে কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লাজমায় ও লোহিত রক্তকণিকায়",
+        "b": "শ্বেত রক্তকণিকায় ও প্লাজমায়",
+        "c": "লোহিত রক্তকণিকায় ও প্লাজমায়",
+        "d": "লোহিত রক্তকণিকায় ও অণুচক্রিকায়"
+      },
+      "answer": "c",
+      "explanation": "হিমোগ্লোবিন মেরুদণ্ডী প্রাণীদের লোহিত রক্তকণিকায় এবং অমেরুদণ্ডী প্রাণীদের প্লাজমায় অবস্থান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "হিমোগ্লোবিনের অবস্থান → মেরুদণ্ডী- লোহিত রক্তকণিকায়, অমেরুদণ্ডী- প্লাজমায়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_104",
+      "type": "single",
+      "question": "হিমোগ্লোবিনের কোন অংশটি অক্সিজেন যুক্ত করতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্লোবিনের অ্যামিনো গ্রুপ",
+        "b": "হিমের ফেরিক আয়ন",
+        "c": "গ্লোবিনের কার্বক্সিল গ্রুপ",
+        "d": "হিমের ফেরাস আয়ন"
+      },
+      "answer": "d",
+      "explanation": "হিমোগ্লোবিনের হিম অংশের ফেরাস আয়ন অক্সিজেন যুক্ত করতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "অক্সিজেন যুক্ত করতে পারে → হিম এর ফেরাস আয়ন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_105",
+      "type": "single",
+      "question": "এক অণু হিমোগ্লোবিনের সাথে কত অণু অক্সিজেন মিলিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চার অণু",
+        "b": "দুই অণু",
+        "c": "তিন অণু",
+        "d": "ছয় অণু"
+      },
+      "answer": "a",
+      "explanation": "এক অণু হিমোগ্লোবিনের সাথে চার অণু অক্সিজেন মিলিত হয়।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "এক অণু হিমোগ্লোবিনের সাথে মিলিত হয় → চার অণু অক্সিজেন। [DAT: 24-25]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_106",
+      "type": "single",
+      "question": "pH-এর মাত্রা বাড়লে অক্সিজেনের প্রতি হিমোগ্লোবিনের আকর্ষণের কী পরিবর্তন ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কমে",
+        "b": "বাড়ে",
+        "c": "অপরিবর্তিত থাকে",
+        "d": "শূন্য হয়ে যায়"
+      },
+      "answer": "b",
+      "explanation": "pH-এর মাত্রা বাড়লে অক্সিজেনের প্রতি হিমোগ্লোবিনের আকর্ষণ বাড়ে।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "pH এর মাত্রা বাড়লে হিমোগ্লোবিনের আকর্ষণ → বাড়ে। [DAT: 24-25]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_107",
+      "type": "multiple_completion",
+      "question": "ঊর্ধ্ব শ্বসননালির সংক্রমণে আক্রান্ত হয়—",
+      "statements": [
+        "i. নাক ও কান",
+        "ii. গলা ও সাইনাস",
+        "iii. ফুসফুসের অ্যালভিওলাস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ঊর্ধ্ব শ্বসননালির সংক্রমণ হলে নাক, কান, গলা ও সাইনাস আক্রান্ত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "ঊর্ধ্ব শ্বসননালির সংক্রমণ হলে আক্রান্ত হয় → নাক, কান, গলা, সাইনাস।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_108",
+      "type": "single",
+      "question": "নিচের কোনটি নিম্ন শ্বাসনালির সংক্রমণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইনুসাইটিস",
+        "b": "ল্যারিনজাইটিস",
+        "c": "ব্রঙ্কাইটিস",
+        "d": "ওটাইটিস মিডিয়া"
+      },
+      "answer": "c",
+      "explanation": "ব্রঙ্কাইটিস নিম্ন শ্বাসনালির সংক্রমণ; অপরদিকে সাইনুসাইটিস, ল্যারিনজাইটিস ও ওটাইটিস মিডিয়া ঊর্ধ্ব শ্বসননালির সংক্রমণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "নিম্ন শ্বাসনালির সংক্রমণ → ব্রঙ্কাইটিস।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_109",
+      "type": "multiple_completion",
+      "question": "ঊর্ধ্ব শ্বসননালির সংক্রমণের উদাহরণ হলো—",
+      "statements": [
+        "i. নিউমোনিয়া ও যক্ষ্মা",
+        "ii. টনসিলাইটিস ও সাইনুসাইটিস",
+        "iii. ল্যারিনজাইটিস ও ওটাইটিস মিডিয়া"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সাধারণ ঠাণ্ডা, টনসিলাইটিস, সাইনুসাইটিস, ল্যারিনজাইটিস ও ওটাইটিস মিডিয়া ঊর্ধ্ব শ্বসননালির সংক্রমণ; নিউমোনিয়া ও যক্ষ্মা নিম্ন শ্বসননালির সংক্রমণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "সাধারণ ঠাণ্ডা, টনসিলাইটিস, সাইনুসাইটিস, ল্যারিনজাইটিস, ওটাইটিস মিডিয়া → ঊর্ধ্ব শ্বসননালির সংক্রমণ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_110",
+      "type": "multiple_completion",
+      "question": "নিম্ন শ্বসননালির সংক্রমণের অন্তর্ভুক্ত—",
+      "statements": [
+        "i. ফ্লু ও ব্রংকাইটিস",
+        "ii. নিউমোনিয়া ও যক্ষ্মা",
+        "iii. টনসিলাইটিস ও ল্যারিনজাইটিস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ফ্লু, ব্রংকাইটিস, নিউমোনিয়া ও যক্ষ্মা নিম্ন শ্বসননালির সংক্রমণ; টনসিলাইটিস ও ল্যারিনজাইটিস ঊর্ধ্ব শ্বসননালির সংক্রমণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "ফ্লু, ব্রংকাইটিস, নিউমোনিয়া, যক্ষ্মা → নিম্ন শ্বসননালির সংক্রমণ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_111",
+      "type": "single",
+      "question": "নাসাগহ্বরের দুপাশে অবস্থিত বায়ুপূর্ণ গহ্বরকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভেস্টিবিউল",
+        "b": "অ্যাট্রিয়াম",
+        "c": "গ্লটিস",
+        "d": "প্যারান্যাসাল সাইনাস"
+      },
+      "answer": "d",
+      "explanation": "নাসাগহ্বরের দুপাশে অবস্থিত বায়ুপূর্ণ গহ্বরকে সাইনাস বা প্যারান্যাসাল সাইনাস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "নাসাগহ্বরের দুপাশে অবস্থিত বায়ুপূর্ণ গহ্বরকে বলে → সাইনাস/প্যারান্যাসাল সাইনাস।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_112",
+      "type": "multiple_completion",
+      "question": "মানবদেহের প্যারান্যাসাল সাইনাসের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. ম্যাক্সিলারি ও ফ্রন্টাল",
+        "ii. এথময়ডাল",
+        "iii. স্ফেনয়েড"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ম্যাক্সিলারি, ফ্রন্টাল, এথময়ডাল এবং স্ফেনয়েড— এই চার জোড়া বায়ুপূর্ণ গহ্বর প্যারান্যাসাল সাইনাসের অন্তর্ভুক্ত।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "প্যারান্যাসাল সাইনাস → ম্যাক্সিলারি, ফ্রন্টাল, এথময়ডাল, স্ফেনয়েড। [MAT: 16-17]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_113",
+      "type": "single",
+      "question": "দু'চোখের মাঝখানে কোন সাইনাস অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এথময়ডাল সাইনাস",
+        "b": "ম্যাক্সিলারি সাইনাস",
+        "c": "ফ্রন্টাল সাইনাস",
+        "d": "স্ফেনয়েড সাইনাস"
+      },
+      "answer": "a",
+      "explanation": "এথময়ডাল সাইনাস দু'চোখের মাঝখানে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "দু'চোখের মাঝখানে অবস্থিত → এথময়ডাল সাইনাস।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_114",
+      "type": "single",
+      "question": "গালের উপরে কোন সাইনাস অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্রন্টাল সাইনাস",
+        "b": "ম্যাক্সিলারি সাইনাস",
+        "c": "এথময়ডাল সাইনাস",
+        "d": "স্ফেনয়েড সাইনাস"
+      },
+      "answer": "b",
+      "explanation": "ম্যাক্সিলারি সাইনাস গালের উপরে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "গালের উপরে অবস্থিত → ম্যাক্সিলারি সাইনাস।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_115",
+      "type": "single",
+      "question": "নিচের কোনটি ম্যাক্সিলারি সাইনুসাইটিসের লক্ষণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কানের পর্দা ছিদ্র হয়ে পুঁজ বের হওয়া",
+        "b": "ব্রঙ্কাসের সিলিয়া অবশ হয়ে যাওয়া",
+        "c": "মুখমণ্ডল অনুভূতিহীন মনে হওয়া",
+        "d": "অ্যালভিওলাস ফেটে ফাঁকা জায়গা সৃষ্টি হওয়া"
+      },
+      "answer": "c",
+      "explanation": "মুখমণ্ডল অনুভূতিহীন মনে হওয়া ম্যাক্সিলারি সাইনুসাইটিসের একটি লক্ষণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "ম্যাক্সিলারি সাইনুসাইটিসের লক্ষণ → মুখমণ্ডল অনুভূতিহীন মনে হওয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_116",
+      "type": "single",
+      "question": "ক্রনিক সাইনুসাইটিসের চিকিৎসা কত দিন চলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১-২ সপ্তাহ",
+        "b": "৫-৬ সপ্তাহ",
+        "c": "৬-৮ সপ্তাহ",
+        "d": "৩-৪ সপ্তাহ"
+      },
+      "answer": "d",
+      "explanation": "ক্রনিক সাইনুসাইটিসের চিকিৎসা ৩-৪ সপ্তাহ ধরে চলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "ক্রনিক সাইনুসাইটিসের চিকিৎসা চলে → ৩-৪ সপ্তাহ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_117",
+      "type": "single",
+      "question": "ইউস্টেশিয়ান নালি পথে কোনো জীবাণু মধ্যকর্ণে প্রদাহ সৃষ্টি করাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ওটাইটিস মিডিয়া",
+        "b": "সাইনুসাইটিস",
+        "c": "ল্যারিনজাইটিস",
+        "d": "মেনিনজাইটিস"
+      },
+      "answer": "a",
+      "explanation": "ইউস্টেশিয়ান নালি পথে কোনো জীবাণু মধ্যকর্ণে প্রবেশ করে প্রদাহ সৃষ্টি করলে তাকে ওটাইটিস মিডিয়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "ইউস্টেশিয়ান নালি পথে কোনো জীবাণু মধ্যকর্ণে প্রদাহ সৃষ্টি করাকে বলে → ওটাইটিস মিডিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_118",
+      "type": "single",
+      "question": "ওটাইটিস মিডিয়ায় জ্বরের পরিমাপ কত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "98.6°F-99.5°F",
+        "b": "100.4°F-102°F",
+        "c": "103°F-105°F",
+        "d": "99°F-100°F"
+      },
+      "answer": "b",
+      "explanation": "ওটাইটিস মিডিয়ায় জ্বরের পরিমাপ 100.4°F-102°F থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "ওটাইটিস মিডিয়ায় জ্বরের পরিমাপ → 100.4°F-102°F।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_119",
+      "type": "single",
+      "question": "গলবিলের সাথে মধ্যকর্ণের সংযোগ স্থাপনকারী নালির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রাকিয়া",
+        "b": "অ্যালভিওলার নালি",
+        "c": "ইউস্টেশিয়ান নালি",
+        "d": "ব্রঙ্কিওল"
+      },
+      "answer": "c",
+      "explanation": "ইউস্টেশিয়ান নালি গলবিলের সাথে মধ্যকর্ণের সংযোগ স্থাপন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "গলবিলের সাথে মধ্যকর্ণের সংযোগ স্থাপনকারী নালি → ইউস্টেশিয়ান নালি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_120",
+      "type": "multiple_completion",
+      "question": "ক্রনিক ওটাইটিস মিডিয়া রোগে—",
+      "statements": [
+        "i. ফুসফুসের প্রাচীর পুরু হয়ে যায়",
+        "ii. শ্রবণে ব্যাঘাত ঘটে",
+        "iii. কানের পর্দা ছিদ্র হয়ে পুঁজ বের হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ক্রনিক ওটাইটিস মিডিয়াতে শ্রবণে ব্যাঘাত ঘটে এবং কানের পর্দা ছিদ্র হয়ে পুঁজ বের হয়; ফুসফুসের প্রাচীর পুরু হওয়া ফাইব্রোসিসের লক্ষণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "ক্রনিক ওটাইটিস মিডিয়াতে → শ্রবণে ব্যাঘাত ঘটে, কানের পর্দা ছিদ্র হয়ে পুঁজ বের হয়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_121",
+      "type": "single",
+      "question": "একিউট ওটাইটিস মিডিয়ার স্থায়িত্বকাল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১-২ সপ্তাহ",
+        "b": "৫-৬ সপ্তাহ",
+        "c": "৬-৮ সপ্তাহ",
+        "d": "২-৪ সপ্তাহ"
+      },
+      "answer": "d",
+      "explanation": "একিউট ওটাইটিস মিডিয়ার স্থায়িত্বকাল ২-৪ সপ্তাহ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "একিউট ওটাইটিস মিডিয়ার স্থায়িত্বকাল → ২-৪ সপ্তাহ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_122",
+      "type": "multiple_completion",
+      "question": "ওটাইটিস মিডিয়ার জটিলতাগুলোর মধ্যে রয়েছে—",
+      "statements": [
+        "i. ম্যাস্টোডাইটিস (Mastoiditis)",
+        "ii. ফাইব্রোসিস (Fibrosis)",
+        "iii. মেনিনজাইটিস (Meningitis)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ওটাইটিস মিডিয়ার জটিলতা হলো ম্যাস্টোডাইটিস (Mastoiditis) ও মেনিনজাইটিস (Meningitis)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "ওটাইটিস মিডিয়ার জটিলতা হলো → ম্যাস্টোডাইটিস (Mastoiditis) ও মেনিনজাইটিস (Meningitis)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_123",
+      "type": "single",
+      "question": "ওটাইটিস মিডিয়া প্রতিরোধে কোন ভ্যাক্সিন গ্রহণ করতে হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউমোকক্কাল কঞ্জুগেট ভ্যাক্সিন",
+        "b": "বিসিজি ভ্যাক্সিন",
+        "c": "হেপাটাইটিস-বি ভ্যাক্সিন",
+        "d": "পোলিও ভ্যাক্সিন"
+      },
+      "answer": "a",
+      "explanation": "ওটাইটিস মিডিয়া প্রতিরোধে নিউমোকক্কাল কঞ্জুগেট ভ্যাক্সিন গ্রহণ করতে হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "ওটাইটিস মিডিয়া প্রতিরোধে গ্রহণ করতে হবে → নিউমোকক্কাল কঞ্জুগেট ভ্যাক্সিন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_124",
+      "type": "single",
+      "question": "কানের পর্দা ছিদ্র হয়ে গেলে কোন চিকিৎসা পদ্ধতি প্রয়োগ করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টিম্পেনোস্টোমি টিউব",
+        "b": "মাইরিংগোপ্লাস্টি",
+        "c": "কার্ডিওপালমোনারি রিসাসিটেশন",
+        "d": "পিএনএস এক্স-রে"
+      },
+      "answer": "b",
+      "explanation": "কানের পর্দা ছিদ্র হয়ে গেলে মাইরিংগোপ্লাস্টি করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "কানের পর্দা ছিদ্র হয়ে গেলে করা হয় → মাইরিংগোপ্লাস্টি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_125",
+      "type": "single",
+      "question": "কান দিয়ে বারবার পুঁজ পড়া বন্ধের জন্য কোন চিকিৎসা পদ্ধতি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইরিংগোপ্লাস্টি",
+        "b": "ফাইব্রোসিস থেরাপি",
+        "c": "টিম্পেনোস্টোমি টিউব",
+        "d": "হৃৎ-ফুসফুসের পুনরুজ্জীবন"
+      },
+      "answer": "c",
+      "explanation": "কান দিয়ে বারবার পুঁজ পড়া বন্ধের চিকিৎসা হলো টিম্পেনোস্টোমি টিউব।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "কান দিয়ে বারবার পুঁজ পড়া বন্ধের চিকিৎসা → টিম্পেনোস্টোমি টিউব।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_126",
+      "type": "single",
+      "question": "একটি সিগারেটের শলায় প্রায় কতটি রাসায়নিক পদার্থ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রায় ৪০০০",
+        "b": "প্রায় ৫০০০",
+        "c": "প্রায় ৬০০০",
+        "d": "প্রায় ৭০০০"
+      },
+      "answer": "d",
+      "explanation": "একটি সিগারেটের শলায় প্রায় ৭০০০ রাসায়নিক পদার্থ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "একটি সিগারেটের শলায় রাসায়নিক পদার্থ থাকে → প্রায় ৭০০০।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_127",
+      "type": "single",
+      "question": "ফুসফুসে ক্যান্সার টিউমার থাকলে এক্সরে ফিল্মে সেটি দেখতে কেমন দেখায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঘন সাদা আঁশের মতো",
+        "b": "কালো গোলাকার বিন্দুর মতো",
+        "c": "হালকা নীল দাগের মতো",
+        "d": "স্বচ্ছ ফাঁপা গহ্বরের মতো"
+      },
+      "answer": "a",
+      "explanation": "ক্যান্সার টিউমার থাকলে এক্সরে ফিল্মে সেটি ঘন সাদা আঁশের মতো দেখায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "ক্যান্সার টিউমার থাকলে এক্সরে ফিল্মে সেটি দেখায় → ঘন সাদা আঁশের মতো।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_128",
+      "type": "multiple_completion",
+      "question": "ধূমপানের কারণে সৃষ্ট রোগগুলো হলো—",
+      "statements": [
+        "i. নিউমোনিয়া ও ব্রংকাইটিস",
+        "ii. ফাইব্রোসিস ও যক্ষ্মা",
+        "iii. এমফাইসেমা ও অ্যাজমা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ধূমপানের কারণে নিউমোনিয়া, ব্রংকাইটিস, ফাইব্রোসিস, যক্ষ্মা, এমফাইসেমা ও অ্যাজমা ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "ধূমপানের কারণে ঘটে → নিউমোনিয়া, ব্রংকাইটিস, ফাইব্রোসিস, যক্ষ্মা, এমফাইসেমা, অ্যাজমা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_129",
+      "type": "single",
+      "question": "শ্বাসকষ্টজনিত জটিলতার কারণে অ্যালভিওলাসের আয়তন বৃদ্ধি এবং অ্যালভিওলাস ফেটে ফুসফুসে ফাঁকা জায়গা সৃষ্টির ঘটনাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফাইব্রোসিস",
+        "b": "এমফাইসেমা",
+        "c": "ব্রঙ্কাইটিস",
+        "d": "নিউমোনাইটিস"
+      },
+      "answer": "b",
+      "explanation": "শ্বাসকষ্টজনিত জটিলতার কারণে অ্যালভিওলাসের আয়তন বৃদ্ধি এবং অ্যালভিওলাস ফেটে ফুসফুসে ফাঁকা জায়গা সৃষ্টির ঘটনাকে এমফাইসেমা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "শ্বাসকষ্টজনিত জটিলতার কারণে অ্যালভিওলাসে আয়তন বৃদ্ধি এবং অ্যালভিওলাস ফেটে ফুসফুসে ফাঁকা জায়গা সৃষ্টির ঘটনাকে বলে → এমফাইসেমা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_130",
+      "type": "single",
+      "question": "কোন রোগে ব্রঙ্কাসের সিলিয়া অবশ হয়ে যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইনুসাইটিস",
+        "b": "ওটাইটিস মিডিয়া",
+        "c": "ব্রঙ্কাইটিস",
+        "d": "এমফাইসেমা"
+      },
+      "answer": "c",
+      "explanation": "ব্রঙ্কাইটিস রোগে ব্রঙ্কাসের সিলিয়া অবশ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "ব্রঙ্কাসের সিলিয়া অবশ হয় → ব্রঙ্কাইটিস রোগে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_131",
+      "type": "single",
+      "question": "ধূমপানের ফলে ফুসফুসের প্রাচীর পুরু হয়ে যাওয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এমফাইসেমা",
+        "b": "ব্রঙ্কাইটিস",
+        "c": "অ্যাজমা",
+        "d": "ফাইব্রোসিস"
+      },
+      "answer": "d",
+      "explanation": "ধূমপানের ফলে ফুসফুসের প্রাচীর পুরু হয়ে যাওয়াকে ফাইব্রোসিস (fibrosis) বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "ধূমপানের ফলে ফুসফুসের প্রাচীর পুরু হয়ে যাওয়াকে বলে → ফাইব্রোসিস (fibrosis)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_132",
+      "type": "single",
+      "question": "কৃত্রিম শ্বাস-প্রশ্বাসের জন্য কোন পদ্ধতি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হৃৎ-ফুসফুসের পুনরুজ্জীবন (CPR)",
+        "b": "মাইরিংগোপ্লাস্টি",
+        "c": "টিম্পেনোস্টোমি টিউব",
+        "d": "পিএনএস এক্স-রে"
+      },
+      "answer": "a",
+      "explanation": "কৃত্রিম শ্বাস-প্রশ্বাসের জন্য হৃৎ-ফুসফুসের পুনরুজ্জীবন (CPR) পদ্ধতি ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "কৃত্রিম শ্বাস-প্রশ্বাসের জন্য ব্যবহৃত হয় → হৃৎ-ফুসফুসের পুনরুজ্জীবন (CPR) পদ্ধতি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_133",
+      "type": "single",
+      "question": "মানব জীবনের কত বছর বয়সে ফুসফুস পূর্ণ বিকশিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫ বছর বয়সে",
+        "b": "৮ বছর বয়সে",
+        "c": "১২ বছর বয়সে",
+        "d": "১৮ বছর বয়সে"
+      },
+      "answer": "b",
+      "explanation": "মানব জীবনের ৮ বছর বয়সে ফুসফুস পূর্ণ বিকশিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "মানব জীবনের ফুসফুস পূর্ণ বিকাশিত হয় → ৮ বছর বয়সে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_134",
+      "type": "single",
+      "question": "বাম ফুসফুসে কতটি লোবিউল থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫টি",
+        "b": "১০টি",
+        "c": "৮টি",
+        "d": "১২টি"
+      },
+      "answer": "c",
+      "explanation": "বাম ফুসফুসে ৮টি এবং ডান ফুসফুসে ১০টি লোবিউল থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৩৪",
+        "raw_fact": "বাম ফুসফুসে লোবিউল থাকে → ৮টি (ডান ফুসফুসে ১০টি এবং বাম ফুসফুসে ৮টি লোবিউল থাকে)।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_135",
+      "type": "single",
+      "question": "খাদ্যনালি ও শ্বসননালির অভিন্ন অংশ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বরযন্ত্র",
+        "b": "ট্রাকিয়া",
+        "c": "ভেস্টিবিউল",
+        "d": "নাসাগলবিল"
+      },
+      "answer": "d",
+      "explanation": "নাসাগলবিল খাদ্যনালি ও শ্বসননালির অভিন্ন অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৩৫",
+        "raw_fact": "খাদ্যনালি ও শ্বসননালির অভিন্ন অংশ → নাসাগলবিল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_136",
+      "type": "single",
+      "question": "পূর্ণবয়স্ক একজন সুস্থ মানুষের দুটি ফুসফুসের ওজন প্রায় কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রায় ২.৯ পাউন্ড",
+        "b": "প্রায় ১.৫ পাউন্ড",
+        "c": "প্রায় ৪.৫ পাউন্ড",
+        "d": "প্রায় ৫.৯ পাউন্ড"
+      },
+      "answer": "a",
+      "explanation": "পূর্ণবয়স্ক একজন সুস্থ মানুষের দুটি ফুসফুসের ওজন প্রায় ২.৯ পাউন্ড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৩৬",
+        "raw_fact": "পূর্ণবয়স্ক একজন সুস্থ মানুষের দুটি ফুসফুসের ওজন → প্রায় ২.৯ পাউন্ড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_137",
+      "type": "single",
+      "question": "প্রাপ্তবয়স্ক সুস্থ মানুষের রেসিডুয়াল ভলিউমের পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "500 মিলি",
+        "b": "1500 মিলি",
+        "c": "4500 মিলি",
+        "d": "6000 মিলি"
+      },
+      "answer": "b",
+      "explanation": "প্রাপ্তবয়স্ক সুস্থ মানুষের রেসিডুয়াল ভলিউমের পরিমাণ 1500 মিলি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৩৭",
+        "raw_fact": "প্রাপ্তবয়স্ক সুস্থ মানুষের রেসিডুয়াল ভলিউম এর পরিমাণ → 1500 মিলি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_138",
+      "type": "single",
+      "question": "কোন শ্রেণির সকল প্রাণীতে ডায়াফ্রাম পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Aves",
+        "b": "Reptilia",
+        "c": "Mammalia",
+        "d": "Amphibia"
+      },
+      "answer": "c",
+      "explanation": "সকল স্তন্যপায়ী (Mammalia) শ্রেণির প্রাণীতে ডায়াফ্রাম পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৩৮",
+        "raw_fact": "ডায়াফ্রাম → সকল স্তন্যপায়ী (Mammalia) শ্রেণির প্রাণিতে পাওয়া যায়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_139",
+      "type": "single",
+      "question": "ডান ফুসফুস কতটি লোবিউলে বিভক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩টি",
+        "b": "৫টি",
+        "c": "৮টি",
+        "d": "১০টি"
+      },
+      "answer": "d",
+      "explanation": "ডান ফুসফুস ১০টি লোবিউলে বিভক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৩৯",
+        "raw_fact": "ডান ফুসফুস বিভক্ত → ১০ টি লোবিউলে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_140",
+      "type": "single",
+      "question": "মানুষের দুটি ফুসফুসে মোট কতটি লোব বিদ্যমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫টি",
+        "b": "৩টি",
+        "c": "৮টি",
+        "d": "১০টি"
+      },
+      "answer": "a",
+      "explanation": "মানুষের ফুসফুসে মোট ৫টি লোব বিদ্যমান (ডান ফুসফুসে ৩টি ও বাম ফুসফুসে ২টি)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৪০",
+        "raw_fact": "মানুষের ফুসফুসে বিদ্যমান → মোট ৫ টি লোব।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_141",
+      "type": "single",
+      "question": "পূর্ণবয়স্ক সুস্থ মানুষের দুটি ফুসফুসে অ্যালভিওলাসের সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬০০ মিলিয়ন",
+        "b": "৭০০ মিলিয়ন",
+        "c": "৮০০ মিলিয়ন",
+        "d": "৯০০ মিলিয়ন"
+      },
+      "answer": "b",
+      "explanation": "পূর্ণবয়স্ক সুস্থ মানুষের দুটি ফুসফুসে অ্যালভিওলাসের সংখ্যা ৭০০ মিলিয়ন।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৪১",
+        "raw_fact": "পূর্ণবয়স্ক সুস্থ মানুষের দু'টি ফুসফুসে অ্যালভিওলাসের সংখ্যা → ৭০০ মিলিয়ন। [DAT: 24-25]",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_142",
+      "type": "single",
+      "question": "মুখগহ্বর ও ট্রাকিয়ার সংযোগকারী অংশ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রঙ্কাস",
+        "b": "নাসাগহ্বর",
+        "c": "ল্যারিংক্স",
+        "d": "হাইলাম"
+      },
+      "answer": "c",
+      "explanation": "ল্যারিংক্স মুখগহ্বর ও ট্রাকিয়ার সংযোগকারী অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৪২",
+        "raw_fact": "মুখগহ্বর ও ট্রাকিয়ার সংযোগকারী → ল্যারিংক্স।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_143",
+      "type": "single",
+      "question": "নিচের কোন স্নায়ুটি শ্বসনের স্নায়বিক নিয়ন্ত্রণে ভূমিকা রাখে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অলফ্যাক্টরি স্নায়ু",
+        "b": "অপটিক স্নায়ু",
+        "c": "ট্রাইজেমিনাল স্নায়ু",
+        "d": "ভ্যাগাস স্নায়ু"
+      },
+      "answer": "d",
+      "explanation": "ভ্যাগাস স্নায়ু শ্বসনের স্নায়বিক নিয়ন্ত্রণে ভূমিকা রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৪৩",
+        "raw_fact": "শ্বসনের স্নায়বিক নিয়ন্ত্রণে ভূমিকা রাখে → ভ্যাগাস স্নায়ু।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_144",
+      "type": "multiple_completion",
+      "question": "ম্যাক্সিলারি সাইনাসের প্রদাহের কারণে মানুষের ব্যথা হয়—",
+      "statements": [
+        "i. গালে ও দাঁতে",
+        "ii. মাথায়",
+        "iii. দুই চোখের মাঝখানে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ম্যাক্সিলারি সাইনাসের প্রদাহের কারণে মানুষের গালে, দাঁতে ও মাথায় ব্যথা হয়; দুই চোখের মাঝখানে ব্যথা হয় এথময়েড সাইনাসের প্রদাহের কারণে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৪৪",
+        "raw_fact": "মানুষের গালে, দাঁতে ও মাথায় ব্যথা হয় → ম্যাক্সিলারি সাইনাসের প্রদাহের কারণে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_145",
+      "type": "single",
+      "question": "ফুসফুসের প্রদাহকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউমোনাইটিস",
+        "b": "সাইনুসাইটিস",
+        "c": "ল্যারিনজাইটিস",
+        "d": "ব্রঙ্কাইটিস"
+      },
+      "answer": "a",
+      "explanation": "ফুসফুসের প্রদাহকে নিউমোনাইটিস বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৪৫",
+        "raw_fact": "ফুসফুসের প্রদাহকে বলা হয় → নিউমোনাইটিস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_146",
+      "type": "single",
+      "question": "অ্যাজমার প্রধান লক্ষণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কান দিয়ে পুঁজ বের হওয়া",
+        "b": "শ্বাস-প্রশ্বাসে কষ্ট হওয়া",
+        "c": "মুখমণ্ডল অনুভূতিহীন হওয়া",
+        "d": "দুই চোখের মাঝখানে ব্যথা হওয়া"
+      },
+      "answer": "b",
+      "explanation": "শ্বাস-প্রশ্বাসে কষ্ট হওয়া অ্যাজমার প্রধান লক্ষণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৪৬",
+        "raw_fact": "অ্যাজমার প্রধান লক্ষণ → শ্বাস-প্রশ্বাসে কষ্ট হওয়া।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_147",
+      "type": "single",
+      "question": "সাইনুসাইটিস নির্ণয়ের পরীক্ষা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ECG",
+        "b": "Spirometry",
+        "c": "PNS X-ray",
+        "d": "Audiometry"
+      },
+      "answer": "c",
+      "explanation": "সাইনুসাইটিস নির্ণয়ের পরীক্ষা হলো PNS X-ray।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৪৭",
+        "raw_fact": "সাইনুসাইটিস নির্ণয়ের পরীক্ষা → PNS X-ray।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_148",
+      "type": "multiple_completion",
+      "question": "সারফ্যাকট্যান্টের কাজ হলো—",
+      "statements": [
+        "i. অ্যালভিওলাসে তরলের পৃষ্ঠটান হ্রাস করা",
+        "ii. অ্যালভিওলাসকে চুপসে যাওয়া থেকে রক্ষা করা",
+        "iii. গ্যাসীয় বিনিময় সহজ করা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "সারফ্যাকট্যান্ট অ্যালভিওলাসে তরলের পৃষ্ঠটান হ্রাস করে, অ্যালভিওলাসকে চুপসে যাওয়া থেকে রক্ষা করে এবং গ্যাসীয় বিনিময় সহজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৪৮",
+        "raw_fact": "সারফ্যাকট্যান্ট এর কাজ → (i) অ্যালভিওলাসে তরলের পৃষ্ঠটান হ্রাস করে। (ii) অ্যালভিওলাসকে চুপসে যাওয়া থেকে রক্ষা করে। (iii) গ্যাসীয় বিনিময় সহজ করে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_149",
+      "type": "single",
+      "question": "ফ্রেনিক ধমনি মানুষের কোন অঙ্গে রক্ত সরবরাহ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্বরযন্ত্রে",
+        "b": "ট্রাকিয়ায়",
+        "c": "নাসাগহ্বরে",
+        "d": "ডায়াফ্রামে"
+      },
+      "answer": "d",
+      "explanation": "ফ্রেনিক ধমনি মানুষের ডায়াফ্রামে রক্ত সরবরাহ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৪৯",
+        "raw_fact": "ফ্রেনিক ধমনি মানুষের রক্ত সরবরাহ করে → ডায়াফ্রামে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_150",
+      "type": "single",
+      "question": "কোন স্নায়ু কাশি প্রতিবর্ত ক্রিয়ার উদ্ভব ঘটায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভেগাস স্নায়ু",
+        "b": "অলফ্যাক্টরি স্নায়ু",
+        "c": "গ্লসোফ্যারিঞ্জিয়াল স্নায়ু",
+        "d": "অপটিক স্নায়ু"
+      },
+      "answer": "a",
+      "explanation": "ভেগাস স্নায়ু কাশি প্রতিবর্ত ক্রিয়ার উদ্ভব ঘটায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৫০",
+        "raw_fact": "কাশি প্রতিবর্ত ক্রিয়ার উদ্ভব ঘটায় → ভেগাস স্নায়ু।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_151",
+      "type": "single",
+      "question": "রক্তের মাধ্যমে বেশিরভাগ কার্বন ডাইঅক্সাইড কোন রূপে পরিবাহিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কার্বনিক এসিড রূপে",
+        "b": "বাইকার্বোনেট যৌগরূপে",
+        "c": "কার্বামিনো যৌগরূপে",
+        "d": "ভৌত দ্রবণরূপে"
+      },
+      "answer": "b",
+      "explanation": "রক্তের মাধ্যমে বেশিরভাগ কার্বন ডাইঅক্সাইড বাইকার্বোনেট যৌগরূপে পরিবাহিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৫১",
+        "raw_fact": "রক্তের মাধ্যমে বেশিরভাগ কার্বন ডাইঅক্সাইড পরিবহন হয় → বাইকার্বোনেট যৌগরূপে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_152",
+      "type": "single",
+      "question": "ধূমপানের ফলে ফুসফুসের বায়ুথলির প্রাচীর পুরু হয়ে শ্বাস-প্রশ্বাসে ব্যাঘাত ঘটে কোন রোগে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এমফাইসেমা",
+        "b": "ব্রঙ্কাইটিস",
+        "c": "ফাইব্রোসিস",
+        "d": "সাইনুসাইটিস"
+      },
+      "answer": "c",
+      "explanation": "ফাইব্রোসিস রোগে ধূমপানের ফলে ফুসফুসের বায়ুথলির প্রাচীর পুরু হয়ে শ্বাস-প্রশ্বাসে ব্যাঘাত ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 70,
+        "book_page": null,
+        "fact_no": "১৫২",
+        "raw_fact": "ধূমপানের ফলে ফুসফুসের বায়ুথলির প্রাচীর পুরু হয়ে শ্বাস প্রশ্বাসে ব্যাঘাত ঘটে → ফাইব্রোসিস রোগে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আশরাফ স্যার)",
+        "author": "আশরাফ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_153",
+      "type": "single",
+      "question": "ট্রাকিয়ার দ্বিবিভাজনে সৃষ্ট যে ব্রঙ্কাস ডান ও বাম ফুসফুসে প্রবেশ করে তার নাম ও সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেকেন্ডারি ব্রঙ্কাস, মোট ৫টি",
+        "b": "টার্শিয়ারি ব্রঙ্কাস, মোট ১৮টি",
+        "c": "লোবার ব্রঙ্কাস, মোট ২টি",
+        "d": "প্রাইমারি ব্রঙ্কাস, মোট ২টি"
+      },
+      "answer": "d",
+      "explanation": "ট্রাকিয়ার দ্বিবিভাজনে সৃষ্ট প্রাইমারি ব্রঙ্কাস (মোট ২টি) ডান ও বাম ফুসফুসে প্রবেশ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১৫৩",
+        "raw_fact": "ট্রাকিয়ার দ্বিবিভাজনে সৃষ্ট যে ব্রঙ্কাস ডান ও বাম ফুসফুসে প্রবেশ করে → প্রাইমারি ব্রঙ্কাস (মোট ২টি)।",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_154",
+      "type": "multiple_completion",
+      "question": "সেকেন্ডারি বা লোবার ব্রঙ্কাসের ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. এটি প্রাইমারি ব্রঙ্কাস বিভক্ত হয়ে গঠিত হয়",
+        "ii. ডান ফুসফুসে ২টি ও বাম ফুসফুসে ৩টি থাকে",
+        "iii. উভয় ফুসফুসে মোট ৫টি থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "প্রাইমারি ব্রঙ্কাস বিভক্ত হয়ে প্রত্যেক লোবের জন্য একটি করে সেকেন্ডারি বা লোবার ব্রঙ্কাস গঠন করে; ডান ফুসফুসে ৩টি এবং বাম ফুসফুসে ২টি অর্থাৎ মোট ৫টি থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১৫৪",
+        "raw_fact": "প্রাইমারি ব্রঙ্কাস বিভক্ত হয়ে প্রত্যেক লোবের জন্য একটি করে সেকেন্ডারি ব্রঙ্কাস বা লোবার ব্রঙ্কাস (lobar bronchus) গঠন করে (ডান ফুসফুসে ৩টি এবং বাম ফুসফুসে ২টি অর্থাৎ মোট ৫টি)।",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_155",
+      "type": "single",
+      "question": "মানবভ্রূণে সর্বপ্রথম সারফ্যাকট্যান্ট ক্ষরণ সাধারণত কত সপ্তাহ বয়সে শুরু হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৩ সপ্তাহ বয়সে",
+        "b": "১৮ সপ্তাহ বয়সে",
+        "c": "২৬ সপ্তাহ বয়সে",
+        "d": "২৮ সপ্তাহ বয়সে"
+      },
+      "answer": "a",
+      "explanation": "মানবভ্রূণে সর্বপ্রথম সারফ্যাকট্যান্ট ক্ষরণ শুরু হয় সাধারণত ২৩ (২০-২৩) সপ্তাহ বয়সে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১৫৫",
+        "raw_fact": "মানবভ্রূণে সর্বপ্রথম সারফ্যাকট্যান্ট ক্ষরণ শুরু হয় সাধারণত → ২৩ (২০-২৩) সপ্তাহ বয়সে।",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_156",
+      "type": "single",
+      "question": "অ্যালভিওলাইগুলো কোন ব্যবধায়ক পর্দার মাধ্যমে পরস্পর থেকে পৃথক হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভিসেরাল প্লিউরা",
+        "b": "ট্র্যাবেকুলি বা ইন্টার অ্যালভিওলার সেপ্টা",
+        "c": "প্যারাইটাল প্লিউরা",
+        "d": "সেরাস ফ্লুইড"
+      },
+      "answer": "b",
+      "explanation": "অ্যালভিওলাইগুলো ট্র্যাবেকুলি (trabeculae) বা ইন্টার অ্যালভিওলার সেপ্টা (inter alveolar septa) নামক ব্যবধায়ক পর্দার মাধ্যমে পৃথক হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১৫৬",
+        "raw_fact": "অ্যালভিওলাইগুলো পৃথক হয় → ট্র্যাবেকুলি (trabeculae) বা ইন্টার অ্যালভিওলার সেপ্টা (inter alveolar septa) নামক ব্যবধায়ক পর্দার মাধ্যমে।",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_157",
+      "type": "single",
+      "question": "প্রায় ৯৮% O₂ রক্তের মাধ্যমে কোন রূপে পরিবাহিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভৌত দ্রবণরূপে",
+        "b": "বাইকার্বনেট যৌগরূপে",
+        "c": "রাসায়নিক যৌগরূপে",
+        "d": "কার্বামিনো যৌগরূপে"
+      },
+      "answer": "c",
+      "explanation": "প্রায় ৯৮% O₂ রক্তের মাধ্যমে রাসায়নিক যৌগরূপে পরিবাহিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১৫৭",
+        "raw_fact": "প্রায় ৯৮% O₂ রক্তের মাধ্যমে পরিবাহিত হয় → রাসায়নিক যৌগরূপে।",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_158",
+      "type": "single",
+      "question": "হিমোগ্লোবিনের আণবিক ওজন কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫৪,৪৫০ ডাল্টন",
+        "b": "৬০,২৫০ ডাল্টন",
+        "c": "৭৪,৪৫০ ডাল্টন",
+        "d": "৬৪,৪৫০ ডাল্টন"
+      },
+      "answer": "d",
+      "explanation": "হিমোগ্লোবিনের আণবিক ওজন ৬৪,৪৫০ ডাল্টন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১৫৮",
+        "raw_fact": "হিমোগ্লোবিনের আণবিক ওজন → ৬৪,৪৫০ ডাল্টন।",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_T01",
+      "type": "single",
+      "question": "ভেস্টিবিউলের পরের ফাঁপা গহ্বর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নাসাগহ্বর",
+        "b": "নাসাগলবিল",
+        "c": "স্বরযন্ত্র",
+        "d": "ট্রাকিয়া"
+      },
+      "answer": "a",
+      "explanation": "নাসাগহ্বর হলো ভেস্টিবিউলের পরের ফাঁপা গহ্বর; অপরদিকে নাসাগলবিল হলো খাদ্যনালি ও শ্বাসনালির অভিন্ন অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "নাসাগহ্বর → ভেস্টিবিউলের পরের ফাঁপা গহ্বর তবে নাসাগলবিল → খাদ্যনালি ও শ্বাসনালির অভিন্ন অংশ।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_T02",
+      "type": "single",
+      "question": "শ্বসনতন্ত্রের কোন অংশটি তরুণাস্থিবিহীন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রঙ্কাস",
+        "b": "ব্রঙ্কিওল",
+        "c": "ট্রাকিয়া",
+        "d": "স্বরযন্ত্র"
+      },
+      "answer": "b",
+      "explanation": "ব্রঙ্কাস তরুণাস্থিযুক্ত হলেও ব্রঙ্কিওল তরুণাস্থিবিহীন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "ব্রঙ্কাস তরুণাস্থিযুক্ত হলেও ব্রঙ্কিওল তরুণাস্থিবিহীন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_T03",
+      "type": "multiple_completion",
+      "question": "অ্যালভিওলাসের আবরণী কোষগুলোর ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. Type-I কোষ সারফ্যাকট্যান্ট নিঃসৃত করে",
+        "ii. Type-I কোষ গ্যাসীয় আদান-প্রদান করে",
+        "iii. Type-II কোষ বা সেপ্টাল কোষ সারফ্যাকট্যান্ট নিঃসৃত করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "Type-I কোষ গ্যাসীয় আদান-প্রদান করে, তবে Type-II কোষ বা সেপ্টাল কোষ সারফ্যাকট্যান্ট নিঃসৃত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "Type-I কোষ → গ্যাসীয় আদান-প্রদান করে তবে Type-II কোষ/ সেপ্টাল কোষ → সারফ্যাকট্যান্ট নিঃসৃত করে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_T04",
+      "type": "single",
+      "question": "ব্রাকিওপোড ও সাইপানকুলিডদের দেহে কোন শ্বাস রঞ্জক থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হিমোসায়ানিন",
+        "b": "হিমোগ্লোবিন",
+        "c": "হিমোইরিথ্রিন",
+        "d": "ক্লোরোক্রুওরিন"
+      },
+      "answer": "c",
+      "explanation": "হিমোইরিথ্রিন শ্বাস রঞ্জক ব্রাকিওপোড ও সাইপানকুলিডদের থাকে; কিন্তু হিমোসায়ানিন শ্বাস রঞ্জক মলাস্কা ও আর্থ্রোপোডদের থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "হিমোসায়ানিন শ্বাস রঞ্জক → মলাস্কা ও আর্থ্রোপোডদের কিন্তু হিমোইরিথ্রিন শ্বাস রঞ্জক → ব্রাকিওপোড ও সাইপানকুলিডদের থাকে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch05_T05",
+      "type": "multiple_completion",
+      "question": "রক্তে বাইকার্বনেট রূপে CO₂ পরিবহণের ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. NaHCO₃ রূপে প্লাজমার মাধ্যমে পরিবাহিত হয়",
+        "ii. KHCO₃ রূপে প্লাজমার মাধ্যমে পরিবাহিত হয়",
+        "iii. KHCO₃ রূপে RBC-এর মাধ্যমে পরিবাহিত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "CO₂, NaHCO₃ রূপে প্লাজমার মাধ্যমে এবং KHCO₃ রূপে RBC-এর মাধ্যমে পরিবাহিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "CO₂, NaHCO₃ রূপে → প্লাজমার মাধ্যমে; KHCO₃ রূপে → RBC এর মাধ্যমে পরিবাহিত হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

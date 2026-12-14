@@ -1,0 +1,2382 @@
+[
+ {
+  "fact_id": "R1.01",
+  "type": "single",
+  "question": "Urochordata উপপর্বের প্রাণীদের বিশেষ নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "ল্যান্সলেট (Lancelet)",
+   "b": "সাগর ফোয়ারা (Sea squirt)",
+   "c": "হ্যাগফিশ (Hagfish)",
+   "d": "ল্যামপ্রে (Lamprey)"
+  },
+  "answer": "b",
+  "explanation": "Urochordata উপপর্বের প্রাণীদের সাগর ফোয়ারা (Sea squirt) বলা হয়।"
+ },
+ {
+  "fact_id": "R1.02",
+  "type": "single",
+  "question": "'আদিম কর্ডাটা' বলা হয় কোন প্রাণীদের?",
+  "statements": [],
+  "options": {
+   "a": "Protochordata",
+   "b": "Vertebrata",
+   "c": "Gnathostomata",
+   "d": "Agnatha"
+  },
+  "answer": "a",
+  "explanation": "Protochordata-কে আদিম কর্ডাটা বলা হয়।"
+ },
+ {
+  "fact_id": "R1.03",
+  "type": "single",
+  "question": "Vertebrata উপপর্বের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "Gnathostomata",
+   "b": "Agnatha",
+   "c": "Craniata",
+   "d": "Tetrapoda"
+  },
+  "answer": "c",
+  "explanation": "Vertebrata উপপর্বের অপর নাম Craniata।"
+ },
+ {
+  "fact_id": "R1.04",
+  "type": "single",
+  "question": "হ্যাগফিশ (Hagfish) কোন শ্রেণির প্রাণী?",
+  "statements": [],
+  "options": {
+   "a": "Petromyzontida",
+   "b": "Actinopterygii",
+   "c": "Myxini",
+   "d": "Sarcopterygii"
+  },
+  "answer": "c",
+  "explanation": "Myxini শ্রেণির প্রাণীদের হ্যাগফিশ (Hagfish) বলা হয়।"
+ },
+ {
+  "fact_id": "R1.05",
+  "type": "single",
+  "question": "Petromyzontida শ্রেণির প্রাণীদের বিশেষ নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "ল্যামপ্রে (Lamprey)",
+   "b": "হ্যাগফিশ (Hagfish)",
+   "c": "সাগর ফোয়ারা (Sea squirt)",
+   "d": "ল্যান্সলেট (Lancelet)"
+  },
+  "answer": "a",
+  "explanation": "Petromyzontida শ্রেণির প্রাণীদের ল্যামপ্রে (Lamprey) বলা হয়।"
+ },
+ {
+  "fact_id": "R1.06",
+  "type": "single",
+  "question": "রশ্মিময় পাখনাবিশিষ্ট মাছ (Ray-finned fishes) কোন শ্রেণির অন্তর্ভুক্ত?",
+  "statements": [],
+  "options": {
+   "a": "Sarcopterygii",
+   "b": "Chondrichthyes",
+   "c": "Myxini",
+   "d": "Actinopterygii"
+  },
+  "answer": "d",
+  "explanation": "Actinopterygii শ্রেণির মাছকে রশ্মিময় পাখনাবিশিষ্ট মাছ (Ray-finned fishes) বলা হয়।"
+ },
+ {
+  "fact_id": "R1.07",
+  "type": "single",
+  "question": "Sarcopterygii শ্রেণির মাছকে কী বলা হয়?",
+  "statements": [],
+  "options": {
+   "a": "রশ্মিময় পাখনাবিশিষ্ট মাছ",
+   "b": "তরুণাস্থিময় মাছ",
+   "c": "চোয়ালবিহীন মাছ",
+   "d": "পিণ্ডাকার-পাখনাবিশিষ্ট মাছ"
+  },
+  "answer": "d",
+  "explanation": "Sarcopterygii শ্রেণির মাছকে পিণ্ডাকার-পাখনাবিশিষ্ট মাছ (Lobe-finned fishes) বলা হয়।"
+ },
+ {
+  "fact_id": "R1.08",
+  "type": "single",
+  "question": "হাইড্রার পুষ্টি কোষের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "ইন্টারস্টিশিয়াল কোষ",
+   "b": "গ্রন্থি কোষ",
+   "c": "সংবেদী কোষ",
+   "d": "পেশি-আবরণী কোষ"
+  },
+  "answer": "d",
+  "explanation": "পুষ্টি কোষের অপর নাম পেশি-আবরণী কোষ (Nutritive cell/Musculo-epithelial cell)।"
+ },
+ {
+  "fact_id": "R1.09",
+  "type": "single",
+  "question": "মেসোগ্লিয়ার অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "মেসোল্যামিলা",
+   "b": "মেসেন্টেরন",
+   "c": "মেসোডার্ম",
+   "d": "মেসোথেলিয়াম"
+  },
+  "answer": "a",
+  "explanation": "মেসোগ্লিয়ার অপর নাম মেসোল্যামিলা (Mesolamella)।"
+ },
+ {
+  "fact_id": "R1.10",
+  "type": "multiple_completion",
+  "question": "হাইড্রার লুপিং চলনের অপর নাম—",
+  "statements": [
+   "i. হামাগুড়ি চলন",
+   "ii. শুঁয়াপোকা চলন",
+   "iii. জোঁকা চলন"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "d",
+  "explanation": "লুপিং চলনকে হামাগুড়ি, শুঁয়াপোকা চলন, জোঁকা চলন বা ফাঁসা চলন বলা হয়।"
+ },
+ {
+  "fact_id": "R1.11",
+  "type": "single",
+  "question": "ঘাসফড়িংয়ের পুঞ্জাক্ষিতে গঠিত মোজাইক প্রতিবিম্বকে কোন ধরনের প্রতিবিম্ব বলা হয়?",
+  "statements": [],
+  "options": {
+   "a": "সুপারপজিশন",
+   "b": "বাইনোকুলার",
+   "c": "স্টেরিওস্কোপিক",
+   "d": "অ্যাপোজিশন"
+  },
+  "answer": "d",
+  "explanation": "অ্যাপোজিশন প্রতিবিম্বকে মোজাইক প্রতিবিম্ব বলা হয়।"
+ },
+ {
+  "fact_id": "R1.12",
+  "type": "single",
+  "question": "ঘাসফড়িংয়ের পুঞ্জাক্ষির দর্শন একক কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "ওমাটিডিয়াম",
+   "b": "র‍্যাবডোম",
+   "c": "রেটিনিউলা",
+   "d": "কর্নিয়াজেন কোষ"
+  },
+  "answer": "a",
+  "explanation": "ওমাটিডিয়ামকে দর্শন একক বা সরল চোখ বলা হয়।"
+ },
+ {
+  "fact_id": "R1.13",
+  "type": "multiple_completion",
+  "question": "খোলস বদলের অপর নাম—",
+  "statements": [
+   "i. নির্মোচন",
+   "ii. একডাইসিস (Ecdysis)",
+   "iii. বহিঃকঙ্কাল মোচন (Moulting)"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "d",
+  "explanation": "খোলস বদলকে বহিঃকঙ্কাল মোচন (Moulting), নির্মোচন বা একডাইসিস (Ecdysis) বলা হয়।"
+ },
+ {
+  "fact_id": "R1.14",
+  "type": "single",
+  "question": "ঘাসফড়িংয়ের কোন মুখোপাঙ্গকে ক্ষুদ্র চোয়াল বলা হয়?",
+  "statements": [],
+  "options": {
+   "a": "ম্যান্ডিবল",
+   "b": "ম্যাক্সিলা",
+   "c": "ল্যাবিয়াম",
+   "d": "ল্যাব্রাম"
+  },
+  "answer": "b",
+  "explanation": "ম্যাক্সিলাকে ক্ষুদ্র চোয়াল বলা হয়।"
+ },
+ {
+  "fact_id": "R1.15",
+  "type": "multiple_completion",
+  "question": "যকৃতকে বলা হয়—",
+  "statements": [
+   "i. দেহের জৈব রসায়নাগার",
+   "ii. মৃতকোষের কবরস্থান",
+   "iii. জীবন সমুদ্রের কর্মমুখর পোতাশ্রয়"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "d",
+  "explanation": "যকৃতকে দেহের জৈব রসায়নাগার, মৃতকোষের কবরস্থান ও জীবন সমুদ্রের কর্মমুখর পোতাশ্রয় বলা হয়।"
+ },
+ {
+  "fact_id": "R1.16",
+  "type": "single",
+  "question": "কোলেসিস্টোকাইনিনের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "এন্টারোগ্যাস্ট্রোন",
+   "b": "সিক্রেটিন",
+   "c": "গ্যাস্ট্রিন",
+   "d": "প্যানক্রিওজাইমিন"
+  },
+  "answer": "d",
+  "explanation": "কোলেসিস্টোকাইনিনের অপর নাম প্যানক্রিওজাইমিন।"
+ },
+ {
+  "fact_id": "R1.17",
+  "type": "single",
+  "question": "গ্যাস্ট্রিক ইনহিবিটরি পেপটাইড কোন হরমোনের অপর নাম?",
+  "statements": [],
+  "options": {
+   "a": "কোলেসিস্টোকাইনিন",
+   "b": "সিক্রেটিন",
+   "c": "এন্টারোগ্যাস্ট্রোন",
+   "d": "ভিলিকাইনিন"
+  },
+  "answer": "c",
+  "explanation": "এন্টারোগ্যাস্ট্রোনের অপর নাম গ্যাস্ট্রিক ইনহিবিটরি পেপটাইড।"
+ },
+ {
+  "fact_id": "R1.18",
+  "type": "single",
+  "question": "'উপকারি অণুজীবের সুরক্ষিত ভাণ্ডার' বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "প্লীহা",
+   "b": "অ্যাপেনডিক্স",
+   "c": "যকৃত",
+   "d": "পিত্তথলি"
+  },
+  "answer": "b",
+  "explanation": "অ্যাপেনডিক্সকে উপকারি অণুজীবের সুরক্ষিত ভাণ্ডার বলা হয়।"
+ },
+ {
+  "fact_id": "R1.19",
+  "type": "single",
+  "question": "বাইকাসপিড কপাটিকার অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "ট্রাইকাসপিড কপাটিকা",
+   "b": "সেমিলুনার কপাটিকা",
+   "c": "মাইট্রাল কপাটিকা",
+   "d": "থিবেসিয়ান কপাটিকা"
+  },
+  "answer": "c",
+  "explanation": "বাইকাসপিড কপাটিকার অপর নাম মাইট্রাল কপাটিকা।"
+ },
+ {
+  "fact_id": "R1.20",
+  "type": "single",
+  "question": "হৃৎপিণ্ডের 'সংরক্ষিত পেসমেকার' বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "Sino-atrial node (SAN)",
+   "b": "বান্ডল অব হিজ",
+   "c": "পারকিনজি তন্তু",
+   "d": "Atrio-Ventricular Node (AVN)"
+  },
+  "answer": "d",
+  "explanation": "Atrio-Ventricular Node (AVN)-কে সংরক্ষিত পেসমেকার বলা হয়।"
+ },
+ {
+  "fact_id": "R1.21",
+  "type": "single",
+  "question": "গোদরোগ বা এলিফ্যানথিয়াসিস কোন রোগের অপর নাম?",
+  "statements": [],
+  "options": {
+   "a": "ম্যালেরিয়া",
+   "b": "ফাইলেরিয়া",
+   "c": "ডেঙ্গু",
+   "d": "কালাজ্বর"
+  },
+  "answer": "b",
+  "explanation": "ফাইলেরিয়া রোগকে গোদরোগ বা এলিফ্যানথিয়াসিস বলা হয়।"
+ },
+ {
+  "fact_id": "R1.22",
+  "type": "single",
+  "question": "'Rubbish collecting' কোষ বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "মনোসাইট",
+   "b": "নিউট্রোফিল",
+   "c": "লিম্ফোসাইট",
+   "d": "বেসোফিল"
+  },
+  "answer": "a",
+  "explanation": "মনোসাইটকে \"Rubbish collecting\" কোষ বলা হয়।"
+ },
+ {
+  "fact_id": "R1.23",
+  "type": "multiple_completion",
+  "question": "নিউট্রোফিলকে বলা হয়—",
+  "statements": [
+   "i. মাইক্রোফাজ",
+   "ii. ক্ষুদ্র সক্রিয় ফ্যাগোসাইট",
+   "iii. Rubbish collecting কোষ"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "নিউট্রোফিলকে মাইক্রোফাজ বা ক্ষুদ্র সক্রিয় ফ্যাগোসাইট বলা হয়; Rubbish collecting কোষ হলো মনোসাইট।"
+ },
+ {
+  "fact_id": "R1.24",
+  "type": "single",
+  "question": "হার্ট অ্যাটাকের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "অ্যানজাইনা পেকটোরিস",
+   "b": "অ্যাথেরোস্ক্লেরোসিস",
+   "c": "মায়োকার্ডিয়াল ইনফার্কশন",
+   "d": "হার্ট ফেইলিউর"
+  },
+  "answer": "c",
+  "explanation": "হার্ট অ্যাটাকের অপর নাম মায়োকার্ডিয়াল ইনফার্কশন।"
+ },
+ {
+  "fact_id": "R1.25",
+  "type": "single",
+  "question": "ক্লোমনালি বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "ট্রাকিয়া",
+   "b": "ব্রঙ্কাস",
+   "c": "ব্রঙ্কিওল",
+   "d": "ল্যারিংক্স"
+  },
+  "answer": "b",
+  "explanation": "ব্রঙ্কাসকে ক্লোমনালি বলা হয়।"
+ },
+ {
+  "fact_id": "R1.26",
+  "type": "single",
+  "question": "হৃৎপিণ্ডের প্রাকৃতিক পেসমেকার কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "Atrio-Ventricular Node (AVN)",
+   "b": "বান্ডল অব হিজ",
+   "c": "Sino-atrial node (SAN)",
+   "d": "পারকিনজি তন্তু"
+  },
+  "answer": "c",
+  "explanation": "Sino-atrial node (SAN)-কে পেসমেকার বা প্রাকৃতিক পেসমেকার বলা হয়।"
+ },
+ {
+  "fact_id": "R1.27",
+  "type": "single",
+  "question": "আয়তন ব্যারোরিসেপ্টর বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "উচ্চচাপ ব্যারোরিসেপ্টর",
+   "b": "কেমোরিসেপ্টর",
+   "c": "নিম্নচাপ ব্যারোরিসেপ্টর",
+   "d": "প্রোপ্রিওসেপ্টর"
+  },
+  "answer": "c",
+  "explanation": "নিম্নচাপ ব্যারোরিসেপ্টরকে আয়তন ব্যারোরিসেপ্টর বলা হয়।"
+ },
+ {
+  "fact_id": "R1.28",
+  "type": "multiple_completion",
+  "question": "Porifera পর্বের প্রাণীদের বলা হয়—",
+  "statements": [
+   "i. ছিদ্রাল প্রাণী",
+   "ii. স্পঞ্জ",
+   "iii. সমুদ্রের ফুল"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "Porifera পর্বের প্রাণীদের ছিদ্রাল প্রাণী বা স্পঞ্জ বলা হয়; সমুদ্রের ফুল বলা হয় Cnidaria-কে।"
+ },
+ {
+  "fact_id": "R1.29",
+  "type": "multiple_completion",
+  "question": "Cnidaria পর্বের প্রাণীদের ক্ষেত্রে প্রযোজ্য বিশেষ নাম—",
+  "statements": [
+   "i. সমুদ্রের Rain Forest",
+   "ii. ছিদ্রাল প্রাণী",
+   "iii. সমুদ্রের ফুল"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "Cnidaria প্রবাল প্রাচীর গঠন করে (পৃথিবীর অন্যতম রত্নভাণ্ডার); এদের সমুদ্রের Rain Forest ও সমুদ্রের ফুল বলা হয়। ছিদ্রাল প্রাণী হলো Porifera।"
+ },
+ {
+  "fact_id": "R1.30",
+  "type": "single",
+  "question": "চ্যাপ্টাকৃমি কোন পর্বের অন্তর্ভুক্ত?",
+  "statements": [],
+  "options": {
+   "a": "Nematoda",
+   "b": "Platyhelminthes",
+   "c": "Annelida",
+   "d": "Mollusca"
+  },
+  "answer": "b",
+  "explanation": "Platyhelminthes পর্বের প্রাণীদের চ্যাপ্টাকৃমি বলা হয়।"
+ },
+ {
+  "fact_id": "R1.31",
+  "type": "multiple_completion",
+  "question": "Nematoda পর্বের অপর নাম—",
+  "statements": [
+   "i. Nemathelminthes",
+   "ii. অঙ্গুরীমাল",
+   "iii. সুতাকৃমি (Thread worm)"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "Nematoda-র অপর নাম Nemathelminthes, গোলকৃমি (Round worm) ও সুতাকৃমি (Thread worm); অঙ্গুরীমাল হলো Annelida।"
+ },
+ {
+  "fact_id": "R1.32",
+  "type": "single",
+  "question": "কম্বোজ প্রাণী বলা হয় কোন পর্বের প্রাণীদের?",
+  "statements": [],
+  "options": {
+   "a": "Mollusca",
+   "b": "Annelida",
+   "c": "Arthropoda",
+   "d": "Echinodermata"
+  },
+  "answer": "a",
+  "explanation": "Mollusca পর্বের প্রাণীদের কম্বোজ প্রাণী বলা হয়।"
+ },
+ {
+  "fact_id": "R1.33",
+  "type": "single",
+  "question": "Annelida পর্বের বাংলা নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "কম্বোজ প্রাণী",
+   "b": "সন্ধিপদী প্রাণী",
+   "c": "অঙ্গুরীমাল",
+   "d": "কণ্টকত্বক প্রাণী"
+  },
+  "answer": "c",
+  "explanation": "Annelida পর্বের প্রাণীদের অঙ্গুরীমাল বলা হয়।"
+ },
+ {
+  "fact_id": "R1.34",
+  "type": "single",
+  "question": "সন্ধিপদী প্রাণী কোন পর্বের অন্তর্ভুক্ত?",
+  "statements": [],
+  "options": {
+   "a": "Annelida",
+   "b": "Arthropoda",
+   "c": "Mollusca",
+   "d": "Echinodermata"
+  },
+  "answer": "b",
+  "explanation": "Arthropoda পর্বের প্রাণীদের সন্ধিপদী প্রাণী বলা হয়।"
+ },
+ {
+  "fact_id": "R1.35",
+  "type": "single",
+  "question": "Echinodermata পর্বের প্রাণীদের কী বলা হয়?",
+  "statements": [],
+  "options": {
+   "a": "কম্বোজ প্রাণী",
+   "b": "ছিদ্রাল প্রাণী",
+   "c": "সন্ধিপদী প্রাণী",
+   "d": "কণ্টকত্বক প্রাণী"
+  },
+  "answer": "d",
+  "explanation": "Echinodermata পর্বের প্রাণীদের কণ্টকত্বক প্রাণী বলা হয়।"
+ },
+ {
+  "fact_id": "R1.36",
+  "type": "single",
+  "question": "পেনিট্র্যান্ট নেমাটোসিস্টের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "ভলভেন্ট",
+   "b": "স্ট্রেপটোলিন গ্লুটিন্যান্ট",
+   "c": "স্টেরিওলিন গ্লুটিন্যান্ট",
+   "d": "স্টিনোটিল"
+  },
+  "answer": "d",
+  "explanation": "স্টিনোটিল নেমাটোসিস্টের অপর নাম পেনিট্র্যান্ট।"
+ },
+ {
+  "fact_id": "R1.37",
+  "type": "single",
+  "question": "ভলভেন্ট নেমাটোসিস্টের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "ডেসমোনিম",
+   "b": "পেনিট্র্যান্ট",
+   "c": "হলোট্রাইকাস আইসোরাইজাস",
+   "d": "অ্যাট্রাইকাস আইসোরাইজাস"
+  },
+  "answer": "a",
+  "explanation": "ভলভেন্ট নেমাটোসিস্টের অপর নাম ডেসমোনিম।"
+ },
+ {
+  "fact_id": "R1.38",
+  "type": "single",
+  "question": "স্ট্রেপটোলিন গ্লুটিন্যান্ট নেমাটোসিস্টের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "অ্যাট্রাইকাস আইসোরাইজাস",
+   "b": "হলোট্রাইকাস আইসোরাইজাস",
+   "c": "ডেসমোনিম",
+   "d": "পেনিট্র্যান্ট"
+  },
+  "answer": "b",
+  "explanation": "স্ট্রেপটোলিন গ্লুটিন্যান্টের অপর নাম হলোট্রাইকাস আইসোরাইজাস।"
+ },
+ {
+  "fact_id": "R1.39",
+  "type": "single",
+  "question": "অ্যাট্রাইকাস আইসোরাইজাস কোন নেমাটোসিস্টের অপর নাম?",
+  "statements": [],
+  "options": {
+   "a": "স্টেরিওলিন গ্লুটিন্যান্ট",
+   "b": "স্ট্রেপটোলিন গ্লুটিন্যান্ট",
+   "c": "স্টিনোটিল",
+   "d": "ভলভেন্ট"
+  },
+  "answer": "a",
+  "explanation": "স্টেরিওলিন গ্লুটিন্যান্টের অপর নাম অ্যাট্রাইকাস আইসোরাইজাস।"
+ },
+ {
+  "fact_id": "R1.40",
+  "type": "single",
+  "question": "ঘাসফড়িংয়ের অধঃওষ্ঠ বা নিম্ন ওষ্ঠ কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "ল্যাব্রাম",
+   "b": "ল্যাবিয়াম",
+   "c": "ম্যাক্সিলা",
+   "d": "হাইপোফ্যারিংক্স"
+  },
+  "answer": "b",
+  "explanation": "ল্যাবিয়ামকে অধঃওষ্ঠ বা নিম্ন ওষ্ঠ বলা হয়।"
+ },
+ {
+  "fact_id": "R1.41",
+  "type": "single",
+  "question": "ঘাসফড়িংয়ের গিজার্ডের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "প্রোভেন্ট্রিকুলাস",
+   "b": "মেসেন্টেরন",
+   "c": "ক্রপ",
+   "d": "ইলিয়াম"
+  },
+  "answer": "a",
+  "explanation": "গিজার্ডের অপর নাম প্রোভেন্ট্রিকুলাস।"
+ },
+ {
+  "fact_id": "R1.42",
+  "type": "multiple_completion",
+  "question": "ঘাসফড়িংয়ের মেসেন্টেরনকে বলা হয়—",
+  "statements": [
+   "i. প্রোভেন্ট্রিকুলাস",
+   "ii. মধ্যপৌষ্টিকনালি",
+   "iii. পাকস্থলি"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "মেসেন্টেরনকে মধ্যপৌষ্টিকনালি বা পাকস্থলি বলা হয়; প্রোভেন্ট্রিকুলাস হলো গিজার্ড।"
+ },
+ {
+  "fact_id": "R1.43",
+  "type": "single",
+  "question": "শাকাশী (Herbivorous) প্রাণীদের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "মাংসাশী",
+   "b": "সর্বভুক",
+   "c": "তৃণভোজী",
+   "d": "পতঙ্গভুক"
+  },
+  "answer": "c",
+  "explanation": "তৃণভোজী প্রাণীদের শাকাশী (Herbivorous) বলা হয়।"
+ },
+ {
+  "fact_id": "R1.44",
+  "type": "single",
+  "question": "ঘাসফড়িংয়ের রক্তকে কী বলা হয়?",
+  "statements": [],
+  "options": {
+   "a": "হিমোসিল",
+   "b": "হিমোসায়ানিন",
+   "c": "হিমোলিম্ফ",
+   "d": "লসিকা"
+  },
+  "answer": "c",
+  "explanation": "ঘাসফড়িংয়ের রক্তকে হিমোলিম্ফ বলা হয়।"
+ },
+ {
+  "fact_id": "R1.45",
+  "type": "single",
+  "question": "জটিল চক্ষু (Compound eye) বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "ওসেলাস",
+   "b": "ওমাটিডিয়াম",
+   "c": "কর্নিয়া",
+   "d": "পুঞ্জাক্ষি"
+  },
+  "answer": "d",
+  "explanation": "পুঞ্জাক্ষিকে জটিল চক্ষু বা Compound eye বলা হয়।"
+ },
+ {
+  "fact_id": "R1.46",
+  "type": "single",
+  "question": "ওমাটিডিয়ামের কোন অংশটি লেন্স হিসেবে পরিচিত?",
+  "statements": [],
+  "options": {
+   "a": "র‍্যাবডোম",
+   "b": "রেটিনিউলা",
+   "c": "কর্নিয়াজেন কোষ",
+   "d": "কর্নিয়া"
+  },
+  "answer": "d",
+  "explanation": "ওমাটিডিয়ামের কর্নিয়াকে লেন্স বলা হয়।"
+ },
+ {
+  "fact_id": "R1.47",
+  "type": "single",
+  "question": "স্যালিভারি অ্যামাইলেজের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "টায়ালিন",
+   "b": "অ্যামাইলোপসিন",
+   "c": "পেপসিন",
+   "d": "ট্রিপসিন"
+  },
+  "answer": "a",
+  "explanation": "টায়ালিনের অপর নাম স্যালিভারি অ্যামাইলেজ।"
+ },
+ {
+  "fact_id": "R1.48",
+  "type": "single",
+  "question": "উইসাং নালি বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "সাধারণ পিত্তনালি",
+   "b": "যকৃত নালি",
+   "c": "অগ্ন্যাশয় নালি",
+   "d": "সিস্টিক নালি"
+  },
+  "answer": "c",
+  "explanation": "অগ্ন্যাশয় নালিকে উইসাং নালি বলা হয়।"
+ },
+ {
+  "fact_id": "R1.49",
+  "type": "single",
+  "question": "সাক্কাস ইন্টেরিকাস কোনটির অপর নাম?",
+  "statements": [],
+  "options": {
+   "a": "পাকরস",
+   "b": "আন্ত্রিক রস",
+   "c": "অগ্ন্যাশয় রস",
+   "d": "পিত্তরস"
+  },
+  "answer": "b",
+  "explanation": "আন্ত্রিক রসের অপর নাম সাক্কাস ইন্টেরিকাস।"
+ },
+ {
+  "fact_id": "R1.50",
+  "type": "single",
+  "question": "পাকস্থলির প্যারাইটাল কোষের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "জাইমোজেনিক কোষ",
+   "b": "মিউকাস কোষ",
+   "c": "আর্জেন্টাফিন কোষ",
+   "d": "অক্সিনটিক কোষ"
+  },
+  "answer": "d",
+  "explanation": "অক্সিনটিক কোষের অপর নাম প্যারাইটাল কোষ।"
+ },
+ {
+  "fact_id": "R1.51",
+  "type": "single",
+  "question": "পেপটিক বা চীফ কোষের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "অক্সিনটিক কোষ",
+   "b": "মিউকাস কোষ",
+   "c": "গবলেট কোষ",
+   "d": "জাইমোজেনিক কোষ"
+  },
+  "answer": "d",
+  "explanation": "জাইমোজেনিক কোষকে পেপটিক বা চীফ কোষ বলা হয়।"
+ },
+ {
+  "fact_id": "R1.52",
+  "type": "single",
+  "question": "'রবিনহুড অণু' বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "মায়োগ্লোবিন",
+   "b": "হিমোগ্লোবিন",
+   "c": "ফাইব্রিনোজেন",
+   "d": "অ্যালবুমিন"
+  },
+  "answer": "b",
+  "explanation": "হিমোগ্লোবিনকে রবিনহুড অণু বলা হয়।"
+ },
+ {
+  "fact_id": "R1.53",
+  "type": "multiple_completion",
+  "question": "শ্বেত রক্তকণিকাকে বলা হয়—",
+  "statements": [
+   "i. রবিনহুড অণু",
+   "ii. লিউকোসাইট",
+   "iii. দেহের ভ্রাম্যমান প্রতিরক্ষাকারী একক"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "শ্বেত রক্তকণিকাকে লিউকোসাইট বা দেহের ভ্রাম্যমান প্রতিরক্ষাকারী একক বলা হয়; রবিনহুড অণু হলো হিমোগ্লোবিন।"
+ },
+ {
+  "fact_id": "R1.54",
+  "type": "multiple_completion",
+  "question": "প্লীহাকে বলা হয়—",
+  "statements": [
+   "i. রক্তের রিজার্ভার বা ব্লাড ব্যাংক",
+   "ii. লোহিত রক্তকণিকার কবরস্থান",
+   "iii. দেহের জৈব রসায়নাগার"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "প্লীহাকে রক্তের রিজার্ভার বা ব্লাড ব্যাংক এবং লোহিত রক্তকণিকার কবরস্থান বলা হয়; দেহের জৈব রসায়নাগার হলো যকৃত।"
+ },
+ {
+  "fact_id": "R1.55",
+  "type": "single",
+  "question": "স্বরযন্ত্র বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "ফ্যারিংক্স",
+   "b": "ট্রাকিয়া",
+   "c": "ল্যারিংক্স",
+   "d": "এপিগ্লটিস"
+  },
+  "answer": "c",
+  "explanation": "ল্যারিংক্সকে স্বরযন্ত্র বলা হয়।"
+ },
+ {
+  "fact_id": "R1.56",
+  "type": "single",
+  "question": "উপজিহ্বা কোনটির বাংলা নাম?",
+  "statements": [],
+  "options": {
+   "a": "গ্লটিস",
+   "b": "ল্যারিংক্স",
+   "c": "এপিগ্লটিস",
+   "d": "ফ্যারিংক্স"
+  },
+  "answer": "c",
+  "explanation": "এপিগ্লটিসকে উপজিহ্বা বলা হয়।"
+ },
+ {
+  "fact_id": "R1.57",
+  "type": "single",
+  "question": "কোয়ানা বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "পশ্চাৎ নাসারন্ধ্র",
+   "b": "বহিঃনাসারন্ধ্র",
+   "c": "গ্লটিস",
+   "d": "নাসাগলবিল"
+  },
+  "answer": "a",
+  "explanation": "পশ্চাৎ নাসারন্ধ্রকে কোয়ানা বলা হয়।"
+ },
+ {
+  "fact_id": "R1.58",
+  "type": "single",
+  "question": "রেনাল করপাসলের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "বোম্যানস ক্যাপসুল",
+   "b": "মালপিজিয়ান বডি",
+   "c": "গ্লোমেরুলাস",
+   "d": "হেনলির লুপ"
+  },
+  "answer": "b",
+  "explanation": "মালপিজিয়ান বডিকে রেনাল করপাসল বা মালপিজিয়ান করপাসল বলা হয়।"
+ },
+ {
+  "fact_id": "R1.59",
+  "type": "single",
+  "question": "বৃক্কীয় নালিকা বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "রেনাল করপাসল",
+   "b": "রেনাল টিউব্যুলস",
+   "c": "রেনাল পেলভিস",
+   "d": "রেনাল পিরামিড"
+  },
+  "answer": "b",
+  "explanation": "রেনাল টিউব্যুলসকে বৃক্কীয় নালিকা বলা হয়।"
+ },
+ {
+  "fact_id": "R1.60",
+  "type": "single",
+  "question": "এন্টি-ডাইইউরেটিক হরমোনের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "অক্সিটোসিন",
+   "b": "ভ্যাসোপ্রেসিন",
+   "c": "অ্যালডোস্টেরন",
+   "d": "সোমাটোট্রপিন"
+  },
+  "answer": "b",
+  "explanation": "এন্টি-ডাইইউরেটিক হরমোন (ADH)-এর অপর নাম ভ্যাসোপ্রেসিন।"
+ },
+ {
+  "fact_id": "R1.61",
+  "type": "single",
+  "question": "অস্টিওন কোনটির অপর নাম?",
+  "statements": [],
+  "options": {
+   "a": "ভোকম্যানের নালি",
+   "b": "হ্যাভারসিয়ান তন্ত্র",
+   "c": "ল্যাকিউনা",
+   "d": "ক্যানালিকুলি"
+  },
+  "answer": "b",
+  "explanation": "হ্যাভারসিয়ান তন্ত্রের অপর নাম অস্টিওন।"
+ },
+ {
+  "fact_id": "R1.62",
+  "type": "multiple_completion",
+  "question": "মসৃণ পেশির অপর নাম—",
+  "statements": [
+   "i. অনৈচ্ছিক পেশি",
+   "ii. ভিসেরাল পেশি",
+   "iii. কঙ্কাল পেশি"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "মসৃণ পেশিকে অনৈচ্ছিক বা ভিসেরাল পেশি (Non-striated/Involuntary muscle) বলা হয়; কঙ্কাল পেশি হলো অমসৃণ পেশি।"
+ },
+ {
+  "fact_id": "R1.63",
+  "type": "multiple_completion",
+  "question": "অমসৃণ পেশির অপর নাম—",
+  "statements": [
+   "i. চিহ্নিত পেশি",
+   "ii. ভিসেরাল পেশি",
+   "iii. কঙ্কাল পেশি"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "অমসৃণ পেশিকে ঐচ্ছিক, চিহ্নিত বা কঙ্কাল পেশি (Striated/Voluntary muscle) বলা হয়; ভিসেরাল পেশি হলো মসৃণ পেশি।"
+ },
+ {
+  "fact_id": "R1.64",
+  "type": "single",
+  "question": "১ম সারভাইকাল কশেরুকার নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "অ্যাক্সিস (Axis)",
+   "b": "ভার্টিব্রা প্রমিনেন্স",
+   "c": "অ্যাটলাস (Atlas)",
+   "d": "কক্সিক্স (Coccyx)"
+  },
+  "answer": "c",
+  "explanation": "১ম সারভাইকাল কশেরুকাকে অ্যাটলাস (Atlas) বলা হয়।"
+ },
+ {
+  "fact_id": "R1.65",
+  "type": "single",
+  "question": "অ্যাক্সিস (Axis) কোন কশেরুকার নাম?",
+  "statements": [],
+  "options": {
+   "a": "১ম সারভাইকাল কশেরুকা",
+   "b": "২য় সারভাইকাল কশেরুকা",
+   "c": "৭ম সারভাইকাল কশেরুকা",
+   "d": "১ম থোরাসিক কশেরুকা"
+  },
+  "answer": "b",
+  "explanation": "২য় সারভাইকাল কশেরুকাকে অ্যাক্সিস (Axis) বলা হয়।"
+ },
+ {
+  "fact_id": "R1.66",
+  "type": "single",
+  "question": "ভার্টিব্রা প্রমিনেন্স বলা হয় কোন কশেরুকাকে?",
+  "statements": [],
+  "options": {
+   "a": "১ম সারভাইকাল কশেরুকা",
+   "b": "৭ম সারভাইকাল কশেরুকা",
+   "c": "২য় সারভাইকাল কশেরুকা",
+   "d": "৫ম লাম্বার কশেরুকা"
+  },
+  "answer": "b",
+  "explanation": "৭ম সারভাইকাল কশেরুকাকে ভার্টিব্রা প্রমিনেন্স বলা হয়।"
+ },
+ {
+  "fact_id": "R1.67",
+  "type": "single",
+  "question": "আসল (প্রকৃত) পর্শুকা কোনগুলো?",
+  "statements": [],
+  "options": {
+   "a": "৮ম–১২শ পর্শুকা",
+   "b": "প্রথম ৭ জোড়া পর্শুকা",
+   "c": "১১শ ও ১২শ পর্শুকা",
+   "d": "৩য়–৯ম পর্শুকা"
+  },
+  "answer": "b",
+  "explanation": "প্রথম ৭ জোড়া পর্শুকাকে আসল (প্রকৃত) পর্শুকা বলা হয়।"
+ },
+ {
+  "fact_id": "R1.68",
+  "type": "single",
+  "question": "মস্তিষ্কের কোন অংশকে Reflex center বলা হয়?",
+  "statements": [],
+  "options": {
+   "a": "থ্যালামাস",
+   "b": "হাইপোথ্যালামাস",
+   "c": "সেরেব্রাম",
+   "d": "পনস"
+  },
+  "answer": "d",
+  "explanation": "পনসকে Reflex center বলা হয়।"
+ },
+ {
+  "fact_id": "R1.69",
+  "type": "single",
+  "question": "ঘ্রাণগ্রহণকারী স্নায়ু কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "অপটিক",
+   "b": "ট্রকলিয়ার",
+   "c": "অডিটরি",
+   "d": "অলফ্যাক্টরি"
+  },
+  "answer": "d",
+  "explanation": "অলফ্যাক্টরি স্নায়ুকে ঘ্রাণগ্রহণকারী স্নায়ু বলা হয়।"
+ },
+ {
+  "fact_id": "R1.70",
+  "type": "single",
+  "question": "দর্শন স্নায়ু বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "অকুলোমোটর স্নায়ু",
+   "b": "ট্রকলিয়ার স্নায়ু",
+   "c": "অ্যাবডুসেন্স স্নায়ু",
+   "d": "অপটিক স্নায়ু"
+  },
+  "answer": "d",
+  "explanation": "অপটিক স্নায়ুকে দর্শন স্নায়ু বলা হয়।"
+ },
+ {
+  "fact_id": "R1.71",
+  "type": "single",
+  "question": "প্যাথেটিক স্নায়ু বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "অকুলোমোটর স্নায়ু",
+   "b": "অ্যাবডুসেন্স স্নায়ু",
+   "c": "ফেসিয়াল স্নায়ু",
+   "d": "ট্রকলিয়ার স্নায়ু"
+  },
+  "answer": "d",
+  "explanation": "ট্রকলিয়ার স্নায়ুকে প্যাথেটিক স্নায়ু বলা হয়।"
+ },
+ {
+  "fact_id": "R1.72",
+  "type": "single",
+  "question": "অডিটরি স্নায়ুর অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "গ্লসোফ্যারিঞ্জিয়াল স্নায়ু",
+   "b": "হাইপোগ্লসাল স্নায়ু",
+   "c": "ভেস্টিব্যুলোককলিয়ার স্নায়ু",
+   "d": "স্পাইনাল অ্যাকসেসরি স্নায়ু"
+  },
+  "answer": "c",
+  "explanation": "অডিটরি স্নায়ুর অপর নাম ভেস্টিব্যুলোককলিয়ার স্নায়ু।"
+ },
+ {
+  "fact_id": "R1.73",
+  "type": "multiple_completion",
+  "question": "ভেগাস স্নায়ুকে বলা হয়—",
+  "statements": [
+   "i. ক্ষুধার্ত স্নায়ু",
+   "ii. প্যাথেটিক স্নায়ু",
+   "iii. নিউমোগ্যাস্ট্রিক স্নায়ু"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "ভেগাস স্নায়ুকে ক্ষুধার্ত স্নায়ু ও নিউমোগ্যাস্ট্রিক স্নায়ু বলা হয়; প্যাথেটিক স্নায়ু হলো ট্রকলিয়ার স্নায়ু।"
+ },
+ {
+  "fact_id": "R1.74",
+  "type": "single",
+  "question": "চোখের তৃতীয় চক্ষু পল্লব কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "নিকটিটেটিং পর্দা",
+   "b": "কনজাংটিভা",
+   "c": "কোরয়েড",
+   "d": "স্ক্লেরা"
+  },
+  "answer": "a",
+  "explanation": "চোখের তৃতীয় চক্ষু পল্লবকে উপ-অক্ষিপল্লব বা নিকটিটেটিং পর্দা বলা হয়।"
+ },
+ {
+  "fact_id": "R1.75",
+  "type": "multiple_completion",
+  "question": "দ্বিনেত্র দৃষ্টির অপর নাম—",
+  "statements": [
+   "i. মোজাইক দৃষ্টি",
+   "ii. ঘনবীক্ষণ দৃষ্টি",
+   "iii. বাইনোকুলার ভিশন"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "দ্বিনেত্র দৃষ্টিকে বাইনোকুলার ভিশন, Sterioscoopic vision বা ঘনবীক্ষণ দৃষ্টি বলা হয়।"
+ },
+ {
+  "fact_id": "R1.76",
+  "type": "multiple_completion",
+  "question": "পীতবিন্দুকে বলা হয়—",
+  "statements": [
+   "i. Yellow spot",
+   "ii. ফোবিয়া সেন্ট্রালিস",
+   "iii. অন্ধবিন্দু"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "পীতবিন্দুকে Yellow spot বা ফোবিয়া সেন্ট্রালিস বলা হয়।"
+ },
+ {
+  "fact_id": "R1.77",
+  "type": "single",
+  "question": "অন্তঃকর্ণের কোন অংশ ভারসাম্য অঙ্গ হিসেবে কাজ করে?",
+  "statements": [],
+  "options": {
+   "a": "ককলিয়া",
+   "b": "ইউস্টেশিয়ান নালি",
+   "c": "ইউট্রিকুলাস ও স্যাকুলাস",
+   "d": "কর্ণপটহ"
+  },
+  "answer": "c",
+  "explanation": "ইউট্রিকুলাস ও স্যাকুলাস ভারসাম্য অঙ্গ হিসেবে কাজ করে।"
+ },
+ {
+  "fact_id": "R1.78",
+  "type": "single",
+  "question": "অন্তঃকর্ণের কোন অংশ শ্রবণ অঙ্গ হিসেবে পরিচিত?",
+  "statements": [],
+  "options": {
+   "a": "ইউট্রিকুলাস",
+   "b": "স্যাকুলাস",
+   "c": "ককলিয়া",
+   "d": "ইউস্টেশিয়ান নালি"
+  },
+  "answer": "c",
+  "explanation": "ককলিয়া শ্রবণ অঙ্গ হিসেবে পরিচিত।"
+ },
+ {
+  "fact_id": "R1.79",
+  "type": "single",
+  "question": "কাওপার এর গ্রন্থির অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "প্রোস্টেট গ্রন্থি",
+   "b": "বাল্বোইউরেথ্রাল গ্রন্থি",
+   "c": "সেমিনাল ভেসিকল",
+   "d": "বার্থোলিন গ্রন্থি"
+  },
+  "answer": "b",
+  "explanation": "বাল্বোইউরেথ্রাল গ্রন্থিকে কাওপার এর গ্রন্থি বলা হয়।"
+ },
+ {
+  "fact_id": "R1.80",
+  "type": "single",
+  "question": "পুরুষের Adam's Apple কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "ক্রিকয়েড তরুণাস্থি",
+   "b": "থাইরয়েড তরুণাস্থি",
+   "c": "অ্যারিটিনয়েড তরুণাস্থি",
+   "d": "করনিকুলেট তরুণাস্থি"
+  },
+  "answer": "b",
+  "explanation": "থাইরয়েড তরুণাস্থিকে পুরুষে Adam's Apple বলা হয়।"
+ },
+ {
+  "fact_id": "R1.81",
+  "type": "multiple_completion",
+  "question": "রজঃচক্রের রজঃস্রাবীয় পর্বের অপর নাম—",
+  "statements": [
+   "i. সিক্রেটরি দশা",
+   "ii. ব্লিডিং পর্ব",
+   "iii. Destructive phase"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "রজঃস্রাবীয় পর্বকে ব্লিডিং পর্ব, Menstrual বা Destructive phase বলা হয়; সিক্রেটরি দশা হলো প্রাক-রজঃস্রাবীয় পর্ব।"
+ },
+ {
+  "fact_id": "R1.82",
+  "type": "single",
+  "question": "রজঃচক্রের সিক্রেটরি দশা (Premenstrual phase) কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "রজঃস্রাবীয় পর্ব",
+   "b": "নিরাময় পর্ব",
+   "c": "বর্ধনশীল পর্ব",
+   "d": "প্রাক-রজঃস্রাবীয় পর্ব"
+  },
+  "answer": "d",
+  "explanation": "প্রাক-রজঃস্রাবীয় পর্বকে Premenstrual phase বা সিক্রেটরি দশা বলা হয়।"
+ },
+ {
+  "fact_id": "R1.83",
+  "type": "multiple_completion",
+  "question": "ট্রাকিয়ার অপর নাম—",
+  "statements": [
+   "i. ক্লোমনালি",
+   "ii. শ্বাসনালি",
+   "iii. Windpipe"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "ট্রাকিয়াকে শ্বাসনালি বা Windpipe বলা হয়; ক্লোমনালি হলো ব্রঙ্কাস।"
+ },
+ {
+  "fact_id": "R1.84",
+  "type": "multiple_completion",
+  "question": "ইউরেটারকে বলা হয়—",
+  "statements": [
+   "i. গবিনী",
+   "ii. মূত্রনালি",
+   "iii. রেচননালি"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "ইউরেটারকে গবিনী বা রেচননালি বলা হয়; মূত্রনালি হলো ইউরেথ্রা।"
+ },
+ {
+  "fact_id": "R1.85",
+  "type": "single",
+  "question": "মূত্রনালি কোনটির বাংলা নাম?",
+  "statements": [],
+  "options": {
+   "a": "ইউরেটার",
+   "b": "ভাস ডিফারেন্স",
+   "c": "ইউরেথ্রা",
+   "d": "এপিডিডাইমিস"
+  },
+  "answer": "c",
+  "explanation": "ইউরেথ্রাকে মূত্রনালি বলা হয়।"
+ },
+ {
+  "fact_id": "R1.86",
+  "type": "single",
+  "question": "ইউরিয়া চক্রের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "অরনিথিন চক্র",
+   "b": "ক্রেবস চক্র",
+   "c": "ক্যালভিন চক্র",
+   "d": "কোরি চক্র"
+  },
+  "answer": "a",
+  "explanation": "ইউরিয়া চক্রের অপর নাম অরনিথিন চক্র।"
+ },
+ {
+  "fact_id": "R1.87",
+  "type": "single",
+  "question": "মূত্রবর্ধক পদার্থকে কী বলা হয়?",
+  "statements": [],
+  "options": {
+   "a": "অ্যান্টি-ডাইইউরেটিকস",
+   "b": "অ্যান্টিবায়োটিকস",
+   "c": "অ্যান্টাসিডস",
+   "d": "ডাইইউরেটিকস"
+  },
+  "answer": "d",
+  "explanation": "ডাইইউরেটিকসকে মূত্রবর্ধক বলা হয়।"
+ },
+ {
+  "fact_id": "R1.88",
+  "type": "multiple_completion",
+  "question": "৮ম – ১২শ পর্শুকাকে বলা হয়—",
+  "statements": [
+   "i. অপ্রকৃত পর্শুকা",
+   "ii. ভার্টিব্রো-কন্ড্রাল পর্শুকা",
+   "iii. আসল পর্শুকা"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "৮ম – ১২শ পর্শুকাকে অপ্রকৃত পর্শুকা বা ভার্টিব্রো-কন্ড্রাল বলা হয়; প্রথম ৭ জোড়া আসল পর্শুকা।"
+ },
+ {
+  "fact_id": "R1.89",
+  "type": "single",
+  "question": "ভাসমান পর্শুকা কোনগুলো?",
+  "statements": [],
+  "options": {
+   "a": "৮ম–১২শ পর্শুকা",
+   "b": "প্রথম ৭ জোড়া পর্শুকা",
+   "c": "৩য়–৯ম পর্শুকা",
+   "d": "১১শ ও ১২শ পর্শুকা"
+  },
+  "answer": "d",
+  "explanation": "১১শ ও ১২শ পর্শুকাকে ভাসমান পর্শুকা বলা হয়।"
+ },
+ {
+  "fact_id": "R1.90",
+  "type": "single",
+  "question": "নকল পর্শুকা কোনগুলো?",
+  "statements": [],
+  "options": {
+   "a": "১ম–৭ম",
+   "b": "১১শ ও ১২শ",
+   "c": "৩য়–৯ম",
+   "d": "৮ম–১২তম"
+  },
+  "answer": "d",
+  "explanation": "৮ম-১২তম পর্শুকাকে নকল পর্শুকা বলা হয়।"
+ },
+ {
+  "fact_id": "R1.91",
+  "type": "single",
+  "question": "আদর্শ পর্শুকা কোনগুলো?",
+  "statements": [],
+  "options": {
+   "a": "১ম–৭ম",
+   "b": "৩য়–৯ম",
+   "c": "৮ম–১২তম",
+   "d": "১১শ ও ১২শ"
+  },
+  "answer": "b",
+  "explanation": "৩য়-৯ম পর্শুকাকে আদর্শ পর্শুকা বলা হয়।"
+ },
+ {
+  "fact_id": "R1.92",
+  "type": "single",
+  "question": "সংকটকালীন বা আপদকালীন হরমোন (emergency hormone) বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "এড্রেনালিন",
+   "b": "থাইরক্সিন",
+   "c": "অক্সিটোসিন",
+   "d": "ইনসুলিন"
+  },
+  "answer": "a",
+  "explanation": "এপিনেফ্রিন বা এড্রেনালিনকে সংকটকালীন, আপদকালীন বা জরুরিকালীন হরমোন বলা হয়।"
+ },
+ {
+  "fact_id": "R1.93",
+  "type": "multiple_completion",
+  "question": "করোটিকার অপর নাম—",
+  "statements": [
+   "i. খুলির অস্থি",
+   "ii. ম্যান্ডিবল",
+   "iii. ক্যালভেরিয়াম"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "করোটিকাকে ক্রেনিয়াম, খুলির অস্থি বা ক্যালভেরিয়াম বলা হয়।"
+ },
+ {
+  "fact_id": "R1.94",
+  "type": "single",
+  "question": "Collar bone বলা হয় কোন অস্থিকে?",
+  "statements": [],
+  "options": {
+   "a": "স্ক্যাপুলা",
+   "b": "স্টার্নাম",
+   "c": "ক্ল্যাভিকল",
+   "d": "হিউমেরাস"
+  },
+  "answer": "c",
+  "explanation": "ক্ল্যাভিকলকে Collar bone বলা হয়।"
+ },
+ {
+  "fact_id": "R1.95",
+  "type": "single",
+  "question": "মারিজ ব্যাধি (Maries's disease) কোন রোগের অপর নাম?",
+  "statements": [],
+  "options": {
+   "a": "জাইগ্যান্টিজম",
+   "b": "ক্রেটিনিজম",
+   "c": "মিক্সিডিমা",
+   "d": "অ্যাক্রোমেগালি"
+  },
+  "answer": "d",
+  "explanation": "অ্যাক্রোমেগালির অপর নাম মারিজ ব্যাধি (Maries's disease)।"
+ },
+ {
+  "fact_id": "R1.96",
+  "type": "single",
+  "question": "গলগণ্ডের অপর নাম কী?",
+  "statements": [],
+  "options": {
+   "a": "গয়টার",
+   "b": "ক্রেটিনিজম",
+   "c": "মিক্সিডিমা",
+   "d": "টিটানি"
+  },
+  "answer": "a",
+  "explanation": "গলগণ্ডকে গয়টার বা ঘ্যাগ বলা হয়।"
+ },
+ {
+  "fact_id": "R1.97",
+  "type": "single",
+  "question": "সোমাটোট্রপিন কোন হরমোনের অপর নাম?",
+  "statements": [],
+  "options": {
+   "a": "মানুষের বৃদ্ধি হরমোন",
+   "b": "থাইরয়েড উদ্দীপক হরমোন",
+   "c": "এন্টি-ডাইইউরেটিক হরমোন",
+   "d": "লুটিনাইজিং হরমোন"
+  },
+  "answer": "a",
+  "explanation": "মানুষের বৃদ্ধি হরমোন (hGH)-এর অপর নাম সোমাটোট্রপিন।"
+ },
+ {
+  "fact_id": "R1.98",
+  "type": "multiple_completion",
+  "question": "হরমোনকে বলা হয়—",
+  "statements": [
+   "i. প্রাণরস",
+   "ii. দ্বিতীয় বার্তাবাহক",
+   "iii. রাসায়নিক দূত"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "হরমোনকে প্রাণরস, প্রথম বার্তাবাহক বা রাসায়নিক দূত বলা হয়।"
+ },
+ {
+  "fact_id": "R1.99",
+  "type": "multiple_completion",
+  "question": "মেরুদণ্ডের অপর নাম—",
+  "statements": [
+   "i. স্পাইনাল কর্ড",
+   "ii. শিরদাঁড়া",
+   "iii. স্পাইনাল কলাম"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "মেরুদণ্ডকে শিরদাঁড়া, স্পাইন বা স্পাইনাল কলাম বলা হয়।"
+ },
+ {
+  "fact_id": "R1.100",
+  "type": "multiple_completion",
+  "question": "হাইপোথ্যালামাসকে বলা হয়—",
+  "statements": [
+   "i. গ্রন্থিরাজ",
+   "ii. সুপ্রিম কমান্ডার",
+   "iii. The Bandmaster of Endocrine Orchestra"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "হাইপোথ্যালামাসকে সুপ্রিম কমান্ডার বা The Bandmaster of Endocrine Orchestra বলা হয়; গ্রন্থিরাজ হলো পিটুইটারি গ্রন্থি।"
+ },
+ {
+  "fact_id": "R1.101",
+  "type": "single",
+  "question": "টেলেনসেফালন বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "থ্যালামাস",
+   "b": "হাইপোথ্যালামাস",
+   "c": "সেরেব্রাম",
+   "d": "পনস"
+  },
+  "answer": "c",
+  "explanation": "সেরেব্রামকে টেলেনসেফালন বলা হয়।"
+ },
+ {
+  "fact_id": "R1.102",
+  "type": "single",
+  "question": "চোখের ভাস্কুলার স্তর কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "স্ক্লেরা",
+   "b": "কোরয়েড",
+   "c": "রেটিনা",
+   "d": "কর্নিয়া"
+  },
+  "answer": "b",
+  "explanation": "কোরয়েডকে চোখের ভাস্কুলার স্তর বলা হয়।"
+ },
+ {
+  "fact_id": "R1.103",
+  "type": "single",
+  "question": "গুরুমস্তিষ্কের প্রধান প্রবেশ পথ বা সিংহদ্বার বলা হয় কোনটিকে?",
+  "statements": [],
+  "options": {
+   "a": "হাইপোথ্যালামাস",
+   "b": "পনস",
+   "c": "মেডুলা অবলংগাটা",
+   "d": "থ্যালামাস"
+  },
+  "answer": "d",
+  "explanation": "থ্যালামাসকে গুরুমস্তিষ্ক বা সেরিব্রামের প্রধান প্রবেশ পথ বা সিংহদ্বার বলা হয়।"
+ },
+ {
+  "fact_id": "R1.104",
+  "type": "multiple_completion",
+  "question": "পিটুইটারি গ্রন্থির অপর নাম—",
+  "statements": [
+   "i. প্রভু গ্রন্থি (Master gland)",
+   "ii. হাইপোফাইসিস",
+   "iii. গ্রন্থিরাজ"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "d",
+  "explanation": "পিটুইটারি গ্রন্থিকে প্রধান গ্রন্থি বা প্রভু গ্রন্থি (Principal/Master gland), রাজগ্রন্থি, গ্রন্থিরাজ ও হাইপোফাইসিস বলা হয়।"
+ },
+ {
+  "fact_id": "R1.105",
+  "type": "multiple_completion",
+  "question": "মস্তিষ্কের অপর নাম—",
+  "statements": [
+   "i. এনসেফালন",
+   "ii. টেলেনসেফালন",
+   "iii. Great ravelled knot"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "মস্তিষ্ককে ব্রেইন বা এনসেফালন এবং Great ravelled knot বলা হয়; টেলেনসেফালন হলো সেরেব্রাম।"
+ },
+ {
+  "fact_id": "R1.106",
+  "type": "single",
+  "question": "'জটিল রোগের জননী' বলা হয় কোন রোগকে?",
+  "statements": [],
+  "options": {
+   "a": "উচ্চ রক্তচাপ",
+   "b": "গলগণ্ড",
+   "c": "অ্যাক্রোমেগালি",
+   "d": "ডায়াবেটিস মেলিটাস"
+  },
+  "answer": "d",
+  "explanation": "ডায়াবেটিস মেলিটাসকে জটিল রোগের জননী বলা হয়।"
+ },
+ {
+  "fact_id": "R1.107",
+  "type": "multiple_completion",
+  "question": "NK-কোষকে বলা হয়—",
+  "statements": [
+   "i. সহজাত মারণকোষ",
+   "ii. Cytotoxic কোষ",
+   "iii. বৃহৎ খাদক (Big eaters)"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "NK-কোষকে সহজাত মারণকোষ, নন-স্পেসিফিক মারণকোষ, Cytotoxic কোষ বা মারণ লিম্ফোসাইট বলা হয়; বৃহৎ খাদক হলো ম্যাক্রোফেজ।"
+ },
+ {
+  "fact_id": "R1.108",
+  "type": "multiple_completion",
+  "question": "ম্যাক্রোফেজকে বলা হয়—",
+  "statements": [
+   "i. মাইক্রোফাজ",
+   "ii. বৃহৎ খাদক (Big eaters)",
+   "iii. Wandering phagocyte"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "ম্যাক্রোফেজকে বৃহৎ খাদক (Big eaters), Mobile phagocyte বা Wandering phagocyte বলা হয়; মাইক্রোফাজ হলো নিউট্রোফিল।"
+ },
+ {
+  "fact_id": "R1.109",
+  "type": "single",
+  "question": "ফেলোপিয়ান নালি কোনটির অপর নাম?",
+  "statements": [],
+  "options": {
+   "a": "শুক্রনালি",
+   "b": "মূত্রনালি",
+   "c": "ডিম্বনালি",
+   "d": "গবিনী"
+  },
+  "answer": "c",
+  "explanation": "ডিম্বনালিকে ফেলোপিয়ান নালি বলা হয়।"
+ },
+ {
+  "fact_id": "R1.110",
+  "type": "multiple_completion",
+  "question": "প্রফেশনাল ফ্যাগোসাইটস বা প্রধান ফ্যাগোসাইটিক কণিকা হলো—",
+  "statements": [
+   "i. নিউট্রোফিল",
+   "ii. লিম্ফোসাইট",
+   "iii. ম্যাক্রোফেজ"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "নিউট্রোফিল ও ম্যাক্রোফেজকে প্রফেশনাল ফ্যাগোসাইটস বা প্রধান ফ্যাগোসাইটিক কণিকা বলা হয়।"
+ },
+ {
+  "fact_id": "R1.111",
+  "type": "multiple_completion",
+  "question": "রজঃচক্রের নিরাময় পর্বকে বলা হয়—",
+  "statements": [
+   "i. Destructive phase",
+   "ii. Repairing phase",
+   "iii. Resting phase"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "রজঃচক্রের নিরাময় পর্বকে Regenerative, Repairing বা Resting phase বলা হয়; Destructive phase হলো রজঃস্রাবীয় পর্ব।"
+ },
+ {
+  "fact_id": "R2.01",
+  "type": "single",
+  "question": "মায়োটোম পেশি কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "\">\" আকৃতির",
+   "b": "\"U\" আকৃতির",
+   "c": "\"J\" আকৃতির",
+   "d": "'C' আকৃতির"
+  },
+  "answer": "a",
+  "explanation": "মায়োটোম পেশি \">\" আকৃতির।"
+ },
+ {
+  "fact_id": "R2.02",
+  "type": "single",
+  "question": "হাইড্রার হাইপোস্টোম কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "ফানেল আকৃতির",
+   "b": "গম্বুজ আকৃতির",
+   "c": "চাকতি আকৃতির",
+   "d": "মোচাকৃতির"
+  },
+  "answer": "d",
+  "explanation": "হাইড্রার হাইপোস্টোম মোচাকৃতির।"
+ },
+ {
+  "fact_id": "R2.03",
+  "type": "single",
+  "question": "হাইড্রার পেশি আবরণী কোষ কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "মাকু আকৃতির বা স্ট্রিমলাইন্ড",
+   "b": "নাশপাতি আকৃতির বা কোণাকার",
+   "c": "আকৃতিহীন বা অ্যামিবার মতো",
+   "d": "স্কোয়ামাস বা চ্যাপ্টা"
+  },
+  "answer": "b",
+  "explanation": "পেশি আবরণী কোষ নাশপাতি আকৃতির বা কোণাকার।"
+ },
+ {
+  "fact_id": "R2.04",
+  "type": "multiple_completion",
+  "question": "হাইড্রার নিডোসাইটের আকৃতি হতে পারে—",
+  "statements": [
+   "i. চিরুনি আকৃতির",
+   "ii. পেয়ালাকার",
+   "iii. লাটিম আকৃতির"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "c",
+  "explanation": "নিডোসাইট গোল, ডিম্বাকার, নাশপাতি, পেয়ালাকার বা লাটিম আকৃতির হয়।"
+ },
+ {
+  "fact_id": "R2.05",
+  "type": "single",
+  "question": "ঘাসফড়িং-এর মস্তক কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "নাশপাতি আকৃতির",
+   "b": "মোচাকৃতির",
+   "c": "মাকু আকৃতির",
+   "d": "চতুষ্কোণ আকৃতির"
+  },
+  "answer": "a",
+  "explanation": "ঘাসফড়িং-এর মস্তক নাশপাতি আকৃতির।"
+ },
+ {
+  "fact_id": "R2.06",
+  "type": "single",
+  "question": "রুই মাছের দেহ কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "চিরুনি আকৃতির",
+   "b": "নাশপাতি আকৃতির",
+   "c": "মাকু আকৃতির",
+   "d": "চাকতি আকৃতির"
+  },
+  "answer": "c",
+  "explanation": "রুই মাছের দেহ মাকু আকৃতির বা স্ট্রিমলাইন্ড।"
+ },
+ {
+  "fact_id": "R2.07",
+  "type": "single",
+  "question": "রুই মাছের ফুলকা কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "চিরুনি আকৃতির",
+   "b": "মাকু আকৃতির",
+   "c": "ফ্লাস্ক আকৃতির",
+   "d": "থলি আকৃতির"
+  },
+  "answer": "a",
+  "explanation": "ফুলকা চিরুনি আকৃতির।"
+ },
+ {
+  "fact_id": "R2.08",
+  "type": "single",
+  "question": "স্বাদকুঁড়ি কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "থলি আকৃতির",
+   "b": "চিরুনি আকৃতির",
+   "c": "ফানেল আকৃতির",
+   "d": "ফ্লাস্ক আকৃতির"
+  },
+  "answer": "d",
+  "explanation": "স্বাদকুঁড়ি ফ্লাস্ক আকৃতির।"
+ },
+ {
+  "fact_id": "R2.09",
+  "type": "single",
+  "question": "অন্ত্রের ভিলাই দেখতে কেমন?",
+  "statements": [],
+  "options": {
+   "a": "ফ্লাস্কের ন্যায়",
+   "b": "থলির ন্যায়",
+   "c": "চিরুনির ন্যায়",
+   "d": "আঙ্গুলের ন্যায়"
+  },
+  "answer": "d",
+  "explanation": "ভিলাই দেখতে আঙ্গুলের ন্যায়।"
+ },
+ {
+  "fact_id": "R2.10",
+  "type": "single",
+  "question": "মানুষের পাকস্থলি কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "\"U\" আকৃতির",
+   "b": "'C' আকৃতির",
+   "c": "থলি আকৃতির",
+   "d": "\"J\" আকৃতির"
+  },
+  "answer": "d",
+  "explanation": "পাকস্থলি \"J\" আকৃতির।"
+ },
+ {
+  "fact_id": "R2.11",
+  "type": "single",
+  "question": "পিত্তথলি কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "থলি আকৃতির",
+   "b": "মরিচের মতো",
+   "c": "শিম বীজের মতো",
+   "d": "নাশপাতি আকৃতির"
+  },
+  "answer": "d",
+  "explanation": "পিত্তথলি নাশপাতি আকৃতির।"
+ },
+ {
+  "fact_id": "R2.12",
+  "type": "single",
+  "question": "কোন অঙ্গটি দেখতে অনেকটা মরিচের মতো?",
+  "statements": [],
+  "options": {
+   "a": "পিত্তথলি",
+   "b": "প্লীহা",
+   "c": "অগ্ন্যাশয়",
+   "d": "যকৃত"
+  },
+  "answer": "c",
+  "explanation": "অগ্ন্যাশয় দেখতে অনেকটা মরিচের মতো।"
+ },
+ {
+  "fact_id": "R2.13",
+  "type": "single",
+  "question": "ডিওডেনাম কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "\"J\" আকৃতির",
+   "b": "\">\" আকৃতির",
+   "c": "নলাকার",
+   "d": "\"U\" আকৃতির"
+  },
+  "answer": "d",
+  "explanation": "ডিওডেনাম \"U\" আকৃতির।"
+ },
+ {
+  "fact_id": "R2.14",
+  "type": "single",
+  "question": "ক্ষুদ্রান্ত্রের জেজুনাম অংশ কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "\"U\" আকৃতির",
+   "b": "\"J\" আকৃতির",
+   "c": "থলি আকৃতির",
+   "d": "নলাকার"
+  },
+  "answer": "d",
+  "explanation": "জেজুনাম নলাকার।"
+ },
+ {
+  "fact_id": "R2.15",
+  "type": "multiple_completion",
+  "question": "পৌষ্টিকনালির নলাকার অংশ হলো—",
+  "statements": [
+   "i. জেজুনাম",
+   "ii. ডিওডেনাম",
+   "iii. ইলিয়াম"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "জেজুনাম ও ইলিয়াম নলাকার; ডিওডেনাম \"U\" আকৃতির।"
+ },
+ {
+  "fact_id": "R2.16",
+  "type": "multiple_completion",
+  "question": "আঙুল আকৃতির গঠন হলো—",
+  "statements": [
+   "i. ভিলাই",
+   "ii. অ্যাপেনডিক্স",
+   "iii. মলাশয়"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "অ্যাপেনডিক্স আঙুল আকৃতির এবং ভিলাই আঙ্গুলের ন্যায়; মলাশয় থলি আকৃতির।"
+ },
+ {
+  "fact_id": "R2.17",
+  "type": "single",
+  "question": "মলাশয় কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "আঙুল আকৃতির",
+   "b": "নলাকার",
+   "c": "\"J\" আকৃতির",
+   "d": "থলি আকৃতির"
+  },
+  "answer": "d",
+  "explanation": "মলাশয় থলি আকৃতির।"
+ },
+ {
+  "fact_id": "R2.18",
+  "type": "single",
+  "question": "লোহিত রক্তকণিকা কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "আকৃতিহীন",
+   "b": "কাস্তে আকৃতির",
+   "c": "ডিম্বাকার",
+   "d": "মাকু আকৃতির"
+  },
+  "answer": "c",
+  "explanation": "লোহিত রক্তকণিকা ডিম্বাকার।"
+ },
+ {
+  "fact_id": "R2.19",
+  "type": "single",
+  "question": "শ্বেত রক্তকণিকার আকৃতি কেমন?",
+  "statements": [],
+  "options": {
+   "a": "অ্যামিবার মতো",
+   "b": "ডিম্বাকার",
+   "c": "কাস্তে আকৃতির",
+   "d": "চাকতি আকৃতির"
+  },
+  "answer": "a",
+  "explanation": "শ্বেত রক্তকণিকা আকৃতিহীন বা অ্যামিবার মতো।"
+ },
+ {
+  "fact_id": "R2.20",
+  "type": "single",
+  "question": "শ্বাসনালির তরুণাস্থি কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "'C' আকৃতির",
+   "b": "'U' আকৃতির",
+   "c": "'J' আকৃতির",
+   "d": "'Y' আকৃতির"
+  },
+  "answer": "a",
+  "explanation": "শ্বাসনালির তরুণাস্থি 'C' আকৃতির।"
+ },
+ {
+  "fact_id": "R2.21",
+  "type": "single",
+  "question": "অ্যালভিওলাইয়ের আকৃতিগত ধরন কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "কিউবয়ডাল",
+   "b": "কলামনার",
+   "c": "স্কোয়ামাস",
+   "d": "সিলিয়াযুক্ত কলামনার"
+  },
+  "answer": "c",
+  "explanation": "অ্যালভিওলাই স্কোয়ামাস।"
+ },
+ {
+  "fact_id": "R2.22",
+  "type": "single",
+  "question": "বৃক্ক বা কিডনি দেখতে কেমন?",
+  "statements": [],
+  "options": {
+   "a": "কাঠ বাদামের মতো",
+   "b": "মটর দানার মতো",
+   "c": "মরিচের মতো",
+   "d": "শিম বীজের মতো"
+  },
+  "answer": "d",
+  "explanation": "বৃক্ক বা কিডনি শিম বীজের মতো।"
+ },
+ {
+  "fact_id": "R2.23",
+  "type": "single",
+  "question": "করোটির প্যারাইটাল অস্থি কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "ত্রিভুজাকৃতির",
+   "b": "চতুষ্কোণ আকৃতির",
+   "c": "'U' আকৃতির",
+   "d": "প্রজাপতির মতো"
+  },
+  "answer": "b",
+  "explanation": "প্যারাইটাল অস্থি চতুষ্কোণ আকৃতির।"
+ },
+ {
+  "fact_id": "R2.24",
+  "type": "single",
+  "question": "প্রসারিত ডানাসহ বাদুড় বা প্রজাপতির মতো দেখতে কোন অস্থি?",
+  "statements": [],
+  "options": {
+   "a": "এথময়েড",
+   "b": "প্যারাইটাল",
+   "c": "স্ফেনয়েড",
+   "d": "হাইওয়েড"
+  },
+  "answer": "c",
+  "explanation": "স্ফেনয়েড অস্থি প্রসারিত ডানা সহ বাদুড়/প্রজাপতির মতো।"
+ },
+ {
+  "fact_id": "R2.25",
+  "type": "single",
+  "question": "কোন করোটি অস্থি স্পঞ্জের মতো ও ত্রিভুজাকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "স্ফেনয়েড",
+   "b": "প্যারাইটাল",
+   "c": "অক্সিপিটাল",
+   "d": "এথময়েড"
+  },
+  "answer": "d",
+  "explanation": "এথময়েড অস্থি স্পঞ্জের মতো ও ত্রিভুজাকৃতির।"
+ },
+ {
+  "fact_id": "R2.26",
+  "type": "multiple_completion",
+  "question": "'U' আকৃতির অস্থি হলো—",
+  "statements": [
+   "i. ম্যান্ডিবল",
+   "ii. হাইওয়েড অস্থি",
+   "iii. ক্ল্যাভিকল"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "a",
+  "explanation": "ম্যান্ডিবল ও হাইওয়েড অস্থি 'U' আকৃতির; ক্ল্যাভিকল ইটালিক 'f' বা ইংরেজি 's' আকৃতির।"
+ },
+ {
+  "fact_id": "R2.27",
+  "type": "single",
+  "question": "থোরাসিক বা বক্ষদেশীয় কশেরুকার সেন্ট্রাম কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "হৃৎপিণ্ড আকৃতির",
+   "b": "বৃক্ক আকৃতির",
+   "c": "ডিম্বাকৃতির",
+   "d": "চতুষ্কোণ আকৃতির"
+  },
+  "answer": "a",
+  "explanation": "থোরাসিক কশেরুকার সেন্ট্রাম মাঝারী ও হৃৎপিণ্ড আকৃতির।"
+ },
+ {
+  "fact_id": "R2.28",
+  "type": "single",
+  "question": "কোন কশেরুকার সেন্ট্রাম বড় ও বৃক্ক আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "লাম্বার/কটিদেশীয় কশেরুকা",
+   "b": "থোরাসিক/বক্ষদেশীয় কশেরুকা",
+   "c": "সারভাইকাল/গ্রীবাদেশীয় কশেরুকা",
+   "d": "স্যাক্রাল/শ্রোণিদেশীয় কশেরুকা"
+  },
+  "answer": "a",
+  "explanation": "লাম্বার বা কটিদেশীয় কশেরুকার সেন্ট্রাম বড় ও বৃক্ক আকৃতির।"
+ },
+ {
+  "fact_id": "R2.29",
+  "type": "single",
+  "question": "ক্ল্যাভিকল অস্থি দেখতে কোন বর্ণের আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "ইংরেজি 'U'",
+   "b": "ইটালিক 'f'",
+   "c": "ইংরেজি 'C'",
+   "d": "ইংরেজি 'J'"
+  },
+  "answer": "b",
+  "explanation": "ক্ল্যাভিকল ইটালিক 'f' বা ইংরেজি 's' আকৃতির।"
+ },
+ {
+  "fact_id": "R2.30",
+  "type": "single",
+  "question": "অ্যাক্সন কোন আবরণে আবৃত থাকে?",
+  "statements": [],
+  "options": {
+   "a": "এপিনিউরিয়াম",
+   "b": "সোয়ান কোষ নির্মিত নিউরিলেমা",
+   "c": "পেরিনিউরিয়াম",
+   "d": "পেরিঅস্টিয়াম"
+  },
+  "answer": "b",
+  "explanation": "অ্যাক্সনটি সোয়ান কোষ নির্মিত নিউরিলেমা দ্বারা আবৃত।"
+ },
+ {
+  "fact_id": "R2.31",
+  "type": "single",
+  "question": "সম্পূর্ণ স্নায়ু কোন আবরণে আবৃত থাকে?",
+  "statements": [],
+  "options": {
+   "a": "এপিনিউরিয়াম",
+   "b": "পেরিনিউরিয়াম",
+   "c": "এন্ডোনিউরিয়াম",
+   "d": "নিউরিলেমা"
+  },
+  "answer": "a",
+  "explanation": "স্নায়ু এপিনিউরিয়াম আবরণে আবৃত থাকে।"
+ },
+ {
+  "fact_id": "R2.32",
+  "type": "single",
+  "question": "পিটুইটারি গ্রন্থি দেখতে কেমন?",
+  "statements": [],
+  "options": {
+   "a": "মটর দানার মতো লালচে ধূসর",
+   "b": "ডিম্বাকৃতির ধানের দানার মতো",
+   "c": "প্রজাপতি আকৃতির",
+   "d": "টুপির মতো হলুদাভ"
+  },
+  "answer": "a",
+  "explanation": "পিটুইটারি গ্রন্থি মটর দানার মতো লালচে ধূসর।"
+ },
+ {
+  "fact_id": "R2.33",
+  "type": "single",
+  "question": "কোন গ্রন্থিটি প্রজাপতি আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "থাইরয়েড গ্রন্থি",
+   "b": "প্যারাথাইরয়েড গ্রন্থি",
+   "c": "অ্যাড্রেনাল গ্রন্থি",
+   "d": "পিটুইটারি গ্রন্থি"
+  },
+  "answer": "a",
+  "explanation": "থাইরয়েড গ্রন্থি প্রজাপতি আকৃতির।"
+ },
+ {
+  "fact_id": "R2.34",
+  "type": "single",
+  "question": "প্যারাথাইরয়েড গ্রন্থি দেখতে কেমন?",
+  "statements": [],
+  "options": {
+   "a": "মটর দানার মতো লালচে ধূসর",
+   "b": "প্রজাপতি আকৃতির",
+   "c": "ডিম্বাকৃতির ধানের দানার মতো",
+   "d": "ক্ষুদ্র ক্ষুদ্র দ্বীপের মতো"
+  },
+  "answer": "c",
+  "explanation": "প্যারাথাইরয়েড গ্রন্থি ডিম্বাকৃতির ধানের দানার মতো।"
+ },
+ {
+  "fact_id": "R2.35",
+  "type": "single",
+  "question": "কোন গ্রন্থিটি টুপির মতো, যার বাহিরে হলুদ ও ভিতরে পিঙ্গল?",
+  "statements": [],
+  "options": {
+   "a": "অ্যাড্রেনাল গ্রন্থি",
+   "b": "থাইরয়েড গ্রন্থি",
+   "c": "প্যারাথাইরয়েড গ্রন্থি",
+   "d": "পিটুইটারি গ্রন্থি"
+  },
+  "answer": "a",
+  "explanation": "অ্যাড্রেনাল গ্রন্থি টুপির মতো, বাহিরে হলুদ ভিতরে পিঙ্গল।"
+ },
+ {
+  "fact_id": "R2.36",
+  "type": "single",
+  "question": "ক্ষুদ্র ক্ষুদ্র দ্বীপের মতো দেখতে কোনটি?",
+  "statements": [],
+  "options": {
+   "a": "অ্যাড্রেনাল গ্রন্থি",
+   "b": "প্যারাথাইরয়েড গ্রন্থি",
+   "c": "আইলেটস অব ল্যাঙ্গারহ্যানস",
+   "d": "পিটুইটারি গ্রন্থি"
+  },
+  "answer": "c",
+  "explanation": "আইলেটস অব ল্যাঙ্গারহ্যানস ক্ষুদ্র ক্ষুদ্র দ্বীপের মতো।"
+ },
+ {
+  "fact_id": "R2.37",
+  "type": "single",
+  "question": "শুক্রাশয় কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "কাঠ বাদামের মতো",
+   "b": "ডিম্বাকৃতির",
+   "c": "নাশপাতি আকৃতির",
+   "d": "মটর দানা আকৃতির"
+  },
+  "answer": "b",
+  "explanation": "শুক্রাশয় ডিম্বাকৃতির।"
+ },
+ {
+  "fact_id": "R2.38",
+  "type": "single",
+  "question": "কোন পুং জননাঙ্গটি আঙ্গুলের মতো কোঁচকানো?",
+  "statements": [],
+  "options": {
+   "a": "সেমিনাল ভেসিকল",
+   "b": "প্রোস্টেট গ্রন্থি",
+   "c": "কাওপার গ্রন্থি",
+   "d": "শুক্রাশয়"
+  },
+  "answer": "a",
+  "explanation": "সেমিনাল ভেসিকল আঙ্গুলের মতো কোঁচকানো।"
+ },
+ {
+  "fact_id": "R2.39",
+  "type": "multiple_completion",
+  "question": "নাশপাতি আকৃতির গঠন হলো—",
+  "statements": [
+   "i. পিত্তথলি",
+   "ii. প্রোস্টেট গ্রন্থি",
+   "iii. ঘাসফড়িং-এর মস্তক"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "d",
+  "explanation": "প্রোস্টেট গ্রন্থি, পিত্তথলি ও ঘাসফড়িং-এর মস্তক তিনটিই নাশপাতি আকৃতির।"
+ },
+ {
+  "fact_id": "R2.40",
+  "type": "multiple_completion",
+  "question": "মটর দানার মতো আকৃতির গ্রন্থি হলো—",
+  "statements": [
+   "i. পিটুইটারি গ্রন্থি",
+   "ii. প্যারাথাইরয়েড গ্রন্থি",
+   "iii. কাওপার গ্রন্থি"
+  ],
+  "options": {
+   "a": "i ও ii",
+   "b": "i ও iii",
+   "c": "ii ও iii",
+   "d": "i, ii ও iii"
+  },
+  "answer": "b",
+  "explanation": "কাওপার গ্রন্থি মটর দানা আকৃতির এবং পিটুইটারি গ্রন্থি মটর দানার মতো; প্যারাথাইরয়েড গ্রন্থি ডিম্বাকৃতির ধানের দানার মতো।"
+ },
+ {
+  "fact_id": "R2.41",
+  "type": "single",
+  "question": "জরায়ুর আকৃতি কেমন?",
+  "statements": [],
+  "options": {
+   "a": "চাকতি আকৃতি",
+   "b": "ফানেল আকৃতি",
+   "c": "উল্টানো নাশপাতি আকৃতি",
+   "d": "কাঠ বাদামের মতো"
+  },
+  "answer": "c",
+  "explanation": "জরায়ু উল্টানো নাশপাতি আকৃতির।"
+ },
+ {
+  "fact_id": "R2.42",
+  "type": "single",
+  "question": "অমরা কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "ফানেল আকৃতি",
+   "b": "গম্বুজ আকৃতি",
+   "c": "উল্টানো নাশপাতি আকৃতি",
+   "d": "চাকতি আকৃতি"
+  },
+  "answer": "d",
+  "explanation": "অমরা চাকতি আকৃতির।"
+ },
+ {
+  "fact_id": "R2.43",
+  "type": "single",
+  "question": "শুক্রাণুর মস্তক দেখতে কেমন?",
+  "statements": [],
+  "options": {
+   "a": "লেন্সের মতো",
+   "b": "চাকতির মতো",
+   "c": "ফানেলের মতো",
+   "d": "গম্বুজের মতো"
+  },
+  "answer": "a",
+  "explanation": "শুক্রাণুর মস্তক কোণাকৃতির বা লেন্সের মতো।"
+ },
+ {
+  "fact_id": "R2.44",
+  "type": "single",
+  "question": "ডিম্বাশয় দেখতে কেমন?",
+  "statements": [],
+  "options": {
+   "a": "কাঠ বাদামের মতো",
+   "b": "শিম বীজের মতো",
+   "c": "মটর দানার মতো",
+   "d": "ধানের দানার মতো"
+  },
+  "answer": "a",
+  "explanation": "ডিম্বাশয় কাঠ বাদামের মতো।"
+ },
+ {
+  "fact_id": "R2.45",
+  "type": "single",
+  "question": "ডিম্বনালির কোন অংশ ফানেল আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "অ্যাম্পুলা",
+   "b": "ইসথমাস",
+   "c": "ইনফান্ডিবুলাম",
+   "d": "ইন্টারস্টিশিয়াল অংশ"
+  },
+  "answer": "c",
+  "explanation": "ইনফান্ডিবুলাম ফানেল আকৃতির।"
+ },
+ {
+  "fact_id": "R2.46",
+  "type": "single",
+  "question": "জরায়ুর ফান্ডাস কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "ফানেল আকৃতির",
+   "b": "গম্বুজ আকৃতির",
+   "c": "চাকতি আকৃতির",
+   "d": "মোচাকৃতির"
+  },
+  "answer": "b",
+  "explanation": "জরায়ুর ফান্ডাস গম্বুজ আকৃতির।"
+ },
+ {
+  "fact_id": "R2.47",
+  "type": "single",
+  "question": "অ্যান্টিবডির গঠন দেখতে কোন আকৃতির?",
+  "statements": [],
+  "options": {
+   "a": "'Y' আকৃতির",
+   "b": "'T' আকৃতির",
+   "c": "'U' আকৃতির",
+   "d": "'C' আকৃতির"
+  },
+  "answer": "a",
+  "explanation": "অ্যান্টিবডির গঠন দেখতে 'Y' আকৃতির।"
+ },
+ {
+  "fact_id": "R2.48",
+  "type": "single",
+  "question": "কোন রোগে লোহিত রক্তকণিকা কাস্তে আকৃতির হয়?",
+  "statements": [],
+  "options": {
+   "a": "থ্যালাসেমিয়া",
+   "b": "হিমোফিলিয়া",
+   "c": "লিউকেমিয়া",
+   "d": "সিকল সেল অ্যানিমিয়া"
+  },
+  "answer": "d",
+  "explanation": "সিকল সেল অ্যানিমিয়ায় RBC সিকল বা কাস্তে আকৃতির হয়।"
+ },
+ {
+  "fact_id": "R2.49",
+  "type": "single",
+  "question": "মৌমাছির ওয়াগল নৃত্যে গতিপথ দেখতে কেমন?",
+  "statements": [],
+  "options": {
+   "a": "বৃত্তাকার",
+   "b": "ইংরেজি '8' এর মতো",
+   "c": "ইংরেজি 'Y' এর মতো",
+   "d": "ইংরেজি 'U' এর মতো"
+  },
+  "answer": "b",
+  "explanation": "ওয়াগল নৃত্যে গতিপথ ইংরেজি '8' এর মতো।"
+ }
+]

@@ -154,9 +154,8 @@
         },
         {
           "fact_no": "১৬৩",
-          "raw_text": "স্বাদু পানিতে লবণের মাত্রা → <১%।",
-          "uncertain": true,
-          "uncertain_reason": "OCR dropped '<' before '১%' (scan shows '<১%' or '০.১%')"
+          "raw_text": "স্বাদু পানিতে লবণের মাত্রা → ১%।",
+          "resolution": "Verified against scan: book prints '১%' (no '<' symbol)."
         },
         {
           "fact_no": "১৬৪",
@@ -260,15 +259,13 @@
         },
         {
           "fact_no": "১৮৯",
-          "raw_text": "লোনাপানির কাদা মাটিতে জন্মায় → পেলোফিলাস উদ্ভিদ।",
-          "uncertain": true,
-          "uncertain_reason": "OCR read 'পোলোকিলাস' (likely 'পেলোফিলাস' in print)"
+          "raw_text": "লোনাপানির কাদা মাটিতে জন্মায় → পোলোকিলাস উদ্ভিদ।",
+          "resolution": "Verified against scan: book prints 'পোলোকিলাস উদ্ভিদ' verbatim."
         },
         {
           "fact_no": "১৯০",
-          "raw_text": "লবণাক্ত জলাভূমিতে জন্মায় → হেলোফিলাস উদ্ভিদ।",
-          "uncertain": true,
-          "uncertain_reason": "OCR read 'হোলোবিলাস' (likely 'হেলোফিলাস' in print)"
+          "raw_text": "লবণাক্ত জলাভূমিতে জন্মায় → হোলোবিলাস উদ্ভিদ।",
+          "resolution": "Verified against scan: book prints 'হোলোবিলাস উদ্ভিদ' verbatim."
         },
         {
           "fact_no": "১৯১",

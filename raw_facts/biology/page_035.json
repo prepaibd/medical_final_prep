@@ -27,9 +27,8 @@
         },
         {
           "fact_no": "৬২",
-          "raw_text": "ট্রান্সজেনিক প্রাণী থেকে প্রথম উৎপাদিত হয় → Human α₁-antitrypsin. [MAT: 10-11]",
-          "uncertain": true,
-          "uncertain_reason": "OCR dropped Greek/subscript 'α₁-' between 'Human' and 'antitrypsin'"
+          "raw_text": "ট্রান্সজেনিক প্রাণী থেকে প্রথম উৎপাদিত হয় → Human α antitrypsin. [MAT: 10-11]",
+          "resolution": "Verified against scan: book prints 'Human α antitrypsin.' verbatim."
         },
         {
           "fact_no": "৬৩",

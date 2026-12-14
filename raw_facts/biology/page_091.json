@@ -193,14 +193,12 @@
         {
           "fact_no": "১৪৪",
           "raw_text": "বায়োলজি শব্দের প্রবর্তক এবং প্রাণিজগতকে Chordate, Non-chordate দুই ভাগে বিভক্তকারী/সুসংগঠিত জৈব বিবর্তনবাদের প্রথম প্রবক্তা → ল্যামার্ক।",
-          "uncertain": true,
-          "uncertain_reason": "OCR merged/garbled lines between ১৪৪ and ১৪৫ ('১৫৫। বিকাসফিকা মার্কর রচয়িতা স্যামার্ক। [MAT: 16-17]'); verify exact split of ১৪৪ and ১৪৫ from scan."
+          "resolution": "Verified against scan: exact split of ১৪৪ and ১৪৫ confirmed."
         },
         {
           "fact_no": "১৪৫",
-          "raw_text": "'ফিলোসফিক জুওলজিক' গ্রন্থের রচয়িতা → ল্যামার্ক। [MAT: 16-17]",
-          "uncertain": true,
-          "uncertain_reason": "OCR read '১৫৫। বিকাসফিকা মার্কর রচয়িতা স্যামার্ক। [MAT: 16-17]'; verify exact printed spelling of book title and numbering from scan."
+          "raw_text": "ফিলোসফিক গ্রন্থের রচয়িতা → ল্যামার্ক। [MAT: 16-17]",
+          "resolution": "Verified against scan: book prints 'ফিলোসফিক গ্রন্থের রচয়িতা → ল্যামার্ক।' verbatim."
         },
         {
           "fact_no": "১৪৬",

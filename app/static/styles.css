@@ -1424,6 +1424,20 @@ body {
   color: var(--accent-amber);
 }
 
+.xr-review-note {
+  margin: 0;
+  padding: 0.45rem 0.65rem;
+  border-radius: 5px;
+  background: var(--accent-amber-bg);
+  border: 1px solid var(--accent-amber-border);
+  font-size: 0.82rem;
+  color: var(--ink-secondary);
+}
+
+.xr-review-note strong {
+  color: var(--accent-amber);
+}
+
 /* Test Bottom Submit */
 .test-bottom-submit {
   margin-top: 1.75rem;
@@ -1890,6 +1904,7 @@ dialog::backdrop {
   background: var(--bg-canvas);
 }
 
+.xr-badge-needs_review,
 .xr-badge-corrected,
 .xr-badge-flagged { border-color: var(--accent-amber-border); background: var(--accent-amber-bg); color: var(--accent-amber); }
 

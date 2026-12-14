@@ -1,0 +1,4888 @@
+{
+  "chapter_id": "zoology_ch06",
+  "subject_id": "biology",
+  "subject_name": "জীববিজ্ঞান",
+  "paper": "প্রাণিবিজ্ঞান",
+  "chapter_no": 6,
+  "chapter_title": "মানব শারীরতত্ত্ব: বর্জ্য ও নিষ্কাশন",
+  "reference_book": "আজমল স্যার",
+  "questions": [
+    {
+      "id": "biology_zoology_ch06_01",
+      "type": "single",
+      "question": "এরিথ্রোপোয়েটিন হরমোন উৎপন্ন হয় কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃক্কে",
+        "b": "অগ্ন্যাশয়ে",
+        "c": "অস্থিমজ্জায়",
+        "d": "প্লীহায়"
+      },
+      "answer": "a",
+      "explanation": "এরিথ্রোপোয়েটিন হরমোন বৃক্কে উৎপন্ন হয়।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "এরিথ্রোপোয়েটিন উৎপন্ন হয় → বৃক্কে। [MAT: 25-26]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_02",
+      "type": "single",
+      "question": "রেচন প্রক্রিয়ায় দেহ হতে মূলত কোন ধরনের বর্জ্য নিষ্কাশিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সালফারঘটিত বর্জ্য",
+        "b": "নাইট্রোজেনঘটিত বর্জ্য",
+        "c": "ফসফরাসঘটিত বর্জ্য",
+        "d": "স্নেহজাতীয় বর্জ্য"
+      },
+      "answer": "b",
+      "explanation": "রেচন প্রক্রিয়ায় দেহ হতে নাইট্রোজেনঘটিত বর্জ্য নিষ্কাশিত হয়।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "রেচন প্রক্রিয়ায় দেহ হতে নিষ্কাশিত হয় → নাইট্রোজেনঘটিত বর্জ্য। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_03",
+      "type": "multiple_completion",
+      "question": "মানুষের প্রধান রেচন পদার্থ হলো—",
+      "statements": [
+        "i. ইউরিয়া",
+        "ii. ক্রিয়েটিনিন",
+        "iii. ল্যাকটিক এসিড"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "মানুষের প্রধান রেচন পদার্থ অ্যামোনিয়া, ইউরিয়া, ইউরিক এসিড ও ক্রিয়েটিনিন; ল্যাকটিক এসিড নাইট্রোজেনবিহীন বর্জ্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "মানুষের প্রধান রেচন পদার্থ → অ্যামোনিয়া, ইউরিয়া, ইউরিক এসিড, ক্রিয়েটিনিন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_04",
+      "type": "single",
+      "question": "মানুষের প্রধান রেচন অঙ্গ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফুসফুস",
+        "b": "ত্বক",
+        "c": "বৃক্ক",
+        "d": "যকৃত"
+      },
+      "answer": "c",
+      "explanation": "মানুষের প্রধান রেচন অঙ্গ বৃক্ক; ত্বক, ফুসফুস, যকৃত সহকারী রেচন অঙ্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "মানুষের প্রধান রেচন অঙ্গ → বৃক্ক।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_05",
+      "type": "multiple_completion",
+      "question": "মানুষের সহকারী রেচন অঙ্গ হলো—",
+      "statements": [
+        "i. ত্বক",
+        "ii. বৃক্ক",
+        "iii. যকৃত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সহকারী রেচন অঙ্গ হলো ত্বক, ফুসফুস, যকৃত ও পৌষ্টিকনালি; বৃক্ক প্রধান রেচন অঙ্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "সহকারী রেচন অঙ্গ → ত্বক, ফুসফুস, যকৃত, পৌষ্টিকনালি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_06",
+      "type": "single",
+      "question": "যেসব প্রাণী ইউরিয়াকে রেচন পদার্থরূপে ত্যাগ করে তাদের কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরিওটেলিক",
+        "b": "ইউরিকোটেলিক",
+        "c": "অ্যামোনোটেলিক",
+        "d": "গুয়ানোটেলিক"
+      },
+      "answer": "a",
+      "explanation": "ইউরিয়াকে রেচন পদার্থরূপে ত্যাগকারী প্রাণীদের ইউরিওটেলিক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "ইউরিয়াকে রেচন পদার্থরূপে ত্যাগ করে এমন প্রাণিদের বলে → ইউরিওটেলিক।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_07",
+      "type": "single",
+      "question": "যেসব প্রাণী ইউরিক এসিডকে রেচন পদার্থ হিসেবে ত্যাগ করে তাদের কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গুয়ানোটেলিক",
+        "b": "ইউরিওটেলিক",
+        "c": "অ্যামোনোটেলিক",
+        "d": "ইউরিকোটেলিক"
+      },
+      "answer": "d",
+      "explanation": "ইউরিক এসিডকে রেচন পদার্থ হিসেবে ত্যাগকারী প্রাণীদের ইউরিকোটেলিক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "ইউরিক এসিডকে রেচন পদার্থ হিসেবে ত্যাগ করে এমন প্রাণিদের বলে → ইউরিকোটেলিক।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_08",
+      "type": "single",
+      "question": "যেসব প্রাণী অ্যামোনিয়াকে রেচন পদার্থ হিসেবে ত্যাগ করে তাদের কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যামোনোটেলিক",
+        "b": "ইউরিওটেলিক",
+        "c": "ইউরিকোটেলিক",
+        "d": "গুয়ানোটেলিক"
+      },
+      "answer": "a",
+      "explanation": "অ্যামোনিয়াকে রেচন পদার্থ হিসেবে ত্যাগকারী প্রাণীরা অ্যামোনোটেলিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "যারা অ্যামোনিয়াকে রেচন পদার্থ হিসেবে ত্যাগ করে তারা হলো → অ্যামোনোটেলিক।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_09",
+      "type": "single",
+      "question": "রেচন পদার্থের ভিত্তিতে মানুষ কোন ধরনের প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরিকোটেলিক প্রাণী",
+        "b": "অ্যামোনোটেলিক প্রাণী",
+        "c": "গুয়ানোটেলিক প্রাণী",
+        "d": "ইউরিওটেলিক প্রাণী"
+      },
+      "answer": "d",
+      "explanation": "রেচন পদার্থের ভিত্তিতে মানুষ ইউরিওটেলিক প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "রেচন পদার্থের উপর ভিত্তি করে মানুষ → ইউরিওটেলিক প্রাণী।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_10",
+      "type": "multiple_completion",
+      "question": "ইউরিকোটেলিক প্রাণীর উদাহরণ হলো—",
+      "statements": [
+        "i. পতঙ্গ",
+        "ii. হাইড্রা",
+        "iii. পাখি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "পতঙ্গ, সাপ ও পাখি ইউরিকোটেলিক প্রাণী; হাইড্রার রেচন পদার্থ অ্যামোনিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "ইউরিকোটেলিক প্রাণির উদাহরণ → পতঙ্গ, সাপ, পাখি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_11",
+      "type": "single",
+      "question": "হাইড্রার রেচন পদার্থ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রিয়েটিনিন",
+        "b": "ইউরিয়া",
+        "c": "অ্যামোনিয়া",
+        "d": "ইউরিক এসিড"
+      },
+      "answer": "c",
+      "explanation": "হাইড্রার রেচন পদার্থ অ্যামোনিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "হাইড্রার রেচন পদার্থ → অ্যামোনিয়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_12",
+      "type": "single",
+      "question": "ফুসফুস কর্তৃক নির্গত বর্জ্য পদার্থ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরিয়া",
+        "b": "অ্যামোনিয়া",
+        "c": "কার্বন ডাই-অক্সাইড",
+        "d": "ইউরিক এসিড"
+      },
+      "answer": "c",
+      "explanation": "ফুসফুস বর্জ্য পদার্থ হিসেবে কার্বন ডাই-অক্সাইড নির্গত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "ফুসফুস কর্তৃক নির্গত বর্জ্য পদার্থ → কার্বন ডাই-অক্সাইড।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_13",
+      "type": "single",
+      "question": "নিচের কোনটি নাইট্রোজেনবিহীন বর্জ্য পদার্থ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ল্যাকটিক এসিড",
+        "b": "ইউরিক এসিড",
+        "c": "ক্রিয়েটিনিন",
+        "d": "ইউরিয়া"
+      },
+      "answer": "a",
+      "explanation": "ল্যাকটিক এসিড নাইট্রোজেনবিহীন বর্জ্য পদার্থ।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "নাইট্রোজেনবিহীন বর্জ্য পদার্থ → ল্যাকটিক এসিড। [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_14",
+      "type": "single",
+      "question": "মানবদেহে রেচনতন্ত্রের মাধ্যমে শতকরা কত ভাগ রেচন পদার্থ নিষ্কাশিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭০ শতাংশ",
+        "b": "৮০ শতাংশ",
+        "c": "৯০ শতাংশ",
+        "d": "৬০ শতাংশ"
+      },
+      "answer": "b",
+      "explanation": "রেচনতন্ত্র দিয়ে ৮০ শতাংশ রেচন পদার্থ নিষ্কাশিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "রেচনতন্ত্র দিয়ে রেচন পদার্থ নিষ্কাশিত হয় → ৮০ শতাংশ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_15",
+      "type": "single",
+      "question": "মানবদেহে দুই বৃক্কে প্রতি মিনিটে কী পরিমাণ রক্ত প্রবাহিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৫০০ মিলি",
+        "b": "৯০০ মিলি",
+        "c": "৬০০ মিলি",
+        "d": "১২০০ মিলি"
+      },
+      "answer": "d",
+      "explanation": "মানবদেহে দুই বৃক্কে প্রতি মিনিটে ১২০০ মিলি রক্ত প্রবাহিত হয়।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "মানবদেহে দুই বৃক্কে প্রতি মিনিটে রক্ত প্রবাহিত হয় → ১২০০ মিলি। [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_16",
+      "type": "single",
+      "question": "মানবদেহে প্রতিটি বৃক্কে প্রতি মিনিটে কী পরিমাণ রক্ত প্রবাহিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "900 ml",
+        "b": "600 ml",
+        "c": "300 ml",
+        "d": "1200 ml"
+      },
+      "answer": "b",
+      "explanation": "প্রতিটি বৃক্কে প্রতি মিনিটে 600 ml রক্ত প্রবাহিত হয় (দুই বৃক্কে মোট 1200 ml)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "মানবদেহে প্রতি বৃক্কে প্রবাহিত রক্তের পরিমাণ প্রতি মিনিটে → 600 ml।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_17",
+      "type": "multiple_completion",
+      "question": "মানুষের রেচনতন্ত্রে থাকে—",
+      "statements": [
+        "i. দুটি বৃক্ক",
+        "ii. একটি ইউরেটার",
+        "iii. একটি মূত্রথলি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মানুষের রেচনতন্ত্রে বৃক্ক ২টি, ইউরেটার ২টি, মূত্রথলি ১টি ও মূত্রনালি ১টি থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "মানুষের রেচনতন্ত্রের অংশ → বৃক্ক (২টি), ইউরেটার (২টি), মূত্রথলি (১টি), মূত্রনালি (১টি)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_18",
+      "type": "single",
+      "question": "বৃক্ক থেকে মূত্রথলিতে মূত্র প্রেরণ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডাক্ট অব বেলিনি",
+        "b": "মূত্রনালি (ইউরেথ্রা)",
+        "c": "রেনাল শিরা",
+        "d": "রেচননালি (ইউরেটার)"
+      },
+      "answer": "d",
+      "explanation": "রেচননালি বা ইউরেটার বৃক্ক থেকে মূত্রথলিতে মূত্র প্রেরণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "বৃক্ক থেকে মূত্রথলিতে মূত্র প্রেরণ করে → রেচননালি/ইউরেটার।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_19",
+      "type": "single",
+      "question": "বৃক্ক দেহের কোন অঞ্চলে অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রীবা অঞ্চলে (Cervical region)",
+        "b": "বক্ষ অঞ্চলে (Thoracic region)",
+        "c": "শ্রোণি অঞ্চলে (Pelvic region)",
+        "d": "কটি অঞ্চলে (Lumbar region)"
+      },
+      "answer": "d",
+      "explanation": "বৃক্ক উদর গহ্বরের কটি বা কোমর অঞ্চলে (Lumbar region) অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "বৃক্ক অবস্থিত → উদর গহ্বরের কটি/কোমর অঞ্চলে (Lumbar region)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_20",
+      "type": "single",
+      "question": "বৃক্কের উপরের ও নিচের প্রান্ত যথাক্রমে কোন কশেরুকা বরাবর অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T11, L2",
+        "b": "T12, L3",
+        "c": "L1, L5",
+        "d": "T10, L1"
+      },
+      "answer": "b",
+      "explanation": "বৃক্কের উপরের প্রান্ত T12 ও নিচের প্রান্ত L3 কশেরুকা বরাবর অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "বৃক্কের উপরের ও নিচের প্রান্ত যথাক্রমে অবস্থিত → T12, L3 কশেরুকা বরাবর।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_21",
+      "type": "single",
+      "question": "ডান বৃক্কের তুলনায় বাম বৃক্কের অবস্থান কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কিছুটা পেছনে",
+        "b": "একই সমতলে",
+        "c": "কিছুটা নিচে",
+        "d": "কিছুটা উপরে"
+      },
+      "answer": "d",
+      "explanation": "বাম বৃক্ক ডান বৃক্কের তুলনায় কিছুটা উপরে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "বাম বৃক্ক ডান বৃক্কের তুলনায় → কিছুটা উপরে উপস্থিত।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_22",
+      "type": "single",
+      "question": "ইউরেটারের উৎপত্তি কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃক্কের পেলভিসে",
+        "b": "বৃক্কের হাইলামে",
+        "c": "বৃক্কের কর্টেক্সে",
+        "d": "রেনাল প্যাপিলায়"
+      },
+      "answer": "a",
+      "explanation": "ইউরেটারের উৎপত্তি বৃক্কের পেলভিসে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "ইউরেটারের উৎপত্তি → বৃক্কের পেলভিসে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_23",
+      "type": "single",
+      "question": "মূত্রথলির প্রাচীরে কোন অনৈচ্ছিক পেশি থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোয়াস পেশি",
+        "b": "ক্রিমাস্টার পেশি",
+        "c": "ডায়াফ্রাম পেশি",
+        "d": "ডেট্রুসর পেশি"
+      },
+      "answer": "d",
+      "explanation": "মূত্রথলিতে ডেট্রুসর পেশি (অনৈচ্ছিক পেশি) থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "মূত্রথলিতে থাকে → ডেট্রুসর পেশি (অনৈচ্ছিক পেশি)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_24",
+      "type": "single",
+      "question": "মূত্রথলির আকৃতি কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গোলাকার থলি",
+        "b": "নাশপাতি আকৃতির থলি",
+        "c": "শিমের বিচির মতো",
+        "d": "ত্রিকোণাকার থলি"
+      },
+      "answer": "d",
+      "explanation": "মূত্রথলি একটি ত্রিকোণাকার থলি; শিমের বিচির মতো আকৃতি বৃক্কের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "মূত্রথলির আকৃতি → ত্রিকোণাকার থলি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_25",
+      "type": "single",
+      "question": "মূত্রথলি কী পরিমাণ মূত্র ধারণ করতে সক্ষম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৮০-৩২০ মিলি",
+        "b": "৪০০-৫০০ মিলি",
+        "c": "১০০০-১২০০ মিলি",
+        "d": "৭০০-৭৫০ মিলি"
+      },
+      "answer": "d",
+      "explanation": "মূত্রথলি ৭০০-৭৫০ মিলি মূত্র ধারণ করতে সক্ষম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "মূত্রথলি মূত্র ধারণ করতে সক্ষম → ৭০০-৭৫০ মিলি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_26",
+      "type": "single",
+      "question": "মূত্রথলিতে কী পরিমাণ মূত্র জমা হলে মূত্রত্যাগের ইচ্ছা জাগে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭০০-৭৫০ মিলি",
+        "b": "৪০০-৫০০ মিলি",
+        "c": "২৮০-৩২০ মিলি",
+        "d": "১০০-১৫০ মিলি"
+      },
+      "answer": "c",
+      "explanation": "মূত্রথলিতে ২৮০-৩২০ মিলি মূত্র জমা হলে মূত্র ত্যাগের ইচ্ছা জাগে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "মূত্রথলিতে মূত্র ত্যাগ করার ইচ্ছা জাগে → ২৮০-৩২০ মিলি মূত্র জমা হলে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_27",
+      "type": "single",
+      "question": "ইউরেথ্রার কাজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রক্ত পরিস্রাবণ",
+        "b": "মূত্রথলিতে মূত্র প্রেরণ",
+        "c": "মূত্র ও বীর্য নিষ্কাশন",
+        "d": "মূত্র সাময়িক সঞ্চয়"
+      },
+      "answer": "c",
+      "explanation": "ইউরেথ্রা মূত্র ও বীর্য নিষ্কাশন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "ইউরেথ্রার কাজ → মূত্র ও বীর্য নিষ্কাশন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_28",
+      "type": "single",
+      "question": "বৃক্কের দৈর্ঘ্য, প্রস্থ ও স্থূলত্ব যথাক্রমে কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০-১২ সে.মি., ৫-৬ সে.মি., ৩ সে.মি.",
+        "b": "৮-১০ সে.মি., ৪-৫ সে.মি., ২ সে.মি.",
+        "c": "১০-১২ সে.মি., ৩ সে.মি., ৫-৬ সে.মি.",
+        "d": "১২-১৪ সে.মি., ৬-৭ সে.মি., ৪ সে.মি."
+      },
+      "answer": "a",
+      "explanation": "বৃক্কের দৈর্ঘ্য ১০-১২ সে.মি., প্রস্থ ৫-৬ সে.মি. ও স্থূলত্ব ৩ সে.মি.।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "বৃক্কের দৈর্ঘ্য, প্রস্থ, স্থূলত্ব → ১০-১২ সে.মি., ৫-৬ সে.মি., ৩ সে.মি.।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_29",
+      "type": "single",
+      "question": "বৃক্কের ভেতরের দিক কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অবতল",
+        "b": "উত্তল",
+        "c": "তরঙ্গায়িত",
+        "d": "সমতল"
+      },
+      "answer": "a",
+      "explanation": "বৃক্কের ভেতরের দিক অবতল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "বৃক্কের ভেতরের দিক → অবতল।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_30",
+      "type": "single",
+      "question": "বৃক্কের অবতল অংশের ভাঁজকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যালিক্স",
+        "b": "হাইলাম",
+        "c": "প্যাপিলা",
+        "d": "পেলভিস"
+      },
+      "answer": "b",
+      "explanation": "বৃক্কের অবতল অংশের ভাঁজকে হাইলাম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "বৃক্কের অবতল অংশের ভাঁজকে বলে → হাইলাম।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_31",
+      "type": "multiple_completion",
+      "question": "বৃক্কের হাইলাম দিয়ে প্রবেশ করে—",
+      "statements": [
+        "i. রেনাল ধমনি",
+        "ii. স্নায়ু",
+        "iii. রেনাল শিরা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "হাইলামে রেনাল ধমনি ও স্নায়ু প্রবেশ করে; রেনাল শিরা ও ইউরেটার বহির্গত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "হাইলামে প্রবেশ করে → রেনাল ধমনি ও স্নায়ু।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_32",
+      "type": "single",
+      "question": "বৃক্ককে আবৃতকারী যোজক টিস্যুর আবরণের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেনিনজেস",
+        "b": "পেরিকার্ডিয়াম",
+        "c": "ক্যাপসুল",
+        "d": "প্লুরা"
+      },
+      "answer": "c",
+      "explanation": "বৃক্কের যোজক টিস্যুর আবরণের নাম ক্যাপসুল বা টিউনিকা ফাইব্রোসা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "বৃক্কের যোজক টিস্যুর আবরণের নাম → ক্যাপসুল বা [টিউনিকা ফাইব্রোসা (আলীম স্যার)]।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_33",
+      "type": "single",
+      "question": "বৃক্কের আকৃতি কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শঙ্কুর মতো",
+        "b": "শিমের বিচির মতো",
+        "c": "নাশপাতির মতো",
+        "d": "ত্রিকোণাকার থলির মতো"
+      },
+      "answer": "b",
+      "explanation": "বৃক্ক দেখতে শিমের বিচির মতো।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "বৃক্কের আকৃতি → শিমের বিচির মতো।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_34",
+      "type": "single",
+      "question": "দেহের সবচেয়ে বড় শিরা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঊর্ধ্ব মহাশিরা",
+        "b": "রেনাল শিরা",
+        "c": "যকৃত নিবাহিকা শিরা",
+        "d": "নিম্ন মহাশিরা"
+      },
+      "answer": "d",
+      "explanation": "দেহের সবচেয়ে বড় শিরা নিম্ন মহাশিরা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "দেহের সবচেয়ে বড় শিরা → নিম্ন মহাশিরা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_35",
+      "type": "single",
+      "question": "বৃক্কের অগ্রপ্রান্তে টুপির মতো অবস্থিত গ্রন্থি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থাইমাস গ্রন্থি",
+        "b": "অ্যাড্রিনাল গ্রন্থি",
+        "c": "থাইরয়েড গ্রন্থি",
+        "d": "পিটুইটারি গ্রন্থি"
+      },
+      "answer": "b",
+      "explanation": "বৃক্কের অগ্রপ্রান্তে টুপির মতো অ্যাড্রিনাল গ্রন্থি অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "বৃক্কের অগ্রপ্রান্তে অবস্থিত টুপির মত গ্রন্থি → অ্যাড্রিনাল গ্রন্থি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_36",
+      "type": "single",
+      "question": "বৃক্কের কর্টেক্সের কর্টিক্যাল অঞ্চল কর্টেক্সের কত অংশ জুড়ে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩/৪ অংশ",
+        "b": "২/৩ অংশ",
+        "c": "১/৩ অংশ",
+        "d": "১/২ অংশ"
+      },
+      "answer": "b",
+      "explanation": "বৃক্কের কর্টেক্সের কর্টিক্যাল অঞ্চল ২/৩ এবং জাক্সটামেডুলারি অঞ্চল ১/৩ অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "বৃক্কের কর্টেক্সের অঞ্চল ২টি → কর্টিক্যাল (২/৩), জাক্সটামেডুলারি (১/৩)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_37",
+      "type": "single",
+      "question": "বৃক্কে রেনাল পিরামিডের সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২-৩ টি",
+        "b": "৮-১৪ টি",
+        "c": "২০-২৪ টি",
+        "d": "৮-১৮ টি"
+      },
+      "answer": "d",
+      "explanation": "বৃক্কে রেনাল পিরামিডের সংখ্যা ৮-১৮ টি; মাইনর ক্যালিক্স ৮-১৪ টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "রেনাল পিরামিডের সংখ্যা → ৮-১৮ টি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_38",
+      "type": "single",
+      "question": "রেনাল পিরামিডের চূড়া বা শীর্ষকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইলাম",
+        "b": "মেডুলারি রশ্মি",
+        "c": "প্যাপিলা",
+        "d": "রেনাল কলাম"
+      },
+      "answer": "c",
+      "explanation": "রেনাল পিরামিডের চূড়া বা শীর্ষকে প্যাপিলা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "রেনাল পিরামিডের চূড়া বা শীর্ষকে বলে → প্যাপিলা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_39",
+      "type": "single",
+      "question": "দুটি রেনাল পিরামিডের মাঝে কর্টেক্সের যে অংশ স্তম্ভের মতো মেডুলায় প্রবেশ করে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেনাল কলাম",
+        "b": "হাইলাম",
+        "c": "প্যাপিলা",
+        "d": "মেডুলারি রশ্মি"
+      },
+      "answer": "a",
+      "explanation": "দুই রেনাল পিরামিডের মাঝে কর্টেক্সের যে অংশ মেডুলায় প্রবেশ করে তাকে রেনাল কলাম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "দুই রেনাল পিরামিডের কর্টেক্সের যে অংশ স্তম্ভের মতো মেডুলায় প্রবেশ করে তাকে বলে → রেনাল কলাম।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_40",
+      "type": "single",
+      "question": "নেফ্রনের ফাঁকে ফাঁকে অবস্থান করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেনাল কলাম",
+        "b": "রেনাল প্যাপিলা",
+        "c": "মেডুলারি রশ্মি",
+        "d": "মাইনর ক্যালিক্স"
+      },
+      "answer": "c",
+      "explanation": "নেফ্রনের ফাঁকে ফাঁকে মেডুলারি রশ্মি অবস্থান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "নেফ্রনের ফাঁকে ফাঁকে অবস্থান করে → মেডুলারি রশ্মি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_41",
+      "type": "single",
+      "question": "বৃক্কের অভ্যন্তরে বৃহৎ সংগ্রাহক স্থানের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেলভিস",
+        "b": "রেনাল কলাম",
+        "c": "মাইনর ক্যালিক্স",
+        "d": "হাইলাম"
+      },
+      "answer": "a",
+      "explanation": "বৃক্কের অভ্যন্তরের বৃহৎ সংগ্রাহক স্থানের নাম পেলভিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 71,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "বৃক্কের অভ্যন্তরে বৃহৎ সংগ্রাহক স্থানের নাম → পেলভিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_42",
+      "type": "single",
+      "question": "ইউরেটারের উপরের দিকের ফানেলের মতো প্রসারিত অংশ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইলাম",
+        "b": "রেনাল প্যাপিলা",
+        "c": "রেনাল পেলভিস",
+        "d": "মেজর ক্যালিক্স"
+      },
+      "answer": "c",
+      "explanation": "ইউরেটারের উপরের দিকের ফানেলের মতো প্রসারিত অংশ হলো রেনাল পেলভিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "ইউরেটারের উপরের দিকে ফানেলের মত/ প্রসারিত অংশ মূলত → রেনাল পেলভিস।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_43",
+      "type": "single",
+      "question": "রেনাল পিরামিডগুলো কোন অংশের সাথে যুক্ত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেলভিস",
+        "b": "রেনাল কলাম",
+        "c": "ইউরেটার",
+        "d": "ক্যাপসুল"
+      },
+      "answer": "a",
+      "explanation": "রেনাল পিরামিডগুলো পেলভিসের সাথে যুক্ত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "রেনাল পিরামিডগুলো যুক্ত থাকে → পেলভিস এর সাথে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_44",
+      "type": "single",
+      "question": "মূত্র প্রবাহের সঠিক ক্রম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নেফ্রন → মাইনর ক্যালিক্স → পেলভিস → মেজর ক্যালিক্স → ইউরেটার",
+        "b": "নেফ্রন → পেলভিস → মাইনর ক্যালিক্স → মেজর ক্যালিক্স → ইউরেটার",
+        "c": "নেফ্রন → মেজর ক্যালিক্স → মাইনর ক্যালিক্স → পেলভিস → ইউরেটার",
+        "d": "নেফ্রন → মাইনর ক্যালিক্স → মেজর ক্যালিক্স → পেলভিস → ইউরেটার"
+      },
+      "answer": "d",
+      "explanation": "মূত্র প্রবাহের ক্রম: নেফ্রন → মাইনর ক্যালিক্স → মেজর ক্যালিক্স → পেলভিস → ইউরেটার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "মূত্র প্রবাহের ক্রম → নেফ্রন → মাইনর ক্যালিক্স → মেজর ক্যালিক্স → পেলভিস → ইউরেটার।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_45",
+      "type": "multiple_completion",
+      "question": "বৃক্কের কাজ হলো—",
+      "statements": [
+        "i. ইনসুলিন ক্ষরণ",
+        "ii. গ্লুকোনিওজেনেসিস",
+        "iii. অম্ল-ক্ষারের সমতা বজায় রাখা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বৃক্ক রক্ত পরিশোধন, অম্ল-ক্ষারের সমতা রক্ষা, গ্লুকোনিওজেনেসিস ইত্যাদি কাজ করে; ইনসুলিন বৃক্কের ক্ষরণ নয়।",
+      "exam_tags": [
+        "DAT: 16-17",
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "বৃক্কের কাজ → রেচন বর্জ্য অপসারণ, রক্ত পরিশোধন, পানি, লবণ ও অম্ল-ক্ষারের সমতা বজায় রাখা, অভিস্রবণ ও রক্তচাপ নিয়ন্ত্রণ, এনজাইম-হরমোন ক্ষরণ, হাড় ও দাঁতের গঠন, গ্লুকোনিওজেনেসিস, পুনঃশোষণ। [DAT: 16-17; DAT: 20-21]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_46",
+      "type": "multiple_completion",
+      "question": "বৃক্ক কর্তৃক উৎপন্ন হরমোন হলো—",
+      "statements": [
+        "i. এরিথ্রোপয়েটিন",
+        "ii. অ্যালডোস্টেরন",
+        "iii. ক্যালসিট্রাওল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "বৃক্ক এরিথ্রোপয়েটিন, প্রোস্টাগ্ল্যান্ডিন, অ্যানজিওটেনসিন ও ক্যালসিট্রাওল উৎপন্ন করে; অ্যালডোস্টেরন অ্যাড্রেনাল কর্টেক্স থেকে ক্ষরিত হয়।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "বৃক্ক কর্তৃক উৎপন্ন হরমোন → এরিথ্রোপয়েটিন, প্রোস্টাগ্ল্যান্ডিন, অ্যানজিওটেনসিন, ক্যালসিট্রাওল। [MAT: 19-20]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_47",
+      "type": "single",
+      "question": "নিচের কোন রেচন অঙ্গ লোহিত রক্তকণিকা তৈরিতে ভূমিকা রাখে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মূত্রথলি",
+        "b": "ফুসফুস",
+        "c": "বৃক্ক",
+        "d": "ত্বক"
+      },
+      "answer": "c",
+      "explanation": "বৃক্ক এরিথ্রোপয়েটিন উৎপন্ন করে লোহিত রক্তকণিকা তৈরিতে ভূমিকা রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "লোহিত রক্তকণিকা তৈরিতে ভূমিকা রাখে → বৃক্ক।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_48",
+      "type": "single",
+      "question": "বৃক্ক হতে উৎপন্ন কোন এনজাইম হরমোনের মতো কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডিঅ্যামাইনেজ",
+        "b": "ট্রিপসিন",
+        "c": "রেনিন",
+        "d": "পেপসিন"
+      },
+      "answer": "c",
+      "explanation": "বৃক্ক হতে উৎপন্ন রেনিন এনজাইম হরমোনের মতো কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "বৃক্ক হতে উৎপন্ন যে এনজাইম হরমোনের মত কাজ করে → রেনিন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_49",
+      "type": "single",
+      "question": "ভিটামিন D এর কার্যকর রূপ তৈরিতে প্রধান ভূমিকা রাখে কোন অঙ্গ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লীহা",
+        "b": "বৃক্ক",
+        "c": "ফুসফুস",
+        "d": "অগ্ন্যাশয়"
+      },
+      "answer": "b",
+      "explanation": "ভিটামিন D এর কার্যকর রূপ তৈরিতে বৃক্ক প্রধান ভূমিকা রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "ভিটামিন D এর কার্যকর রূপ তৈরিতে প্রধান ভূমিকা রাখে → বৃক্ক।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_50",
+      "type": "single",
+      "question": "বৃক্কের গাঠনিক ও কার্যিক একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সারকোমিয়ার",
+        "b": "নিউরন",
+        "c": "নেফ্রন",
+        "d": "অ্যালভিওলাস"
+      },
+      "answer": "c",
+      "explanation": "নেফ্রন বৃক্কের গাঠনিক ও কার্যিক একক।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "বৃক্কের গাঠনিক ও কার্যিক একক → নেফ্রন। [DAT: 19-20]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_51",
+      "type": "single",
+      "question": "মানুষের দুই বৃক্কে মোট নেফ্রনের সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০-২৪ লক্ষ",
+        "b": "৩০-৩৫ লক্ষ",
+        "c": "৮-১০ লক্ষ",
+        "d": "১০-১২ লক্ষ"
+      },
+      "answer": "a",
+      "explanation": "মানুষের দুই বৃক্কে নেফ্রনের সংখ্যা ২০-২৪ লক্ষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "মানুষের বৃক্কে নেফ্রনের সংখ্যা → ২০-২৪ লক্ষ (২ বৃক্কে)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_52",
+      "type": "multiple_completion",
+      "question": "রেনাল করপাসল বা ম্যালপিজিয়ান বডি গঠিত—",
+      "statements": [
+        "i. বোম্যানস ক্যাপসুল নিয়ে",
+        "ii. গ্লোমেরুলাস নিয়ে",
+        "iii. হেনলির লুপ নিয়ে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "রেনাল করপাসল বোম্যানস ক্যাপসুল ও গ্লোমেরুলাস নিয়ে গঠিত; হেনলির লুপ রেনাল টিউবিউলের অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "রেনাল করপাসল বা ম্যালপিজিয়ান বডি বা মালপিজিয়ান করপাসল গঠিত → বোম্যানস ক্যাপসুল ও গ্লোমেরুলাস নিয়ে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_53",
+      "type": "single",
+      "question": "রেনাল করপাসল বৃক্কের কোন অংশে অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেলভিসে",
+        "b": "মেডুলায়",
+        "c": "কর্টেক্সে",
+        "d": "প্যাপিলায়"
+      },
+      "answer": "c",
+      "explanation": "রেনাল করপাসল বৃক্কের কর্টেক্সে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "রেনাল করপাসল অবস্থিত বৃক্কের → কর্টেক্সে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_54",
+      "type": "single",
+      "question": "প্রত্যেক নেফ্রনের অগ্রভাগের পেয়ালার মতো গঠনকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইনর ক্যালিক্স",
+        "b": "হেনলির লুপ",
+        "c": "বোম্যানস ক্যাপসুল",
+        "d": "গ্লোমেরুলাস"
+      },
+      "answer": "c",
+      "explanation": "নেফ্রনের অগ্রভাগের পেয়ালার মতো গঠনকে বোম্যানস ক্যাপসুল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "প্রত্যেক নেফ্রনে অগ্রভাগের পেয়ালার মত গঠনকে বলে → বোম্যানস ক্যাপসুল।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_55",
+      "type": "single",
+      "question": "বোম্যানস ক্যাপসুলের প্যারাইটাল স্তর কোন ধরনের এপিথেলিয়াল কোষে গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্তম্ভাকার (কলামনার)",
+        "b": "ক্ষণপরিবর্তী (ট্রানজিশনাল)",
+        "c": "ঘনকাকার (কিউবয়ডাল)",
+        "d": "আঁইশাকার (স্কোয়ামাস)"
+      },
+      "answer": "d",
+      "explanation": "বোম্যানস ক্যাপসুলের প্যারাইটাল স্তর আঁইশাকার বা স্কোয়ামাস এপিথেলিয়াল কোষে গঠিত।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "বোম্যানস ক্যাপসুলের প্যারাইটাল স্তর → আঁইশাকার/ স্কোয়ামাস এপিথেলিয়াল কোষে গঠিত। [DAT: 20-21]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_56",
+      "type": "single",
+      "question": "বোম্যানস ক্যাপসুলের ভিসেরাল স্তরে কোন কোষ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কুপফার কোষ",
+        "b": "পোডোসাইট",
+        "c": "অ্যাডিপোসাইট",
+        "d": "গবলেট কোষ"
+      },
+      "answer": "b",
+      "explanation": "বোম্যানস ক্যাপসুলের ভিসেরাল স্তরে পোডোসাইট থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "বোম্যানস ক্যাপসুল এর ভিসেরাল স্তরে থাকে → পোডোসাইট।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_57",
+      "type": "multiple_completion",
+      "question": "রেনাল টিউবিউলসের অংশ হলো—",
+      "statements": [
+        "i. গ্লোমেরুলাস",
+        "ii. হেনলির লুপ",
+        "iii. ডিস্টাল প্যাঁচানো নালিকা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "রেনাল টিউবিউলস ৩ অংশে বিভক্ত: প্রক্সিমাল প্যাঁচানো নালিকা, হেনলির লুপ ও ডিস্টাল প্যাঁচানো নালিকা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "রেনাল টিউবিউলস বিভক্ত → ৩ টি অংশে (প্রক্সিমাল প্যাঁচানো নালিকা, হেনলির লুপ, ডিস্টাল প্যাঁচানো নালিকা)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_58",
+      "type": "single",
+      "question": "লুপ অব হেনলি কোন অঙ্গের অংশ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃক্ক",
+        "b": "যকৃত",
+        "c": "অগ্ন্যাশয়",
+        "d": "ক্ষুদ্রান্ত্র"
+      },
+      "answer": "a",
+      "explanation": "লুপ অব হেনলি বৃক্কের অংশ।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "লুপ অব হেনলি → বৃক্কের অংশ। [MAT: 13-14]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_59",
+      "type": "single",
+      "question": "হেনলির লুপ বৃক্কের কোন অংশে অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেলভিসে",
+        "b": "মেডুলাতে",
+        "c": "হাইলামে",
+        "d": "কর্টেক্সে"
+      },
+      "answer": "b",
+      "explanation": "হেনলির লুপ বৃক্কের মেডুলাতে অবস্থিত।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "হেনলির লুপের অবস্থান → বৃক্কের বৃক্কীয় নালিকার মেডুলাতে। [MAT: 17-18]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_60",
+      "type": "single",
+      "question": "হেনলির লুপ কোন আকৃতির ফাঁস সৃষ্টি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "U আকৃতির",
+        "b": "C আকৃতির",
+        "c": "S আকৃতির",
+        "d": "V আকৃতির"
+      },
+      "answer": "a",
+      "explanation": "হেনলির লুপ U আকৃতির ফাঁস সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "হেনলির লুপ ফাঁস সৃষ্টি করে → U আকৃতির।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_61",
+      "type": "multiple_completion",
+      "question": "পেরিটিউবুলার ক্যাপিলারিতে বেষ্টিত নালিকা হলো—",
+      "statements": [
+        "i. নিকটবর্তী প্যাঁচানো নালিকা (PCT)",
+        "ii. দূরবর্তী প্যাঁচানো নালিকা (DCT)",
+        "iii. ডাক্ট অব বেলিনি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "পেরিটিউবুলার ক্যাপিলারিতে বেষ্টিত নালিকা হলো PCT ও DCT।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "পেরিটিউবুলার ক্যাপিলারিতে বেষ্টিত নালিকা → নিকটবর্তী প্যাঁচানো নালিকা (PCT), দূরবর্তী প্যাঁচানো নালিকা (DCT)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_62",
+      "type": "single",
+      "question": "সংগ্রাহী নালিগুলো মিলে কী তৈরি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেনাল কলাম",
+        "b": "মেডুলারি রশ্মি",
+        "c": "মাইনর ক্যালিক্স",
+        "d": "ডাক্ট অব বেলিনি"
+      },
+      "answer": "d",
+      "explanation": "সংগ্রাহী নালিগুলো মিলে ডাক্ট অব বেলিনি তৈরি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "সংগ্রাহী নালিগুলো মিলে তৈরি করে → ডাক্ট অব বেলিনি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_63",
+      "type": "single",
+      "question": "নেফ্রন ভ্রূণের কোন স্তর থেকে তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এন্ডোডার্ম",
+        "b": "এন্ডোডার্ম ও এক্টোডার্ম",
+        "c": "মেসোডার্ম",
+        "d": "এক্টোডার্ম"
+      },
+      "answer": "c",
+      "explanation": "নেফ্রন ভ্রূণের মেসোডার্ম স্তর থেকে তৈরি হয়।",
+      "exam_tags": [
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "নেফ্রন তৈরি হয় ভ্রূণের স্তর → মেসোডার্ম থেকে। [MAT: 12-13]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_64",
+      "type": "single",
+      "question": "নেফ্রন প্রধানত কত ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫ ধরনের",
+        "b": "৩ ধরনের",
+        "c": "৪ ধরনের",
+        "d": "২ ধরনের"
+      },
+      "answer": "d",
+      "explanation": "নেফ্রন প্রধানত ২ ধরনের: কর্টিক্যাল ও জাক্সটামেডুলারি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "নেফ্রন প্রধানত → ২ ধরনের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_65",
+      "type": "single",
+      "question": "মানুষের অধিকাংশ নেফ্রন কোন প্রকৃতির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্টিক্যাল",
+        "b": "মেসোনেফ্রিক",
+        "c": "জাক্সটামেডুলারি",
+        "d": "জাক্সটাগ্লোমেরুলার"
+      },
+      "answer": "a",
+      "explanation": "অধিকাংশ নেফ্রন (৮৫%) সুপারফিশিয়াল বা কর্টিক্যাল প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "অধিকাংশ নেফ্রন → সুপারফিশিয়াল (৮৫%) বা কর্টিক্যাল প্রকৃতির।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_66",
+      "type": "single",
+      "question": "জাক্সটামেডুলারি নেফ্রনের কোন অংশটি অনেক লম্বা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বোম্যানস ক্যাপসুল",
+        "b": "হেনলির লুপ",
+        "c": "দূরবর্তী প্যাঁচানো নালিকা",
+        "d": "নিকটবর্তী প্যাঁচানো নালিকা"
+      },
+      "answer": "b",
+      "explanation": "জাক্সটামেডুলারি নেফ্রনের হেনলির লুপ অনেক লম্বা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "হেনলির লুপ অনেক লম্বা → জাক্সটামেডুলারি নেফ্রনের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_67",
+      "type": "multiple_completion",
+      "question": "Juxtamedullary নেফ্রন—",
+      "statements": [
+        "i. জরুরি অবস্থায় মূত্র উৎপন্ন করে",
+        "ii. অনেক লম্বা হেনলির লুপযুক্ত",
+        "iii. মোট নেফ্রনের প্রায় ৮৫%"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "জরুরি অবস্থায় Juxtamedullary নেফ্রন মূত্র উৎপন্ন করে এবং এর হেনলির লুপ অনেক লম্বা; অধিকাংশ (৮৫%) নেফ্রন কর্টিক্যাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "জরুরি অবস্থায় মূত্র উৎপন্ন করে → Juxtamedullary নেফ্রন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_68",
+      "type": "multiple_completion",
+      "question": "নেফ্রনের কাজ হলো—",
+      "statements": [
+        "i. পরিস্রুতকরণ",
+        "ii. পুনঃশোষণ",
+        "iii. pH এর মাত্রা নিয়ন্ত্রণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "নেফ্রনের কাজ পরিস্রুতকরণ, পুনঃশোষণ, নালিকার ক্ষরণ, নতুন পদার্থ সৃষ্টি ও pH এর মাত্রা নিয়ন্ত্রণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "নেফ্রনের কাজ → পরিস্রুতকরণ, পুনঃশোষণ, নালিকার ক্ষরণ, নতুন পদার্থ সৃষ্টি, pH এর মাত্রা নিয়ন্ত্রণ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_69",
+      "type": "single",
+      "question": "যকৃতে ডিঅ্যামিনেশন প্রক্রিয়ায় অ্যামিনো এসিড থেকে কী সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরিক এসিড ও ক্রিয়েটিনিন",
+        "b": "ফ্যাটি এসিড ও গ্লিসারল",
+        "c": "কিটো এসিড ও অ্যামিন মূলক",
+        "d": "অরনিথিন ও সাইট্রুলিন"
+      },
+      "answer": "c",
+      "explanation": "যকৃতে ডিঅ্যামিনেজ এনজাইমের উপস্থিতিতে ডিঅ্যামিনেশনে অ্যামিনো এসিড থেকে কিটো এসিড ও অ্যামিন মূলক সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "যকৃতে অ্যামিনো এসিড ডিঅ্যামিনেজ এনজাইমের উপস্থিতিতে ডিঅ্যামিনেশন প্রক্রিয়ায় সৃষ্টি করে → কিটো এসিড ও অ্যামিন মূলক।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_70",
+      "type": "single",
+      "question": "মানুষের নাইট্রোজেনঘটিত রেচন বর্জ্যের মধ্যে সর্বাধিক পরিমাণে থাকে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরিয়া",
+        "b": "ক্রিয়েটিনিন",
+        "c": "ইউরিক এসিড",
+        "d": "অ্যামোনিয়া"
+      },
+      "answer": "a",
+      "explanation": "মানুষের নাইট্রোজেনঘটিত রেচন বর্জ্যের মধ্যে ইউরিয়া সর্বাধিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "মানুষের নাইট্রোজেনঘটিত রেচন বর্জ্যের মধ্যে সর্বাধিক পরিমাণে থাকে → ইউরিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_71",
+      "type": "single",
+      "question": "যকৃতে অ্যামোনিয়া থেকে ইউরিয়া তৈরিতে কোন এনজাইম প্রয়োজন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরিয়েজ",
+        "b": "ডিকার্বক্সিলেজ",
+        "c": "ট্রান্সঅ্যামাইনেজ",
+        "d": "ডিঅ্যামাইনেজ"
+      },
+      "answer": "d",
+      "explanation": "যকৃতে অ্যামোনিয়া থেকে ইউরিয়া তৈরিতে ডিঅ্যামাইনেজ এনজাইম প্রয়োজন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "যকৃতে অ্যামোনিয়া থেকে ইউরিয়া তৈরিতে প্রয়োজন হয় → ডিঅ্যামাইনেজ এনজাইম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_72",
+      "type": "single",
+      "question": "ইউরিয়া তৈরির চক্রের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রেবস চক্র",
+        "b": "অরনিথিন চক্র",
+        "c": "কোরি চক্র",
+        "d": "ক্যালভিন চক্র"
+      },
+      "answer": "b",
+      "explanation": "ইউরিয়া তৈরির চক্রের নাম অরনিথিন চক্র।",
+      "exam_tags": [
+        "MAT: 24-25",
+        "MAT: 15-16",
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "ইউরিয়া তৈরির চক্রের নাম → অরনিথিন চক্র। [MAT: 24-25; MAT: 15-16; DAT: 19-20]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_73",
+      "type": "single",
+      "question": "পিউরিন বিপাকের শেষ পরিণতি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরিয়া",
+        "b": "ইউরিক এসিড",
+        "c": "অ্যামোনিয়া",
+        "d": "ক্রিয়েটিনিন"
+      },
+      "answer": "b",
+      "explanation": "পিউরিন বিপাকের শেষ পরিণতি ইউরিক এসিড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "পিউরিন বিপাকের শেষ পরিণতি → ইউরিক এসিড।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_74",
+      "type": "multiple_completion",
+      "question": "মূত্র তৈরির ধাপ হলো—",
+      "statements": [
+        "i. অতিসূক্ষ্ম পরিস্রাবণ",
+        "ii. ডিঅ্যামিনেশন",
+        "iii. সক্রিয় ক্ষরণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মূত্র তৈরির ধাপ ৩টি: অতিসূক্ষ্ম পরিস্রাবণ, টিউবিউলার পুনঃশোষণ ও সক্রিয় ক্ষরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "মূত্র তৈরির ধাপ ৩টি (অতিসূক্ষ্ম পরিস্রাবণ, টিউবিউলার পুনঃশোষণ, সক্রিয় ক্ষরণ)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_75",
+      "type": "single",
+      "question": "অতিসূক্ষ্ম পরিস্রাবণ নেফ্রনের কোথায় ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হেনলির লুপে",
+        "b": "নিকটবর্তী প্যাঁচানো নালিকায়",
+        "c": "গ্লোমেরুলাসে",
+        "d": "সংগ্রাহী নালিতে"
+      },
+      "answer": "c",
+      "explanation": "অতিসূক্ষ্ম পরিস্রাবণ গ্লোমেরুলাসে ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "অতিসূক্ষ্ম পরিস্রাবণ ঘটে → গ্লোমেরুলাসে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_76",
+      "type": "single",
+      "question": "প্রাথমিক মূত্র কোথায় জমা থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেজর ক্যালিক্সে",
+        "b": "ডাক্ট অব বেলিনিতে",
+        "c": "ক্যাপসুলার স্পেসে",
+        "d": "হেনলির লুপে"
+      },
+      "answer": "c",
+      "explanation": "প্রাথমিক মূত্র বোম্যানস ক্যাপসুলের ক্যাপসুলার স্পেসে জমা থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "প্রাথমিক মূত্র জমা থাকে → ক্যাপসুলার স্পেসে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_77",
+      "type": "single",
+      "question": "আল্ট্রাফিল্ট্রেশন সংঘটনে কোন চাপ প্রয়োগ হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইড্রোস্ট্যাটিক চাপ",
+        "b": "ইন্ট্রাপ্লুরাল চাপ",
+        "c": "অভিস্রবণ চাপ",
+        "d": "টার্গর চাপ"
+      },
+      "answer": "a",
+      "explanation": "আল্ট্রাফিল্ট্রেশন সংঘটনে হাইড্রোস্ট্যাটিক চাপ প্রয়োগ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "আল্ট্রাফিল্ট্রেশন সংগঠনে প্রয়োগকৃত চাপ → হাইড্রোস্ট্যাটিক চাপ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_78",
+      "type": "single",
+      "question": "রক্তের আল্ট্রাফিল্ট্রেশন ঘটে কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিকটবর্তী প্যাঁচানো নালিকায়",
+        "b": "হেনলির লুপে",
+        "c": "রেনাল করপাসলে",
+        "d": "সংগ্রাহী নালিতে"
+      },
+      "answer": "c",
+      "explanation": "রক্তের আল্ট্রাফিল্ট্রেশন রেনাল করপাসলে ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "রক্তের আল্ট্রাফিল্ট্রেশন ঘটে → রেনাল করপাসলে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_79",
+      "type": "single",
+      "question": "বোম্যানস ক্যাপসুলে প্রবেশকৃত ফ্লুইডকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Dialysate",
+        "b": "Ultrafiltrate",
+        "c": "Tissue fluid",
+        "d": "Lymph"
+      },
+      "answer": "b",
+      "explanation": "বোম্যানস ক্যাপসুলে প্রবেশকৃত ফ্লুইডকে Ultrafiltrate বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "বোম্যান্স ক্যাপসুলে প্রবেশকৃত ফ্লুইড → Ultrafiltrate।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_80",
+      "type": "single",
+      "question": "গ্লোমেরুলার ফিলট্রেট পরিস্রাবণে বিশেষ ভূমিকা রাখে কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অস্টিওক্লাস্ট কোষ",
+        "b": "পোডোসাইট কোষ",
+        "c": "প্যারাইটাল কোষ",
+        "d": "কুপফার কোষ"
+      },
+      "answer": "b",
+      "explanation": "গ্লোমেরুলার ফিলট্রেট পরিস্রাবণে পোডোসাইট কোষ বিশেষ ভূমিকা রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "গ্লোমেরুলার ফিলট্রেট পরিস্রাবণে বিশেষ ভূমিকা রাখে → পোডোসাইট কোষ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_81",
+      "type": "single",
+      "question": "নেফ্রনের কোন অংশে অধিকাংশ (প্রায় ৬০%) পানির পুনঃশোষণ ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেনাল পেলভিসে",
+        "b": "বোম্যানস ক্যাপসুলে",
+        "c": "গ্লোমেরুলাসে",
+        "d": "নিকটবর্তী প্যাঁচানো নালিকায়"
+      },
+      "answer": "d",
+      "explanation": "অধিকাংশ পানির (60%) পুনঃশোষণ ঘটে নিকটবর্তী প্যাঁচানো নালিকায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "অধিকাংশ পানি পুনঃশোষণ ঘটে → নিকটবর্তী প্যাঁচানো নালিকায় (60%)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_82",
+      "type": "multiple_completion",
+      "question": "হেনলির লুপে পুনঃশোষিত হয়—",
+      "statements": [
+        "i. Na⁺ ও Cl⁻",
+        "ii. Ca²⁺ ও Mg²⁺",
+        "iii. গ্লুকোজ ও অ্যামাইনো অ্যাসিড"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "হেনলির লুপে Na⁺, K⁺, Ca²⁺, Mg²⁺, Cl⁻ ও ৭০% পানি পুনঃশোষিত হয়; গ্লুকোজ ও অ্যামাইনো অ্যাসিড পুনঃশোষিত হয় নিকটবর্তী প্যাঁচানো নালিকায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "হেনলির লুপে অভিস্রবণ প্রক্রিয়ায় পুনঃশোষিত হয় → Na⁺, K⁺, Ca²⁺, Mg²⁺, Cl⁻ ও ৭০% পানি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_83",
+      "type": "single",
+      "question": "নিকটবর্তী প্যাঁচানো নালিকায় গ্লোমেরুলার ফিল্ট্রেটের শতকরা কত ভাগ পুনঃশোষিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪০%",
+        "b": "৭০%",
+        "c": "৮০%",
+        "d": "৬০%"
+      },
+      "answer": "d",
+      "explanation": "নিকটবর্তী প্যাঁচানো নালিকায় গ্লোমেরুলার ফিল্ট্রেটের ৬০% (পানি, লবণ, শর্করা, ইউরিয়া, ইউরিক এসিড) পুনঃশোষিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "নিকটবর্তী প্যাঁচানো নালিকায় পুনঃশোষণ ঘটে → গ্লোমেরুলার ফিল্ট্রেটের ৬০% (পানি, লবণ, শর্করা, ইউরিয়া, ইউরিক এসিড)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_84",
+      "type": "single",
+      "question": "কোন হরমোনের প্রভাবে পানির পুনঃশোষণ বেশি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থাইরক্সিন",
+        "b": "ANP",
+        "c": "ইনসুলিন",
+        "d": "ADH"
+      },
+      "answer": "d",
+      "explanation": "ADH-এর প্রভাবে পানির পুনঃশোষণ বেশি হয়।",
+      "exam_tags": [
+        "DAT: 09-10"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "পানির পুনঃশোষণ বেশি হয় → ADH-এর প্রভাবে। [DAT: 09-10]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_85",
+      "type": "multiple_completion",
+      "question": "নিকটবর্তী প্যাঁচানো নালিকা কর্তৃক ক্ষরিত হয়—",
+      "statements": [
+        "i. ক্রিয়েটিনিন",
+        "ii. গ্লুকোজ",
+        "iii. পেনিসিলিন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "নিকটবর্তী প্যাঁচানো নালিকা ক্রিয়েটিনিন, হিপপিউরিক এসিড, রঞ্জক, পেনিসিলিন ও NH₃ ক্ষরণ করে; গ্লুকোজ এখানে পুনঃশোষিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "নিকটবর্তী প্যাঁচানো নালিকা কর্তৃক ক্ষরণ হয় → ক্রিয়েটিনিন, হিপপিউরিক এসিড, রঞ্জক, পেনিসিলিন, NH₃।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_86",
+      "type": "single",
+      "question": "সক্রিয় ক্ষরণ নেফ্রনের কোন অংশে সংঘটিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্লোমেরুলাসে",
+        "b": "প্রক্সিমাল প্যাঁচানো নালিকায়",
+        "c": "বোম্যানস ক্যাপসুলে",
+        "d": "হেনলির লুপে"
+      },
+      "answer": "b",
+      "explanation": "সক্রিয় ক্ষরণ প্রক্সিমাল প্যাঁচানো নালিকায় সংঘটিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "সক্রিয় ক্ষরণ সংঘটিত হয় → প্রক্সিমাল প্যাঁচানো নালিকায়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_87",
+      "type": "single",
+      "question": "প্রক্সিমাল প্যাঁচানো নালিকা কর্তৃক কোন পদার্থের সক্রিয় ক্ষরণ হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্লুকোজ ও অ্যামাইনো অ্যাসিড",
+        "b": "প্রোটিন ও লিপিড",
+        "c": "ক্রিয়েটিনিন ও সামান্য ইউরিয়া",
+        "d": "গ্লুকোজ ও সামান্য প্রোটিন"
+      },
+      "answer": "c",
+      "explanation": "প্রক্সিমাল প্যাঁচানো নালিকা কর্তৃক ক্রিয়েটিনিন ও সামান্য ইউরিয়ার সক্রিয় ক্ষরণ হয়।",
+      "exam_tags": [
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "প্রক্সিমাল প্যাঁচানো নালিকা কর্তৃক সক্রিয় ক্ষরণ হয় → ক্রিয়েটিনিন ও সামান্য ইউরিয়ার। [DAT: 10-11]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_88",
+      "type": "multiple_completion",
+      "question": "দূরবর্তী প্যাঁচানো নালিকায় সক্রিয় ক্ষরণ হয়—",
+      "statements": [
+        "i. পটাশিয়াম আয়ন (K⁺)",
+        "ii. হাইড্রোজেন আয়ন (H⁺)",
+        "iii. অ্যামোনিয়াম আয়ন (NH₄⁺)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "দূরবর্তী প্যাঁচানো নালিকায় K⁺, H⁺, NH₄⁺ ইত্যাদি আয়নের সক্রিয় ক্ষরণ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "দূরবর্তী প্যাঁচানো নালিকায় সক্রিয় ক্ষরণ হয় → পটাশিয়াম আয়ন (K⁺), হাইড্রোজেন আয়ন (H⁺), অ্যামোনিয়াম আয়ন (NH₄⁺) ইত্যাদি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_89",
+      "type": "single",
+      "question": "গ্লুকোজ ও অ্যামাইনো অ্যাসিডের পুনঃশোষণ ঘটে নেফ্রনের কোন অংশে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দূরবর্তী প্যাঁচানো নালিকায়",
+        "b": "হেনলির লুপে",
+        "c": "সংগ্রাহী নালিতে",
+        "d": "নিকটবর্তী প্যাঁচানো নালিকায়"
+      },
+      "answer": "d",
+      "explanation": "গ্লুকোজ ও অ্যামাইনো অ্যাসিডের পুনঃশোষণ নিকটবর্তী প্যাঁচানো নালিকায় ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "গ্লুকোজ ও অ্যামাইনো অ্যাসিডের পুনঃশোষণ ঘটে নেফ্রনের → নিকটবর্তী প্যাঁচানো নালিকায়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_90",
+      "type": "single",
+      "question": "দেহের সমস্ত রক্ত ছাঁকনের জন্য একবার বৃক্ক অতিক্রম করতে কত সময় লাগে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮-১০ মিনিট",
+        "b": "৪-৫ ঘণ্টা",
+        "c": "৪-৫ মিনিট",
+        "d": "১-২ মিনিট"
+      },
+      "answer": "c",
+      "explanation": "দেহের সমস্ত রক্ত ৪-৫ মিনিটে একবার বৃক্ক অতিক্রম করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "দেহের সমস্ত রক্ত ছাঁকনের জন্য একবার বৃক্ক অতিক্রম করে → ৪-৫ মিনিটে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_91",
+      "type": "single",
+      "question": "সংগ্রাহী নালিতে প্রধানত কী পুনঃশোষিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পানি",
+        "b": "গ্লুকোজ",
+        "c": "প্রোটিন",
+        "d": "অ্যামাইনো অ্যাসিড"
+      },
+      "answer": "a",
+      "explanation": "সংগ্রাহী নালিতে প্রধানত পানি এবং অল্প পরিমাণ Cl⁻, Na⁺ ও ইউরিয়া পুনঃশোষিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "সংগ্রাহী নালিতে পুনঃশোষণ হয় → প্রধানত পানি ও অল্প পরিমাণ Cl⁻, Na⁺ ও ইউরিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_92",
+      "type": "multiple_completion",
+      "question": "মূত্র হলো—",
+      "statements": [
+        "i. খড় বর্ণের পদার্থ",
+        "ii. অম্লধর্মী পদার্থ",
+        "iii. ক্ষারধর্মী পদার্থ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "মূত্র খড় বর্ণের, অম্লধর্মী পদার্থ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "মূত্র → খড় বর্ণের, অম্লধর্মী পদার্থ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_93",
+      "type": "multiple_completion",
+      "question": "মূত্রবর্ধক বা ডাইইউরেটিক হিসেবে কাজ করে—",
+      "statements": [
+        "i. ADH হরমোন",
+        "ii. চা",
+        "iii. কফি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "পানি, লবণাক্ত খাবার, চা ও কফি মূত্রবর্ধক (ডাইইউরেটিক)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "মূত্রবর্ধক/ডাইইউরেটিক → পানি, লবণাক্ত খাবার, চা, কফি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_94",
+      "type": "single",
+      "question": "দৈনিক স্বাভাবিকের চেয়ে ২.৫ লিটার অতিরিক্ত মূত্র উৎপাদিত হলে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পলিইউরিয়া",
+        "b": "অলিগোরিয়া",
+        "c": "অ্যানুরিয়া",
+        "d": "গ্লাইকোসুরিয়া"
+      },
+      "answer": "a",
+      "explanation": "দৈনিক স্বাভাবিকের চেয়ে ২.৫ লিটার অতিরিক্ত মূত্র উৎপাদনকে পলিইউরিয়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "দৈনিক স্বাভাবিকের চেয়ে ২.৫ লিটার অতিরিক্ত মূত্র উৎপাদিত হলে তাকে বলে → পলিইউরিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_95",
+      "type": "single",
+      "question": "অলিগোরিয়াতে দৈনিক মূত্রের পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "< ১০০ মিলি",
+        "b": "< ৮০০ মিলি",
+        "c": "< ২০০ মিলি",
+        "d": "< ৪০০ মিলি"
+      },
+      "answer": "d",
+      "explanation": "অলিগোরিয়াতে দৈনিক মূত্রের পরিমাণ ৪০০ মিলির কম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "অলিগোরিয়াতে মূত্রের পরিমাণ দৈনিক → < ৪০০ মিলি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_96",
+      "type": "single",
+      "question": "দৈনিক মূত্রের পরিমাণ ১০০ মিলির কম হলে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অলিগোরিয়া",
+        "b": "পলিইউরিয়া",
+        "c": "অ্যানুরিয়া",
+        "d": "হেমাচুরিয়া"
+      },
+      "answer": "c",
+      "explanation": "অ্যানুরিয়াতে দৈনিক মূত্রের পরিমাণ ১০০ মিলির কম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "অ্যানুরিয়াতে মূত্রের পরিমাণ দৈনিক → < ১০০ মিলি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_97",
+      "type": "single",
+      "question": "মূত্রের রঙ হালকা হলুদ হয় কোনটির উপস্থিতির কারণে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরিনোড",
+        "b": "বিলিভারডিন",
+        "c": "ক্রিয়েটিনিন",
+        "d": "ইউরোক্রোম"
+      },
+      "answer": "d",
+      "explanation": "ইউরোক্রোম থাকায় মূত্রের রঙ হালকা হলুদ হয়।",
+      "exam_tags": [
+        "MAT: 14-15",
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "মূত্রের রঙ হালকা হলুদ → ইউরোক্রোম থাকায়। [MAT: 14-15; DAT: 16-17]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_98",
+      "type": "single",
+      "question": "মূত্রের pH কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬.০",
+        "b": "৭.৪",
+        "c": "৮.৫",
+        "d": "৩.৫"
+      },
+      "answer": "a",
+      "explanation": "মূত্রের pH ৬.০ (অন্য পাঠ্যবইয়ে ৪.৫-৮.০ বা ৫-৬.৫ উল্লেখ আছে)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "মূত্রের pH → ৬.০ [৪.৫-৮.০ (আজমল স্যার)/ ৫-৬.৫ (আলীম স্যার)]।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_99",
+      "type": "single",
+      "question": "মূত্রের আপেক্ষিক গুরুত্ব কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১.০৫০-১.০৬০",
+        "b": "০.৯০০-০.৯৫০",
+        "c": "১.০০৮-১.০৩০",
+        "d": "১.১০০-১.২০০"
+      },
+      "answer": "c",
+      "explanation": "মূত্রের আপেক্ষিক গুরুত্ব ১.০০৮-১.০৩০।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "মূত্রের আপেক্ষিক গুরুত্ব → ১.০০৮-১.০৩০।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_100",
+      "type": "single",
+      "question": "মূত্র দুর্গন্ধযুক্ত হয় কোন পদার্থের উপস্থিতির জন্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরোক্রোম",
+        "b": "ক্রিয়েটিনিন",
+        "c": "হিপপিউরিক এসিড",
+        "d": "ইউরিনোড"
+      },
+      "answer": "d",
+      "explanation": "ইউরিনোড (C₆H₈O)-এর উপস্থিতির জন্য মূত্র দুর্গন্ধযুক্ত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "ইউরিনোড (C₆H₈O)-এর উপস্থিতির জন্য → মূত্র দুর্গন্ধযুক্ত হয়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_101",
+      "type": "single",
+      "question": "বহুমূত্র বা মধুমেহ (ডায়াবেটিস) রোগ হয় কোন হরমোনের অভাবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইনসুলিন",
+        "b": "গ্লুকাগন",
+        "c": "থাইরক্সিন",
+        "d": "অ্যালডোস্টেরন"
+      },
+      "answer": "a",
+      "explanation": "ইনসুলিনের অভাবে বহুমূত্র বা মধুমেহ (ডায়াবেটিস) রোগ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "বহুমূত্র বা মধুমেহ (ডায়াবেটিস) রোগ হয় → ইনসুলিনের অভাবে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_102",
+      "type": "single",
+      "question": "কোন রোগে প্রস্রাবের হার ও মাত্রা উভয়ই বেড়ে যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বহুমূত্র রোগে",
+        "b": "অ্যাজোটিমিয়ায়",
+        "c": "হেমাচুরিয়ায়",
+        "d": "ইউরেমিয়ায়"
+      },
+      "answer": "a",
+      "explanation": "বহুমূত্র রোগে প্রস্রাবের হার ও মাত্রা উভয়ই বেড়ে যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "প্রস্রাবের হার ও মাত্রা উভয়ই বেড়ে যায় → বহুমূত্র রোগে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_103",
+      "type": "single",
+      "question": "মূত্রে ইউরিয়া, ইউরিক এসিড ও ক্রিয়েটিনিনের শতকরা হার যথাক্রমে—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "০.০৫%, ২%, ০.০৭%",
+        "b": "২%, ০.০৫%, ০.০৭%",
+        "c": "২%, ০.০৭%, ০.০৫%",
+        "d": "০.০৭%, ০.০৫%, ২%"
+      },
+      "answer": "b",
+      "explanation": "মূত্রে ইউরিয়া ২%, ইউরিক এসিড ০.০৫% ও ক্রিয়েটিনিন ০.০৭% থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "মূত্রে ইউরিয়া, ইউরিক এসিড, ক্রিয়েটিনিনের শতকরা হার যথাক্রমে → ২%, ০.০৫%, ০.০৭%।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_104",
+      "type": "single",
+      "question": "রেচন বর্জ্যে ইউরিয়ার আধিক্য থাকাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরিকোটেলিজম",
+        "b": "অ্যামোনোটেলিজম",
+        "c": "ইউরিওটেলিজম",
+        "d": "অ্যাজোটিমিয়া"
+      },
+      "answer": "c",
+      "explanation": "রেচনে ইউরিয়ার আধিক্য থাকাকে ইউরিওটেলিজম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "রেচনে ইউরিয়ার আধিক্য থাকাকে বলে → ইউরিওটেলিজম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_105",
+      "type": "single",
+      "question": "মূত্রে গ্লুকোজের উপস্থিতিকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হেমাচুরিয়া",
+        "b": "হাইপার ইউরিকোসুরিয়া",
+        "c": "পলিইউরিয়া",
+        "d": "গ্লাইকোসুরিয়া"
+      },
+      "answer": "d",
+      "explanation": "মূত্রে গ্লুকোজের উপস্থিতিকে গ্লাইকোসুরিয়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "মূত্রে গ্লুকোজের উপস্থিতিকে বলে → গ্লাইকোসুরিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_106",
+      "type": "single",
+      "question": "মূত্রে রক্তের উপস্থিতিকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হেমাচুরিয়া",
+        "b": "গ্লাইকোসুরিয়া",
+        "c": "ইউরেমিয়া",
+        "d": "অ্যাজোটিমিয়া"
+      },
+      "answer": "a",
+      "explanation": "মূত্রে রক্তের উপস্থিতিকে হেমাচুরিয়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "মূত্রে রক্তের উপস্থিতিকে বলে → হেমাচুরিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_107",
+      "type": "multiple_completion",
+      "question": "হেমাচুরিয়া হয়—",
+      "statements": [
+        "i. বৃক্কে প্রদাহ হলে",
+        "ii. ইনসুলিনের অভাব হলে",
+        "iii. বৃক্কে আঘাত পেলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "বৃক্কে প্রদাহ, প্রস্টেট প্রদাহ ও বৃক্কে আঘাত রোগে হেমাচুরিয়া হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "বৃক্কে প্রদাহ, প্রস্টেট প্রদাহ, বৃক্কে আঘাত রোগে → হেমাচুরিয়া হয়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_108",
+      "type": "single",
+      "question": "মূত্র দেহ থেকে নিষ্কাশিত হয় কীভাবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডেট্রুসর পেশির প্রসারণ এবং স্ফিংক্টার পেশির সংকোচনে",
+        "b": "ডেট্রুসর পেশির সংকোচন এবং স্ফিংক্টার পেশির প্রসারণে",
+        "c": "ডেট্রুসর ও স্ফিংক্টার উভয় পেশির সংকোচনে",
+        "d": "ডেট্রুসর ও স্ফিংক্টার উভয় পেশির প্রসারণে"
+      },
+      "answer": "b",
+      "explanation": "মূত্রথলির ডেট্রুসর পেশির সংকোচন এবং স্ফিংক্টার পেশির প্রসারণে মূত্র দেহ থেকে নিষ্কাশিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "মূত্র দেহ থেকে নিষ্কাশিত হয় → মূত্রথলির ডেট্রুসর পেশির সংকোচন এবং স্ফিংক্টার পেশির প্রসারণে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_109",
+      "type": "single",
+      "question": "একজন সুস্থ মানুষ দৈনিক কতবার মূত্র ত্যাগ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২-৩ বার",
+        "b": "১২-১৪ বার",
+        "c": "৬-৮ বার",
+        "d": "১৬-১৮ বার"
+      },
+      "answer": "c",
+      "explanation": "একজন সুস্থ মানুষ দৈনিক ৬-৮ বার মূত্র ত্যাগ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "একজন সুস্থ মানুষ দৈনিক মূত্র ত্যাগ করে → ৬-৮ বার।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_110",
+      "type": "single",
+      "question": "ইউরিক এসিড তৈরি হয় কোনটির বিপাকের ফলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাইরিমিডিন",
+        "b": "ফ্যাটি এসিড",
+        "c": "গ্লুকোজ",
+        "d": "পিউরিন"
+      },
+      "answer": "d",
+      "explanation": "পিউরিন বিপাকের ফলে ইউরিক এসিড তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "ইউরিক এসিড তৈরি হয় → পিউরিন বিপাকের ফলে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_111",
+      "type": "single",
+      "question": "বৃক্কের সুস্থতা নির্ণয়ের পরীক্ষা কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রিয়েটিনিন ক্লিয়ারেন্স পরীক্ষা",
+        "b": "গ্লুকোজ টলারেন্স পরীক্ষা",
+        "c": "লিপিড প্রোফাইল পরীক্ষা",
+        "d": "বিলিরুবিন পরীক্ষা"
+      },
+      "answer": "a",
+      "explanation": "ক্রিয়েটিনিন ক্লিয়ারেন্স পরীক্ষার মাধ্যমে বৃক্কের সুস্থতা নির্ণয় করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "বৃক্কের সুস্থতা নির্ণয়ের পরীক্ষা → ক্রিয়েটিনিন ক্লিয়ারেন্স পরীক্ষা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_112",
+      "type": "single",
+      "question": "রক্তে রেচন বর্জ্য বৃদ্ধি পাওয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরেমিয়া",
+        "b": "অ্যাজোটিমিয়া",
+        "c": "হেমাচুরিয়া",
+        "d": "গ্লাইকোসুরিয়া"
+      },
+      "answer": "b",
+      "explanation": "রক্তে রেচন বর্জ্য বৃদ্ধি পাওয়াকে অ্যাজোটিমিয়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "রক্তে রেচন বর্জ্য বৃদ্ধি পাওয়াকে বলে → অ্যাজোটিমিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_113",
+      "type": "single",
+      "question": "রক্তে রেচন বর্জ্যের বৃদ্ধির জন্য মানবদেহে অনুভূত অসুস্থতাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাজোটিমিয়া",
+        "b": "অ্যানুরিয়া",
+        "c": "ইউরেমিয়া",
+        "d": "হাইপার ইউরিকোসুরিয়া"
+      },
+      "answer": "c",
+      "explanation": "রক্তে রেচন বর্জ্যের বৃদ্ধির জন্য অনুভূত অসুস্থতাকে ইউরেমিয়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "রক্তে রেচন বর্জ্যের বৃদ্ধির জন্য মানবদেহে অনুভূত অসুস্থতাকে বলে → ইউরেমিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_114",
+      "type": "multiple_completion",
+      "question": "বৃক্কের পাথর তৈরি হয়—",
+      "statements": [
+        "i. ক্যালসিয়াম অক্সালেট থেকে",
+        "ii. ক্যালসিয়াম ফসফেট থেকে",
+        "iii. ইউরিক এসিড থেকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ইউরিক এসিড, ক্যালসিয়াম অক্সালেট ও ক্যালসিয়াম ফসফেট থেকে বৃক্কের পাথর তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "বৃক্কের পাথর তৈরি হয় → ইউরিক এসিড (আজমল স্যার), ক্যালসিয়াম অক্সালেট, ক্যালসিয়াম ফসফেট, ইউরিক এসিড (মাজেদা ম্যাডাম) থেকে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_115",
+      "type": "multiple_completion",
+      "question": "ইউরিক এসিড সঞ্চিত হয়ে পাথর তৈরি করে—",
+      "statements": [
+        "i. বৃক্কে",
+        "ii. পিত্তথলিতে",
+        "iii. মূত্রথলিতে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ইউরিক এসিড বৃক্ক, রেচননালি ও মূত্রথলিতে সঞ্চিত হয়ে পাথর তৈরি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 72,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "ইউরিক এসিড পাথর তৈরি করে → বৃক্ক, রেচননালি, মূত্রথলিতে সঞ্চিত হয়ে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_116",
+      "type": "single",
+      "question": "কোন অবস্থায় মূত্র বৃক্ক হতে মূত্রথলিতে পৌঁছাতে পারে না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পলিইউরিয়া হলে",
+        "b": "গ্লাইকোসুরিয়া হলে",
+        "c": "ADH ক্ষরণ বাড়লে",
+        "d": "বৃক্কে পাথর হলে"
+      },
+      "answer": "d",
+      "explanation": "বৃক্কে পাথর হলে মূত্র বৃক্ক হতে মূত্রথলিতে পৌঁছাতে পারে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "মূত্র বৃক্ক হতে মূত্রথলিতে পৌঁছাতে পারে না → বৃক্কে পাথর হলে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_117",
+      "type": "single",
+      "question": "ক্রিয়েটিন তৈরির বিক্রিয়ার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রান্সঅ্যামিনেশন",
+        "b": "ডিঅ্যামিনেশন",
+        "c": "ডিকার্বক্সিলেশন",
+        "d": "গ্লুকোনিওজেনেসিস"
+      },
+      "answer": "a",
+      "explanation": "ট্রান্সঅ্যামিনেশন বিক্রিয়ায় ক্রিয়েটিন তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "ক্রিয়েটিন তৈরির বিক্রিয়ার নাম → ট্রান্সঅ্যামিনেশন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_118",
+      "type": "single",
+      "question": "বৃক্কের রোগ নির্ণয়ের নির্দেশক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরোক্রোম",
+        "b": "ক্রিয়েটিনিন",
+        "c": "ইউরিনোড",
+        "d": "হিপপিউরিক এসিড"
+      },
+      "answer": "b",
+      "explanation": "ক্রিয়েটিনিন বৃক্কের রোগ নির্ণয়ের নির্দেশক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "বৃক্কের রোগ নির্ণয়ের নির্দেশক → ক্রিয়েটিনিন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_119",
+      "type": "single",
+      "question": "পুরুষের রক্তে ক্রিয়েটিনিনের স্বাভাবিক মাত্রা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1.5-2.5 mg/dl",
+        "b": "3.5-5.0 mg/dl",
+        "c": "0.6-1.2 mg/dl",
+        "d": "0.1-0.3 mg/dl"
+      },
+      "answer": "c",
+      "explanation": "রক্তে ক্রিয়েটিনিনের স্বাভাবিক মাত্রা পুরুষের 0.6-1.2 mg/dl, মহিলাদের 0.5-1.1 mg/dl।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "রক্তে ক্রিয়েটিনিন এর স্বাভাবিক মাত্রা → পুরুষের 0.6-1.2 mg/dl, মহিলাদের 0.5-1.1 mg/dl",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_120",
+      "type": "single",
+      "question": "অসমোরেগুলেশনের প্রধান অঙ্গ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ত্বক",
+        "b": "ফুসফুস",
+        "c": "যকৃত",
+        "d": "বৃক্ক"
+      },
+      "answer": "d",
+      "explanation": "অসমোরেগুলেশনের প্রধান অঙ্গ বৃক্ক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "অসমোরেগুলেশনের প্রধান অঙ্গ → বৃক্ক।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_121",
+      "type": "single",
+      "question": "অসমোরিসেপ্টর কোথায় উপস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইপোথ্যালামাসে",
+        "b": "পিটুইটারি গ্রন্থিতে",
+        "c": "অ্যাড্রেনাল কর্টেক্সে",
+        "d": "থাইরয়েড গ্রন্থিতে"
+      },
+      "answer": "a",
+      "explanation": "অসমোরিসেপ্টর হাইপোথ্যালামাসে উপস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "অসমোরিসেপ্টর উপস্থিত → হাইপোথ্যালামাসে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_122",
+      "type": "single",
+      "question": "দেহের বহিঃকোষীয় তরলের আয়তন ঠিক রাখে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পটাশিয়াম",
+        "b": "সোডিয়াম",
+        "c": "ক্যালসিয়াম",
+        "d": "ম্যাগনেসিয়াম"
+      },
+      "answer": "b",
+      "explanation": "সোডিয়াম দেহের বহিঃকোষীয় তরলের আয়তন ঠিক রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "দেহের বহিঃকোষীয় তরলের আয়তন ঠিক রাখে → সোডিয়াম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_123",
+      "type": "single",
+      "question": "কোনটির উচ্চমাত্রা হৃদযন্ত্রের ক্রিয়াকে বন্ধ করে দেয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোডিয়াম আয়ন",
+        "b": "ক্লোরাইড আয়ন",
+        "c": "পটাশিয়াম আয়ন",
+        "d": "বাইকার্বনেট আয়ন"
+      },
+      "answer": "c",
+      "explanation": "পটাশিয়াম আয়নের উচ্চমাত্রা হৃদযন্ত্রের ক্রিয়াকে বন্ধ করে দেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "হৃদযন্ত্রের ক্রিয়াকে বন্ধ করে দেয় → পটাশিয়াম আয়নের উচ্চমাত্রা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_124",
+      "type": "multiple_completion",
+      "question": "দীর্ঘস্থায়ী বৃক্ক বিকলের সমাধান—",
+      "statements": [
+        "i. ডায়ালাইসিস",
+        "ii. বৃক্ক প্রতিস্থাপন",
+        "iii. হেপারিন প্রয়োগ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "দীর্ঘস্থায়ী বৃক্ক বিকলের সমাধান ডায়ালাইসিস অথবা বৃক্ক প্রতিস্থাপন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "দীর্ঘস্থায়ী বৃক্ক বিকলের সমাধান → ডায়ালাইসিস অথবা বৃক্ক প্রতিস্থাপন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_125",
+      "type": "single",
+      "question": "৪৮ ঘণ্টার মধ্যে বৃক্ক দেহের বর্জ্য পদার্থ অপসারণে অক্ষম হয়ে পড়লে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দীর্ঘস্থায়ী বিকল",
+        "b": "অ্যাজোটিমিয়া",
+        "c": "ইউরেমিয়া",
+        "d": "তাৎক্ষণিক বিকল"
+      },
+      "answer": "d",
+      "explanation": "৪৮ ঘণ্টার মধ্যে বৃক্ক বর্জ্য অপসারণে অক্ষম হলে তাকে তাৎক্ষণিক বিকল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "৪৮ ঘন্টার মধ্যে বৃক্ক দেহের বর্জ্য পদার্থ অপসারণে অক্ষম হয়ে পড়লে তাকে বলে → তাৎক্ষণিক বিকল।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_126",
+      "type": "multiple_completion",
+      "question": "বৃক্ক বিকলের প্রধান কারণ—",
+      "statements": [
+        "i. নিম্ন রক্তচাপ",
+        "ii. ডায়াবেটিস",
+        "iii. উচ্চ রক্তচাপ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "বৃক্ক বিকলের প্রধান কারণ ডায়াবেটিস ও উচ্চ রক্তচাপ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "বৃক্ক বিকলের প্রধান কারণ → ডায়াবেটিস, উচ্চ রক্তচাপ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_127",
+      "type": "single",
+      "question": "ডায়ালাইসিস কয় ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ ধরনের",
+        "b": "৩ ধরনের",
+        "c": "৪ ধরনের",
+        "d": "৫ ধরনের"
+      },
+      "answer": "a",
+      "explanation": "ডায়ালাইসিস ২ ধরনের: হিমোডায়ালাইসিস ও পেরিটোনিয়াল ডায়ালাইসিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "ডায়ালাইসিস ২ ধরনের → হিমোডায়ালাইসিস, পেরিটোনিয়াল ডায়ালাইসিস।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_128",
+      "type": "single",
+      "question": "ডায়ালাইসিসের সময় রক্ত জমাট বাঁধা ঠেকাতে কোনটি ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভিটামিন K",
+        "b": "হেপারিন",
+        "c": "থ্রম্বিন",
+        "d": "ফাইব্রিনোজেন"
+      },
+      "answer": "b",
+      "explanation": "ডায়ালাইসিসের সময় রক্ত জমাট বাঁধা ঠেকাতে হেপারিন ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "ডায়ালাইসিসের সময় রক্ত জমাট বাধা ঠেকাতে ব্যবহার করা হয় → হেপারিন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_129",
+      "type": "single",
+      "question": "বৃক্কে ক্রিয়েটিনিন ক্লিয়ারেন্স কত হলে ডায়ালাইসিসের প্রয়োজন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩০-৪০ সিসি/মিনিট",
+        "b": "৫০-৬০ সিসি/মিনিট",
+        "c": "১০-১২ সিসি/মিনিট",
+        "d": "৯০-১২০ সিসি/মিনিট"
+      },
+      "answer": "c",
+      "explanation": "ক্রিয়েটিনিন ক্লিয়ারেন্স ১০-১২ সিসি/মিনিট হলে ডায়ালাইসিস প্রয়োজন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "ডায়ালাইসিস এর প্রয়োজন → বৃক্কে ক্রিয়েটিনিন ক্লিয়ারেন্স ১০-১২ সিসি/মিনিট হলে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_130",
+      "type": "single",
+      "question": "প্রতি সপ্তাহে রোগীকে কতবার হিমোডায়ালাইসিসের সম্মুখীন হতে হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ বার",
+        "b": "৫ বার",
+        "c": "৭ বার",
+        "d": "২ বার"
+      },
+      "answer": "d",
+      "explanation": "প্রতি সপ্তাহে রোগীকে ২ বার হিমোডায়ালাইসিসের সম্মুখীন হতে হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "প্রতি সপ্তাহে রোগীকে হিমোডায়ালাইসিসের সম্মুখীন হতে হয় → ২ বার।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_131",
+      "type": "single",
+      "question": "হিমোডায়ালাইসিস সম্পন্ন হতে কত সময় লাগে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪-৫ ঘন্টা",
+        "b": "১-২ ঘন্টা",
+        "c": "৮-১০ ঘন্টা",
+        "d": "১২-১৪ ঘন্টা"
+      },
+      "answer": "a",
+      "explanation": "হিমোডায়ালাইসিস সম্পন্ন হতে ৪-৫ ঘণ্টা সময় লাগে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "হিমোডায়ালাইসিস সম্পন্ন হতে সময় লাগে → ৪-৫ ঘন্টা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_132",
+      "type": "single",
+      "question": "হিমোডায়ালাইসিস টিউবগুলো যে দ্রবণে রাখা হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আল্ট্রাফিল্ট্রেট",
+        "b": "ডায়ালাইসেট",
+        "c": "গ্লোমেরুলার ফিল্ট্রেট",
+        "d": "প্লাজমা"
+      },
+      "answer": "b",
+      "explanation": "হিমোডায়ালাইসিস টিউবগুলো যে দ্রবণে রাখা হয় তাকে ডায়ালাইসেট বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "হিমোডায়ালাইসিস টিউবগুলো যে দ্রবণে রাখা হয় তাকে বলে → ডায়ালাইসেট।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_133",
+      "type": "multiple_completion",
+      "question": "ডায়ালাইসেটের উপাদান বা বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. সঠিক তাপমাত্রা",
+        "ii. সঠিক আয়নিক ভারসাম্য",
+        "iii. সঠিক pH ও বাফারিং ক্ষমতা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ডায়ালাইসেটে সঠিক তাপমাত্রা, সঠিক আয়নিক ভারসাম্য, অতিরিক্ত পুষ্টি (যেমন- গ্লুকোজ), সঠিক pH ও বাফারিং ক্ষমতা থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "ডায়ালাইসেটের উপাদান → সঠিক তাপমাত্রা, সঠিক আয়নিক ভারসাম্য, অতিরিক্ত পুষ্টি (যেমন- গ্লুকোজ), সঠিক pH ও বাফারিং ক্ষমতা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_134",
+      "type": "single",
+      "question": "উদরীয় গহ্বরে ডায়ালাইসিস ঝিল্লি হিসেবে কাজ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লুরা",
+        "b": "পেরিকার্ডিয়াম",
+        "c": "পেরিটোনিয়াম",
+        "d": "মেনিনজেস"
+      },
+      "answer": "c",
+      "explanation": "পেরিটোনিয়াল ডায়ালাইসিসে পেরিটোনিয়াম ডায়ালাইসিস ঝিল্লি হিসেবে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৩৪",
+        "raw_fact": "উদরীয় গহ্বরে ডায়ালাইসিস ঝিল্লি হিসেবে কাজ করে → পেরিটোনিয়াম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_135",
+      "type": "single",
+      "question": "পেরিটোনিয়াল ডায়ালাইসিসে দিনে কতবার ডায়ালাইসেট প্রতিস্থাপন করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ বার",
+        "b": "৮-১০ বার",
+        "c": "১২-১৪ বার",
+        "d": "৩-৪ বার"
+      },
+      "answer": "d",
+      "explanation": "পেরিটোনিয়াল ডায়ালাইসিসে দিনে ৩-৪ বার ডায়ালাইসেট প্রতিস্থাপন করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৩৫",
+        "raw_fact": "পেরিটোনিয়াল ডায়ালাইসিসে ডায়ালাইসেট দিনে প্রতিস্থাপন করা যায় → ৩-৪ বার।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_136",
+      "type": "single",
+      "question": "দাতার দেহ থেকে সংগ্রহের কত সময়ের মধ্যে বৃক্ক রোগীর দেহে স্থাপন করতে হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪৮ ঘণ্টার মধ্যে",
+        "b": "৬ ঘণ্টার মধ্যে",
+        "c": "৭২ ঘণ্টার মধ্যে",
+        "d": "৯৬ ঘণ্টার মধ্যে"
+      },
+      "answer": "a",
+      "explanation": "দাতার দেহ থেকে সংগ্রহের ৪৮ ঘণ্টার মধ্যে বৃক্ক রোগীর দেহে স্থাপন করতে হয়।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৩৬",
+        "raw_fact": "বৃক্ক রোগীর দেহে স্থাপন করতে হবে দাতার দেহ থেকে সংগ্রহের → ৪৮ ঘণ্টার মধ্যে। [MAT: 16-17]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_137",
+      "type": "single",
+      "question": "বিপুল পরিমাণ কম ঘন মূত্র উৎপাদন প্রক্রিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যান্টিডাইইউরেসিস",
+        "b": "ডাইইউরেসিস",
+        "c": "অলিগোরিয়া",
+        "d": "অ্যানুরিয়া"
+      },
+      "answer": "b",
+      "explanation": "বিপুল পরিমাণ কম ঘন মূত্র উৎপাদন প্রক্রিয়াকে ডাইইউরেসিস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৩৭",
+        "raw_fact": "বিপুল পরিমাণ কম ঘন মূত্র উৎপাদন প্রক্রিয়াকে বলে → ডাইইউরেসিস।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_138",
+      "type": "single",
+      "question": "সোডিয়াম-পটাসিয়াম পাম্প নিয়ন্ত্রিত হয় এবং মূত্রে সোডিয়াম আয়নের মাত্রা নিয়ন্ত্রিত হয় কোন হরমোন দ্বারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ADH",
+        "b": "এরিথ্রোপয়েটিন",
+        "c": "অ্যালডোস্টেরন",
+        "d": "অক্সিটোসিন"
+      },
+      "answer": "c",
+      "explanation": "অ্যালডোস্টেরন হরমোন সোডিয়াম-পটাসিয়াম পাম্প নিয়ন্ত্রণ করে, ঘামে কম সোডিয়াম ত্যাগকে উদ্দীপ্ত করে এবং মূত্রে সোডিয়াম আয়নের মাত্রা নিয়ন্ত্রণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৩৮",
+        "raw_fact": "সোডিয়াম-পটাসিয়াম পাম্প নিয়ন্ত্রিত/ ঘামে কম সোডিয়াম ত্যাগকে উদ্দীপ্ত করে/ মূত্রে সোডিয়াম আয়নের মাত্রা নিয়ন্ত্রণ করে → অ্যালডোস্টেরন হরমোন দ্বারা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_139",
+      "type": "single",
+      "question": "অ্যালডোস্টেরন কোথা থেকে ক্ষরিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাড্রেনাল মেডুলা",
+        "b": "পিটুইটারি গ্রন্থি",
+        "c": "হাইপোথ্যালামাস",
+        "d": "অ্যাড্রেনাল কর্টেক্স"
+      },
+      "answer": "d",
+      "explanation": "অ্যালডোস্টেরন অ্যাড্রেনাল কর্টেক্স থেকে ক্ষরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৩৯",
+        "raw_fact": "অ্যালডোস্টেরন ক্ষরিত হয় → অ্যাড্রেনাল কর্টেক্স থেকে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_140",
+      "type": "multiple_completion",
+      "question": "অ্যালডোস্টেরন হরমোন—",
+      "statements": [
+        "i. রক্তে Na⁺ ও K⁺ এর সমতা রক্ষা করে",
+        "ii. অ্যাড্রেনাল মেডুলা থেকে ক্ষরিত হয়",
+        "iii. মানবদেহের পানি ও লবণের মাত্রা নিয়ন্ত্রণ করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "অ্যালডোস্টেরন অ্যাড্রেনাল কর্টেক্স থেকে ক্ষরিত হয়ে রক্তে Na⁺ ও K⁺ এর সমতা রক্ষা করে এবং পানি ও লবণের মাত্রা নিয়ন্ত্রণ করে।",
+      "exam_tags": [
+        "DAT: 20-21",
+        "DAT: 21-22",
+        "DAT: 16-17",
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৪০",
+        "raw_fact": "রক্তে Na⁺ এবং K⁺ এর সমতা রক্ষা করে → অ্যালডোস্টেরন হরমোন। [DAT: 20-21, 21-22, 16-17; MAT: 18-19]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_141",
+      "type": "single",
+      "question": "বৃক্কে রেনিন ক্ষরিত হয় কোথা থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাক্সটাগ্লোমেরুলার কমপ্লেক্স",
+        "b": "বোম্যানস ক্যাপসুল",
+        "c": "হেনলির লুপ",
+        "d": "সংগ্রাহী নালিকা"
+      },
+      "answer": "a",
+      "explanation": "বৃক্কের জাক্সটাগ্লোমেরুলার কমপ্লেক্স থেকে রেনিন ক্ষরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৪১",
+        "raw_fact": "বৃক্কে রেনিন ক্ষরিত হয় → জাক্সটাগ্লোমেরুলার কমপ্লেক্স থেকে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_142",
+      "type": "single",
+      "question": "অ্যানজিওটেনসিন সক্রিয়কারক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এরিথ্রোপয়েটিন",
+        "b": "রেনিন",
+        "c": "ADH",
+        "d": "ক্যালসিট্রাওল"
+      },
+      "answer": "b",
+      "explanation": "রেনিন অ্যানজিওটেনসিন সক্রিয় করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৪২",
+        "raw_fact": "অ্যানজিওটেনসিন সক্রিয়কারক → রেনিন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_143",
+      "type": "single",
+      "question": "লোহিত রক্ত কণিকা উৎপাদনে উদ্দীপনা জোগায় কোন হরমোন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেনিন",
+        "b": "ক্যালসিট্রাওল",
+        "c": "এরিথ্রোপয়েটিন",
+        "d": "অ্যালডোস্টেরন"
+      },
+      "answer": "c",
+      "explanation": "এরিথ্রোপয়েটিন হরমোন লোহিত রক্ত কণিকা উৎপাদনে উদ্দীপনা জোগায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৪৩",
+        "raw_fact": "লোহিত রক্ত কণিকা উৎপাদনে উদ্দীপনা জোগায় → এরিথ্রোপয়েটিন হরমোন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_144",
+      "type": "single",
+      "question": "ADH কোন ধরনের হরমোন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টেরয়েড হরমোন",
+        "b": "অ্যামাইন হরমোন",
+        "c": "গ্লাইকোপ্রোটিন হরমোন",
+        "d": "পেপটাইড হরমোন"
+      },
+      "answer": "d",
+      "explanation": "ADH একটি পেপটাইড হরমোন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৪৪",
+        "raw_fact": "ADH → পেপটাইড হরমোন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_145",
+      "type": "single",
+      "question": "দেহে পানি সমতা রক্ষায় ভূমিকা রাখে কোন হরমোন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ADH",
+        "b": "রেনিন",
+        "c": "এরিথ্রোপয়েটিন",
+        "d": "ক্যালসিট্রাওল"
+      },
+      "answer": "a",
+      "explanation": "ADH হরমোন দেহে পানি সমতা রক্ষায় ভূমিকা রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৪৫",
+        "raw_fact": "দেহে পানি সমতা রক্ষায় ভূমিকা রাখে → ADH হরমোন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_146",
+      "type": "single",
+      "question": "দেহে পানির পরিমাণ কমে গেলে কী ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ADH কম ক্ষরণ হয়",
+        "b": "ADH বেশি ক্ষরণ হয়",
+        "c": "ANP বেশি ক্ষরণ হয়",
+        "d": "এরিথ্রোপয়েটিন বেশি ক্ষরণ হয়"
+      },
+      "answer": "b",
+      "explanation": "দেহে পানির পরিমাণ কমে গেলে ADH বেশি ক্ষরণ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৪৬",
+        "raw_fact": "দেহে পানির পরিমাণ কমে গেলে → ADH বেশি ক্ষরণ হয়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_147",
+      "type": "single",
+      "question": "ADH তৈরি হয় কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাড্রেনাল কর্টেক্সে",
+        "b": "থাইরয়েড গ্রন্থিতে",
+        "c": "হাইপোথ্যালামাসে",
+        "d": "বৃক্কে"
+      },
+      "answer": "c",
+      "explanation": "ADH হাইপোথ্যালামাসে তৈরি হয় এবং পিটুইটারি গ্রন্থি থেকে নিঃসৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৪৭",
+        "raw_fact": "ADH তৈরি হয় → হাইপোথ্যালামাসে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_148",
+      "type": "single",
+      "question": "অ্যান্টিডাইইউরেটিক হরমোন কোন গ্রন্থি থেকে নিঃসৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থাইরয়েড গ্রন্থি",
+        "b": "অ্যাড্রেনাল গ্রন্থি",
+        "c": "প্যারাথাইরয়েড গ্রন্থি",
+        "d": "পিটুইটারি গ্রন্থি"
+      },
+      "answer": "d",
+      "explanation": "অ্যান্টিডাইইউরেটিক হরমোন (ADH) পিটুইটারি গ্রন্থি থেকে নিঃসৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৪৮",
+        "raw_fact": "অ্যান্টিডাইইউরেটিক হরমোন নিঃসৃত হয় → পিটুইটারি গ্রন্থি থেকে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_149",
+      "type": "single",
+      "question": "ADH নেফ্রনের কোন অংশে ক্রিয়া করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দূরবর্তী প্যাঁচানো নালিকা/সংগ্রাহী নালিকায়",
+        "b": "নিকটবর্তী প্যাঁচানো নালিকা/হেনলির লুপে",
+        "c": "গ্লোমেরুলাস/বোম্যানস ক্যাপসুলে",
+        "d": "রেনাল পেলভিস/ইউরেটারে"
+      },
+      "answer": "a",
+      "explanation": "ADH দূরবর্তী প্যাঁচানো নালিকা/সংগ্রাহী নালিকায় ক্রিয়া করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৪৯",
+        "raw_fact": "ADH ক্রিয়া করে → দূরবর্তী প্যাঁচানো নালিকা/সংগ্রাহী নালিকায়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_150",
+      "type": "single",
+      "question": "অ্যাড্রেনাল কর্টেক্স থেকে অ্যালডোস্টেরন ক্ষরণকে উদ্দীপ্ত করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যানজিওটেনসিন-১",
+        "b": "অ্যানজিওটেনসিন-২",
+        "c": "অ্যানজিওটেনসিনোজেন",
+        "d": "এরিথ্রোপয়েটিন"
+      },
+      "answer": "b",
+      "explanation": "অ্যানজিওটেনসিন-২ অ্যাড্রেনাল কর্টেক্স থেকে অ্যালডোস্টেরন ক্ষরণকে উদ্দীপ্ত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৫০",
+        "raw_fact": "অ্যাড্রেনাল কর্টেক্স থেকে অ্যালডোস্টেরন ক্ষরণকে উদ্দীপ্ত করে → অ্যানজিওটেনসিন-২।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_151",
+      "type": "single",
+      "question": "পুরুষে মূত্রনালি বা ইউরেথ্রার দৈর্ঘ্য কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩-৪ সে. মি",
+        "b": "১০-১২ সে. মি",
+        "c": "১৮-২২ সে. মি",
+        "d": "২৫-৩০ সে. মি"
+      },
+      "answer": "c",
+      "explanation": "পুরুষে মূত্রনালি বা ইউরেথ্রার দৈর্ঘ্য ১৮-২২ সে.মি.।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৫১",
+        "raw_fact": "পুরুষে মূত্রনালি বা ইউরেথ্রার দৈর্ঘ্য → ১৮-২২ সে. মি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_152",
+      "type": "single",
+      "question": "মানবদেহের দুটি বৃক্কের মাধ্যমে প্রতি মিনিটে প্রায় কত রক্ত প্রবাহিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "600 ml",
+        "b": "2400 ml",
+        "c": "5000 ml",
+        "d": "1200 ml"
+      },
+      "answer": "d",
+      "explanation": "দুটি বৃক্কের মাধ্যমে প্রতি মিনিটে প্রায় 1200 ml (1000-1300 ml) রক্ত প্রবাহিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৫২",
+        "raw_fact": "মানবদেহের দুটি বৃক্কের মাধ্যমে প্রতি মিনিটে রক্ত প্রবাহিত হয় প্রায় → 1200 ml (1000-1300 ml).",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_153",
+      "type": "single",
+      "question": "বৃক্কে কার্যকর পরিস্রাবণ চাপ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রায় 10 mmHg",
+        "b": "প্রায় 25 mmHg",
+        "c": "প্রায় 40 mmHg",
+        "d": "প্রায় 75 mmHg"
+      },
+      "answer": "a",
+      "explanation": "কার্যকর পরিস্রাবণ চাপ প্রায় 10 mmHg।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৫৩",
+        "raw_fact": "কার্যকর পরিস্রাবণ চাপ → প্রায় 10 mmHg.",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_154",
+      "type": "single",
+      "question": "একজন সুস্থ মানুষ দৈনিক গড়ে কী পরিমাণ মূত্র ত্যাগ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩.৫ লিটার",
+        "b": "১.৫ লিটার",
+        "c": "০.৩ লিটার",
+        "d": "৫.০ লিটার"
+      },
+      "answer": "b",
+      "explanation": "একজন সুস্থ মানুষ দৈনিক গড়ে ০.৮-২.০ লিটার বা ১.৫ লিটার মূত্র ত্যাগ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৫৪",
+        "raw_fact": "একজন সুস্থ মানুষ দৈনিক গড়ে মূত্র ত্যাগ করে → ০.৮-২.০ লিটার/ ১.৫ লিটার।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_155",
+      "type": "single",
+      "question": "ADH এর পরিমাণ বেড়ে গেলে বৃক্ক কী পরিমাণ অল্প মূত্র তৈরি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩-৫ মি.লি.",
+        "b": "২০-৩০ মি.লি.",
+        "c": "০.৩-০.৫ মি.লি.",
+        "d": "১০০-১৫০ মি.লি."
+      },
+      "answer": "c",
+      "explanation": "ADH এর পরিমাণ বেড়ে গেলে বৃক্ক ০.৩-০.৫ মি.লি. অল্প পরিমাণ মূত্র তৈরি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৫৫",
+        "raw_fact": "ADH এর পরিমাণ বেড়ে গেলে, বৃক্ক যে অল্প পরিমাণ মূত্র তৈরি করে → ০.৩-০.৫ মি.লি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_156",
+      "type": "multiple_completion",
+      "question": "Na⁺ আয়নের ঘনত্ব—",
+      "statements": [
+        "i. বহিঃকোষীয় তরলে 135-145 mmol/L",
+        "ii. অন্তঃকোষীয় তরলে 5-15 mmol/L",
+        "iii. অন্তঃকোষীয় তরলে 120-150 mmol/L"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Na⁺ আয়নের ঘনত্ব বহিঃকোষীয় তরলে 135-145 mmol/L এবং অন্তঃকোষীয় তরলে 5-15 mmol/L।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৫৬",
+        "raw_fact": "Na⁺ আয়নের ঘনত্ব: বহিঃকোষীয় তরলে → 135-145 mmol/L, অন্তঃকোষীয় তরলে → 5-15 mmol/L",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_157",
+      "type": "single",
+      "question": "অন্তঃকোষীয় তরলে K⁺ আয়নের ঘনত্ব কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "3.5-5.0 mmol/L",
+        "b": "135-145 mmol/L",
+        "c": "5-15 mmol/L",
+        "d": "120-150 mmol/L"
+      },
+      "answer": "d",
+      "explanation": "K⁺ আয়নের ঘনত্ব বহিঃকোষীয় তরলে 3.5-5.0 mmol/L এবং অন্তঃকোষীয় তরলে 120-150 mmol/L।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৫৭",
+        "raw_fact": "K⁺ আয়নের ঘনত্ব: বহিঃকোষীয় তরলে → 3.5-5.0 mmol/L, অন্তঃকোষীয় তরলে → 120-150 mmol/L",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_158",
+      "type": "single",
+      "question": "মাত্র কয়েক ঘণ্টা বা কয়েক দিনের মধ্যে বৃক্ক বিকল হলে একে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Acute renal failure",
+        "b": "Chronic renal failure",
+        "c": "Azotemia",
+        "d": "Uremia"
+      },
+      "answer": "a",
+      "explanation": "কয়েক ঘণ্টা বা কয়েক দিনের মধ্যে বৃক্ক বিকল হলে তাকে বৃক্কের তাৎক্ষণিক বিকল বা Acute renal failure বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৫৮",
+        "raw_fact": "মাত্র কয়েক ঘণ্টা বা কয়েক দিনের মধ্যে বৃক্ক বিকল হলে একে বলা হয় → বৃক্কের তাৎক্ষণিক বিকল/ Acute renal failure.",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_159",
+      "type": "single",
+      "question": "পূর্ণবয়স্ক পুরুষের বৃক্কের ওজন কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫০-৭০ গ্রাম",
+        "b": "১২৫-১৭০ গ্রাম",
+        "c": "২৫০-৩০০ গ্রাম",
+        "d": "৪০০-৪৫০ গ্রাম"
+      },
+      "answer": "b",
+      "explanation": "পূর্ণবয়স্ক পুরুষের বৃক্কের ওজন ১২৫-১৭০ গ্রাম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৫৯",
+        "raw_fact": "পূর্ণবয়স্ক পুরুষের বৃক্কের ওজন → ১২৫-১৭০ গ্রাম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_160",
+      "type": "multiple_completion",
+      "question": "মূত্রের নন-নাইট্রোজেনাস উপাদান—",
+      "statements": [
+        "i. কিটোন বডিস",
+        "ii. ইউরিক এসিড",
+        "iii. ল্যাকটেট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কিটোন বডিস, সাইট্রেট ও ল্যাকটেট মূত্রের নন-নাইট্রোজেনাস উপাদান; ইউরিক এসিড নাইট্রোজেনঘটিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৬০",
+        "raw_fact": "মূত্রের নন-নাইট্রোজেনাস উপাদান → কিটোন বডিস, সাইট্রেট, ল্যাকটেট।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_161",
+      "type": "single",
+      "question": "বৃক্কে দৈনিক কী পরিমাণ মূত্র উৎপন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩.৫-৫.০ লিটার",
+        "b": "৬-৮ লিটার",
+        "c": "০.৫-২.৫ লিটার",
+        "d": "১০-১২ লিটার"
+      },
+      "answer": "c",
+      "explanation": "বৃক্কে দৈনিক ০.৫-২.৫ লিটার মূত্র উৎপন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৬১",
+        "raw_fact": "বৃক্কে দৈনিক মূত্র উৎপন্ন হয় → ০.৫-২.৫ লিটার।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_162",
+      "type": "single",
+      "question": "ডিহাইড্রেশনের কারণে মূত্রের বর্ণ কেমন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খড় বর্ণ",
+        "b": "বর্ণহীন",
+        "c": "দুধসাদা",
+        "d": "গাঢ় হলুদ"
+      },
+      "answer": "d",
+      "explanation": "ডিহাইড্রেশনের কারণে মূত্রের বর্ণ গাঢ় হলুদ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৬২",
+        "raw_fact": "ডিহাইড্রেশনের কারণে মূত্রের বর্ণ হয় → গাঢ় হলুদ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_163",
+      "type": "single",
+      "question": "চিকিৎসা বিজ্ঞানের যে শাখায় বৃক্কের স্বাভাবিক কার্যাবলি ও এর রোগ নিয়ে অধ্যয়ন করা হয়, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Nephrology",
+        "b": "Neurology",
+        "c": "Hepatology",
+        "d": "Cardiology"
+      },
+      "answer": "a",
+      "explanation": "বৃক্কের স্বাভাবিক কার্যাবলি ও রোগ নিয়ে অধ্যয়নকে Nephrology বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৬৩",
+        "raw_fact": "চিকিৎসা বিজ্ঞানের যে শাখায় বৃক্কের স্বাভাবিক কার্যাবলি ও এর রোগ নিয়ে অধ্যয়ন করা হয়, তাকে বলে → Nephrology.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_164",
+      "type": "single",
+      "question": "রেচনতন্ত্রের অংশ নয় কিন্তু বৃক্কের অগ্রপ্রান্তে টুপির মতো অবস্থান করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থাইরয়েড গ্রন্থি",
+        "b": "অ্যাডরেনাল গ্রন্থি",
+        "c": "পিটুইটারি গ্রন্থি",
+        "d": "প্যারাথাইরয়েড গ্রন্থি"
+      },
+      "answer": "b",
+      "explanation": "অ্যাডরেনাল গ্রন্থি রেচনতন্ত্রের অংশ নয়, কিন্তু বৃক্কের অগ্রপ্রান্তে টুপির মতো অবস্থান করে।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৬৪",
+        "raw_fact": "রেচনতন্ত্রের অংশ নয় কিন্তু বৃক্কের অগ্রপ্রান্তে টুপির মতো অবস্থান করে → অ্যাডরেনাল গ্রন্থি। [DAT: 17-18]",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_165",
+      "type": "single",
+      "question": "নেফ্রনের সংগ্রাহক নালিতে সোডিয়াম লবণ পুনঃশোষণে বাধা দেয় কোন হরমোন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ADH",
+        "b": "অ্যালডোস্টেরন",
+        "c": "ANP",
+        "d": "এরিথ্রোপয়েটিন"
+      },
+      "answer": "c",
+      "explanation": "ANP হরমোন নেফ্রনের সংগ্রাহক নালিতে সোডিয়াম লবণ পুনঃশোষণে বাধা দেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৬৫",
+        "raw_fact": "নেফ্রনের সংগ্রাহক নালিতে সোডিয়াম লবণ পুনঃশোষণে বাঁধা দেয় → ANP হরমোন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_166",
+      "type": "single",
+      "question": "বৃক্কের তাৎক্ষণিক বিকলের কারণগুলোকে কয়টি ক্যাটাগরিতে ভাগ করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ ক্যাটাগরিতে",
+        "b": "৪ ক্যাটাগরিতে",
+        "c": "৫ ক্যাটাগরিতে",
+        "d": "৩ ক্যাটাগরিতে"
+      },
+      "answer": "d",
+      "explanation": "বৃক্কের তাৎক্ষণিক বিকলের কারণগুলোকে ৩ ক্যাটাগরিতে ভাগ করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৬৬",
+        "raw_fact": "বৃক্কের তাৎক্ষণিক বিকলের কারণগুলোকে ভাগ করা যায় → ৩ ক্যাটাগরিতে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_167",
+      "type": "single",
+      "question": "মূত্রে অতিরিক্ত ইউরিক এসিড থাকলে সেটিকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইপার ইউরিকোসুরিয়া",
+        "b": "গ্লাইকোসুরিয়া",
+        "c": "হেমাচুরিয়া",
+        "d": "অ্যাজোটিমিয়া"
+      },
+      "answer": "a",
+      "explanation": "মূত্রে অতিরিক্ত ইউরিক এসিড থাকলে তাকে হাইপার ইউরিকোসুরিয়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৬৭",
+        "raw_fact": "মূত্রে অতিরিক্ত ইউরিক এসিড থাকলে, সেটিকে বলে → হাইপার ইউরিকোসুরিয়া।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_168",
+      "type": "single",
+      "question": "পেশি নিঃসৃত যে রাসায়নিক পদার্থ বৃক্কের কার্যকারিতা নষ্ট করে দেয় সেটি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মায়োসিন",
+        "b": "মায়োগ্লোবিন",
+        "c": "অ্যাকটিন",
+        "d": "ট্রপোমায়োসিন"
+      },
+      "answer": "b",
+      "explanation": "পেশি নিঃসৃত মায়োগ্লোবিন বৃক্কের কার্যকারিতা নষ্ট করে দেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৬৮",
+        "raw_fact": "পেশি নিঃসৃত যে রাসায়নিক পদার্থ বৃক্কের কার্যকারিতা নষ্ট করে দেয় → মায়োগ্লোবিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_169",
+      "type": "single",
+      "question": "ডায়ালাইসিসের সময় রক্তে হেপারিন মেশাতে হয় কেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রক্তচাপ বাড়ানোর জন্য",
+        "b": "ইউরিয়া দ্রবীভূত করার জন্য",
+        "c": "রক্ত জমাট না বাঁধার জন্য",
+        "d": "লোহিত কণিকা বাড়ানোর জন্য"
+      },
+      "answer": "c",
+      "explanation": "রক্ত জমাট না বাঁধার জন্য ডায়ালাইসিসের সময় রক্তে হেপারিন মেশাতে হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৬৯",
+        "raw_fact": "ডায়ালাইসিসের সময় রক্তে হেপারিন মেশাতে হয় → রক্ত জমাট না বাঁধার জন্য।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_170",
+      "type": "single",
+      "question": "সংগ্রাহী নালিকার প্রাচীরের ভেদ্যতা কোন হরমোন দ্বারা নিয়ন্ত্রিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অক্সিটোসিন",
+        "b": "প্রোল্যাকটিন",
+        "c": "এরিথ্রোপয়েটিন",
+        "d": "ভ্যাসোপ্রেসিন"
+      },
+      "answer": "d",
+      "explanation": "সংগ্রাহী নালিকার প্রাচীরের ভেদ্যতা ভ্যাসোপ্রেসিন হরমোন দ্বারা নিয়ন্ত্রিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৭০",
+        "raw_fact": "সংগ্রাহী নালিকার প্রাচীরের ভেদ্যতা নিয়ন্ত্রিত হয় → ভ্যাসোপ্রেসিন হরমোন দ্বারা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_171",
+      "type": "single",
+      "question": "ANH ক্ষরিত হয় কোথায় বিদ্যমান কিছু কোষ থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হৃৎপিণ্ডের অলিন্দের প্রাচীরে",
+        "b": "হৃৎপিণ্ডের নিলয়ের প্রাচীরে",
+        "c": "বৃক্কের জাক্সটাগ্লোমেরুলার কমপ্লেক্সে",
+        "d": "অ্যাড্রেনাল কর্টেক্সে"
+      },
+      "answer": "a",
+      "explanation": "ANH হৃৎপিণ্ডের অলিন্দের প্রাচীরে বিদ্যমান কিছু কোষ থেকে ক্ষরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৭১",
+        "raw_fact": "ANH ক্ষরিত হয় → হৃৎপিণ্ডের অলিন্দের প্রাচীরে বিদ্যমান কিছু কোষ থেকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_172",
+      "type": "single",
+      "question": "মানবদেহে রেচনতন্ত্রের মাধ্যমে শতকরা কত ভাগ রেচন পদার্থ নিষ্কাশিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫০ ভাগ",
+        "b": "৮০ ভাগ",
+        "c": "৬০ ভাগ",
+        "d": "৯৫ ভাগ"
+      },
+      "answer": "b",
+      "explanation": "মানবদেহে রেচনতন্ত্রের মাধ্যমে ৮০ ভাগ রেচন পদার্থ নিষ্কাশিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৭২",
+        "raw_fact": "মানবদেহে রেচনতন্ত্রের মাধ্যমে রেচন পদার্থ নিষ্কাশিত হয় শতকরা → ৮০ ভাগ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আশরাফ স্যার)",
+        "author": "আশরাফ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_173",
+      "type": "single",
+      "question": "মানবদেহের পানি ও লবণের মাত্রা নিয়ন্ত্রণ করে কোন হরমোন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এরিথ্রোপয়েটিন",
+        "b": "ক্যালসিট্রাওল",
+        "c": "অ্যালডোস্টেরন",
+        "d": "অক্সিটোসিন"
+      },
+      "answer": "c",
+      "explanation": "অ্যালডোস্টেরন হরমোন মানবদেহের পানি ও লবণের মাত্রা নিয়ন্ত্রণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 73,
+        "book_page": null,
+        "fact_no": "১৭৩",
+        "raw_fact": "মানবদেহের পানি ও লবণের মাত্রা নিয়ন্ত্রণ করে → অ্যালডোস্টেরন হরমোন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আশরাফ স্যার)",
+        "author": "আশরাফ স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_T01",
+      "type": "multiple_completion",
+      "question": "ইউরিকোটেলিক প্রাণী হলো—",
+      "statements": [
+        "i. পতঙ্গ",
+        "ii. সাপ",
+        "iii. গিরগিটি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ইউরিওটেলিক প্রাণী মানুষ ও সামুদ্রিক প্রাণী; অন্যদিকে ইউরিকোটেলিক প্রাণী পতঙ্গ, সাপ, পাখি ও গিরগিটি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 74,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "ইউরিওটেলিক প্রাণী → মানুষ ও সামুদ্রিক প্রাণী অন্যদিকে, ইউরিকোটেলিক প্রাণী → পতঙ্গ, সাপ, পাখি, গিরগিটি।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_T02",
+      "type": "single",
+      "question": "বৃক্ক থেকে বহির্গত হয় কোনগুলো?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেনাল ধমনি ও স্নায়ু",
+        "b": "রেনাল ধমনি ও ইউরেটার",
+        "c": "রেনাল শিরা ও স্নায়ু",
+        "d": "ইউরেটার ও রেনাল শিরা"
+      },
+      "answer": "d",
+      "explanation": "বৃক্কে প্রবেশ করে ধমনি ও স্নায়ু, তবে বহির্গত হয় ইউরেটার ও রেনাল শিরা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 74,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "বৃক্কে প্রবেশ করে ধমনি ও স্নায়ু, তবে বহির্গত হয় ইউরেটার ও রেনাল শিরা।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_T03",
+      "type": "single",
+      "question": "বৃক্কের মেডুলাতে মাইনর ক্যালিক্স থাকে কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮-১৪টি",
+        "b": "২-৩টি",
+        "c": "৮-১৮টি",
+        "d": "২০-২৪টি"
+      },
+      "answer": "a",
+      "explanation": "বৃক্কের মেডুলাতে মাইনর ক্যালিক্স থাকে ৮-১৪টি, আর মেজর ক্যালিক্স ২-৩টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 74,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "বৃক্কের মেডুলাতে মাইনর ক্যালিক্স থাকে ৮-১৪ টি, আর মেজর ক্যালিক্স ২-৩ টি।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_T04",
+      "type": "multiple_completion",
+      "question": "নেফ্রনের কার্যাবলির স্থান সম্পর্কে—",
+      "statements": [
+        "i. নির্বাচনমূলক পুনঃশোষণ হয় নিকটবর্তী প্যাঁচানো নালিকায়",
+        "ii. নির্বাচনমূলক পুনঃশোষণ হয় হেনলির লুপে",
+        "iii. আল্ট্রাফিল্ট্রেশন হয় রেনাল করপাসলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "নির্বাচনমূলক পুনঃশোষণ হয় নিকটবর্তী প্যাঁচানো নালিকায়, বেশি পানি পুনঃশোষণ হয় দূরবর্তী প্যাঁচানো নালিকায় এবং আল্ট্রাফিল্ট্রেশন হয় রেনাল করপাসলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 74,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "নির্বাচনমূলক পুনঃশোষণ হয় নেফ্রনের নিকটবর্তী প্যাঁচানো নালিকায়, বেশি পানি পুনঃশোষণ হয় দূরবর্তী প্যাঁচানো নালিকায়, অতিসূক্ষ্ম পরিস্রাবণ/ আল্ট্রাফিল্ট্রেশন রেনাল করপাসলে হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_T05",
+      "type": "multiple_completion",
+      "question": "মূত্রের বর্ণ ও গন্ধ সম্পর্কে—",
+      "statements": [
+        "i. ইউরিনোডের কারণে মূত্রের বর্ণ হালকা হলুদ হয়",
+        "ii. ইউরোক্রোমের কারণে মূত্রের বর্ণ খড় রঙের হয়",
+        "iii. ইউরিনোডের কারণে মূত্রে গন্ধ হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ইউরোক্রোমের কারণে মূত্রের বর্ণ খড়/হালকা হলুদ হয়, আর ইউরিনোডের কারণে মূত্রে গন্ধ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 74,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "ইউরোক্রোমের কারণে মূত্রের বর্ণ খড়/ হালকা হলুদ হয়, আর ইউরিনোডের কারণে মূত্রে গন্ধ হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_T06",
+      "type": "multiple_completion",
+      "question": "রক্তে রেচন বর্জ্য সম্পর্কিত অবস্থা—",
+      "statements": [
+        "i. রক্তে রেচন বর্জ্য বৃদ্ধি পাওয়াকে অ্যাজোটিমিয়া বলে",
+        "ii. রক্তে রেচন বর্জ্য বৃদ্ধি পাওয়াকে হেমাচুরিয়া বলে",
+        "iii. রেচন বর্জ্য বৃদ্ধির কারণে অনুভূত অসুস্থতাকে ইউরেমিয়া বলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "রক্তে রেচন বর্জ্য বৃদ্ধি পাওয়াকে অ্যাজোটিমিয়া এবং এ কারণে অনুভূত অসুস্থতাকে ইউরেমিয়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 74,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "অ্যাজোটিমিয়া → রক্তে রেচন বর্জ্য বৃদ্ধি পাওয়া এবং এ কারণে যে অসুস্থতা অনুভূত হয় তা হলো ইউরেমিয়া।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_T07",
+      "type": "single",
+      "question": "Rennin ক্ষরিত হয় কোথা থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃক্কের জাক্সটাগ্লোমেরুলার কোষ",
+        "b": "পাকস্থলির পেপটিক কোষ",
+        "c": "পাকস্থলির প্যারাইটাল কোষ",
+        "d": "অগ্ন্যাশয়ের অ্যাসিনার কোষ"
+      },
+      "answer": "b",
+      "explanation": "Renin বৃক্কের জাক্সটাগ্লোমেরুলার কোষ থেকে ক্ষরিত হয়; আবার Rennin পাকস্থলির পেপটিক কোষ থেকে ক্ষরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 74,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "Renin বৃক্কের জাক্সটাগ্লোমেরুলার কোষ থেকে ক্ষরিত হয় আবার, Rennin পাকস্থলির পেপটিক কোষ থেকে ক্ষরিত হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch06_T08",
+      "type": "multiple_completion",
+      "question": "মানবদেহে—",
+      "statements": [
+        "i. ইউরিয়া তৈরি হয় বৃক্কে",
+        "ii. ইউরিয়া তৈরি হয় যকৃতে",
+        "iii. মূত্র তৈরি হয় বৃক্কে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ইউরিয়া তৈরি হয় যকৃতে; মূত্র তৈরি হয় বৃক্কে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 74,
+        "book_page": null,
+        "fact_no": "T-08",
+        "raw_fact": "ইউরিয়া তৈরি যকৃতে; মূত্র তৈরি বৃক্কে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

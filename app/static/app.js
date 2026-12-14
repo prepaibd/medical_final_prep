@@ -1261,6 +1261,7 @@
     { key: "doubt", label: "? সন্দেহজনক", cls: "xr-v-doubt" },
   ];
   const XR_CAT_BADGES = {
+    needs_review: "রিভিউ দরকার",
     corrected: "সংশোধনী আছে",
     flagged: "ভেরিফায়ার ফ্ল্যাগ",
     timebound: "সময়নির্ভর",
@@ -1273,7 +1274,9 @@
     doubt: "সন্দেহজনক",
     stale: "প্রশ্ন বদলেছে — আবার দেখুন",
   };
-  state.xr = { scope: "cat:corrected", status: "unreviewed", page: 0, items: [], overview: null };
+  // Default list when the review page opens: the first of these categories that has questions.
+  const XR_DEFAULT_CATS = ["needs_review", "corrected", "flagged", "all"];
+  state.xr = { scope: null, status: "unreviewed", page: 0, items: [], overview: null };
 
   const xrEls = {
     openBtn: document.getElementById("open-expert-review-btn"),
@@ -1299,15 +1302,21 @@
     xrEls.reviewer.value = localStorage.getItem("xrReviewer") || "";
     xrEls.exportBtn.href = `/api/review/${encodeURIComponent(xrSubjectId())}/export`;
     switchView("expertReview");
+    state.xr.scope = null;
+    state.xr.overview = null;
     renderXrStatusChips();
-    loadXrOverview();
-    loadXrItems();
+    loadXrOverview().then(() => loadXrItems());
   }
 
   async function loadXrOverview() {
     const res = await fetch(`/api/review/${encodeURIComponent(xrSubjectId())}/overview`);
     if (!res.ok) return;
     state.xr.overview = await res.json();
+    if (!state.xr.scope) {
+      const cats = state.xr.overview.categories;
+      const first = XR_DEFAULT_CATS.map((k) => cats.find((c) => c.key === k)).find((c) => c && c.total > 0);
+      state.xr.scope = `cat:${first ? first.key : "all"}`;
+    }
     renderXrOverview();
   }
 
@@ -1335,6 +1344,7 @@
 
     xrEls.categoryChips.innerHTML = "";
     ov.categories.forEach((c) => {
+      if (c.key === "needs_review" && !c.total) return; // subject has no needs-review list
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "limit-chip" + (state.xr.scope === `cat:${c.key}` ? " is-selected" : "");
@@ -1472,6 +1482,7 @@
         <p><strong>ব্যাখ্যা:</strong> ${escapeHtml(q.explanation || "")}</p>
         <p class="solution-source"><strong>বইয়ে ছাপা তথ্য:</strong> ${escapeHtml(src.raw_fact || "")}${src.section ? ` <span>(${escapeHtml(src.section)})</span>` : ""}</p>
         ${src.correction ? `<p class="solution-correction"><strong>সংশোধনী:</strong> ${escapeHtml(src.correction)}</p>` : ""}
+        ${item.review_note ? `<p class="xr-review-note"><strong>রিভিউ দরকার কেন:</strong> ${escapeHtml(item.review_note)}</p>` : ""}
         ${flagsHtml}
         <a class="xr-page-link" href="/api/page-image/${encodeURIComponent(xrSubjectId())}/${encodeURIComponent(src.page)}" target="_blank" rel="noopener">বইয়ের পৃষ্ঠা দেখুন ↗</a>
       </div>

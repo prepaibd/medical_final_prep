@@ -1,0 +1,3805 @@
+{
+  "chapter_id": "zoology_ch12",
+  "subject_id": "biology",
+  "subject_name": "জীববিজ্ঞান",
+  "paper": "প্রাণিবিজ্ঞান",
+  "chapter_no": 12,
+  "chapter_title": "প্রাণির আচরণ",
+  "reference_book": "আজমল স্যার",
+  "questions": [
+    {
+      "id": "biology_zoology_ch12_01",
+      "type": "single",
+      "question": "আচরণবিদ্যাকে ইংরেজিতে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ecology",
+        "b": "Etiology",
+        "c": "Entomology",
+        "d": "Ethology"
+      },
+      "answer": "d",
+      "explanation": "আচরণবিদ্যাকে Ethology বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "আচরণবিদ্যাকে বলে → Ethology.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_02",
+      "type": "single",
+      "question": "ইথোলজির জনক কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চার্লস ডারউইন",
+        "b": "ইভান প্যাভলভ",
+        "c": "হ্যান্স পিটার্স",
+        "d": "নিকোলাস টিনবার্জেন"
+      },
+      "answer": "d",
+      "explanation": "ইথোলজির জনক নিকোলাস টিনবার্জেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "ইথোলজির জনক → নিকোলাস টিনবার্জেন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_03",
+      "type": "multiple_completion",
+      "question": "আচরণবিদ্যার স্থপতি হলেন—",
+      "statements": [
+        "i. কার্ল ফন ফ্রিস",
+        "ii. নিকোলাস টিনবার্জেন",
+        "iii. ইভান প্যাভলভ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "আচরণবিদ্যার স্থপতি কার্ল ফন ফ্রিস, নিকোলাস টিনবার্জেন ও কনরেড লরেঞ্জ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "আচরণবিদ্যার স্থপতি → কার্ল ফন ফ্রিস, নিকোলাস টিনবার্জেন ও কনরেড লরেঞ্জ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_04",
+      "type": "multiple_completion",
+      "question": "সাংকেতিক উদ্দীপনার প্রকারভেদ হলো—",
+      "statements": [
+        "i. মোটিভেশন",
+        "ii. রিলিজিং",
+        "iii. টারমিনেটিং"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "সাংকেতিক উদ্দীপনা ৩ প্রকার: মোটিভেশন, রিলিজিং ও টারমিনেটিং।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "সাংকেতিক উদ্দীপনা ৩ প্রকার → (মোটিভেশন, রিলিজিং, টারমিনেটিং)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_05",
+      "type": "single",
+      "question": "সাধারণ উদ্দীপনা বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রিলিজিং উদ্দীপনা",
+        "b": "মোটিভেশন উদ্দীপনা",
+        "c": "টারমিনেটিং উদ্দীপনা",
+        "d": "রাসায়নিক উদ্দীপনা"
+      },
+      "answer": "a",
+      "explanation": "রিলিজিং উদ্দীপনাকে সাধারণ উদ্দীপনা বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "রিলিজিং উদ্দীপনা → সাধারণ উদ্দীপনা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_06",
+      "type": "single",
+      "question": "সর্বপ্রথম রিলিজার শব্দটি প্রয়োগ করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডারউইন",
+        "b": "প্যাভলভ",
+        "c": "হ্যান্স পিটার্স",
+        "d": "লরেঞ্জ"
+      },
+      "answer": "d",
+      "explanation": "বিজ্ঞানী লরেঞ্জ সর্বপ্রথম রিলিজার শব্দটি প্রয়োগ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "সর্বপ্রথম রিলিজার শব্দটি প্রয়োগ করেন → বিজ্ঞানী লরেঞ্জ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_07",
+      "type": "single",
+      "question": "হেরিংগালের খাদ্য গ্রহণ প্রক্রিয়া কোন উদ্দীপনার উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মোটিভেশন রিলিজিং",
+        "b": "মোটিভেশন টারমিনেটিং",
+        "c": "রিলিজিং টারমিনেটিং",
+        "d": "শুধু মোটিভেশন"
+      },
+      "answer": "c",
+      "explanation": "হেরিংগালের খাদ্য গ্রহণ প্রক্রিয়া রিলিজিং টারমিনেটিং উদ্দীপনার উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "হেরিংগাল এর খাদ্য গ্রহণ প্রক্রিয়া → রিলিজিং টারমিনেটিং এর উদাহরণ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_08",
+      "type": "single",
+      "question": "পাকস্থলি পূর্ণ হলে খাওয়া বন্ধ করা কোন ধরনের উদ্দীপনা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অন্তঃস্থ সমাপ্তিকরণ উদ্দীপনা",
+        "b": "বহিঃস্থ সমাপ্তিকরণ উদ্দীপনা",
+        "c": "মোটিভেশন উদ্দীপনা",
+        "d": "রিলিজিং উদ্দীপনা"
+      },
+      "answer": "a",
+      "explanation": "ভরপেট না হওয়া পর্যন্ত খাওয়া ও পাকস্থলি পূর্ণ হলে খাওয়া বন্ধ করা অন্তঃস্থ সমাপ্তিকরণ উদ্দীপনা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "ভরপেট না হওয়া পর্যন্ত খাওয়া, পাকস্থলি পূর্ণ হলে খাওয়া বন্ধ করা → অন্তঃস্থ সমাপ্তিকরণ উদ্দীপনা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_09",
+      "type": "multiple_completion",
+      "question": "সহজাত আচরণের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. জন্মগত ও জিন নিয়ন্ত্রিত",
+        "ii. অভিজ্ঞতার আলোকে পরিবর্তনশীল",
+        "iii. প্রজাতি নির্দিষ্ট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সহজাত আচরণ জন্মগত, জিন নিয়ন্ত্রিত, প্রজাতি নির্দিষ্ট এবং বংশ পরম্পরায় অপরিবর্তিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "সহজাত আচরণের বৈশিষ্ট্য → জন্মগত; জিন নিয়ন্ত্রিত, শিখনের মাধ্যমে বা পূর্ব অভিজ্ঞতায় পরিচালিত হয় না; বুদ্ধির কোনো সম্পর্ক নেই; প্রজাতি নির্দিষ্ট; বংশ পরম্পরায় অপরিবর্তিত থাকে; প্রাণির জৈবিক প্রয়োজন অনুসারে অপেক্ষাকৃত জটিল ক্রিয়ার মাধ্যমে উপযুক্ত সময়ে বিকশিত হয়। (আলীম স্যার)",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_10",
+      "type": "single",
+      "question": "অতিজটিল ও অপরিবর্তনীয় আচরণগত প্যাটার্নের ফলশ্রুতি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শিখন আচরণ",
+        "b": "অভ্যাসজনিত আচরণ",
+        "c": "অনুকরণ আচরণ",
+        "d": "সহজাত আচরণ"
+      },
+      "answer": "d",
+      "explanation": "অতিজটিল ও অপরিবর্তনীয় আচরণগত প্যাটার্নের ফলশ্রুতি হলো সহজাত আচরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "অতিজটিল ও অপরিবর্তনীয় আচরণগত প্যাটার্নের ফলশ্রুতি → সহজাত আচরণ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_11",
+      "type": "multiple_completion",
+      "question": "সহজাত আচরণের প্রকারভেদ হলো—",
+      "statements": [
+        "i. অভ্যাসজনিত আচরণ",
+        "ii. প্রতিবর্ত ক্রিয়া",
+        "iii. অপত্য লালন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সহজাত আচরণের প্রকারভেদ: ট্যাক্সিস, প্রতিবর্ত ক্রিয়া, ইনসটিংক্টস ও অপত্য লালন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "সহজাত আচরণের প্রকারভেদ → ট্যাক্সিস, প্রতিবর্ত ক্রিয়া বা রিফ্লেক্স, স্বভাবজাত আচরণ বা ইনসটিংক্টস, অপত্য লালন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_12",
+      "type": "multiple_completion",
+      "question": "সঞ্চয় আচরণ পাওয়া যায়—",
+      "statements": [
+        "i. ইঁদুরে",
+        "ii. কোকিলে",
+        "iii. কাঠবিড়ালিতে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কীট-পতঙ্গ, ইঁদুর, পিঁপড়া, মৌমাছি, কাঠবিড়ালি ইত্যাদিতে সঞ্চয় আচরণ পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "সঞ্চয় আচরণ পাওয়া যায় → কীট-পতঙ্গ, ইঁদুর, পিঁপড়া, মৌমাছি, কাঠবিড়ালি (মাজেদা ম্যাডাম) ইত্যাদিতে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_13",
+      "type": "single",
+      "question": "দিকমুখী উদ্দীপনার প্রতি প্রাণীর সহজাত আচরণগত সাড়া দেওয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্যাক্সিস",
+        "b": "রিফ্লেক্স",
+        "c": "ইনসটিংক্ট",
+        "d": "অপত্য লালন"
+      },
+      "answer": "a",
+      "explanation": "দিকমুখী উদ্দীপনার প্রতি প্রাণীর সহজাত আচরণগত সাড়াকে ট্যাক্সিস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "দিকমুখী উদ্দীপনার প্রতি প্রাণীর সহজাত আচরণগত সাড়া দেওয়াকে বলে → ট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_14",
+      "type": "multiple_completion",
+      "question": "ট্যাক্সিসের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. বাহ্যিক উদ্দীপক দিয়ে নিয়ন্ত্রিত",
+        "ii. গতি ধীর",
+        "iii. সংবেদী অঙ্গ গুরুত্বপূর্ণ ভূমিকা পালন করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ট্যাক্সিস বাহ্যিক উদ্দীপক দিয়ে নিয়ন্ত্রিত, গতি দ্রুত এবং সংবেদী অঙ্গ গুরুত্বপূর্ণ ভূমিকা পালন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "ট্যাক্সিস এর বৈশিষ্ট্য → শিক্ষালব্ধ আচরণ নয়, বাহ্যিক উদ্দীপক দিয়ে নিয়ন্ত্রিত, উদ্দীপকের প্রতি প্রতিক্রিয়া পজেটিভ অথবা নেগেটিভ হতে পারে, গতি দ্রুত, কেবলমাত্র সচল প্রাণীতে পরিলক্ষিত হয়, সংবেদী অঙ্গ গুরুত্বপূর্ণ ভূমিকা পালন করে, জীব অপরিবর্তনীয় সাড়া প্রদান করে (মাজেদা ম্যাডাম), স্থানিক দিকমুখীতা প্রদর্শন করে, দিকমুখিতায় সম্পূর্ণ দেহ জড়িত থাকে (আশরাফ স্যার), দিকমুখী চলন সরাসরি উদ্দীপনা শক্তির সমানুপাতিক। (আলীম স্যার)",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_15",
+      "type": "single",
+      "question": "আলোর প্রতি প্রাণীর সাড়াদানকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থার্মোট্যাক্সিস",
+        "b": "কেমোট্যাক্সিস",
+        "c": "ফটোট্যাক্সিস",
+        "d": "হাইড্রোট্যাক্সিস"
+      },
+      "answer": "c",
+      "explanation": "আলোর প্রতি সাড়াদান হলো ফটোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "আলোর প্রতি সাড়াদান → ফটোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_16",
+      "type": "single",
+      "question": "তাপের প্রতি প্রাণীর সাড়াদানকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফটোট্যাক্সিস",
+        "b": "থিগমোট্যাক্সিস",
+        "c": "রিওট্যাক্সিস",
+        "d": "থার্মোট্যাক্সিস"
+      },
+      "answer": "d",
+      "explanation": "তাপের প্রতি সাড়াদান হলো থার্মোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "তাপের প্রতি সাড়াদান → থার্মোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_17",
+      "type": "single",
+      "question": "রাসায়নিক দ্রব্যের প্রতি প্রাণীর সাড়াদানকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইড্রোট্যাক্সিস",
+        "b": "থার্মোট্যাক্সিস",
+        "c": "কেমোট্যাক্সিস",
+        "d": "জিওট্যাক্সিস"
+      },
+      "answer": "c",
+      "explanation": "রাসায়নিক দ্রব্যের প্রতি সাড়াদান হলো কেমোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 93,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "রাসায়নিক দ্রব্যের প্রতি সাড়াদান → কেমোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_18",
+      "type": "single",
+      "question": "মাধ্যাকর্ষণ বলের প্রতি প্রাণীর সাড়াদানকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্র্যাভিট্যাক্সিস",
+        "b": "ম্যাগনেটোট্যাক্সিস",
+        "c": "স্টেরোট্যাক্সিস",
+        "d": "থিগমোট্যাক্সিস"
+      },
+      "answer": "a",
+      "explanation": "মাধ্যাকর্ষণ বলের প্রতি সাড়াদান হলো জিওট্যাক্সিস বা গ্র্যাভিট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "মাধ্যাকর্ষণ বলের প্রতি সাড়াদান → জিওট্যাক্সিস বা গ্র্যাভিট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_19",
+      "type": "single",
+      "question": "স্পর্শানুভূতির প্রতি প্রাণীর সাড়াদানকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টেরোট্যাক্সিস",
+        "b": "কেমোট্যাক্সিস",
+        "c": "ফটোট্যাক্সিস",
+        "d": "থিগমোট্যাক্সিস"
+      },
+      "answer": "d",
+      "explanation": "স্পর্শানুভূতির প্রতি সাড়াদান হলো থিগমোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "স্পর্শানুভূতির প্রতি সাড়াদান → থিগমোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_20",
+      "type": "single",
+      "question": "বিদ্যুৎ প্রবাহের প্রতি প্রাণীর সাড়াদানকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যালভানোট্যাক্সিস",
+        "b": "ম্যাগনেটোট্যাক্সিস",
+        "c": "থিগমোট্যাক্সিস",
+        "d": "এনার্জিট্যাক্সিস"
+      },
+      "answer": "a",
+      "explanation": "বিদ্যুৎ প্রবাহের প্রতি সাড়াদান হলো গ্যালভানোট্যাক্সিস বা ইলেকট্রোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "বিদ্যুৎ প্রবাহের প্রতি সাড়াদান → গ্যালভানোট্যাক্সিস/ইলেকট্রোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_21",
+      "type": "single",
+      "question": "শব্দের প্রতি প্রাণীর প্রতিক্রিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যানিমোট্যাক্সিস",
+        "b": "থিগমোট্যাক্সিস",
+        "c": "ফনোট্যাক্সিস",
+        "d": "রিওট্যাক্সিস"
+      },
+      "answer": "c",
+      "explanation": "শব্দের প্রতি প্রাণীর প্রতিক্রিয়া হলো সনো/ফনোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "শব্দের প্রতি প্রাণির প্রতিক্রিয়া → সনো/ফনোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_22",
+      "type": "single",
+      "question": "অ্যানিমোট্যাক্সিসকে প্রভাবিত করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পানিপ্রবাহ",
+        "b": "অক্সিজেনের ঘনত্ব",
+        "c": "আর্দ্রতা",
+        "d": "বায়ুপ্রবাহ"
+      },
+      "answer": "d",
+      "explanation": "অ্যানিমোট্যাক্সিসকে প্রভাবিত করে বায়ুপ্রবাহ।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "অ্যানিমোট্যাক্সিসকে প্রভাবিত করে → বায়ুপ্রবাহ। [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_23",
+      "type": "single",
+      "question": "মসৃণ ও সমতল তলের প্রতি প্রাণীর সাড়াদানকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থিগমোট্যাক্সিস",
+        "b": "জিওট্যাক্সিস",
+        "c": "স্টেরোট্যাক্সিস",
+        "d": "রিওট্যাক্সিস"
+      },
+      "answer": "c",
+      "explanation": "মসৃণ ও সমতল তলের প্রতি সাড়াদান হলো স্টেরোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "মসৃণ ও সমতল তলের প্রতি প্রাণির সাড়াদান → স্টেরোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_24",
+      "type": "single",
+      "question": "জীব কোষের সর্বোচ্চ বিপাকীয় কাজের প্রতি সাড়াদানকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এনার্জিট্যাক্সিস",
+        "b": "কেমোট্যাক্সিস",
+        "c": "থার্মোট্যাক্সিস",
+        "d": "অ্যারোট্যাক্সিস"
+      },
+      "answer": "a",
+      "explanation": "জীব কোষের সর্বোচ্চ বিপাকীয় কাজের প্রতি সাড়াদান হলো এনার্জিট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "জীব কোষের সর্বোচ্চ বিপাকীয় কাজের প্রতি সাড়াদান → এনার্জিট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_25",
+      "type": "single",
+      "question": "পৃথিবীর চৌম্বকক্ষেত্রের উপর প্রতিক্রিয়া প্রদর্শন করে চলাচলকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যালভানোট্যাক্সিস",
+        "b": "জিওট্যাক্সিস",
+        "c": "মেনোট্যাক্সিস",
+        "d": "ম্যাগনেটোট্যাক্সিস"
+      },
+      "answer": "d",
+      "explanation": "পৃথিবীর চৌম্বকক্ষেত্রের প্রতি সাড়া দিয়ে চলাচল হলো জিওম্যাগনেটোট্যাক্সিস বা ম্যাগনেটোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "পৃথিবীর চৌম্বকক্ষেত্রের উপর প্রতিক্রিয়া প্রদর্শন করে চলাচল → জিওম্যাগনেটোট্যাক্সিস বা ম্যাগনেটোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_26",
+      "type": "single",
+      "question": "প্রাণী উদ্দীপকের উৎসের দিকে গমন করলে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধনাত্মক ট্যাক্সিস",
+        "b": "ঋণাত্মক ট্যাক্সিস",
+        "c": "ক্লাইনোট্যাক্সিস",
+        "d": "নেমোট্যাক্সিস"
+      },
+      "answer": "a",
+      "explanation": "উদ্দীপকের উৎসের দিকে গমন হলো ধনাত্মক ট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "প্রাণী উদ্দীপকের উৎসের দিকে গমন করা → ধনাত্মক ট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_27",
+      "type": "multiple_completion",
+      "question": "ধনাত্মক থার্মোট্যাক্সিসের উদাহরণ—",
+      "statements": [
+        "i. ব্যাঙের শীতনিদ্রা",
+        "ii. মশার আক্রমণ",
+        "iii. ছারপোকার আক্রমণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মশা ও ছারপোকার আক্রমণ ধনাত্মক থার্মোট্যাক্সিস; ব্যাঙের শীতনিদ্রা ঋণাত্মক থার্মোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "মশা, ছারপোকার আক্রমণ → ধনাত্মক থার্মোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_28",
+      "type": "single",
+      "question": "ব্যাঙের শীতনিদ্রা কোন ধরনের ট্যাক্সিস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধনাত্মক থার্মোট্যাক্সিস",
+        "b": "ঋণাত্মক ফটোট্যাক্সিস",
+        "c": "ঋণাত্মক থার্মোট্যাক্সিস",
+        "d": "ঋণাত্মক হাইড্রোট্যাক্সিস"
+      },
+      "answer": "c",
+      "explanation": "ব্যাঙের শীতনিদ্রা ঋণাত্মক থার্মোট্যাক্সিস।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "ব্যাঙের শীতনিদ্রা → ঋণাত্মক থার্মোট্যাক্সিস। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_29",
+      "type": "single",
+      "question": "কোন প্রাণীতে ঋণাত্মক ফটোট্যাক্সিস দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাছি",
+        "b": "উইপোকা",
+        "c": "ঘাসফড়িং",
+        "d": "তেলাপোকা"
+      },
+      "answer": "d",
+      "explanation": "মাছি, উইপোকা, ঘাসফড়িং-এ ধনাত্মক এবং কেঁচো, তেলাপোকায় ঋণাত্মক ফটোট্যাক্সিস দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "মাছি, উইপোকা, ঘাসফড়িং ইত্যাদিতে ধনাত্মক ফটোট্যাক্সিস এবং কেঁচো, তেলাপোকা ইত্যাদিতে → ঋণাত্মক ফটোট্যাক্সিস দেখা যায়।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_30",
+      "type": "single",
+      "question": "আলোর প্রতি ঘাসফড়িং-এর সাড়াদান কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঋণাত্মক ফটোট্যাক্সিস",
+        "b": "ধনাত্মক থার্মোট্যাক্সিস",
+        "c": "ধনাত্মক ফটোট্যাক্সিস",
+        "d": "ধনাত্মক জিওট্যাক্সিস"
+      },
+      "answer": "c",
+      "explanation": "আলোর প্রতি ঘাসফড়িং-এর সাড়াদান ধনাত্মক ফটোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "আলোর প্রতি ঘাসফড়িং এর সাড়াদান → ধনাত্মক ফটোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_31",
+      "type": "single",
+      "question": "ভেজা মাটিতে কেঁচোর বসবাস কোন ধরনের ট্যাক্সিস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধনাত্মক হাইড্রোট্যাক্সিস",
+        "b": "ঋণাত্মক হাইড্রোট্যাক্সিস",
+        "c": "ধনাত্মক থিগমোট্যাক্সিস",
+        "d": "ধনাত্মক রিওট্যাক্সিস"
+      },
+      "answer": "a",
+      "explanation": "ভেজা মাটিতে কেঁচোর বসবাস ধনাত্মক হাইড্রোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "ভেজা মাটিতে কেঁচোর বসবাস → ধনাত্মক হাইড্রোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_32",
+      "type": "single",
+      "question": "কেঁচোর আর্দ্র মাটির দিকে গমন কোন ধরনের ট্যাক্সিস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রিওট্যাক্সিস",
+        "b": "অ্যারোট্যাক্সিস",
+        "c": "থার্মোট্যাক্সিস",
+        "d": "হাইড্রোট্যাক্সিস"
+      },
+      "answer": "d",
+      "explanation": "কেঁচোর আর্দ্র মাটির দিকে গমন হাইড্রোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "কেঁচোর আর্দ্র মাটির দিকে গমন → হাইড্রোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_33",
+      "type": "single",
+      "question": "কার্বলিক এসিড থেকে সাপের দূরে থাকা কোন ধরনের ট্যাক্সিস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঋণাত্মক কেমোট্যাক্সিস",
+        "b": "ধনাত্মক কেমোট্যাক্সিস",
+        "c": "ঋণাত্মক থার্মোট্যাক্সিস",
+        "d": "ঋণাত্মক থিগমোট্যাক্সিস"
+      },
+      "answer": "a",
+      "explanation": "কার্বলিক এসিড থেকে সাপের দূরে থাকা ঋণাত্মক কেমোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "কার্বলিক এসিড থেকে সাপের দূরে থাকা → ঋণাত্মক কেমোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_34",
+      "type": "single",
+      "question": "চিনির প্রতি পিঁপড়ার আকর্ষণ কোন ধরনের ট্যাক্সিস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঋণাত্মক কেমোট্যাক্সিস",
+        "b": "ধনাত্মক ফটোট্যাক্সিস",
+        "c": "ধনাত্মক কেমোট্যাক্সিস",
+        "d": "ধনাত্মক হাইড্রোট্যাক্সিস"
+      },
+      "answer": "c",
+      "explanation": "চিনির প্রতি পিঁপড়ার আকর্ষণ ধনাত্মক কেমোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "চিনির প্রতি পিঁপড়ার আকর্ষণ → ধনাত্মক কেমোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_35",
+      "type": "single",
+      "question": "মাছের পোনার স্রোতমুখী চলন কোন ধরনের ট্যাক্সিস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঋণাত্মক রিওট্যাক্সিস",
+        "b": "ধনাত্মক হাইড্রোট্যাক্সিস",
+        "c": "ধনাত্মক কেমোট্যাক্সিস",
+        "d": "ধনাত্মক রিওট্যাক্সিস"
+      },
+      "answer": "d",
+      "explanation": "মাছের পোনার স্রোতমুখী চলন ধনাত্মক রিওট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "মাছের পোনার স্রোতমুখী চলন → ধনাত্মক রিওট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_36",
+      "type": "single",
+      "question": "দেয়াল টিকটিকির দেয়ালে চলাচল কোন ধরনের ট্যাক্সিস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঋণাত্মক স্টেরোট্যাক্সিস",
+        "b": "ধনাত্মক জিওট্যাক্সিস",
+        "c": "ধনাত্মক স্টেরোট্যাক্সিস",
+        "d": "ধনাত্মক ফটোট্যাক্সিস"
+      },
+      "answer": "c",
+      "explanation": "দেয়াল টিকটিকির দেয়ালে চলাচল ধনাত্মক স্টেরোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "দেয়াল টিকটিকির দেয়ালে চলাচল → ধনাত্মক স্টেরোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_37",
+      "type": "single",
+      "question": "বন টিকটিকির বনে বাদাড়ে ঘুরে বেড়ানো কোন ধরনের ট্যাক্সিস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঋণাত্মক স্টেরোট্যাক্সিস",
+        "b": "ধনাত্মক স্টেরোট্যাক্সিস",
+        "c": "ঋণাত্মক থিগমোট্যাক্সিস",
+        "d": "ঋণাত্মক জিওট্যাক্সিস"
+      },
+      "answer": "a",
+      "explanation": "বন টিকটিকির বনে বাদাড়ে ঘুরে বেড়ানো ঋণাত্মক স্টেরোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "বন টিকটিকির বনে বাদাড়ে ঘুরে বেড়ানো → ঋণাত্মক স্টেরোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_38",
+      "type": "single",
+      "question": "গাঢ় ক্ষার দ্রবণ ও চিনির দ্রবণে অ্যামিবা কেমন সাড়া প্রদান করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উভয় দ্রবণে ধনাত্মক",
+        "b": "উভয় দ্রবণে ঋণাত্মক",
+        "c": "ক্ষারে ধনাত্মক, চিনিতে ঋণাত্মক",
+        "d": "ক্ষারে ঋণাত্মক, চিনিতে ধনাত্মক"
+      },
+      "answer": "b",
+      "explanation": "গাঢ় ক্ষার দ্রবণ ও চিনির দ্রবণে অ্যামিবা ঋণাত্মক সাড়া প্রদান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "গাঢ় ক্ষার দ্রবণ ও চিনির দ্রবণে অ্যামিবা → ঋণাত্মক সাড়া প্রদান করে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_39",
+      "type": "single",
+      "question": "তেলাপোকার অ্যান্টেনার মাধ্যমে কোনো কিছু স্পর্শ করে পলায়ন কোন ধরনের ট্যাক্সিস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধনাত্মক থিগমোট্যাক্সিস",
+        "b": "ঋণাত্মক কেমোট্যাক্সিস",
+        "c": "ঋণাত্মক স্টেরোট্যাক্সিস",
+        "d": "ঋণাত্মক থিগমোট্যাক্সিস"
+      },
+      "answer": "d",
+      "explanation": "তেলাপোকার অ্যান্টেনা দিয়ে কিছু স্পর্শ করে পলায়ন ঋণাত্মক থিগমোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "তেলাপোকার অ্যান্টেনার মাধ্যমে কোনো কিছু স্পর্শ করে পলায়ন → ঋণাত্মক থিগমোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_40",
+      "type": "single",
+      "question": "বিদ্যুৎ স্পর্শে মানুষ কোন ধরনের ট্যাক্সিস প্রদর্শন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধনাত্মক থিগমোট্যাক্সিস",
+        "b": "ঋণাত্মক থার্মোট্যাক্সিস",
+        "c": "ঋণাত্মক থিগমোট্যাক্সিস",
+        "d": "ঋণাত্মক কেমোট্যাক্সিস"
+      },
+      "answer": "c",
+      "explanation": "মানুষ বিদ্যুৎ স্পর্শে ঋণাত্মক থিগমোট্যাক্সিস প্রদর্শন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "মানুষ বিদ্যুৎ স্পর্শে প্রদর্শন করে → ঋণাত্মক থিগমোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_41",
+      "type": "single",
+      "question": "পাখির অভিপ্রয়াণ কোন ধরনের ট্যাক্সিস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জিওম্যাগনেটোট্যাক্সিস",
+        "b": "জিওট্যাক্সিস",
+        "c": "অ্যানিমোট্যাক্সিস",
+        "d": "ফটোট্যাক্সিস"
+      },
+      "answer": "a",
+      "explanation": "পাখির অভিপ্রয়াণ ট্যাক্সিস হলো জিওম্যাগনেটোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "পাখির অভিপ্রয়াণ ট্যাক্সিস → জিওম্যাগনেটোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_42",
+      "type": "single",
+      "question": "ব্লোফ্লাই ও প্রজাপতির লার্ভায় কোন ধরনের ট্যাক্সিস দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেনোট্যাক্সিস",
+        "b": "ক্লাইনোট্যাক্সিস",
+        "c": "নেমোট্যাক্সিস",
+        "d": "টেলোট্যাক্সিস"
+      },
+      "answer": "b",
+      "explanation": "ব্লোফ্লাই, বাটারফ্লাই বা প্রজাপতির লার্ভায় ক্লাইনোট্যাক্সিস দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "ব্লোফ্লাই, বাটারফ্লাই বা প্রজাপতির লার্ভায় দেখা যায় → ক্লাইনোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_43",
+      "type": "single",
+      "question": "সূর্যের প্রতি সাড়া দিয়ে পিঁপড়ার চলন কোন ধরনের ট্যাক্সিস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্লাইনোট্যাক্সিস",
+        "b": "নেমোট্যাক্সিস",
+        "c": "ট্রোপোট্যাক্সিস",
+        "d": "মেনোট্যাক্সিস"
+      },
+      "answer": "d",
+      "explanation": "প্রাণির কৌণিক দিকমুখিতা, সূর্যের প্রতি সাড়া দিয়ে পিঁপড়ার চলন মেনোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "প্রাণির কৌণিক দিকমুখিতা থাকে/সূর্যের প্রতি সাড়া দিয়ে পিঁপড়ার চলন/কৌণিক দূরত্ব নির্ণয় করে পাখির ঘরে ফেরা → মেনোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_44",
+      "type": "single",
+      "question": "প্রাণির স্মৃতিমূলক সাড়াদানকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেনোট্যাক্সিস",
+        "b": "ক্লাইনোট্যাক্সিস",
+        "c": "নেমোট্যাক্সিস",
+        "d": "টেলোট্যাক্সিস"
+      },
+      "answer": "c",
+      "explanation": "প্রাণির স্মৃতিমূলক সাড়াদান হলো নেমোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "প্রাণির স্মৃতিমূলক সাড়াদান → নেমোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_45",
+      "type": "multiple_completion",
+      "question": "টেলোট্যাক্সিসের ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. শক্তিশালী উদ্দীপকের প্রতি সাড়াদান",
+        "ii. জোড় সংবেদ অঙ্গ থাকে",
+        "iii. উদাহরণ ব্লোফ্লাইয়ের লার্ভা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "টেলোট্যাক্সিস শক্তিশালী উদ্দীপকের প্রতি সাড়াদান, জোড় সংবেদ অঙ্গ থাকে; উদাহরণ মৌমাছি ও সন্ন্যাসী কাঁকড়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "টেলোট্যাক্সিস → শক্তিশালী উদ্দীপকের প্রতি সাড়াদান, জোড় সংবেদ অঙ্গ থাকে; উদাহরণ- মৌমাছি, সন্ন্যাসী কাঁকড়া (Hermit crab)। (মাজেদা ম্যাডাম)",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_46",
+      "type": "single",
+      "question": "মৌমাছির সূর্য ও ফুল অভিমুখে গমন কোন ধরনের ট্যাক্সিস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টেলোট্যাক্সিস",
+        "b": "নেমোট্যাক্সিস",
+        "c": "ট্রোপোট্যাক্সিস",
+        "d": "ক্লাইনোট্যাক্সিস"
+      },
+      "answer": "a",
+      "explanation": "মৌমাছির সূর্য ও ফুল অভিমুখে গমন টেলোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "মৌমাছির সূর্য ও ফুল অভিমুখে গমন → টেলোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_47",
+      "type": "single",
+      "question": "ভারসাম্যমূলক ট্যাক্সিস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টেলোট্যাক্সিস",
+        "b": "ট্রোপোট্যাক্সিস",
+        "c": "মেনোট্যাক্সিস",
+        "d": "ক্লাইনোট্যাক্সিস"
+      },
+      "answer": "b",
+      "explanation": "ভারসাম্যমূলক ট্যাক্সিস হলো ট্রোপোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "ভারসাম্যমূলক ট্যাক্সিস → ট্রোপোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_48",
+      "type": "multiple_completion",
+      "question": "ট্রোপোট্যাক্সিস দেখা যায়—",
+      "statements": [
+        "i. মাছের উকুনে",
+        "ii. ব্লোফ্লাইয়ের লার্ভায়",
+        "iii. গ্রেইং প্রজাপতিতে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মাছের উকুন ও গ্রেইং প্রজাপতিতে ট্রোপোট্যাক্সিস দেখা যায়; ব্লোফ্লাইয়ের লার্ভায় ক্লাইনোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "মাছের উকুন ও গ্রেইং প্রজাপতিতে দেখা যায় → ট্রোপোট্যাক্সিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_49",
+      "type": "single",
+      "question": "উদ্দীপনার প্রতি সাড়া দেয়ার সরলতম ধরন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্যাক্সিস",
+        "b": "ইনসটিংক্ট",
+        "c": "সাপেক্ষণ শিখন",
+        "d": "রিফ্লেক্স"
+      },
+      "answer": "d",
+      "explanation": "উদ্দীপনার প্রতি সাড়া দেয়ার সরলতম ধরন হলো রিফ্লেক্স।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "উদ্দীপনার প্রতি সাড়া দেয়ার সরলতম ধরন → রিফ্লেক্স।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_50",
+      "type": "multiple_completion",
+      "question": "প্রতিবর্ত ক্রিয়ার বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. সহজে সংশোধিত বা পরিবর্তিত হয়",
+        "ii. অনৈচ্ছিক ও স্বয়ংক্রিয়",
+        "iii. সুষুম্নাকাণ্ড দ্বারা নিয়ন্ত্রিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "প্রতিবর্ত ক্রিয়া অনৈচ্ছিক, স্বয়ংক্রিয়, সুষুম্নাকাণ্ড দ্বারা নিয়ন্ত্রিত এবং সহজে সংশোধিত বা পরিবর্তিত হয় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "প্রতিবর্ত ক্রিয়ার বৈশিষ্ট্য → জন্মগত, শিক্ষালব্ধ নয়, সরল প্রকৃতির, অনৈচ্ছিক, স্বয়ংক্রিয় এবং সহজাত, স্টেরিওটাইপ ধরনের, খুব দ্রুত গতিতে বা স্বল্পতম সময়ে সম্পন্ন হয়, সহজে সংশোধিত বা পরিবর্তিত হয় না, উদ্দীপক দ্বারা সার্বক্ষণিকভাবে নিয়ন্ত্রিত হওয়ার প্রয়োজন হয় না, সুষুম্নাকাণ্ড দ্বারা নিয়ন্ত্রিত হয়।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_51",
+      "type": "single",
+      "question": "প্রতিবর্তী ক্রিয়া কত প্রকার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ প্রকার",
+        "b": "৩ প্রকার",
+        "c": "৪ প্রকার",
+        "d": "৫ প্রকার"
+      },
+      "answer": "b",
+      "explanation": "প্রতিবর্তী ক্রিয়া ৩ প্রকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "প্রতিবর্তী ক্রিয়া → ৩ প্রকার।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_52",
+      "type": "single",
+      "question": "টেনডন থেকে সৃষ্ট প্রতিবর্তী ক্রিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুপারফিসিয়াল প্রতিবর্ত",
+        "b": "ভিসেরাল প্রতিবর্ত",
+        "c": "গভীর প্রতিবর্ত",
+        "d": "ক্রমিক প্রতিবর্ত"
+      },
+      "answer": "c",
+      "explanation": "টেনডন থেকে সৃষ্ট প্রতিবর্তী ক্রিয়া গভীর বা Deep Reflex।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "টেনডন থেকে সৃষ্ট প্রতিবর্তী ক্রিয়া → গভীর বা Deep Reflex.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_53",
+      "type": "single",
+      "question": "প্রতিবর্ত ক্রিয়ার কেন্দ্র কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুষুম্নাকাণ্ড",
+        "b": "গুরুমস্তিষ্ক",
+        "c": "লঘুমস্তিষ্ক",
+        "d": "হাইপোথ্যালামাস"
+      },
+      "answer": "a",
+      "explanation": "প্রতিবর্ত ক্রিয়ার কেন্দ্র সুষুম্নাকাণ্ড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "প্রতিবর্ত ক্রিয়ার কেন্দ্র → সুষুম্নাকাণ্ড।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_54",
+      "type": "single",
+      "question": "জরুরি প্রয়োজনে সংঘটিত প্রতিবর্ত ক্রিয়া কোনটির মাধ্যমে নিয়ন্ত্রিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গুরুমস্তিষ্ক",
+        "b": "সুষুম্নাকাণ্ড",
+        "c": "থ্যালামাস",
+        "d": "লঘুমস্তিষ্ক"
+      },
+      "answer": "b",
+      "explanation": "জরুরি প্রয়োজনে সংঘটিত প্রতিবর্ত ক্রিয়া সুষুম্নাকাণ্ডের মাধ্যমে নিয়ন্ত্রিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "জরুরি প্রয়োজনে সংঘটিত প্রতিবর্ত ক্রিয়া নিয়ন্ত্রিত হয় → সুষুম্নাকাণ্ডের মাধ্যমে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_55",
+      "type": "multiple_completion",
+      "question": "সহজাত প্রতিবর্ত ক্রিয়ার উদাহরণ—",
+      "statements": [
+        "i. খাবারের গন্ধে লালা নিঃসৃত হওয়া",
+        "ii. উজ্জ্বল আলোতে চোখের পিউপিল সংকুচিত হওয়া",
+        "iii. কাঁটার খোঁচা লাগলে সাথে সাথে পা সরিয়ে নেয়া"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "খাবারের গন্ধে লালা নিঃসরণ, উজ্জ্বল আলোতে পিউপিল সংকোচন ও কাঁটার খোঁচায় হাত-পা সরিয়ে নেয়া সহজাত প্রতিবর্ত ক্রিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "সহজাত প্রতিবর্ত ক্রিয়ার উদাহরণ → খাবার দেখলে বা খাবারের গন্ধে লালা নিঃসৃত হওয়া, উজ্জ্বল আলোতে চোখের পিউপিলের সংকুচিত হওয়া, হাতে বা পায়ে গরম স্যাঁক ও কাঁটার খোঁচা লাগলে সাথে সাথে হাত বা পা সরিয়ে নেয়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_56",
+      "type": "single",
+      "question": "ঝাঁঝালো গন্ধে হাঁচি ও চোখে পানি আসা কোন প্রতিবর্ত ক্রিয়ার উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গভীর প্রতিবর্ত",
+        "b": "ভিসেরাল প্রতিবর্ত",
+        "c": "সুপারফিসিয়াল প্রতিবর্ত",
+        "d": "ক্রমিক প্রতিবর্ত"
+      },
+      "answer": "d",
+      "explanation": "ঝাঁঝালো গন্ধে হাঁচি ও চোখে পানি আসা ক্রমিক প্রতিবর্ত ক্রিয়ার উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "ঝাঁঝালো গন্ধে হাঁচি ও চোখে পানি আসা → ক্রমিক প্রতিবর্ত ক্রিয়ার উদাহরণ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_57",
+      "type": "single",
+      "question": "গভীর বা ডিপ প্রতিবর্ত ক্রিয়ার উদাহরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঝাঁঝালো গন্ধে হাঁচি",
+        "b": "পায়ের তলায় স্পর্শে সাড়া (Plantar)",
+        "c": "হাঁটুতে ঝাকুনি",
+        "d": "উজ্জ্বল আলোতে পিউপিল সংকোচন"
+      },
+      "answer": "c",
+      "explanation": "হাঁটুতে ঝাকুনি গভীর বা ডিপ প্রতিবর্ত ক্রিয়ার উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "গভীর বা ডিপ প্রতিবর্ত ক্রিয়ার উদাহরণ → হাঁটুতে ঝাকুনি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_58",
+      "type": "single",
+      "question": "স্বয়ংক্রিয় প্রতিবর্ত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভিসেরাল প্রতিবর্ত",
+        "b": "গভীর প্রতিবর্ত",
+        "c": "সুপারফিসিয়াল প্রতিবর্ত",
+        "d": "সাপেক্ষ প্রতিবর্ত"
+      },
+      "answer": "a",
+      "explanation": "স্বয়ংক্রিয় প্রতিবর্ত হলো ভিসেরাল প্রতিবর্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "স্বয়ংক্রিয় প্রতিবর্ত → ভিসেরাল প্রতিবর্ত।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_59",
+      "type": "single",
+      "question": "প্রতিবর্ত চক্র কয়টি অংশ নিয়ে গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪টি",
+        "b": "৫টি",
+        "c": "৬টি",
+        "d": "৭টি"
+      },
+      "answer": "b",
+      "explanation": "প্রতিবর্ত চক্র ৫টি অংশ নিয়ে গঠিত: গ্রাহক, অন্তর্বাহী পথ, কেন্দ্র, বহির্বাহী পথ ও প্রভাবিত অঙ্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "প্রতিবর্ত চক্র ৫ টি অংশ নিয়ে গঠিত → গ্রাহক, অন্তর্বাহী পথ, কেন্দ্র, বহির্বাহী পথ, প্রভাবিত অঙ্গ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_60",
+      "type": "single",
+      "question": "সর্বপ্রথম ইনসটিংক্টের বাস্তবমুখী সংজ্ঞা দেয়ার চেষ্টা করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লরেঞ্জ",
+        "b": "ডারউইন",
+        "c": "টিনবার্জেন",
+        "d": "প্যাভলভ"
+      },
+      "answer": "b",
+      "explanation": "ডারউইন সর্বপ্রথম ইনসটিংক্টের বাস্তবমুখী সংজ্ঞা দেয়ার চেষ্টা করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "সর্বপ্রথম ইনসটিংক্টের বাস্তবমুখী সংজ্ঞা দেয়ার চেষ্টা করেন → ডারউইন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_61",
+      "type": "single",
+      "question": "FAP মানদণ্ডের প্রবক্তা কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডারউইন",
+        "b": "প্যাভলভ",
+        "c": "হ্যান্স পিটার্স",
+        "d": "লরেঞ্জ"
+      },
+      "answer": "d",
+      "explanation": "FAP মানদণ্ডের প্রবক্তা লরেঞ্জ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "FAP মানদণ্ডের প্রবক্তা → লরেঞ্জ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_62",
+      "type": "multiple_completion",
+      "question": "FAP (Fixed Action Pattern)-এর বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. ছাঁচসম্মত",
+        "ii. সার্বজনীনতা",
+        "iii. ব্যক্তিগত অভিজ্ঞতা নির্ভরতা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "FAP-এর বৈশিষ্ট্য: ছাঁচসম্মত, সার্বজনীনতা, ব্যক্তিগত অভিজ্ঞতা বহির্ভূত, ব্যালিসটিকনেস ও উদ্দেশ্যের একনিষ্ঠতা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "FAP (Fixed Action Pattern) এর বৈশিষ্ট্য → ছাঁচসম্মত, সার্বজনীনতা, ব্যক্তিগত অভিজ্ঞতা বহির্ভূত, ব্যালিসটিকনেস, উদ্দেশ্যের একনিষ্ঠতা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_63",
+      "type": "single",
+      "question": "নিচের কোনটি সহজাত আচরণের উদাহরণ নয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টুনটুনি পাখির বাসা নির্মাণ",
+        "b": "মাকড়শার জাল বুনন",
+        "c": "হাঁসের ছানার মাকে অনুসরণ",
+        "d": "শীতে পাখির পরিযান"
+      },
+      "answer": "c",
+      "explanation": "টুনটুনির বাসা নির্মাণ, পাখির পরিযান, মাকড়শার জাল বুনন সহজাত আচরণ; হাঁসের ছানার মাকে অনুসরণ অনুকরণ শিখন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "সহজাত আচরণের উদাহরণ → টুনটুনি পাখির বাসা নির্মাণ, শীতে পাখির মাইগ্রেশন বা পরিযান, মাকড়শার জাল বুনন, অপত্যের প্রতি যত্ন- মাছ, ব্যাঙ, পাখি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_64",
+      "type": "single",
+      "question": "ঋতুগতভাবে পরিবর্তনশীল পরিবেশ মোকাবিলার কার্যকর পদ্ধতি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইগ্রেশন",
+        "b": "শীতনিদ্রা",
+        "c": "সোয়ার্মিং",
+        "d": "অপত্য যত্ন"
+      },
+      "answer": "a",
+      "explanation": "ঋতুগতভাবে পরিবর্তনশীল পরিবেশ মোকাবিলার কার্যকর পদ্ধতি মাইগ্রেশন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "ঋতুগতভাবে পরিবর্তনশীল পরিবেশ মোকাবিলার কার্যকর পদ্ধতি → মাইগ্রেশন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_65",
+      "type": "single",
+      "question": "পৃথিবীর অতি বিপন্ন একটি পাখি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গোল্ডেন প্লোভার",
+        "b": "চামচঠোঁটি কাদাখোচা",
+        "c": "আর্কটিক টার্ন",
+        "d": "পানকৌড়ি"
+      },
+      "answer": "b",
+      "explanation": "চামচঠোঁটি কাদাখোচা পৃথিবীর অতি বিপন্ন একটি পাখি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "পৃথিবীর অতি বিপন্ন একটি পাখি → চামচঠোঁটি কাদাখোচা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_66",
+      "type": "single",
+      "question": "শীতকালে কত প্রজাতির পাখি পরিযায়ী হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৮০ প্রজাতি",
+        "b": "২০৯ প্রজাতি",
+        "c": "২৪৪ প্রজাতি",
+        "d": "৩০১ প্রজাতি"
+      },
+      "answer": "b",
+      "explanation": "শীতকালে ২০৯ প্রজাতির পাখি পরিযায়ী হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "শীতকালে পরিযায়ী হয় → ২০৯ প্রজাতি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_67",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশে আগত শীতকালীন পরিযায়ী পাখি—",
+      "statements": [
+        "i. চামচঠোঁটি কাদাখোচা",
+        "ii. দোয়েল",
+        "iii. গোল্ডেন প্লোভার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "চামচঠোঁটি কাদাখোচা, হিমালয়ান পার্ট্রিজ, গোল্ডেন প্লোভার ও আর্কটিক টার্ন বাংলাদেশে আগত শীতকালীন পরিযায়ী পাখি।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "বাংলাদেশে আগত কয়েকটি উল্লেখযোগ্য শীতকালীন পরিযায়ী পাখি → চামচঠোঁটি কাদাখোচা, হিমালয়ান পার্ট্রিজ, গোল্ডেন প্লোভার, আর্কটিক টার্ন। [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_68",
+      "type": "single",
+      "question": "সর্বপ্রথম মাকড়সার জাল বোনার ধাপ পর্যবেক্ষণ করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কনরেড লরেঞ্জ",
+        "b": "নিকোলাস টিনবার্জেন",
+        "c": "কার্ল ফন ফ্রিস",
+        "d": "হ্যান্স পিটার্স"
+      },
+      "answer": "d",
+      "explanation": "হ্যান্স পিটার্স সর্বপ্রথম মাকড়সার জাল বোনার ধাপ পর্যবেক্ষণ করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "সর্বপ্রথম মাকড়সার জাল বোনার ধাপ পর্যবেক্ষণ করেন → হ্যান্স পিটার্স।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_69",
+      "type": "single",
+      "question": "মাকড়শার উদরে থাকা সিল্ক গ্রন্থি থেকে কী ক্ষরিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Glycoprotein",
+        "b": "Lipoprotein",
+        "c": "Scleroprotein",
+        "d": "Chromoprotein"
+      },
+      "answer": "c",
+      "explanation": "মাকড়শার উদরের সিল্ক গ্রন্থি থেকে Scleroprotein ক্ষরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "মাকড়শার উদরে থাকা সিল্ক গ্রন্থি থেকে ক্ষরিত হয় → Scleroprotein.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_70",
+      "type": "single",
+      "question": "মাকড়শার জালের রাসায়নিক উপাদান কোন প্রোটিন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফাইব্রোইন",
+        "b": "কেরাটিন",
+        "c": "কোলাজেন",
+        "d": "ইলাস্টিন"
+      },
+      "answer": "a",
+      "explanation": "মাকড়শার জালের রাসায়নিক উপাদান ফাইব্রোইন নামক প্রোটিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "মাকড়শার জালের রাসায়নিক উপাদান → ফাইব্রোইন নামক প্রোটিন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_71",
+      "type": "single",
+      "question": "Zig-Zag নৃত্য প্রদর্শন করে কোন প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্লেডিয়েটর ব্যাঙ",
+        "b": "তিন কাঁটা স্টিকলব্যাক",
+        "c": "পানকৌড়ি",
+        "d": "হেরিং গাল"
+      },
+      "answer": "b",
+      "explanation": "তিন কাঁটা স্টিকলব্যাক Zig-Zag নৃত্য প্রদর্শন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "Zig-Zag নৃত্য প্রদর্শন করে → তিন কাঁটা স্টিকলব্যাক।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_72",
+      "type": "single",
+      "question": "স্টিকলব্যাক অক্সিজেনের চাহিদা নিশ্চিত করতে কোন প্রক্রিয়ায় পানিস্রোত অব্যাহত রাখে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সোয়ার্মিং",
+        "b": "Zig-Zag নৃত্য",
+        "c": "নাপসিয়াল উড্ডয়ন",
+        "d": "ফ্যানিং"
+      },
+      "answer": "d",
+      "explanation": "স্টিকলব্যাক ফ্যানিং প্রক্রিয়ায় পানিস্রোত অব্যাহত রেখে অক্সিজেনের চাহিদা নিশ্চিত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "স্টিকলব্যাক অক্সিজেনের চাহিদা নিশ্চিত করতে পানিস্রোত অব্যাহত রাখে → ফ্যানিং প্রক্রিয়ায়।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_73",
+      "type": "single",
+      "question": "ফ্যানিং প্রক্রিয়ায় পানিস্রোত অব্যাহত রাখতে কোন পাখনা সঞ্চালিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পুচ্ছপাখনা",
+        "b": "পৃষ্ঠপাখনা",
+        "c": "বক্ষপাখনা",
+        "d": "শ্রোণিপাখনা"
+      },
+      "answer": "c",
+      "explanation": "বক্ষপাখনা সঞ্চালিত করে পরিমিত অক্সিজেন চাহিদা নিশ্চিতে পানিস্রোত অব্যাহত রাখাকে ফ্যানিং বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "বক্ষপাখনা সঞ্চালিত করে পরিমিত অক্সিজেন চাহিদা নিশ্চিতে পানিস্রোত অব্যাহত রাখাকে বলে → ফ্যানিং।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_74",
+      "type": "single",
+      "question": "গ্লেডিয়েটর ব্যাঙের বৈজ্ঞানিক নাম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Hypsiboas rosenbergi",
+        "b": "Hyla arborea",
+        "c": "Rana tigrina",
+        "d": "Bufo melanostictus"
+      },
+      "answer": "a",
+      "explanation": "গ্লেডিয়েটর ব্যাঙের বৈজ্ঞানিক নাম Hypsiboas rosenbergi।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "গ্লেডিয়েটর ব্যাঙের বৈজ্ঞানিক নাম → Hypsiboas rosenbergi.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_75",
+      "type": "single",
+      "question": "সদ্য পরিস্ফুটিত বংশধর বেড়ে ওঠা পর্যন্ত পিতা-মাতার সঙ্গে থাকাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সঞ্চয় আচরণ",
+        "b": "অপত্য যত্ন",
+        "c": "অভিপ্রয়াণ",
+        "d": "Altruism"
+      },
+      "answer": "b",
+      "explanation": "সদ্য পরিস্ফুটিত বংশধর বেড়ে ওঠা পর্যন্ত পিতা-মাতার সঙ্গে থাকাকে অপত্য যত্ন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "সদ্য পরিস্ফুটিত বংশধর বেড়ে ওঠা পর্যন্ত পিতা মাতার সঙ্গে থাকাকে বলে → অপত্য যত্ন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_76",
+      "type": "single",
+      "question": "বাংলাদেশে পানকৌড়ির জননকাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জানুয়ারি-এপ্রিল",
+        "b": "নভেম্বর-ফেব্রুয়ারি",
+        "c": "মার্চ-জুন",
+        "d": "মে-অক্টোবর"
+      },
+      "answer": "d",
+      "explanation": "বাংলাদেশে পানকৌড়ির জননকাল মে-অক্টোবর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "বাংলাদেশে পানকৌড়ির জননকাল → মে-অক্টোবর।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_77",
+      "type": "single",
+      "question": "সরলতম শিখন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাপেক্ষণ শিখন",
+        "b": "অনুকরণ শিখন",
+        "c": "অভ্যাসজনিত আচরণ",
+        "d": "প্রচেষ্টা ও ভুল শিখন"
+      },
+      "answer": "c",
+      "explanation": "সরলতম শিখন হলো অভ্যাসজনিত আচরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "সরলতম শিখন → অভ্যাসজনিত আচরণ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_78",
+      "type": "single",
+      "question": "প্যাভলভ কোন শিখনের পরীক্ষা করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাপেক্ষণ শিখন",
+        "b": "অনুকরণ শিখন",
+        "c": "অভ্যাসজনিত শিখন",
+        "d": "প্রচেষ্টা ও ভুল শিখন"
+      },
+      "answer": "a",
+      "explanation": "প্যাভলভ সাপেক্ষণ শিখনের পরীক্ষা করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "প্যাভলভ পরীক্ষা করেন → সাপেক্ষণ শিখনের।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_79",
+      "type": "multiple_completion",
+      "question": "শিখন আচরণের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. অভিজ্ঞতা ও অনুশীলনের মাধ্যমে অর্জিত হয়",
+        "ii. বংশপরম্পরায় প্রদর্শিত হয়",
+        "iii. সাধারণত উচ্চশ্রেণির প্রাণিতে দেখা যায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "শিখন আচরণ জন্মগত নয়, অভিজ্ঞতা ও অনুশীলনে অর্জিত, বংশপরম্পরায় প্রদর্শিত হয় না এবং সাধারণত উচ্চশ্রেণির প্রাণিতে দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "শিখন আচরণের বৈশিষ্ট্য → জন্মগত নয়, বরং অভিজ্ঞতা ও অনুশীলনের মাধ্যমে অর্জিত হয়; জটিল প্রকৃতির এবং সর্বদা পরিবর্তনশীল; বংশপরম্পরায় প্রদর্শিত হয় না; অভিযোজনীয় এবং অভিজ্ঞতার আলোকে পরিবর্তনের মধ্য দিয়ে বিকশিত হয়; উদ্দীপক ও প্রতিক্রিয়ার মধ্যে নতুন সম্পর্ক স্থাপন করে; প্রজাতির জন্য সুনির্দিষ্ট কিংবা স্বভাবজাত নয়; সাধারণত উচ্চশ্রেণির প্রাণিতে দেখা যায়।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_80",
+      "type": "single",
+      "question": "হাঁসের ছানার মাকে অনুসরণ কোন ধরনের আচরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অভ্যাসজনিত শিখন আচরণ",
+        "b": "অনুকরণ শিখন আচরণ",
+        "c": "সাপেক্ষণ শিখন আচরণ",
+        "d": "সহজাত প্রতিবর্ত আচরণ"
+      },
+      "answer": "b",
+      "explanation": "হাঁসের ছানার মাকে অনুসরণ অনুকরণ শিখন আচরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "হাঁসের ছানার মাকে অনুসরণ → অনুকরণ শিখন আচরণ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_81",
+      "type": "single",
+      "question": "কুকুরের লালাক্ষরণে প্যাভলভের পরীক্ষা কোনটির উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অনপেক্ষ প্রতিবর্ত",
+        "b": "ক্রমিক প্রতিবর্ত",
+        "c": "ভিসেরাল প্রতিবর্ত",
+        "d": "সাপেক্ষ প্রতিবর্ত"
+      },
+      "answer": "d",
+      "explanation": "কুকুরের লালাক্ষরণে প্যাভলভের পরীক্ষা সাপেক্ষ প্রতিবর্তের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "কুকুরের লালাক্ষরণে প্যাভলভের পরীক্ষা → সাপেক্ষ প্রতিবর্তের উদাহরণ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_82",
+      "type": "single",
+      "question": "ক্ষুধার্ত প্রাণী অন্যকে খাবার খেতে দেখলে তার লালা ক্ষরণ হয়; এটি কোন ধরনের প্রতিবর্ত ক্রিয়া?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রমিক প্রতিবর্ত",
+        "b": "গভীর প্রতিবর্ত",
+        "c": "অনপেক্ষ প্রতিবর্ত",
+        "d": "ভিসেরাল প্রতিবর্ত"
+      },
+      "answer": "c",
+      "explanation": "ক্ষুধার্ত প্রাণী অন্যকে খাবার খেতে দেখলে লালা ক্ষরণ অনপেক্ষ প্রতিবর্ত ক্রিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "ক্ষুধার্ত প্রাণী অন্যকে খাবার খেতে দেখলে তার লালা ক্ষরণ হয়, এটি → অনপেক্ষ প্রতিবর্ত ক্রিয়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_83",
+      "type": "single",
+      "question": "পরস্পরের প্রতি সহমর্মিতা বা পরার্থপরতাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Altruism",
+        "b": "Imprinting",
+        "c": "Habituation",
+        "d": "Swarming"
+      },
+      "answer": "a",
+      "explanation": "পরস্পরের প্রতি সহমর্মিতা বা পরার্থপরতাকে Altruism বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "পরস্পরের প্রতি সহমর্মিতা বা পরার্থপরতাকে বলে → Altruism.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_84",
+      "type": "multiple_completion",
+      "question": "Altruism দেখা যায়—",
+      "statements": [
+        "i. কোকিলে",
+        "ii. বেবুনে",
+        "iii. ডলফিনে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মৌমাছি, বেবুন, রক্তচোষা বাদুড়, ডলফিন, রেসাস বানর প্রভৃতিতে Altruism দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "Altruism দেখা যায় → মৌমাছি, বেবুন, ফলিয়েজ মাকড়শা, রক্তচোষা বাদুড়, ভারভেট বানর, ডলফিন, চিত্রা হরিণ ও রেসাস বানর ইত্যাদিতে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_85",
+      "type": "single",
+      "question": "মৌমাছির সামাজিক জীবনে অত্যন্ত গুরুত্বপূর্ণ ও সুস্পষ্ট আচরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পার্থেনোজেনেসিস",
+        "b": "Altruism",
+        "c": "সোয়ার্মিং",
+        "d": "অভিপ্রয়াণ"
+      },
+      "answer": "b",
+      "explanation": "মৌমাছির সামাজিক জীবনে Altruism অত্যন্ত গুরুত্বপূর্ণ ও সুস্পষ্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "মৌমাছির সামাজিক জীবনে অত্যন্ত গুরুত্বপূর্ণ ও সুস্পষ্ট → Altruism",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_86",
+      "type": "multiple_completion",
+      "question": "বাংলাদেশে পাওয়া যায় এমন মৌমাছির প্রজাতি—",
+      "statements": [
+        "i. Apis florea",
+        "ii. Apis mellifera",
+        "iii. Apis dorsata"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "বাংলাদেশে ৩ প্রজাতির মৌমাছি পাওয়া যায়: Apis indica, Apis dorsata ও Apis florea।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 94,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "বাংলাদেশে পাওয়া যায় ৩ প্রজাতির মৌমাছি → (Apis indica, Apis dorsata, Apis florea)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_87",
+      "type": "single",
+      "question": "মধু সংগ্রহের জন্য কৃত্রিম উপায়ে চাষ করা হয় কোন মৌমাছি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Apis dorsata",
+        "b": "Apis florea",
+        "c": "Apis laboriosa",
+        "d": "Apis indica"
+      },
+      "answer": "d",
+      "explanation": "মধু সংগ্রহের জন্য Apis indica কৃত্রিম উপায়ে চাষ করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "মধু সংগ্রহের জন্য কৃত্রিম উপায়ে চাষ করা হয় → Apis indica.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_88",
+      "type": "single",
+      "question": "মৌমাছির দেহ আবরণ কী দ্বারা গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেরাটিন",
+        "b": "সেলুলোজ",
+        "c": "কাইটিন",
+        "d": "ফাইব্রোইন"
+      },
+      "answer": "c",
+      "explanation": "মৌমাছির দেহ আবরণ কাইটিন দ্বারা গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "মৌমাছির দেহ আবরণ গঠিত → কাইটিন দ্বারা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_89",
+      "type": "single",
+      "question": "রাণী ও কর্মী মৌমাছির ক্রোমোসোম সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৬টি",
+        "b": "২৪টি",
+        "c": "৩২টি",
+        "d": "৪৮টি"
+      },
+      "answer": "c",
+      "explanation": "রাণী ও কর্মী মৌমাছির ক্রোমোসোম ৩২টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "রাণী, কর্মী মৌমাছির ক্রোমোসোম থাকে → ৩২ টি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_90",
+      "type": "single",
+      "question": "পুরুষ মৌমাছির ক্রোমোসোম সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮টি",
+        "b": "১২টি",
+        "c": "১৬টি",
+        "d": "৩২টি"
+      },
+      "answer": "c",
+      "explanation": "পুরুষ মৌমাছির ক্রোমোসোম ১৬টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "পুরুষ মৌমাছির ক্রোমোসোম থাকে → ১৬ টি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_91",
+      "type": "single",
+      "question": "মৌমাছির কলোনিতে প্রধান ব্যক্তিত্ব কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাণী মৌমাছি",
+        "b": "কর্মী মৌমাছি",
+        "c": "পুরুষ মৌমাছি",
+        "d": "রাণী ও পুরুষ মৌমাছি"
+      },
+      "answer": "a",
+      "explanation": "কলোনিতে প্রধান ব্যক্তিত্ব রাণী মৌমাছি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "কলোনিতে প্রধান ব্যক্তিত্ব → রাণী মৌমাছি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_92",
+      "type": "single",
+      "question": "রাণী মৌমাছি থেকে নির্গত হয় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোপলিস",
+        "b": "ফেরোমন",
+        "c": "রাজকীয় জেলি",
+        "d": "মোম"
+      },
+      "answer": "b",
+      "explanation": "রাণী মৌমাছি থেকে ফেরোমন নির্গত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "ফেরোমন নির্গত হয় → রাণী মৌমাছি থেকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_93",
+      "type": "single",
+      "question": "রাণী মৌমাছির আয়ুষ্কাল কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১-২ বছর",
+        "b": "৩-৫ বছর",
+        "c": "৬-৮ বছর",
+        "d": "১০-১২ বছর"
+      },
+      "answer": "b",
+      "explanation": "রাণী মৌমাছির আয়ুষ্কাল ৩-৫ বছর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "রাণী মৌমাছির আয়ুষ্কাল → ৩-৫ বছর।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_94",
+      "type": "single",
+      "question": "মৌচাকে মরণযুদ্ধে লিপ্ত হয় কোন মৌমাছি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্মী মৌমাছি",
+        "b": "পুরুষ মৌমাছি",
+        "c": "রাণী ও পুরুষ মৌমাছি",
+        "d": "রাণী মৌমাছি"
+      },
+      "answer": "d",
+      "explanation": "মরণযুদ্ধে লিপ্ত হয় রাণী মৌমাছি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "মরণযুদ্ধে লিপ্ত হয় → রাণী মৌমাছি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_95",
+      "type": "multiple_completion",
+      "question": "রাণী মৌমাছির কাজ হলো—",
+      "statements": [
+        "i. মধু ও পরাগ সংগ্রহ",
+        "ii. সঙ্গমে লিপ্ত হওয়া",
+        "iii. ডিম দেয়া"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "রাণী মৌমাছির কাজ সকল মৌমাছিকে নিয়ন্ত্রণ, সঙ্গমে লিপ্ত হওয়া ও ডিম দেয়া; মধু ও পরাগ সংগ্রহ কর্মীর কাজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "রাণী মৌমাছির কাজ → সকল মৌমাছিকে নিয়ন্ত্রণ, সঙ্গমে লিপ্ত হওয়া, ডিম দেয়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_96",
+      "type": "single",
+      "question": "রাণী মৌমাছিতে কোন গ্রন্থিটি থাকে না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিষগ্রন্থি",
+        "b": "ম্যান্ডিবুলার গ্রন্থি",
+        "c": "লালাগ্রন্থি",
+        "d": "ডুফার গ্রন্থি"
+      },
+      "answer": "c",
+      "explanation": "রাণী মৌমাছির লালাগ্রন্থি থাকে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "লালাগ্রন্থি থাকে না → রাণী মৌমাছির।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_97",
+      "type": "single",
+      "question": "মৌমাছি কলোনির ক্ষুদ্রতম সদস্য এবং মৌচাকে সংখ্যায় সবচেয়ে বেশি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্মী মৌমাছি",
+        "b": "রাণী মৌমাছি",
+        "c": "পুরুষ মৌমাছি",
+        "d": "রাণী ও পুরুষ মৌমাছি"
+      },
+      "answer": "a",
+      "explanation": "কলোনির ক্ষুদ্রতম সদস্য ও মৌচাকে সবচেয়ে বেশি থাকে কর্মী মৌমাছি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "কলোনির ক্ষুদ্রতম সদস্য/মৌচাকে সবচেয়ে বেশি থাকে → কর্মী মৌমাছি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_98",
+      "type": "single",
+      "question": "একটি মৌচাকে সাধারণত কর্মী মৌমাছির সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১-৫ হাজার",
+        "b": "১০-২০ হাজার",
+        "c": "২০-৪০ হাজার",
+        "d": "৬০-৮০ হাজার"
+      },
+      "answer": "d",
+      "explanation": "মৌচাকে কর্মী মৌমাছির সংখ্যা ৬০-৮০ হাজার; কখনও লক্ষাধিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "মৌচাকে কর্মী মৌমাছির সংখ্যা → ৬০-৮০ হাজার; কখনও লক্ষাধিক।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_99",
+      "type": "single",
+      "question": "কর্মী মৌমাছি মূলত কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উর্বর স্ত্রী সদস্য",
+        "b": "বন্ধ্যা স্ত্রী সদস্য",
+        "c": "বন্ধ্যা পুরুষ সদস্য",
+        "d": "উর্বর পুরুষ সদস্য"
+      },
+      "answer": "b",
+      "explanation": "কর্মী মৌমাছি মূলত বন্ধ্যা স্ত্রী সদস্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "কর্মী মৌমাছি মূলত → বন্ধ্যা স্ত্রী সদস্য।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_100",
+      "type": "multiple_completion",
+      "question": "কর্মী মৌমাছির ক্ষেত্রে প্রযোজ্য—",
+      "statements": [
+        "i. প্রজননে অক্ষম",
+        "ii. মধু ও পরাগ সংগ্রহে অংশ নেয়",
+        "iii. হ্যাপ্লয়েড প্রকৃতির"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "কর্মী মৌমাছি প্রজননে অক্ষম এবং মধু ও পরাগ সংগ্রহে অংশ নেয়; পুরুষ মৌমাছি হ্যাপ্লয়েড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "কর্মী মৌমাছি → প্রজননে অক্ষম, মধু ও পরাগ সংগ্রহে অংশ নেয়।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_101",
+      "type": "single",
+      "question": "মৌচাকে খাদ্য সংগ্রহ কোন মৌমাছির কাজ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাণী মৌমাছি",
+        "b": "পুরুষ মৌমাছি",
+        "c": "রাণী ও পুরুষ মৌমাছি",
+        "d": "কর্মী মৌমাছি"
+      },
+      "answer": "d",
+      "explanation": "খাদ্য সংগ্রহ কর্মী মৌমাছির কাজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "খাদ্য সংগ্রহ → কর্মী মৌমাছির কাজ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_102",
+      "type": "multiple_completion",
+      "question": "কর্মী মৌমাছিদের রয়েছে—",
+      "statements": [
+        "i. পরাগঝুড়ি",
+        "ii. রেণু চিরুনি",
+        "iii. মোমগ্রন্থি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "কর্মী মৌমাছিদের পরাগঝুড়ি, রেণু চিরুনি, মোমগ্রন্থি ও দীর্ঘ প্রোবোসিস রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "কর্মী মৌমাছিদের রয়েছে → পরাগঝুড়ি, রেণু চিরুনি, মোমগ্রন্থি ও দীর্ঘ প্রোবোসিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_103",
+      "type": "single",
+      "question": "প্রোপলিস উৎপাদন করে কোন মৌমাছি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাণী মৌমাছি",
+        "b": "পুরুষ মৌমাছি",
+        "c": "কর্মী মৌমাছি",
+        "d": "রাণী ও পুরুষ মৌমাছি"
+      },
+      "answer": "c",
+      "explanation": "প্রোপলিস উৎপাদন করে কর্মী মৌমাছি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "প্রোপলিস উৎপাদন করে → কর্মী মৌমাছি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_104",
+      "type": "single",
+      "question": "কর্মী মৌমাছিরা রাণীকে কত দিনের মধ্যে পূর্ণাঙ্গ করে তোলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০ দিন",
+        "b": "১৬ দিন",
+        "c": "২১ দিন",
+        "d": "২৪ দিন"
+      },
+      "answer": "b",
+      "explanation": "কর্মী মৌমাছিরা রাণীকে ১৬ দিনের মধ্যে পূর্ণাঙ্গ করে তোলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "কর্মী মৌমাছিরা রাণীকে পূর্ণাঙ্গ করে তোলে → ১৬ দিনের মধ্যে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_105",
+      "type": "single",
+      "question": "রাণী মৌমাছির মস্তক থেকে ক্ষরিত ফেরোমনের কাজ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সদস্যদের সংঘবদ্ধ রাখা",
+        "b": "খাদ্যের উৎস নির্দেশ করা",
+        "c": "মৌচাক নির্মাণে মোম জোগানো",
+        "d": "লার্ভাকে পুষ্টি সরবরাহ করা"
+      },
+      "answer": "a",
+      "explanation": "রাণী মৌমাছির মস্তক থেকে ক্ষরিত ফেরোমন মৌচাকে বিভিন্ন সদস্যদের সংঘবদ্ধ রাখতে সাহায্য করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "রাণী মৌমাছির মস্তক থেকে ক্ষরিত ফেরোমন → মৌচাকে বিভিন্ন সদস্যদের সংঘবদ্ধ রাখতে সাহায্য করে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_106",
+      "type": "single",
+      "question": "পুরুষ মৌমাছি কোন প্রকৃতির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডিপ্লয়েড",
+        "b": "হ্যাপ্লয়েড",
+        "c": "ট্রিপ্লয়েড",
+        "d": "টেট্রাপ্লয়েড"
+      },
+      "answer": "b",
+      "explanation": "পুরুষ মৌমাছি হ্যাপ্লয়েড প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "পুরুষ মৌমাছি → হ্যাপ্লয়েড প্রকৃতির।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_107",
+      "type": "single",
+      "question": "অনিষিক্ত ডিম থেকে পুরুষ মৌমাছি কোন প্রক্রিয়ায় সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পলিএমব্রায়োনি",
+        "b": "কনজুগেশন",
+        "c": "সুপার সিডিওর",
+        "d": "পার্থেনোজেনেসিস"
+      },
+      "answer": "d",
+      "explanation": "অনিষিক্ত ডিম থেকে পার্থেনোজেনেসিস প্রক্রিয়ায় পুরুষ মৌমাছি সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "অনিষিক্ত ডিম থেকে পুরুষ মৌমাছি সৃষ্টি হয় → পার্থেনোজেনেসিস প্রক্রিয়ায়।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_108",
+      "type": "single",
+      "question": "নতুন আবাস গড়ার জন্য রাণী ও কর্মী মৌমাছির উড়ে যাওয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নাপসিয়াল উড্ডয়ন",
+        "b": "অভিপ্রয়াণ",
+        "c": "সোয়ার্মিং",
+        "d": "সুপার সিডিওর"
+      },
+      "answer": "c",
+      "explanation": "নতুন আবাস গড়ার জন্য রাণী ও কর্মী মৌমাছির উড়ে যাওয়াকে সোয়ার্মিং বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "নতুন আবাস গড়ার জন্য রাণী ও কর্মী মৌমাছির উড়ে যাওয়াকে বলে → সোয়ার্মিং।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_109",
+      "type": "single",
+      "question": "মৌমাছির সোয়ার্মিং কখন দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্মী মৌমাছির আধিক্য হলে",
+        "b": "পুরুষ মৌমাছির আধিক্য হলে",
+        "c": "রাণী মৌমাছি মারা গেলে",
+        "d": "মৌচাকে খাদ্য সংকট হলে"
+      },
+      "answer": "a",
+      "explanation": "কর্মী মৌমাছির আধিক্য হলে মৌমাছির সোয়ার্মিং দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "মৌমাছির সোয়ার্মিং দেখা যায় → কর্মী মৌমাছির আধিক্য হলে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_110",
+      "type": "single",
+      "question": "কোন পাখিতে অপত্য যত্ন দেখা যায় না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পানকৌড়ি",
+        "b": "কোকিল",
+        "c": "টুনটুনি",
+        "d": "হেরিং গাল"
+      },
+      "answer": "b",
+      "explanation": "কাউবার্ড ও কোকিল পাখিতে অপত্য যত্ন দেখা যায় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "অপত্য যত্ন দেখা যায় না → কাউবার্ড ও কোকিল পাখিতে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_111",
+      "type": "single",
+      "question": "মৌচাকে সদস্যদের সংঘবদ্ধ রাখতে সাহায্য করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাজকীয় জেলি",
+        "b": "প্রোপলিস",
+        "c": "মৌমাছির নৃত্য",
+        "d": "ফেরোমন"
+      },
+      "answer": "d",
+      "explanation": "মৌচাকে সদস্যদের সংঘবদ্ধ রাখতে ফেরোমন সাহায্য করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "মৌচাকে সদস্যদের সংঘবদ্ধ রাখতে সাহায্য করে → ফেরোমন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_112",
+      "type": "single",
+      "question": "রাণী হিসেবে নির্বাচিত লার্ভাকে কী খাওয়ানো হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মধু",
+        "b": "পরাগরেণু",
+        "c": "রয়্যাল জেলি",
+        "d": "প্রোপলিস"
+      },
+      "answer": "c",
+      "explanation": "রাণী হিসেবে নির্বাচিত লার্ভাকে রাজসিক/রাজকীয় জেলি বা রয়্যাল জেলি খাওয়ানো হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "রাণী হিসেবে নির্বাচিত লার্ভাকে খাওয়ানো হয় → রাজসিক জেলী/ রাজকীয় জেলি/রয়্যাল জেলি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_113",
+      "type": "single",
+      "question": "রাজকীয় জেলি তৈরি করা কোন মৌমাছির কাজ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্মী মৌমাছি",
+        "b": "রাণী মৌমাছি",
+        "c": "পুরুষ মৌমাছি",
+        "d": "রাণী ও পুরুষ মৌমাছি"
+      },
+      "answer": "a",
+      "explanation": "রাজকীয় জেলি তৈরি করা কর্মী মৌমাছির কাজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "রাজকীয় জেলি তৈরি করা → কর্মী মৌমাছির কাজ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_114",
+      "type": "single",
+      "question": "রাজকীয় জেলি খেয়ে রাণী মৌমাছিতে রূপান্তরিত হওয়ার প্রক্রিয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পার্থেনোজেনেসিস",
+        "b": "সুপার সিডিওর",
+        "c": "সোয়ার্মিং",
+        "d": "মেটামরফোসিস"
+      },
+      "answer": "b",
+      "explanation": "রাজকীয় জেলি খেয়ে রাণী মৌমাছিতে রূপান্তরিত হওয়ার প্রক্রিয়াকে সুপার সিডিওর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "রাজকীয় জেলি খেয়ে রাণী মৌমাছিতে রূপান্তরিত হওয়ার প্রক্রিয়াকে বলে → সুপার সিডিওর।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_115",
+      "type": "single",
+      "question": "রাজকীয় জেলিতে প্রোটিনের পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫-৮%",
+        "b": "১২-১৫%",
+        "c": "২০-২৫%",
+        "d": "৩০-৩৫%"
+      },
+      "answer": "b",
+      "explanation": "রাজকীয় জেলিতে প্রোটিন থাকে ১২-১৫%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "রাজকীয় জেলিতে প্রোটিন থাকে → ১২-১৫% (আলীম স্যার)",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_116",
+      "type": "single",
+      "question": "রাজকীয় জেলিতে লিপিডের পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "০.৫-১%",
+        "b": "৩-৬%",
+        "c": "৮-১০%",
+        "d": "১৫-২০%"
+      },
+      "answer": "b",
+      "explanation": "রাজকীয় জেলিতে লিপিড থাকে ৩-৬%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "রাজকীয় জেলিতে লিপিড থাকে → ৩-৬% (আলীম স্যার)",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_117",
+      "type": "single",
+      "question": "মৌমাছির রাজকীয় জেলি কোন গ্রন্থি হতে ক্ষরিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মোমগ্রন্থি ও লালাগ্রন্থি",
+        "b": "বিষগ্রন্থি ও ডুফার গ্রন্থি",
+        "c": "ন্যাসোনভ ও মোমগ্রন্থি",
+        "d": "হাইপোফ্যারিঞ্জিয়াল ও ম্যান্ডিবুলার"
+      },
+      "answer": "d",
+      "explanation": "মৌমাছির রাজকীয় জেলি হাইপোফ্যারিঞ্জিয়াল ও ম্যান্ডিবুলার গ্রন্থি হতে ক্ষরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "মৌমাছির রাজকীয় জেলি ক্ষরণ হয় → হাইপোফ্যারিঞ্জিয়াল ও ম্যান্ডিবুলার গ্রন্থি হতে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_118",
+      "type": "single",
+      "question": "নাপসিয়াল উড্ডয়নে অংশ নেয় কোন মৌমাছি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাণী ও কর্মী মৌমাছি",
+        "b": "কর্মী ও ড্রোন মৌমাছি",
+        "c": "রাণী ও ড্রোন মৌমাছি",
+        "d": "শুধু কর্মী মৌমাছি"
+      },
+      "answer": "c",
+      "explanation": "নাপসিয়াল উড্ডয়নে অংশ নেয় রাণী ও ড্রোন মৌমাছি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "নাপসিয়াল উড্ডয়নে অংশ নেয় → রাণী ও ড্রোন মৌমাছি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_119",
+      "type": "single",
+      "question": "মৌমাছি দূরবর্তী খাবারের উৎস সম্পর্কে অন্য সদস্যদের অবহিত করে কোন নৃত্যের মাধ্যমে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ওয়াগল নৃত্য",
+        "b": "বৃত্তাকার নৃত্য",
+        "c": "Zig-Zag নৃত্য",
+        "d": "ক্রিসেন্ট নৃত্য"
+      },
+      "answer": "a",
+      "explanation": "মৌমাছি দূরবর্তী খাবারের উৎস সম্পর্কে ওয়াগল নৃত্যের মাধ্যমে অবহিত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "মৌমাছি দূরবর্তী খাবারের উৎস সম্পর্কে অন্য সদস্যদের অবহিত করে → ওয়াগল নৃত্যের মাধ্যমে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_120",
+      "type": "single",
+      "question": "মৌমাছির ওয়াগল নৃত্যের গতিপথ কোন ইংরেজি সংখ্যা/বর্ণের মতো?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "'0'",
+        "b": "'8'",
+        "c": "'S'",
+        "d": "'Z'"
+      },
+      "answer": "b",
+      "explanation": "ওয়াগল নৃত্যের গতিপথ ইংরেজী '8' এর মতো।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "ওয়াগল নৃত্যের গতিপথ → ইংরেজী '8' এর মতো।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_121",
+      "type": "single",
+      "question": "মৌমাছির ভাষা বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মৌমাছির গুঞ্জন",
+        "b": "পাখার কম্পন",
+        "c": "শুঙ্গের স্পর্শ",
+        "d": "মৌমাছির নৃত্য"
+      },
+      "answer": "d",
+      "explanation": "মৌমাছির নৃত্যকে মৌমাছির ভাষা বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "মৌমাছির ভাষা বলা হয় → মৌমাছির নৃত্যকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_122",
+      "type": "single",
+      "question": "প্রাণির আচরণ সম্বন্ধে জ্ঞানলাভ করাকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ecology",
+        "b": "Physiology",
+        "c": "Ethology",
+        "d": "Ethnology"
+      },
+      "answer": "c",
+      "explanation": "প্রাণির আচরণ সম্বন্ধে জ্ঞানলাভ করাকে Ethology বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "প্রাণির আচরণ সম্বন্ধে জ্ঞানলাভ করাকে বলা হয় → Ethology.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_123",
+      "type": "single",
+      "question": "প্রাণী প্রধানত কত ধরনের উদ্দীপকের প্রতি সাড়া দিয়ে আচরণের পরিবর্তন ঘটায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ ধরনের",
+        "b": "৪ ধরনের",
+        "c": "৫ ধরনের",
+        "d": "৬ ধরনের"
+      },
+      "answer": "b",
+      "explanation": "প্রাণী প্রধানত ৪ ধরনের উদ্দীপকের প্রতি সাড়া দিয়ে আচরণের পরিবর্তন ঘটায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "প্রাণী আচরণের পরিবর্তন ঘটায় প্রধানত → ৪ ধরনের উদ্দীপকের প্রতি সাড়া দিয়ে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_124",
+      "type": "single",
+      "question": "সেক্স ফেরোমন কোন ধরনের উদ্দীপক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাসায়নিক উদ্দীপক",
+        "b": "যান্ত্রিক উদ্দীপক",
+        "c": "আলোক উদ্দীপক",
+        "d": "তাপীয় উদ্দীপক"
+      },
+      "answer": "a",
+      "explanation": "সেক্স ফেরোমন একটি রাসায়নিক উদ্দীপক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "সেক্স ফেরোমন একটি → রাসায়নিক উদ্দীপক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_125",
+      "type": "single",
+      "question": "শিখন জিনের অপর নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাম্পিং জিন",
+        "b": "স্মার্ট জিন",
+        "c": "হাউসকিপিং জিন",
+        "d": "রেগুলেটর জিন"
+      },
+      "answer": "b",
+      "explanation": "শিখন জিনের অপর নাম স্মার্ট জিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "শিখন জিনের অপর নাম → স্মার্ট জিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_126",
+      "type": "single",
+      "question": "শিম্পাঞ্জির জিন মানুষের জিন হতে কত শতাংশ আলাদা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২%",
+        "b": "৫%",
+        "c": "১০%",
+        "d": "১৫%"
+      },
+      "answer": "a",
+      "explanation": "শিম্পাঞ্জির জিন মানুষের জিন হতে ২% আলাদা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "শিম্পাঞ্জির জিন মানুষের জিন হতে → ২% আলাদা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_127",
+      "type": "single",
+      "question": "কার্প জাতীয় মাছ প্রজননের সময় কোন ধরনের ট্যাক্সিস প্রদর্শন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধনাত্মক রিওট্যাক্সিস",
+        "b": "ঋণাত্মক হাইড্রোট্যাক্সিস",
+        "c": "ধনাত্মক কেমোট্যাক্সিস",
+        "d": "ঋণাত্মক রিওট্যাক্সিস"
+      },
+      "answer": "d",
+      "explanation": "কার্প জাতীয় মাছ প্রজননের সময় ঋণাত্মক রিওট্যাক্সিস প্রদর্শন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "কার্প জাতীয় মাছ প্রজননের সময় প্রদর্শন করে → ঋণাত্মক রিওট্যাক্সিস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_128",
+      "type": "single",
+      "question": "প্রতিবর্তী ক্রিয়া স্নায়ুতন্ত্রের কোন অংশ দ্বারা নিয়ন্ত্রিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেরেব্রাম",
+        "b": "সেরেবেলাম",
+        "c": "স্পাইনাল কর্ড",
+        "d": "থ্যালামাস"
+      },
+      "answer": "c",
+      "explanation": "প্রতিবর্তী ক্রিয়া স্পাইনাল কর্ড দ্বারা নিয়ন্ত্রিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "প্রতিবর্তী ক্রিয়া নিয়ন্ত্রিত হয় স্নায়ুতন্ত্রের → স্পাইনাল কর্ড দ্বারা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_129",
+      "type": "multiple_completion",
+      "question": "প্রাণির FAP কেন্দ্রিক আচরণ—",
+      "statements": [
+        "i. বিগ্রহ আচরণ",
+        "ii. অভিপ্রয়াণ",
+        "iii. অনুকরণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "প্রাণির FAP কেন্দ্রিক আচরণ: বিগ্রহ আচরণ, যুগলবন্দি ও মৈথুন, বাৎসল্য, অভিপ্রয়াণ ও সঞ্চয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "প্রাণির FAP কেন্দ্রিক আচরণ → বিগ্রহ আচরণ, যুগলবন্দি ও মৈথুন, বাৎসল্য, অভিপ্রয়াণ, সঞ্চয়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_130",
+      "type": "multiple_completion",
+      "question": "মাকড়সার জালে কীটপতঙ্গ আটকে যাওয়ার আঠালো পদার্থ—",
+      "statements": [
+        "i. এগ্রিগেট",
+        "ii. ফ্ল্যাজেলিফর্ম",
+        "iii. টিউবুলিফর্ম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মাকড়সার জালের আঠালো পদার্থ এগ্রিগেট, ফ্ল্যাজেলিফর্ম ও টিউবুলিফর্ম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "মাকড়সার জালে থাকা আঠালো পদার্থ যাতে কীটপতঙ্গ আটকে যায় → এগ্রিগেট, ফ্ল্যাজেলিফর্ম, টিউবুলিফর্ম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_131",
+      "type": "single",
+      "question": "অ্যালট্রুইজম সবচেয়ে বেশি দেখা যায় কোন মৌমাছিতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্মী মৌমাছি",
+        "b": "রাণী মৌমাছি",
+        "c": "পুরুষ মৌমাছি",
+        "d": "রাণী ও পুরুষ মৌমাছি"
+      },
+      "answer": "a",
+      "explanation": "অ্যালট্রুইজম সবচেয়ে বেশি কর্মী মৌমাছিতে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "অ্যালট্রুইজম সবচেয়ে বেশি → কর্মী মৌমাছি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_132",
+      "type": "single",
+      "question": "হেরিং গালে কোন আচরণ দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সঞ্চয় সহজাত আচরণ",
+        "b": "অভিপ্রয়ান সহজাত আচরণ",
+        "c": "অনুকরণ শিখন আচরণ",
+        "d": "অভ্যাসজনিত শিখন আচরণ"
+      },
+      "answer": "b",
+      "explanation": "হেরিং গালে অভিপ্রয়ান সহজাত আচরণ দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "হেরিং গাল এ দেখা যায় → অভিপ্রয়ান সহজাত আচরণ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_133",
+      "type": "single",
+      "question": "প্রজনন ঋতুতে কার্প মাছের হালদায় আগমন কোন ধরনের ট্যাক্সিস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইড্রোট্যাক্সিস",
+        "b": "কেমোট্যাক্সিস",
+        "c": "থার্মোট্যাক্সিস",
+        "d": "রিওট্যাক্সিস"
+      },
+      "answer": "d",
+      "explanation": "প্রজনন ঋতুতে কার্প মাছের হালদায় আগমন রিওট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "প্রজনন ঋতুতে কার্প মাছের হালদায় আগমন → রিওট্যাক্সিস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_134",
+      "type": "single",
+      "question": "স্যামন মাছ প্রজনন ঋতুতে বিপরীত দিকে গমন করে কোন ট্যাক্সিসের মাধ্যমে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধনাত্মক রিওট্যাক্সিস",
+        "b": "ঋণাত্মক হাইড্রোট্যাক্সিস",
+        "c": "ঋণাত্মক রিওট্যাক্সিস",
+        "d": "ঋণাত্মক কেমোট্যাক্সিস"
+      },
+      "answer": "c",
+      "explanation": "স্যামন মাছ প্রজনন ঋতুতে ঋণাত্মক রিওট্যাক্সিসের মাধ্যমে বিপরীত দিকে গমন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১৩৪",
+        "raw_fact": "স্যামন মাছ প্রজনন ঋতুতে বিপরীত দিকে গমন করে → ঋণাত্মক রিওট্যাক্সিসের মাধ্যমে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_135",
+      "type": "single",
+      "question": "পাখি অভিপ্রয়াণে কোন ট্যাক্সিসের মাধ্যমে সঠিক পথে চলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যাগনেটোট্যাক্সিস",
+        "b": "অ্যানিমোট্যাক্সিস",
+        "c": "ফটোট্যাক্সিস",
+        "d": "থার্মোট্যাক্সিস"
+      },
+      "answer": "a",
+      "explanation": "পাখি অভিপ্রয়াণে ম্যাগনেটোট্যাক্সিসের মাধ্যমে সঠিক পথে চলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১৩৫",
+        "raw_fact": "পাখি অভিপ্রয়াণে সঠিক পথে চলে → ম্যাগনেটোট্যাক্সিসের মাধ্যমে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_136",
+      "type": "multiple_completion",
+      "question": "সাপেক্ষ প্রতিবর্তীর বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. পূর্বের অভিজ্ঞতার ওপর নির্ভর করে",
+        "ii. বংশানুক্রমে সঞ্চারিত হয়",
+        "iii. স্থায়ী বা বিলুপ্ত হয়ে যেতে পারে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সাপেক্ষ প্রতিবর্তী পূর্বের অভিজ্ঞতার ওপর নির্ভর করে, স্থায়ী বা বিলুপ্ত হয়ে যেতে পারে এবং বংশানুক্রমে সঞ্চারিত হয় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১৩৬",
+        "raw_fact": "সাপেক্ষ প্রতিবর্তীর বৈশিষ্ট্য → পূর্বের অভিজ্ঞতার ওপর নির্ভর করে; স্থায়ী বা বিলুপ্ত হয়ে যেতে পারে; বংশানুক্রমে সঞ্চারিত হয় না; জটিল; প্রাথমিকভাবে কোনো সহজাত প্রতিবর্তী ক্রিয়ার ওপর নির্ভরশীল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_137",
+      "type": "single",
+      "question": "Plantar Reflex কোন ধরনের প্রতিবর্ত ক্রিয়া?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গভীর প্রতিবর্ত",
+        "b": "সুপারফিসিয়াল প্রতিবর্ত",
+        "c": "ভিসেরাল প্রতিবর্ত",
+        "d": "ক্রমিক প্রতিবর্ত"
+      },
+      "answer": "b",
+      "explanation": "Plantar Reflex সুপারফিসিয়াল প্রতিবর্ত ক্রিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "১৩৭",
+        "raw_fact": "Plantar Reflex → সুপারফিসিয়াল প্রতিবর্ত ক্রিয়া।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_T01",
+      "type": "single",
+      "question": "ইলিশ মাছের স্রোতের উজানে ডিম পাড়া কোন ধরনের ট্যাক্সিস?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধনাত্মক রিওট্যাক্সিস",
+        "b": "ঋণাত্মক হাইড্রোট্যাক্সিস",
+        "c": "ধনাত্মক কেমোট্যাক্সিস",
+        "d": "ঋণাত্মক রিওট্যাক্সিস"
+      },
+      "answer": "d",
+      "explanation": "মাছের পোনার স্রোতমুখী চলন ধনাত্মক রিওট্যাক্সিস; কিন্তু ইলিশ মাছের স্রোতের উজানে ডিম পাড়া ঋণাত্মক রিওট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "মাছের পোনার স্রোতমুখী চলন → ধনাত্মক রিওট্যাক্সিস; ইলিশ মাছের স্রোতের উজানে ডিম পাড়া → ঋণাত্মক রিওট্যাক্সিস।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_T02",
+      "type": "multiple_completion",
+      "question": "ট্যাক্সিস সম্পর্কিত সঠিক তথ্য—",
+      "statements": [
+        "i. তরল পদার্থে স্রোতজনিত ট্যাক্সিস হলো রিওট্যাক্সিস",
+        "ii. পানি বা আর্দ্রতার প্রতি প্রতিক্রিয়া হলো হাইড্রোট্যাক্সিস",
+        "iii. বায়ুর প্রবাহজনিত ট্যাক্সিস হলো অ্যারোট্যাক্সিস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "তরল পদার্থে স্রোতজনিত ট্যাক্সিস রিওট্যাক্সিস; পানি/আর্দ্রতার প্রতি প্রতিক্রিয়া হাইড্রোট্যাক্সিস। বায়ুপ্রবাহজনিত ট্যাক্সিস অ্যানিমোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "তরল পদার্থে প্রাণির স্রোতজনিত ট্যাক্সিস → রিওট্যাক্সিস; পানি/আর্দ্রতার প্রতি প্রাণির প্রতিক্রিয়া → হাইড্রোট্যাক্সিস।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_T03",
+      "type": "single",
+      "question": "অক্সিজেনের ঘনত্বের পার্থক্যের কারণে সাড়াজনিত ট্যাক্সিস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যানিমোট্যাক্সিস",
+        "b": "রিওট্যাক্সিস",
+        "c": "অ্যারোট্যাক্সিস",
+        "d": "হাইড্রোট্যাক্সিস"
+      },
+      "answer": "c",
+      "explanation": "বায়ুর প্রবাহজনিত ট্যাক্সিস অ্যানিমোট্যাক্সিস; কিন্তু অক্সিজেনের ঘনত্বের পার্থক্যজনিত ট্যাক্সিস অ্যারোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "বায়ুর প্রবাহজনিত ট্যাক্সিস → অ্যানিমোট্যাক্সিস; অক্সিজেনের ঘনত্বের পার্থক্যের কারণে সাড়াজনিত ট্যাক্সিস → অ্যারোট্যাক্সিস।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_T04",
+      "type": "multiple_completion",
+      "question": "ট্যাক্সিস সম্পর্কিত সঠিক তথ্য—",
+      "statements": [
+        "i. ভারসাম্যমূলক ট্যাক্সিস হলো ক্লাইনোট্যাক্সিস",
+        "ii. প্রাণির কৌণিক দিকমুখিতা হলো মেনোট্যাক্সিস",
+        "iii. স্মৃতিমূলক সাড়াদান হলো নেমোট্যাক্সিস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "প্রাণির কৌণিক দিকমুখিতা মেনোট্যাক্সিস; স্মৃতিমূলক সাড়াদান নেমোট্যাক্সিস। ভারসাম্যমূলক ট্যাক্সিস ট্রোপোট্যাক্সিস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "প্রাণির কৌণিক দিকমুখিতা → মেনোট্যাক্সিস; স্মৃতিমূলক সাড়াদান → নেমোট্যাক্সিস।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch12_T05",
+      "type": "single",
+      "question": "১০০ মিটারের কম দূরত্বের খাদ্য উৎসের জন্য মৌমাছি কোন নৃত্য করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বৃত্তাকার নৃত্য",
+        "b": "ওয়াগল নৃত্য",
+        "c": "Zig-Zag নৃত্য",
+        "d": "ক্রিসেন্ট নৃত্য"
+      },
+      "answer": "a",
+      "explanation": "১০০ মিটারের কম দূরত্বের জন্য চক্রাকার/বৃত্তাকার (Round) নৃত্য; ১০০/১৫০ মিটারের বেশি দূরত্বের জন্য ওয়াগল/দোদুল্য নৃত্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 95,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "মৌমাছি নৃত্য → ১০০ মিটার কম দূরত্বের জন্য চক্রাকার/বৃত্তাকার (Round) নৃত্য; ১০০/১৫০ মিটার এর অধিক দূরত্বের জন্য ওয়াগল/দোদুল্য নৃত্য সংঘটিত হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

@@ -23,9 +23,8 @@
         },
         {
           "fact_no": "৩৫",
-          "raw_text": "'অসম্পূর্ণ প্রকটতা'র F₂ জনুতে ফলাফল/অনুপাত → ১: ২: ১- লাল : গোলাপি : সাদা।",
-          "uncertain": true,
-          "uncertain_reason": "OCR garbled ': গোলাপি : সাদা' as ': : গোল'; verify exact printed color order from scan."
+          "raw_text": "'অসম্পূর্ণ প্রকটতা'র F₂ জনুতে ফলাফল/অনুপাত → ১ : ২ : ১ = লাল : গোলাপি : সাদা।",
+          "resolution": "Verified against scan: book prints '১ : ২ : ১ = লাল : গোলাপি : সাদা।'."
         },
         {
           "fact_no": "৩৬",
@@ -158,8 +157,7 @@
         {
           "fact_no": "৬৮",
           "raw_text": "পলিজেনিক ইনহেরিটেন্স-এর উদাহরণ → মানুষের উচ্চতা, গায়ের রং, চোখের রং, ওজন, বুদ্ধিমত্তা, গাভির দুধ, ভুট্টা বা গমের দানার রং। [DAT: 18-19]",
-          "uncertain": true,
-          "uncertain_reason": "Fact number ৬৮ was garbled ('হচ্ছে আহতি') at top of right column in OCR; verify exact printed text/number from scan."
+          "resolution": "Verified against scan: fact number ৬৮ and full text confirmed."
         },
         {
           "fact_no": "৬৯",
@@ -245,9 +243,8 @@
         },
         {
           "fact_no": "৮৯",
-          "raw_text": "Y-ক্রোমোসোম নিয়ন্ত্রিত বৈশিষ্ট্য → কানের লোম।",
-          "uncertain": true,
-          "uncertain_reason": "Opening symbol ('Y' or 'হোলান্ড্রিক জিন') before 'নিয়ন্ত্রিত বৈশিষ্ট্য' dropped in OCR; verify exact printed text from scan."
+          "raw_text": "Y নিয়ন্ত্রিত বৈশিষ্ট্য → কানের লোম।",
+          "resolution": "Verified against scan: book prints 'Y নিয়ন্ত্রিত বৈশিষ্ট্য → কানের লোম।'."
         },
         {
           "fact_no": "৯০",

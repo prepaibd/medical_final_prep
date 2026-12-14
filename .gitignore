@@ -7,4 +7,5 @@ __pycache__/
 rendered_pages/
 sources/
 *.zip
-data/*/_review/
+data/*/_review/*
+!data/*/_review/needs_review.json

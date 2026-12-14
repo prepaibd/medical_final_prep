@@ -118,9 +118,8 @@
         },
         {
           "fact_no": "১৫৯",
-          "raw_text": "তিনটি সাবসিডিয়ারি কোষ দ্বারা পরিবেষ্টিত স্টোমাকে → Anisocytic.",
-          "uncertain": true,
-          "uncertain_reason": "OCR read 'Anisocyte.' (possible printed typo for 'Anisocytic')"
+          "raw_text": "তিনটি সাবসিডিয়ারি কোষ দ্বারা পরিবেষ্টিত স্টোমাকে → Anisocyte.",
+          "resolution": "Verified against scan: book prints 'Anisocyte.' verbatim."
         },
         {
           "fact_no": "১৬০",

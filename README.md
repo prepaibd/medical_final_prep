@@ -69,8 +69,12 @@ question with its key, explanation, printed fact, সংশোধনী and a li
 expert marks each question **ঠিক আছে / ভুল / সন্দেহজনক**, with a comment and, if needed, the answer
 it should have.
 
-- Queues: সংশোধনী আছে, ভেরিফায়ার ফ্ল্যাগ (from `_mcq_report.md`), সময়নির্ভর (২০২৬), বিগত পরীক্ষা,
+- Queues: রিভিউ দরকার, সংশোধনী আছে, ভেরিফায়ার ফ্ল্যাগ (from `_mcq_report.md`), সময়নির্ভর (২০২৬), বিগত পরীক্ষা,
   সব প্রশ্ন, or any single set; status filter রিভিউ বাকি / ভুল / সন্দেহজনক / ঠিক আছে / পরিবর্তিত.
+- **রিভিউ দরকার** lists the questions in `data/<subject>/_review/needs_review.json`
+  (`{"items": {"<question id>": "<reason>"}}`): book answers kept as printed that differ from standard
+  textbooks or contradict another fact. The reason shows on each card and in the export. The page
+  opens on this queue when it has questions (biology: 39), otherwise on সংশোধনী আছে.
 - Verdicts are saved on this computer in `data/<subject>/_review/reviews.json`, with the reviewer's
   name, the time, and a fingerprint of the question. If the question is edited later, its verdict
   becomes "পরিবর্তিত" and the question returns to the queue.

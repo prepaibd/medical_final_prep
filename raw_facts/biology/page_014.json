@@ -139,8 +139,7 @@
         {
           "fact_no": "২১১",
           "raw_text": "Minivirus (আবিষ্কার ২০০৩) → (i) একটি DNA virus, (ii) এতে ১.২ মিলিয়ন বেস আছে, (iii) জিন-১০০০।",
-          "uncertain": true,
-          "uncertain_reason": "Printed/OCR'd as 'Minivirus' (often 'Mimivirus')"
+          "resolution": "Verified against scan: book prints 'Minivirus' verbatim."
         },
         {
           "fact_no": "২১২",

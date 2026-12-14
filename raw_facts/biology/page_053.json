@@ -161,8 +161,7 @@
         {
           "fact_no": "১৩৫",
           "raw_text": "জীবের symbiosis → তিন ধরনের: i. পারস্পরিকতা (Mutualism; +/+) → মৌমাছি ও ফুল। ii. সহজীবিতা (Commensalism; +/0) → তিমির গায়ে বার্নাকল (barnacles)। iii. পরজীবিতা (Parasitism; +/-) → মানুষের দেহে",
-          "uncertain": true,
-          "uncertain_reason": "Printed text in book cuts off after 'মানুষের দেহে'"
+          "resolution": "Verified against scan: book cuts off after 'মানুষের দেহে' on item iii; test only printed types/signs/examples without completing item iii."
         }
       ],
       "columns": [],

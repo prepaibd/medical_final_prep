@@ -1,0 +1,4719 @@
+{
+  "chapter_id": "zoology_ch02_2",
+  "subject_id": "biology",
+  "subject_name": "জীববিজ্ঞান",
+  "paper": "প্রাণিবিজ্ঞান",
+  "chapter_no": 2,
+  "chapter_title": "প্রাণির পরিচিতি: ঘাসফড়িং",
+  "reference_book": "আজমল স্যার",
+  "questions": [
+    {
+      "id": "biology_zoology_ch02_2_01",
+      "type": "single",
+      "question": "ঘাসফড়িং নিচের কোন শ্রেণির অন্তর্ভুক্ত প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Insecta",
+        "b": "Arachnida",
+        "c": "Crustacea",
+        "d": "Myriapoda"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িং Arthropoda পর্বের Insecta শ্রেণিভুক্ত প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "ঘাসফড়িং → Insecta শ্রেণিভুক্ত প্রাণী।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_02",
+      "type": "single",
+      "question": "পৃথিবীতে এ পর্যন্ত প্রায় কত প্রজাতির ঘাসফড়িং শনাক্ত করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রায় দুই হাজার প্রজাতির",
+        "b": "প্রায় বিশ হাজার প্রজাতির",
+        "c": "প্রায় দশ হাজার প্রজাতির",
+        "d": "প্রায় পঞ্চাশ হাজার প্রজাতির"
+      },
+      "answer": "b",
+      "explanation": "পৃথিবীতে প্রায় বিশ হাজার প্রজাতির ঘাসফড়িং শনাক্ত করা হয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "পৃথিবীতে ঘাসফড়িং শনাক্ত করা হয়েছে → প্রায় বিশ হাজার প্রজাতির।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_03",
+      "type": "single",
+      "question": "বাংলাদেশে প্রায় কত প্রজাতির ঘাসফড়িং শনাক্ত করা হয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রায় দশ প্রজাতির",
+        "b": "প্রায় পনেরো প্রজাতির",
+        "c": "প্রায় বিশ প্রজাতির",
+        "d": "প্রায় ত্রিশ প্রজাতির"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশে প্রায় বিশ প্রজাতির ঘাসফড়িং শনাক্ত করা হয়েছে।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "বাংলাদেশে ঘাসফড়িং শনাক্ত করা হয়েছে → প্রায় বিশ প্রজাতির। [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_04",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের দেহের বহিঃকঙ্কাল কোন পদার্থ দিয়ে নির্মিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেলুলোজ",
+        "b": "লিগনিন",
+        "c": "কেরাটিন",
+        "d": "কাইটিন"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের দেহের বহিঃকঙ্কাল কাইটিন দিয়ে নির্মিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "ঘাসফড়িং এর দেহের বহিঃকঙ্কাল নির্মিত → কাইটিন দিয়ে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_05",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের দেহ কয়টি অঞ্চলে বিভক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তিনটি",
+        "b": "দুটি",
+        "c": "চারটি",
+        "d": "পাঁচটি"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের দেহ মস্তক, বক্ষ ও উদর—এই তিনটি অঞ্চলে বিভক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "ঘাসফড়িং দেহ বিভক্ত → তিনটি অঞ্চলে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_06",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের মস্তকে পুঞ্জাক্ষি এবং অ্যান্টেনা কত জোড়া করে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুই জোড়া",
+        "b": "এক জোড়া",
+        "c": "তিন জোড়া",
+        "d": "চার জোড়া"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের মস্তকে এক জোড়া পুঞ্জাক্ষি এবং এক জোড়া অ্যান্টেনা থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "মস্তকে পুঞ্জাক্ষি এবং অ্যান্টেনা আছে → এক জোড়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_07",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের বক্ষদেশে কত জোড়া ডানা থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এক জোড়া",
+        "b": "তিন জোড়া",
+        "c": "দুজোড়া",
+        "d": "চার জোড়া"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের বক্ষদেশে দুজোড়া ডানা থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "বক্ষদেশে ডানা আছে → দুজোড়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_08",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের বক্ষদেশে সন্ধিযুক্ত পা কত জোড়া থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এক জোড়া",
+        "b": "দুই জোড়া",
+        "c": "চার জোড়া",
+        "d": "তিন জোড়া"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের বক্ষদেশে তিন জোড়া সন্ধিযুক্ত পা থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "বক্ষদেশে সন্ধিযুক্ত পা আছে → তিন জোড়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_09",
+      "type": "single",
+      "question": "ঘাসফড়িং প্রধানত কোন অঙ্গের মাধ্যমে রেচন ক্রিয়া সম্পন্ন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যালপিজিয়ান নালিকা",
+        "b": "নেফ্রিডিয়া",
+        "c": "শিখা কোষ",
+        "d": "সবুজ গ্রন্থি"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িং ম্যালপিজিয়ান নালিকার মাধ্যমে রেচন ক্রিয়া সম্পন্ন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "ঘাসফড়িং রেচন ক্রিয়া সম্পন্ন করে → ম্যালপিজিয়ান নালিকার মাধ্যমে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_10",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের রক্ত সংবহনতন্ত্র কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বদ্ধ ধরনের",
+        "b": "মুক্ত ধরনের",
+        "c": "দ্বিচক্রী ধরনের",
+        "d": "অর্ধমুক্ত ধরনের"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের রক্ত সংবহনতন্ত্র মুক্ত ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "ঘাসফড়িং এর রক্ত সংবহনতন্ত্র → মুক্ত ধরনের।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_11",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের বৈজ্ঞানিক নাম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Periplaneta americana",
+        "b": "Apis indica",
+        "c": "Poekilocerus pictus",
+        "d": "Bombyx mori"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের বৈজ্ঞানিক নাম Poekilocerus pictus।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "ঘাসফড়িং এর বৈজ্ঞানিক নাম → Poekilocerus pictus।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_12",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের প্রধান আহার কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্ষুদ্র পোকামাকড়",
+        "b": "রক্ত",
+        "c": "মৃত জৈব পদার্থ",
+        "d": "শস্য"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের আহার হলো শস্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "ঘাসফড়িং এর আহার → শস্য।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_13",
+      "type": "single",
+      "question": "প্রতিকূল আবহাওয়ায় ঘাসফড়িং কত দূরত্ব পর্যন্ত যেতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১৫ কি.মি",
+        "b": "৫ কি.মি",
+        "c": "১০ কি.মি",
+        "d": "২৫ কি.মি"
+      },
+      "answer": "a",
+      "explanation": "প্রতিকূল আবহাওয়ায় ঘাসফড়িং ১৫ কি.মি পর্যন্ত যেতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "প্রতিকূল আবহাওয়ায় ঘাসফড়িং যেতে পারে → ১৫ কি.মি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_14",
+      "type": "single",
+      "question": "খাদ্যাভ্যাস অনুযায়ী ঘাসফড়িং কোন ধরনের প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাংসাশী",
+        "b": "তৃণভোজী বা শাকাশী",
+        "c": "সর্বভুক",
+        "d": "রক্তভোজী"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িং তৃণভোজী বা শাকাশী প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "ঘাসফড়িং → তৃণভোজী বা শাকাশী প্রাণী।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_15",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের দেহের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. লম্বা ও সরু",
+        "ii. অরীয় প্রতিসম",
+        "iii. দ্বিপার্শ্বীয় প্রতিসম ও বেলনাকার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের দেহ লম্বা, সরু, দ্বিপার্শ্বীয় প্রতিসম ও বেলনাকার; এটি অরীয় প্রতিসম নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "ঘাসফড়িং এর দেহ → লম্বা, সরু, দ্বিপার্শ্বীয় প্রতিসম, বেলনাকার।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_16",
+      "type": "single",
+      "question": "পূর্ণাঙ্গ ঘাসফড়িং দৈর্ঘ্যে কত সে.মি. পর্যন্ত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪ সে.মি.",
+        "b": "৬ সে.মি.",
+        "c": "৮ সে.মি.",
+        "d": "১২ সে.মি."
+      },
+      "answer": "c",
+      "explanation": "পূর্ণাঙ্গ ঘাসফড়িং দৈর্ঘ্যে ৮ সে.মি. পর্যন্ত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "পূর্ণাঙ্গ প্রাণী → ৮ সে.মি. পর্যন্ত হয়।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_17",
+      "type": "single",
+      "question": "Poekilocerus pictus ঘাসফড়িংয়ের বর্ণ কীরূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গাঢ় বাদামি",
+        "b": "সবুজ-ধূসর",
+        "c": "লালচে-কালো",
+        "d": "উজ্জ্বল নীল হলুদ"
+      },
+      "answer": "d",
+      "explanation": "Poekilocerus pictus ঘাসফড়িংয়ের বর্ণ উজ্জ্বল নীল হলুদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "Poekilocerus pictus ঘাসফড়িং এর বর্ণ → উজ্জ্বল নীল হলুদ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_18",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের সারা দেহ কী দ্বারা আবৃত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাইটিনযুক্ত কিউটিকল",
+        "b": "সেলুলোজযুক্ত পেলিকল",
+        "c": "শ্লেষ্মাযুক্ত এপিডার্মিস",
+        "d": "ক্যালসিয়ামযুক্ত খোলস"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের সারা দেহ কাইটিনযুক্ত কিউটিকলে আবৃত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "ঘাসফড়িং এর সারা দেহ → কাইটিনযুক্ত কিউটিকলে আবৃত।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_19",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের বহিঃকঙ্কাল কোন স্তর থেকে নিঃসৃত পদার্থে সৃষ্ট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেসোডার্মিস",
+        "b": "হাইপোডার্মিস",
+        "c": "এন্ডোডার্মিস",
+        "d": "পেরিকার্ডিয়াম"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের বহিঃকঙ্কাল হাইপোডার্মিস নিঃসৃত পদার্থে সৃষ্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "ঘাসফড়িং এর বহিঃকঙ্কাল → হাইপোডার্মিস নিঃসৃত পদার্থে সৃষ্ট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_20",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের দেহখণ্ডের কঠিন প্লেটের মতো গঠনের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টিনিডিয়া",
+        "b": "পেরিট্রিম",
+        "c": "স্ক্লেরাইট",
+        "d": "এলিট্রা"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের দেহখণ্ডের কঠিন প্লেটের মতো গঠনকে স্ক্লেরাইট বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "ঘাসফড়িং এর দেহখণ্ডের কঠিন প্লেটের মত গঠনের নাম → স্ক্লেরাইট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_21",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের দেহখণ্ডকের পৃষ্ঠদেশীয় পাতকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টার্নাম/স্টার্নাইট",
+        "b": "প্লিউরা/প্লিউরাইট",
+        "c": "ট্যাগমিনা",
+        "d": "টার্গাম/টার্গাইট"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের দেহখণ্ডকের পৃষ্ঠদেশীয় পাতকে টার্গাম বা টার্গাইট বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "ঘাসফড়িং এর দেহখণ্ডকের পৃষ্ঠদেশীয় পাতকে বলে → টার্গাম/ টার্গাইট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_22",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের দেহখণ্ডকের অঙ্কদেশীয় পাতকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টার্নাম/স্টার্নাইট",
+        "b": "টার্গাম/টার্গাইট",
+        "c": "প্লিউরা/প্লিউরাইট",
+        "d": "এপিক্র্যানিয়াম"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের দেহখণ্ডকের অঙ্কদেশীয় পাতকে স্টার্নাম বা স্টার্নাইট বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "অঙ্কদেশীয় পাতকে বলা হয় → স্টার্নাম/ স্টার্নাইট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_23",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের দেহখণ্ডকের পার্শ্বদেশের পাতকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টার্গাম/টার্গাইট",
+        "b": "প্লিউরা/প্লিউরাইট",
+        "c": "স্টার্নাম/স্টার্নাইট",
+        "d": "সাবজেনিটাল প্লেট"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের দেহখণ্ডকের পার্শ্বদেশের পাতকে প্লিউরা বা প্লিউরাইট বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "পার্শ্বদেশের পাতকে বলা হয় → প্লিউরা/প্লিউরাইট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_24",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের মস্তকের ক্ষেত্রে নিচের কোনগুলো সঠিক—",
+      "statements": [
+        "i. এটি ৬টি ভ্রূণীয় খণ্ডকের সমন্বয়ে গঠিত",
+        "ii. এটি নাশপাতি আকৃতির ও হাইপোগন্যাথাস ধরনের",
+        "iii. এটি দেহের সাথে সমকোণে অবস্থিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের মস্তক ৬টি ভ্রূণীয় খণ্ডকের সমন্বয়ে গঠিত, নাশপাতি আকৃতির, হাইপোগন্যাথাস ধরনের এবং দেহের সাথে সমকোণে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "ঘাসফড়িং এর মস্তক → ৬টি ভ্রূণীয় খণ্ডকের সমন্বয়ে গঠিত, নাশপাতি আকৃতির, হাইপোগন্যাথাস ধরনের, দেহের সাথে সমকোণে অবস্থিত।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_25",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের মস্তক কিসের সাহায্যে বক্ষলগ্ন হয়ে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টার্গাম",
+        "b": "প্লিউরন",
+        "c": "গ্রীবা",
+        "d": "কক্সা"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের মস্তক গ্রীবার সাহায্যে বক্ষলগ্ন হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "ঘাসফড়িং এর মস্তক বক্ষলগ্ন হয়ে থাকে → গ্রীবার সাহায্যে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_26",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের মস্তকের বহিঃকঙ্কাল হেড ক্যাপসুল বা এপিক্র্যানিয়ামে থাকে—",
+      "statements": [
+        "i. জেনা ও ফ্রন্স",
+        "ii. ভার্টেক্স ও ক্লাইপিয়াস",
+        "iii. টার্গাম ও স্টার্নাম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের মস্তকের বহিঃকঙ্কালকে হেড ক্যাপসুল বা এপিক্র্যানিয়াম বলে, যেখানে জেনা, ফ্রন্স, ভার্টেক্স ও ক্লাইপিয়াস থাকে।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "ঘাসফড়িং এর মস্তকের বহিঃকঙ্কালের নাম → হেড ক্যাপসুল বা এপিক্র্যানিয়াম, যেখানে থাকে জেনা, ফ্রন্স, ভার্টেক্স, ক্লাইপিয়াস। [MAT: 16-17]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_27",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের মস্তকে কয়টি সরলাক্ষি রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একটি",
+        "b": "দুটি",
+        "c": "চারটি",
+        "d": "তিনটি"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের মস্তকে তিনটি সরলাক্ষি রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "ঘাসফড়িং এর মস্তকে সরলাক্ষি রয়েছে → তিনটি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_28",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের মস্তকের কততম খণ্ডকে পুঞ্জাক্ষি অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ম খণ্ডকে",
+        "b": "২য় খণ্ডকে",
+        "c": "৩য় খণ্ডকে",
+        "d": "৪র্থ খণ্ডকে"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের মস্তকে পুঞ্জাক্ষি ১ম খণ্ডকে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "ঘাসফড়িং এর মস্তকে পুঞ্জাক্ষি অবস্থিত → ১ম খণ্ডকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_29",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের পুঞ্জাক্ষির গঠন ও কাজের একক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ওসেলাস",
+        "b": "ওমাটিডিয়া",
+        "c": "র‍্যাবডোম",
+        "d": "কর্নিয়া"
+      },
+      "answer": "b",
+      "explanation": "পুঞ্জাক্ষির গঠন ও কাজের একক হলো ওমাটিডিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "পুঞ্জাক্ষির গঠন ও কাজের একক → ওমাটিডিয়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_30",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের তিনটি সরলাক্ষি কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রীবার দুপাশে",
+        "b": "ল্যাব্রামের নিচে",
+        "c": "দুটি পুঞ্জাক্ষির মাঝে",
+        "d": "অ্যান্টেনার গোড়ায়"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের তিনটি সরলাক্ষি দুটি পুঞ্জাক্ষির মাঝে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "ঘাসফড়িং এর তিনটি সরলাক্ষি থাকে → দুটি পুঞ্জাক্ষির মাঝে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_31",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের অ্যান্টেনার আরেক নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উপজিহ্বা",
+        "b": "স্পাইরাকল",
+        "c": "সারকি",
+        "d": "শুঙ্গ"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের অ্যান্টেনার আরেক নাম শুঙ্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "ঘাসফড়িং এর অ্যান্টেনার আরেক নাম → শুঙ্গ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_32",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের অ্যান্টেনার কাজ হলো—",
+      "statements": [
+        "i. ঘ্রাণ অনুভব করা",
+        "ii. স্পর্শ ও শব্দ তরঙ্গ অনুভব করা",
+        "iii. খাদ্য কর্তন ও চর্বণ করা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের অ্যান্টেনা ঘ্রাণ, স্পর্শ ও শব্দ তরঙ্গ অনুভব করে; খাদ্য কর্তন ও চর্বণ ম্যান্ডিবলের কাজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "ঘাসফড়িং এর অ্যান্টেনার কাজ → ঘ্রাণ, স্পর্শ ও শব্দ তরঙ্গ অনুভব।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_33",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের অ্যান্টেনা যেসব অংশ নিয়ে গঠিত—",
+      "statements": [
+        "i. স্কেপ",
+        "ii. পেডিসেল",
+        "iii. ফ্লাজেলাম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের অ্যান্টেনা স্কেপ, পেডিসেল ও ফ্লাজেলাম নিয়ে গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "ঘাসফড়িং এর অ্যান্টেনা গঠিত → স্কেপ, পেডিসেল ও ফ্লাজেলাম নিয়ে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_34",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের অ্যান্টেনার ফ্লাজেলাম কতটি খণ্ডকে বিভক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৫টি",
+        "b": "১৫টি",
+        "c": "২০টি",
+        "d": "৩০টি"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের ফ্লাজেলাম ২৫টি খণ্ডকে বিভক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "ঘাসফড়িং এর ফ্লাজেলাম বিভক্ত → ২৫টি খণ্ডকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_35",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের মুখোপাঙ্গ কয়টি অংশের সমন্বয়ে গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩টি",
+        "b": "৫টি",
+        "c": "৪টি",
+        "d": "৬টি"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের মুখোপাঙ্গ ৫টি অংশের সমন্বয়ে গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "ঘাসফড়িং এর মুখোপাঙ্গ গঠিত → ৫টি অংশের সমন্বয়ে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_36",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের ম্যান্ডিবলের কাজ হলো—",
+      "statements": [
+        "i. খাদ্যবস্তু লালার সাথে মেশানো",
+        "ii. খাদ্য কর্তন ও পেষণ",
+        "iii. খাদ্য চর্বণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের ম্যান্ডিবলের কাজ হলো কর্তন, পেষণ ও চর্বণ; খাদ্য লালার সাথে মেশানো হাইপোফ্যারিংক্সের কাজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "ঘাসফড়িং এর ম্যান্ডিবলের কাজ → কর্তন, পেষণ, চর্বণ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_37",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের ম্যাক্সিলার অংশ হলো—",
+      "statements": [
+        "i. কার্ডো ও স্টাইপস",
+        "ii. ল্যাসিনিয়া ও গ্যালিয়া",
+        "iii. ম্যাক্সিলারি পাল্প"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের ম্যাক্সিলার অংশগুলো হলো কার্ডো, স্টাইপস, ল্যাসিনিয়া, গ্যালিয়া ও ম্যাক্সিলারি পাল্প।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "ম্যাক্সিলার অংশ → কার্ডো, স্টাইপস, ল্যাসিনিয়া, গ্যালিয়া, ম্যাক্সিলারি পাল্প।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_38",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের ম্যাক্সিলার গোড়ার খণ্ডটিকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টাইপস",
+        "b": "ল্যাসিনিয়া",
+        "c": "কার্ডো",
+        "d": "গ্যালিয়া"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের ম্যাক্সিলার গোড়ার খণ্ডটিকে কার্ডো বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "ঘাসফড়িং এর ম্যাক্সিলার গোড়ার খণ্ডটিকে বলে → কার্ডো।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_39",
+      "type": "single",
+      "question": "'স্টাইপস' ঘাসফড়িংয়ের দেহের কোন অংশের খণ্ডক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যান্ডিবল",
+        "b": "ল্যাব্রাম",
+        "c": "অ্যান্টেনা",
+        "d": "ম্যাক্সিলা"
+      },
+      "answer": "d",
+      "explanation": "স্টাইপস হলো ঘাসফড়িংয়ের দেহের ম্যাক্সিলা অংশের খণ্ডক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "স্টাইপস → ঘাসফড়িং এর দেহের ম্যাক্সিলা অংশের খণ্ডক।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_40",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের ম্যাক্সিলার স্টাইপসের অগ্রভাগে নখের মতো অংশটির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ল্যাসিনিয়া",
+        "b": "গ্যালিয়া",
+        "c": "কার্ডো",
+        "d": "ম্যাক্সিলারি পাল্প"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের ম্যাক্সিলার স্টাইপসের অগ্রভাগে নখের মতো অংশের নাম ল্যাসিনিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "ঘাসফড়িং এর ম্যাক্সিলার স্টাইপসের অগ্রভাগে নখের মতো অংশের নাম → ল্যাসিনিয়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_41",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের ম্যাক্সিলার স্টাইপসের অগ্রভাগে ঢাকনির মতো অংশটির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ল্যাসিনিয়া",
+        "b": "গ্যালিয়া",
+        "c": "কার্ডো",
+        "d": "পেডিসেল"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের ম্যাক্সিলার স্টাইপসের অগ্রভাগে ঢাকনির মতো অংশের নাম গ্যালিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "ঘাসফড়িং এর ম্যাক্সিলার স্টাইপসের অগ্রভাগে ঢাকনির মতো অংশের নাম → গ্যালিয়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_42",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের ম্যাক্সিলার গ্যালিয়ার পাশে কয় অংশবিশিষ্ট ম্যাক্সিলারি পাল্প রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তিন অংশবিশিষ্ট",
+        "b": "চার অংশবিশিষ্ট",
+        "c": "পাঁচ অংশবিশিষ্ট",
+        "d": "ছয় অংশবিশিষ্ট"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের ম্যাক্সিলার গ্যালিয়ার পাশে পাঁচ অংশবিশিষ্ট ম্যাক্সিলারি পাল্প রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "ঘাসফড়িং এর ম্যাক্সিলার গ্যালিয়ার পাশে রয়েছে → পাঁচ অংশবিশিষ্ট ম্যাক্সিলারি পাল্প।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_43",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের মুখের নিম্ন ওষ্ঠ গঠন করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ল্যাব্রাম",
+        "b": "ম্যান্ডিবল",
+        "c": "হাইপোফ্যারিংক্স",
+        "d": "ল্যাবিয়াম"
+      },
+      "answer": "d",
+      "explanation": "ল্যাবিয়াম ঘাসফড়িংয়ের মুখের নিম্ন ওষ্ঠ গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "ঘাসফড়িং-এর মুখের নিম্ন ওষ্ঠ গঠন করে → ল্যাবিয়াম।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_44",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের ল্যাবিয়ামের কাজ হলো—",
+      "statements": [
+        "i. মুখের নিম্ন ওষ্ঠ গঠন করা",
+        "ii. মুখে খাদ্য ধরে রাখতে সাহায্য করা",
+        "iii. খাদ্যের স্বাদ গ্রহণ ও নির্বাচনে সহায়তা করা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের ল্যাবিয়াম মুখের নিম্ন ওষ্ঠ গঠন করে, মুখে খাদ্য ধরে রাখতে সাহায্য করে এবং সংবেদনশীল অঙ্গ হিসেবে খাদ্যের স্বাদ গ্রহণ ও নির্বাচনে সহায়তা করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "ঘাসফড়িং এর ল্যাবিয়াম → মুখের নিম্ন ওষ্ঠ গঠন করে, মুখে খাদ্য ধরে রাখতে সাহায্য করে, সংবেদনশীল অঙ্গ হিসেবে খাদ্যের স্বাদ গ্রহণ ও নির্বাচনে সহায়তা করে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_45",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের ল্যাব্রামের নিচে অবস্থিত ক্ষুদ্র, মাংসল অংশকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইপোফ্যারিংক্স বা উপজিহ্বা",
+        "b": "ল্যাবিয়াম",
+        "c": "গ্যালিয়া",
+        "d": "এপিক্র্যানিয়াম"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের ল্যাব্রামের নিচে ক্ষুদ্র, মাংসল অংশকে হাইপোফ্যারিংক্স বা উপজিহ্বা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "ঘাসফড়িং এর ল্যাব্রামের নিচে ক্ষুদ্র, মাংসল অংশকে বলে → হাইপোফ্যারিংক্স বা উপজিহ্বা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_46",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের হাইপোফ্যারিংক্সের কাজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খাদ্য কর্তন ও চর্বণ করা",
+        "b": "খাদ্যবস্তু নাড়াচাড়া করে লালার সাথে মেশানো",
+        "c": "মুখের নিম্ন ওষ্ঠ গঠন করা",
+        "d": "ঘ্রাণ ও শব্দ তরঙ্গ অনুভব করা"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের হাইপোফ্যারিংক্স খাদ্যবস্তুকে নাড়াচাড়া করে লালার সাথে মেশাতে সহায়তা করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "ঘাসফড়িং এর হাইপোফ্যারিংক্সের কাজ → খাদ্যবস্তুকে নাড়াচাড়া করে লালার সাথে মেশাতে সহায়তা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_47",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের খাদ্যবস্তু আটকে রাখতে ভূমিকা আছে—",
+      "statements": [
+        "i. ল্যাব্রামের",
+        "ii. অ্যান্টেনার",
+        "iii. অগ্রপদ ও ল্যাবিয়ামের"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের খাদ্যবস্তু আটকে রাখতে ল্যাব্রাম, অগ্রপদ ও ল্যাবিয়ামের ভূমিকা আছে; অ্যান্টেনা ঘ্রাণ, স্পর্শ ও শব্দ তরঙ্গ অনুভব করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "ঘাসফড়িং এর খাদ্যবস্তু আটকে রাখতে ভূমিকা আছে → ল্যাব্রাম, অগ্রপদ, ল্যাবিয়াম এর।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_48",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের বক্ষ অঞ্চলে কত জোড়া শ্বাসরন্ধ্র রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এক জোড়া",
+        "b": "তিন জোড়া",
+        "c": "দুজোড়া",
+        "d": "চার জোড়া"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের বক্ষ অঞ্চলে দুজোড়া শ্বাসরন্ধ্র রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "ঘাসফড়িং এর বক্ষ অঞ্চলে শ্বাসরন্ধ্র রয়েছে → দুজোড়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_49",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের অগ্রভাগের সরু ও শক্ত ডানাদ্বয়কে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্ক্লেরাইট",
+        "b": "টার্গাম",
+        "c": "টিনিডিয়া",
+        "d": "ট্যাগমিনা"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের অগ্রভাগের সরু ও শক্ত ডানাদ্বয়কে ট্যাগমিনা বলে।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "ঘাসফড়িং এর অগ্রভাগের সরু ও শক্ত ডানাদ্বয়কে বলে → ট্যাগমিনা। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_50",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের কোন ডানা কখনো উড়তে সাহায্য করে না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মধ্যবক্ষীয় বা সামনের ডানা",
+        "b": "পশ্চাৎবক্ষীয় বা পেছনের ডানা",
+        "c": "অগ্রবক্ষীয় ডানা",
+        "d": "উদরীয় ডানা"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের মধ্যবক্ষীয় বা সামনের ডানা কখনো উড়তে সাহায্য করে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "কখনো উড়তে সাহায্য করে না ঘাসফড়িং এর → মধ্যবক্ষীয় বা সামনের ডানা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_51",
+      "type": "single",
+      "question": "পিছনের ডানাকে ঢেকে রাখার কারণে ঘাসফড়িংয়ের মধ্যবক্ষীয় ডানার আরেক নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লিউরা",
+        "b": "এলিট্রা",
+        "c": "ওভিপজিটর",
+        "d": "সারকি"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের মধ্যবক্ষীয় ডানা পিছনের ডানাকে ঢেকে রাখায় এর আরেক নাম এলিট্রা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "ঘাসফড়িং এর মধ্যবক্ষীয় ডানা পিছনের ডানাকে ঢেকে রাখায় এর আরেক নাম → এলিট্রা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_52",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের মোট কত জোড়া পা রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুই জোড়া",
+        "b": "চার জোড়া",
+        "c": "তিন জোড়া",
+        "d": "পাঁচ জোড়া"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের তিন জোড়া পা রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "ঘাসফড়িং এর পা রয়েছে → তিন জোড়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_53",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের পাঁচ খণ্ডে বিভক্ত পায়ের অংশ হলো—",
+      "statements": [
+        "i. কক্সা ও ট্রোক্যান্টার",
+        "ii. ফিমার ও টিবিয়া",
+        "iii. টার্সাস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের পা কক্সা, ট্রোক্যান্টার, ফিমার, টিবিয়া ও টার্সাস—এই পাঁচ খণ্ডে বিভক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "ঘাসফড়িং এর পা বিভক্ত → পাঁচ খণ্ডে (কক্সা, ট্রোক্যান্টার, ফিমার, টিবিয়া, টার্সাস)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_54",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের পা কে কী ধরনের পা বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কার্সোরিয়াল পা",
+        "b": "ফসোরিয়াল পা",
+        "c": "ন্যাটাটোরিয়াল পা",
+        "d": "স্যালটাটোরিয়াল পা"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের পা কে স্যালটাটোরিয়াল পা বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "ঘাসফড়িং এর পা কে বলে → স্যালটাটোরিয়াল পা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_55",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের কোন উদরীয় খণ্ডটি অসম্পূর্ণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ম",
+        "b": "২য়",
+        "c": "৮ম",
+        "d": "৯ম"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের ১ম উদরীয় খণ্ডটি অসম্পূর্ণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "অসম্পূর্ণ উদরীয় খণ্ড → ১ম।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_56",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের প্রধান শ্রবণ অঙ্গ কোন খণ্ডকে অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ম বক্ষীয় খণ্ডকে",
+        "b": "১ম উদরীয় খণ্ডকে",
+        "c": "২য় উদরীয় খণ্ডকে",
+        "d": "৯ম উদরীয় খণ্ডকে"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের প্রধান শ্রবণ অঙ্গ ১ম উদরীয় খণ্ডকে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "ঘাসফড়িং এর প্রধান শ্রবণ অঙ্গ অবস্থিত → ১ম উদরীয় খণ্ডকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_57",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের উদরে নিচের কোনটি থাকে না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টার্গাম",
+        "b": "স্টার্নাম",
+        "c": "প্লিউরন",
+        "d": "শ্বাসরন্ধ্র"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের উদরে প্লিউরন থাকে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "ঘাসফড়িং এর উদরে থাকে না → প্লিউরন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_58",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের উদরের ১ম খণ্ডের দুপাশে অবস্থিত পর্দাটির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেরিট্রফিক পর্দা",
+        "b": "পৃষ্ঠীয় পর্দা",
+        "c": "অঙ্কীয় পর্দা",
+        "d": "টিমপেনিক পর্দা"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের উদরের ১ম খণ্ডের দুপাশে অবস্থিত পর্দাটির নাম টিমপেনিক পর্দা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "ঘাসফড়িং এর উদরের ১ম খণ্ডের দুপাশে পর্দাটির নাম → টিমপেনিক পর্দা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_59",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের টিমপেনাম বা টিমপেনিক পর্দা কী হিসেবে কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শ্রবণ অঙ্গ",
+        "b": "দর্শন অঙ্গ",
+        "c": "ঘ্রাণ অঙ্গ",
+        "d": "শ্বসন অঙ্গ"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের টিমপেনাম বা টিমপেনিক পর্দা শ্রবণ অঙ্গ হিসেবে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "ঘাসফড়িং এর টিমপেনাম/টিমপেনিক পর্দার কাজ → শ্রবণ অঙ্গ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_60",
+      "type": "single",
+      "question": "অ্যানাল সারকি নিচের কোনটিতে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেবল স্ত্রী ঘাসফড়িংয়ে",
+        "b": "কেবল পুরুষ ঘাসফড়িংয়ে",
+        "c": "পুরুষ ও স্ত্রী উভয় ঘাসফড়িংয়ে",
+        "d": "কেবল নিম্ফ দশায়"
+      },
+      "answer": "b",
+      "explanation": "অ্যানাল সারকি কেবল পুরুষ ঘাসফড়িংয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "অ্যানাল সারকি থাকে → কেবল পুরুষ ঘাসফড়িং এর।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_61",
+      "type": "single",
+      "question": "স্ত্রী ঘাসফড়িংয়ে কোন দুটি টার্গাম আংশিকভাবে একীভূত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সপ্তম ও অষ্টম টার্গাম",
+        "b": "অষ্টম ও নবম টার্গাম",
+        "c": "নবম ও দশম টার্গাম",
+        "d": "প্রথম ও দ্বিতীয় টার্গাম"
+      },
+      "answer": "c",
+      "explanation": "স্ত্রী ঘাসফড়িংয়ে নবম ও দশম টার্গাম আংশিকভাবে একীভূত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "স্ত্রী ঘাসফড়িং এ আংশিকভাবে একীভূত থাকে → নবম ও দশম টার্গাম।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_62",
+      "type": "single",
+      "question": "পুরুষ ঘাসফড়িংয়ের ৯ম খণ্ডক কিসে রূপান্তরিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ওভিপজিটরে",
+        "b": "টিমপেনিক পর্দায়",
+        "c": "অ্যানাল সারকিতে",
+        "d": "সাবজেনিটাল প্লেটে"
+      },
+      "answer": "d",
+      "explanation": "পুরুষ ঘাসফড়িংয়ের ৯ম খণ্ডক সাবজেনিটাল প্লেটে রূপান্তরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "পুরুষ ঘাসফড়িং এর ৯ম খণ্ডক রূপান্তরিত হয় → সাবজেনিটাল প্লেটে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_63",
+      "type": "single",
+      "question": "পুরুষ ঘাসফড়িংয়ের জননছিদ্রকে ঢেকে রাখে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Subgenital plate",
+        "b": "Ovipositor",
+        "c": "Tergum",
+        "d": "Tympanum"
+      },
+      "answer": "a",
+      "explanation": "Subgenital plate পুরুষ ঘাসফড়িংয়ের জননছিদ্রকে ঢেকে রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "পুরুষ ঘাসফড়িংয়ের জননছিদ্রকে ঢেকে রাখে → Subgenital plate।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_64",
+      "type": "single",
+      "question": "স্ত্রী ঘাসফড়িংয়ের ৯ম খণ্ডক রূপান্তরিত হয়ে ডিম পাড়ার কোন অঙ্গ গঠন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাবজেনিটাল প্লেট",
+        "b": "ওভিপজিটর",
+        "c": "স্পার্মাথিকা",
+        "d": "অ্যানাল সারকি"
+      },
+      "answer": "b",
+      "explanation": "স্ত্রী ঘাসফড়িংয়ের ৯ম খণ্ডক রূপান্তরিত হয়ে ডিম পাড়ার অঙ্গ ওভিপজিটর গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "স্ত্রী ঘাসফড়িং এর ৯ম খণ্ডক রূপান্তরিত হয়/ডিম পাড়ার অঙ্গ → ওভিপজিটর।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_65",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের কোন উদরীয় খণ্ডকটি প্রজননের জন্য বিশেষভাবে রূপান্তরিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ম উদরীয় খণ্ডক",
+        "b": "৭ম উদরীয় খণ্ডক",
+        "c": "৯ম উদরীয় খণ্ডক",
+        "d": "১১তম উদরীয় খণ্ডক"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের ৯ম উদরীয় খণ্ডক প্রজননের জন্য বিশেষভাবে রূপান্তরিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "ঘাসফড়িং-এর প্রজননের জন্য বিশেষভাবে রূপান্তরিত → ৯ম উদরীয় খণ্ডক।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_66",
+      "type": "single",
+      "question": "পুরুষ ঘাসফড়িংয়ের উদরের কততম খণ্ডকে পুং জনন রন্ধ্র রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭ম খণ্ডকে",
+        "b": "৮ম খণ্ডকে",
+        "c": "১০ম খণ্ডকে",
+        "d": "৯ম খণ্ডকে"
+      },
+      "answer": "d",
+      "explanation": "পুরুষ ঘাসফড়িংয়ের উদরের ৯ম খণ্ডকে পুং জনন রন্ধ্র রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "পুরুষ ঘাসফড়িং এ পুং জনন রন্ধ্র রয়েছে উদরের → ৯ম খণ্ডকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_67",
+      "type": "single",
+      "question": "স্ত্রী ঘাসফড়িংয়ের উদরের কোন খণ্ডকে স্ত্রী জনন রন্ধ্র রয়েছে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮ম ও ৯ম খণ্ডকে",
+        "b": "৭ম ও ৮ম খণ্ডকে",
+        "c": "৯ম ও ১০ম খণ্ডকে",
+        "d": "৬ষ্ঠ ও ৭ম খণ্ডকে"
+      },
+      "answer": "a",
+      "explanation": "স্ত্রী ঘাসফড়িংয়ের উদরের ৮ম ও ৯ম খণ্ডকে স্ত্রী জনন রন্ধ্র রয়েছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 54,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "স্ত্রী ঘাসফড়িং এ স্ত্রী জনন রন্ধ্র রয়েছে উদরের → ৮ম ও ৯ম খণ্ডকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_68",
+      "type": "multiple_completion",
+      "question": "পুরুষ ঘাসফড়িংয়ের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. আকারে ছোট",
+        "ii. উদর গোলাকার ও লম্বাটে",
+        "iii. উদরে ওভিপজিটর থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "পুরুষ ঘাসফড়িং আকারে ছোট, উদর গোলাকার ও লম্বাটে এবং ৯ম খণ্ডাংশে জননছিদ্র থাকে; ওভিপজিটর কেবল স্ত্রী ঘাসফড়িংয়ে থাকে।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "পুরুষ ঘাসফড়িং → আকারে ছোট, উদর গোলাকার ও লম্বাটে, ৯ম খণ্ডাংশে জননছিদ্র থাকে। [DAT: 22-23]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_69",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের হিমোসিলের মধ্য দিয়ে প্রবাহমান তরলকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হিমোসাইট",
+        "b": "হিমোলিম্ফ",
+        "c": "হিমোগ্লোবিন",
+        "d": "ট্রাকিওল রস"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের হিমোসিলের মধ্য দিয়ে প্রবাহমান তরলকে হিমোলিম্ফ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "ঘাসফড়িং এর হিমোসিলের মধ্য দিয়ে প্রবাহমান তরলকে বলে → হিমোলিম্ফ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_70",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের সম্মুখ অংশের তলদেশে কোনটি থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হেপাটিক সিকা",
+        "b": "ম্যালপিজিয়ান নালিকা",
+        "c": "লালাগ্রন্থি",
+        "d": "কর্পোরা অ্যালাটা"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের সম্মুখ অংশের তলদেশে লালাগ্রন্থি থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "ঘাসফড়িং এর সম্মুখ অংশের তলদেশে থাকে → লালাগ্রন্থি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_71",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের পৌষ্টিক নালির প্রধান তিনটি অংশের অন্তর্ভুক্ত—",
+      "statements": [
+        "i. ক্রপ",
+        "ii. গিজার্ড",
+        "iii. মেসেন্টেরন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের পৌষ্টিক নালির প্রধান ৩টি অংশ হলো ক্রপ, গিজার্ড ও মেসেন্টেরন।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "ঘাসফড়িং-এর পৌষ্টিক নালির প্রধান অংশ → ৩টি; ক্রপ, গিজার্ড, মেসেন্টেরন। [DAT: 20-21]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_72",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের প্রোক্টোডিয়াম বা পশ্চাৎ পৌষ্টিকনালির অংশ হলো—",
+      "statements": [
+        "i. ক্রপ ও গিজার্ড",
+        "ii. ইলিয়াম ও কোলন",
+        "iii. রেকটাম ও পায়ুছিদ্র"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের প্রোক্টোডিয়াম বা পশ্চাৎ পৌষ্টিকনালির অংশ হলো ইলিয়াম, কোলন, রেকটাম ও পায়ুছিদ্র।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "ঘাসফড়িং এর প্রোক্টোডিয়াম বা পশ্চাৎ পৌষ্টিকনালির অংশ → ইলিয়াম, কোলন, রেকটাম, পায়ুছিদ্র। [DAT: 19-20]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_73",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের পৌষ্টিক নালির সর্বশেষ অংশ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইলিয়াম",
+        "b": "কোলন",
+        "c": "মেসেন্টেরন",
+        "d": "রেকটাম"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের পৌষ্টিক নালির সর্বশেষ অংশ হলো রেকটাম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "পৌষ্টিক নালির সর্বশেষ অংশ → রেকটাম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_74",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের দেহে পরিপাকের সূচনা ঘটায় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লালার এনজাইম",
+        "b": "মেসেন্টেরনের এনজাইম",
+        "c": "হেপাটিক সিকার রস",
+        "d": "গিজার্ডের দাঁত"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের দেহে পরিপাকের সূচনা ঘটায় লালার এনজাইম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "ঘাসফড়িং এর দেহে পরিপাকের সূচনা ঘটায় → লালার এনজাইম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_75",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের ক্রপ-এ সংঘটিত হয়—",
+      "statements": [
+        "i. খাদ্য পরিপাকের সূচনা",
+        "ii. খাদ্যের সাময়িক সঞ্চয় ও লালার সাথে মিশ্রণ",
+        "iii. খাদ্যবস্তু চূর্ণীকরণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ক্রপ-এ খাদ্য সাময়িকভাবে জমা থাকে, খাদ্যের সাথে লালা মিশ্রিত হয় এবং খাদ্য পরিপাকের সূচনা ঘটে; খাদ্য চূর্ণ হয় গিজার্ড-এ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "খাদ্য পরিপাকের সূচনা ঘটে/ খাদ্য সাময়িকভাবে জমা থাকে/ খাদ্যের সাথে লালা মিশ্রিত হয় → ক্রপ-এ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_76",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের গিজার্ডের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. এতে দাঁত উপস্থিত থাকে এবং ক্রপ এখানে উন্মুক্ত হয়",
+        "ii. এখানে খাদ্য পরিপাক সম্পন্ন হয়",
+        "iii. এখানে খাবার পরিপাক হয় না, শুধু চূর্ণ হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের গিজার্ডে দাঁত উপস্থিত থাকে, ক্রপ এতে উন্মুক্ত হয় এবং এখানে খাবার পরিপাক না হয়ে শুধু চূর্ণ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "ঘাসফড়িং এর দাঁত উপস্থিত থাকে/ ক্রপ উন্মুক্ত হয়/ খাবার পরিপাক হয় না/ শুধু চূর্ণ হয় → গিজার্ড-এ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_77",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের গলবিলের ক্ষেত্রে কোনগুলো সঠিক—",
+      "statements": [
+        "i. খাদ্যবস্তু গ্রাসনালিতে প্রবেশে সহায়তা করে",
+        "ii. এখানে খাদ্য সাময়িকভাবে জমা থাকে",
+        "iii. মুখছিদ্র এতে উন্মুক্ত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের মুখছিদ্র গলবিলে উন্মুক্ত হয় এবং গলবিল খাদ্যবস্তু গ্রাসনালিতে প্রবেশে সহায়তা করে; খাদ্য সাময়িকভাবে ক্রপ-এ জমা থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "খাদ্যবস্তু গ্রাসনালিতে প্রবেশে সহায়তা করে/ মুখছিদ্র উন্মুক্ত হয় → গলবিল।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_78",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের গিজার্ডের পর থেকে উদরের মধ্যাংশ পর্যন্ত বিস্তৃত 'পাকস্থলি' হিসেবে পরিচিত অংশটি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রপ",
+        "b": "মেসেন্টেরন",
+        "c": "ইলিয়াম",
+        "d": "কোলন"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ে গিজার্ডের পর থেকে উদরের মধ্যাংশ পর্যন্ত অংশকে মেসেন্টেরন বলে, যা ঘাসফড়িংয়ের 'পাকস্থলি' নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "ঘাসফড়িং এ গিজার্ডের পর থেকে উদরের মধ্যাংশ পর্যন্ত অংশকে বলে/ ঘাসফড়িং এর 'পাকস্থলি' → মেসেন্টেরন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_79",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের মেসেন্টেরনের অন্তঃপ্রাচীরের পর্দাটির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টিমপেনিক পর্দা",
+        "b": "পেরিট্রিম পর্দা",
+        "c": "পেরিট্রফিক পর্দা",
+        "d": "ভিত্তিপর্দা"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের মেসেন্টেরনের অন্তঃপ্রাচীরের পর্দার নাম পেরিট্রফিক পর্দা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "ঘাসফড়িং এর মেসেন্টেরনের অন্তঃপ্রাচীর এর পর্দার নাম → পেরিট্রফিক পর্দা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_80",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের মেসেন্টেরন ও স্টোমোডিয়ামের সংযোগস্থলে কতটি হেপাটিক সিকা থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪ জোড়া বা ৮টি",
+        "b": "৫ জোড়া বা ১০টি",
+        "c": "৭ জোড়া বা ১৪টি",
+        "d": "৬ জোড়া বা ১২টি"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের মেসেন্টেরন এবং স্টোমোডিয়ামের সংযোগস্থলে ৬ জোড়া বা ১২টি হেপাটিক সিকা থাকে।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "ঘাসফড়িং এর মেসেন্টেরন এবং স্টোমোডিয়ামের সংযোগস্থলে হেপাটিক সিকা থাকে → ৬ জোড়া/১২ টি। [MAT: 19-20]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_81",
+      "type": "single",
+      "question": "ঘাসফড়িং কর্তৃক গৃহীত গ্লুকোজের অধিকাংশ কোথায় শোষিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হেপাটিক সিকাতে",
+        "b": "ক্রপ-এ",
+        "c": "গিজার্ড-এ",
+        "d": "রেকটামে"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িং কর্তৃক গৃহীত গ্লুকোজের অধিকাংশ হেপাটিক সিকাতে শোষিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "ঘাসফড়িং কর্তৃক গৃহীত গ্লুকোজ অধিকাংশ শোষিত হয় → হেপাটিক সিকাতে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_82",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের মেসেন্টেরনের অন্তঃপ্রাচীর ভাঁজ হয়ে কী গঠন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রাশ বর্ডার",
+        "b": "ভিলাই",
+        "c": "টিনিডিয়া",
+        "d": "রেকটাল প্যাপিলা"
+      },
+      "answer": "b",
+      "explanation": "মেসেন্টেরনের অন্তঃপ্রাচীর ভাঁজ হয়ে ভিলাই গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "মেসেন্টেরনের অন্তঃপ্রাচীর ভাঁজ হয়ে গঠন করে → ভিলাই।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_83",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের মেসেন্টেরনের প্রাচীরে বিদ্যমান ভিলাইয়ের কাজ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খাদ্য চূর্ণ করা",
+        "b": "লালা ক্ষরণ করা",
+        "c": "খাদ্যরস শোষণ",
+        "d": "বর্জ্য নিষ্কাশন"
+      },
+      "answer": "c",
+      "explanation": "মেসেন্টেরনের প্রাচীরে বিদ্যমান ভিলাইয়ের কাজ হলো খাদ্যরস শোষণ করা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "মেসেন্টেরনের প্রাচীরে বিদ্যমান ভিলাই এর কাজ → খাদ্যরস শোষণ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_84",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের প্রোক্টোডিয়াম কোন ভ্রূণীয় স্তর থেকে সৃষ্ট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এন্ডোডার্ম",
+        "b": "মেসোডার্ম",
+        "c": "মেসোগ্লিয়া",
+        "d": "এক্টোডার্ম"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের প্রোক্টোডিয়াম এক্টোডার্ম ভ্রূণীয় স্তর থেকে সৃষ্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "ঘাসফড়িং এর প্রোক্টোডিয়াম → এক্টোডার্ম ভ্রূণীয় স্তর থেকে সৃষ্ট।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_85",
+      "type": "single",
+      "question": "প্রোক্টোডিয়ামের মেসেন্টেরন সংলগ্ন প্যাঁচবিহীন, প্রশস্ত নলাকার অংশটি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ileum",
+        "b": "Colon",
+        "c": "Rectum",
+        "d": "Gizzard"
+      },
+      "answer": "a",
+      "explanation": "প্রোক্টোডিয়ামের মেসেন্টেরন সংলগ্ন প্যাঁচবিহীন, প্রশস্ত নলাকার অংশটি হলো Ileum।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "প্রোক্টোডিয়ামের মেসেন্টেরন সংলগ্ন প্যাঁচবিহীন, প্রশস্ত নলাকার অংশটি হলো → Ileum।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_86",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের পৌষ্টিকগ্রন্থির অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. ম্যালপিজিয়ান নালিকা",
+        "ii. লালাগ্রন্থি ও হেপাটিক সিকা",
+        "iii. মেসেন্টেরনের অন্তঃআবরণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের পৌষ্টিকগ্রন্থি হলো লালাগ্রন্থি, হেপাটিক বা গ্যাস্ট্রিক সিকা এবং মেসেন্টেরনের অন্তঃআবরণ; ম্যালপিজিয়ান নালিকা রেচন অঙ্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "ঘাসফড়িং এর পৌষ্টিকগ্রন্থি → লালাগ্রন্থি, হেপাটিক বা গ্যাস্ট্রিক সিকা, মেসেন্টেরনের অন্তঃআবরণ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_87",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের প্রধান পৌষ্টিকগ্রন্থি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হেপাটিক সিকা",
+        "b": "মেসেন্টেরনের অন্তঃআবরণ",
+        "c": "লালাগ্রন্থি",
+        "d": "ইউরিকোজ গ্রন্থি"
+      },
+      "answer": "c",
+      "explanation": "লালাগ্রন্থি হলো ঘাসফড়িংয়ের প্রধান পৌষ্টিকগ্রন্থি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "ঘাসফড়িং এর প্রধান পৌষ্টিকগ্রন্থি → লালাগ্রন্থি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_88",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের লালারসে কোন ধরনের এনজাইম থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আমিষ পরিপাককারী এনজাইম",
+        "b": "স্নেহ পরিপাককারী এনজাইম",
+        "c": "নিউক্লিক অ্যাসিড পরিপাককারী এনজাইম",
+        "d": "শর্করা পরিপাককারী এনজাইম"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের লালারসে শর্করা পরিপাককারী এনজাইম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "ঘাসফড়িং-এর লালারসে থাকে → শর্করা পরিপাককারী Enzyme।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_89",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের লালারসে শর্করাকে আর্দ্র বিশ্লেষণকারী এনজাইম হলো—",
+      "statements": [
+        "i. অ্যামাইলেজ",
+        "ii. কাইটিনেজ",
+        "iii. সেলুলেজ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের লালারসে অ্যামাইলেজ, কাইটিনেজ ও সেলুলেজ এনজাইম শর্করাকে আর্দ্র বিশ্লেষণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "ঘাসফড়িং এর লালারসে শর্করাকে আর্দ্র বিশ্লেষণ করে → অ্যামাইলেজ, কাইটিনেজ ও সেলুলেজ এনজাইম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_90",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের মেসেন্টেরনে বিদ্যমান এনজাইম হলো—",
+      "statements": [
+        "i. Lipase ও Amylase",
+        "ii. Trypsin ও Invertase",
+        "iii. কাইটিনেজ ও সেলুলেজ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের মেসেন্টেরনের এনজাইমগুলো হলো Lipase, Amylase, Trypsin, Invertase ও Maltase। কাইটিনেজ ও সেলুলেজ লালারসে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "ঘাসফড়িং এর মেসেন্টেরন এর এনজাইম গুলো → Lipase, Amylase, Trypsin, Invertase, Maltase।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_91",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের হেপাটিক সিকাতে পরিশোষিত খাদ্যবস্তুর অধিকাংশই কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যামিনো অ্যাসিড",
+        "b": "গ্লুকোজ",
+        "c": "ফ্যাটি অ্যাসিড",
+        "d": "গ্লিসারল"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের হেপাটিক সিকাতে পরিশোষিত খাদ্যবস্তুর অধিকাংশই গ্লুকোজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "হেপাটিক সিকাতে পরিশোষিত অধিকাংশই → গ্লুকোজ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_92",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের হিমোসিল কয়টি বৃহৎ সাইনাসে বিভক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২টি",
+        "b": "৩টি",
+        "c": "৪টি",
+        "d": "৫টি"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের হিমোসিল ৩টি বৃহৎ সাইনাসে বিভক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "হিমোসিল বিভক্ত → ৩ টি বৃহৎ সাইনাসে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_93",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের হিমোসিলের অংশ হলো—",
+      "statements": [
+        "i. পেরিকার্ডিয়াল সাইনাস",
+        "ii. পেরিভিসেরাল সাইনাস",
+        "iii. পেরিনিউরাল সাইনাস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "পেরিকার্ডিয়াল সাইনাস, পেরিভিসেরাল সাইনাস ও পেরিনিউরাল সাইনাস—এই তিনটি অংশ নিয়ে ঘাসফড়িংয়ের হিমোসিল গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "হিমোসিলের অংশ → পেরিকার্ডিয়াল সাইনাস, পেরিভিসেরাল সাইনাস, পেরিনিউরাল সাইনাস।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_94",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের হৃদযন্ত্র কোন সাইনাসে অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেরিভিসেরাল সাইনাস",
+        "b": "পেরিনিউরাল সাইনাস",
+        "c": "পেরিকার্ডিয়াল সাইনাস",
+        "d": "পেরিট্রফিক সাইনাস"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের হৃদযন্ত্র পেরিকার্ডিয়াল সাইনাসে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "ঘাসফড়িং এর হৃদযন্ত্র অবস্থিত → পেরিকার্ডিয়াল সাইনাস-এ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_95",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের স্নায়ুরজ্জু কোথায় অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Perineural Sinus-এ",
+        "b": "Pericardial Sinus-এ",
+        "c": "Perivisceral Sinus-এ",
+        "d": "মেসেন্টেরন গহ্বরে"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের স্নায়ুরজ্জু Perineural Sinus-এ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "স্নায়ুরজ্জু থাকে → Perineural Sinus-এ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_96",
+      "type": "single",
+      "question": "পৃষ্ঠীয় ও অঙ্কীয় পর্দার মাঝে অবস্থিত ঘাসফড়িংয়ের সাইনাস কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেরিকার্ডিয়াল সাইনাস",
+        "b": "পেরিনিউরাল সাইনাস",
+        "c": "পেরিভিসেরাল সাইনাস",
+        "d": "সাবজেনিটাল সাইনাস"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের পৃষ্ঠীয় ও অঙ্কীয় পর্দার মাঝে অবস্থিত সাইনাস হলো পেরিভিসেরাল সাইনাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "পৃষ্ঠীয় ও অঙ্কীয় পর্দার মাঝে অবস্থিত সাইনাস হলো → পেরিভিসেরাল।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_97",
+      "type": "single",
+      "question": "কোন সাইনাস থেকে রক্ত ঘাসফড়িংয়ের ডানায় প্রবেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেরিকার্ডিয়াল সাইনাস",
+        "b": "পেরিভিসেরাল সাইনাস",
+        "c": "হিমোসিল সাইনাস",
+        "d": "পেরিনিউরাল সাইনাস"
+      },
+      "answer": "d",
+      "explanation": "পেরিনিউরাল সাইনাস হতে রক্ত ঘাসফড়িংয়ের ডানায় প্রবেশ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "রক্ত ঘাসফড়িং এর ডানায় প্রবেশ করে → পেরিনিউরাল সাইনাস হতে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_98",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের রক্তকণিকার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Hemocyte",
+        "b": "Erythrocyte",
+        "c": "Thrombocyte",
+        "d": "Nephrocyte"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের রক্তকণিকার নাম Hemocyte।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "ঘাসফড়িং এর রক্ত কণিকার নাম → Hemocyte। [MAT: 20-21]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_99",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের প্রতি ঘন মি.লি. রক্তে হিমোসাইটের পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫,০০০–১৫,০০০",
+        "b": "১৫,০০০–৬০,০০০",
+        "c": "৬০,০০০–১,০০,০০০",
+        "d": "১,০০,০০০–১,৫০,০০০"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের প্রতি ঘন মি.লি. রক্তে হিমোসাইটের পরিমাণ ১৫,০০০–৬০,০০০।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "ঘাসফড়িং এর প্রতি ঘন মি.লি. রক্তে হিমোসাইটের পরিমাণ → ১৫,০০০-৬০,০০০।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_100",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের রক্তের বর্ণ কীরূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাল",
+        "b": "নীলাভ",
+        "c": "সবুজাভ",
+        "d": "বর্ণহীন"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের রক্ত বর্ণহীন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "ঘাসফড়িং-এর রক্ত → বর্ণহীন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_101",
+      "type": "single",
+      "question": "কোন ছিদ্র দিয়ে পেরিকার্ডিয়াল সাইনাস থেকে রক্ত ঘাসফড়িংয়ের হৃদযন্ত্রে প্রবেশ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পাইরাকল",
+        "b": "মাইক্রোপাইল",
+        "c": "অস্টিয়া",
+        "d": "অ্যাট্রিয়াম"
+      },
+      "answer": "c",
+      "explanation": "অস্টিয়া নামক ছিদ্র দিয়ে পেরিকার্ডিয়াল সাইনাস থেকে রক্ত ঘাসফড়িংয়ের হৃদযন্ত্রে প্রবেশ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "যে ছিদ্র দিয়ে পেরিকার্ডিয়াল সাইনাস থেকে রক্ত হৃদযন্ত্রে প্রবেশ করে → অস্টিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_102",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের হৃৎপিণ্ড কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউরোজেনিক",
+        "b": "মায়োজেনিক",
+        "c": "ভেনাস",
+        "d": "দ্বি-প্রকোষ্ঠবিশিষ্ট"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের হৃৎপিণ্ড নিউরোজেনিক ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "ঘাসফড়িং এর হৃৎপিণ্ড → নিউরোজেনিক ধরনের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_103",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের হৃদযন্ত্রের প্রতিটি প্রকোষ্ঠের পাশে বিদ্যমান ত্রিভুজাকৃতির পেশিকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাডাক্টর পেশি",
+        "b": "অ্যাবডাক্টর পেশি",
+        "c": "অ্যালারি পেশি",
+        "d": "কার্ডিয়াক পেশি"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের হৃদযন্ত্রের প্রতিটি প্রকোষ্ঠের পাশে বিদ্যমান ত্রিভুজাকৃতির পেশিকে অ্যালারি পেশি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "হৃদযন্ত্রের প্রতিটি প্রকোষ্ঠের পাশে বিদ্যমান ত্রিভুজাকৃতির পেশিকে বলা হয় → অ্যালারি পেশি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_104",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের স্পাইরাকল কোন প্রাচীর দিয়ে পরিবেষ্টিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেরিট্রফিক পর্দা",
+        "b": "পেরিট্রিম প্রাচীর",
+        "c": "টিমপেনিক পর্দা",
+        "d": "কাইটিন পর্দা"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের স্পাইরাকল পেরিট্রিম প্রাচীর দিয়ে পরিবেষ্টিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "ঘাসফড়িং এর স্পাইরাকল পরিবেষ্টিত → পেরিট্রিম প্রাচীর দিয়ে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_105",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের বক্ষ অঞ্চলের স্পাইরাকলগুলো সরাসরি কোথায় যুক্ত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাট্রিয়ামে",
+        "b": "বায়ুথলিতে",
+        "c": "ট্রাকিওলে",
+        "d": "ট্রাকিয়াতে"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের বক্ষ অঞ্চলের স্পাইরাকলগুলো সরাসরি ট্রাকিয়াতে যুক্ত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "বক্ষ অঞ্চলের স্পাইরাকলগুলো সরাসরি যুক্ত হয় → ট্রাকিয়াতে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_106",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের উদর অঞ্চলের স্পাইরাকল কোন প্রকোষ্ঠে উন্মুক্ত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাট্রিয়াম প্রকোষ্ঠে",
+        "b": "ট্রাকিওল প্রকোষ্ঠে",
+        "c": "হিমোসিল প্রকোষ্ঠে",
+        "d": "পেরিভিসেরাল প্রকোষ্ঠে"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের উদর অঞ্চলের স্পাইরাকল অ্যাট্রিয়াম প্রকোষ্ঠে উন্মুক্ত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "ঘাসফড়িং এর উদর অঞ্চলের স্পাইরাকল উন্মুক্ত → অ্যাট্রিয়াম প্রকোষ্ঠে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_107",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের শ্বাসরন্ধ্র বা স্পাইরাকলের সংখ্যা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০টি",
+        "b": "১২টি",
+        "c": "১৬টি",
+        "d": "২০টি"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের শ্বাসরন্ধ্র বা স্পাইরাকল ২০টি (১০ জোড়া)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "ঘাসফড়িং-এর শ্বাসরন্ধ্র বা স্পাইরাকল → ২০টি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_108",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের কোন শ্বাসরন্ধ্রগুলো নিঃশ্বাসী শ্বাসরন্ধ্র হিসেবে কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রথম চার জোড়া",
+        "b": "শেষ ছয় জোড়া",
+        "c": "প্রথম ছয় জোড়া",
+        "d": "শেষ চার জোড়া"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের শেষ ছয় জোড়া শ্বাসরন্ধ্র নিঃশ্বাসী শ্বাসরন্ধ্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "নিঃশ্বাসী শ্বাসরন্ধ্র → শেষ ছয় জোড়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_109",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের ট্রাকিয়াল ইন্টিমা পুরু হয়ে কী গঠন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেরিট্রিম",
+        "b": "ব্রিসল",
+        "c": "টিনিডিয়া",
+        "d": "ভিলাই"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের ট্রাকিয়াল ইন্টিমা পুরু হয়ে টিনিডিয়া গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "ট্রাকিয়াল ইন্টিমা পুরু হয়ে গঠন করে → টিনিডিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_110",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের শ্বসনের সময় ট্রাকিয়ালতন্ত্রে বায়ু সরবরাহ নিয়ন্ত্রণ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বায়ুথলি",
+        "b": "টিনিডিয়া",
+        "c": "পেরিট্রিম",
+        "d": "ট্রাকিওল কোষ"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের শ্বসনের সময় ট্রাকিয়ালতন্ত্রে বায়ু সরবরাহ নিয়ন্ত্রণ করে বায়ুথলি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "ঘাসফড়িং এর শ্বসনের সময়ে ট্রাকিয়ালতন্ত্রে বায়ু সরবরাহ নিয়ন্ত্রণ করে → বায়ুথলি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_111",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের প্রধান শ্বসন অঙ্গ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পাইরাকল",
+        "b": "বায়ুথলি",
+        "c": "অ্যাট্রিয়াম",
+        "d": "ট্রাকিয়া"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের প্রধান শ্বসন অঙ্গ হলো ট্রাকিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "ঘাসফড়িং এর প্রধান শ্বসন অঙ্গ → ট্রাকিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_112",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের শ্বসনতন্ত্রের অংশ হলো—",
+      "statements": [
+        "i. শ্বাসরন্ধ্র বা স্পাইরাকল ও শ্বাসনালি বা ট্রাকিয়া",
+        "ii. ম্যালপিজিয়ান নালিকা ও ইউরেট কোষ",
+        "iii. ট্রাকিওল, বায়ুথলি ও ট্রাকিওল কোষ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের শ্বসনতন্ত্রের অংশগুলো হলো শ্বাসরন্ধ্র বা স্পাইরাকল, শ্বাসনালি বা ট্রাকিয়া, ট্রাকিওল, বায়ুথলি এবং ট্রাকিওল কোষ বা প্রান্তীয় কোষ। ম্যালপিজিয়ান নালিকা ও ইউরেট কোষ রেচনতন্ত্রের অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "ঘাসফড়িংয়ের শ্বসনতন্ত্রের অংশ → শ্বাসরন্ধ্র বা স্পাইরাকল, শ্বাসনালি বা ট্রাকিয়া, ট্রাকিওল, বায়ুথলি, ট্রাকিওল কোষ বা প্রান্তীয় কোষ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_113",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ে CO₂ নির্গমনের সঠিক গতিপথ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রাকিয়া → ট্রাকিওল রস → দেহকোষ",
+        "b": "দেহকোষ → ট্রাকিয়া → ট্রাকিওল রস",
+        "c": "দেহকোষ → ট্রাকিওল রস → ট্রাকিয়া",
+        "d": "ট্রাকিওল রস → দেহকোষ → ট্রাকিয়া"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ে CO₂ নির্গমনের গতিপথ হলো: দেহকোষ → ট্রাকিওল রস → ট্রাকিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "CO₂ নির্গমনের গতিপথ → দেহকোষ → ট্রাকিওল রস → ট্রাকিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_114",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের শ্বাস গ্রহণের সময় কয় জোড়া শ্বাসরন্ধ্র খুলে যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ জোড়া",
+        "b": "৪ জোড়া",
+        "c": "৬ জোড়া",
+        "d": "৮ জোড়া"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের শ্বাস গ্রহণে ৪ জোড়া শ্বাসরন্ধ্র খুলে যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "ঘাসফড়িং এর শ্বাস গ্রহণে শ্বাসরন্ধ্র খুলে যায় → ৪ জোড়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_115",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের অতিরিক্ত রেচন অঙ্গ হলো—",
+      "statements": [
+        "i. ম্যালপিজিয়ান নালিকা",
+        "ii. ইউরিকোজ গ্রন্থি ও ইউরেট কোষ",
+        "iii. নেফ্রোসাইট ও কিউটিকল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের অতিরিক্ত রেচন অঙ্গ হলো ইউরিকোজ গ্রন্থি, ইউরেট কোষ, নেফ্রোসাইট ও কিউটিকল। ম্যালপিজিয়ান নালিকা প্রধান রেচন অঙ্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "ঘাসফড়িং এর অতিরিক্ত রেচন অঙ্গ → ইউরিকোজ গ্রন্থি, ইউরেট কোষ, নেফ্রোসাইট, কিউটিকল।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_116",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের মালপিজিয়ান নালিকার লুমেনের এপিথেলিয়াল কোষের সিলিয়াগুলো কী গঠন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রাশ বর্ডার",
+        "b": "পেরিট্রফিক পর্দা",
+        "c": "ভিলাই",
+        "d": "টিনিডিয়া"
+      },
+      "answer": "a",
+      "explanation": "মালপিজিয়ান নালিকার লুমেনের এপিথেলিয়াল কোষের সিলিয়াগুলো ব্রাশ বর্ডার গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "মালপিজিয়ান নালিকার লুমেনের এপিথেলিয়াল কোষের সিলিয়াগুলো গঠন করে → ব্রাশ বর্ডার।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_117",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের প্রতিটি পুঞ্জাক্ষি কতটি ওমাটিডিয়া নিয়ে গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাঁচশো",
+        "b": "এক হাজার",
+        "c": "দু'হাজার",
+        "d": "পাঁচ হাজার"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের পুঞ্জাক্ষি দু'হাজার ওমাটিডিয়া নিয়ে গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "ঘাসফড়িং এর পুঞ্জাক্ষি গঠিত → দু'হাজার ওমাটিডিয়া নিয়ে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_118",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের পুঞ্জাক্ষির অংশ হলো—",
+      "statements": [
+        "i. কর্নিয়া, কর্নিয়াজেন কোষ ও ক্রিস্টালাইন কোণ",
+        "ii. রেটিনুলার কোষ, র‍্যাবডোম ও ভিত্তিপর্দা",
+        "iii. পেরিট্রিম ও টিনিডিয়া"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "কর্নিয়া, কর্নিয়াজেন কোষ, ক্রিস্টালাইন কোণ কোষ, ক্রিস্টালাইন কোণ, আইরিশ রঞ্জক আবরণ, রেটিনুলার কোষ, র‍্যাবডোম, রেটিনাল রঞ্জক আবরণী, ভিত্তিপর্দা ও স্নায়ুতন্তু পুঞ্জাক্ষির অংশ। পেরিট্রিম ও টিনিডিয়া শ্বসনতন্ত্রের অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "পুঞ্জাক্ষির অংশ → কর্নিয়া, কর্নিয়াজেন কোষ, ক্রিস্টালাইন কোণ কোষ, ক্রিস্টালাইন কোণ, আইরিশ রঞ্জক আবরণ, রেটিনুলার কোষ, র‍্যাবডোম, রেটিনাল রঞ্জক আবরণী, ভিত্তিপর্দা, স্নায়ুতন্তু।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_119",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের ওমাটিডিয়ামে উজ্জ্বল আলোতে কোন ধরনের প্রতিবিম্ব তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুপারপজিশন প্রতিবিম্ব",
+        "b": "মোজাইক প্রতিবিম্ব",
+        "c": "বাস্তব প্রতিবিম্ব",
+        "d": "বিবর্ধিত প্রতিবিম্ব"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের ওমাটিডিয়ামে উজ্জ্বল আলোতে মোজাইক প্রতিবিম্ব তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "ঘাসফড়িং এর ওমাটিডিয়ামে উজ্জ্বল আলোতে তৈরি হয় → মোজাইক প্রতিবিম্ব।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_120",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের ওমাটিডিয়ামে অনুজ্জ্বল আলোতে কোন প্রতিবিম্ব তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মোজাইক প্রতিবিম্ব",
+        "b": "অ্যাপোজিশন প্রতিবিম্ব",
+        "c": "উল্টো প্রতিবিম্ব",
+        "d": "সুপারপজিশন প্রতিবিম্ব"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের ওমাটিডিয়ামে অনুজ্জ্বল আলোতে সুপারপজিশন প্রতিবিম্ব তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "ঘাসফড়িং এর ওমাটিডিয়ামে অনুজ্জ্বল আলোতে তৈরি হয় → সুপারপজিশন প্রতিবিম্ব।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_121",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ে Bright Light vision ও Dim light vision-এ সাহায্য করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পুঞ্জাক্ষি",
+        "b": "সরলাক্ষি",
+        "c": "অ্যান্টেনা",
+        "d": "টিমপেনাম"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের পুঞ্জাক্ষি Bright Light vision ও Dim light vision-এ সাহায্য করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "Bright Light vision & Dim light vision এ সাহায্য করে → পুঞ্জাক্ষি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_122",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের মোজাইক প্রতিবিম্বের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. স্পষ্ট প্রতিবিম্ব গঠিত হয়",
+        "ii. উজ্জ্বল আলোতে তৈরি হয়",
+        "iii. রঞ্জক আবরণী প্রসারিত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মোজাইক প্রতিবিম্ব উজ্জ্বল আলোতে গঠিত হয়, এতে রঞ্জক আবরণী প্রসারিত হয় এবং স্পষ্ট প্রতিবিম্ব তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "মোজাইক প্রতিবিম্ব → স্পষ্ট প্রতিবিম্ব, উজ্জ্বল আলোতে হয়, রঞ্জক আবরণী প্রসারিত হয়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_123",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের স্তিমিত আলোয় সৃষ্ট প্রতিবিম্বের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. স্পষ্ট ও ভিন্ন ভিন্ন অংশের প্রতিবিম্ব",
+        "ii. অস্পষ্ট ও ঝাপসা",
+        "iii. সামগ্রিক প্রতিবিম্ব"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "স্তিমিত আলোয় সৃষ্ট প্রতিবিম্ব (সুপারপজিশন) অস্পষ্ট, সামগ্রিক ও ঝাপসা হয়। স্পষ্ট ও ভিন্ন ভিন্ন অংশের প্রতিবিম্ব উজ্জ্বল আলোতে তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "স্তিমিত আলোয় সৃষ্ট প্রতিবিম্বের বৈশিষ্ট্য → অস্পষ্ট, সামগ্রিক, ঝাপসা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_124",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের ওমাটিডিয়ামের আকৃতি কীরূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গোলাকার",
+        "b": "ত্রিভুজাকার",
+        "c": "ষড়ভুজাকার",
+        "d": "চতুর্ভুজাকার"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের ওমাটিডিয়ামের আকৃতি ষড়ভুজাকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "ওমাটিডিয়াম এর আকৃতি → ষড়ভুজাকার।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_125",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের ওমাটিডিয়ামের সবচেয়ে বাইরের স্তর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্নিয়াজেন কোষ",
+        "b": "কর্নিয়া",
+        "c": "ক্রিস্টালাইন কোণ",
+        "d": "আইরিশ রঞ্জক আবরণ"
+      },
+      "answer": "b",
+      "explanation": "ওমাটিডিয়ামের সবচেয়ে বাইরের স্তর হলো কর্নিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "ওমাটিডিয়ামের সবচেয়ে বাইরের স্তর → কর্নিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_126",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের প্রতিটি ওমাটিডিয়ামে ক্রিস্টালাইন কোণ কোষের সংখ্যা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২টি",
+        "b": "৩টি",
+        "c": "৪টি",
+        "d": "৭টি"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের ওমাটিডিয়ামে ক্রিস্টালাইন কোণ কোষের সংখ্যা ৪টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "ক্রিস্টালাইন কোণ কোষের সংখ্যা → ৪টি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_127",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের ওমাটিডিয়ামের রেটিনুলার কোষকে পরিবেষ্টনকারী কালো বর্ণের আবরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেটিনাল আবরণ",
+        "b": "আইরিশ রঞ্জক আবরণ",
+        "c": "ভিত্তিপর্দা",
+        "d": "পেরিট্রফিক পর্দা"
+      },
+      "answer": "a",
+      "explanation": "রেটিনুলার কোষকে পরিবেষ্টনকারী কালো বর্ণের আবরণ হলো রেটিনাল আবরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "রেটিনুলার কোষকে পরিবেষ্টনকারী কালো বর্ণের আবরণ → রেটিনাল আবরণ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_128",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের পুঞ্জাক্ষির কোন অংশটি আলো গ্রহণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্নিয়া",
+        "b": "ক্রিস্টালাইন কোণ",
+        "c": "ভিত্তিপর্দা",
+        "d": "র‍্যাবডোম"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের পুঞ্জাক্ষির র‍্যাবডোম অংশটি আলো গ্রহণ করে।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "ঘাস ফড়িংয়ের পুঞ্জাক্ষির যে অংশটি আলো গ্রহণ করে → র‍্যাবডোম। [MAT: 18-19]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_129",
+      "type": "single",
+      "question": "ওমাটিডিয়ামের কোন অংশ আলো প্রবেশে সাহায্য করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "র‍্যাবডোম",
+        "b": "কর্নিয়া",
+        "c": "রেটিনুলার কোষ",
+        "d": "ভিত্তিপর্দা"
+      },
+      "answer": "b",
+      "explanation": "ওমাটিডিয়ামের কর্নিয়া অংশ আলো প্রবেশে সাহায্য করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "ওমাটিডিয়ামের যে অংশ আলো প্রবেশে সাহায্য করে → কর্নিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_130",
+      "type": "single",
+      "question": "ওমাটিডিয়ামের কর্নিয়ার নিচে অবস্থিত চ্যাপ্টা কোষগুলোকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রিস্টালাইন কোণ কোষ",
+        "b": "রেটিনুলার কোষ",
+        "c": "কর্নিয়াজেন কোষ",
+        "d": "ইউরেট কোষ"
+      },
+      "answer": "c",
+      "explanation": "কর্নিয়ার নিচে অবস্থিত চ্যাপ্টা কোষকে কর্নিয়াজেন কোষ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "কর্নিয়ার নিচে অবস্থিত চ্যাপ্টা কোষ → কর্নিয়াজেন কোষ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_131",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের পুঞ্জাক্ষি এবং ওসেলাস কোন ধরনের অঙ্গ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলোকসংবেদী অঙ্গ",
+        "b": "শ্রবণসংবেদী অঙ্গ",
+        "c": "তাপসংবেদী অঙ্গ",
+        "d": "স্বাদসংবেদী অঙ্গ"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের পুঞ্জাক্ষি এবং ওসেলাস হলো ফটোরিসেপ্টর বা আলোকসংবেদী অঙ্গ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "পুঞ্জাক্ষি এবং ওসেলাস হলো → ফটোরিসেপ্টর বা আলোকসংবেদী অঙ্গ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_132",
+      "type": "single",
+      "question": "ঘাসফড়িং আলোর তীব্রতা অনুধাবন করে কোনটির দ্বারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যান্টেনা",
+        "b": "টিমপেনাম",
+        "c": "ম্যাক্সিলারি পাল্প",
+        "d": "ওসেলি"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িং ওসেলি দ্বারা আলোর তীব্রতা অনুধাবন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "ঘাসফড়িং আলোর তীব্রতা অনুধাবন করে → ওসেলি দ্বারা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_133",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের ম্যাক্সিলারি পাল্প এবং ল্যাবিয়ামে বিদ্যমান রোম কোন ধরনের সংবেদী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আলোক সংবেদী",
+        "b": "স্বাদ সংবেদী",
+        "c": "তাপ সংবেদী",
+        "d": "শব্দ সংবেদী"
+      },
+      "answer": "b",
+      "explanation": "ম্যাক্সিলারি পাল্প এবং ল্যাবিয়ামে বিদ্যমান রোম স্বাদ সংবেদী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "ম্যাক্সিলারি পাল্প এবং ল্যাবিয়ামে বিদ্যমান রোম → স্বাদ সংবেদী।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_134",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ে তাপসংবেদী অঙ্গ হিসেবে কাজ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লান্টুলি প্যাড ও অ্যান্টেনার কিছু রোম",
+        "b": "ম্যাক্সিলারি পাল্প ও ল্যাবিয়ামের রোম",
+        "c": "টিমপেনাম ও অ্যানাল সারকি",
+        "d": "ওসেলি ও পুঞ্জাক্ষি"
+      },
+      "answer": "a",
+      "explanation": "প্লান্টুলি প্যাড ও অ্যান্টেনার কিছু রোম ঘাসফড়িংয়ে তাপসংবেদী অঙ্গ হিসেবে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১৩৪",
+        "raw_fact": "তাপসংবেদী অঙ্গ হিসেবে কাজ করে → প্লান্টুলি প্যাড ও অ্যান্টেনার কিছু রোম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_135",
+      "type": "single",
+      "question": "শুক্রধানী পাওয়া যায় কোনটিতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পুরুষ ঘাসফড়িংয়ে",
+        "b": "নিম্ফ দশায়",
+        "c": "স্ত্রী ঘাসফড়িংয়ে",
+        "d": "লার্ভা দশায়"
+      },
+      "answer": "c",
+      "explanation": "শুক্রধানী বা স্পার্মাথিকা স্ত্রী ঘাসফড়িংয়ে পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১৩৫",
+        "raw_fact": "শুক্রধানী পাওয়া যায় → স্ত্রী ঘাসফড়িং-এ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_136",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের স্ত্রী জননতন্ত্রের অংশ হলো—",
+      "statements": [
+        "i. ডিম্বাশয় ও ডিম্বনালি",
+        "ii. ভাস ডিফারেন্স ও ক্ষেপণনালি",
+        "iii. স্পার্মাথিকা, যোনি ও সহায়ক গ্রন্থি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ডিম্বাশয়, স্পার্মাথিকা, ডিম্বনালি, যোনি ও সহায়ক গ্রন্থি ঘাসফড়িংয়ের স্ত্রী জননতন্ত্রের অংশ। ভাস ডিফারেন্স ও ক্ষেপণনালি পুরুষ জননতন্ত্রের অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 55,
+        "book_page": null,
+        "fact_no": "১৩৬",
+        "raw_fact": "ঘাসফড়িং-এর স্ত্রী জননতন্ত্রের অংশ → ডিম্বাশয়, স্পার্মাথিকা, ডিম্বনালি, যোনি, সহায়ক গ্রন্থি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_137",
+      "type": "single",
+      "question": "যৌন মিলনে পাওয়া শুক্রাণু স্ত্রী ঘাসফড়িংয়ের কোথায় জমা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডিম্বাশয়ে",
+        "b": "সহায়ক গ্রন্থিতে",
+        "c": "যোনিতে",
+        "d": "স্পার্মাথিকায়"
+      },
+      "answer": "d",
+      "explanation": "যৌন মিলনে পাওয়া শুক্রাণু স্ত্রী ঘাসফড়িংয়ের স্পার্মাথিকায় জমা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৩৭",
+        "raw_fact": "যৌন মিলনে পাওয়া শুক্রাণু জমা হয় → স্ত্রী ঘাসফড়িংয়ের স্পার্মাথিকায়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_138",
+      "type": "single",
+      "question": "পুরুষ ঘাসফড়িংয়ের ক্ষেপণনালি উদরের কোন খণ্ডকে অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭ম উদরীয় খণ্ডকে",
+        "b": "৮ম উদরীয় খণ্ডকে",
+        "c": "৯ম উদরীয় খণ্ডকে",
+        "d": "১০ম উদরীয় খণ্ডকে"
+      },
+      "answer": "c",
+      "explanation": "পুরুষ ঘাসফড়িংয়ের ক্ষেপণনালি ৯ম উদরীয় খণ্ডকে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৩৮",
+        "raw_fact": "পুরুষ ঘাসফড়িং এর ক্ষেপণনালি থাকে → ৯ম উদরীয় খণ্ডকে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_139",
+      "type": "single",
+      "question": "পুরুষ ঘাসফড়িংয়ের দুটি ভাস ডিফারেন্স মিলিত হয়ে কী গঠন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইজাকুলেটরি ডাক্ট",
+        "b": "সেমিনাল ভেসিকল",
+        "c": "সাবজেনিটাল প্লেট",
+        "d": "স্পার্মাথিকা"
+      },
+      "answer": "a",
+      "explanation": "পুরুষ ঘাসফড়িংয়ের দুটি ভাস ডিফারেন্স মিলিত হয়ে ইজাকুলেটরি ডাক্ট (ক্ষেপণনালি) গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৩৯",
+        "raw_fact": "দুটি ভাস ডিফারেন্স মিলিত হয়ে গঠন করে → ইজাকুলেটরি ডাক্ট।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_140",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের ডিম্বাণুর কোরিওনের যে ছিদ্র দিয়ে শুক্রাণু প্রবেশ করে, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অস্টিয়া",
+        "b": "মাইক্রোপাইল",
+        "c": "স্পাইরাকল",
+        "d": "অ্যাট্রিয়াম"
+      },
+      "answer": "b",
+      "explanation": "ডিম্বাণুর কোরিওনের যে ছিদ্র দিয়ে শুক্রাণু প্রবেশ করে, তাকে মাইক্রোপাইল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৪০",
+        "raw_fact": "ডিম্বাণুর কোরিওনের যে ছিদ্র দিয়ে শুক্রাণু প্রবেশ করে, তাকে বলে → মাইক্রোপাইল।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_141",
+      "type": "single",
+      "question": "অনুকূল পরিবেশে ঘাসফড়িংয়ের ভ্রূণের পরিস্ফুটন কত সময়ব্যাপী ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এক সপ্তাহব্যাপী",
+        "b": "দুই সপ্তাহব্যাপী",
+        "c": "চার সপ্তাহব্যাপী",
+        "d": "তিন সপ্তাহব্যাপী"
+      },
+      "answer": "d",
+      "explanation": "অনুকূল পরিবেশে ঘাসফড়িংয়ের ভ্রূণের পরিস্ফুটন তিন সপ্তাহব্যাপী ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৪১",
+        "raw_fact": "অনুকূল পরিবেশে ঘাসফড়িং-এর ভ্রূণের পরিস্ফুটন ঘটে → তিন সপ্তাহব্যাপী।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_142",
+      "type": "single",
+      "question": "শীতের আগমনে কম তাপমাত্রায় ঘাসফড়িংয়ের ভ্রূণের বৃদ্ধি রহিত হওয়াকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডায়াপজ",
+        "b": "মোল্টিং",
+        "c": "ইনস্টার",
+        "d": "একডাইসিস"
+      },
+      "answer": "a",
+      "explanation": "শীতের আগমনে কম তাপমাত্রায় ভ্রূণের বৃদ্ধি রহিত হওয়াকে ডায়াপজ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৪২",
+        "raw_fact": "শীতের আগমনে কম তাপমাত্রায় ভ্রূণের বৃদ্ধি রহিত হওয়াকে বলে → ডায়াপজ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_143",
+      "type": "single",
+      "question": "নবজাতক ঘাসফড়িংকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লার্ভা",
+        "b": "পিউপা",
+        "c": "নিম্ফ",
+        "d": "ইম্যাগো"
+      },
+      "answer": "c",
+      "explanation": "নবজাতক ঘাসফড়িংকে নিম্ফ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৪৩",
+        "raw_fact": "নবজাতক ঘাসফড়িংকে বলা হয় → নিম্ফ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_144",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের নিম্ফের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. ডানা ও জননাঙ্গ থাকে না",
+        "ii. দেহের আকার-আকৃতি ছোট ও অসম্পূর্ণ প্রজননতন্ত্র সমৃদ্ধ",
+        "iii. পূর্ণাঙ্গ ডানা ও সুগঠিত জননাঙ্গ বিদ্যমান"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের নিম্ফে ডানা ও জননাঙ্গ থাকে না, দেহের আকার-আকৃতি ছোট এবং অসম্পূর্ণ প্রজননতন্ত্র সমৃদ্ধ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৪৪",
+        "raw_fact": "নিম্ফ এর বৈশিষ্ট্য → ডানা ও জননাঙ্গ থাকে না, দেহের আকার-আকৃতি ছোট, অসম্পূর্ণ প্রজননতন্ত্র সমৃদ্ধ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_145",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের রূপান্তর কোন প্রকৃতির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সম্পূর্ণ বা হলোমেটাবোলাস",
+        "b": "অসম্পূর্ণ বা হেমিমেটাবোলাস",
+        "c": "অ্যামেটাবোলাস",
+        "d": "হাইপারমেটাবোলাস"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের রূপান্তর অসম্পূর্ণ বা হেমিমেটাবোলাস প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৪৫",
+        "raw_fact": "ঘাসফড়িং এর রূপান্তর → অসম্পূর্ণ বা হেমিমেটাবোলাস প্রকৃতির।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_146",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের রূপান্তরের সময় কত বার মোল্টিং হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩ বার",
+        "b": "৪ বার",
+        "c": "৬ বার",
+        "d": "৫ বার"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের রূপান্তরের সময় ৫ বার মোল্টিং হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৪৬",
+        "raw_fact": "রূপান্তর এর সময় → ৫ বার মোল্টিং হয়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_147",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের প্রোথোরাসিক গ্রন্থি থেকে উৎপন্ন হয়ে রূপান্তর নিয়ন্ত্রণ করে কোন হরমোন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জুভেনাইল হরমোন",
+        "b": "একডাইসন হরমোন",
+        "c": "গ্রোথ হরমোন",
+        "d": "গোনাডোট্রপিক হরমোন"
+      },
+      "answer": "b",
+      "explanation": "একডাইসন হরমোন প্রোথোরাসিক গ্রন্থি থেকে উৎপন্ন হয় এবং ঘাসফড়িংয়ের রূপান্তর নিয়ন্ত্রণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৪৭",
+        "raw_fact": "রূপান্তর নিয়ন্ত্রণ করে/ প্রোথোরাসিক গ্রন্থি থেকে উৎপন্ন করে → একডাইসন হরমোন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_148",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের কোন গ্রন্থি থেকে জুভেনাইল হরমোন ক্ষরিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্পোরা অ্যালাটা",
+        "b": "কর্পোরা কার্ডিয়াকা",
+        "c": "প্রোথোরাসিক গ্রন্থি",
+        "d": "ইউরিকোজ গ্রন্থি"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের কর্পোরা অ্যালাটা গ্রন্থি থেকে জুভেনাইল হরমোন ক্ষরিত হয়।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৪৮",
+        "raw_fact": "ঘাসফড়িং এর যে গ্রন্থি থেকে জুভেনাইল হরমোন ক্ষরিত হয় → কর্পোরা অ্যালাটা। [MAT: 21-22]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_149",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের অস্বাভাবিক দ্রুত বৃদ্ধিকে প্রতিহত করে কোন হরমোন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একডাইসন হরমোন",
+        "b": "প্রোথোরাসিকোট্রপিক হরমোন",
+        "c": "জুভেনাইল হরমোন",
+        "d": "গ্রোথ হরমোন"
+      },
+      "answer": "c",
+      "explanation": "জুভেনাইল হরমোন ঘাসফড়িংয়ের অস্বাভাবিক দ্রুত বৃদ্ধিকে প্রতিহত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৪৯",
+        "raw_fact": "ঘাসফড়িং এর অস্বাভাবিক দ্রুত বৃদ্ধিকে প্রতিহত করে → জুভেনাইল হরমোন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_150",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের পরপর দু'বার মোল্টিংয়ের মধ্যবর্তী সময়কে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডায়াপজ",
+        "b": "নিম্ফ",
+        "c": "ইম্যাগো",
+        "d": "ইনস্টার"
+      },
+      "answer": "d",
+      "explanation": "পরপর দু'বার মোল্টিংয়ের মধ্যবর্তী সময়কে ইনস্টার বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৫০",
+        "raw_fact": "পর পর দু'বার মোল্টিং এর মধ্যবর্তী সময়কে বলে → ইনস্টার।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_151",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের নিম্ফ হতে পূর্ণাঙ্গ দশায় পরিণত হতে কত সময় লাগে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তিন সপ্তাহ",
+        "b": "এক মাস",
+        "c": "দুই মাস",
+        "d": "তিন মাস"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের নিম্ফ হতে পূর্ণাঙ্গ দশায় পরিণত হতে দুই মাস সময় লাগে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৫১",
+        "raw_fact": "ঘাসফড়িংয়ের নিম্ফ হতে পূর্ণাঙ্গ দশায় পরিণত হতে সময় লাগে → দুই মাস।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_152",
+      "type": "single",
+      "question": "রূপান্তর প্রধানত কত ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ ধরনের",
+        "b": "৩ ধরনের",
+        "c": "৪ ধরনের",
+        "d": "৫ ধরনের"
+      },
+      "answer": "a",
+      "explanation": "রূপান্তর প্রধানত ২ ধরনের (সম্পূর্ণ ও অসম্পূর্ণ রূপান্তর)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৫২",
+        "raw_fact": "রূপান্তর প্রধানত → ২ ধরনের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_153",
+      "type": "single",
+      "question": "যে রূপান্তরে শিশু ও পূর্ণাঙ্গ প্রাণির মধ্যে কোনো আঙ্গিক মিল থাকে না, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অসম্পূর্ণ রূপান্তর",
+        "b": "সম্পূর্ণ রূপান্তর",
+        "c": "হেমিমেটাবোলাস রূপান্তর",
+        "d": "সরল রূপান্তর"
+      },
+      "answer": "b",
+      "explanation": "যে রূপান্তরে শিশু ও পূর্ণাঙ্গ প্রাণির মধ্যে কোনো আঙ্গিক মিল থাকে না, তা হলো সম্পূর্ণ রূপান্তর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৫৩",
+        "raw_fact": "যে রূপান্তরে শিশু ও পূর্ণাঙ্গ প্রাণির মধ্যে কোনো আঙ্গিক মিল থাকে না তা হলো → সম্পূর্ণ রূপান্তর।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_154",
+      "type": "single",
+      "question": "সম্পূর্ণ রূপান্তরের ধাপগুলোর সঠিক ক্রম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডিম → পিউপা → লার্ভা → ইম্যাগো",
+        "b": "ডিম → নিম্ফ → পিউপা → ইম্যাগো",
+        "c": "ডিম → লার্ভা → নিম্ফ → ইম্যাগো",
+        "d": "ডিম → লার্ভা → পিউপা → ইম্যাগো"
+      },
+      "answer": "d",
+      "explanation": "সম্পূর্ণ রূপান্তরের ধাপ হলো: ডিম → লার্ভা → পিউপা → ইম্যাগো (পূর্ণাঙ্গ দশা)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৫৪",
+        "raw_fact": "সম্পূর্ণ রূপান্তরের ধাপ → ডিম → লার্ভা → পিউপা → ইম্যাগো (পূর্ণাঙ্গ দশা)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_155",
+      "type": "single",
+      "question": "ঘাসফড়িং বিষয়ক অধ্যয়নকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অরথোপটেরোলজি",
+        "b": "অর্নিথোলজি",
+        "c": "ইকথিওলজি",
+        "d": "অ্যারাকনোলজি"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িং বিষয়ক অধ্যয়নকে অরথোপটেরোলজি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৫৫",
+        "raw_fact": "ঘাসফড়িং বিষয়ক অধ্যয়নকে বলে → অরথোপটেরোলজি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_156",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের দেহের পৃষ্ঠদেশীয় আবরণকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টার্নাম",
+        "b": "প্লিউরা",
+        "c": "টার্গাম",
+        "d": "হাইপোডার্মিস"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের দেহের পৃষ্ঠদেশীয় আবরণকে টার্গাম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৫৬",
+        "raw_fact": "ঘাসফড়িং-এর দেহের পৃষ্ঠদেশীয় আবরণকে বলে → টার্গাম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_157",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের ম্যান্ডিবলের পেশির ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. ম্যান্ডিবলের পেশি ২ ধরনের",
+        "ii. Abductor পেশি ম্যান্ডিবলকে ভেতরে টানে",
+        "iii. Adductor পেশি ম্যান্ডিবলকে ভেতরে টানে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের ম্যান্ডিবলের পেশি ২ ধরনের—Adductor ম্যান্ডিবলকে ভেতরে টানে এবং Abductor ম্যান্ডিবলকে বাইরে টানে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৫৭",
+        "raw_fact": "ঘাসফড়িং এর ম্যান্ডিবলের পেশি ২ ধরনের → Adductor ম্যান্ডিবলকে ভেতরে টানে, Abductor ম্যান্ডিবলকে বাইরে টানে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_158",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের হৃৎযন্ত্রে কয়টি প্রকোষ্ঠ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫টি",
+        "b": "৬টি",
+        "c": "৮টি",
+        "d": "৭টি"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের হৃৎযন্ত্রে ৭টি প্রকোষ্ঠ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৫৮",
+        "raw_fact": "ঘাসফড়িং এর হৃৎযন্ত্রে প্রকোষ্ঠ → ৭টি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_159",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের রেচনতন্ত্র কোন সাইনাসে অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Pericardial Sinus-এ",
+        "b": "Perivisceral Sinus-এ",
+        "c": "Perineural Sinus-এ",
+        "d": "Atrium Sinus-এ"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের রেচনতন্ত্র Perivisceral Sinus-এ অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৫৯",
+        "raw_fact": "ঘাসফড়িং-এর রেচনতন্ত্র অবস্থিত → Perivisceral Sinus এ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_160",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের গিজার্ডের কোন অংশটি ছাঁকনির কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রিসল",
+        "b": "দাঁত",
+        "c": "ভিলাই",
+        "d": "ব্রাশ বর্ডার"
+      },
+      "answer": "a",
+      "explanation": "ঘাসফড়িংয়ের গিজার্ডের ব্রিসল অংশটি ছাঁকনির কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৬০",
+        "raw_fact": "গিজার্ডের যে অংশটি ছাঁকনির কাজ করে → ব্রিসল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_161",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের রেচনতন্ত্রকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটোনেফ্রিডিয়াল রেচনতন্ত্র",
+        "b": "মেটানেফ্রিডিয়াল রেচনতন্ত্র",
+        "c": "জিমনোনেফ্রিডিয়াল রেচনতন্ত্র",
+        "d": "আর্কিনেফ্রিডিয়াল রেচনতন্ত্র"
+      },
+      "answer": "c",
+      "explanation": "ঘাসফড়িংয়ের রেচনতন্ত্রকে জিমনোনেফ্রিডিয়াল রেচনতন্ত্র বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৬১",
+        "raw_fact": "ঘাসফড়িং এর রেচন তন্ত্রকে বলা হয় → জিমনোনেফ্রিডিয়াল রেচনতন্ত্র।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_162",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের কোন অঙ্গ অতিবেগুনি রশ্মি শনাক্ত করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সরলাক্ষি",
+        "b": "অ্যান্টেনা",
+        "c": "টিমপেনাম",
+        "d": "পুঞ্জাক্ষি"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের পুঞ্জাক্ষি অতিবেগুনি রশ্মি শনাক্ত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৬২",
+        "raw_fact": "অতিবেগুনি রশ্মি শনাক্ত করে → ঘাসফড়িং এর পুঞ্জাক্ষি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_163",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের রক্তসংবহনতন্ত্র গঠিত হয়—",
+      "statements": [
+        "i. হিমোসিল বা মিক্সোসিল নিয়ে",
+        "ii. হিমোলিম্ফ বা রক্ত নিয়ে",
+        "iii. হৃদযন্ত্র বা পৃষ্ঠীয় বাহিকা নিয়ে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের রক্তসংবহনতন্ত্র তিনটি অংশ নিয়ে গঠিত: হিমোসিল বা মিক্সোসিল, হিমোলিম্ফ বা রক্ত এবং হৃদযন্ত্র বা পৃষ্ঠীয় বাহিকা।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৬৩",
+        "raw_fact": "ঘাসফড়িং এর রক্তসংবহনতন্ত্র তিনটি অংশ নিয়ে গঠিত (হিমোসিল বা মিক্সোসিল, হিমোলিম্ফ বা রক্ত, হৃদযন্ত্র বা পৃষ্ঠীয় বাহিকা)। [MAT: 17-18]",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_164",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের ওমাটিডিয়ামের যে অংশ আলো প্রতিসরণে সাহায্য করে—",
+      "statements": [
+        "i. ক্রিস্টালাইন কোন",
+        "ii. কর্নিয়া",
+        "iii. ভিত্তিপর্দা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ওমাটিডিয়ামের ক্রিস্টালাইন কোন ও কর্নিয়া আলো প্রতিসরণে সাহায্য করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৬৪",
+        "raw_fact": "ওমাটিডিয়ামের যে অংশ আলো প্রতিসরণে সাহায্য করে → ক্রিস্টালাইন কোন ও কর্নিয়া।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_165",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের ওমাটিডিয়ামে কোন অংশটি লেন্সের মতো কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "র‍্যাবডোম",
+        "b": "কর্নিয়া",
+        "c": "কর্নিয়াজেন কোষ",
+        "d": "রেটিনুলার কোষ"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের ওমাটিডিয়ামে কর্নিয়া লেন্সের মতো কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৬৫",
+        "raw_fact": "ঘাসফড়িংয়ের ওমাটিডিয়ামে যে অংশটি লেন্সের মতো কাজ করে → কর্নিয়া।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_166",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের 'brain hormone' কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোথোরাসিকোট্রপিক হরমোন",
+        "b": "একডাইসন হরমোন",
+        "c": "জুভেনাইল হরমোন",
+        "d": "গোনাডোট্রপিক হরমোন"
+      },
+      "answer": "a",
+      "explanation": "প্রোথোরাসিকোট্রপিক হরমোনকে ঘাসফড়িংয়ের 'brain hormone' বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৬৬",
+        "raw_fact": "ঘাসফড়িং এর 'brain hormone' → প্রোথোরাসিকোট্রপিক হরমোন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_167",
+      "type": "single",
+      "question": "নিচের কোনটি ঘাসফড়িংয়ের মাথার স্ক্লেরাইট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টার্গাম",
+        "b": "স্টার্নাম",
+        "c": "ভার্টেক্স",
+        "d": "প্লিউরা"
+      },
+      "answer": "c",
+      "explanation": "ভার্টেক্স হলো ঘাসফড়িংয়ের মাথার স্ক্লেরাইট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৬৭",
+        "raw_fact": "ঘাসফড়িংয়ের মাথার স্ক্লেরাইট → ভার্টেক্স।",
+        "section": "আপডেট ইনফো (মাজেদা ম্যাডাম (পরিমার্জিত সংস্করণ- জুলাই, ২০২৬))",
+        "author": "মাজেদা ম্যাডাম (পরিমার্জিত সংস্করণ- জুলাই, ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_168",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের মেসেন্টেরন বা মধ্যান্ত্রের উৎপত্তি হয়েছে কোন স্তর থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বহিঃত্বক",
+        "b": "মধ্যত্বক",
+        "c": "মেসোগ্লিয়া",
+        "d": "অন্তঃত্বক"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের মেসেন্টেরন বা মধ্যান্ত্রের উৎপত্তি হয়েছে অন্তঃত্বক থেকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "১৬৮",
+        "raw_fact": "ঘাসফড়িং-এর মেসেন্টেরন বা মধ্যান্ত্রের উৎপত্তি হয়েছে → অন্তঃত্বক।",
+        "section": "আপডেট ইনফো (আশরাফ স্যার (সম্পূর্ণ নতুন সংস্করণ- আগস্ট, ২০২৬))",
+        "author": "আশরাফ স্যার (সম্পূর্ণ নতুন সংস্করণ- আগস্ট, ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_T01",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের বিভিন্ন অঙ্গের অবস্থানের ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. ৬টি রেকটাল প্যাপিলা মেসেন্টেরনে অবস্থিত",
+        "ii. ৬ জোড়া গ্যাস্ট্রিক সিকা মেসেন্টেরনে অবস্থিত",
+        "iii. ৬ জোড়া অ্যালারি পেশি ও ৭ জোড়া অস্টিয়া হৃৎযন্ত্রে অবস্থিত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "৬ জোড়া গ্যাস্ট্রিক সিকা মেসেন্টেরনে, ৬টি রেকটাল প্যাপিলা প্রোক্টোডিয়ামে এবং ৬ জোড়া অ্যালারি পেশি ও ৭ জোড়া অস্টিয়া হৃৎযন্ত্রে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "৬ জোড়া গ্যাস্ট্রিক সিকা → মেসেন্টেরনে; ৬টি রেকটাল প্যাপিলা → প্রোক্টোডিয়ামে; ৬ জোড়া অ্যালারি পেশি ও ৭ জোড়া অস্টিয়া → হৃৎযন্ত্রে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_T02",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের ট্রাকিয়া ও ট্রাকিওলের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. ট্রাকিয়া রূপার মতো চকচকে ও ইন্টিমাযুক্ত",
+        "ii. ট্রাকিওলে ইন্টিমা থাকে",
+        "iii. ট্রাকিওল সাদাটে ও ইন্টিমাবিহীন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ঘাসফড়িংয়ের ট্রাকিয়া রূপার মতো চকচকে ও ইন্টিমাযুক্ত, আর ট্রাকিওল সাদাটে ও ইন্টিমাবিহীন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "ট্রাকিয়া → রূপার মতো চকচকে ও ইন্টিমা থাকে, আর ট্রাকিওল → সাদাটে ও ইন্টিমাবিহীন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_T03",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের শুক্রথলি ও শুক্রধানীর ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. শুক্রধানী পুরুষ ঘাসফড়িংয়ের অঙ্গ",
+        "ii. শুক্রথলি (Seminal vesicle) পুরুষ ঘাসফড়িংয়ের শুক্রাণু সঞ্চিত রাখে ও নিঃসৃত করে",
+        "iii. শুক্রধানী বা স্পার্মাথেকা (Spermatheca) স্ত্রী ঘাসফড়িংয়ের অঙ্গ এবং গৃহীত শুক্রাণু জমা রাখে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "শুক্রথলি (Seminal vesicle) পুরুষ ঘাসফড়িংয়ে শুক্রাণু সঞ্চয় ও নিঃসরণ করে; কিন্তু শুক্রধানী বা স্পার্মাথেকা (Spermatheca) স্ত্রী ঘাসফড়িংয়ের অঙ্গ যা গৃহীত শুক্রাণু জমা রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "শুক্রথলি/Seminal vesicle → পুরুষ ঘাসফড়িং এর শুক্রাণু সঞ্চিত থাকে ও নিঃসৃত করে। কিন্তু শুক্রধানী/স্পার্মাথেকা (Spermatheca) → স্ত্রী ঘাসফড়িং এর অঙ্গ এবং গৃহীত শুক্রাণু জমা রাখে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_T04",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের কর্পোরা কার্ডিয়াকা থেকে কোন হরমোন নিঃসৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রোথ হরমোন",
+        "b": "জুভেনাইল হরমোন",
+        "c": "গোনাডোট্রপিক হরমোন",
+        "d": "একডাইসন হরমোন"
+      },
+      "answer": "a",
+      "explanation": "কর্পোরা কার্ডিয়াকা গ্রোথ হরমোন নিঃসৃত করে, আর কর্পোরা অ্যালাটা গোনাডোট্রপিক ও জুভেনাইল হরমোন নিঃসৃত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "কর্পোরা কার্ডিয়াকা → গ্রোথ হরমোন নিঃসৃত করে, আর কর্পোরা অ্যালাটা → গোনাডোট্রপিক ও জুভেনাইল হরমোন নিঃসৃত করে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_T05",
+      "type": "multiple_completion",
+      "question": "ঘাসফড়িংয়ের দৃষ্টি কৌশলের ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. তীব্র আলোতে মোজাইক বা অ্যাপোজিশন প্রতিবিম্ব গঠিত হয়",
+        "ii. মৃদু আলোতে সুপারপজিশন ও অস্পষ্ট, সামগ্রিক প্রতিবিম্ব গঠিত হয়",
+        "iii. মৃদু আলোতে সুস্পষ্ট ও ভিন্ন ভিন্ন অংশের প্রতিবিম্ব গঠিত হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "তীব্র বা উজ্জ্বল আলোতে মোজাইক বা অ্যাপোজিশন (সুস্পষ্ট ও ভিন্ন ভিন্ন অংশের) প্রতিবিম্ব এবং মৃদু বা স্তিমিত আলোতে সুপারপজিশন (অস্পষ্ট, সম্পূর্ণ অংশের সামগ্রিক ও ঝাপসা) প্রতিবিম্ব গঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "তীব্র বা উজ্জ্বল আলোতে → মোজাইক বা অ্যাপোজিশন, সুস্পষ্ট ও ভিন্ন ভিন্ন অংশের প্রতিবিম্ব গঠিত হয়; মৃদু বা স্তিমিত আলোতে → সুপারপজিশন, অস্পষ্ট, সম্পূর্ণ অংশের সামগ্রিক ও ঝাপসা প্রতিবিম্ব গঠিত হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_T06",
+      "type": "single",
+      "question": "নিচের কোন প্রাণিগুলোতে সম্পূর্ণ রূপান্তর দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঘাসফড়িং ও তেলাপোকা",
+        "b": "মৌমাছি ও প্রজাপতি",
+        "c": "ঘাসফড়িং ও প্রজাপতি",
+        "d": "তেলাপোকা ও মৌমাছি"
+      },
+      "answer": "b",
+      "explanation": "মৌমাছি ও প্রজাপতিতে সম্পূর্ণ রূপান্তর দেখা যায়, আর ঘাসফড়িং ও তেলাপোকায় অসম্পূর্ণ রূপান্তর ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "সম্পূর্ণ রূপান্তর → মৌমাছি ও প্রজাপতির রূপান্তর; অসম্পূর্ণ রূপান্তর → ঘাসফড়িং ও তেলাপোকার রূপান্তর।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_2_T07",
+      "type": "single",
+      "question": "ঘাসফড়িংয়ের সমগ্র দেহে একবার রক্ত প্রবাহ সম্পন্ন করতে কত সময় লাগে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১০ থেকে ২০ মিনিট",
+        "b": "২০ থেকে ৩০ মিনিট",
+        "c": "১০০ থেকে ১১০ মিনিট",
+        "d": "৩০ থেকে ৬০ মিনিট"
+      },
+      "answer": "d",
+      "explanation": "ঘাসফড়িংয়ের হৃৎযন্ত্রে স্পন্দন সংখ্যা প্রতি মিনিটে ১০০ থেকে ১১০ বার; তবে সমগ্র দেহে একবার রক্ত প্রবাহ সম্পন্ন করতে ৩০ থেকে ৬০ মিনিট সময় লাগে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 56,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "ঘাসফড়িং এর হৃৎযন্ত্রে স্পন্দন সংখ্যা প্রতি মিনিটে → ১০০ থেকে ১১০ বার; তবে, সমগ্র দেহে একবার রক্ত প্রবাহ সম্পন্ন করতে সময় নেয় → ৩০ থেকে ৬০ মিনিট।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

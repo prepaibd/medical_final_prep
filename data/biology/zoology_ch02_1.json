@@ -1,0 +1,3880 @@
+{
+  "chapter_id": "zoology_ch02_1",
+  "subject_id": "biology",
+  "subject_name": "জীববিজ্ঞান",
+  "paper": "প্রাণিবিজ্ঞান",
+  "chapter_no": 2,
+  "chapter_title": "প্রাণির পরিচিতি: হাইড্রা",
+  "reference_book": "আজমল স্যার",
+  "questions": [
+    {
+      "id": "biology_zoology_ch02_1_01",
+      "type": "single",
+      "question": "হাইড্রার নিডোসাইটের প্রধান কাজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শিকার ধরা",
+        "b": "খাদ্য পরিপাক করা",
+        "c": "গ্যামেট সৃষ্টি করা",
+        "d": "রেচন সম্পন্ন করা"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রার নিডোসাইট কোষের কাজ হলো শিকার ধরা।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "হাইড্রার নিডোসাইটের কাজ হলো → শিকার ধরা। [MAT: 25-26]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_02",
+      "type": "multiple_completion",
+      "question": "ডিপ্লোব্লাস্টিক পর্বের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. নিডারিয়া",
+        "ii. টিনোফোরা",
+        "iii. প্লাটিহেলমিনথেস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "নিডারিয়া ও টিনোফোরা হলো ডিপ্লোব্লাস্টিক (দ্বিস্তরী) পর্ব।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "ডিপ্লোব্লাস্টিক পর্ব → নিডারিয়া, টিনোফোরা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_03",
+      "type": "single",
+      "question": "Hydra vulgaris-এর দেহের বর্ণ কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সবুজ",
+        "b": "বর্ণহীন বা হলুদ-বাদামি",
+        "c": "গাঢ় বাদামি",
+        "d": "লালচে-কমলা"
+      },
+      "answer": "b",
+      "explanation": "Hydra vulgaris বর্ণহীন বা হলুদ-বাদামি বর্ণের হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "Hydra vulgaris → বর্ণহীন/হলুদ-বাদামি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_04",
+      "type": "single",
+      "question": "নিচের কোন প্রজাতির হাইড্রা সবুজ বর্ণের হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Hydra vulgaris",
+        "b": "Hydra oligactis",
+        "c": "Hydra viridissima",
+        "d": "Hydra fusca"
+      },
+      "answer": "c",
+      "explanation": "Hydra viridissima সবুজ বর্ণের হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "Hydra viridissima → সবুজ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_05",
+      "type": "single",
+      "question": "Hydra oligactis-এর বর্ণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সবুজ",
+        "b": "বর্ণহীন",
+        "c": "হলুদ-সবুজ",
+        "d": "বাদামি"
+      },
+      "answer": "d",
+      "explanation": "Hydra oligactis বাদামি বর্ণের হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "Hydra oligactis → বাদামি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_06",
+      "type": "single",
+      "question": "হাইড্রার বর্গ (Order) কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Hydroida",
+        "b": "Hydridae",
+        "c": "Hydrozoa",
+        "d": "Cnidaria"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রার বর্গ হলো Hydroida।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "হাইড্রার বর্গ → Hydroida।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_07",
+      "type": "single",
+      "question": "হাইড্রার গোত্র (Family) কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Hydroida",
+        "b": "Hydridae",
+        "c": "Hydrozoa",
+        "d": "Scyphozoa"
+      },
+      "answer": "b",
+      "explanation": "হাইড্রার গোত্র হলো Hydridae।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "হাইড্রার গোত্র → Hydridae।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_08",
+      "type": "single",
+      "question": "হাইড্রার দেহে কোন ধরনের প্রতিসাম্য পরিলক্ষিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দ্বিপার্শ্বীয়",
+        "b": "গোলীয়",
+        "c": "অরীয়",
+        "d": "দ্বি-অরীয়"
+      },
+      "answer": "c",
+      "explanation": "হাইড্রার ক্ষেত্রে অরীয় প্রতিসাম্য পরিলক্ষিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "হাইড্রার ক্ষেত্রে প্রতিসাম্য পরিলক্ষিত হয় → অরীয়।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_09",
+      "type": "multiple_completion",
+      "question": "হাইড্রার দেহের প্রধান অংশের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. সিলেন্টেরন",
+        "ii. দেহকাণ্ড",
+        "iii. পদতল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "হাইড্রার দেহের ৩টি অংশ হলো হাইপোস্টোম, দেহকাণ্ড ও পদতল; সিলেন্টেরন দেহের কেন্দ্রীয় গহ্বর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "হাইড্রার দেহের অংশ → ৩ টি (হাইপোস্টোম, দেহকাণ্ড, পদতল)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_10",
+      "type": "multiple_completion",
+      "question": "হাইড্রার দেহকাণ্ডের অংশের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. পাদচাকতি",
+        "ii. মুকুল",
+        "iii. জননাঙ্গ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "কর্ষিকা, মুকুল ও জননাঙ্গ হলো হাইড্রার দেহকাণ্ডের অংশ; পাদচাকতি পদতলের অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "হাইড্রার দেহকাণ্ডের অংশ → কর্ষিকা, মুকুল, জননাঙ্গ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_11",
+      "type": "single",
+      "question": "হাইড্রার কর্ষিকার অবস্থান কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইপোস্টোমের গোড়ায়",
+        "b": "পাদচাকতির চারপাশে",
+        "c": "দেহকাণ্ডের মাঝখানে",
+        "d": "সিলেন্টেরনের ভেতরে"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রার কর্ষিকা হাইপোস্টোমের গোড়ায় অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "কর্ষিকার অবস্থান → হাইপোস্টোমের গোড়ায়।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_12",
+      "type": "single",
+      "question": "হাইড্রার কোন অংশ বুদবুদ সৃষ্টি করে দেহকে পানিতে ভাসিয়ে রাখে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্ষিকা",
+        "b": "পাদচাকতি",
+        "c": "হাইপোস্টোম",
+        "d": "মুকুল"
+      },
+      "answer": "b",
+      "explanation": "পাদচাকতি বুদবুদ সৃষ্টি করে হাইড্রাকে পানিতে ভাসিয়ে রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "হাইড্রাকে বুদবুদ সৃষ্টি করে ভাসিয়ে রাখে → পাদচাকতি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_13",
+      "type": "single",
+      "question": "হাইড্রার মুকুল কোন ঋতুতে তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শীতকালে",
+        "b": "হেমন্তকালে",
+        "c": "গ্রীষ্মকালে",
+        "d": "শরৎকালে"
+      },
+      "answer": "c",
+      "explanation": "হাইড্রার মুকুল গ্রীষ্মকালে তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "হাইড্রার মুকুল তৈরি হয় → গ্রীষ্মকালে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_14",
+      "type": "single",
+      "question": "মুকুলোদগম হাইড্রার কোন ধরনের জনন প্রক্রিয়া?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যৌন জনন",
+        "b": "অঙ্গজ জনন",
+        "c": "পার্থেনোজেনেসিস",
+        "d": "অযৌন জনন"
+      },
+      "answer": "d",
+      "explanation": "মুকুলোদগম হলো হাইড্রার অযৌন জনন প্রক্রিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "মুকুলোদগম → হাইড্রার অযৌন জনন প্রক্রিয়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_15",
+      "type": "single",
+      "question": "হাইড্রার শুক্রাশয় ও ডিম্বাশয়ের অবস্থান যথাক্রমে কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দেহকাণ্ডের উপরের অর্ধাংশ ও নিচের অর্ধাংশে",
+        "b": "দেহকাণ্ডের নিচের অর্ধাংশ ও উপরের অর্ধাংশে",
+        "c": "হাইপোস্টোমের গোড়ায় ও পাদচাকতিতে",
+        "d": "পাদচাকতিতে ও দেহকাণ্ডের উপরের অর্ধাংশে"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রার শুক্রাশয় দেহকাণ্ডের উপরের অর্ধাংশে এবং ডিম্বাশয় নিচের অর্ধাংশে অবস্থান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "হাইড্রার শুক্রাশয় ও ডিম্বাশয়ের অবস্থান → যথাক্রমে দেহকাণ্ডের উপরের অর্ধাংশ ও নিচের অর্ধাংশে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_16",
+      "type": "single",
+      "question": "Hydra-র এপিডার্মিস কত ধরনের কোষ নিয়ে গঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫ ধরনের",
+        "b": "৭ ধরনের",
+        "c": "৬ ধরনের",
+        "d": "৮ ধরনের"
+      },
+      "answer": "b",
+      "explanation": "Hydra-র এপিডার্মিস ৭ ধরনের কোষ নিয়ে গঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "Hydra-র এপিডার্মিস গঠিত হয় → ৭ ধরনের কোষ নিয়ে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_17",
+      "type": "multiple_completion",
+      "question": "হাইড্রার এপিডার্মিসের কোষগুলো হলো—",
+      "statements": [
+        "i. পেশি-আবরণী ও ইন্টারস্টিশিয়াল কোষ",
+        "ii. সংবেদী, স্নায়ু ও গ্রন্থি কোষ",
+        "iii. জনন কোষ ও নিডোসাইট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রার এপিডার্মিসের ৭ ধরনের কোষ হলো পেশি-আবরণী, ইন্টারস্টিশিয়াল, সংবেদী, স্নায়ু, গ্রন্থি, জনন কোষ ও নিডোসাইট।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "হাইড্রার এপিডার্মিসের কোষ → পেশি-আবরণী, ইন্টারস্টিশিয়াল, সংবেদী, স্নায়ু, গ্রন্থি, জনন, নিডোসাইট। [DAT: 19-20]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_18",
+      "type": "multiple_completion",
+      "question": "হাইড্রার এপিডার্মিসের অন্তর্ভুক্ত অথচ গ্যাস্ট্রোডার্মিসের অন্তর্ভুক্ত নয়—",
+      "statements": [
+        "i. জনন কোষ",
+        "ii. স্নায়ু কোষ",
+        "iii. নিডোসাইট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "জনন কোষ ও নিডোসাইট কেবল এপিডার্মিসে থাকে, গ্যাস্ট্রোডার্মিসে থাকে না; কিন্তু স্নায়ু কোষ উভয় স্তরেই থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "এপিডার্মিসের অন্তর্ভুক্ত অথচ গ্যাস্ট্রোডার্মিসের অন্তর্ভুক্ত নয় → জনন কোষ, নিডোসাইট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_19",
+      "type": "single",
+      "question": "হাইড্রার বহিঃত্বকের সমগ্র অংশ জুড়ে কোন কোষ অবস্থান করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইন্টারস্টিশিয়াল কোষ",
+        "b": "সংবেদী কোষ",
+        "c": "পেশি-আবরণী কোষ",
+        "d": "নিডোসাইট কোষ"
+      },
+      "answer": "c",
+      "explanation": "পেশি-আবরণী কোষ হাইড্রার বহিঃত্বকের সমগ্র অংশ জুড়ে অবস্থান করে।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "হাইড্রার বহিঃত্বকে সমগ্র অংশ জুড়ে অবস্থান করে → পেশি-আবরণী কোষ। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_20",
+      "type": "single",
+      "question": "হাইড্রার দেহকে কোনো বস্তুর সাথে আবদ্ধ রাখতে সাহায্য করে কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সংবেদী কোষ",
+        "b": "স্নায়ু কোষ",
+        "c": "জনন কোষ",
+        "d": "পেশি-আবরণী কোষ"
+      },
+      "answer": "d",
+      "explanation": "পেশি-আবরণী কোষ হাইড্রার দেহকে কোনো বস্তুর সাথে আবদ্ধ রাখতে সাহায্য করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "দেহকে কোনো বস্তুর সাথে আবদ্ধ রাখতে সাহায্য করে → পেশি আবরণী কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_21",
+      "type": "single",
+      "question": "হাইড্রার শ্বসনে অংশ নেয় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেশি-আবরণী কোষের মিউকাস দানা সমৃদ্ধ অংশ",
+        "b": "ইন্টারস্টিশিয়াল কোষের নিউক্লিয়াস",
+        "c": "নিডোসাইট কোষের অপারকুলাম",
+        "d": "স্নায়ু কোষের তন্তুময় অংশ"
+      },
+      "answer": "a",
+      "explanation": "পেশি-আবরণী কোষের মিউকাস দানা সমৃদ্ধ অংশ হাইড্রার শ্বসনে অংশ নেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "হাইড্রার শ্বসনে অংশ নেয় → পেশি আবরণী কোষের মিউকাস দানা সমৃদ্ধ অংশ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_22",
+      "type": "single",
+      "question": "Hydra-র কিউটিকল সৃষ্টি হয় কোন কোষের নিঃসৃত রসে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রন্থি কোষ",
+        "b": "পেশি-আবরণী কোষ",
+        "c": "সংবেদী কোষ",
+        "d": "ইন্টারস্টিশিয়াল কোষ"
+      },
+      "answer": "b",
+      "explanation": "পেশি-আবরণী কোষের নিঃসৃত রসে Hydra-র কিউটিকল সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "Hydra-র কিউটিকল সৃষ্টি হয় → পেশি আবরণী কোষের নিঃসৃত রসে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_23",
+      "type": "single",
+      "question": "Hydra-র নিডোসাইট কোন স্তরে পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যাস্ট্রোডার্মিসে",
+        "b": "মেসোগ্লিয়াতে",
+        "c": "এপিডার্মিসে",
+        "d": "সিলেন্টেরনে"
+      },
+      "answer": "c",
+      "explanation": "Hydra-র নিডোসাইট এপিডার্মিসে পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "Hydra-র নিডোসাইট পাওয়া যায় → এপিডার্মিসে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_24",
+      "type": "multiple_completion",
+      "question": "Hydra-র Sensory cell (সংবেদী কোষ) বেশি দেখা যায়—",
+      "statements": [
+        "i. মেসোগ্লিয়ার ভেতরে",
+        "ii. হাইপোস্টোমের চারদিকে",
+        "iii. পদতলের চারদিকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "Hydra-র কর্ষিকা, হাইপোস্টোম ও পদতলের চারদিকে Sensory cell বেশি দেখা যায়; মেসোগ্লিয়া অকোষীয় স্তর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "Hydra-র কর্ষিকা, হাইপোস্টোম ও পদতলের চারদিকে বেশি দেখা যায় → Sensory cell।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_25",
+      "type": "single",
+      "question": "হাইড্রার মুখছিদ্রের চারদিকে ও পাদচাকতিতে কোন কোষের আধিক্য থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিডোসাইট কোষ",
+        "b": "জনন কোষ",
+        "c": "স্নায়ু কোষ",
+        "d": "গ্রন্থি কোষ"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রার মুখছিদ্রের চারদিকে ও পাদচাকতিতে গ্রন্থি কোষের আধিক্য থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "মুখছিদ্রের চারদিকে ও পাদ-চাকতিতে আধিক্য থাকে → গ্রন্থি কোষে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_26",
+      "type": "single",
+      "question": "হাইড্রার কোন কোষ পরিবেশ থেকে উদ্দীপনা সংগ্রহ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সংবেদী কোষ",
+        "b": "স্নায়ু কোষ",
+        "c": "ইন্টারস্টিশিয়াল কোষ",
+        "d": "পেশি-আবরণী কোষ"
+      },
+      "answer": "a",
+      "explanation": "সংবেদী কোষ পরিবেশ থেকে উদ্দীপনা সংগ্রহ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "পরিবেশ থেকে উদ্দীপনা সংগ্রহ করে → সংবেদী কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_27",
+      "type": "single",
+      "question": "হাইড্রার কোন কোষ যেকোনো ধরনের কোষে পরিণত হতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রন্থি কোষ",
+        "b": "ইন্টারস্টিশিয়াল কোষ",
+        "c": "সংবেদী কোষ",
+        "d": "পেশি-আবরণী কোষ"
+      },
+      "answer": "b",
+      "explanation": "ইন্টারস্টিশিয়াল কোষ প্রয়োজনে যেকোনো ধরনের কোষে পরিণত হতে পারে।",
+      "exam_tags": [
+        "MAT: 23-24",
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "যে কোন ধরনের কোষে পরিণত হতে পারে → ইন্টারস্টিশিয়াল কোষ। [MAT: 23-24; DAT: 18-19]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_28",
+      "type": "single",
+      "question": "প্রতি ৪৫ দিন পরপর Hydra-র দেহের সব কোষ ইন্টারস্টিশিয়াল কোষ দ্বারা প্রতিস্থাপিত হওয়ার বৈশিষ্ট্যকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মিথোজীবিতা",
+        "b": "মুকুলোদগম",
+        "c": "টটিপোটেন্সি",
+        "d": "পার্থেনোজেনেসিস"
+      },
+      "answer": "c",
+      "explanation": "প্রতি ৪৫ দিন পরপর Hydra-র দেহের সব কোষ ইন্টারস্টিশিয়াল কোষ দ্বারা প্রতিস্থাপিত হওয়ার বৈশিষ্ট্যকে টটিপোটেন্সি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "প্রতি ৪৫ দিন পরপর Hydra'র দেহের সব কোষ ইন্টারস্টিশিয়াল কোষ দ্বারা প্রতিস্থাপিত হওয়ার বৈশিষ্ট্যকে বলে → টটিপোটেন্সি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_29",
+      "type": "multiple_completion",
+      "question": "Hydra-র ইন্টারস্টিশিয়াল কোষের ক্ষেত্রে প্রযোজ্য হলো—",
+      "statements": [
+        "i. এটি সংরক্ষিত কোষ হিসেবে পরিচিত",
+        "ii. দেহের বৃদ্ধি, পুনরুৎপত্তি ও জননাঙ্গ সৃষ্টি করে",
+        "iii. হাইড্রায় মুকুল তৈরি করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ইন্টারস্টিশিয়াল কোষ সংরক্ষিত কোষ; এটি Hydra-র দেহের বৃদ্ধি, পুনরুৎপত্তি, জননাঙ্গ সৃষ্টি ও মুকুল তৈরিতে অংশ নেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "Hydra-র দেহের বৃদ্ধি, পুনরুৎপত্তি, জননাঙ্গ সৃষ্টি করে/ হাইড্রায় মুকুল তৈরি করে/ সংরক্ষিত কোষ → ইন্টারস্টিশিয়াল কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_30",
+      "type": "single",
+      "question": "হাইড্রার দেহের বিভিন্ন কাজের মধ্যে সমন্বয় ঘটায় কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সংবেদী কোষ",
+        "b": "গ্রন্থি কোষ",
+        "c": "ইন্টারস্টিশিয়াল কোষ",
+        "d": "স্নায়ু কোষ"
+      },
+      "answer": "d",
+      "explanation": "স্নায়ু কোষ হাইড্রার দেহের বিভিন্ন কাজের মধ্যে সমন্বয় ঘটায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "হাইড্রার দেহের বিভিন্ন কাজের মধ্যে সমন্বয় ঘটায় → স্নায়ু কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_31",
+      "type": "single",
+      "question": "মিউকাস ক্ষরণ করে কোনো বস্তুর সাথে লেগে থাকতে সাহায্য করে হাইড্রার কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রন্থি কোষ",
+        "b": "ইন্টারস্টিশিয়াল কোষ",
+        "c": "সংবেদী কোষ",
+        "d": "স্নায়ু কোষ"
+      },
+      "answer": "a",
+      "explanation": "গ্রন্থি কোষ মিউকাস ক্ষরণ করে হাইড্রাকে কোনো বস্তুর সাথে লেগে থাকতে সাহায্য করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "মিউকাস ক্ষরণ করে কোনো বস্তুর সাথে লেগে থাকতে সাহায্য করে → গ্রন্থি কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_32",
+      "type": "multiple_completion",
+      "question": "Hydra-র গ্যাস্ট্রোডার্মিসে উপস্থিত কোষ হলো—",
+      "statements": [
+        "i. পুষ্টি কোষ ও গ্রন্থি কোষ",
+        "ii. ইন্টারস্টিশিয়াল, সংবেদী ও স্নায়ু কোষ",
+        "iii. জনন কোষ ও নিডোসাইট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Hydra-র গ্যাস্ট্রোডার্মিসে পেশি-আবরণী বা পুষ্টি কোষ, গ্রন্থি কোষ, ইন্টারস্টিশিয়াল কোষ, সংবেদী কোষ ও স্নায়ু কোষ থাকে; জনন কোষ ও নিডোসাইট থাকে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "Hydra-র গ্যাস্ট্রোডার্মিসের কোষ → পেশি আবরণী কোষ বা পুষ্টি কোষ, গ্রন্থি কোষ, ইন্টারস্টিশিয়াল কোষ, সংবেদী কোষ, স্নায়ু কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_33",
+      "type": "single",
+      "question": "হাইড্রার এন্ডোডার্মিসের প্রধান কোষ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সংবেদী কোষ",
+        "b": "পুষ্টিকোষ বা পেশি-আবরণী কোষ",
+        "c": "গ্রন্থি কোষ",
+        "d": "ইন্টারস্টিশিয়াল কোষ"
+      },
+      "answer": "b",
+      "explanation": "হাইড্রার এন্ডোডার্মিসের প্রধান কোষ হলো পুষ্টিকোষ বা পেশি-আবরণী কোষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "হাইড্রার এন্ডোডার্মিসের প্রধান কোষ → পুষ্টিকোষ/পেশি আবরণী কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_34",
+      "type": "single",
+      "question": "হাইড্রার এন্ডোডার্মিসের গ্রন্থিকোষ সবচেয়ে বেশি থাকে কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্ষিকা ও পাদচাকতিতে",
+        "b": "পাদচাকতি ও মুকুলে",
+        "c": "মূলদেহ ও হাইপোস্টোমে",
+        "d": "জননাঙ্গ ও কর্ষিকায়"
+      },
+      "answer": "c",
+      "explanation": "হাইড্রার এন্ডোডার্মিসের গ্রন্থিকোষ সবচেয়ে বেশি থাকে মূলদেহ ও হাইপোস্টোমে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "হাইড্রার এন্ডোডার্মিসের গ্রন্থিকোষ সবচেয়ে বেশি → মূলদেহ ও হাইপোস্টোমে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_35",
+      "type": "single",
+      "question": "মিউকাস ক্ষরণ করে খাদ্য গলাধঃকরণে ভূমিকা পালন করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাদচাকতির গ্রন্থি কোষ",
+        "b": "কর্ষিকার নিডোসাইট কোষ",
+        "c": "মেসোগ্লিয়ার স্নায়ু কোষ",
+        "d": "হাইপোস্টোম বা মুখছিদ্রের গ্রন্থি কোষ"
+      },
+      "answer": "d",
+      "explanation": "হাইপোস্টোম বা মুখছিদ্রের গ্রন্থি কোষ মিউকাস ক্ষরণ করে খাদ্য গলাধঃকরণে ভূমিকা পালন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "মিউকাস ক্ষরণ করে খাদ্য গলাধঃকরণে ভূমিকা পালন করে → হাইপোস্টোম বা মুখছিদ্রের গ্রন্থি কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_36",
+      "type": "single",
+      "question": "হাইড্রার কর্ষিকার বহিঃপ্রাচীরে অসংখ্য ছোট টিউমারের মতো অংশগুলো কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নেমাটোসিস্ট ব্যাটারি",
+        "b": "অপারকুলাম",
+        "c": "নিডোসিল",
+        "d": "ব্লাস্টোমিয়ার"
+      },
+      "answer": "a",
+      "explanation": "কর্ষিকার বহিঃপ্রাচীরে অসংখ্য ছোট টিউমারের মতো নেমাটোসিস্ট ব্যাটারি থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "কর্ষিকার বহিঃপ্রাচীরে অসংখ্য ছোট টিউমারের মতো থাকে → নেমাটোসিস্ট ব্যাটারি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_37",
+      "type": "single",
+      "question": "কোন নেমাটোসিস্টে হিপনোটক্সিন থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভলভেন্ট",
+        "b": "পেনিট্র্যান্ট",
+        "c": "স্ট্রেপ্টোলিন গ্লুটিন্যান্ট",
+        "d": "স্টেরিওলিন গ্লুটিন্যান্ট"
+      },
+      "answer": "b",
+      "explanation": "পেনিট্র্যান্ট নেমাটোসিস্টে হিপনোটক্সিন থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "হিপনোটক্সিন থাকে → পেনিট্র্যান্ট নেমাটোসিস্টে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_38",
+      "type": "multiple_completion",
+      "question": "হাইড্রার কর্ষিকা ও নেমাটোসিস্ট পারস্পরিক সহযোগিতায় অংশগ্রহণ করে—",
+      "statements": [
+        "i. রেচনে",
+        "ii. খাদ্য সংগ্রহে",
+        "iii. আত্মরক্ষায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "হাইড্রার কর্ষিকা ও নেমাটোসিস্ট পারস্পরিক সহযোগিতায় চলন, খাদ্য সংগ্রহ ও আত্মরক্ষায় অংশগ্রহণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 51,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "হাইড্রার কর্ষিকা ও নেমাটোসিস্ট পারস্পরিক সহযোগিতায় অংশগ্রহণ করে → চলন, খাদ্য সংগ্রহ, আত্মরক্ষায়।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_39",
+      "type": "single",
+      "question": "নিডোসাইট কোষের অভ্যন্তরে গহ্বর ও প্যাঁচানো সুতাযুক্ত অংশকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিডোসিল",
+        "b": "অপারকুলাম",
+        "c": "নেমাটোসিস্ট",
+        "d": "নিডোব্লাস্ট"
+      },
+      "answer": "c",
+      "explanation": "নিডোসাইট কোষের অভ্যন্তরে গহ্বর ও প্যাঁচানো সুতাযুক্ত অংশকে নেমাটোসিস্ট বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "নিডোসাইট কোষের অভ্যন্তরে গহ্বর ও প্যাঁচানো সুতাযুক্ত অংশকে বলে → নেমাটোসিস্ট।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_40",
+      "type": "single",
+      "question": "হাইড্রার কোন অংশে নিডোসাইট কোষ সবচেয়ে বেশি থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাদচাকতি",
+        "b": "হাইপোস্টোম",
+        "c": "দেহকাণ্ড",
+        "d": "কর্ষিকা"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রার কর্ষিকায় নিডোসাইট কোষ সবচেয়ে বেশি থাকে।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "হাইড্রার যে অংশে নিডোসাইট কোষ সবচেয়ে বেশি থাকে → কর্ষিকা। [MAT: 19-20]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_41",
+      "type": "single",
+      "question": "নিডারিয়া পর্বের প্রাণিদেহে মোট কত ধরনের নেমাটোসিস্ট পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২৩ ধরনের",
+        "b": "৪ ধরনের",
+        "c": "১২ ধরনের",
+        "d": "১৮ ধরনের"
+      },
+      "answer": "a",
+      "explanation": "নিডারিয়া পর্বের প্রাণিদেহে ২৩ ধরনের নেমাটোসিস্ট পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "নিডারিয়া পর্বের প্রাণিদেহে নেমাটোসিস্ট → ২৩ ধরনের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_42",
+      "type": "multiple_completion",
+      "question": "হাইড্রার চার প্রকার নেমাটোসিস্টের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. স্টিনোটিল বা পেনিট্র্যান্ট",
+        "ii. ভলভেন্ট বা ডেসমোনিম",
+        "iii. স্ট্রেপ্টোলিন গ্লুটিন্যান্ট ও স্টেরিওলিন গ্লুটিন্যান্ট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রার ৪ প্রকার নেমাটোসিস্ট হলো স্টিনোটিল/পেনিট্র্যান্ট, ভলভেন্ট/ডেসমোনিম, স্ট্রেপ্টোলিন গ্লুটিন্যান্ট/হলোট্রিকাস আইসোরাইজা এবং স্টেরিওলিন গ্লুটিন্যান্ট/অ্যাট্রিকাস আইসোরাইজা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "হাইড্রার নেমাটোসিস্ট ৪ প্রকার (স্টিনোটিল/পেনিট্র্যান্ট, ভলভেন্ট/ডেসমোনিম, স্ট্রেপ্টোলিন গ্লুটিন্যান্ট/হলোট্রিকাস আইসোরাইজা, স্টেরিওলিন গ্লুটিন্যান্ট/অ্যাট্রিকাস আইসোরাইজা)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_43",
+      "type": "multiple_completion",
+      "question": "ভলভেন্ট বা ডেসমোনিম নেমাটোসিস্টের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. সূত্রক খাটো, মোটা, স্থিতিস্থাপক ও কাঁটাবিহীন",
+        "ii. সূত্রকের শীর্ষদেশ উন্মুক্ত",
+        "iii. বাটে বার্ব ও বার্বিউল থাকে না"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ভলভেন্ট বা ডেসমোনিম অপেক্ষাকৃত ছোট নেমাটোসিস্ট; এর সূত্রক খাটো, মোটা, স্থিতিস্থাপক, কাঁটাবিহীন, শীর্ষ বন্ধ এবং বাটে বার্ব ও বার্বিউল থাকে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "অপেক্ষাকৃত ছোট নেমাটোসিস্ট, সূত্রক খাটো, মোটা, স্থিতিস্থাপক, কাঁটাবিহীন, শীর্ষ বন্ধ, বাটে বার্ব ও বার্বিউল থাকে না → ভলভেন্ট/ডেসমোনিম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_44",
+      "type": "single",
+      "question": "হাইড্রার ক্ষুদ্রতম নেমাটোসিস্ট কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টিনোটিল",
+        "b": "স্টেরিওলিন গ্লুটিন্যান্ট",
+        "c": "স্ট্রেপ্টোলিন গ্লুটিন্যান্ট",
+        "d": "ভলভেন্ট"
+      },
+      "answer": "b",
+      "explanation": "স্টেরিওলিন গ্লুটিন্যান্ট হলো হাইড্রার ক্ষুদ্রতম নেমাটোসিস্ট।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "ক্ষুদ্রতম নেমাটোসিস্ট → স্টেরিওলিন গ্লুটিন্যান্ট। [DAT: 17-18]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_45",
+      "type": "single",
+      "question": "নেমাটোসিস্টের ভিতরে থাকা বিষাক্ত তরল পদার্থের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পলি-গামা-গ্লুটামেট",
+        "b": "অ্যামোনিয়া",
+        "c": "Hypnotoxin",
+        "d": "মিউকাস"
+      },
+      "answer": "c",
+      "explanation": "নেমাটোসিস্টের ভিতরে থাকা বিষাক্ত তরল পদার্থের নাম Hypnotoxin।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "নেমাটোসিস্টের ভিতরে বিষাক্ত তরল পদার্থের নাম → Hypnotoxin। [MAT: 20-21]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_46",
+      "type": "single",
+      "question": "হিপনোটক্সিনে পূর্ণ থাকে কোন নেমাটোসিস্ট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভলভেন্ট",
+        "b": "স্ট্রেপ্টোলিন গ্লুটিন্যান্ট",
+        "c": "স্টেরিওলিন গ্লুটিন্যান্ট",
+        "d": "স্টিনোটিল"
+      },
+      "answer": "d",
+      "explanation": "স্টিনোটিল নেমাটোসিস্ট হিপনোটক্সিনে পূর্ণ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "হিপনোটক্সিনে পূর্ণ থাকে → স্টিনোটিল নেমাটোসিস্ট।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_47",
+      "type": "multiple_completion",
+      "question": "রাসায়নিকভাবে হিপনোটক্সিন গঠিত হয়—",
+      "statements": [
+        "i. প্রোটিন দ্বারা",
+        "ii. কাইটিন দ্বারা",
+        "iii. ফেনল দ্বারা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "রাসায়নিকভাবে হিপনোটক্সিন প্রোটিন ও ফেনল সমন্বয়ে গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "রাসায়নিকভাবে হিপনোটক্সিন গঠিত → প্রোটিন ও ফেনল সমন্বয়ে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_48",
+      "type": "single",
+      "question": "নেমাটোসিস্ট সূত্রক নিক্ষেপের সময় থলির ভিতর কোন রাসায়নিক পদার্থ ক্ষরিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পলি-গামা-গ্লুটামেট",
+        "b": "হিপনোটক্সিন",
+        "c": "ফেনল",
+        "d": "কাইটিন"
+      },
+      "answer": "a",
+      "explanation": "নেমাটোসিস্ট সূত্রক নিক্ষেপের সময় থলির ভিতর পলি-গামা-গ্লুটামেট ক্ষরিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "নেমাটোসিস্ট সূত্রক নিক্ষেপের সময় থলির ভিতর যে রাসায়নিক পদার্থ ক্ষরিত হয় → পলি-গামা-গ্লুটামেট।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_49",
+      "type": "single",
+      "question": "কোন নেমাটোসিস্টের সূত্রক চাবুকের ন্যায় কাঁটাযুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টিনোটিল",
+        "b": "স্ট্রেপ্টোলিন গ্লুটিন্যান্ট",
+        "c": "ভলভেন্ট",
+        "d": "স্টেরিওলিন গ্লুটিন্যান্ট"
+      },
+      "answer": "b",
+      "explanation": "স্ট্রেপ্টোলিন গ্লুটিন্যান্ট নেমাটোসিস্টের সূত্রক চাবুকের ন্যায় কাঁটাযুক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "সূত্রক চাবুকের ন্যায় কাঁটাযুক্ত → স্ট্রেপ্টোলিন গ্লুটিন্যান্ট নেমাটোসিস্টের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_50",
+      "type": "single",
+      "question": "পরিস্ফুটনরত নিডোসাইটকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিডোসিল",
+        "b": "নেমাটোসিস্ট",
+        "c": "নিডোব্লাস্ট",
+        "d": "ব্লাস্টোমিয়ার"
+      },
+      "answer": "c",
+      "explanation": "পরিস্ফুটনরত নিডোসাইটকে নিডোব্লাস্ট বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "পরিস্ফুটনরত নিডোসাইটকে বলে → নিডোব্লাস্ট।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_51",
+      "type": "single",
+      "question": "নিডোব্লাস্ট কোষে ট্রিগারের মতো কাজ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপারকুলাম",
+        "b": "বার্ব",
+        "c": "ল্যাসো",
+        "d": "নিডোসিল"
+      },
+      "answer": "d",
+      "explanation": "নিডোসিল নিডোব্লাস্ট কোষে ট্রিগারের মতো কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "নিডোব্লাস্ট কোষে ট্রিগারের মত কাজ করে → নিডোসিল।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_52",
+      "type": "single",
+      "question": "নিডোব্লাস্ট কোষের নেমাটোসিস্ট থলির বাইরের দিকের ঢাকনাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অপারকুলাম",
+        "b": "নিডোসিল",
+        "c": "কিউটিকল",
+        "d": "মেসোগ্লিয়া"
+      },
+      "answer": "a",
+      "explanation": "নিডোব্লাস্ট কোষের নেমাটোসিস্ট থলির বাইরের দিকের ঢাকনাকে অপারকুলাম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "নিডোব্লাস্ট কোষের নেমাটোসিস্ট থলির বাইরের দিকে ঢাকনাকে বলে → অপারকুলাম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_53",
+      "type": "single",
+      "question": "সূত্রক নিক্ষেপের কত সময়ের মধ্যে নতুন নিডোসাইট সৃষ্টির মাধ্যমে নিডোসাইট প্রতিস্থাপিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১২ ঘণ্টার মধ্যে",
+        "b": "৪৮ ঘণ্টার মধ্যে",
+        "c": "২৪ ঘণ্টার মধ্যে",
+        "d": "৭২ ঘণ্টার মধ্যে"
+      },
+      "answer": "b",
+      "explanation": "সূত্রক নিক্ষেপের ৪৮ ঘণ্টার মধ্যে নতুন নিডোসাইট সৃষ্টির মাধ্যমে নিডোসাইট প্রতিস্থাপিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "নতুন নিডোসাইট সৃষ্টির মাধ্যমে নিডোসাইট প্রতিস্থাপিত হয় → সূত্রক নিক্ষেপের ৪৮ ঘন্টার মধ্যে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_54",
+      "type": "single",
+      "question": "শিকারের উপাঙ্গ জড়িয়ে গতি রোধ করে কোন নেমাটোসিস্ট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টিনোটিল",
+        "b": "স্ট্রেপ্টোলিন গ্লুটিন্যান্ট",
+        "c": "ভলভেন্ট",
+        "d": "স্টেরিওলিন গ্লুটিন্যান্ট"
+      },
+      "answer": "c",
+      "explanation": "ভলভেন্ট নেমাটোসিস্ট শিকারের উপাঙ্গ জড়িয়ে গতি রোধ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "শিকারের উপাঙ্গ জড়িয়ে গতি রোধ করে → ভলভেন্ট নেমাটোসিস্ট।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_55",
+      "type": "single",
+      "question": "Hydra-র কোন নেমাটোসিস্টটি শিকারের দেহে হিপনোটক্সিন প্রবেশ করায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভলভেন্ট",
+        "b": "স্ট্রেপ্টোলিন গ্লুটিন্যান্ট",
+        "c": "স্টেরিওলিন গ্লুটিন্যান্ট",
+        "d": "স্টিনোটিল"
+      },
+      "answer": "d",
+      "explanation": "স্টিনোটিল নেমাটোসিস্ট শিকারের দেহে হিপনোটক্সিন প্রবেশ করায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "Hydra-র যে নেমাটোসিস্টটি শিকারের দেহে হিপনোটক্সিন প্রবেশ করায় → স্টিনোটিল।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_56",
+      "type": "single",
+      "question": "Hydra-র চার ধরনের নেমাটোসিস্টের মধ্যে বৃহত্তম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Stenotile",
+        "b": "Volvent",
+        "c": "Streptoline glutinant",
+        "d": "Stereoline glutinant"
+      },
+      "answer": "a",
+      "explanation": "Hydra-র চার ধরনের নেমাটোসিস্টের মধ্যে Stenotile বৃহত্তম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "Hydra-র চার ধরনের নেমাটোসিস্টের মধ্যে বৃহত্তম → Stenotile।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_57",
+      "type": "multiple_completion",
+      "question": "স্টিনোটিল নেমাটোসিস্টের সূত্রকের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. এটি লম্বা ও ফাঁপা",
+        "ii. এর শীর্ষদেশ উন্মুক্ত",
+        "iii. এর শীর্ষদেশ বন্ধ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "স্টিনোটিল নেমাটোসিস্টের সূত্রক লম্বা, ফাঁপা ও শীর্ষ উন্মুক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "সূত্রক লম্বা, ফাঁপা, শীর্ষ উন্মুক্ত → স্টিনোটিল নেমাটোসিস্টের।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_58",
+      "type": "single",
+      "question": "নিচের কোনটি কাঁটাবিহীন নেমাটোসিস্ট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টিনোটিল বা পেনিট্র্যান্ট",
+        "b": "ভলভেন্ট বা ডেসমোনিম",
+        "c": "স্ট্রেপ্টোলিন গ্লুটিন্যান্ট",
+        "d": "হলোট্রিকাস আইসোরাইজা"
+      },
+      "answer": "b",
+      "explanation": "ভলভেন্ট বা ডেসমোনিম হলো কাঁটাবিহীন নেমাটোসিস্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "কাঁটাবিহীন নেমাটোসিস্ট → ভলভেন্ট/ ডেসমোনিম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_59",
+      "type": "single",
+      "question": "Hydra-র আদর্শ নেমাটোসিস্ট বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভলভেন্ট",
+        "b": "স্ট্রেপ্টোলিন গ্লুটিন্যান্ট",
+        "c": "পেনিট্র্যান্ট",
+        "d": "স্টেরিওলিন গ্লুটিন্যান্ট"
+      },
+      "answer": "c",
+      "explanation": "পেনিট্র্যান্টকে Hydra-র আদর্শ নেমাটোসিস্ট বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "Hydra-র আদর্শ নেমাটোসিস্ট → পেনিট্র্যান্ট।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_60",
+      "type": "single",
+      "question": "কোন নেমাটোসিস্টে ৩টি বড় তীক্ষ্ণ বার্ব থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভলভেন্ট",
+        "b": "স্ট্রেপ্টোলিন গ্লুটিন্যান্ট",
+        "c": "স্টেরিওলিন গ্লুটিন্যান্ট",
+        "d": "স্টিনোটিল"
+      },
+      "answer": "d",
+      "explanation": "স্টিনোটিল নেমাটোসিস্টে ৩টি বড় তীক্ষ্ণ বার্ব থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "৩টি বড় তীক্ষ্ণ বার্ব থাকে → স্টিনোটিল নেমাটোসিস্টে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_61",
+      "type": "single",
+      "question": "Hydra-র আত্মরক্ষায় সাহায্য করে কোন নেমাটোসিস্ট?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেনিট্র্যান্ট",
+        "b": "ভলভেন্ট",
+        "c": "স্ট্রেপ্টোলিন গ্লুটিন্যান্ট",
+        "d": "স্টেরিওলিন গ্লুটিন্যান্ট"
+      },
+      "answer": "a",
+      "explanation": "পেনিট্র্যান্ট নেমাটোসিস্ট Hydra-র আত্মরক্ষায় সাহায্য করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "Hydra-র আত্মরক্ষায় সাহায্য করে → পেনিট্র্যান্ট নেমাটোসিস্ট।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_62",
+      "type": "multiple_completion",
+      "question": "হাইড্রার নেমাটোসিস্টের কাজের মধ্যে অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. শিকার ধরা ও অসাড় করা",
+        "ii. খাদ্য পরিপাক করা",
+        "iii. চলন, আত্মরক্ষা ও কোনো বস্তু আঁকড়ে ধরা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "নেমাটোসিস্টের কাজ হলো শিকার ধরা ও অসাড় করা, চলন, আত্মরক্ষা এবং কোনো বস্তু আঁকড়ে ধরা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "নেমাটোসিস্টের কাজ → শিকার ধরা ও অসাড় করা, চলন, আত্মরক্ষা, কোনো বস্তু আঁকড়ে ধরা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_63",
+      "type": "single",
+      "question": "কোনো খাদ্য বা শিকার আসা মাত্রই হাইড্রার কোন অংশ উদ্দীপ্ত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাদচাকতি",
+        "b": "নেমাটোসিস্ট",
+        "c": "মেসোগ্লিয়া",
+        "d": "মুকুল"
+      },
+      "answer": "b",
+      "explanation": "কোনো খাদ্য বা শিকার আসা মাত্র হাইড্রার নেমাটোসিস্ট উদ্দীপ্ত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "কোনো খাদ্য বা শিকার আসা মাত্র উদ্দীপ্ত হয় → হাইড্রার নেমাটোসিস্ট।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_64",
+      "type": "multiple_completion",
+      "question": "হাইড্রার গ্যাস্ট্রোডার্মিসের পুষ্টিকোষ দুই প্রকার, যথা—",
+      "statements": [
+        "i. ফ্ল্যাজেলীয় কোষ",
+        "ii. ক্ষণপদীয় কোষ",
+        "iii. নিডোসাইট কোষ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "গ্যাস্ট্রোডার্মিসের পুষ্টিকোষ ২ প্রকার—ফ্ল্যাজেলীয় কোষ ও ক্ষণপদীয় কোষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "গ্যাস্ট্রোডার্মিসের পুষ্টিকোষ → ২ প্রকার (ফ্ল্যাজেলীয় ও ক্ষণপদীয় কোষ)।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_65",
+      "type": "single",
+      "question": "খাদ্যকণা গলাধঃকরণ করে অন্তঃস্থ খাদ্যগহ্বরে পরিপাক করে হাইড্রার কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্ল্যাজেলীয় কোষ",
+        "b": "গ্রন্থি কোষ",
+        "c": "ক্ষণপদীয় কোষ",
+        "d": "সংবেদী কোষ"
+      },
+      "answer": "c",
+      "explanation": "ক্ষণপদীয় কোষ খাদ্যকণা গলাধঃকরণ করে অন্তঃস্থ খাদ্যগহ্বরে পরিপাক করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "খাদ্যকণা গলাধঃকরণ করে অন্তঃস্থ খাদ্যগহ্বরে পরিপাক করে → ক্ষণপদীয় কোষ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_66",
+      "type": "multiple_completion",
+      "question": "হাইড্রার গ্যাস্ট্রোডার্মিসের গ্রন্থি কোষের কাজ হলো—",
+      "statements": [
+        "i. হিপনোটক্সিন ক্ষরণ",
+        "ii. মিউকাস ক্ষরণ",
+        "iii. এনজাইম ক্ষরণ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "গ্যাস্ট্রোডার্মিসের গ্রন্থি কোষের কাজ হলো মিউকাস ক্ষরণ ও এনজাইম ক্ষরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "গ্যাস্ট্রোডার্মিসের গ্রন্থি কোষের কাজ → মিউকাস ক্ষরণ, এনজাইম ক্ষরণ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_67",
+      "type": "single",
+      "question": "Hydra-র মেসোগ্লিয়াতে আড়াআড়িভাবে অবস্থান করে কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইন্টারস্টিশিয়াল কোষ",
+        "b": "সংবেদী কোষ",
+        "c": "গ্রন্থি কোষ",
+        "d": "স্নায়ু কোষ"
+      },
+      "answer": "d",
+      "explanation": "Hydra-র মেসোগ্লিয়াতে স্নায়ু কোষ আড়াআড়িভাবে অবস্থান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "Hydra-র মেসোগ্লিয়াতে আড়াআড়িভাবে অবস্থান করে → স্নায়ু কোষ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_68",
+      "type": "single",
+      "question": "Hydra-র দেহের কেন্দ্রভাগে অবস্থিত ফাঁকা গহ্বরকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিলেন্টেরন",
+        "b": "ব্লাস্টোসিল",
+        "c": "সিলোম",
+        "d": "মেসোগ্লিয়া"
+      },
+      "answer": "a",
+      "explanation": "Hydra-র দেহের কেন্দ্রভাগে অবস্থিত ফাঁকা গহ্বরকে সিলেন্টেরন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "Hydra-র দেহের কেন্দ্রভাগে অবস্থিত ফাঁকা গহ্বরকে বলে → সিলেন্টেরন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_69",
+      "type": "single",
+      "question": "হাইড্রার দেহপ্রাচীরের অকোষীয় স্তর বা নমনীয় কঙ্কাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এপিডার্মিস",
+        "b": "মেসোগ্লিয়া",
+        "c": "গ্যাস্ট্রোডার্মিস",
+        "d": "কিউটিকল"
+      },
+      "answer": "b",
+      "explanation": "মেসোগ্লিয়া হলো হাইড্রার দেহপ্রাচীরের অকোষীয় স্তর বা নমনীয় কঙ্কাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "হাইড্রার দেহপ্রাচীরের অকোষীয় স্তর/নমনীয় কঙ্কাল → মেসোগ্লিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_70",
+      "type": "single",
+      "question": "খাদ্যাভ্যাসের ভিত্তিতে Hydra কোন ধরনের প্রাণী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তৃণভোজী",
+        "b": "সর্বভুক",
+        "c": "মাংসাশী",
+        "d": "মৃতজীবী"
+      },
+      "answer": "c",
+      "explanation": "Hydra হলো মাংসাশী প্রাণী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "Hydra → মাংসাশী প্রাণী।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_71",
+      "type": "multiple_completion",
+      "question": "হাইড্রার খাদ্যের অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. ক্ষুদ্র ক্রাস্টাসীয় সন্ধিপদী ও বিভিন্ন পতঙ্গের লার্ভা",
+        "ii. সাইক্লপস ও ড্যাফনিয়া",
+        "iii. ছোট ছোট কৃমি, খণ্ডকায়িত প্রাণী ও মাছের ডিম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ক্ষুদ্র ক্রাস্টাসীয় সন্ধিপদী (প্রধান খাদ্য), বিভিন্ন পতঙ্গের লার্ভা, সাইক্লপস, ড্যাফনিয়া, ছোট ছোট কৃমি, খণ্ডকায়িত প্রাণী ও মাছের ডিম হাইড্রার খাদ্য।",
+      "exam_tags": [
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "হাইড্রার খাদ্য → ক্ষুদ্র ক্রাস্টাসীয় সন্ধিপদী (প্রধান খাদ্য), বিভিন্ন পতঙ্গের লার্ভা, সাইক্লপস, ড্যাফনিয়া, ছোট ছোট কৃমি, খণ্ডকায়িত প্রাণী ও মাছের ডিম। [MAT: 17-18]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_72",
+      "type": "multiple_completion",
+      "question": "হাইড্রার সিলেন্টেরনে সংঘটিত হয়—",
+      "statements": [
+        "i. খাদ্যের বহিঃকোষীয় পরিপাক",
+        "ii. খাদ্যের অন্তঃকোষীয় পরিপাক",
+        "iii. খাদ্যসার, রেচন ও শ্বসন পদার্থ পরিবহন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সিলেন্টেরনে খাদ্যের বহিঃকোষীয় পরিপাক এবং খাদ্যসার, রেচন ও শ্বসন পদার্থ পরিবহন সংঘটিত হয়; অন্তঃকোষীয় পরিপাক ঘটে খাদ্য গহ্বরে।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "খাদ্যের বহিঃকোষীয় পরিপাক, খাদ্যসার, রেচন, শ্বসন পদার্থ পরিবহন সংগঠিত হয় → সিলেন্টেরনে। [MAT: 24-25]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_73",
+      "type": "single",
+      "question": "হাইড্রার কোন অংশকে ব্লাইন্ড গাট বা পরিপাক সংবহন গহ্বর বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্লাস্টোসিল",
+        "b": "মেসোগ্লিয়া",
+        "c": "হাইপোস্টোম",
+        "d": "সিলেন্টেরন"
+      },
+      "answer": "d",
+      "explanation": "সিলেন্টেরনকে ব্লাইন্ড গাট, ব্লাইন্ড স্যাক বা পরিপাক সংবহন গহ্বর বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "ব্লাইন্ড গাট/স্যাক/পরিপাক সংবহন গহ্বর → সিলেন্টেরন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_74",
+      "type": "single",
+      "question": "হাইড্রার এন্ডোডার্মের কোষগুলো সার্বিকভাবে কোন কাজের সাথে জড়িত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরিপাকের সাথে",
+        "b": "শিকার ধরার সাথে",
+        "c": "জননকোষ গঠনের সাথে",
+        "d": "কিউটিকল সৃষ্টির সাথে"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রার এন্ডোডার্মের কোষগুলো সার্বিকভাবে পরিপাকের সাথে জড়িত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "এন্ডোডার্মের কোষগুলো সার্বিকভাবে জড়িত → পরিপাকের সাথে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_75",
+      "type": "single",
+      "question": "হাইড্রার বহিঃকোষীয় পরিপাকের এনজাইম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রিপসিন",
+        "b": "পেপসিন",
+        "c": "লাইপেজ",
+        "d": "অ্যামাইলেজ"
+      },
+      "answer": "b",
+      "explanation": "পেপসিন হলো হাইড্রার বহিঃকোষীয় পরিপাকের এনজাইম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "হাইড্রার বহিঃকোষীয় পরিপাকের এনজাইম → পেপসিন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_76",
+      "type": "multiple_completion",
+      "question": "হাইড্রার অন্তঃকোষীয় পরিপাকে অংশগ্রহণকারী এনজাইম হলো—",
+      "statements": [
+        "i. ট্রিপসিন",
+        "ii. লাইপেজ",
+        "iii. পেপসিন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ট্রিপসিন, লাইপেজ ও অ্যামাইলেজ এনজাইম হাইড্রার অন্তঃকোষীয় পরিপাক করে; পেপসিন বহিঃকোষীয় পরিপাকের এনজাইম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "হাইড্রার অন্তঃকোষীয় পরিপাক করে → ট্রিপসিন, লাইপেজ, অ্যামাইলেজ এনজাইম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_77",
+      "type": "single",
+      "question": "হাইড্রার পরিপাকের জন্য এনজাইম ক্ষরণ করে কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বহিঃত্বকীয় সংবেদী কোষ",
+        "b": "বহিঃত্বকীয় পেশি-আবরণী কোষ",
+        "c": "অন্তঃত্বকীয় গ্রন্থি কোষ",
+        "d": "ইন্টারস্টিশিয়াল কোষ"
+      },
+      "answer": "c",
+      "explanation": "অন্তঃত্বকীয় গ্রন্থি কোষ হাইড্রার পরিপাকের জন্য এনজাইম ক্ষরণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "পরিপাকের জন্য এনজাইম ক্ষরণ করে → অন্তঃত্বকীয় গ্রন্থি কোষ।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_78",
+      "type": "single",
+      "question": "হাইড্রার পরিপাককৃত খাদ্যসার বিভিন্ন কোষে কোন প্রক্রিয়ায় পরিবাহিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অভিস্রবণ প্রক্রিয়ায়",
+        "b": "সক্রিয় পরিবহন প্রক্রিয়ায়",
+        "c": "প্রস্বেদন প্রক্রিয়ায়",
+        "d": "ব্যাপন প্রক্রিয়ায়"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রার পরিপাককৃত খাদ্যসার ব্যাপন প্রক্রিয়ায় বিভিন্ন কোষে পরিবাহিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "হাইড্রার পরিপাককৃত খাদ্যসার বিভিন্ন কোষে পরিবাহিত হয় → ব্যাপন প্রক্রিয়ায়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_79",
+      "type": "single",
+      "question": "হাইড্রার খাদ্য গহ্বরে কোন ধরনের পরিপাক ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অন্তঃকোষীয় পরিপাক",
+        "b": "বহিঃকোষীয় পরিপাক",
+        "c": "যান্ত্রিক পরিপাক",
+        "d": "অবাত পরিপাক"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রার খাদ্য গহ্বরে অন্তঃকোষীয় পরিপাক ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "হাইড্রার খাদ্য গহ্বরে ঘটে → অন্তঃকোষীয় পরিপাক।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_80",
+      "type": "multiple_completion",
+      "question": "হাইড্রার চলন প্রক্রিয়ার অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. লুপিং, সমারসল্টিং ও গ্লাইডিং",
+        "ii. ভাসা, সাঁতার ও হেঁচড়ানো",
+        "iii. হাঁটা, দেহের সংকোচন-প্রসারণ ও ডুবা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "লুপিং/হামাগুড়ি, সমারসল্টিং/ডিগবাজি, গ্লাইডিং/অ্যামিবয়েড চলন, ভাসা, সাঁতার, হেঁচড়ানো/Crawling, হাঁটা, দেহের সংকোচন-প্রসারণ ও ডুবা হলো হাইড্রার চলন।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "হাইড্রার চলন → লুপিং/হামাগুড়ি, সমারসল্টিং/ ডিগবাজি, গ্লাইডিং/ অ্যামিবয়েড চলন, ভাসা, সাঁতার, হেঁচড়ানো/ Crawling, হাঁটা, দেহের সংকোচন-প্রসারণ, ডুবা। [MAT: 13-14]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_81",
+      "type": "single",
+      "question": "Hydra-র কোন ধরনের চলনকে 'জোঁক' চলন বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমারসল্টিং",
+        "b": "লুপিং",
+        "c": "গ্লাইডিং",
+        "d": "হেঁচড়ানো"
+      },
+      "answer": "b",
+      "explanation": "Hydra-র লুপিং চলনকে 'জোঁক' চলন বলে।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "Hydra-র যে ধরনের চলনকে 'জোঁক' চলন বলে → লুপিং। [DAT: 23-24]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_82",
+      "type": "single",
+      "question": "লম্বা দূরত্ব অতিক্রমের জন্য হাইড্রা কোন চলন পদ্ধতি ব্যবহার করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্লাইডিং",
+        "b": "হাঁটা",
+        "c": "লুপিং বা জোঁক চলন",
+        "d": "সমারসল্টিং"
+      },
+      "answer": "c",
+      "explanation": "লম্বা দূরত্ব অতিক্রমের জন্য হাইড্রার চলন হলো লুপিং/জোঁক চলন/শুঁয়োপোকা চলন।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "লম্বা দূরত্ব অতিক্রমের জন্য হাইড্রার চলন → লুপিং/জোঁক চলন/শুঁয়োপোকা চলন। [MAT: 20-21]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_83",
+      "type": "single",
+      "question": "হাইড্রার উল্টোভাবে ধীর গতিতে চলনকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্লাইডিং",
+        "b": "লুপিং",
+        "c": "ভাসা",
+        "d": "হাঁটা"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রার উল্টোভাবে ধীর গতিতে চলনকে হাঁটা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "হাইড্রা উল্টোভাবে ধীর গতিতে চলন → হাঁটা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_84",
+      "type": "single",
+      "question": "হাইড্রার সাধারণ ও দ্রুত চলন পদ্ধতি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমারসল্টিং বা ডিগবাজি",
+        "b": "লুপিং বা হামাগুড়ি",
+        "c": "গ্লাইডিং বা অ্যামিবয়েড চলন",
+        "d": "হেঁচড়ানো বা Crawling"
+      },
+      "answer": "a",
+      "explanation": "সমারসল্টিং বা ডিগবাজি হলো হাইড্রার সাধারণ ও দ্রুত চলন পদ্ধতি।",
+      "exam_tags": [
+        "MAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "হাইড্রার সাধারণ/দ্রুত চলন পদ্ধতি → সমারসল্টিং/ডিগবাজি। [MAT: 16-17]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_85",
+      "type": "single",
+      "question": "Hydra-র একটি ডিগবাজিতে কয়টি লুপ গঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একটি",
+        "b": "দুটি",
+        "c": "তিনটি",
+        "d": "চারটি"
+      },
+      "answer": "b",
+      "explanation": "Hydra-র একটি ডিগবাজিতে দুটি লুপ গঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "Hydra-র একটি ডিগবাজীতে লুপ গঠিত হয় → দুটি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_86",
+      "type": "single",
+      "question": "নিচের কোনটি হাইড্রার নিষ্ক্রিয় চলন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাঁতার",
+        "b": "লুপিং",
+        "c": "ভাসা",
+        "d": "সমারসল্টিং"
+      },
+      "answer": "c",
+      "explanation": "ভাসা হলো হাইড্রার নিষ্ক্রিয় চলন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "হাইড্রার নিষ্ক্রিয় চলন → ভাসা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_87",
+      "type": "single",
+      "question": "হাইড্রার পাদচাকতির ক্ষণপদ গঠনকারী কোষের সাহায্যে কোন চলন সম্পন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লুপিং চলন",
+        "b": "সমারসল্টিং চলন",
+        "c": "হেঁচড়ানো চলন",
+        "d": "গ্লাইডিং চলন"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রার পাদচাকতির ক্ষণপদ গঠনকারী কোষের সাহায্যে গ্লাইডিং চলন সম্পন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "হাইড্রার পাদ চাকতির ক্ষণপদ গঠনকারী কোষের সাহায্যে সম্পন্ন হয় → গ্লাইডিং চলন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_88",
+      "type": "single",
+      "question": "হাইড্রা কোন চলনে ক্ষণপদ ব্যবহার করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যামিবয়েড চলনে",
+        "b": "লুপিং চলনে",
+        "c": "সমারসল্টিং চলনে",
+        "d": "সাঁতার চলনে"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রা অ্যামিবয়েড চলনে ক্ষণপদ ব্যবহার করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "হাইড্রা ক্ষণপদ ব্যবহার করে → অ্যামিবয়েড চলনে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_89",
+      "type": "single",
+      "question": "হাইড্রার অত্যন্ত ধীরগতির চলন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমারসল্টিং",
+        "b": "গ্লাইডিং",
+        "c": "সাঁতার",
+        "d": "লুপিং"
+      },
+      "answer": "b",
+      "explanation": "গ্লাইডিং হলো হাইড্রার অত্যন্ত ধীরগতির চলন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "হাইড্রার অত্যন্ত ধীরগতির চলন → গ্লাইডিং।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_90",
+      "type": "single",
+      "question": "Hydra কোন পদ্ধতিতে ডিগবাজি দিয়ে চলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লুপিং পদ্ধতিতে",
+        "b": "গ্লাইডিং পদ্ধতিতে",
+        "c": "সমারসল্টিং পদ্ধতিতে",
+        "d": "হেঁচড়ানো পদ্ধতিতে"
+      },
+      "answer": "c",
+      "explanation": "Hydra সমারসল্টিং পদ্ধতিতে ডিগবাজি দিয়ে চলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "Hydra ডিগবাজী দিয়ে চলে → সমারসল্টিং পদ্ধতিতে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_91",
+      "type": "single",
+      "question": "হাইড্রা কোন চলনের মাধ্যমে আরোহণ ও অবরোহণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লুপিং চলন",
+        "b": "সমারসল্টিং চলন",
+        "c": "গ্লাইডিং চলন",
+        "d": "হেঁচড়ানো বা Crawling চলন"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রা হেঁচড়ানো বা Crawling চলনের মাধ্যমে আরোহণ ও অবরোহণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "হাইড্রা আরোহণ ও অবরোহণ করে → হেঁচড়ানো/ Crawling চলনের মাধ্যমে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_92",
+      "type": "single",
+      "question": "হাইড্রা যখন দেহের ভর কর্ষিকার উপর স্থাপন করে কর্ষিকাকে পায়ের মতো ব্যবহার করে উল্টাভাবে ধীরে ধীরে চলে, তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নতমুখী চলন বা হাঁটা",
+        "b": "লুপিং বা হামাগুড়ি",
+        "c": "সমারসল্টিং বা ডিগবাজি",
+        "d": "গ্লাইডিং বা অ্যামিবয়েড চলন"
+      },
+      "answer": "a",
+      "explanation": "কর্ষিকার উপর ভর রেখে উল্টাভাবে ধীরে ধীরে চলাকে নতমুখী চলন বা হাঁটা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "হাইড্রা যখন তার দেহের ভর পদতলের উপর না রেখে কর্ষিকার উপর স্থাপন করে এবং কর্ষিকাকে পায়ের মতো ব্যবহার করে উল্টাভাবে ধীরে ধীরে চলে, তাকে বলে → নতমুখী চলন/ হাঁটা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_93",
+      "type": "single",
+      "question": "নিচের কোনটিকে হাইড্রার ফাঁসাচলন বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমারসল্টিং",
+        "b": "লুপিং",
+        "c": "গ্লাইডিং",
+        "d": "ভাসা"
+      },
+      "answer": "b",
+      "explanation": "লুপিংকে হাইড্রার ফাঁসাচলন বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "হাইড্রার ফাঁসাচলন → লুপিং।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_94",
+      "type": "single",
+      "question": "হাইড্রার প্রধান রেচন বর্জ্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইউরিয়া",
+        "b": "ইউরিক এসিড",
+        "c": "অ্যামোনিয়া",
+        "d": "ক্রিয়েটিনিন"
+      },
+      "answer": "c",
+      "explanation": "অ্যামোনিয়া হলো হাইড্রার প্রধান রেচন বর্জ্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "হাইড্রার প্রধান রেচন বর্জ্য → অ্যামোনিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_95",
+      "type": "single",
+      "question": "হাইড্রার রেচন কোন প্রক্রিয়ায় সম্পন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অভিস্রবণ প্রক্রিয়ায়",
+        "b": "পরিস্রাবণ প্রক্রিয়ায়",
+        "c": "সক্রিয় পরিবহন প্রক্রিয়ায়",
+        "d": "ব্যাপন প্রক্রিয়ায়"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রার রেচন ব্যাপন প্রক্রিয়ায় সম্পন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "হাইড্রার রেচন সম্পন্ন হয় → ব্যাপন প্রক্রিয়ায়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_96",
+      "type": "single",
+      "question": "হাইড্রায় অপাচ্য বর্জ্য পদার্থ পানির সাথে কোন পথে বের হয়ে যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মুখছিদ্রের মাধ্যমে",
+        "b": "পাদচাকতির মাধ্যমে",
+        "c": "কর্ষিকার মাধ্যমে",
+        "d": "মেসোগ্লিয়ার মাধ্যমে"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রায় অপাচ্য বর্জ্য পদার্থ পানির সাথে মুখছিদ্রের মাধ্যমে বের হয়ে যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "হাইড্রায় অপাচ্য বর্জ্য পদার্থ পানির সাথে বের হয়ে যায় → মুখছিদ্রের মাধ্যমে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_97",
+      "type": "single",
+      "question": "নিচের কোন প্রাণীটি অযৌন ও যৌন দুভাবেই প্রজনন সম্পন্ন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঘাসফড়িং",
+        "b": "হাইড্রা",
+        "c": "রুই মাছ",
+        "d": "মানুষ"
+      },
+      "answer": "b",
+      "explanation": "হাইড্রা অযৌন ও যৌন দুভাবেই প্রজনন সম্পন্ন করে।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "অযৌন ও যৌন দুভাবেই প্রজনন সম্পন্ন করে → হাইড্রা। [MAT: 15-16]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_98",
+      "type": "single",
+      "question": "হাইড্রার মুকুল কোন ধরনের জননে ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যৌন জননে",
+        "b": "পরনিষেকে",
+        "c": "অযৌন জননে",
+        "d": "পার্থেনোজেনেসিসে"
+      },
+      "answer": "c",
+      "explanation": "হাইড্রার মুকুল অযৌন জননে ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 14-15"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "হাইড্রার মুকুল ব্যবহৃত হয় → অযৌন জননে। [MAT: 14-15]",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_99",
+      "type": "multiple_completion",
+      "question": "হাইড্রার অযৌন জনন দুই ধরনের, যথা—",
+      "statements": [
+        "i. মুকুলোদগম",
+        "ii. পরনিষেক",
+        "iii. বিভাজন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "হাইড্রার অযৌন জনন ২ ধরনের—মুকুলোদগম ও বিভাজন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "হাইড্রার অযৌন জনন ২ ধরনের → মুকুলোদগম ও বিভাজন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_100",
+      "type": "single",
+      "question": "হাইড্রার অযৌন জননের স্বাভাবিক প্রক্রিয়া কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিভাজন",
+        "b": "গ্যামেটোজেনেসিস",
+        "c": "পরনিষেক",
+        "d": "মুকুলোদগম"
+      },
+      "answer": "d",
+      "explanation": "মুকুলোদগম হলো হাইড্রার অযৌন জননের স্বাভাবিক প্রক্রিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "অযৌন জননের স্বাভাবিক প্রক্রিয়া → মুকুলোদগম।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_101",
+      "type": "multiple_completion",
+      "question": "হাইড্রার দেহকাণ্ডে অস্থায়ী জননাঙ্গ তৈরি হয়—",
+      "statements": [
+        "i. গ্রীষ্মকালে",
+        "ii. হেমন্তকালে",
+        "iii. শীতকালে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "হাইড্রার দেহকাণ্ডে অস্থায়ী জননাঙ্গ তৈরি হয় হেমন্ত ও শীতকালে; গ্রীষ্মকালে মুকুল তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "হাইড্রার দেহকাণ্ডে অস্থায়ী জননাঙ্গ তৈরি হয় → হেমন্ত ও শীতকালে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_102",
+      "type": "single",
+      "question": "হাইড্রার অস্বাভাবিক বা দৈবাৎ জনন প্রক্রিয়া কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বিভাজন",
+        "b": "মুকুলোদগম",
+        "c": "পরনিষেক",
+        "d": "গ্যামেটোজেনেসিস"
+      },
+      "answer": "a",
+      "explanation": "বিভাজন হলো হাইড্রার অস্বাভাবিক বা দৈবাৎ জনন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "হাইড্রার অস্বাভাবিক/দৈবাৎ জনন → বিভাজন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_103",
+      "type": "multiple_completion",
+      "question": "হাইড্রার যৌন জনন প্রক্রিয়ার ধাপগুলোর অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. জননকোষ গঠন বা গ্যামেটোজেনেসিস",
+        "ii. নিষেক",
+        "iii. মুকুলোদগম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রার যৌন জনন প্রক্রিয়ার ৩টি ধাপ হলো জননকোষ গঠন/গ্যামেটোজেনেসিস, নিষেক ও পরিস্ফুটন; মুকুলোদগম অযৌন জনন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "হাইড্রার যৌন জনন প্রক্রিয়ার ধাপ ৩টি → জননকোষ গঠন/গ্যামেটোজেনেসিস, নিষেক, পরিস্ফুটন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_104",
+      "type": "single",
+      "question": "কত সময়ের মধ্যে ডিম্বাণুকে নিষিক্ত করতে না পারলে হাইড্রার শুক্রাণু বিনষ্ট হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬-১২ ঘণ্টার মধ্যে",
+        "b": "২৪-৪৮ ঘণ্টার মধ্যে",
+        "c": "১২-১৮ ঘণ্টার মধ্যে",
+        "d": "৭২-৯৬ ঘণ্টার মধ্যে"
+      },
+      "answer": "b",
+      "explanation": "২৪-৪৮ ঘণ্টার মধ্যে ডিম্বাণুকে নিষিক্ত করতে না পারলে হাইড্রার শুক্রাণু বিনষ্ট হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "২৪-৪৮ ঘন্টার মধ্যে ডিম্বাণুকে নিষিক্ত করতে না পারলে শুক্রাণু বিনষ্ট হয়।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_105",
+      "type": "single",
+      "question": "হাইড্রার ব্লাস্টুলার কোষগুলোকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিডোব্লাস্ট",
+        "b": "স্পার্মাটোগোনিয়া",
+        "c": "ব্লাস্টোমিয়ার",
+        "d": "ব্লাস্টোসিল"
+      },
+      "answer": "c",
+      "explanation": "ব্লাস্টুলার কোষগুলোকে ব্লাস্টোমিয়ার বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "ব্লাস্টুলার কোষগুলোকে বলে → ব্লাস্টোমিয়ার।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_106",
+      "type": "multiple_completion",
+      "question": "হাইড্রার গ্যাস্ট্রুলায় উপস্থিত থাকে—",
+      "statements": [
+        "i. এক্টোডার্ম",
+        "ii. এন্ডোডার্ম",
+        "iii. আদি সিলেন্টেরন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "গ্যাস্ট্রুলার ক্ষেত্রে এক্টোডার্ম, এন্ডোডার্ম ও আদি সিলেন্টেরন থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 52,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "গ্যাস্ট্রুলার ক্ষেত্রে থাকে → এক্টোডার্ম, এন্ডোডার্ম ও আদি সিলেন্টেরন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_107",
+      "type": "single",
+      "question": "হাইড্রার উওজেনেসিসে ২টি উওসাইট থেকে কয়টি পোলার বডি তৈরি হবে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২টি",
+        "b": "৩টি",
+        "c": "৪টি",
+        "d": "৬টি"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রার উওজেনেসিসে ২টি উওসাইট থেকে ৬টি পোলার বডি তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "হাইড্রার উওজেনেসিসে ২টি উওসাইট থেকে পোলার বডি তৈরি হবে → ৬টি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_108",
+      "type": "single",
+      "question": "হাইড্রার গ্যাস্ট্রুলায় কয়টি স্তর থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুই স্তর",
+        "b": "এক স্তর",
+        "c": "তিন স্তর",
+        "d": "চার স্তর"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রার গ্যাস্ট্রুলায় দুই স্তর (এক্টোডার্ম ও এন্ডোডার্ম) থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "হাইড্রার গ্যাস্ট্রুলায় স্তর থাকে → দুই স্তর।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_109",
+      "type": "single",
+      "question": "সিলেন্টেরনের পূর্ববর্তী রূপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্লাস্টোসিল",
+        "b": "আর্কেনটেরন",
+        "c": "সিলোম",
+        "d": "স্টেরিওগ্যাস্ট্রুলা"
+      },
+      "answer": "b",
+      "explanation": "আর্কেনটেরন হলো সিলেন্টেরনের পূর্ববর্তী রূপ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "সিলেন্টেরনের পূর্ববর্তী রূপ → আর্কেনটেরন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_110",
+      "type": "single",
+      "question": "একটি হাইড্রাকে ভাগ করলে বিমৌখিক প্রান্ত হতে কী তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইপোস্টোম",
+        "b": "কর্ষিকা",
+        "c": "পাদচাকতি",
+        "d": "মুখছিদ্র"
+      },
+      "answer": "c",
+      "explanation": "একটি হাইড্রা ভাগ করলে বিমৌখিক প্রান্ত হতে পাদচাকতি তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "একটি হাইড্রা ভাগ করলে বিমৌখিক প্রান্ত হতে তৈরি হয় → পাদচাকতি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_111",
+      "type": "single",
+      "question": "হাইড্রার শুক্রাশয়ের ইন্টারস্টিশিয়াল কোষ মাইটোসিস প্রক্রিয়ায় বিভক্ত হয়ে কী সৃষ্টি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্লাস্টোমিয়ার",
+        "b": "পোলার বডি",
+        "c": "উওসাইট",
+        "d": "স্পার্মাটোগোনিয়া"
+      },
+      "answer": "d",
+      "explanation": "শুক্রাশয়ের ইন্টারস্টিশিয়াল কোষ মাইটোসিস প্রক্রিয়ায় বিভক্ত হয়ে স্পার্মাটোগোনিয়া সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "শুক্রাশয়ের ইন্টারস্টিশিয়াল কোষ মাইটোসিস প্রক্রিয়ায় বিভক্ত হয়ে সৃষ্টি করে → স্পার্মাটোগোনিয়া।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_112",
+      "type": "single",
+      "question": "হাইড্রায় কোন ধরনের নিষেক ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরনিষেক",
+        "b": "স্বনিষেক",
+        "c": "অন্তঃনিষেক",
+        "d": "কৃত্রিম নিষেক"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রায় পরনিষেক ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "হাইড্রার নিষেক ঘটে → পরনিষেক।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_113",
+      "type": "single",
+      "question": "হাইড্রার প্রতিটি ডিম্বাশয়ে কয়টি উওসাইট থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুটি",
+        "b": "একটি",
+        "c": "তিনটি",
+        "d": "চারটি"
+      },
+      "answer": "b",
+      "explanation": "হাইড্রার একটি ডিম্বাশয়ে একটি উওসাইট থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "হাইড্রার একটি ডিম্বাশয়ে উওসাইট থাকে → একটি।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_114",
+      "type": "single",
+      "question": "ব্লাস্টুলার কেন্দ্রের ফাঁকা গহ্বরকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিলেন্টেরন",
+        "b": "আর্কেনটেরন",
+        "c": "ব্লাস্টোসিল",
+        "d": "সিলোম"
+      },
+      "answer": "c",
+      "explanation": "ব্লাস্টুলার কেন্দ্রের ফাঁকা গহ্বরকে ব্লাস্টোসিল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "ব্লাস্টুলার কেন্দ্রের ফাঁকা গহ্বরকে বলে → ব্লাস্টোসিল।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_115",
+      "type": "multiple_completion",
+      "question": "হাইড্রার পরিস্ফুটনশীল ভ্রূণের ধাপগুলোর অন্তর্ভুক্ত হলো—",
+      "statements": [
+        "i. মরুলা ও ব্লাস্টুলা",
+        "ii. গ্যাস্ট্রুলা ও সিস্ট",
+        "iii. হাইড্রুলা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মরুলা, ব্লাস্টুলা, গ্যাস্ট্রুলা, সিস্ট ও হাইড্রুলা হলো হাইড্রার পরিস্ফুটনশীল ভ্রূণের ধাপ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "হাইড্রার পরিস্ফুটনশীল ভ্রূণের ধাপ → মরুলা, ব্লাস্টুলা, গ্যাস্ট্রুলা, সিস্ট ও হাইড্রুলা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_116",
+      "type": "single",
+      "question": "হাইড্রায় পরিস্ফুটনের কোন ধাপে এক্টোডার্ম ও এন্ডোডার্মের আবির্ভাব ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মরুলা ধাপে",
+        "b": "ব্লাস্টুলা ধাপে",
+        "c": "সিস্ট ধাপে",
+        "d": "গ্যাস্ট্রুলা ধাপে"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রায় পরিস্ফুটনের গ্যাস্ট্রুলা ধাপে এক্টোডার্ম ও এন্ডোডার্মের আবির্ভাব ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "হাইড্রায় এক্টোডার্ম ও এন্ডোডার্মের আবির্ভাব ঘটে পরিস্ফুটনের → গ্যাস্ট্রুলা ধাপে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_117",
+      "type": "single",
+      "question": "মাতৃদেহের সাথে সংযুক্ত গ্যাস্ট্রুলাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টেরিওগ্যাস্ট্রুলা",
+        "b": "হাইড্রুলা",
+        "c": "ব্লাস্টুলা",
+        "d": "মরুলা"
+      },
+      "answer": "a",
+      "explanation": "মাতৃদেহের সাথে সংযুক্ত গ্যাস্ট্রুলাকে স্টেরিওগ্যাস্ট্রুলা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "মাতৃদেহের সাথে সংযুক্ত গ্যাস্ট্রুলাকে বলে → স্টেরিওগ্যাস্ট্রুলা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_118",
+      "type": "single",
+      "question": "মুকুল সৃষ্টি এবং মাতৃ Hydra থেকে পৃথক হয়ে স্বাধীন জীবনযাপন করতে কত সময় লাগে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১-২ দিন",
+        "b": "৪-৭ দিন",
+        "c": "১০-১৪ দিন",
+        "d": "১৫-২০ দিন"
+      },
+      "answer": "b",
+      "explanation": "মুকুল সৃষ্টি এবং মাতৃ Hydra থেকে পৃথক হয়ে স্বাধীন জীবনযাপন করতে ৪-৭ দিন সময় লাগে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "মুকুল সৃষ্টি এবং মাতৃ Hydra থেকে পৃথক হয়ে স্বাধীন জীবনযাপন করতে সময় লাগে → ৪-৭ দিন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_119",
+      "type": "single",
+      "question": "শিশু হাইড্রাকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মরুলা",
+        "b": "স্টেরিওগ্যাস্ট্রুলা",
+        "c": "হাইড্রুলা",
+        "d": "ব্লাস্টুলা"
+      },
+      "answer": "c",
+      "explanation": "শিশু হাইড্রাকে হাইড্রুলা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "শিশু হাইড্রাকে বলে → হাইড্রুলা।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_120",
+      "type": "single",
+      "question": "নিচের কোন দুটির মধ্যে মিথোজীবিতা দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Hydra vulgaris ও Spirogyra",
+        "b": "Hydra oligactis ও Ulothrix",
+        "c": "Hydra fusca ও Chlorella",
+        "d": "Hydra viridissima ও Zoochlorella শৈবাল"
+      },
+      "answer": "d",
+      "explanation": "Hydra viridissima ও Zoochlorella শৈবালের মধ্যে মিথোজীবিতা দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "মিথোজীবিতা দেখা যায় → Hydra viridissima ও Zoochlorella শৈবালের মধ্যে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_121",
+      "type": "single",
+      "question": "সালোকসংশ্লেষণে শৈবাল যে O₂ নির্গত করে তা হাইড্রা কোন কাজে ব্যবহার করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শ্বসনে",
+        "b": "পরিপাকে",
+        "c": "রেচনে",
+        "d": "মুকুলোদগমে"
+      },
+      "answer": "a",
+      "explanation": "সালোকসংশ্লেষণে শৈবাল যে O₂ নির্গত করে তা হাইড্রা শ্বসনে ব্যবহার করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "সালোকসংশ্লেষণে শৈবাল যে O₂ নির্গত করে তা হাইড্রা ব্যবহার করে → শ্বসনে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_122",
+      "type": "multiple_completion",
+      "question": "মিথোজীবিতার ক্ষেত্রে হাইড্রার প্রাপ্ত উপকার হলো—",
+      "statements": [
+        "i. খাদ্যপ্রাপ্তি ও O₂ প্রাপ্তি",
+        "ii. CO₂ শোষণ",
+        "iii. বর্জ্য নিষ্কাশন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মিথোজীবিতার ক্ষেত্রে হাইড্রার প্রাপ্ত উপকার হলো খাদ্যপ্রাপ্তি, O₂ প্রাপ্তি, CO₂ শোষণ ও বর্জ্য নিষ্কাশন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "মিথোজীবিতার ক্ষেত্রে হাইড্রার প্রাপ্ত উপকার → খাদ্যপ্রাপ্তি, O₂ প্রাপ্তি, CO₂ শোষণ, বর্জ্য নিষ্কাশন।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_123",
+      "type": "single",
+      "question": "হাইড্রার মিথোজীবী শৈবাল দেহের কোন স্তরে আশ্রয় নেয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এপিডার্মিসে",
+        "b": "গ্যাস্ট্রোডার্মিসে",
+        "c": "মেসোগ্লিয়াতে",
+        "d": "কিউটিকলে"
+      },
+      "answer": "b",
+      "explanation": "হাইড্রার মিথোজীবী শৈবাল গ্যাস্ট্রোডার্মিসে আশ্রয় নেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "হাইড্রার মিথোজীবী শৈবাল আশ্রয় নেয় → গ্যাস্ট্রোডার্মিসে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_124",
+      "type": "single",
+      "question": "সর্বপ্রথম কোষের গঠনমূলক বৈষম্য ও শ্রমবণ্টন দেখা যায় কোন পর্বের প্রাণিতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Porifera",
+        "b": "Platyhelminthes",
+        "c": "Cnidaria",
+        "d": "Annelida"
+      },
+      "answer": "c",
+      "explanation": "সর্বপ্রথম কোষের গঠনমূলক বৈষম্য ও শ্রমবণ্টন দেখা যায় Cnidaria পর্বের প্রাণিতে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "সর্বপ্রথম কোষের গঠনমূলক বৈষম্য ও শ্রমবণ্টন দেখা যায় → Cnidaria পর্বের প্রাণিতে।",
+        "section": null,
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_125",
+      "type": "single",
+      "question": "Hydra-র দেহের প্রতিরক্ষাকারী আবরণ গঠন করে কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্নায়ু কোষ",
+        "b": "সংবেদী কোষ",
+        "c": "ইন্টারস্টিশিয়াল কোষ",
+        "d": "পেশি-আবরণী কোষ"
+      },
+      "answer": "d",
+      "explanation": "পেশি-আবরণী কোষ Hydra-র দেহের প্রতিরক্ষাকারী আবরণ গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "Hydra-র দেহের প্রতিরক্ষাকারী আবরণ গঠন করে → পেশি আবরণী কোষ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_126",
+      "type": "single",
+      "question": "হাইড্রার ক্যাটারপিলারের মতো চলন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হামাগুড়ি",
+        "b": "ডিগবাজি",
+        "c": "গ্লাইডিং",
+        "d": "ভাসা"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রার ক্যাটারপিলারের মতো চলন হলো হামাগুড়ি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "হাইড্রার ক্যাটারপিলারের মত চলন → হামাগুড়ি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_127",
+      "type": "single",
+      "question": "Hydra-র অ্যাক্রোব্যাটদের মতো চলন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হামাগুড়ি",
+        "b": "ডিগবাজি",
+        "c": "হাঁটা",
+        "d": "সাঁতার"
+      },
+      "answer": "b",
+      "explanation": "Hydra-র অ্যাক্রোব্যাটদের মতো চলন হলো ডিগবাজি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "Hydra অ্যাক্রোব্যাটদের মতো চলন → ডিগবাজী।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_128",
+      "type": "single",
+      "question": "Hydra-র মুকুলোদগম সম্পন্ন হতে কত সময় লাগে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৮ হতে ১০ দিন",
+        "b": "১২ হতে ১৫ দিন",
+        "c": "২ হতে ৩ দিন",
+        "d": "২০ হতে ২৫ দিন"
+      },
+      "answer": "c",
+      "explanation": "Hydra-র মুকুলোদগম সম্পন্ন হতে ২ হতে ৩ দিন সময় লাগে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "Hydra-র মুকুলোদগম সম্পন্ন হতে সময় লাগে → ২ হতে ৩ দিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_129",
+      "type": "single",
+      "question": "নিচের কোন দুটির মধ্যে মিথোজীবিতা দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চিংড়ি ও তিমি",
+        "b": "ড্যাফনিয়া ও সাইক্লপস",
+        "c": "রুই মাছ ও শৈবাল",
+        "d": "তাপসী কাঁকড়া (hermit crab) ও সী অ্যানিমন"
+      },
+      "answer": "d",
+      "explanation": "তাপসী কাঁকড়া (hermit crab) ও সী অ্যানিমোনের মধ্যে মিথোজীবিতা দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "মিথোজীবিতা দেখা যায় → তাপসী কাঁকড়া (hermit crab) ও সী অ্যানিমোনের মধ্যে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_130",
+      "type": "single",
+      "question": "নেমাটোসিস্টের প্রাচীর কী দ্বারা গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাইটিন দ্বারা",
+        "b": "সেলুলোজ দ্বারা",
+        "c": "ফেনল দ্বারা",
+        "d": "পেকটিন দ্বারা"
+      },
+      "answer": "a",
+      "explanation": "নেমাটোসিস্টের প্রাচীর কাইটিন দ্বারা গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "নেমাটোসিস্টের প্রাচীর গঠিত → কাইটিন দ্বারা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_131",
+      "type": "single",
+      "question": "হাইড্রার N₂ ঘটিত বর্জ্য থেকে শৈবালের কোন চাহিদা পূরণ হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শর্করার চাহিদা",
+        "b": "প্রোটিনের চাহিদা",
+        "c": "লিপিডের চাহিদা",
+        "d": "পানির চাহিদা"
+      },
+      "answer": "b",
+      "explanation": "হাইড্রার N₂ ঘটিত বর্জ্য থেকে শৈবালের প্রোটিনের চাহিদা পূরণ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "হাইড্রার N₂ ঘটিত বর্জ্য থেকে পূরণ হয় → শৈবালের প্রোটিন এর চাহিদা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_132",
+      "type": "single",
+      "question": "Hydra-তে অন্তঃকোষীয় পরিপাক ঘটে কোন কোষে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্ল্যাজেলীয় কোষে",
+        "b": "সংবেদী কোষে",
+        "c": "ক্ষণপদযুক্ত কোষে",
+        "d": "স্নায়ু কোষে"
+      },
+      "answer": "c",
+      "explanation": "Hydra-তে ক্ষণপদযুক্ত কোষে অন্তঃকোষীয় পরিপাক ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "Hydra-তে অন্তঃকোষীয় পরিপাক ঘটে → ক্ষণপদযুক্ত কোষে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_133",
+      "type": "single",
+      "question": "নিচের কোনটিকে ব্লাইন্ড স্যাক বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্লাস্টোসিলকে",
+        "b": "মেসোগ্লিয়াকে",
+        "c": "হাইপোস্টোমকে",
+        "d": "সিলেন্টেরনকে"
+      },
+      "answer": "d",
+      "explanation": "সিলেন্টেরনকে ব্লাইন্ড স্যাক বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "ব্লাইন্ড স্যাক বলা হয় → সিলেন্টেরনকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_134",
+      "type": "single",
+      "question": "হাইড্রার মেসোগ্লিয়ার পুরুত্ব প্রায় কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১-১০ মাইক্রোমিটার",
+        "b": "১০-২০ মাইক্রোমিটার",
+        "c": "২০-৩০ মাইক্রোমিটার",
+        "d": "৫০-১০০ মাইক্রোমিটার"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রার মেসোগ্লিয়ার পুরুত্ব প্রায় ১-১০ মাইক্রোমিটার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১৩৪",
+        "raw_fact": "মেসোগ্লিয়ার পুরুত্ব প্রায় → ১-১০ মাইক্রোমিটার।",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ-২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ-২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_135",
+      "type": "multiple_completion",
+      "question": "জীবের তিন ধরনের symbiosis-এর ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. পারস্পরিকতা (Mutualism; +/+) এর উদাহরণ মৌমাছি ও ফুল",
+        "ii. সহজীবিতা (Commensalism; +/0) এর উদাহরণ তিমির গায়ে বার্নাকল (barnacles)",
+        "iii. পরজীবিতা (Parasitism) হলো (+/0) সম্পর্ক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "জীবের symbiosis তিন ধরনের: পারস্পরিকতা (Mutualism; +/+) → মৌমাছি ও ফুল, সহজীবিতা (Commensalism; +/0) → তিমির গায়ে বার্নাকল এবং পরজীবিতা (Parasitism; +/-)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "১৩৫",
+        "raw_fact": "জীবের symbiosis → তিন ধরনের: i. পারস্পরিকতা (Mutualism; +/+) → মৌমাছি ও ফুল। ii. সহজীবিতা (Commensalism; +/0) → তিমির গায়ে বার্নাকল (barnacles)। iii. পরজীবিতা (Parasitism; +/-) → মানুষের দেহে",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ-২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ-২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_T01",
+      "type": "single",
+      "question": "Hydra oligactis বা Hydra fusca-র বর্ণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বর্ণহীন বা হলুদ-বাদামি",
+        "b": "বাদামি",
+        "c": "সবুজ",
+        "d": "হলুদ-সবুজ"
+      },
+      "answer": "b",
+      "explanation": "Hydra oligactis/fusca বাদামি বর্ণের, তবে Hydra vulgaris বর্ণহীন বা হলুদ-বাদামি বর্ণের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "Hydra oligactis/fusca → বাদামি, তবে Hydra vulgaris → বর্ণহীন/ হলুদ-বাদামি।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_T02",
+      "type": "multiple_completion",
+      "question": "হাইড্রার নিডোসাইট ও এর অংশসমূহের ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. নিডোব্লাস্ট বা নিডোসাইট হলো এপিডার্মিসের কোষ",
+        "ii. নেমাটোসিস্ট হলো রূপান্তরিত সিলিয়াম যা ট্রিগারের ন্যায় কাজ করে",
+        "iii. নিডোসিল হলো রূপান্তরিত সিলিয়াম যা ট্রিগারের ন্যায় কাজ করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "নিডোব্লাস্ট/নিডোসাইট হলো এপিডার্মিসের কোষ; নেমাটোসিস্ট হলো নিডোসাইটের স্ফীত মধ্যাংশ (কাইটিন নির্মিত সূত্রকযুক্ত থলি); আর নিডোসিল হলো রূপান্তরিত সিলিয়াম যা ট্রিগারের ন্যায় কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "নিডোব্লাস্ট/নিডোসাইট → এপিডার্মিসের কোষ; নেমাটোসিস্ট → নিডোসাইটের স্ফীত মধ্যাংশ, কাইটিন নির্মিত সূত্রকযুক্ত থলি; নিডোসিল → রূপান্তরিত সিলিয়াম, ট্রিগারের ন্যায়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_T03",
+      "type": "single",
+      "question": "হাইড্রার দেহের সকল কোষ ইন্টারস্টিশিয়াল কোষ দ্বারা প্রতিস্থাপিত হতে কত দিন সময় লাগে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ দিন",
+        "b": "১৫ দিন",
+        "c": "৪৫ দিন",
+        "d": "৪৮ দিন"
+      },
+      "answer": "c",
+      "explanation": "৪৮ ঘণ্টার মধ্যে নতুন নিডোসাইট সৃষ্টি হয়, আর ৪৫ দিনে সকল কোষ ইন্টারস্টিশিয়াল কোষ দ্বারা প্রতিস্থাপিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "৪৮ ঘণ্টার মধ্যে নতুন নিডোসাইট সৃষ্টি হয়, আর ৪৫ দিনে → সকল কোষ ইন্টারস্টিশিয়াল কোষ দ্বারা প্রতিস্থাপিত হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_T04",
+      "type": "multiple_completion",
+      "question": "সিলোম ও সিলেন্টেরনের ক্ষেত্রে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. সিলোম এন্ডোডার্মজাত ও গ্যাস্ট্রোডার্মিস দ্বারা আবৃত",
+        "ii. সিলোম মেসোডার্মজাত ও পেরিটোনিয়াম দ্বারা আবৃত",
+        "iii. সিলেন্টেরন এন্ডোডার্মজাত ও গ্যাস্ট্রোডার্মিস দ্বারা আবৃত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সিলোম মেসোডার্মজাত ও পেরিটোনিয়াম দ্বারা আবৃত; অন্যদিকে সিলেন্টেরন এন্ডোডার্মজাত ও গ্যাস্ট্রোডার্মিস দ্বারা আবৃত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "সিলোম → মেসোডার্মজাত ও পেরিটোনিয়াম দ্বারা আবৃত; অন্যদিকে সিলেন্টেরন → এন্ডোডার্মজাত ও গ্যাস্ট্রোডার্মিস দ্বারা আবৃত।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_T05",
+      "type": "single",
+      "question": "হাইড্রার গ্যাস্ট্রোডার্মিসে কত ধরনের কোষ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭ ধরনের",
+        "b": "৬ ধরনের",
+        "c": "৪ ধরনের",
+        "d": "৫ ধরনের"
+      },
+      "answer": "d",
+      "explanation": "হাইড্রার এপিডার্মিসে ৭ ধরনের কোষ থাকে এবং গ্যাস্ট্রোডার্মিসে ৫ ধরনের কোষ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "হাইড্রার এপিডার্মিসে কোষ থাকে → ৭ ধরনের; গ্যাস্ট্রোডার্মিসে কোষ থাকে → ৫ ধরনের।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_T06",
+      "type": "single",
+      "question": "সংগৃহীত উদ্দীপনা হাইড্রার দেহের বিভিন্ন অংশে সরবরাহ করে কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্নায়ু কোষ",
+        "b": "সংবেদী কোষ",
+        "c": "ইন্টারস্টিশিয়াল কোষ",
+        "d": "পেশি-আবরণী কোষ"
+      },
+      "answer": "a",
+      "explanation": "সংবেদী কোষ পরিবেশ থেকে উদ্দীপনা গ্রহণ করে, আর স্নায়ু কোষ সংগৃহীত উদ্দীপনা দেহের বিভিন্ন অংশে সরবরাহ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "পরিবেশ থেকে উদ্দীপনা গ্রহণ করে → সংবেদী কোষ; সংগৃহীত উদ্দীপনা দেহের বিভিন্ন অংশে সরবরাহ করে → স্নায়ু কোষ।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_T07",
+      "type": "multiple_completion",
+      "question": "হাইড্রার লুপিং ও সমারসল্টিং চলনের ক্ষেত্রে সঠিক হলো—",
+      "statements": [
+        "i. লুপিং বা হামাগুড়ি হলো বিশেষ ও মন্থর চলন",
+        "ii. সমারসল্টিং বা ডিগবাজি হলো শুঁয়াপোকা বা ক্যাটারপিলারের মতো চলন",
+        "iii. সমারসল্টিং বা ডিগবাজি হলো সাধারণ ও দ্রুত চলন যা অ্যাক্রোব্যাটদের মতো"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "লুপিং/হামাগুড়ি হলো বিশেষ ও মন্থর চলন (শুঁয়াপোকা/ক্যাটারপিলারের মতো); আর সমারসল্টিং/ডিগবাজি হলো সাধারণ ও দ্রুত চলন (অ্যাক্রোব্যাটদের মতো)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "লুপিং/ হামাগুড়ি → বিশেষ ও মন্থর চলন (শুঁয়াপোকা/ক্যাটারপিলারের মতো); আর, সমারসল্টিং/ ডিগবাজি → সাধারণ ও দ্রুত চলন (অ্যাক্রোব্যাটদের মতো)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch02_1_T08",
+      "type": "single",
+      "question": "হাইড্রার ডিম্বাশয় ও শুক্রাশয় কোন সময়ে সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রীষ্মকালে",
+        "b": "বর্ষাকালে",
+        "c": "হেমন্ত ও শীতকালে",
+        "d": "বসন্ত ও গ্রীষ্মকালে"
+      },
+      "answer": "c",
+      "explanation": "গ্রীষ্মকালে হাইড্রার মুকুল সৃষ্টি হয় এবং হেমন্ত ও শীতকালে ডিম্বাশয় ও শুক্রাশয় সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 53,
+        "book_page": null,
+        "fact_no": "T-08",
+        "raw_fact": "গ্রীষ্মকালে হাইড্রার মুকুল সৃষ্টি হয়; হেমন্ত ও শীতকালে ডিম্বাশয় ও শুক্রাশয় সৃষ্টি হয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

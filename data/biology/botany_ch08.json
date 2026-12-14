@@ -1,0 +1,4852 @@
+{
+  "chapter_id": "botany_ch08",
+  "subject_id": "biology",
+  "subject_name": "জীববিজ্ঞান",
+  "paper": "উদ্ভিদবিজ্ঞান",
+  "chapter_no": 8,
+  "chapter_title": "টিস্যু ও টিস্যুতন্ত্র",
+  "reference_book": "হাসান স্যার",
+  "questions": [
+    {
+      "id": "biology_botany_ch08_01",
+      "type": "single",
+      "question": "পাতার গ্রাউন্ড টিস্যুর নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এপিথেম",
+        "b": "মেসোফিল",
+        "c": "এপিব্লেমা",
+        "d": "পেরিসাইকল"
+      },
+      "answer": "b",
+      "explanation": "পাতার গ্রাউন্ড টিস্যুকে মেসোফিল বলা হয়।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "পাতার গ্রাউন্ড টিস্যুর নাম → মেসোফিল। [MAT: 25-26]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_02",
+      "type": "single",
+      "question": "একবীজপত্রী মূলের গঠনে কোনটি অনুপস্থিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইপোডার্মিস",
+        "b": "এন্ডোডার্মিস",
+        "c": "পেরিসাইকল",
+        "d": "কর্টেক্স"
+      },
+      "answer": "a",
+      "explanation": "একবীজপত্রী উদ্ভিদের মূলের গঠনে হাইপোডার্মিস অনুপস্থিত থাকে।",
+      "exam_tags": [
+        "MAT: 25-26"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "একবীজপত্রী মূলের গঠনে অনুপস্থিত থাকে → হাইপোডার্মিস। [MAT: 25-26]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_03",
+      "type": "single",
+      "question": "কোন টিস্যুর কোষপ্রাচীরে নানা নকশা দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভাজক টিস্যু",
+        "b": "প্রারম্ভিক টিস্যু",
+        "c": "স্থায়ী টিস্যু",
+        "d": "পার্শ্বীয় ভাজক টিস্যু"
+      },
+      "answer": "c",
+      "explanation": "স্থায়ী টিস্যুর কোষপ্রাচীরে নানা ধরনের নকশা দেখা যায়।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "কোষপ্রাচীরে নানা নকশা দেখা যায় → স্থায়ী টিস্যুর জন্য। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_04",
+      "type": "single",
+      "question": "উদ্ভিদের ক্ষত নিরাময়ে কাজ করে এবং খাদ্য ও পানি পরিবহণ করে কোন টিস্যু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্ক্লেরেনকাইমা টিস্যু",
+        "b": "কোলেনকাইমা টিস্যু",
+        "c": "ভাজক টিস্যু",
+        "d": "প্যারেনকাইমা টিস্যু"
+      },
+      "answer": "d",
+      "explanation": "প্যারেনকাইমা টিস্যু উদ্ভিদের ক্ষত নিরাময়ে কাজ করে এবং খাদ্য ও পানি পরিবহণ করে।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "উদ্ভিদের ক্ষত নিরাময়ে কাজ করে [DAT: 22-23], খাদ্য ও পানি পরিবহণ করে → প্যারেনকাইমা টিস্যু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_05",
+      "type": "single",
+      "question": "মাস ভাজক টিস্যুর উদাহরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সস্য টিস্যু",
+        "b": "পাতা",
+        "c": "বর্ধিষ্ণু মূল",
+        "d": "কাণ্ডের মজ্জা রশ্মি"
+      },
+      "answer": "a",
+      "explanation": "সস্য টিস্যু মাস ভাজক টিস্যুর একটি উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "মাস ভাজক টিস্যুর উদাহরণ → সস্য টিস্যু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_06",
+      "type": "single",
+      "question": "নিচের কোনটি সেকেন্ডারি ভাজক টিস্যু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটোডার্ম",
+        "b": "প্রোক্যাম্বিয়াম",
+        "c": "কর্ক ক্যাম্বিয়াম",
+        "d": "গ্রাউন্ড মেরিস্টেম"
+      },
+      "answer": "c",
+      "explanation": "কর্ক ক্যাম্বিয়াম হলো সেকেন্ডারি ভাজক টিস্যু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "সেকেন্ডারি ভাজক টিস্যু → কর্ক ক্যাম্বিয়াম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_07",
+      "type": "single",
+      "question": "কোন ভাজক টিস্যুর কারণে উদ্ভিদের পাতার আয়তন বৃদ্ধি পায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রিব ভাজক টিস্যু",
+        "b": "প্লেট ভাজক টিস্যু",
+        "c": "মাস ভাজক টিস্যু",
+        "d": "শীর্ষস্থ ভাজক টিস্যু"
+      },
+      "answer": "b",
+      "explanation": "প্লেট ভাজক টিস্যুর কারণে উদ্ভিদের পাতার আয়তন বৃদ্ধি পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "উদ্ভিদের পাতার আয়তন বৃদ্ধি পায় → প্লেট ভাজক টিস্যুর কারণে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_08",
+      "type": "single",
+      "question": "উদ্ভিদদেহের টিস্যুকে প্রধানত কয় ভাগে ভাগ করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ ভাগে",
+        "b": "৩ ভাগে",
+        "c": "৪ ভাগে",
+        "d": "৫ ভাগে"
+      },
+      "answer": "a",
+      "explanation": "উদ্ভিদদেহের টিস্যুকে প্রধানত ২ ভাগে ভাগ করা হয় (ভাজক টিস্যু ও স্থায়ী টিস্যু)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "উদ্ভিদদেহের টিস্যুকে প্রধানত ভাগ করা হয় → ২ ভাগে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_09",
+      "type": "multiple_completion",
+      "question": "ক্ষরণকারী টিস্যুর অন্তর্গত হলো—",
+      "statements": [
+        "i. তরুক্ষীর টিস্যু",
+        "ii. গ্রন্থি টিস্যু",
+        "iii. প্যারেনকাইমা টিস্যু"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "তরুক্ষীর টিস্যু ও গ্রন্থি টিস্যু হলো ক্ষরণকারী টিস্যু; প্যারেনকাইমা সরল স্থায়ী টিস্যু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "ক্ষরণকারী টিস্যু → তরুক্ষীর টিস্যু, গ্রন্থি টিস্যু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_10",
+      "type": "multiple_completion",
+      "question": "ক্ষরণকারী টিস্যু কর্তৃক নিঃসৃত হয়—",
+      "statements": [
+        "i. রেজিন",
+        "ii. গদ ও আঠা",
+        "iii. উদ্বায়ী তেল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ক্ষরণকারী টিস্যু থেকে রেজিন, গদ, আঠা ও উদ্বায়ী তেল নিঃসৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "ক্ষরণকারী টিস্যু কর্তৃক নিঃসৃত হয় → রেজিন, গদ, আঠা, উদ্বায়ী তেল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_11",
+      "type": "single",
+      "question": "কোন টিস্যুর বিভাজনের মাধ্যমে উদ্ভিদ দৈর্ঘ্যে বৃদ্ধি পায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পার্শ্বীয় ভাজক টিস্যু",
+        "b": "প্লেট ভাজক টিস্যু",
+        "c": "শীর্ষস্থ ভাজক টিস্যু",
+        "d": "সেকেন্ডারি ভাজক টিস্যু"
+      },
+      "answer": "c",
+      "explanation": "শীর্ষস্থ ভাজক টিস্যুর বিভাজনের মাধ্যমে উদ্ভিদ দৈর্ঘ্যে বৃদ্ধি পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "যে টিস্যুর বিভাজনের মাধ্যমে উদ্ভিদ দৈর্ঘ্যে বৃদ্ধি পায় → শীর্ষস্থ ভাজক টিস্যু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_12",
+      "type": "single",
+      "question": "কোন ভাজক টিস্যুটি উদ্ভিদের ভ্রূণাবস্থায়ই উৎপত্তি লাভ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেকেন্ডারি ভাজক টিস্যু",
+        "b": "পার্শ্বীয় ভাজক টিস্যু",
+        "c": "কর্ক ক্যাম্বিয়াম",
+        "d": "প্রাইমারি ভাজক টিস্যু"
+      },
+      "answer": "d",
+      "explanation": "প্রাইমারি ভাজক টিস্যু উদ্ভিদের ভ্রূণাবস্থায়ই উৎপত্তি লাভ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "যে ভাজক টিস্যুটি উদ্ভিদের ভ্রূণাবস্থায়ই উৎপত্তি লাভ করে → প্রাইমারি ভাজক টিস্যু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_13",
+      "type": "single",
+      "question": "প্রাথমিক ভাজক টিস্যুর সৃষ্টি হয় কোনটি থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটোডার্ম",
+        "b": "প্রোমেরিস্টেম",
+        "c": "প্রোক্যাম্বিয়াম",
+        "d": "পেরিসাইকল"
+      },
+      "answer": "b",
+      "explanation": "প্রোমেরিস্টেম থেকে প্রাথমিক ভাজক টিস্যুর সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "প্রাথমিক ভাজক টিস্যুর সৃষ্টি হয় → প্রোমেরিস্টেম থেকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_14",
+      "type": "single",
+      "question": "উদ্ভিদের এপিডার্মিস ও এপিব্লেমা গঠন করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটোডার্ম",
+        "b": "প্রোক্যাম্বিয়াম",
+        "c": "গ্রাউন্ড মেরিস্টেম",
+        "d": "কর্ক ক্যাম্বিয়াম"
+      },
+      "answer": "a",
+      "explanation": "প্রোটোডার্ম উদ্ভিদের এপিডার্মিস ও এপিব্লেমা গঠন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "উদ্ভিদের এপিডার্মিস ও এপিব্লেমা গঠন করে → প্রোটোডার্ম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_15",
+      "type": "single",
+      "question": "মূল ও কাণ্ডের শীর্ষে কোন ভাজক টিস্যু থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেকেন্ডারি ভাজক টিস্যু",
+        "b": "প্রারম্ভিক ভাজক টিস্যু",
+        "c": "প্রাইমারি ভাজক টিস্যু",
+        "d": "পার্শ্বীয় ভাজক টিস্যু"
+      },
+      "answer": "c",
+      "explanation": "মূল ও কাণ্ডের শীর্ষে প্রাইমারি ভাজক টিস্যু থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "মূল ও কাণ্ডের শীর্ষে যে ভাজক টিস্যু থাকে তা হলো → প্রাইমারি ভাজক টিস্যু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_16",
+      "type": "single",
+      "question": "দুটি স্থায়ী টিস্যুর মাঝখানে অবস্থিত ভাজক টিস্যুকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শীর্ষস্থ ভাজক টিস্যু",
+        "b": "পার্শ্বীয় ভাজক টিস্যু",
+        "c": "মাস ভাজক টিস্যু",
+        "d": "ইন্টারক্যালারি ভাজক টিস্যু"
+      },
+      "answer": "d",
+      "explanation": "দুটি স্থায়ী টিস্যুর মাঝখানে অবস্থিত ভাজক টিস্যুকে ইন্টারক্যালারি ভাজক টিস্যু বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "দুটি স্থায়ী টিস্যুর মাঝখানে অবস্থিত ভাজক টিস্যু → ইন্টারক্যালারি ভাজক টিস্যু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_17",
+      "type": "single",
+      "question": "কোন টিস্যু হতে পৃথক হয়ে Intercalary meristem সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পার্শ্বীয় ভাজক টিস্যু",
+        "b": "শীর্ষস্থ ভাজক টিস্যু",
+        "c": "সেকেন্ডারি ভাজক টিস্যু",
+        "d": "প্লেট ভাজক টিস্যু"
+      },
+      "answer": "b",
+      "explanation": "শীর্ষস্থ ভাজক টিস্যু হতে পৃথক হয়ে Intercalary meristem সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "যে টিস্যু হতে পৃথক হয়ে Intercalary meristem সৃষ্টি হয় → শীর্ষস্থ ভাজক টিস্যু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_18",
+      "type": "multiple_completion",
+      "question": "উৎপত্তি অনুসারে ভাজক টিস্যুর প্রকারভেদ হলো—",
+      "statements": [
+        "i. প্রারম্ভিক ভাজক টিস্যু",
+        "ii. পার্শ্বীয় ভাজক টিস্যু",
+        "iii. সেকেন্ডারি ভাজক টিস্যু"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "উৎপত্তি অনুসারে ভাজক টিস্যু তিন প্রকার: প্রারম্ভিক, প্রাইমারি ও সেকেন্ডারি ভাজক টিস্যু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "উৎপত্তি অনুসারে ভাজক টিস্যুর প্রকার ভেদ হলো → প্রারম্ভিক, প্রাইমারি ও সেকেন্ডারি ভাজক টিস্যু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_19",
+      "type": "single",
+      "question": "কোন টিস্যুর বিভাজনের কারণে উদ্ভিদের সেকেন্ডারি বৃদ্ধি ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পার্শ্বীয় ভাজক টিস্যু",
+        "b": "শীর্ষস্থ ভাজক টিস্যু",
+        "c": "ইন্টারক্যালারি ভাজক টিস্যু",
+        "d": "রিব ভাজক টিস্যু"
+      },
+      "answer": "a",
+      "explanation": "পার্শ্বীয় ভাজক টিস্যুর বিভাজনের কারণে উদ্ভিদের সেকেন্ডারি বৃদ্ধি ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "যে টিস্যুর বিভাজনের কারণে উদ্ভিদের সেকেন্ডারি বৃদ্ধি ঘটে → পার্শ্বীয় ভাজক টিস্যু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_20",
+      "type": "single",
+      "question": "উদ্ভিদদেহের কর্টেক্স, মজ্জা ও মজ্জা রশ্মি সৃষ্টি করে কোন টিস্যু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটোডার্ম",
+        "b": "প্রোক্যাম্বিয়াম",
+        "c": "গ্রাউন্ড মেরিস্টেম",
+        "d": "প্রোমেরিস্টেম"
+      },
+      "answer": "c",
+      "explanation": "গ্রাউন্ড মেরিস্টেম উদ্ভিদদেহের কর্টেক্স, মজ্জা ও মজ্জা রশ্মি সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "উদ্ভিদদেহের কর্টেক্স, মজ্জা, মজ্জা রশ্মি সৃষ্টিকারী টিস্যু → গ্রাউন্ড মেরিস্টেম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_21",
+      "type": "multiple_completion",
+      "question": "কাজ অনুযায়ী ভাজক টিস্যুর প্রকারভেদ হলো—",
+      "statements": [
+        "i. প্রোক্যাম্বিয়াম",
+        "ii. প্রোটোডার্ম",
+        "iii. গ্রাউন্ড মেরিস্টেম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "কাজ অনুযায়ী ভাজক টিস্যু তিন প্রকার: প্রোক্যাম্বিয়াম, প্রোটোডার্ম ও গ্রাউন্ড মেরিস্টেম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "কাজ অনুযায়ী ভাজক টিস্যুর প্রকার → প্রোক্যাম্বিয়াম, প্রোটোডার্ম, গ্রাউন্ড মেরিস্টেম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_22",
+      "type": "single",
+      "question": "'লুক্কায়িত পত্ররন্ধ্র' পাওয়া যায় কোন উদ্ভিদে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বট",
+        "b": "করবী",
+        "c": "কচু",
+        "d": "টমেটো"
+      },
+      "answer": "b",
+      "explanation": "করবী উদ্ভিদে লুক্কায়িত পত্ররন্ধ্র পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "'লুক্কায়িত পত্ররন্ধ্র' পাওয়া যায় → করবী তে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_23",
+      "type": "single",
+      "question": "এপিথেম কোথায় দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এন্ডোডার্মিসে",
+        "b": "পেরিসাইকলে",
+        "c": "কর্টেক্সে",
+        "d": "হাইডাথোডে"
+      },
+      "answer": "d",
+      "explanation": "হাইডাথোডে এপিথেম দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "এপিথেম দেখা যায় → হাইডাথোড-এ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_24",
+      "type": "single",
+      "question": "নিচের কোনটিতে রক্ষীকোষের উপস্থিতি লক্ষ্য করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পানি পত্ররন্ধ্রে",
+        "b": "মূলরোমে",
+        "c": "কোলেটার্সে",
+        "d": "শল্কে"
+      },
+      "answer": "a",
+      "explanation": "পানি পত্ররন্ধ্রে রক্ষীকোষের উপস্থিতি লক্ষ্য করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "রক্ষীকোষের উপস্থিতি লক্ষ্য করা যায় → পানি পত্ররন্ধ্রে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_25",
+      "type": "single",
+      "question": "যে পত্ররন্ধ্রের চতুর্দিকের সহকারী কোষগুলো সাধারণ ত্বকীয় কোষের ন্যায় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Anisocytic",
+        "b": "Diacytic",
+        "c": "Anomocytic",
+        "d": "Paracytic"
+      },
+      "answer": "c",
+      "explanation": "যে পত্ররন্ধ্রের চতুর্দিকের সহকারী কোষগুলো সাধারণ ত্বকীয় কোষের ন্যায় তাকে Anomocytic পত্ররন্ধ্র বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "যে পত্ররন্ধ্রের চতুর্দিকের সহকারী কোষগুলো সাধারণ ত্বকীয় কোষের ন্যায় তাকে বলে → Anomocytic.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_26",
+      "type": "single",
+      "question": "উদ্ভিদের কাণ্ডের পরিধি বৃদ্ধির জন্য দায়ী কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটোডার্ম",
+        "b": "ক্যাম্বিয়াম",
+        "c": "এপিথেম",
+        "d": "মেসোফিল"
+      },
+      "answer": "b",
+      "explanation": "উদ্ভিদের কাণ্ডের পরিধি বৃদ্ধির জন্য ক্যাম্বিয়াম দায়ী।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "উদ্ভিদের কাণ্ডের পরিধি বৃদ্ধির জন্য দায়ী → ক্যাম্বিয়াম। [DAT: 21-22]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_27",
+      "type": "multiple_completion",
+      "question": "প্রোক্যাম্বিয়াম থেকে সৃষ্টি হয়—",
+      "statements": [
+        "i. এপিডার্মিস",
+        "ii. জাইলেম",
+        "iii. ফ্লোয়েম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "প্রোক্যাম্বিয়াম থেকে ক্যাম্বিয়াম, জাইলেম ও ফ্লোয়েম সৃষ্টি হয়; এপিডার্মিস সৃষ্টি হয় প্রোটোডার্ম থেকে।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "প্রোক্যাম্বিয়াম থেকে সৃষ্টি হয় → ক্যাম্বিয়াম, জাইলেম, ফ্লোয়েম। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_28",
+      "type": "single",
+      "question": "ইন্টারফ্যাসিকুলার ক্যাম্বিয়াম কোন ধরনের ভাজক টিস্যু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রারম্ভিক",
+        "b": "প্রাইমারি",
+        "c": "শীর্ষস্থ",
+        "d": "সেকেন্ডারি"
+      },
+      "answer": "d",
+      "explanation": "ইন্টারফ্যাসিকুলার ক্যাম্বিয়াম হলো সেকেন্ডারি ভাজক টিস্যু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "ইন্টারফ্যাসিকুলার ক্যাম্বিয়াম যে ধরনের ভাজক টিস্যু → সেকেন্ডারি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_29",
+      "type": "single",
+      "question": "যে ভাজক টিস্যু বিভাজিত হয়ে উদ্ভিদের ত্বক সৃষ্টি করে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটোডার্ম",
+        "b": "প্রোক্যাম্বিয়াম",
+        "c": "গ্রাউন্ড মেরিস্টেম",
+        "d": "প্রোমেরিস্টেম"
+      },
+      "answer": "a",
+      "explanation": "যে ভাজক টিস্যু বিভাজিত হয়ে উদ্ভিদের ত্বক সৃষ্টি করে তাকে প্রোটোডার্ম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "যে ভাজক টিস্যু বিভাজিত হয়ে উদ্ভিদের ত্বক সৃষ্টি করে তাকে বলে → প্রোটোডার্ম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_30",
+      "type": "multiple_completion",
+      "question": "রিব ভাজক টিস্যুর উদাহরণ হলো—",
+      "statements": [
+        "i. কাণ্ডের মজ্জা রশ্মি",
+        "ii. পাতা",
+        "iii. বর্ধিষ্ণু মূল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "কাণ্ডের মজ্জা রশ্মি ও বর্ধিষ্ণু মূল রিব ভাজক টিস্যুর উদাহরণ; পাতা প্লেট ভাজক টিস্যুর উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "রিব ভাজক টিস্যুর উদাহরণ → কাণ্ডের মজ্জা রশ্মি, বর্ধিষ্ণু মূল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_31",
+      "type": "multiple_completion",
+      "question": "প্লেট ভাজক টিস্যুর উদাহরণ হলো—",
+      "statements": [
+        "i. বর্ধিষ্ণু বহিঃত্বক",
+        "ii. পাতা",
+        "iii. সস্য টিস্যু"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "বর্ধিষ্ণু বহিঃত্বক ও পাতা প্লেট ভাজক টিস্যুর উদাহরণ; সস্য টিস্যু মাস ভাজক টিস্যুর উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "প্লেট ভাজক টিস্যুর উদাহরণ → বর্ধিষ্ণু বহিঃত্বক, পাতা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_32",
+      "type": "single",
+      "question": "কোন ভাজক টিস্যুর কারণে উদ্ভিদের আয়তন বৃদ্ধি পায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রিব ভাজক টিস্যু",
+        "b": "মাস ভাজক টিস্যু",
+        "c": "প্লেট ভাজক টিস্যু",
+        "d": "ইন্টারক্যালারি ভাজক টিস্যু"
+      },
+      "answer": "c",
+      "explanation": "প্লেট ভাজক টিস্যুর কারণে উদ্ভিদের আয়তন বৃদ্ধি পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "যে ভাজক টিস্যুর কারণে উদ্ভিদের আয়তন বৃদ্ধি পায় → প্লেট ভাজক টিস্যু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_33",
+      "type": "multiple_completion",
+      "question": "মাস ভাজক টিস্যুর উদাহরণ হলো—",
+      "statements": [
+        "i. বর্ধনশীল ভ্রূণ",
+        "ii. রেণুথলি",
+        "iii. কর্টেক্স"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মজ্জা, বর্ধনশীল ভ্রূণ, রেণুথলি, সস্য টিস্যু ও কর্টেক্স মাস ভাজক টিস্যুর উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "মাস ভাজক টিস্যুর উদাহরণ → মজ্জা, বর্ধনশীল ভ্রূণ, রেণুথলি, সস্য টিস্যু, কর্টেক্স।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_34",
+      "type": "single",
+      "question": "উদ্ভিদের দৈর্ঘ্য বৃদ্ধির জন্য নিয়ামক টিস্যু কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থায়ী টিস্যু",
+        "b": "ভাজক টিস্যু",
+        "c": "ক্ষরণকারী টিস্যু",
+        "d": "জটিল টিস্যু"
+      },
+      "answer": "b",
+      "explanation": "ভাজক টিস্যু উদ্ভিদের দৈর্ঘ্য বৃদ্ধির জন্য নিয়ামক টিস্যু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "উদ্ভিদের দৈর্ঘ্য বৃদ্ধির জন্য নিয়ামক টিস্যু → ভাজক টিস্যু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_35",
+      "type": "single",
+      "question": "কোষ বিভাজন অনুসারে ভাজক টিস্যু কত প্রকার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ প্রকার",
+        "b": "৪ প্রকার",
+        "c": "৩ প্রকার",
+        "d": "৫ প্রকার"
+      },
+      "answer": "c",
+      "explanation": "কোষ বিভাজন অনুসারে ভাজক টিস্যু ৩ প্রকার (মাস, প্লেট ও রিব ভাজক টিস্যু)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "কোষ বিভাজন অনুসারে ভাজক টিস্যু → ৩ প্রকার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_36",
+      "type": "single",
+      "question": "যে ভাজক টিস্যুর কোষগুলো একতলে বিভাজিত হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রিব ভাজক টিস্যু",
+        "b": "প্লেট ভাজক টিস্যু",
+        "c": "মাস ভাজক টিস্যু",
+        "d": "পার্শ্বীয় ভাজক টিস্যু"
+      },
+      "answer": "a",
+      "explanation": "যে ভাজক টিস্যুর কোষগুলো একতলে বিভাজিত হয় তাকে রিব ভাজক টিস্যু বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "যে ভাজক টিস্যু কোষগুলো একতলে বিভাজিত হয় তাকে বলে → রিব।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_37",
+      "type": "single",
+      "question": "অপরিণত কোষ দ্বারা গঠিত টিস্যু কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থায়ী টিস্যু",
+        "b": "সরল টিস্যু",
+        "c": "জটিল টিস্যু",
+        "d": "ভাজক টিস্যু"
+      },
+      "answer": "d",
+      "explanation": "ভাজক টিস্যু অপরিণত কোষ দ্বারা গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "অপরিণত কোষ দ্বারা গঠিত → ভাজক টিস্যু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_38",
+      "type": "single",
+      "question": "বিশেষ ধরনের বহুকোষী ট্রাইকোম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মূলরোম",
+        "b": "কোলেটার্স",
+        "c": "এপিথেম",
+        "d": "বুলিফর্ম কোষ"
+      },
+      "answer": "b",
+      "explanation": "কোলেটার্স হলো বিশেষ ধরনের বহুকোষী ট্রাইকোম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "বিশেষ ধরনের বহুকোষী ট্রাইকোম → কোলেটার্স।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_39",
+      "type": "single",
+      "question": "অসংখ্য ক্লোরোপ্লাস্ট থাকে কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাতার প্যালিসেড প্যারেনকাইমাতে",
+        "b": "মূলের এপিব্লেমাতে",
+        "c": "কাণ্ডের এন্ডোডার্মিসে",
+        "d": "ভাস্কুলার বান্ডলের পেরিসাইকলে"
+      },
+      "answer": "a",
+      "explanation": "পাতার প্যালিসেড প্যারেনকাইমাতে অসংখ্য ক্লোরোপ্লাস্ট থাকে।",
+      "exam_tags": [
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "অসংখ্য ক্লোরোপ্লাস্ট থাকে → পাতার প্যালিসেড প্যারেনকাইমাতে। [DAT: 10-11]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_40",
+      "type": "single",
+      "question": "ক্যাসপেরিয়ান স্ট্রিপ কোথায় বিদ্যমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এপিডার্মিসে",
+        "b": "হাইপোডার্মিসে",
+        "c": "এন্ডোডার্মিসে",
+        "d": "পেরিসাইকলে"
+      },
+      "answer": "c",
+      "explanation": "ক্যাসপেরিয়ান স্ট্রিপ এন্ডোডার্মিসে বিদ্যমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "ক্যাসপেরিয়ান স্ট্রিপ বিদ্যমান → এন্ডোডার্মিসে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_41",
+      "type": "single",
+      "question": "গ্রাউন্ড টিস্যুতন্ত্র সাধারণত কোন টিস্যু দিয়ে গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাইলেম টিস্যু",
+        "b": "ফ্লোয়েম টিস্যু",
+        "c": "ক্ষরণকারী টিস্যু",
+        "d": "প্যারেনকাইমা টিস্যু"
+      },
+      "answer": "d",
+      "explanation": "গ্রাউন্ড টিস্যুতন্ত্র সাধারণত প্যারেনকাইমা টিস্যু দিয়ে গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "গ্রাউন্ড টিস্যুতন্ত্র সাধারণত গঠিত → প্যারেনকাইমা টিস্যু দিয়ে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_42",
+      "type": "single",
+      "question": "গ্রাউন্ড টিস্যুতন্ত্রের উৎপত্তি হয় কোন ভাজক টিস্যু থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটোডার্ম",
+        "b": "পেরিব্লেম",
+        "c": "প্রোক্যাম্বিয়াম",
+        "d": "কর্ক ক্যাম্বিয়াম"
+      },
+      "answer": "b",
+      "explanation": "পেরিব্লেম ভাজক টিস্যু থেকে গ্রাউন্ড টিস্যুতন্ত্রের উৎপত্তি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "গ্রাউন্ড টিস্যুতন্ত্রের উৎপত্তি হয় → পেরিব্লেম ভাজক টিস্যু থেকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_43",
+      "type": "multiple_completion",
+      "question": "সরল টিস্যুর উদাহরণ হলো—",
+      "statements": [
+        "i. প্যারেনকাইমা",
+        "ii. কোলেনকাইমা",
+        "iii. জাইলেম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "প্যারেনকাইমা, কোলেনকাইমা ও স্ক্লেরেনকাইমা সরল টিস্যুর উদাহরণ; জাইলেম জটিল টিস্যু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "সরল টিস্যুর উদাহরণ → প্যারেনকাইমা, কোলেনকাইমা, স্ক্লেরেনকাইমা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_44",
+      "type": "multiple_completion",
+      "question": "জটিল টিস্যুর উদাহরণ হলো—",
+      "statements": [
+        "i. প্যারেনকাইমা",
+        "ii. ফ্লোয়েম",
+        "iii. জাইলেম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ফ্লোয়েম ও জাইলেম হলো জটিল টিস্যুর উদাহরণ; প্যারেনকাইমা সরল টিস্যু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "জটিল টিস্যুর উদাহরণ → ফ্লোয়েম, জাইলেম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_45",
+      "type": "single",
+      "question": "জটিল টিস্যুর ক্ষেত্রে নিচের কোনটি প্রযোজ্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমসত্ত্ব প্রকৃতির",
+        "b": "অসমসত্ত্ব প্রকৃতির",
+        "c": "অপরিণত কোষে গঠিত",
+        "d": "একই ধরনের কোষে গঠিত"
+      },
+      "answer": "b",
+      "explanation": "জটিল টিস্যু অসমসত্ত্ব প্রকৃতির হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "জটিল টিস্যুর ক্ষেত্রে প্রযোজ্য → অসমসত্ত্ব প্রকৃতির।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_46",
+      "type": "single",
+      "question": "কাণ্ড ও পাতার বহিরাবরণকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এপিডার্মিস",
+        "b": "এপিব্লেমা",
+        "c": "এন্ডোডার্মিস",
+        "d": "হাইপোডার্মিস"
+      },
+      "answer": "a",
+      "explanation": "কাণ্ড ও পাতার বহিরাবরণকে এপিডার্মিস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "কাণ্ড ও পাতার বহিরাবরণকে বলে → এপিডার্মিস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_47",
+      "type": "single",
+      "question": "ত্বকীয় টিস্যুতন্ত্রের উৎপত্তি হয় কোনটি থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেরিব্লেম ভাজক টিস্যু",
+        "b": "সেকেন্ডারি ভাজক টিস্যু",
+        "c": "পার্শ্বীয় ভাজক টিস্যু",
+        "d": "প্রাথমিক শীর্ষক ভাজক টিস্যু"
+      },
+      "answer": "d",
+      "explanation": "ত্বকীয় টিস্যুতন্ত্রের উৎপত্তি হয় প্রাথমিক শীর্ষক ভাজক টিস্যু থেকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "ত্বকীয় টিস্যুতন্ত্রের উৎপত্তি → প্রাথমিক শীর্ষক ভাজক টিস্যু থেকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_48",
+      "type": "single",
+      "question": "উদ্ভিদের এপিডার্মিস সাধারণত কোন কোষ দ্বারা গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোলেনকাইমা",
+        "b": "স্ক্লেরেনকাইমা",
+        "c": "প্যারেনকাইমা",
+        "d": "ট্রাকিড"
+      },
+      "answer": "c",
+      "explanation": "উদ্ভিদের এপিডার্মিস সাধারণত প্যারেনকাইমা কোষ দ্বারা গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "উদ্ভিদের এপিডার্মিস সাধারণত যে কোষ দ্বারা গঠিত → প্যারেনকাইমা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_49",
+      "type": "multiple_completion",
+      "question": "এপিডার্মিস একাধিক সারি কোষে গঠিত হয়—",
+      "statements": [
+        "i. বট উদ্ভিদে",
+        "ii. অশ্বত্থ উদ্ভিদে",
+        "iii. পাকুর উদ্ভিদে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "বট, অশ্বত্থ ও পাকুর উদ্ভিদের এপিডার্মিস একাধিক সারি কোষে গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "এপিডার্মিস একাধিক সারি কোষে গঠিত → বট, অশ্বত্থ, পাকুর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_50",
+      "type": "single",
+      "question": "এপিব্লেমার কোষ থেকে উৎপন্ন এককোষী রোম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোলেটার্স",
+        "b": "মূলরোম",
+        "c": "শল্ক",
+        "d": "দংশক রোম"
+      },
+      "answer": "b",
+      "explanation": "এপিব্লেমার কোষ থেকে উৎপন্ন এককোষী রোমকে মূলরোম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "এপিব্লেমার কোষ থেকে উৎপন্ন এককোষী রোম → মূলরোম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_51",
+      "type": "single",
+      "question": "কোন অংশের ত্বকে কিউটিকল অনুপস্থিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মূলের ত্বকে",
+        "b": "কাণ্ডের ত্বকে",
+        "c": "পাতার ঊর্ধ্বত্বকে",
+        "d": "পাতার নিম্নত্বকে"
+      },
+      "answer": "a",
+      "explanation": "মূলের ত্বকে কিউটিকল অনুপস্থিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "ত্বকে কিউটিকল অনুপস্থিত থাকে → মূল এর ত্বকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_52",
+      "type": "multiple_completion",
+      "question": "এপিডার্মিস হতে উদগত উপাঙ্গ হলো—",
+      "statements": [
+        "i. শল্ক",
+        "ii. ক্যাসপেরিয়ান স্ট্রিপ",
+        "iii. কোলেটার্স"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "রোম বা ট্রাইকোম, শল্ক, কোলেটার্স, পানিথলি ও দংশক রোম এপিডার্মিস হতে উদগত উপাঙ্গ; ক্যাসপেরিয়ান স্ট্রিপ এন্ডোডার্মিসে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "এপিডার্মিস হতে উদগত উপাঙ্গ → রোম বা ট্রাইকোম, শল্ক, কোলেটার্স, পানিথলি, দংশক রোম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_53",
+      "type": "multiple_completion",
+      "question": "ত্বকীয় টিস্যুতন্ত্রের অংশ হলো—",
+      "statements": [
+        "i. এপিডার্মিস",
+        "ii. এপিডার্মাল উপবৃদ্ধি",
+        "iii. এপিডার্মাল রন্ধ্র"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "এপিডার্মিস, এপিডার্মাল উপবৃদ্ধি ও এপিডার্মাল রন্ধ্র হলো ত্বকীয় টিস্যুতন্ত্রের অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "ত্বকীয় টিস্যুতন্ত্রের অংশ → এপিডার্মিস, এপিডার্মাল উপবৃদ্ধি, এপিডার্মাল রন্ধ্র।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_54",
+      "type": "single",
+      "question": "বিশেষ ধরনের পানি ধারক এবং প্রশস্ত ট্রাইকোম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোলেটার্স",
+        "b": "শল্ক",
+        "c": "Bladder",
+        "d": "মূলরোম"
+      },
+      "answer": "c",
+      "explanation": "Bladder বা পানিথলি হলো বিশেষ ধরনের পানি ধারক এবং প্রশস্ত ট্রাইকোম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "বিশেষ ধরনের পানি ধারক এবং প্রশস্ত ট্রাইকোম → Bladder.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_55",
+      "type": "single",
+      "question": "স্টোম্যাটার নিচে অবস্থিত বায়ুকুঠুরিকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এপিথেম",
+        "b": "হাইডাথোড",
+        "c": "পানিথলি",
+        "d": "শ্বাসকুঠুরি"
+      },
+      "answer": "d",
+      "explanation": "স্টোম্যাটার নিচে অবস্থিত বায়ুকুঠুরিকে শ্বাসকুঠুরি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "স্টোম্যাটার নিচে অবস্থিত বায়ুকুঠুরি → শ্বাসকুঠুরি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_56",
+      "type": "single",
+      "question": "পত্ররন্ধ্র খোলা ও বন্ধকরণ নিয়ন্ত্রিত হয় কোন কোষ দ্বারা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রক্ষীকোষ",
+        "b": "সঙ্গীকোষ",
+        "c": "পারণকোষ",
+        "d": "বুলিফর্ম কোষ"
+      },
+      "answer": "a",
+      "explanation": "পত্ররন্ধ্র খোলা ও বন্ধকরণ রক্ষীকোষ দ্বারা নিয়ন্ত্রিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "পত্ররন্ধ্র খোলা ও বন্ধকরণ নিয়ন্ত্রিত হয় → রক্ষীকোষ দ্বারা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_57",
+      "type": "single",
+      "question": "রক্ষীকোষের আকৃতি কেমন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গোলাকার",
+        "b": "অর্ধচন্দ্রাকৃতি",
+        "c": "বহুভুজাকার",
+        "d": "আয়তাকার"
+      },
+      "answer": "b",
+      "explanation": "রক্ষীকোষের আকৃতি অর্ধচন্দ্রাকৃতি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "রক্ষীকোষের আকৃতি হলো → অর্ধচন্দ্রাকৃতি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_58",
+      "type": "multiple_completion",
+      "question": "যেসব উদ্ভিদের পাতায় লিগনিন জমা হতে দেখা যায়—",
+      "statements": [
+        "i. Cycas",
+        "ii. Pinus",
+        "iii. বট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Cycas, Pinus ও ঘাসজাতীয় উদ্ভিদের পাতায় লিগনিন জমা হতে দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "যেসব উদ্ভিদের পাতায় লিগনিন জমা হতে দেখা যায় → Cycas, Pinus, ঘাসজাতীয় উদ্ভিদ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_59",
+      "type": "single",
+      "question": "হাইডাথোডের প্যারেনকাইমা টিস্যু কী নামে পরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেসোফিল",
+        "b": "এপিব্লেমা",
+        "c": "পেরিসাইকল",
+        "d": "এপিথেম"
+      },
+      "answer": "d",
+      "explanation": "হাইডাথোডের প্যারেনকাইমা টিস্যু এপিথেম নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "হাইডাথোডের প্যারেনকাইমা টিস্যু যে নামে পরিচিত → এপিথেম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_60",
+      "type": "multiple_completion",
+      "question": "এপিডার্মাল উপাঙ্গের কাজ হলো—",
+      "statements": [
+        "i. খনিজ লবণ শোষণ",
+        "ii. প্রস্বেদন হ্রাস করা",
+        "iii. ফল ও বীজ বিস্তারে সাহায্য করা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "খনিজ লবণ শোষণ, প্রস্বেদন হ্রাস করা এবং ফল ও বীজ বিস্তারে সাহায্য করা এপিডার্মাল উপাঙ্গের কাজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "এপিডার্মাল উপাঙ্গের কাজ → খনিজ লবণ শোষণ, প্রস্বেদন হ্রাস করে, ফল ও বীজ বিস্তারে সাহায্য করে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_61",
+      "type": "multiple_completion",
+      "question": "হাইডাথোড উপস্থিত থাকে—",
+      "statements": [
+        "i. বট উদ্ভিদে",
+        "ii. কচু উদ্ভিদে",
+        "iii. টমেটো উদ্ভিদে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ঘাস, কচু ও টমেটো উদ্ভিদে হাইডাথোড উপস্থিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "হাইডাথোড উপস্থিত → ঘাস, কচু, টমেটোতে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_62",
+      "type": "single",
+      "question": "হাইডাথোড উদ্ভিদের কোন অংশে থাকতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মূলের শীর্ষে",
+        "b": "পাতার কিনারায়",
+        "c": "কাণ্ডের কেন্দ্রে",
+        "d": "কর্টেক্সের নিচে"
+      },
+      "answer": "b",
+      "explanation": "হাইডাথোড পাতার কিনারায় থাকতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "হাইডাথোড থাকতে পারে → পাতার কিনারায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_63",
+      "type": "single",
+      "question": "স্টিলির কেন্দ্রে ভাস্কুলার বান্ডল ব্যতীত অবশিষ্ট অংশকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্টেক্স",
+        "b": "পেরিসাইকল",
+        "c": "পিথ/মেডুলা",
+        "d": "এন্ডোডার্মিস"
+      },
+      "answer": "c",
+      "explanation": "স্টিলির কেন্দ্রে ভাস্কুলার বান্ডল ব্যতীত অবশিষ্ট অংশকে পিথ বা মেডুলা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "স্টিলির কেন্দ্রে ভাস্কুলার বান্ডল ব্যতীত অবশিষ্ট অংশ বলে → পিথ/মেডুলা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_64",
+      "type": "multiple_completion",
+      "question": "গ্রাউন্ড টিস্যুতন্ত্রের অংশ হলো—",
+      "statements": [
+        "i. অধঃত্বক",
+        "ii. এপিডার্মিস",
+        "iii. পরিচক্র"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "মজ্জা, অধঃত্বক, অন্তঃত্বক ও পরিচক্র গ্রাউন্ড টিস্যুতন্ত্রের অংশ; এপিডার্মিস ত্বকীয় টিস্যুতন্ত্রের অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 23,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "গ্রাউন্ড টিস্যুতন্ত্রের অংশ → মজ্জা, অধঃত্বক, অন্তঃত্বক, পরিচক্র।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_65",
+      "type": "single",
+      "question": "গ্রাউন্ড মেরিস্টেম কলা বিভাজিত হয়ে নিচের কোনটি সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মজ্জা",
+        "b": "এপিডার্মিস",
+        "c": "জাইলেম",
+        "d": "ফ্লোয়েম"
+      },
+      "answer": "a",
+      "explanation": "গ্রাউন্ড মেরিস্টেম কলা বিভাজিত হয়ে মজ্জা সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "গ্রাউন্ড মেরিস্টেম কলা বিভাজিত হয়ে সৃষ্টি হয় → মজ্জা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_66",
+      "type": "single",
+      "question": "পেরিসাইকল স্তর হতে আরম্ভ করে ভাস্কুলার বান্ডলসহ কেন্দ্র পর্যন্ত অংশকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্টেক্স",
+        "b": "অন্তঃত্বক",
+        "c": "বহিঃস্টিলীয় অঞ্চল",
+        "d": "স্টিলি"
+      },
+      "answer": "d",
+      "explanation": "পেরিসাইকল স্তর হতে আরম্ভ করে ভাস্কুলার বান্ডলসহ কেন্দ্র পর্যন্ত অংশকে স্টিলি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "পেরিসাইকল স্তর হতে আরম্ভ করে ভাস্কুলার বান্ডলসহ কেন্দ্র পর্যন্ত অংশকে বলে → স্টিলি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_67",
+      "type": "multiple_completion",
+      "question": "বহিঃস্টিলীয় অঞ্চলের অন্তর্গত হলো—",
+      "statements": [
+        "i. মজ্জা",
+        "ii. অধঃত্বক",
+        "iii. অন্তঃত্বক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "অধঃত্বক, কর্টেক্স ও অন্তঃত্বক বহিঃস্টিলীয় অঞ্চলের অন্তর্গত; মজ্জা অন্তঃস্টিলীয় অঞ্চলের অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "বহিঃস্টিলীয় অঞ্চলের অন্তর্গত → অধঃত্বক, কর্টেক্স, অন্তঃত্বক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_68",
+      "type": "single",
+      "question": "মূলের কর্টেক্সের প্রধান কাজ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খাদ্য তৈরি",
+        "b": "পানি ও খাদ্য সঞ্চয়",
+        "c": "প্রস্বেদন নিয়ন্ত্রণ",
+        "d": "দৃঢ়তা প্রদান"
+      },
+      "answer": "b",
+      "explanation": "মূলের কর্টেক্সের প্রধান কাজ হলো পানি ও খাদ্য সঞ্চয় করা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "মূলের কর্টেক্সের প্রধান কাজ → পানি ও খাদ্য সঞ্চয়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_69",
+      "type": "single",
+      "question": "স্টিলির বাইরে এবং কর্টেক্সের নিচে কোন স্তরটি অবস্থিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অন্তঃত্বক",
+        "b": "অধঃত্বক",
+        "c": "পরিচক্র",
+        "d": "মজ্জা"
+      },
+      "answer": "a",
+      "explanation": "অন্তঃত্বক স্টিলির বাইরে এবং কর্টেক্সের নিচে অবস্থিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "স্টিলির বাইরে এবং কর্টেক্সের নিচে অবস্থিত → অন্তঃত্বক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_70",
+      "type": "single",
+      "question": "ক্যাসপেরিয়ান স্ট্রিপ কোথায় থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাণ্ডের অধঃত্বকে",
+        "b": "পাতার মেসোফিলে",
+        "c": "মূলের পেরিসাইকলে",
+        "d": "মূলের অন্তঃত্বকে"
+      },
+      "answer": "d",
+      "explanation": "ক্যাসপেরিয়ান স্ট্রিপ মূলের অন্তঃত্বকে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "ক্যাসপেরিয়ান স্ট্রিপ থাকে → মূলের অন্তঃত্বকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_71",
+      "type": "single",
+      "question": "শ্বেতসার আবরণ কোথায় দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একবীজপত্রী উদ্ভিদের মূলে",
+        "b": "একবীজপত্রী উদ্ভিদের কাণ্ডে",
+        "c": "দ্বিবীজপত্রী উদ্ভিদের কাণ্ডে",
+        "d": "দ্বিবীজপত্রী উদ্ভিদের পাতায়"
+      },
+      "answer": "c",
+      "explanation": "দ্বিবীজপত্রী উদ্ভিদের কাণ্ডে শ্বেতসার আবরণ দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "শ্বেতসার আবরণ দেখা যায় → দ্বিবীজপত্রী উদ্ভিদের কাণ্ডে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_72",
+      "type": "multiple_completion",
+      "question": "অন্তঃস্টিলীয় অঞ্চলের অংশ হলো—",
+      "statements": [
+        "i. পরিচক্র",
+        "ii. কর্টেক্স",
+        "iii. মজ্জা রশ্মি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "পরিচক্র, মজ্জা ও মজ্জা রশ্মি অন্তঃস্টিলীয় অঞ্চলের অংশ; কর্টেক্স বহিঃস্টিলীয় অঞ্চলের অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "অন্তঃস্টিলীয় অঞ্চলের অংশ → পরিচক্র, মজ্জা, মজ্জা রশ্মি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_73",
+      "type": "single",
+      "question": "অন্তঃত্বকের নিচে এবং ভাস্কুলার বান্ডলের বাইরে অবস্থিত বিশেষ টিস্যুকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেরিসাইকল",
+        "b": "হাইপোডার্মিস",
+        "c": "কর্টেক্স",
+        "d": "এপিথেম"
+      },
+      "answer": "a",
+      "explanation": "অন্তঃত্বকের নিচে এবং ভাস্কুলার বান্ডলের বাইরে অবস্থিত বিশেষ টিস্যুকে পেরিসাইকল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "অন্তঃত্বকের নিচে এবং ভাস্কুলার বান্ডলের বাইরে অবস্থিত বিশেষ টিস্যুকে বলে → পেরিসাইকল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_74",
+      "type": "single",
+      "question": "মূলের এপিব্লেমা কোন কোষ নিয়ে গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোলেনকাইমা",
+        "b": "স্ক্লেরেনকাইমা",
+        "c": "প্যারেনকাইমা",
+        "d": "ভেসেল"
+      },
+      "answer": "c",
+      "explanation": "মূলের এপিব্লেমা প্যারেনকাইমা কোষ নিয়ে গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "মূলের এপিব্লেমা যে কোষ নিয়ে গঠিত → প্যারেনকাইমা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_75",
+      "type": "single",
+      "question": "হাইপোডার্মিসের নিচ থেকে এন্ডোডার্মিস পর্যন্ত অঞ্চলটি কী নামে পরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টিলি",
+        "b": "পেরিসাইকল",
+        "c": "মজ্জা",
+        "d": "কর্টেক্স"
+      },
+      "answer": "d",
+      "explanation": "হাইপোডার্মিসের নিচ থেকে এন্ডোডার্মিস পর্যন্ত অঞ্চলটি কর্টেক্স নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "হাইপোডার্মিসের নিচ থেকে এন্ডোডার্মিস পর্যন্ত অঞ্চলটি যে নামে পরিচিত → কর্টেক্স।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_76",
+      "type": "single",
+      "question": "পিথ এবং পেরিসাইকলের সাথে যোগাযোগ রক্ষা করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অন্তঃত্বক",
+        "b": "মজ্জা রশ্মি",
+        "c": "অধঃত্বক",
+        "d": "কর্টেক্স"
+      },
+      "answer": "b",
+      "explanation": "মজ্জা রশ্মি পিথ এবং পেরিসাইকলের সাথে যোগাযোগ রক্ষা করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "পিথ এবং পেরিসাইকলের সাথে যোগাযোগ রক্ষা করে → মজ্জা রশ্মি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_77",
+      "type": "single",
+      "question": "পারণকোষ কোথায় বিদ্যমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এন্ডোডার্মিসে",
+        "b": "এপিডার্মিসে",
+        "c": "হাইপোডার্মিসে",
+        "d": "মজ্জায়"
+      },
+      "answer": "a",
+      "explanation": "পারণকোষ এন্ডোডার্মিসে বিদ্যমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "পারণকোষ বিদ্যমান → এন্ডোডার্মিসে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_78",
+      "type": "single",
+      "question": "কোন টিস্যু ফ্লোয়েমের মাথায় অবস্থান করলে একে গুচ্ছটুপি বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারেনকাইমা",
+        "b": "কোলেনকাইমা",
+        "c": "স্ক্লেরেনকাইমা",
+        "d": "অ্যারেনকাইমা"
+      },
+      "answer": "c",
+      "explanation": "স্ক্লেরেনকাইমা টিস্যু ফ্লোয়েমের মাথায় অবস্থান করলে একে গুচ্ছটুপি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "যে টিস্যু ফ্লোয়েমের মাথায় অবস্থান করলে একে গুচ্ছটুপি বলে → স্ক্লেরেনকাইমা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_79",
+      "type": "single",
+      "question": "কোন স্তর হতে সেকেন্ডারি ভাজক টিস্যুর সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এপিডার্মিস",
+        "b": "অধঃত্বক",
+        "c": "এপিব্লেমা",
+        "d": "পেরিসাইকল"
+      },
+      "answer": "d",
+      "explanation": "পেরিসাইকল স্তর হতে সেকেন্ডারি ভাজক টিস্যুর সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "যে স্তর হতে সেকেন্ডারি ভাজক টিস্যুর সৃষ্টি হয় → পেরিসাইকল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_80",
+      "type": "single",
+      "question": "পরিবহন টিস্যুগুচ্ছ দিয়ে পরিবেষ্টিত মূল বা কাণ্ডের কেন্দ্রস্থলের অংশকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্টেক্স",
+        "b": "মজ্জা",
+        "c": "পরিচক্র",
+        "d": "অন্তঃত্বক"
+      },
+      "answer": "b",
+      "explanation": "পরিবহন টিস্যুগুচ্ছ দিয়ে পরিবেষ্টিত মূল বা কাণ্ডের কেন্দ্রস্থলের অংশকে মজ্জা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "পরিবহন টিস্যুগুচ্ছ দিয়ে পরিবেষ্টিত মূল বা কাণ্ডের কেন্দ্রস্থলের অংশকে বলে → মজ্জা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_81",
+      "type": "single",
+      "question": "মজ্জা সাধারণত কোন টিস্যু দ্বারা গঠিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারেনকাইমা",
+        "b": "কোলেনকাইমা",
+        "c": "স্ক্লেরেনকাইমা",
+        "d": "ভাজক টিস্যু"
+      },
+      "answer": "a",
+      "explanation": "মজ্জা সাধারণত প্যারেনকাইমা টিস্যু দ্বারা গঠিত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "মজ্জা সাধারণত যে টিস্যু দ্বারা গঠিত হয় → প্যারেনকাইমা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_82",
+      "type": "single",
+      "question": "মজ্জা বা মেডুলার প্রধান কাজ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খনিজ লবণ শোষণ",
+        "b": "প্রস্বেদন হ্রাস",
+        "c": "দৃঢ়তা প্রদান",
+        "d": "খাদ্য সঞ্চয়"
+      },
+      "answer": "d",
+      "explanation": "মজ্জা বা মেডুলার প্রধান কাজ হলো খাদ্য সঞ্চয় করা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "মজ্জা বা মেডুলার প্রধান কাজ → খাদ্য সঞ্চয়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_83",
+      "type": "single",
+      "question": "বহুস্তর বিশিষ্ট প্লেট ভাজক টিস্যুর বিভাজনের ফলাফল কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাণ্ডের দৈর্ঘ্য বৃদ্ধি",
+        "b": "মূলের পরিধি বৃদ্ধি",
+        "c": "ফলকের আয়তন বৃদ্ধি",
+        "d": "সেকেন্ডারি বৃদ্ধি"
+      },
+      "answer": "c",
+      "explanation": "বহুস্তর বিশিষ্ট প্লেট ভাজক টিস্যুর বিভাজনের ফলে ফলকের আয়তন বৃদ্ধি পায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "বহুস্তর বিশিষ্ট প্লেট ভাজক টিস্যুর বিভাজনে ফলাফল → ফলকের আয়তন বৃদ্ধি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_84",
+      "type": "single",
+      "question": "পাতার গ্রাউন্ড টিস্যুকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্টেক্স",
+        "b": "মেসোফিল (mesophyll)",
+        "c": "পেরিসাইকল",
+        "d": "এন্ডোডার্মিস"
+      },
+      "answer": "b",
+      "explanation": "পাতার গ্রাউন্ড টিস্যুকে মেসোফিল (mesophyll) বলা হয়।",
+      "exam_tags": [
+        "MAT: 21-22"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "পাতার গ্রাউন্ড টিস্যুকে বলা হয় → মেসোফিল (mesophyll). [MAT: 21-22]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_85",
+      "type": "single",
+      "question": "একবীজপত্রী মূলে কোন স্তরটি অনুপস্থিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এপিব্লেমা",
+        "b": "অন্তঃত্বক",
+        "c": "পরিচক্র",
+        "d": "হাইপোডার্মিস/অধঃত্বক"
+      },
+      "answer": "d",
+      "explanation": "একবীজপত্রী মূলে হাইপোডার্মিস বা অধঃত্বক অনুপস্থিত থাকে।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "একবীজপত্রী মূলে অনুপস্থিত → হাইপোডার্মিস/ অধঃত্বক। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_86",
+      "type": "single",
+      "question": "অধঃত্বক সাধারণত স্ক্লেরেনকাইমা টিস্যু দিয়ে গঠিত, কাণ্ডরোম অনুপস্থিত এবং অন্তঃত্বক ও পরিচক্র থাকে না কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একবীজপত্রী উদ্ভিদের কাণ্ডে",
+        "b": "দ্বিবীজপত্রী উদ্ভিদের কাণ্ডে",
+        "c": "একবীজপত্রী উদ্ভিদের মূলে",
+        "d": "দ্বিবীজপত্রী উদ্ভিদের মূলে"
+      },
+      "answer": "a",
+      "explanation": "একবীজপত্রী উদ্ভিদের কাণ্ডে অধঃত্বক সাধারণত স্ক্লেরেনকাইমা টিস্যু দিয়ে গঠিত, কাণ্ডরোম অনুপস্থিত এবং অন্তঃত্বক ও পরিচক্র থাকে না।",
+      "exam_tags": [
+        "MAT: 11-12"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "অধঃত্বক সাধারণত স্ক্লেরেনকাইমা টিস্যু দিয়ে গঠিত, কাণ্ড রোম অনুপস্থিত, অন্তঃত্বক ও পরিচক্র থাকে না [MAT: 11-12] → একবীজপত্রী উদ্ভিদের কাণ্ডে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_87",
+      "type": "single",
+      "question": "কোন উদ্ভিদের মজ্জা বিনষ্ট হয়ে গহ্বর সৃষ্টি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বট ও অশ্বত্থ",
+        "b": "ধান ও গম",
+        "c": "কুমড়া ও শসা",
+        "d": "ঘাস ও কচু"
+      },
+      "answer": "c",
+      "explanation": "Cucurbita maxima বা কুমড়া ও শসা উদ্ভিদের মজ্জা বিনষ্ট হয়ে গহ্বর সৃষ্টি করে।",
+      "exam_tags": [
+        "MAT: 10-11"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "উদ্ভিদের মজ্জা বিনষ্ট হয়ে গহ্বর সৃষ্টি করে → Cucurbita maxima / কুমড়া, শসা। [MAT: 10-11]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_88",
+      "type": "single",
+      "question": "নিচের কোনটি নাইট্রোজেন জাতীয় খাদ্য সঞ্চয় করে না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্টেক্স",
+        "b": "পরিচক্র",
+        "c": "মজ্জা",
+        "d": "অন্তঃত্বক"
+      },
+      "answer": "b",
+      "explanation": "পরিচক্র নাইট্রোজেন জাতীয় খাদ্য সঞ্চয় করে না।",
+      "exam_tags": [
+        "MAT: 10-11"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "নাইট্রোজেন জাতীয় খাদ্য সঞ্চয় করে না → পরিচক্র। [MAT: 10-11]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_89",
+      "type": "single",
+      "question": "উদ্ভিদের মূলে কোন ধরনের ভাস্কুলার বান্ডল দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমপার্শ্বীয় বান্ডল",
+        "b": "সমদ্বিপার্শ্বীয় বান্ডল",
+        "c": "কেন্দ্রিক বান্ডল",
+        "d": "অরীয় বান্ডল"
+      },
+      "answer": "d",
+      "explanation": "উদ্ভিদের মূলে অরীয় ভাস্কুলার বান্ডল দেখা যায়।",
+      "exam_tags": [
+        "DAT: 21-22",
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "উদ্ভিদের মূলে যে ধরনের ভাস্কুলার বান্ডল দেখা যায় → অরীয় বান্ডল। [DAT: 21-22, 20-21]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_90",
+      "type": "multiple_completion",
+      "question": "ভাস্কুলার বান্ডলের প্রকারভেদ হলো—",
+      "statements": [
+        "i. সংযুক্ত",
+        "ii. অরীয়",
+        "iii. পার্শ্বীয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ভাস্কুলার বান্ডল তিন প্রকার: সংযুক্ত, অরীয় ও কেন্দ্রিক।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "ভাস্কুলার বান্ডলের প্রকারভেদ → সংযুক্ত, অরীয়, কেন্দ্রিক। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_91",
+      "type": "single",
+      "question": "অন্তঃফ্লোয়েমের প্রধান কাজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পানি ও খনিজ লবণ পরিবহণ",
+        "b": "খাদ্য পরিবহণ",
+        "c": "যান্ত্রিক দৃঢ়তা প্রদান",
+        "d": "উদ্ভিদের ক্ষত নিরাময়"
+      },
+      "answer": "b",
+      "explanation": "অন্তঃফ্লোয়েম খাদ্য পরিবহণ করে।",
+      "exam_tags": [
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "অন্তঃফ্লোয়েমের কাজ → খাদ্য পরিবহণ করে। [DAT: 10-11]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_92",
+      "type": "single",
+      "question": "Selaginella উদ্ভিদে কোন ধরনের ভাস্কুলার বান্ডল থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হ্যাড্রোসেন্ট্রিক",
+        "b": "লেপ্টোসেন্ট্রিক",
+        "c": "সমদ্বিপার্শ্বীয়",
+        "d": "অরীয়"
+      },
+      "answer": "a",
+      "explanation": "Selaginella উদ্ভিদে হ্যাড্রোসেন্ট্রিক (জাইলেমকেন্দ্রিক) ভাস্কুলার বান্ডল থাকে।",
+      "exam_tags": [
+        "DAT: 10-11"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "Selaginella উদ্ভিদে নিম্নের যে ভাস্কুলার বান্ডল থাকে → হ্যাড্রোসেন্ট্রিক। [DAT: 10-11]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_93",
+      "type": "single",
+      "question": "ফ্লোয়েম টিস্যুর নিউক্লিয়াসবিহীন কোষ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সঙ্গীকোষ",
+        "b": "ফ্লোয়েম প্যারেনকাইমা",
+        "c": "সিভকোষ",
+        "d": "ক্যাম্বিয়াম কোষ"
+      },
+      "answer": "c",
+      "explanation": "ফ্লোয়েম টিস্যুর নিউক্লিয়াসবিহীন কোষ হলো সিভকোষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "ফ্লোয়েম টিস্যুর নিউক্লিয়াসবিহীন কোষ → সিভকোষ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_94",
+      "type": "single",
+      "question": "নিচের কোন উদ্ভিদে সমদ্বিপার্শ্বীয় পরিবহন টিস্যুগুচ্ছ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ধান",
+        "b": "ড্রাসিনা",
+        "c": "টমেটো",
+        "d": "কুমড়া"
+      },
+      "answer": "d",
+      "explanation": "কুমড়া উদ্ভিদে সমদ্বিপার্শ্বীয় পরিবহন টিস্যুগুচ্ছ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "সমদ্বিপার্শ্বীয় পরিবহন টিস্যুগুচ্ছ থাকে → কুমড়া উদ্ভিদে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_95",
+      "type": "single",
+      "question": "ধান উদ্ভিদে কোন ধরনের ভাস্কুলার বান্ডল দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমপার্শ্বীয় মুক্ত",
+        "b": "সমপার্শ্বীয় বদ্ধ",
+        "c": "সমদ্বিপার্শ্বীয়",
+        "d": "অরীয়"
+      },
+      "answer": "b",
+      "explanation": "ধানে সমপার্শ্বীয় বদ্ধ ধরনের ভাস্কুলার বান্ডল দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "ধানে ভাস্কুলার বান্ডল দেখা যায় → সমপার্শ্বীয় বদ্ধ ধরনের।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_96",
+      "type": "single",
+      "question": "উদ্ভিদের মূলের পরিবহণ কলাগুচ্ছ কোন প্রকৃতির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অরীয়",
+        "b": "সংযুক্ত",
+        "c": "সমপার্শ্বীয়",
+        "d": "কেন্দ্রিক"
+      },
+      "answer": "a",
+      "explanation": "মূলের পরিবহণ কলাগুচ্ছ অরীয় প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "মূলের পরিবহণ কলাগুচ্ছ যে প্রকৃতির → অরীয়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_97",
+      "type": "single",
+      "question": "পরিণত জাইলেম টিস্যুর সজীব উপাদান কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রাকিড",
+        "b": "ভেসেল",
+        "c": "জাইলেম প্যারেনকাইমা",
+        "d": "জাইলেম ফাইবার"
+      },
+      "answer": "c",
+      "explanation": "পরিণত জাইলেম টিস্যুর একমাত্র সজীব উপাদান হলো জাইলেম প্যারেনকাইমা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "পরিণত জাইলেম টিস্যুর সজীব উপাদান → জাইলেম প্যারেনকাইমা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_98",
+      "type": "single",
+      "question": "Lycopodium উদ্ভিদের ভাস্কুলার বান্ডল কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্লোয়েম কেন্দ্রিক",
+        "b": "সমপার্শ্বীয় মুক্ত",
+        "c": "সমদ্বিপার্শ্বীয়",
+        "d": "জাইলেম কেন্দ্রিক"
+      },
+      "answer": "d",
+      "explanation": "Lycopodium এর ভাস্কুলার বান্ডল জাইলেম কেন্দ্রিক (হ্যাড্রোসেন্ট্রিক)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "Lycopodium এর ভাস্কুলার বান্ডল → জাইলেম কেন্দ্রিক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_99",
+      "type": "single",
+      "question": "কচুমূলে জাইলেম বা ফ্লোয়েম গুচ্ছের সংখ্যা কতটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১-২টি",
+        "b": "৬ এর অধিক",
+        "c": "২-৪টি",
+        "d": "৩-৪টি"
+      },
+      "answer": "b",
+      "explanation": "কচুমূলে জাইলেম বা ফ্লোয়েম গুচ্ছের সংখ্যা ৬ এর অধিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "কচুমূলে জাইলেম বা ফ্লোয়েম গুচ্ছের সংখ্যা → ৬ এর অধিক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_100",
+      "type": "single",
+      "question": "লাউ কাণ্ডের ভাস্কুলার বান্ডল কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমদ্বিপার্শ্বীয়",
+        "b": "সমপার্শ্বীয় বদ্ধ",
+        "c": "অরীয়",
+        "d": "হ্যাড্রোসেন্ট্রিক"
+      },
+      "answer": "a",
+      "explanation": "লাউ কাণ্ডের ভাস্কুলার বান্ডল সমদ্বিপার্শ্বীয় প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "লাউ কাণ্ডের ভাস্কুলার বান্ডল কোন ধরনের → সমদ্বিপার্শ্বীয়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_101",
+      "type": "multiple_completion",
+      "question": "লেপ্টোসেন্ট্রিক বা ফ্লোয়েম কেন্দ্রিক ভাস্কুলার বান্ডল দেখা যায়—",
+      "statements": [
+        "i. Yucca উদ্ভিদে",
+        "ii. Pteris উদ্ভিদে",
+        "iii. Dracaena উদ্ভিদে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "Yucca এবং Dracaena উদ্ভিদে লেপ্টোসেন্ট্রিক বা ফ্লোয়েম কেন্দ্রিক ভাস্কুলার বান্ডল দেখা যায়; Pteris এ হ্যাড্রোসেন্ট্রিক বান্ডল থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "কোন উদ্ভিদটিতে লেপ্টোসেন্ট্রিক/ ফ্লোয়েম কেন্দ্রিক ভাস্কুলার বান্ডল দেখা যায় → Yucca, Dracaena.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_102",
+      "type": "single",
+      "question": "ভাস্কুলার টিস্যুতন্ত্রের অপর নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রাউন্ড টিস্যুতন্ত্র",
+        "b": "এপিডার্মাল টিস্যুতন্ত্র",
+        "c": "ফ্যাসিকুলার টিস্যুতন্ত্র",
+        "d": "মেরিস্টেম্যাটিক টিস্যুতন্ত্র"
+      },
+      "answer": "c",
+      "explanation": "ভাস্কুলার টিস্যুতন্ত্রের অপর নাম ফ্যাসিকুলার টিস্যুতন্ত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "ভাস্কুলার টিস্যুতন্ত্রের অপর নাম → ফ্যাসিকুলার টিস্যুতন্ত্র।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_103",
+      "type": "single",
+      "question": "জাইলেম ও ফ্লোয়েম টিস্যুর মাঝখানে নিচের কোনটি থাকতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কর্টেক্স",
+        "b": "অন্তঃত্বক",
+        "c": "পরিচক্র",
+        "d": "ক্যাম্বিয়াম"
+      },
+      "answer": "d",
+      "explanation": "জাইলেম ও ফ্লোয়েম টিস্যুর মাঝখানে ক্যাম্বিয়াম থাকতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "জাইলেম ও ফ্লোয়েম টিস্যুর মাঝখানে থাকতে পারে → ক্যাম্বিয়াম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_104",
+      "type": "multiple_completion",
+      "question": "ভাস্কুলার বান্ডলগুলো বৃত্তাকারে সাজানো থাকে—",
+      "statements": [
+        "i. উদ্ভিদমূলে",
+        "ii. দ্বিবীজপত্রী কাণ্ডে",
+        "iii. একবীজপত্রী কাণ্ডে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "উদ্ভিদমূলে ও দ্বিবীজপত্রী কাণ্ডে ভাস্কুলার বান্ডলগুলো বৃত্তাকারে সাজানো থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "উদ্ভিদমূলে ও দ্বিবীজপত্রী কাণ্ডে ভাস্কুলার বান্ডলগুলো সাজানো থাকে → বৃত্তাকারে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_105",
+      "type": "single",
+      "question": "মূল হতে পাতা ও অন্যান্য সবুজ অংশে পানি ও খনিজ লবণ পরিবহণ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্লোয়েম",
+        "b": "জাইলেম",
+        "c": "কোলেনকাইমা",
+        "d": "স্ক্লেরেনকাইমা"
+      },
+      "answer": "b",
+      "explanation": "জাইলেম মূল হতে পাতা ও অন্যান্য সবুজ অংশে পানি ও খনিজ লবণ পরিবহণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "মূল হতে পাতা ও অন্যান্য সবুজ অংশে পানি ও খনিজ লবণ পরিবহণ করে → জাইলেম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_106",
+      "type": "single",
+      "question": "পাতায় প্রস্তুতকৃত খাদ্যদ্রব্য উদ্ভিদদেহের অন্যান্য সজীব অংশে পরিবহণ করে কোন টিস্যু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাইলেম",
+        "b": "স্ক্লেরেনকাইমা",
+        "c": "ফ্লোয়েম",
+        "d": "কোলেনকাইমা"
+      },
+      "answer": "c",
+      "explanation": "ফ্লোয়েম পাতায় প্রস্তুতকৃত খাদ্যদ্রব্য উদ্ভিদদেহের অন্যান্য সজীব অংশে পরিবহণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "পাতায় প্রস্তুতকৃত খাদ্যদ্রব্য উদ্ভিদদেহের অন্যান্য সজীব অংশে পরিবহন করে → ফ্লোয়েম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_107",
+      "type": "single",
+      "question": "জাইলেম ও ফ্লোয়েম টিস্যুর গুচ্ছকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভাস্কুলার বান্ডল",
+        "b": "পেরিসাইকল",
+        "c": "মেডুলারি রশ্মি",
+        "d": "কর্টেক্স"
+      },
+      "answer": "a",
+      "explanation": "জাইলেম ও ফ্লোয়েম টিস্যুর গুচ্ছকে ভাস্কুলার বান্ডল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "জাইলেম ও ফ্লোয়েম টিস্যুর গুচ্ছকে বলে → ভাস্কুলার বান্ডল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_108",
+      "type": "single",
+      "question": "জাইলেম ও ফ্লোয়েম টিস্যুর তুলনামূলক অবস্থানের উপর নির্ভর করে ভাস্কুলার বান্ডলকে কয় ভাগে ভাগ করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ ভাগে",
+        "b": "৪ ভাগে",
+        "c": "৫ ভাগে",
+        "d": "৩ ভাগে"
+      },
+      "answer": "d",
+      "explanation": "জাইলেম ও ফ্লোয়েম টিস্যুর তুলনামূলক অবস্থানের উপর ভিত্তি করে ভাস্কুলার বান্ডলকে ৩ ভাগে ভাগ করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "জাইলেম ও ফ্লোয়েম টিস্যুর তুলনামূলক অবস্থানের উপর নির্ভর করে ভাস্কুলার বান্ডলকে ভাগ করা যায় → ৩ ভাগে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_109",
+      "type": "single",
+      "question": "সেকেন্ডারি ফ্লোয়েমে অবস্থিত ফাইবারকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "উড ফাইবার",
+        "b": "বাস্ট ফাইবার",
+        "c": "সারফেস ফাইবার",
+        "d": "জাইলেম ফাইবার"
+      },
+      "answer": "b",
+      "explanation": "সেকেন্ডারি ফ্লোয়েমে অবস্থিত ফাইবার হলো বাস্ট ফাইবার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "সেকেন্ডারি ফ্লোয়েমে অবস্থিত ফাইবার → বাস্ট ফাইবার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_110",
+      "type": "single",
+      "question": "জাইলেম এবং ফ্লোয়েম একই ব্যাসার্ধের উপর একই গুচ্ছে অবস্থান করলে সেই ভাস্কুলার বান্ডলকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অরীয়",
+        "b": "কেন্দ্রিক",
+        "c": "সংযুক্ত",
+        "d": "হ্যাড্রোসেন্ট্রিক"
+      },
+      "answer": "c",
+      "explanation": "জাইলেম ও ফ্লোয়েম একই ব্যাসার্ধের উপর একই গুচ্ছে অবস্থান করলে তাকে সংযুক্ত ভাস্কুলার বান্ডল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "জাইলেম এবং ফ্লোয়েম একই ব্যাসার্ধের উপর একই গুচ্ছে অবস্থান করলে সেই ভাস্কুলার বান্ডলকে বলে → সংযুক্ত।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_111",
+      "type": "single",
+      "question": "বদ্ধ সমপার্শ্বীয় ভাস্কুলার বান্ডল কোথায় পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একবীজপত্রী কাণ্ডে",
+        "b": "দ্বিবীজপত্রী কাণ্ডে",
+        "c": "একবীজপত্রী মূলে",
+        "d": "দ্বিবীজপত্রী মূলে"
+      },
+      "answer": "a",
+      "explanation": "বদ্ধ সমপার্শ্বীয় ভাস্কুলার বান্ডল একবীজপত্রী কাণ্ডে পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "বদ্ধ সমপার্শ্বীয় ভাস্কুলার বান্ডল পাওয়া যায় → একবীজপত্রী কাণ্ডে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_112",
+      "type": "single",
+      "question": "অরীয় ভাস্কুলার বান্ডল কোথায় দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একবীজপত্রী কাণ্ডে",
+        "b": "দ্বিবীজপত্রী কাণ্ডে",
+        "c": "টেরিডোফাইটের কাণ্ডে",
+        "d": "পুষ্পক উদ্ভিদের মূলে"
+      },
+      "answer": "d",
+      "explanation": "পুষ্পক উদ্ভিদের মূলে অরীয় ভাস্কুলার বান্ডল দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "অরীয় ভাস্কুলার বান্ডল দেখা যায় → পুষ্পক উদ্ভিদের মূলে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_113",
+      "type": "single",
+      "question": "সাধারণত কেন্দ্রিক ভাস্কুলার বান্ডল দেখা যায় কোন উদ্ভিদগোষ্ঠীতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্রায়োফাইটে",
+        "b": "টেরিডোফাইটে",
+        "c": "শৈবালে",
+        "d": "ছত্রাকে"
+      },
+      "answer": "b",
+      "explanation": "সাধারণত টেরিডোফাইটে কেন্দ্রিক ভাস্কুলার বান্ডল দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "সাধারণত কেন্দ্রিক ভাস্কুলার বান্ডল দেখা যায় → টেরিডোফাইটে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_114",
+      "type": "multiple_completion",
+      "question": "হ্যাড্রোসেন্ট্রিক বা জাইলেমকেন্দ্রিক ভাস্কুলার বান্ডল পাওয়া যায়—",
+      "statements": [
+        "i. Pteris এ",
+        "ii. Lycopodium এ",
+        "iii. Selaginella তে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "Pteris, Lycopodium ও Selaginella—তিনটি উদ্ভিদেই হ্যাড্রোসেন্ট্রিক বা জাইলেমকেন্দ্রিক ভাস্কুলার বান্ডল থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "ভাস্কুলার বান্ডল হ্যাড্রোসেন্ট্রিক/জাইলেমকেন্দ্রিক → Pteris, Lycopodium, Selaginella.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_115",
+      "type": "single",
+      "question": "এপিব্লেমা থেকে এন্ডোডার্মিস পর্যন্ত বিস্তৃত অঞ্চলটিকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অন্তঃস্টিলীয় অঞ্চল",
+        "b": "স্টিলি",
+        "c": "বহিঃস্টিলীয় অঞ্চল",
+        "d": "মজ্জা অঞ্চল"
+      },
+      "answer": "c",
+      "explanation": "এপিব্লেমা থেকে এন্ডোডার্মিস পর্যন্ত বিস্তৃত অঞ্চলটি হলো বহিঃস্টিলীয় অঞ্চল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "এপিব্লেমা থেকে এন্ডোডার্মিস পর্যন্ত বিস্তৃত অঞ্চলটি হলো → বহিঃস্টিলীয় অঞ্চল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_116",
+      "type": "single",
+      "question": "একবীজপত্রী উদ্ভিদের মূলে জাইলেম বা ফ্লোয়েম গুচ্ছের সংখ্যা কতটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬ এর অধিক",
+        "b": "২-৪টি",
+        "c": "১-২টি",
+        "d": "৩-৫টি"
+      },
+      "answer": "a",
+      "explanation": "একবীজপত্রী উদ্ভিদের মূলে জাইলেম বা ফ্লোয়েম গুচ্ছের সংখ্যা ৬ এর অধিক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "একবীজপত্রী উদ্ভিদের মূলে জাইলেম বা ফ্লোয়েম গুচ্ছের সংখ্যা → ৬ এর অধিক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_117",
+      "type": "single",
+      "question": "দ্বিবীজপত্রী উদ্ভিদের মূলে জাইলেম বা ফ্লোয়েম গুচ্ছের সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬ এর অধিক",
+        "b": "২-৪",
+        "c": "৮-১০",
+        "d": "১০-১২"
+      },
+      "answer": "b",
+      "explanation": "দ্বিবীজপত্রী উদ্ভিদের মূলে জাইলেম বা ফ্লোয়েম গুচ্ছের সংখ্যা ২-৪।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "দ্বিবীজপত্রী উদ্ভিদ মূলে জাইলেম বা ফ্লোয়েম গুচ্ছের সংখ্যা → ২-৪।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_118",
+      "type": "single",
+      "question": "দ্বিবীজপত্রী উদ্ভিদ কাণ্ডের ভাস্কুলার বান্ডল কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমপার্শ্বীয় ও বদ্ধ",
+        "b": "অরীয়",
+        "c": "সমপার্শ্বীয় ও মুক্ত",
+        "d": "কেন্দ্রিক"
+      },
+      "answer": "c",
+      "explanation": "দ্বিবীজপত্রী উদ্ভিদ কাণ্ডের ভাস্কুলার বান্ডল সমপার্শ্বীয় ও মুক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "দ্বিবীজপত্রী উদ্ভিদ কাণ্ডের ভাস্কুলার বান্ডল হলো → সমপার্শ্বীয় ও মুক্ত।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_119",
+      "type": "single",
+      "question": "উদ্ভিদের মূলের ত্বককে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এপিডার্মিস",
+        "b": "হাইপোডার্মিস",
+        "c": "এন্ডোডার্মিস",
+        "d": "এপিব্লেমা"
+      },
+      "answer": "d",
+      "explanation": "মূলের ত্বককে এপিব্লেমা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "মূলের ত্বককে বলে → এপিব্লেমা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_120",
+      "type": "single",
+      "question": "মূল বা কাণ্ডের কেন্দ্রস্থলে কোনটি বিদ্যমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মজ্জা",
+        "b": "কর্টেক্স",
+        "c": "অধঃত্বক",
+        "d": "অন্তঃত্বক"
+      },
+      "answer": "a",
+      "explanation": "মূল বা কাণ্ডের কেন্দ্রস্থলে মজ্জা বিদ্যমান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "মূল বা কাণ্ডের কেন্দ্রস্থলে বিদ্যমান → মজ্জা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_121",
+      "type": "single",
+      "question": "আবৃতবীজী উদ্ভিদের মূলে জাইলেম টিস্যুর সজ্জা কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এন্ডার্ক",
+        "b": "এক্সার্ক",
+        "c": "মেসার্ক",
+        "d": "সেন্ট্রার্ক"
+      },
+      "answer": "b",
+      "explanation": "আবৃতবীজী উদ্ভিদের মূলে জাইলেম টিস্যুর সজ্জা এক্সার্ক প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "আবৃতবীজী উদ্ভিদের মূলে জাইলেম টিস্যুর সজ্জা → এক্সার্ক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_122",
+      "type": "single",
+      "question": "আবৃতবীজী উদ্ভিদের কাণ্ডে জাইলেম টিস্যুর সজ্জা কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এক্সার্ক",
+        "b": "মেসার্ক",
+        "c": "এন্ডার্ক",
+        "d": "সেন্ট্রার্ক"
+      },
+      "answer": "c",
+      "explanation": "আবৃতবীজী উদ্ভিদের কাণ্ডে জাইলেম টিস্যুর সজ্জা এন্ডার্ক প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "আবৃতবীজী উদ্ভিদের কাণ্ডে জাইলেম টিস্যুর সজ্জা → এন্ডার্ক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_123",
+      "type": "single",
+      "question": "আবৃতবীজী উদ্ভিদের পাতায় জাইলেম টিস্যুর সজ্জা কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এক্সার্ক",
+        "b": "এন্ডার্ক",
+        "c": "সেন্ট্রার্ক",
+        "d": "মেসার্ক"
+      },
+      "answer": "d",
+      "explanation": "আবৃতবীজী উদ্ভিদের পাতায় জাইলেম টিস্যুর সজ্জা মেসার্ক প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "আবৃতবীজী উদ্ভিদের পাতায় জাইলেম টিস্যুর সজ্জা → মেসার্ক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_124",
+      "type": "single",
+      "question": "কোথায় জাইলেম ইংরেজি Y বা V আকৃতির হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একবীজপত্রী কাণ্ডে",
+        "b": "দ্বিবীজপত্রী কাণ্ডে",
+        "c": "একবীজপত্রী মূলে",
+        "d": "দ্বিবীজপত্রী মূলে"
+      },
+      "answer": "a",
+      "explanation": "একবীজপত্রী কাণ্ডে জাইলেম ইংরেজি Y বা V আকৃতির হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "জাইলেম ইংরেজি Y বা V আকৃতির → একবীজপত্রী কাণ্ডে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_125",
+      "type": "single",
+      "question": "কেন্দ্রিক ভাস্কুলার বান্ডল কত প্রকার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩ প্রকার",
+        "b": "২ প্রকার",
+        "c": "৪ প্রকার",
+        "d": "৫ প্রকার"
+      },
+      "answer": "b",
+      "explanation": "কেন্দ্রিক ভাস্কুলার বান্ডল ২ প্রকার (হ্যাড্রোসেন্ট্রিক ও লেপ্টোসেন্ট্রিক)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "কেন্দ্রিক ভাস্কুলার বান্ডল → ২ প্রকার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_126",
+      "type": "multiple_completion",
+      "question": "সমদ্বিপার্শ্বীয় ভাস্কুলার বান্ডল দেখা যায়—",
+      "statements": [
+        "i. লাউ উদ্ভিদে",
+        "ii. কুমড়া উদ্ভিদে",
+        "iii. শসা উদ্ভিদে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "লাউ, কুমড়া ও শসা উদ্ভিদে সমদ্বিপার্শ্বীয় ভাস্কুলার বান্ডল দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "সমদ্বিপার্শ্বীয় ভাস্কুলার বান্ডল দেখা যায় → লাউ, কুমড়া, শসা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_127",
+      "type": "single",
+      "question": "পরিণত জাইলেম টিস্যুর সজীব কোষ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভেসেল",
+        "b": "ট্রাকিড",
+        "c": "জাইলেম প্যারেনকাইমা",
+        "d": "জাইলেম ফাইবার"
+      },
+      "answer": "c",
+      "explanation": "পরিণত জাইলেম টিস্যুর সজীব কোষ হলো জাইলেম প্যারেনকাইমা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "পরিণত জাইলেম টিস্যুর সজীব কোষ → জাইলেম প্যারেনকাইমা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_128",
+      "type": "single",
+      "question": "পাটের আঁশ কোন ধরনের টিস্যু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেকেন্ডারি ফ্লোয়েম টিস্যু",
+        "b": "প্রাইমারি জাইলেম টিস্যু",
+        "c": "সেকেন্ডারি জাইলেম টিস্যু",
+        "d": "প্রাইমারি প্যারেনকাইমা টিস্যু"
+      },
+      "answer": "a",
+      "explanation": "পাটের আঁশ হলো সেকেন্ডারি ফ্লোয়েম টিস্যু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "পাটের আঁশ → সেকেন্ডারি ফ্লোয়েম টিস্যু।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_129",
+      "type": "multiple_completion",
+      "question": "জাইলেম টিস্যুর উপাদান হলো—",
+      "statements": [
+        "i. ট্রাকিড",
+        "ii. সঙ্গীকোষ",
+        "iii. ভেসেল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "জাইলেম টিস্যুর উপাদান হলো ট্রাকিড, ভেসেল, জাইলেম প্যারেনকাইমা ও জাইলেম ফাইবার; সঙ্গীকোষ ফ্লোয়েমের উপাদান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "জাইলেম টিস্যুর উপাদান → ট্রাকিড, ভেসেল, জাইলেম প্যারেনকাইমা, জাইলেম ফাইবার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_130",
+      "type": "multiple_completion",
+      "question": "ফ্লোয়েম টিস্যুর উপাদান হলো—",
+      "statements": [
+        "i. ট্রাকিড",
+        "ii. সীভনল",
+        "iii. সঙ্গীকোষ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ফ্লোয়েম টিস্যুর উপাদান হলো সীভনল, সঙ্গীকোষ, ফ্লোয়েম প্যারেনকাইমা ও ফ্লোয়েম ফাইবার; ট্রাকিড জাইলেমের উপাদান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "ফ্লোয়েম টিস্যুর উপাদান → সীভনল, সঙ্গীকোষ, ফ্লোয়েম প্যারেনকাইমা, ফ্লোয়েম ফাইবার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_131",
+      "type": "single",
+      "question": "ফ্লোয়েমের কোন উপাদানটি মৃত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সীভনল",
+        "b": "সঙ্গীকোষ",
+        "c": "ফ্লোয়েম প্যারেনকাইমা",
+        "d": "ফ্লোয়েম ফাইবার"
+      },
+      "answer": "d",
+      "explanation": "ফ্লোয়েমের উপাদানগুলোর মধ্যে ফ্লোয়েম ফাইবার মৃত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "ফ্লোয়েমের যে উপাদানটি মৃত → ফ্লোয়েম ফাইবার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_132",
+      "type": "single",
+      "question": "আবৃতবীজী বৃক্ষে শিকড় থেকে পাতায় পানি পরিবহণ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভেসেল",
+        "b": "সীভনল",
+        "c": "সঙ্গীকোষ",
+        "d": "ফ্লোয়েম ফাইবার"
+      },
+      "answer": "a",
+      "explanation": "আবৃতবীজী বৃক্ষে শিকড় থেকে পাতায় পানি পরিবহণ করে ভেসেল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "আবৃতবীজী বৃক্ষে শিকড় থেকে পাতায় পানি পরিবহণ করে → ভেসেল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_133",
+      "type": "multiple_completion",
+      "question": "ফ্লোয়েমের সঙ্গীকোষ অনুপস্থিত থাকে—",
+      "statements": [
+        "i. টেরিডোফাইটে",
+        "ii. নগ্নবীজী উদ্ভিদে",
+        "iii. আবৃতবীজী উদ্ভিদে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "টেরিডোফাইট ও নগ্নবীজী উদ্ভিদে ফ্লোয়েমের সঙ্গীকোষ থাকে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "টেরিডোফাইট ও নগ্নবীজীতে ফ্লোয়েমের সঙ্গীকোষ থাকে না।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_134",
+      "type": "single",
+      "question": "একবীজপত্রী মূলের অন্তর্গঠনগত শনাক্তকারী বৈশিষ্ট্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভাস্কুলার বান্ডল সমপার্শ্বীয় বদ্ধ",
+        "b": "ভাস্কুলার বান্ডল অরীয় প্রকৃতির",
+        "c": "ভাস্কুলার বান্ডল সমপার্শ্বীয় মুক্ত",
+        "d": "ভাস্কুলার বান্ডল সমদ্বিপার্শ্বীয়"
+      },
+      "answer": "b",
+      "explanation": "একবীজপত্রী মূলের অন্তর্গঠনগত শনাক্তকারী বৈশিষ্ট্য হলো এর ভাস্কুলার বান্ডল অরীয় প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১৩৪",
+        "raw_fact": "একবীজপত্রী মূলের অন্তর্গঠনগত শনাক্তকারী বৈশিষ্ট্য → ভাস্কুলার বান্ডল অরীয় প্রকৃতির।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_135",
+      "type": "single",
+      "question": "নিচের কোন টিস্যুর কোষপ্রাচীর স্থিতিস্থাপক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্ক্লেরেনকাইমা",
+        "b": "জাইলেম",
+        "c": "কোলেনকাইমা",
+        "d": "ফ্লোয়েম"
+      },
+      "answer": "c",
+      "explanation": "কোলেনকাইমা টিস্যুর কোষপ্রাচীর স্থিতিস্থাপক।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 24,
+        "book_page": null,
+        "fact_no": "১৩৫",
+        "raw_fact": "কোষপ্রাচীর স্থিতিস্থাপক → কোলেনকাইমা। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_136",
+      "type": "single",
+      "question": "উদ্ভিদের বর্ধিষ্ণু অঞ্চলে কোন টিস্যু থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্থায়ী টিস্যু",
+        "b": "ক্ষরণকারী টিস্যু",
+        "c": "জটিল টিস্যু",
+        "d": "অগ্রস্থ ভাজক টিস্যু"
+      },
+      "answer": "d",
+      "explanation": "উদ্ভিদের বর্ধিষ্ণু অঞ্চলে অগ্রস্থ ভাজক টিস্যু থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৩৬",
+        "raw_fact": "উদ্ভিদের বর্ধিষ্ণু অঞ্চলে যে টিস্যু থাকে → অগ্রস্থ ভাজক টিস্যু।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_137",
+      "type": "single",
+      "question": "কর্ক ক্যাম্বিয়াম কোন ধরনের ভাজক টিস্যু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেকেন্ডারি",
+        "b": "প্রাইমারি",
+        "c": "প্রারম্ভিক",
+        "d": "শীর্ষস্থ"
+      },
+      "answer": "a",
+      "explanation": "কর্ক ক্যাম্বিয়াম সেকেন্ডারি ভাজক টিস্যু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৩৭",
+        "raw_fact": "কর্ক ক্যাম্বিয়াম যে ধরনের ভাজক টিস্যু → সেকেন্ডারি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_138",
+      "type": "single",
+      "question": "উদ্ভিদ কাণ্ডে পরিচক্র বা পেরিসাইকল কোথা থেকে সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটোডার্ম থেকে",
+        "b": "প্রোক্যাম্বিয়াম থেকে",
+        "c": "প্রোমেরিস্টেম থেকে",
+        "d": "কর্ক ক্যাম্বিয়াম থেকে"
+      },
+      "answer": "b",
+      "explanation": "উদ্ভিদ কাণ্ডে পরিচক্র বা পেরিসাইকল প্রোক্যাম্বিয়াম থেকে সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৩৮",
+        "raw_fact": "উদ্ভিদ কাণ্ডে পরিচক্র বা পেরিসাইকল সৃষ্টি হয় → প্রোক্যাম্বিয়াম থেকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_139",
+      "type": "multiple_completion",
+      "question": "অ্যারেনকাইমা টিস্যু উদ্ভিদে—",
+      "statements": [
+        "i. প্লবতা প্রদান করে",
+        "ii. যান্ত্রিক দৃঢ়তা প্রদান করে",
+        "iii. বাতান্বয়নে সাহায্য করে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "অ্যারেনকাইমা উদ্ভিদকে প্লবতা প্রদান করে এবং বাতান্বয়নে সাহায্য করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৩৯",
+        "raw_fact": "উদ্ভিদকে প্লবতা প্রদান করে ও বাতান্বয়নে সাহায্য করে → অ্যারেনকাইমা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_140",
+      "type": "single",
+      "question": "কোন গোত্রের উদ্ভিদের পাতার ত্বকে মাইরোসিন কোষ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পোয়েসি",
+        "b": "মালভেসি",
+        "c": "ক্রুসিফেরি",
+        "d": "সোলানেসি"
+      },
+      "answer": "c",
+      "explanation": "ক্রুসিফেরি গোত্রের উদ্ভিদের পাতার ত্বকে মাইরোসিন কোষ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪০",
+        "raw_fact": "যে গোত্রের উদ্ভিদের পাতার ত্বকে মাইরোসিন কোষ থাকে → ক্রুসিফেরি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_141",
+      "type": "single",
+      "question": "কোন গোত্রের উদ্ভিদের পাতার ত্বকে বুলিফর্ম কোষ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্রুসিফেরি",
+        "b": "মালভেসি",
+        "c": "সোলানেসি",
+        "d": "পোয়েসি (Poaceae)"
+      },
+      "answer": "d",
+      "explanation": "পোয়েসি (Poaceae) গোত্রের উদ্ভিদের পাতার ত্বকে বুলিফর্ম কোষ থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪১",
+        "raw_fact": "যে গোত্রের উদ্ভিদের পাতার ত্বকে বুলিফর্ম কোষ থাকে → পোয়েসি (Poaceae)।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_142",
+      "type": "multiple_completion",
+      "question": "ডায়াসাইটিক ধরনের পত্ররন্ধ্র পাওয়া যায়—",
+      "statements": [
+        "i. সরিষা উদ্ভিদে",
+        "ii. চিরতা উদ্ভিদে",
+        "iii. কলসী উদ্ভিদে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "চিরতা ও কলসী উদ্ভিদে ডায়াসাইটিক ধরনের পত্ররন্ধ্র পাওয়া যায়; সরিষায় অ্যানাইসোসাইটিক পত্ররন্ধ্র থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪২",
+        "raw_fact": "যে সব উদ্ভিদে ডায়াসাইটিক ধরনের পত্ররন্ধ্র পাওয়া যায় → চিরতা ও কলসী।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_143",
+      "type": "multiple_completion",
+      "question": "গ্রামিনিয়াস ধরনের পত্ররন্ধ্র পাওয়া যায়—",
+      "statements": [
+        "i. ধান উদ্ভিদে",
+        "ii. গম উদ্ভিদে",
+        "iii. চিরতা উদ্ভিদে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ধান ও গম উদ্ভিদে গ্রামিনিয়াস ধরনের পত্ররন্ধ্র পাওয়া যায়; চিরতায় ডায়াসাইটিক পত্ররন্ধ্র থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪৩",
+        "raw_fact": "যে সব উদ্ভিদে গ্রামিনিয়াস ধরনের পত্ররন্ধ্র পাওয়া যায় → ধান ও গম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_144",
+      "type": "single",
+      "question": "সরিষা উদ্ভিদে কোন ধরনের পত্ররন্ধ্র পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যানাইসোসাইটিক",
+        "b": "ডায়াসাইটিক",
+        "c": "গ্রামিনিয়াস",
+        "d": "অ্যানোমোসাইটিক"
+      },
+      "answer": "a",
+      "explanation": "সরিষা উদ্ভিদে অ্যানাইসোসাইটিক ধরনের পত্ররন্ধ্র পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪৪",
+        "raw_fact": "সরিষা উদ্ভিদে যে ধরনের পত্ররন্ধ্র পাওয়া যায় → অ্যানাইসোসাইটিক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_145",
+      "type": "single",
+      "question": "কোন ধরনের পত্ররন্ধ্রে দুটি ডাম্বেল আকৃতির রক্ষীকোষ দুটি সহকারি কোষ দ্বারা বেষ্টিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডায়াসাইটিক",
+        "b": "গ্রামিনিয়াস",
+        "c": "অ্যানাইসোসাইটিক",
+        "d": "অ্যানোমোসাইটিক"
+      },
+      "answer": "b",
+      "explanation": "গ্রামিনিয়াস ধরনের পত্ররন্ধ্রে দুটি ডাম্বেল আকৃতির রক্ষীকোষ দুটি সহকারি কোষ দ্বারা বেষ্টিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪৫",
+        "raw_fact": "যে ধরনের পত্ররন্ধ্রে দুটি ডাম্বেল আকৃতির রক্ষীকোষ দুটি সহকারি কোষ দ্বারা বেষ্টিত থাকে → গ্রামিনিয়াস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_146",
+      "type": "multiple_completion",
+      "question": "ক্রুসিফেরি গোত্রের অন্তর্ভুক্ত উদ্ভিদ হলো—",
+      "statements": [
+        "i. সরিষা",
+        "ii. রাই",
+        "iii. মূলা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "সরিষা, রাই ও মূলা ক্রুসিফেরি গোত্রের উদ্ভিদ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪৬",
+        "raw_fact": "ক্রুসিফেরি গোত্রের উদ্ভিদ → সরিষা, রাই, মূলা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_147",
+      "type": "single",
+      "question": "পাতার প্রসারণ ও বিকাশে ভূমিকা রাখে কোন এপিডার্মাল কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রক্ষীকোষ",
+        "b": "মাইরোসিন কোষ",
+        "c": "বুলিফর্ম কোষ",
+        "d": "সহকারী কোষ"
+      },
+      "answer": "c",
+      "explanation": "বুলিফর্ম এপিডার্মাল কোষ পাতার প্রসারণ ও বিকাশে ভূমিকা রাখে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪৭",
+        "raw_fact": "পাতার প্রসারণ ও বিকাশে ভূমিকা রাখে যে এপিডার্মাল কোষ → বুলিফর্ম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_148",
+      "type": "single",
+      "question": "কীটপতঙ্গ প্রতিহত করতে সহায়তা করে এমন বিশেষ ধরনের বহুকোষী ট্রাইকোম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মূলরোম",
+        "b": "শল্ক",
+        "c": "পানিথলি",
+        "d": "পিড়কা"
+      },
+      "answer": "d",
+      "explanation": "পিড়কা হলো বিশেষ ধরনের বহুকোষী ট্রাইকোম যা কীটপতঙ্গ প্রতিহত করতে সহায়তা করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪৮",
+        "raw_fact": "বিশেষ ধরনের বহুকোষী ট্রাইকোম যা কীটপতঙ্গ প্রতিহত করতে সহায়তা করে → পিড়কা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_149",
+      "type": "single",
+      "question": "মূল ও কাণ্ডের যে অঞ্চলে পরিবহন কলাতন্ত্র বিস্তৃত থাকে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টিলি",
+        "b": "কর্টেক্স",
+        "c": "অধঃত্বক",
+        "d": "এপিডার্মিস"
+      },
+      "answer": "a",
+      "explanation": "মূল ও কাণ্ডের যে অঞ্চলে পরিবহন কলাতন্ত্র বিস্তৃত থাকে তাকে স্টিলি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৪৯",
+        "raw_fact": "মূল ও কাণ্ডের যে অঞ্চলে পরিবহন কলাতন্ত্র বিস্তৃত থাকে তাকে বলে → স্টিলি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_150",
+      "type": "single",
+      "question": "ভাস্কুলার বান্ডলের পানিরোধক হিসেবে কোন স্টিলীয় অংশ কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরিচক্র",
+        "b": "অন্তঃত্বক",
+        "c": "মজ্জা",
+        "d": "মজ্জারশ্মি"
+      },
+      "answer": "b",
+      "explanation": "ভাস্কুলার বান্ডলের পানিরোধক হিসেবে অন্তঃত্বক কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৫০",
+        "raw_fact": "ভাস্কুলার বান্ডলের পানিরোধক হিসেবে যে স্টিলীয় অংশ কাজ করে → অন্তঃত্বক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_151",
+      "type": "multiple_completion",
+      "question": "ট্রাইকোমের কাজ হলো—",
+      "statements": [
+        "i. প্রাণির হজমে ব্যাঘাত ঘটানো",
+        "ii. খাদ্য ও পানি পরিবহণ করা",
+        "iii. উদ্ভিদদেহে ছত্রাক জন্মাতে বাঁধা দেওয়া"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ট্রাইকোম প্রাণির হজমে ব্যাঘাত ঘটায় ও উদ্ভিদদেহে ছত্রাক জন্মাতে বাঁধা দেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৫১",
+        "raw_fact": "প্রাণির হজমে ব্যাঘাত ঘটায় ও উদ্ভিদদেহে ছত্রাক জন্মাতে বাঁধা দেয় → ট্রাইকোম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_152",
+      "type": "single",
+      "question": "ভ্রূণীয় বিকাশের সময় প্রথম গঠিত জাইলেম টিস্যুকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেটাজাইলেম",
+        "b": "সেকেন্ডারি জাইলেম",
+        "c": "প্রোটোজাইলেম",
+        "d": "প্রোক্যাম্বিয়াম"
+      },
+      "answer": "c",
+      "explanation": "ভ্রূণীয় বিকাশের সময় প্রথম গঠিত জাইলেম টিস্যু হলো প্রোটোজাইলেম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৫২",
+        "raw_fact": "ভ্রূণীয় বিকাশের সময় প্রথম গঠিত জাইলেম টিস্যু → প্রোটোজাইলেম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_153",
+      "type": "single",
+      "question": "ভ্রূণীয় বিকাশের পরবর্তী সময়ে গঠিত জাইলেম টিস্যুকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটোজাইলেম",
+        "b": "প্রোমেরিস্টেম",
+        "c": "প্রোটোডার্ম",
+        "d": "মেটাজাইলেম"
+      },
+      "answer": "d",
+      "explanation": "ভ্রূণীয় বিকাশের পরবর্তী সময়ে গঠিত জাইলেম টিস্যু হলো মেটাজাইলেম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৫৩",
+        "raw_fact": "ভ্রূণীয় বিকাশের পরবর্তী সময়ে গঠিত জাইলেম টিস্যু → মেটাজাইলেম।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_154",
+      "type": "multiple_completion",
+      "question": "ফ্লোয়েম প্যারেনকাইমা উপস্থিত থাকে—",
+      "statements": [
+        "i. একবীজপত্রী উদ্ভিদে",
+        "ii. সকল ফার্ন উদ্ভিদে",
+        "iii. দ্বিবীজপত্রী আবৃতবীজী উদ্ভিদে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "সকল ফার্ন ও দ্বিবীজপত্রী আবৃতবীজী উদ্ভিদে ফ্লোয়েম প্যারেনকাইমা উপস্থিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৫৪",
+        "raw_fact": "ফ্লোয়েম প্যারেনকাইমা উপস্থিত থাকে → সকল ফার্ন ও দ্বিবীজপত্রী আবৃতবীজী উদ্ভিদে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_155",
+      "type": "single",
+      "question": "কচু মূলে ভাস্কুলার বান্ডলে জাইলেম বা ফ্লোয়েম কয়টি দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫-৭টি",
+        "b": "১-২টি",
+        "c": "২-৪টি",
+        "d": "৩-৪টি"
+      },
+      "answer": "a",
+      "explanation": "কচু মূলে ভাস্কুলার বান্ডলে ৫-৭টি জাইলেম বা ফ্লোয়েম দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৫৫",
+        "raw_fact": "কচু মূলে ভাস্কুলার বান্ডলে জাইলেম বা ফ্লোয়েম দেখা যায় → ৫-৭টি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_156",
+      "type": "single",
+      "question": "প্যারেনকাইমা কোষের আকৃতি কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্ধচন্দ্রাকৃতি",
+        "b": "গোলাকার",
+        "c": "ডাম্বেল আকৃতির",
+        "d": "সুচালো"
+      },
+      "answer": "b",
+      "explanation": "প্যারেনকাইমা কোষের আকৃতি গোলাকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৫৬",
+        "raw_fact": "প্যারেনকাইমা কোষের আকৃতি → গোলাকার।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_157",
+      "type": "single",
+      "question": "কোন টিস্যুর প্রোটোপ্লাজম ক্রমান্বয়ে মৃত কোষে পরিণত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারেনকাইমা",
+        "b": "কোলেনকাইমা",
+        "c": "স্ক্লেরেনকাইমা",
+        "d": "অ্যারেনকাইমা"
+      },
+      "answer": "c",
+      "explanation": "স্ক্লেরেনকাইমা টিস্যুর প্রোটোপ্লাজম ক্রমান্বয়ে মৃত কোষে পরিণত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৫৭",
+        "raw_fact": "প্রোটোপ্লাজম ক্রমান্বয়ে মৃত কোষে পরিণত হয় → স্ক্লেরেনকাইমা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_158",
+      "type": "multiple_completion",
+      "question": "শীর্ষস্থ ভাজক টিস্যু একটিমাত্র কোষ নিয়ে গঠিত—",
+      "statements": [
+        "i. ব্রায়োফাইটে",
+        "ii. টেরিডোফাইটে",
+        "iii. আবৃতবীজী উদ্ভিদে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ব্রায়োফাইট ও টেরিডোফাইটে শীর্ষস্থ ভাজক টিস্যু একটিমাত্র কোষ নিয়ে গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৫৮",
+        "raw_fact": "শীর্ষস্থ ভাজক টিস্যু একটিমাত্র কোষ নিয়ে গঠিত → ব্রায়োফাইট ও টেরিডোফাইটে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_159",
+      "type": "single",
+      "question": "তিনটি সাবসিডিয়ারি কোষ দ্বারা পরিবেষ্টিত স্টোমাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Anomocytic",
+        "b": "Diacytic",
+        "c": "Paracytic",
+        "d": "Anisocyte"
+      },
+      "answer": "d",
+      "explanation": "তিনটি সাবসিডিয়ারি কোষ দ্বারা পরিবেষ্টিত স্টোমাকে Anisocyte বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৫৯",
+        "raw_fact": "তিনটি সাবসিডিয়ারি কোষ দ্বারা পরিবেষ্টিত স্টোমাকে → Anisocyte.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_160",
+      "type": "single",
+      "question": "জলজ ভাসমান উদ্ভিদের পত্ররন্ধ্র কোথায় থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ঊর্ধ্বত্বকে",
+        "b": "নিম্নত্বকে",
+        "c": "মূলের ত্বকে",
+        "d": "পাতার কিনারায়"
+      },
+      "answer": "a",
+      "explanation": "জলজ ভাসমান উদ্ভিদের পত্ররন্ধ্র ঊর্ধ্বত্বকে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৬০",
+        "raw_fact": "জলজ ভাসমান উদ্ভিদের পত্ররন্ধ্র থাকে → ঊর্ধ্বত্বকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_161",
+      "type": "single",
+      "question": "কোলেনকাইমা টিস্যু কোথায় উপস্থিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একবীজপত্রীর কাণ্ডের অধঃত্বকে",
+        "b": "দ্বিবীজপত্রীর কাণ্ডের অধঃত্বকে",
+        "c": "একবীজপত্রীর মূলের অধঃত্বকে",
+        "d": "দ্বিবীজপত্রীর মূলের এপিব্লেমায়"
+      },
+      "answer": "b",
+      "explanation": "দ্বিবীজপত্রীর কাণ্ডের অধঃত্বকে কোলেনকাইমা উপস্থিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৬১",
+        "raw_fact": "কোলেনকাইমা উপস্থিত → দ্বিবীজপত্রীর কাণ্ডের অধঃত্বকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_162",
+      "type": "single",
+      "question": "এন্ডোডার্মিসের ভান্ডার কোষ হিসেবে কোনটি কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্যাসপেরিয়ান স্ট্রিপ",
+        "b": "পারণকোষ",
+        "c": "স্টার্চ সিথ",
+        "d": "গুচ্ছটুপি"
+      },
+      "answer": "c",
+      "explanation": "স্টার্চ সিথ এন্ডোডার্মিসের ভান্ডার কোষ হিসেবে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৬২",
+        "raw_fact": "এন্ডোডার্মিসের ভান্ডার কোষ হিসেবে কাজ করে → স্টার্চ সিথ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_163",
+      "type": "single",
+      "question": "মজ্জারশ্মি কেবল কোথায় দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "একবীজপত্রী উদ্ভিদ কাণ্ডে",
+        "b": "একবীজপত্রী উদ্ভিদ মূলে",
+        "c": "আবৃতবীজী উদ্ভিদের পাতায়",
+        "d": "দ্বিবীজপত্রী উদ্ভিদ কাণ্ডে"
+      },
+      "answer": "d",
+      "explanation": "মজ্জারশ্মি কেবল দ্বিবীজপত্রী উদ্ভিদ কাণ্ডে দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৬৩",
+        "raw_fact": "মজ্জারশ্মি দেখা যায় কেবল → দ্বিবীজপত্রী উদ্ভিদ কাণ্ডে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_164",
+      "type": "single",
+      "question": "মজ্জা রশ্মি কোন টিস্যু দিয়ে তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারেনকাইমা টিস্যু",
+        "b": "কোলেনকাইমা টিস্যু",
+        "c": "স্ক্লেরেনকাইমা টিস্যু",
+        "d": "ভাজক টিস্যু"
+      },
+      "answer": "a",
+      "explanation": "মজ্জা রশ্মি প্যারেনকাইমা টিস্যু দিয়ে তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৬৪",
+        "raw_fact": "মজ্জা রশ্মি তৈরি হয় → প্যারেনকাইমা টিস্যু দিয়ে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_165",
+      "type": "single",
+      "question": "নিম্ন এপিডার্মিসের কাছাকাছি গোলাকার কোষ নিয়ে গঠিত স্তর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যালিসেড প্যারেনকাইমা",
+        "b": "স্পঞ্জি প্যারেনকাইমা",
+        "c": "কোলেনকাইমা",
+        "d": "স্ক্লেরেনকাইমা"
+      },
+      "answer": "b",
+      "explanation": "নিম্ন এপিডার্মিসের কাছাকাছি গোলাকার কোষ নিয়ে গঠিত স্তর হলো স্পঞ্জি প্যারেনকাইমা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৬৫",
+        "raw_fact": "নিম্ন এপিডার্মিসের কাছাকাছি গোলাকার কোষ নিয়ে গঠিত স্তর → স্পঞ্জি প্যারেনকাইমা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_166",
+      "type": "single",
+      "question": "স্পাইকলেট পুষ্পবিন্যাসযুক্ত উদ্ভিদের কাণ্ডে পরিবহন কলাগুচ্ছ কোন প্রকৃতির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সংযুক্ত ও মুক্ত",
+        "b": "অরীয়",
+        "c": "সংযুক্ত ও বদ্ধ",
+        "d": "কেন্দ্রিক"
+      },
+      "answer": "c",
+      "explanation": "স্পাইকলেট পুষ্পবিন্যাসযুক্ত উদ্ভিদের কাণ্ডে পরিবহন কলাগুচ্ছ সংযুক্ত ও বদ্ধ প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৬৬",
+        "raw_fact": "স্পাইকলেট পুষ্পবিন্যাসযুক্ত উদ্ভিদের কাণ্ডে পরিবহন কলাগুচ্ছ → সংযুক্ত ও বদ্ধ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_167",
+      "type": "single",
+      "question": "সূর্যমুখী উদ্ভিদের কাণ্ডের ভাস্কুলার বান্ডলের প্রকৃতি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সমদ্বিপার্শ্বীয়",
+        "b": "অরীয়",
+        "c": "কেন্দ্রিক",
+        "d": "সমপার্শ্বীয় বদ্ধ"
+      },
+      "answer": "d",
+      "explanation": "সূর্যমুখী উদ্ভিদের কাণ্ডের ভাস্কুলার বান্ডলের প্রকৃতি সমপার্শ্বীয় বদ্ধ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৬৭",
+        "raw_fact": "সূর্যমুখী উদ্ভিদের কাণ্ডের ভাস্কুলার বান্ডলের প্রকৃতি → সমপার্শ্বীয় বদ্ধ।",
+        "section": "আপডেট ইনফো (হাসান স্যার (চতুর্দশ সংস্করণ-২০২৬))",
+        "author": "হাসান স্যার (চতুর্দশ সংস্করণ-২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_168",
+      "type": "single",
+      "question": "সর্বপ্রথম Tissue শব্দটি ব্যবহার করেন কোন বিজ্ঞানী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "M.F.X Bichat",
+        "b": "Robert Hooke",
+        "c": "Nehemiah Grew",
+        "d": "Karl Nageli"
+      },
+      "answer": "a",
+      "explanation": "সর্বপ্রথম Tissue শব্দটি ব্যবহার করেন ফরাসী বিজ্ঞানী M.F.X Bichat।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৬৮",
+        "raw_fact": "সর্বপ্রথম Tissue শব্দটি ব্যবহার করেন → ফরাসী বিজ্ঞানী M.F.X Bichat.",
+        "section": "আপডেট ইনফো (হাসান স্যার (চতুর্দশ সংস্করণ-২০২৬))",
+        "author": "হাসান স্যার (চতুর্দশ সংস্করণ-২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_169",
+      "type": "single",
+      "question": "সিভনলের কোষ কোন প্রকৃতির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মৃত",
+        "b": "জীবিত",
+        "c": "অকোষীয়",
+        "d": "ভাজক"
+      },
+      "answer": "b",
+      "explanation": "সিভনলের কোষ জীবিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৬৯",
+        "raw_fact": "সিভনলের কোষ → জীবিত।",
+        "section": "আপডেট ইনফো (হাসান স্যার (চতুর্দশ সংস্করণ-২০২৬))",
+        "author": "হাসান স্যার (চতুর্দশ সংস্করণ-২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_170",
+      "type": "multiple_completion",
+      "question": "পরিণত সিভ কোষে অনুপস্থিত থাকে—",
+      "statements": [
+        "i. নিউক্লিয়াস",
+        "ii. রাইবোসোম",
+        "iii. সুস্পষ্ট কোষগহ্বর ও সাইটোস্কেলিটন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "পরিণত সিভ কোষে নিউক্লিয়াস, রাইবোসোম, সুস্পষ্ট কোষগহ্বর ও সাইটোস্কেলিটন থাকে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৭০",
+        "raw_fact": "পরিণত সিভ কোষে থাকে না → নিউক্লিয়াস, রাইবোসোম, সুস্পষ্ট কোষগহ্বর ও সাইটোস্কেলিটন।",
+        "section": "আপডেট ইনফো (হাসান স্যার (চতুর্দশ সংস্করণ-২০২৬))",
+        "author": "হাসান স্যার (চতুর্দশ সংস্করণ-২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_171",
+      "type": "single",
+      "question": "নিচের কোনটি খাদ্য পরিবহণ করে না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সীভনল",
+        "b": "অন্তঃফ্লোয়েম",
+        "c": "সঙ্গীকোষ",
+        "d": "প্যারেনকাইমা টিস্যু"
+      },
+      "answer": "c",
+      "explanation": "সঙ্গীকোষ খাদ্য পরিবহণ করে না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৭১",
+        "raw_fact": "খাদ্য পরিবহণ করে না → সঙ্গীকোষ।",
+        "section": "আপডেট ইনফো (হাসান স্যার (চতুর্দশ সংস্করণ-২০২৬))",
+        "author": "হাসান স্যার (চতুর্দশ সংস্করণ-২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_172",
+      "type": "multiple_completion",
+      "question": "সঙ্গীকোষে উপস্থিত থাকে—",
+      "statements": [
+        "i. বড়ো নিউক্লিয়াস ও ঘন সাইটোপ্লাজম",
+        "ii. সুস্পষ্ট বড়ো কোষগহ্বর",
+        "iii. প্রচুর রাইবোসোম ও ছোটো কোষ গহ্বর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সঙ্গীকোষে বড়ো নিউক্লিয়াস, ঘন সাইটোপ্লাজম, প্রচুর রাইবোসোম ও ছোটো কোষ গহ্বর থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "১৭২",
+        "raw_fact": "সঙ্গীকোষে থাকে → বড়ো নিউক্লিয়াস, ঘন সাইটোপ্লাজম, প্রচুর রাইবোসোম, ছোটো কোষ গহ্বর।",
+        "section": "আপডেট ইনফো (হাসান স্যার (চতুর্দশ সংস্করণ-২০২৬))",
+        "author": "হাসান স্যার (চতুর্দশ সংস্করণ-২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_T01",
+      "type": "single",
+      "question": "মূল বা কাণ্ডের অগ্রভাগের শীর্ষদেশে কোন ভাজক টিস্যু থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রাইমারি ভাজক টিস্যু",
+        "b": "সেকেন্ডারি ভাজক টিস্যু",
+        "c": "ইন্টারক্যালারি ভাজক টিস্যু",
+        "d": "প্রোমেরিস্টেম/প্রারম্ভিক ভাজক টিস্যু"
+      },
+      "answer": "d",
+      "explanation": "মূল বা কাণ্ডের অগ্রভাগের শীর্ষদেশে প্রোমেরিস্টেম/প্রারম্ভিক ভাজক টিস্যু থাকে; কিন্তু মূল ও কাণ্ডের শীর্ষে থাকে প্রাইমারি ভাজক টিস্যু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "মূল বা কাণ্ডের অগ্রভাগের শীর্ষদেশে থাকে প্রোমেরিস্টেম/প্রারম্ভিক ভাজক টিস্যু; মূল ও কাণ্ডের শীর্ষে থাকে প্রাইমারি ভাজক টিস্যু।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_T02",
+      "type": "single",
+      "question": "পানি-পত্ররন্ধ্রের ক্ষেত্রে নিচের কোনটি সঠিক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রক্ষীকোষ দ্বারা নিয়ন্ত্রণশীল নয়",
+        "b": "রক্ষীকোষ দ্বারা নিয়ন্ত্রণশীল",
+        "c": "ক্যাসপেরিয়ান স্ট্রিপ দ্বারা নিয়ন্ত্রিত",
+        "d": "ক্যাম্বিয়াম দ্বারা নিয়ন্ত্রিত"
+      },
+      "answer": "a",
+      "explanation": "পত্ররন্ধ্র রক্ষীকোষ দ্বারা নিয়ন্ত্রণশীল হলেও পানি-পত্ররন্ধ্র রক্ষীকোষ দ্বারা নিয়ন্ত্রণশীল নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "পত্ররন্ধ্র → রক্ষীকোষ দ্বারা নিয়ন্ত্রণশীল; পানি-পত্ররন্ধ্র → রক্ষীকোষ দ্বারা নিয়ন্ত্রণশীল নয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_T03",
+      "type": "multiple_completion",
+      "question": "অন্তঃত্বকের বৈশিষ্ট্য সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. ক্যাসপেরিয়ান স্ট্রিপ থাকে দ্বিবীজপত্রী উদ্ভিদের কাণ্ডের অন্তঃত্বকে",
+        "ii. ক্যাসপেরিয়ান স্ট্রিপ থাকে একবীজপত্রী উদ্ভিদের মূলের অন্তঃত্বকে",
+        "iii. শ্বেতসার আবরণ থাকে দ্বিবীজপত্রী উদ্ভিদের কাণ্ডের অন্তঃত্বকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ক্যাসপেরিয়ান স্ট্রিপ থাকে একবীজপত্রী উদ্ভিদের মূলের অন্তঃত্বকে এবং শ্বেতসার আবরণ থাকে দ্বিবীজপত্রী উদ্ভিদের কাণ্ডের অন্তঃত্বকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "ক্যাসপেরিয়ান স্ট্রিপ থাকে → একবীজপত্রী উদ্ভিদের মূলের অন্তঃত্বকে; আর, শ্বেতসার আবরণ থাকে → দ্বিবীজপত্রী উদ্ভিদের কাণ্ডের অন্তঃত্বকে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_T04",
+      "type": "multiple_completion",
+      "question": "ভাস্কুলার বান্ডলে জাইলেমের সজ্জা সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. কাণ্ডে এন্ডার্ক, যেখানে প্রোটোজাইলেম কেন্দ্রের দিকে থাকে",
+        "ii. মূলে এক্সার্ক, যেখানে প্রোটোজাইলেম পরিধির দিকে থাকে",
+        "iii. পাতায় মেসার্ক সজ্জা দেখা যায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "কাণ্ডে এন্ডার্ক (মেটাজাইলেম পরিধির দিকে, প্রোটোজাইলেম কেন্দ্রের দিকে), মূলে এক্সার্ক (মেটাজাইলেম কেন্দ্রের দিকে, প্রোটোজাইলেম পরিধির দিকে) এবং পাতায় মেসার্ক সজ্জা থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "ভাস্কুলার বান্ডল: কাণ্ডে → এন্ডার্ক (মেটাজাইলেম পরিধির দিকে, প্রোটোজাইলেম কেন্দ্রের দিকে); মূলে → এক্সার্ক (মেটাজাইলেম কেন্দ্রের দিকে, প্রোটোজাইলেম পরিধি দিকে); পাতায় → মেসার্ক।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_T05",
+      "type": "single",
+      "question": "দ্বিবীজপত্রী উদ্ভিদের ভাস্কুলার বান্ডল কোন প্রকৃতির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বদ্ধ সমপার্শ্বীয়",
+        "b": "মুক্ত সমপার্শ্বীয়",
+        "c": "হ্যাড্রোসেন্ট্রিক",
+        "d": "লেপ্টোসেন্ট্রিক"
+      },
+      "answer": "b",
+      "explanation": "একবীজপত্রী উদ্ভিদের ভাস্কুলার বান্ডল বদ্ধ সমপার্শ্বীয়; কিন্তু দ্বিবীজপত্রী উদ্ভিদের ভাস্কুলার বান্ডল মুক্ত সমপার্শ্বীয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "একবীজপত্রী উদ্ভিদের ভাস্কুলার বান্ডল → বদ্ধ সমপার্শ্বীয়; কিন্তু, দ্বিবীজপত্রী উদ্ভিদের ভাস্কুলার বান্ডল → মুক্ত সমপার্শ্বীয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_T06",
+      "type": "single",
+      "question": "একবীজপত্রী উদ্ভিদের কাণ্ডের অধঃত্বক কোন টিস্যু দিয়ে গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোলেনকাইমা",
+        "b": "প্যারেনকাইমা",
+        "c": "স্ক্লেরেনকাইমা",
+        "d": "অ্যারেনকাইমা"
+      },
+      "answer": "c",
+      "explanation": "একবীজপত্রী উদ্ভিদের কাণ্ডের অধঃত্বক স্ক্লেরেনকাইমা দিয়ে এবং দ্বিবীজপত্রী উদ্ভিদের কাণ্ডের অধঃত্বক কোলেনকাইমা দিয়ে গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "একবীজপত্রী উদ্ভিদের কাণ্ডের অধঃত্বক → স্ক্লেরেনকাইমা দিয়ে গঠিত; কিন্তু, দ্বিবীজপত্রী উদ্ভিদের কাণ্ডের অধঃত্বক → কোলেনকাইমা দিয়ে গঠিত।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch08_T07",
+      "type": "single",
+      "question": "মূলের কর্টেক্সের প্রধান কাজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খাদ্য ও পানি সঞ্চয়",
+        "b": "শুধু খাদ্য সঞ্চয়",
+        "c": "পানি পরিবহণ",
+        "d": "প্রস্বেদন নিয়ন্ত্রণ"
+      },
+      "answer": "a",
+      "explanation": "মূলের কর্টেক্সের কাজ খাদ্য ও পানি সঞ্চয়; কিন্তু মজ্জার কাজ খাদ্য সঞ্চয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 25,
+        "book_page": null,
+        "fact_no": "T-07",
+        "raw_fact": "মূলের কর্টেক্সের কাজ → খাদ্য ও পানি সঞ্চয়; কিন্তু মজ্জার কাজ → খাদ্য সঞ্চয়।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

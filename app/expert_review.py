@@ -7,6 +7,11 @@ data/<subject>/_review/reviews.json (a sub-folder, so the chapter validators nev
 Each verdict keeps a fingerprint of the question as it was reviewed. If the question is edited
 later, the verdict becomes "stale" and the question returns to the unreviewed queue.
 
+Questions that need an expert check for a known reason (e.g. the book's printed answer differs from
+standard textbooks, or the book contradicts itself) are listed in data/<subject>/_review/needs_review.json
+as {"items": {"<question id>": "<reason in Bengali>"}}; they form the "রিভিউ দরকার" category and the
+reason is shown on each card and in the export.
+
 The export (Markdown) lists every ভুল / সন্দেহজনক question with the expert's comment, ready to be
 turned into fixes with the usual `user_note` / `correction` workflow (see README).
 """
@@ -31,6 +36,7 @@ OPTION_LABELS_BN = {"a": "ক", "b": "খ", "c": "গ", "d": "ঘ"}
 
 CATEGORIES: list[tuple[str, str, str]] = [
     # key, label, what it means
+    ("needs_review", "রিভিউ দরকার", "বইয়ের উত্তর প্রচলিত তথ্য থেকে ভিন্ন, বা বই নিজেই স্ববিরোধী — বিশেষজ্ঞের যাচাই দরকার"),
     ("corrected", "সংশোধনী আছে", "বইয়ের তথ্য থেকে সরে আসা প্রশ্ন — বিশেষজ্ঞের অনুমোদন দরকার"),
     ("flagged", "ভেরিফায়ার ফ্ল্যাগ", "স্বয়ংক্রিয় যাচাইয়ে সন্দেহজনক চিহ্নিত"),
     ("timebound", "সময়নির্ভর (২০২৬)", "উত্তর সময়ের সাথে বদলাতে পারে"),
@@ -114,13 +120,25 @@ def create_router(
             out.setdefault(f"{subject}_{cid}_{ascii_id}", []).append(f"{code} {msg}")
         return out
 
+    def needs_review_path(subject: str) -> Path:
+        return data_dir / subject / "_review" / "needs_review.json"
+
+    def load_needs_review(subject: str) -> dict[str, str]:
+        """{question id: reason} for questions an expert must check (see module docstring)."""
+        p = needs_review_path(subject)
+        if not p.exists():
+            return {}
+        return json.loads(p.read_text(encoding="utf-8")).get("items", {})
+
     def load_corpus(subject: str) -> tuple[list[dict], dict[str, list[str]]]:
         """All questions of a subject in catalog order, each with its set info; cached by file mtimes."""
         d = data_dir / subject
         files = sorted(d.glob("*.json"))
         report = d / "_mcq_report.md"
+        nr = needs_review_path(subject)
         key = tuple((f.name, f.stat().st_mtime_ns) for f in files) + (
             (report.stat().st_mtime_ns if report.exists() else 0),
+            (nr.stat().st_mtime_ns if nr.exists() else 0),
         )
         hit = cache.get(subject)
         if hit and hit[0] == key:
@@ -147,12 +165,17 @@ def create_router(
                     "q": q,
                 })
         flags = parse_verifier_flags(subject)
+        notes = load_needs_review(subject)
+        for it in items:
+            it["review_note"] = notes.get(it["q"]["id"])
         cache[subject] = (key, items, flags)
         return items, flags
 
     def categories_of(item: dict, flags: dict[str, list[str]]) -> set[str]:
         q = item["q"]
         cats = {"all"}
+        if item.get("review_note"):
+            cats.add("needs_review")
         if (q.get("source") or {}).get("correction"):
             cats.add("corrected")
         if q["id"] in flags:
@@ -233,6 +256,7 @@ def create_router(
                 "question": q,
                 "categories": sorted(categories_of(it, flags) - {"all"}),
                 "verifier_flags": flags.get(q["id"], []),
+                "review_note": it.get("review_note"),
                 "status": status_of(it, reviews),
                 "review": reviews.get(q["id"]),
             })
@@ -307,6 +331,8 @@ def create_router(
                 )
                 lines.append(f"- **Options:** {opts}")
                 lines.append(f"- **Printed fact:** {src.get('raw_fact', '')}")
+                if it.get("review_note"):
+                    lines.append(f"- **রিভিউ দরকার কেন:** {it['review_note']}")
                 if src.get("correction"):
                     lines.append(f"- **সংশোধনী (ours):** {src['correction']}")
                 lines.append(f"- **Verdict:** {VERDICT_LABELS[r['verdict']]} — {r.get('reviewer', '')}, {r.get('at', '')}")

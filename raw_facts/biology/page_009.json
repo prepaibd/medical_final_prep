@@ -51,9 +51,8 @@
         },
         {
           "fact_no": "৬১",
-          "raw_text": "অলিগোপেপটাইডে অ্যামিনো এসিডের সংখ্যা → ≤ ১০ টি।",
-          "uncertain": true,
-          "uncertain_reason": "OCR read '৪১০ টি' for '≤ ১০ টি' or '২-১০ টি'"
+          "raw_text": "অলিগোপেপটাইডে অ্যামিনো এসিডের সংখ্যা → ৪ - ১০ টি।",
+          "resolution": "Verified against scan: book prints '৪ - ১০ টি' (not '≤ ১০ টি')."
         },
         {
           "fact_no": "৬২",
@@ -77,9 +76,8 @@
         },
         {
           "fact_no": "৬৭",
-          "raw_text": "বার্লির β- অ্যামাইলেজ → অ্যালবিউমিন।",
-          "uncertain": true,
-          "uncertain_reason": "OCR dropped Greek symbol 'β' before '- অ্যামাইলেজ'"
+          "raw_text": "বার্লির β - অ্যামাইলেজ → অ্যালবিউমিন।",
+          "resolution": "Verified against scan: book prints 'বার্লির β - অ্যামাইলেজ → অ্যালবিউমিন।'."
         },
         {
           "fact_no": "৬৮",

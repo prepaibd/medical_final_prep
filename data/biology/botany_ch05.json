@@ -1,0 +1,5514 @@
+{
+  "chapter_id": "botany_ch05",
+  "subject_id": "biology",
+  "subject_name": "জীববিজ্ঞান",
+  "paper": "উদ্ভিদবিজ্ঞান",
+  "chapter_no": 5,
+  "chapter_title": "শৈবাল ও ছত্রাক",
+  "reference_book": "হাসান স্যার",
+  "questions": [
+    {
+      "id": "biology_botany_ch05_01",
+      "type": "single",
+      "question": "নিচের কোন শৈবালটি কোরাল প্রাচীর গঠন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাদামি শৈবাল",
+        "b": "লোহিত শৈবাল",
+        "c": "সবুজ শৈবাল",
+        "d": "নীলাভ-সবুজ শৈবাল"
+      },
+      "answer": "b",
+      "explanation": "লোহিত শৈবাল কোরাল প্রাচীর গঠন করে।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "কোরাল প্রাচীর গঠন করে → লোহিত শৈবাল। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_02",
+      "type": "single",
+      "question": "গবেষকগণ কোন শৈবাল থেকে ন্যানোফিল্টার তৈরি করেছেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chlorella",
+        "b": "Sargassum",
+        "c": "Pithophora",
+        "d": "Macrocystis"
+      },
+      "answer": "c",
+      "explanation": "গবেষকগণ Pithophora শৈবাল থেকে ন্যানোফিল্টার তৈরি করেছেন।",
+      "exam_tags": [
+        "DAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "গবেষকগণ ন্যানোফিল্টার তৈরি করেছেন → Pithophora থেকে। [DAT: 23-24]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_03",
+      "type": "single",
+      "question": "জলজ বাস্তুতন্ত্রের উৎপাদক হিসেবে পরিচিত নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডায়াটম",
+        "b": "লাইকেন",
+        "c": "ছত্রাক",
+        "d": "মাশরুম"
+      },
+      "answer": "a",
+      "explanation": "ডায়াটম জলজ বাস্তুতন্ত্রের উৎপাদক।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "ডায়াটম → জলজ বাস্তুতন্ত্রের উৎপাদক। [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_04",
+      "type": "multiple_completion",
+      "question": "শৈবালের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. স্বভোজী",
+        "ii. এককোষী হতে পারে",
+        "iii. বহুকোষী হতে পারে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "শৈবাল হলো স্বভোজী এককোষী বা বহুকোষী জীব।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "শৈবাল → স্বভোজী এককোষী বা বহুকোষী। [DAT: 22-23]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_05",
+      "type": "single",
+      "question": "শ্যাওলাগুলোর (algae) অযৌন প্রজনন কিসের দ্বারা সম্পন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Gamete",
+        "b": "Spore",
+        "c": "Zygote",
+        "d": "Tuber"
+      },
+      "answer": "b",
+      "explanation": "শ্যাওলাগুলোর (algae) অযৌন প্রজনন Spore দ্বারা সম্পন্ন হয়।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "শ্যাওলাগুলোর (algae) অযৌন প্রজনন সম্পন্ন হয় → Spore দ্বারা। [MAT: 20-21]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_06",
+      "type": "single",
+      "question": "\"ফ্ল্যাজেলাযুক্ত স্পোর\"-কে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Zoospore",
+        "b": "Aplanospore",
+        "c": "Hypnospore",
+        "d": "Autospore"
+      },
+      "answer": "a",
+      "explanation": "ফ্ল্যাজেলাযুক্ত স্পোরকে Zoospore বলা হয়।",
+      "exam_tags": [
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "\"ফ্ল্যাজেলাযুক্ত স্পোর\" কে বলা হয় → Zoospore. [MAT: 19-20]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_07",
+      "type": "single",
+      "question": "অগ্নিশৈবাল (Fire Algae) নামে পরিচিত নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chlorophyta",
+        "b": "Phaeophyta",
+        "c": "Rhodophyta",
+        "d": "Pyrrophyta"
+      },
+      "answer": "d",
+      "explanation": "Pyrrophyta অগ্নিশৈবাল (Fire Algae) নামে পরিচিত।",
+      "exam_tags": [
+        "DAT: 19-20",
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "অগ্নিশৈবাল (Fire Algae) নামে পরিচিত → Pyrrophyta. [DAT: 19-20; MAT: 17-18]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_08",
+      "type": "multiple_completion",
+      "question": "বাদামি শৈবালের (Phaeophyta) সঞ্চিত খাদ্য হলো—",
+      "statements": [
+        "i. ম্যানিটল ও ল্যামিনারিন",
+        "ii. এলগিন",
+        "iii. ফ্লোরিডিয়ান স্টার্চ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "বাদামি শৈবালের (Phaeophyta) সঞ্চিত খাদ্য হলো ম্যানিটল, ল্যামিনারিন ও এলগিন; ফ্লোরিডিয়ান স্টার্চ লোহিত শৈবালের সঞ্চিত খাদ্য।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "বাদামি শৈবালের (Phaeophyta) সঞ্চিত খাদ্য → ম্যানিটল, ল্যামিনারিন, এলগিন। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_09",
+      "type": "single",
+      "question": "শৈবাল বিষয়ে আলোচনা ও গবেষণা করাকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইকোলজি",
+        "b": "ব্রায়োলজি",
+        "c": "ফাইকোলজি",
+        "d": "সাইটোলজি"
+      },
+      "answer": "c",
+      "explanation": "শৈবাল বিষয়ে আলোচনা ও গবেষণা করাকে ফাইকোলজি বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "শৈবাল বিষয়ে আলোচনা, গবেষণা করাকে বলা হয় → ফাইকোলজি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_10",
+      "type": "single",
+      "question": "যে শৈবাল পানির নিচে মাটির সাথে আবদ্ধ থাকে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এপিফাইট",
+        "b": "বেনথিক",
+        "c": "লিথোফাইট",
+        "d": "ফাইটোপ্ল্যাঙ্কটন"
+      },
+      "answer": "b",
+      "explanation": "যে শৈবাল পানির নিচে মাটির সাথে আবদ্ধ থাকে তাকে বেনথিক শৈবাল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "যে শৈবাল পানির নিচে মাটির সাথে আবদ্ধ থাকে → বেনথিক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_11",
+      "type": "multiple_completion",
+      "question": "Chlamydomonas শৈবালের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. ফ্ল্যাজেলাযুক্ত",
+        "ii. সচল",
+        "iii. শাখান্বিত ফিলামেন্টযুক্ত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Chlamydomonas হলো ফ্ল্যাজেলাযুক্ত ও সচল শৈবাল; শাখান্বিত ফিলামেন্টযুক্ত শৈবাল হলো Chaetophora।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "ফ্ল্যাজেলাযুক্ত ও সচল শৈবাল → Chlamydomonas.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_12",
+      "type": "multiple_completion",
+      "question": "Chlorella শৈবালের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. নিশ্চল",
+        "ii. সাইফোন আকৃতির",
+        "iii. ফ্ল্যাজেলাবিহীন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "Chlorella হলো নিশ্চল ও ফ্ল্যাজেলাবিহীন শৈবাল; সাইফোন আকৃতির শৈবাল হলো Vaucheria।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "নিশ্চল ও ফ্ল্যাজেলাবিহীন শৈবাল → Chlorella.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_13",
+      "type": "single",
+      "question": "শাখান্বিত ফিলামেন্টযুক্ত শৈবাল নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chlorella",
+        "b": "Volvox",
+        "c": "Chlamydomonas",
+        "d": "Chaetophora"
+      },
+      "answer": "d",
+      "explanation": "Chaetophora হলো শাখান্বিত ফিলামেন্টযুক্ত শৈবাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "শাখান্বিত ফিলামেন্টযুক্ত শৈবাল → Chaetophora.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_14",
+      "type": "multiple_completion",
+      "question": "সামুদ্রিক শৈবাল Sargassum-এর দেহকে বাহ্যিকভাবে যে অংশের ন্যায় বিভক্ত করা যায়—",
+      "statements": [
+        "i. মূল",
+        "ii. কাণ্ড",
+        "iii. পাতা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "Sargassum সামুদ্রিক শৈবালের দেহকে বাহ্যিকভাবে মূল, কাণ্ড ও পাতার ন্যায় অংশে বিভক্ত করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "যে সামুদ্রিক শৈবালটির দেহকে বাহ্যিকভাবে মূল, কাণ্ড ও পাতার ন্যায় অংশে বিভক্ত করা যায় → Sargassum.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_15",
+      "type": "single",
+      "question": "নীল বর্ণের রঞ্জক পদার্থ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফাইকোইরিথ্রিন",
+        "b": "ফিউকোজ্যান্থিন",
+        "c": "ফাইকোসায়ানিন",
+        "d": "ক্যারোটিনয়েড"
+      },
+      "answer": "c",
+      "explanation": "ফাইকোসায়ানিন হলো নীল বর্ণের রঞ্জক পদার্থ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "নীল বর্ণের রঞ্জক পদার্থ → ফাইকোসায়ানিন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_16",
+      "type": "single",
+      "question": "সিনোবিয়াম সংগঠন নিচের কোন শৈবালে দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Volvox",
+        "b": "Ulothrix",
+        "c": "Vaucheria",
+        "d": "Polysiphonia"
+      },
+      "answer": "a",
+      "explanation": "Volvox শৈবালে সিনোবিয়াম সংগঠন দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "সিনোবিয়াম সংগঠন দেখা যায় → Volvox শৈবালে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_17",
+      "type": "single",
+      "question": "লোহিত শৈবালের সঞ্চিত খাদ্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারামাইলন",
+        "b": "ফ্লোরিডিয়ান শ্বেতসার",
+        "c": "ম্যানিটল",
+        "d": "ভলিউটিন"
+      },
+      "answer": "b",
+      "explanation": "লোহিত শৈবালের সঞ্চিত খাদ্য হলো ফ্লোরিডিয়ান শ্বেতসার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "লোহিত শৈবালের সঞ্চিত খাদ্য → ফ্লোরিডিয়ান শ্বেতসার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_18",
+      "type": "single",
+      "question": "সাইফোন আকৃতির শৈবাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chara",
+        "b": "Ulva",
+        "c": "Vaucheria",
+        "d": "Prasinocladus"
+      },
+      "answer": "c",
+      "explanation": "Vaucheria হলো সাইফোন আকৃতির শৈবাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "সাইফোন আকৃতির শৈবাল → Vaucheria.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_19",
+      "type": "single",
+      "question": "নীলাভ-সবুজ শৈবালের দেহের যে অংশটি খণ্ডিত হয়ে সচল খণ্ড তৈরি হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হোল্ডফাস্ট",
+        "b": "পাইরিনয়েড",
+        "c": "ফ্রুস্টিউল",
+        "d": "ট্রাইকোম"
+      },
+      "answer": "d",
+      "explanation": "নীলাভ-সবুজ শৈবালের দেহের যে অংশটি খণ্ডিত হয়ে সচল খণ্ড তৈরি হয় তাকে ট্রাইকোম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "নীলাভ-সবুজ শৈবালের দেহের যে অংশটি খণ্ডিত হয়ে সচল খণ্ড তৈরি হয় → ট্রাইকোম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_20",
+      "type": "multiple_completion",
+      "question": "শৈবাল ফিলামেন্টের হোল্ডফাস্ট কোষের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. ফিলামেন্টের পাদদেশে অবস্থিত",
+        "ii. ক্লোরোপ্লাস্টসমৃদ্ধ ও সবুজ",
+        "iii. লম্বাকৃতির ও বর্ণহীন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "শৈবাল ফিলামেন্টের পাদদেশে অবস্থিত লম্বাকৃতির বর্ণহীন কোষের নাম হোল্ডফাস্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "শৈবাল ফিলামেন্টের পাদদেশে অবস্থিত লম্বাকৃতির বর্ণহীন কোষের নাম → হোল্ডফাস্ট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_21",
+      "type": "single",
+      "question": "সিনোবিয়াম বলতে কী বোঝায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সচল কলোনি",
+        "b": "নিশ্চল রেণু",
+        "c": "সিলিকাময় প্রাচীর",
+        "d": "শাখান্বিত ফিলামেন্ট"
+      },
+      "answer": "a",
+      "explanation": "সিনোবিয়াম হলো শৈবালের সচল কলোনি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "সিনোবিয়াম হলো → সচল কলোনি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_22",
+      "type": "multiple_completion",
+      "question": "শৈবালের অযৌন জনন সম্পন্ন হয়—",
+      "statements": [
+        "i. জুস্পোর ও অ্যাপ্লানোস্পোরের মাধ্যমে",
+        "ii. হিপনোস্পোর, অটোস্পোর ও অক্সোস্পোরের মাধ্যমে",
+        "iii. ব্যাসিডিওস্পোরের মাধ্যমে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "শৈবালের অযৌন জনন জুস্পোর, অ্যাপ্লানোস্পোর, হিপনোস্পোর, অটোস্পোর ও অক্সোস্পোরের মাধ্যমে সম্পন্ন হয়; ব্যাসিডিওস্পোর Agaricus ছত্রাকের স্পোর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "শৈবালের অযৌন জনন সম্পন্ন হয় → জুস্পোর, অ্যাপ্লানোস্পোর, হিপনোস্পোর, অটোস্পোর, অক্সোস্পোর এর মাধ্যমে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_23",
+      "type": "single",
+      "question": "কুঁড়ি সৃষ্টির মাধ্যমে অঙ্গজ জনন ঘটে কোন শৈবালে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chara",
+        "b": "Oscillatoria",
+        "c": "Protosiphon",
+        "d": "Nostoc"
+      },
+      "answer": "c",
+      "explanation": "Protosiphon শৈবালে কুঁড়ি সৃষ্টির মাধ্যমে অঙ্গজ জনন ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "কুঁড়ি সৃষ্টির মাধ্যমে অঙ্গজ জনন ঘটে → Protosiphon.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_24",
+      "type": "single",
+      "question": "Bioluminescence-এর জন্য দায়ী নিচের কোন শৈবাল গোষ্ঠী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Phaeophyta",
+        "b": "Rhodophyta",
+        "c": "Chlorophyta",
+        "d": "Pyrrophyta"
+      },
+      "answer": "d",
+      "explanation": "Bioluminescence-এর জন্য দায়ী হলো Pyrrophyta।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "Bioluminescence এর জন্য দায়ী → Pyrrophyta.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_25",
+      "type": "multiple_completion",
+      "question": "অ্যাপ্ল্যানোস্পোরের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. স্থূল প্রাচীরবেষ্টিত",
+        "ii. ফ্ল্যাজেলাবিহীন",
+        "iii. নিশ্চল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "স্পোর ফ্ল্যাজেলাবিহীন ও নিশ্চল হলে তাকে অ্যাপ্ল্যানোস্পোর বলে; স্থূল প্রাচীরবেষ্টিত হলে তাকে হিপনোস্পোর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "স্পোর ফ্ল্যাজেলাবিহীন নিশ্চল হলে তাকে বলে → অ্যাপ্ল্যানোস্পোর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_26",
+      "type": "single",
+      "question": "বিরূপ পরিবেশে অ্যাপ্ল্যানোস্পোর পুরু প্রাচীর বেষ্টিত হলে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অটোস্পোর",
+        "b": "হিপনোস্পোর",
+        "c": "অক্সোস্পোর",
+        "d": "জুস্পোর"
+      },
+      "answer": "b",
+      "explanation": "বিরূপ পরিবেশে অ্যাপ্ল্যানোস্পোর পুরু প্রাচীর বেষ্টিত হলে তাকে হিপনোস্পোর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "বিরূপ পরিবেশে অ্যাপ্ল্যানোস্পোর পুরু প্রাচীর বেষ্টিত হলে তাকে বলে → হিপনোস্পোর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_27",
+      "type": "single",
+      "question": "উন্নত প্রকৃতির যৌন জনন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আইসোগ্যামি",
+        "b": "অ্যানাইসোগ্যামি",
+        "c": "প্লাজমোগ্যামি",
+        "d": "উগ্যামি"
+      },
+      "answer": "d",
+      "explanation": "উগ্যামি হলো উন্নত প্রকৃতির যৌন জনন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "উন্নত প্রকৃতির যৌন জনন → উগ্যামি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_28",
+      "type": "single",
+      "question": "খণ্ডায়নের মাধ্যমে জনন সম্পন্ন করে নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Oscillatoria",
+        "b": "Chlorella",
+        "c": "Chlamydomonas",
+        "d": "Protosiphon"
+      },
+      "answer": "a",
+      "explanation": "Oscillatoria খণ্ডায়নের মাধ্যমে জনন সম্পন্ন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "খণ্ডায়নের মাধ্যমে জনন সম্পন্ন করে → Oscillatoria.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_29",
+      "type": "single",
+      "question": "জনন কোষের ভিত্তিতে যৌন জনন কত প্রকার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "দুই প্রকার",
+        "b": "তিন প্রকার",
+        "c": "চার প্রকার",
+        "d": "পাঁচ প্রকার"
+      },
+      "answer": "b",
+      "explanation": "জনন কোষের ভিত্তিতে যৌন জনন তিন প্রকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "জনন কোষের ভিত্তিতে যৌন জনন → তিন প্রকার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_30",
+      "type": "single",
+      "question": "অ্যাগার-অ্যাগার পাওয়া যায় কোন শৈবাল থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সবুজ শৈবাল",
+        "b": "বাদামি শৈবাল",
+        "c": "লোহিত শৈবাল",
+        "d": "সোনালি-হলুদ শৈবাল"
+      },
+      "answer": "c",
+      "explanation": "লোহিত শৈবালে অ্যাগার-অ্যাগার পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "অ্যাগার-অ্যাগার পাওয়া যায় → লোহিত শৈবালে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_31",
+      "type": "single",
+      "question": "Chlamydomonas-এর ক্লোরোপ্লাস্টের আকৃতি কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেয়ালাকৃতির",
+        "b": "গার্ডেলাকৃতির",
+        "c": "আংটি আকৃতির",
+        "d": "নাশপাতি আকৃতির"
+      },
+      "answer": "a",
+      "explanation": "Chlamydomonas-এর ক্লোরোপ্লাস্ট পেয়ালাকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "Chlamydomonas এর ক্লোরোপ্লাস্ট → পেয়ালাকৃতির।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_32",
+      "type": "single",
+      "question": "সবুজ শৈবালে খাদ্য হিসেবে কী সঞ্চিত থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্লাইকোজেন",
+        "b": "ম্যানিটল",
+        "c": "প্যারামাইলন",
+        "d": "স্টার্চ"
+      },
+      "answer": "d",
+      "explanation": "সবুজ শৈবালে খাদ্য হিসেবে স্টার্চ সঞ্চিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "সবুজ শৈবালে খাদ্য হিসেবে সঞ্চিত থাকে → স্টার্চ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_33",
+      "type": "single",
+      "question": "বহুকোষী ফিলামেন্টাস শৈবালের অঙ্গজ জনন কোন প্রক্রিয়ায় ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কুঁড়ি সৃষ্টি",
+        "b": "খণ্ডায়ন",
+        "c": "দ্বিভাজন",
+        "d": "টিউবার সৃষ্টি"
+      },
+      "answer": "b",
+      "explanation": "বহুকোষী ফিলামেন্টাস শৈবালের অঙ্গজ জনন খণ্ডায়ন প্রক্রিয়ায় ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "বহুকোষী ফিলামেন্টাস শৈবালের অঙ্গজ জনন ঘটে → খণ্ডায়ন প্রক্রিয়ায়।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_34",
+      "type": "multiple_completion",
+      "question": "Nostoc শৈবালে পাওয়া যায়—",
+      "statements": [
+        "i. অ্যাকিনিটি",
+        "ii. হেটারোসিস্ট",
+        "iii. ব্যাসিডিয়াম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Nostoc-এ অ্যাকিনিটি এবং হেটারোসিস্ট পাওয়া যায়; ব্যাসিডিয়াম Agaricus ছত্রাকে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "অ্যাকিনিটি এবং হেটারোসিস্ট পাওয়া যায় → Nostoc এ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_35",
+      "type": "single",
+      "question": "নিচের কোনটিতে হরমোগোনিয়া থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chlorella",
+        "b": "Ulothrix",
+        "c": "Oscillatoria",
+        "d": "Volvox"
+      },
+      "answer": "c",
+      "explanation": "Oscillatoria-তে হরমোগোনিয়া থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "হরমোগোনিয়া থাকে → Oscillatoria তে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_36",
+      "type": "single",
+      "question": "সিনোসাইটিক শৈবালের উদাহরণ নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Volvox",
+        "b": "Ulothrix",
+        "c": "Chlorella",
+        "d": "Botrydium"
+      },
+      "answer": "d",
+      "explanation": "Botrydium হলো সিনোসাইটিক শৈবালের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "সিনোসাইটিক শৈবালের উদাহরণ → Botrydium.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_37",
+      "type": "single",
+      "question": "টিউবার সৃষ্টির মাধ্যমে অঙ্গজ জনন সম্পন্নকারী শৈবাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Protosiphon",
+        "b": "Chara",
+        "c": "Oscillatoria",
+        "d": "Ulva"
+      },
+      "answer": "b",
+      "explanation": "Chara হলো টিউবার সৃষ্টির মাধ্যমে অঙ্গজ জনন সম্পন্নকারী শৈবাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "টিউবার সৃষ্টির মাধ্যমে অঙ্গজ জনন সম্পন্নকারী শৈবাল → Chara.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_38",
+      "type": "single",
+      "question": "প্যারামাইলন কোন শৈবালের সঞ্চিত খাদ্য?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Phaeophyta",
+        "b": "Rhodophyta",
+        "c": "Pyrrhophyta",
+        "d": "Chlorophyta"
+      },
+      "answer": "c",
+      "explanation": "প্যারামাইলন হলো Pyrrhophyta শৈবালের সঞ্চিত খাদ্য।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "প্যারামাইলন যে শৈবালের সঞ্চিত খাদ্য → Pyrrhophyta.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_39",
+      "type": "single",
+      "question": "Chlorella-তে কোন প্রক্রিয়ার মাধ্যমে জনন দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অটোস্পোর সৃষ্টি",
+        "b": "টিউবার সৃষ্টি",
+        "c": "হরমোগোনিয়া সৃষ্টি",
+        "d": "খণ্ডায়ন"
+      },
+      "answer": "a",
+      "explanation": "Chlorella-তে অটোস্পোর সৃষ্টির মাধ্যমে জনন দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "Chlorella তে জনন দেখা যায় → অটোস্পোর সৃষ্টির মাধ্যমে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_40",
+      "type": "single",
+      "question": "Ulothrix-এর ম্যাক্রোচলরেণুতে কয়টি ফ্ল্যাজেলা থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১টি",
+        "b": "২টি",
+        "c": "৩টি",
+        "d": "৪টি"
+      },
+      "answer": "d",
+      "explanation": "Ulothrix-এর ম্যাক্রোচলরেণুতে ৪টি ফ্ল্যাজেলা থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "Ulothrix এর ম্যাক্রোচলরেণুতে ফ্ল্যাজেলা থাকে → ৪টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_41",
+      "type": "single",
+      "question": "ট্রাইকোম খণ্ডিত হয়ে যে সচল খণ্ড তৈরি করে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিনোবিয়াম",
+        "b": "হরমোগোনিয়াম",
+        "c": "হোল্ডফাস্ট",
+        "d": "হেটারোসিস্ট"
+      },
+      "answer": "b",
+      "explanation": "ট্রাইকোম খণ্ডিত হয়ে যে সচল খণ্ড তৈরি করে তাকে হরমোগোনিয়াম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "ট্রাইকোম খণ্ডিত হয়ে যে সচল খণ্ড তৈরি করে তাকে বলে → হরমোগোনিয়াম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_42",
+      "type": "multiple_completion",
+      "question": "অটোস্পোরের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. ফ্ল্যাজেলাযুক্ত ও সচল",
+        "ii. মাতৃকোষের অনুরূপ আকৃতিবিশিষ্ট",
+        "iii. অচল রেণু"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "মাতৃকোষের অনুরূপ আকৃতিবিশিষ্ট অচল রেণুকে অটোস্পোর বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "মাতৃকোষের অনুরূপ আকৃতিবিশিষ্ট অচল রেণুকে বলে → অটোস্পোর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_43",
+      "type": "multiple_completion",
+      "question": "জুস্পোরের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. ফ্ল্যাজেলাবিশিষ্ট",
+        "ii. স্থূল প্রাচীরবেষ্টিত ও অচল",
+        "iii. সচল"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "স্পোর ফ্ল্যাজেলাবিশিষ্ট ও সচল হলে তাকে জুস্পোর বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "স্পোর ফ্ল্যাজেলাবিশিষ্ট ও সচল হলে তাকে বলা হয় → জুস্পোর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_44",
+      "type": "multiple_completion",
+      "question": "অচল রেণু উৎপন্নকারী শৈবাল হলো—",
+      "statements": [
+        "i. Microspora",
+        "ii. Chlorella",
+        "iii. Oscillatoria"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Microspora ও Chlorella অচল রেণু উৎপন্ন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "অচল রেণু উৎপন্ন করে → Microspora, Chlorella.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_45",
+      "type": "single",
+      "question": "অটোস্পোর উৎপন্ন করে নিচের কোন শৈবালটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Oscillatoria",
+        "b": "Sargassum",
+        "c": "Vaucheria",
+        "d": "Chlorella"
+      },
+      "answer": "d",
+      "explanation": "Chlorella অটোস্পোর উৎপন্ন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "অটোস্পোর উৎপন্ন করে → Chlorella.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_46",
+      "type": "single",
+      "question": "পাথরের গায়ে জন্মানো শৈবালকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বেনথিক",
+        "b": "এপিফাইট",
+        "c": "লিথোফাইট",
+        "d": "ফাইটোপ্ল্যাঙ্কটন"
+      },
+      "answer": "c",
+      "explanation": "পাথরের গায়ে জন্মানো শৈবালকে লিথোফাইট বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "পাথরের গায়ে জন্মানো শৈবাল → লিথোফাইট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_47",
+      "type": "single",
+      "question": "নিচের কোন স্পোরে স্থূল প্রাচীর বিদ্যমান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হিপনোস্পোর",
+        "b": "জুস্পোর",
+        "c": "অটোস্পোর",
+        "d": "অক্সোস্পোর"
+      },
+      "answer": "a",
+      "explanation": "হিপনোস্পোরে স্থূল প্রাচীর বিদ্যমান থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "স্থূল প্রাচীর বিদ্যমান → হিপনোস্পোরে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_48",
+      "type": "single",
+      "question": "পৃথিবীর সালোকসংশ্লেষণের সিংহভাগ কিসের দ্বারা সংঘটিত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ছত্রাক",
+        "b": "শৈবাল",
+        "c": "মস",
+        "d": "লাইকেন"
+      },
+      "answer": "b",
+      "explanation": "পৃথিবীর সালোকসংশ্লেষণের সিংহভাগ শৈবাল দ্বারা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "পৃথিবীর সালোকসংশ্লেষণের সিংহভাগ হয় → শৈবাল দ্বারা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_49",
+      "type": "single",
+      "question": "Red tide সৃষ্টি করে নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Navicula",
+        "b": "Volvox",
+        "c": "Pithophora",
+        "d": "Gymnodinium"
+      },
+      "answer": "d",
+      "explanation": "Gymnodinium শৈবাল Red tide সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "Red tide সৃষ্টি করে → Gymnodinium.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_50",
+      "type": "single",
+      "question": "এককোষী নিশ্চল শৈবাল নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chlamydomonas",
+        "b": "Volvox",
+        "c": "Chlorella",
+        "d": "Ulothrix"
+      },
+      "answer": "c",
+      "explanation": "Chlorella হলো এককোষী নিশ্চল শৈবাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "এককোষী নিশ্চল শৈবাল → Chlorella.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_51",
+      "type": "single",
+      "question": "পাতা সদৃশ শৈবাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ulva",
+        "b": "Chara",
+        "c": "Vaucheria",
+        "d": "Botrydium"
+      },
+      "answer": "a",
+      "explanation": "Ulva হলো পাতা সদৃশ শৈবাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "পাতা সদৃশ শৈবাল → Ulva.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_52",
+      "type": "single",
+      "question": "নিচের কোনটি লোহিত শৈবাল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Sargassum",
+        "b": "Polysiphonia",
+        "c": "Macrocystis",
+        "d": "Ulothrix"
+      },
+      "answer": "b",
+      "explanation": "Polysiphonia হলো একটি লোহিত শৈবাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "লোহিত শৈবাল → Polysiphonia.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_53",
+      "type": "single",
+      "question": "কেল্প ফরেস্ট গঠনকারী শৈবাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Polysiphonia",
+        "b": "Pithophora",
+        "c": "Gymnodinium",
+        "d": "Macrocystis"
+      },
+      "answer": "d",
+      "explanation": "Macrocystis হলো কেল্প ফরেস্ট গঠনকারী শৈবাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "কেল্প ফরেস্ট গঠনকারী শৈবাল → Macrocystis.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_54",
+      "type": "single",
+      "question": "ডেনড্রয়েড গঠন বিশিষ্ট শৈবাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chaetophora",
+        "b": "Protosiphon",
+        "c": "Prasinocladus",
+        "d": "Microspora"
+      },
+      "answer": "c",
+      "explanation": "Prasinocladus হলো ডেনড্রয়েড গঠন বিশিষ্ট শৈবাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "ডেনড্রয়েড গঠন বিশিষ্ট শৈবাল → Prasinocladus.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_55",
+      "type": "single",
+      "question": "একটি পূর্ণাঙ্গ ডায়াটমের সিলিকাময় কোষপ্রাচীরকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্রুস্টিউল",
+        "b": "হোল্ডফাস্ট",
+        "c": "ট্রাইকোম",
+        "d": "পাইরিনয়েড"
+      },
+      "answer": "a",
+      "explanation": "একটি পূর্ণাঙ্গ ডায়াটমের সিলিকাময় কোষপ্রাচীরকে ফ্রুস্টিউল বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "একটি পূর্ণাঙ্গ ডায়াটমের সিলিকাময় কোষপ্রাচীরকে বলে → ফ্রুস্টিউল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_56",
+      "type": "single",
+      "question": "শৈবালের লাল বর্ণের জন্য দায়ী রঞ্জক পদার্থ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফাইকোসায়ানিন",
+        "b": "ফাইকোইরিথ্রিন",
+        "c": "ফিউকোজ্যান্থিন",
+        "d": "ক্লোরোফিল"
+      },
+      "answer": "b",
+      "explanation": "শৈবালের লাল বর্ণের জন্য দায়ী পদার্থ হলো ফাইকোইরিথ্রিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "শৈবালের লাল বর্ণের জন্য দায়ী পদার্থ → ফাইকোইরিথ্রিন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_57",
+      "type": "single",
+      "question": "শৈবালের বাদামী বর্ণের জন্য দায়ী রঞ্জক পদার্থ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফাইকোইরিথ্রিন",
+        "b": "ফাইকোসায়ানিন",
+        "c": "পাইরিনয়েড",
+        "d": "ফিউকোজ্যান্থিন"
+      },
+      "answer": "d",
+      "explanation": "শৈবালের বাদামী বর্ণের জন্য দায়ী পদার্থ হলো ফিউকোজ্যান্থিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "শৈবালের বাদামী বর্ণের জন্য দায়ী পদার্থ → ফিউকোজ্যান্থিন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_58",
+      "type": "single",
+      "question": "লাল বর্ণের শৈবালের সঞ্চিত খাদ্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যানিটল",
+        "b": "ল্যামিনারিন",
+        "c": "ফ্লোরিডিয়ান স্টার্চ",
+        "d": "প্যারামাইলন"
+      },
+      "answer": "c",
+      "explanation": "লাল বর্ণের শৈবালের সঞ্চিত খাদ্য হলো ফ্লোরিডিয়ান স্টার্চ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "লাল বর্ণের শৈবালের সঞ্চিত খাদ্য → ফ্লোরিডিয়ান স্টার্চ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_59",
+      "type": "single",
+      "question": "হরমোগোনিয়া দ্বারা অঙ্গজ জনন ঘটায় নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Nostoc",
+        "b": "Chara",
+        "c": "Protosiphon",
+        "d": "Chlorella"
+      },
+      "answer": "a",
+      "explanation": "Nostoc হরমোগোনিয়া দ্বারা অঙ্গজ জনন ঘটায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "হরমোগোনিয়া দ্বারা অঙ্গজ জনন ঘটায় → Nostoc.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_60",
+      "type": "single",
+      "question": "পামেলা দশা নিচের কোন শৈবালে দেখা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Oscillatoria",
+        "b": "Chlamydomonas",
+        "c": "Sargassum",
+        "d": "Polysiphonia"
+      },
+      "answer": "b",
+      "explanation": "Chlamydomonas শৈবালে পামেলা দশা দেখা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "পামেলা দশা দেখা যায় → Chlamydomonas.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_61",
+      "type": "multiple_completion",
+      "question": "Chara শৈবালের দেহে উপস্থিত—",
+      "statements": [
+        "i. পর্ব",
+        "ii. ফ্রুস্টিউল",
+        "iii. মধ্যপর্ব"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "Chara হলো পর্ব ও মধ্যপর্ববিশিষ্ট শৈবাল; ফ্রুস্টিউল হলো ডায়াটমের সিলিকাময় কোষপ্রাচীর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "পর্ব ও মধ্যপর্ববিশিষ্ট শৈবাল → Chara.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_62",
+      "type": "multiple_completion",
+      "question": "আইসোগ্যামি লক্ষ্য করা যায়—",
+      "statements": [
+        "i. Chlamydomonas-এ",
+        "ii. Ulothrix-এ",
+        "iii. Spirogyra-তে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "Chlamydomonas, Ulothrix এবং Spirogyra শৈবালে আইসোগ্যামি লক্ষ্য করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "আইসোগ্যামি লক্ষ্য করা যায় → Chlamydomonas, Ulothrix, Spirogyra.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_63",
+      "type": "single",
+      "question": "অন্য শৈবালের দেহের উপর আশ্রয় গ্রহণকারী শৈবালকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লিথোফাইট",
+        "b": "বেনথিক",
+        "c": "এপিফাইট",
+        "d": "থ্যালোফাইট"
+      },
+      "answer": "c",
+      "explanation": "অন্য শৈবালের দেহের উপর আশ্রয় গ্রহণকারী শৈবালকে এপিফাইট বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "অন্য শৈবালের দেহের উপর আশ্রয় গ্রহণকারী শৈবালকে বলে → এপিফাইট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_64",
+      "type": "single",
+      "question": "Achinete (অ্যাকাইনিটি) এক ধরনের কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রেস্টিং স্পোর",
+        "b": "ফ্ল্যাজেলাযুক্ত স্পোর",
+        "c": "যৌন স্পোর",
+        "d": "গ্যামিট"
+      },
+      "answer": "a",
+      "explanation": "Achinete (অ্যাকাইনিটি) হলো এক ধরনের রেস্টিং স্পোর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "Achinete (অ্যাকাইনিটি) -এক ধরনের → রেস্টিং স্পোর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_65",
+      "type": "single",
+      "question": "Ulothrix শৈবালের ক্লোরোপ্লাস্টের আকৃতি কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেয়ালাকৃতির",
+        "b": "নাশপাতি আকৃতির",
+        "c": "সাইফোন আকৃতির",
+        "d": "গার্ডেলাকৃতির"
+      },
+      "answer": "d",
+      "explanation": "Ulothrix শৈবালের ক্লোরোপ্লাস্টের আকৃতি গার্ডেলাকৃতির।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "Ulothrix শৈবালের ক্লোরোপ্লাস্টের আকৃতি → গার্ডেলাকৃতির। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_66",
+      "type": "single",
+      "question": "Ulothrix-এর অঙ্গজ বংশবৃদ্ধি কিসের দ্বারা হয়ে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কুঁড়ি সৃষ্টি",
+        "b": "টিউবার সৃষ্টি",
+        "c": "খণ্ডায়ন",
+        "d": "দ্বিভাজন"
+      },
+      "answer": "c",
+      "explanation": "Ulothrix-এর অঙ্গজ বংশবৃদ্ধি খণ্ডায়ন দ্বারা হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "Ulothrix এর অঙ্গজ বংশবৃদ্ধি হয়ে থাকে → খণ্ডায়ন দ্বারা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_67",
+      "type": "single",
+      "question": "Ulothrix-এর অযৌন জনন নিচের কোনটির মাধ্যমে সম্পন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যাসিডিওস্পোর",
+        "b": "অ্যাপ্লানোস্পোর",
+        "c": "কনিডিয়া",
+        "d": "অয়ডিয়া"
+      },
+      "answer": "b",
+      "explanation": "Ulothrix-এর অযৌন জনন অ্যাপ্লানোস্পোরের মাধ্যমে সম্পন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "Ulothrix এর অযৌন জনন সম্পন্ন হয় → অ্যাপ্লানোস্পোর এর মাধ্যমে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_68",
+      "type": "single",
+      "question": "জুস্পোরের আকৃতি কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নাশপাতি আকৃতির",
+        "b": "পেয়ালাকৃতির",
+        "c": "আংটি আকৃতির",
+        "d": "মুগুর আকৃতির"
+      },
+      "answer": "a",
+      "explanation": "জুস্পোর নাশপাতি আকৃতির হয়ে থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "জুস্পোর → নাশপাতি আকৃতির।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_69",
+      "type": "single",
+      "question": "প্রতিকূল পরিবেশে জুস্পোরগুলো চারদিকে প্রাচীর গঠন করে কোনটিতে পরিণত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অটোস্পোর",
+        "b": "অক্সোস্পোর",
+        "c": "ব্যাসিডিওস্পোর",
+        "d": "অ্যাপ্ল্যানোস্পোর"
+      },
+      "answer": "d",
+      "explanation": "প্রতিকূল পরিবেশে জুস্পোরগুলো চারদিকে প্রাচীর গঠন করে অ্যাপ্ল্যানোস্পোরে পরিণত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "প্রতিকূল পরিবেশে জুস্পোরগুলি চারদিকে প্রাচীর গঠন করে কোনটিতে পরিণত হয় → অ্যাপ্ল্যানোস্পোর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_70",
+      "type": "single",
+      "question": "আংটি আকৃতির ক্লোরোপ্লাস্ট নিচের কোন শৈবালে পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chlamydomonas",
+        "b": "Spirogyra",
+        "c": "Ulothrix",
+        "d": "Chlorella"
+      },
+      "answer": "c",
+      "explanation": "Ulothrix-এ আংটি আকৃতির ক্লোরোপ্লাস্ট পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "আংটি আকৃতির ক্লোরোপ্লাস্ট পাওয়া যায় → Ulothrix এ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_71",
+      "type": "single",
+      "question": "নিচের কোন শৈবালটির ক্লোরোপ্লাস্টে পাইরিনয়েড থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Nostoc",
+        "b": "Ulothrix",
+        "c": "Oscillatoria",
+        "d": "Polysiphonia"
+      },
+      "answer": "b",
+      "explanation": "Ulothrix-এর ক্লোরোপ্লাস্টে পাইরিনয়েড থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "ক্লোরোপ্লাস্টে পাইরিনয়েড থাকে → Ulothrix এ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_72",
+      "type": "single",
+      "question": "Ulothrix-এর যৌন মিলন কোন প্রকৃতির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আইসোগ্যামাস",
+        "b": "অ্যানাইসোগ্যামাস",
+        "c": "উগ্যামাস",
+        "d": "হলোকার্পিক"
+      },
+      "answer": "a",
+      "explanation": "Ulothrix-এর যৌন মিলন আইসোগ্যামাস প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 15,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "Ulothrix এর যৌন মিলন → আইসোগ্যামাস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_73",
+      "type": "single",
+      "question": "দুটি গ্যামিট মিলনের মাধ্যমে সৃষ্ট ডিপ্লয়েড জাইগোটের ফ্ল্যাজেলার সংখ্যা কয়টি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১টি",
+        "b": "২টি",
+        "c": "৪টি",
+        "d": "৮টি"
+      },
+      "answer": "c",
+      "explanation": "দুটি গ্যামিট মিলনের মাধ্যমে সৃষ্ট ডিপ্লয়েড জাইগোটের ফ্ল্যাজেলার সংখ্যা ৪টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "দুটি গ্যামিট মিলনের মাধ্যমে সৃষ্ট ডিপ্লয়েড জাইগোট এর ফ্ল্যাজেলার সংখ্যা → ৪ টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_74",
+      "type": "single",
+      "question": "Ulothrix-এর জীবনচক্র কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডিপ্লোন্টিক (Diplontic)",
+        "b": "হ্যাপ্লো-ডিপ্লোন্টিক (Haplo-diplontic)",
+        "c": "ডিপ্লোবায়োন্টিক (Diplobiontic)",
+        "d": "হ্যাপ্লোন্টিক (Haplontic)"
+      },
+      "answer": "d",
+      "explanation": "Ulothrix-এর জীবনচক্র হ্যাপ্লোন্টিক (Haplontic) ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "Ulothrix এর জীবনচক্র → হ্যাপ্লোন্টিক (Haplontic)।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_75",
+      "type": "single",
+      "question": "শুষ্কতা থেকে রক্ষা পাওয়ার জন্য Ulothrix-এর বিশেষ অবস্থাকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিনোবিয়াম অবস্থা",
+        "b": "পামেলা অবস্থা",
+        "c": "হলোকার্পিক অবস্থা",
+        "d": "ডাইক্যারিওটিক অবস্থা"
+      },
+      "answer": "b",
+      "explanation": "শুষ্কতা থেকে রক্ষা পাওয়ার জন্য Ulothrix-এর বিশেষ অবস্থাকে পামেলা অবস্থা বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "শুষ্কতা থেকে রক্ষা পাওয়ার জন্য Ulothrix এর বিশেষ অবস্থাকে বলা হয় → পামেলা অবস্থা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_76",
+      "type": "single",
+      "question": "শ্বেতসারের আবরণী বেষ্টিত ক্ষুদ্র প্রোটিন দানাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাইরিনয়েড",
+        "b": "ফ্রুস্টিউল",
+        "c": "লোমোজোম",
+        "d": "রাইজোমর্ফ"
+      },
+      "answer": "a",
+      "explanation": "শ্বেতসারের আবরণী বেষ্টিত ক্ষুদ্র প্রোটিন দানাকে পাইরিনয়েড বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "শ্বেতসারের আবরণী বেষ্টিত ক্ষুদ্র প্রোটিন দানাকে বলে → পাইরিনয়েড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_77",
+      "type": "multiple_completion",
+      "question": "Ulothrix-এ উপস্থিত রঞ্জক পদার্থ হলো—",
+      "statements": [
+        "i. ক্লোরোফিল A",
+        "ii. ক্লোরোফিল B",
+        "iii. ক্যারোটিনয়েড"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "Ulothrix-এ ক্লোরোফিল A, ক্লোরোফিল B এবং ক্যারোটিনয়েড উপস্থিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "Ulothrix এ উপস্থিত → ক্লোরোফিল A, B ক্যারোটিনয়েড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_78",
+      "type": "single",
+      "question": "বাংলাদেশে এন্ডেমিক শৈবাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "C. islandica",
+        "b": "E. miniatum",
+        "c": "U. simplex",
+        "d": "G. fujikuroi"
+      },
+      "answer": "c",
+      "explanation": "বাংলাদেশে এন্ডেমিক শৈবাল হলো U. simplex।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "বাংলাদেশে এন্ডেমিক শৈবাল → U. simplex.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_79",
+      "type": "single",
+      "question": "নিচের কোনটিকে Second generation biofuel বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ছত্রাক",
+        "b": "শৈবাল",
+        "c": "লাইকেন",
+        "d": "মাশরুম"
+      },
+      "answer": "b",
+      "explanation": "শৈবাল হলো Second generation biofuel।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "Second generation biofuel → শৈবাল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_80",
+      "type": "multiple_completion",
+      "question": "ছত্রাকের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. কোষপ্রাচীর সেলুলোজ নির্মিত",
+        "ii. সুকেন্দ্রিক কোষ ও জননাঙ্গ এককোষী",
+        "iii. ক্লোরোফিলবিহীন ও সালোকসংশ্লেষণে অক্ষম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ছত্রাক ক্লোরোফিলবিহীন, সালোকসংশ্লেষণে অক্ষম, সুকেন্দ্রিক কোষবিশিষ্ট, জননাঙ্গ এককোষী এবং এদের কোষপ্রাচীর কাইটিন নির্মিত।",
+      "exam_tags": [
+        "MAT: 20-21",
+        "MAT: 19-20",
+        "MAT: 14-15",
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "ছত্রাকের বৈশিষ্ট্য → ক্লোরোফিলবিহীন, অপুষ্পক, অসবুজ, সালোকসংশ্লেষণে অক্ষম, থ্যালোফাইটা, মৃতজীবী, পরজীবী বা মিথোজীবী, সুকেন্দ্রিক কোষ, জননাঙ্গ এককোষী, কোষপ্রাচীর কাইটিন নির্মিত [MAT: 20-21, 19-20], পরজীবী, সঞ্চিত খাদ্য প্রধানত গ্লাইকোজেন, তৈলবিন্দু [MAT: 14-15], যৌন ও অযৌন উপায়ে বংশবৃদ্ধি। [DAT: 22-23]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_81",
+      "type": "single",
+      "question": "পরজীবী ছত্রাক যে বিশেষ হাইফার মাধ্যমে পোষক দেহ থেকে খাদ্য শোষণ করে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হস্টোরিয়াম",
+        "b": "রাইজোমর্ফ",
+        "c": "ব্যাসিডিয়াম",
+        "d": "গ্যামিট্যান্জিয়াম"
+      },
+      "answer": "a",
+      "explanation": "পরজীবী ছত্রাকের খাদ্য শোষণকারী বিশেষ হাইফা বা চোষক অঙ্গকে হস্টোরিয়াম বলে।",
+      "exam_tags": [
+        "MAT: 16-17",
+        "MAT: 14-15"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "পরজীবী ছত্রাক যে বিশেষ হাইফার মাধ্যমে পোষক দেহ থেকে খাদ্য শোষণ করে তাকে বলে/ পরজীবী ছত্রাকের চোষকের অঙ্গ → হস্টোরিয়াম। [MAT: 16-17, 14-15]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_82",
+      "type": "single",
+      "question": "বর্ণাধার নেই এমন উদ্ভিদ নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শৈবাল",
+        "b": "ডায়াটম",
+        "c": "মস",
+        "d": "ছত্রাক"
+      },
+      "answer": "d",
+      "explanation": "ছত্রাক হলো বর্ণাধারবিহীন উদ্ভিদ।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "বর্ণাধার নেই, এমন উদ্ভিদ হলো → ছত্রাক। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_83",
+      "type": "multiple_completion",
+      "question": "ছত্রাকের সঞ্চিত খাদ্য হলো—",
+      "statements": [
+        "i. স্টার্চ",
+        "ii. গ্লাইকোজেন",
+        "iii. তৈল বিন্দু"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ছত্রাকের সঞ্চিত খাদ্য হলো গ্লাইকোজেন ও তৈল বিন্দু; স্টার্চ সবুজ শৈবালের সঞ্চিত খাদ্য।",
+      "exam_tags": [
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "ছত্রাকের সঞ্চিত খাদ্য → গ্লাইকোজেন ও তৈল বিন্দু। [MAT: 12-13]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_84",
+      "type": "single",
+      "question": "অ্যাগারিকাসের জনন দেহকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইসেলিয়াম",
+        "b": "ফ্রুটবডি",
+        "c": "হস্টোরিয়াম",
+        "d": "রাইজোমর্ফ"
+      },
+      "answer": "b",
+      "explanation": "অ্যাগারিকাসের জনন দেহ হলো ফ্রুটবডি।",
+      "exam_tags": [
+        "MAT: 12-13"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "অ্যাগারিকাস এর জনন দেহ → ফ্রুটবডি। [MAT: 12-13]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_85",
+      "type": "single",
+      "question": "ছত্রাক সম্বন্ধে অধ্যায়ন ও গবেষণা করাকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইকোলজি",
+        "b": "ফাইকোলজি",
+        "c": "ব্যাকটেরিওলজি",
+        "d": "ভাইরোলজি"
+      },
+      "answer": "a",
+      "explanation": "ছত্রাক সম্বন্ধে স্টাডি করাকে মাইকোলজি বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "ছত্রাক সম্বন্ধে স্টাডি করাকে বলা হয় → মাইকোলজি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_86",
+      "type": "single",
+      "question": "মারগুলিস কিংডম ফানজাইকে কয়টি ফাইলামে বিভক্ত করেন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২টি",
+        "b": "৩টি",
+        "c": "৪টি",
+        "d": "৫টি"
+      },
+      "answer": "d",
+      "explanation": "মারগুলিস কিংডম ফানজাইকে ৫টি ফাইলামে বিভক্ত করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "মারগুলিস কিংডম ফানজাইকে বিভক্ত করেন → ৫ টি ফাইলামে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_87",
+      "type": "single",
+      "question": "পৃথিবীর সবচেয়ে বড় ছত্রাক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টোন মাশরুম",
+        "b": "রাস্ট ছত্রাক",
+        "c": "মধু ছত্রাক",
+        "d": "জাইগোট ছত্রাক"
+      },
+      "answer": "c",
+      "explanation": "পৃথিবীর সবচেয়ে বড় ছত্রাক হলো মধু ছত্রাক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "পৃথিবীর সবচেয়ে বড় ছত্রাক → মধু ছত্রাক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_88",
+      "type": "single",
+      "question": "উচ্চশ্রেণির ছত্রাকে শক্ত রশির মতো গঠন সৃষ্টিকারী মাইসেলিয়ামকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হস্টোরিয়াম",
+        "b": "রাইজোমর্ফ",
+        "c": "লোমোজোম",
+        "d": "সিনোসাইট"
+      },
+      "answer": "b",
+      "explanation": "উচ্চশ্রেণির ছত্রাকে শক্ত রশির মতো গঠন সৃষ্টিকারী মাইসেলিয়ামকে রাইজোমর্ফ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "উচ্চশ্রেণির ছত্রাকে শক্ত রশির মতো গঠন সৃষ্টিকারী মাইসেলিয়ামকে বলে → রাইজোমর্ফ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_89",
+      "type": "single",
+      "question": "যে ছত্রাকের দৈহিক ও জনন অঙ্গের মধ্যে কোনো পার্থক্য থাকে না তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হলোকার্পিক",
+        "b": "ইউকার্পিক",
+        "c": "সিনোসাইটিক",
+        "d": "ডাইক্যারিওটিক"
+      },
+      "answer": "a",
+      "explanation": "যে ছত্রাকের দৈহিক ও জনন অঙ্গের মধ্যে কোনো পার্থক্য থাকে না তাকে হলোকার্পিক বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "যে ছত্রাকের দৈহিক ও জনন অঙ্গের মধ্যে কোনো পার্থক্য থাকে না তাকে বলে → হলোকার্পিক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_90",
+      "type": "single",
+      "question": "দ্বিভাজন প্রক্রিয়া নিচের কোন ছত্রাকে লক্ষ্য করা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Agaricus",
+        "b": "Penicillium",
+        "c": "Aspergillus",
+        "d": "Saccharomyces"
+      },
+      "answer": "d",
+      "explanation": "Saccharomyces ছত্রাকে দ্বিভাজন প্রক্রিয়া লক্ষ্য করা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "দ্বিভাজন প্রক্রিয়া লক্ষ্য করা যায় → Saccharomyces ছত্রাকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_91",
+      "type": "single",
+      "question": "ছত্রাকের অযৌন জননের প্রধান প্রক্রিয়া কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "খণ্ডায়ন",
+        "b": "দ্বিভাজন",
+        "c": "স্পোর উৎপাদন",
+        "d": "প্লাজমোগ্যামি"
+      },
+      "answer": "c",
+      "explanation": "ছত্রাকের অযৌন জননের প্রধান প্রক্রিয়া হলো স্পোর উৎপাদন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "ছত্রাকের অযৌন জননের প্রধান প্রক্রিয়া → স্পোর উৎপাদন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_92",
+      "type": "single",
+      "question": "ছত্রাকের স্পোর উৎপাদন অঙ্গকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্যামিট্যান্জিয়াম",
+        "b": "স্পোরাঞ্জিয়া",
+        "c": "হস্টোরিয়াম",
+        "d": "পাইলিয়াস"
+      },
+      "answer": "b",
+      "explanation": "ছত্রাকের স্পোর উৎপাদন অঙ্গকে স্পোরাঞ্জিয়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "ছত্রাকের স্পোর উৎপাদন অঙ্গকে বলে → স্পোরাঞ্জিয়া।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_93",
+      "type": "single",
+      "question": "স্পোরাঞ্জিয়ামের ভেতরে কী উৎপন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পোরাঞ্জিওস্পোর",
+        "b": "কনিডিয়া",
+        "c": "ব্যাসিডিওস্পোর",
+        "d": "অয়ডিয়া"
+      },
+      "answer": "a",
+      "explanation": "স্পোরাঞ্জিয়ামের ভেতরে স্পোরাঞ্জিওস্পোর উৎপন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "স্পোরাঞ্জিয়ামের ভেতরে উৎপন্ন হয় → স্পোরাঞ্জিওস্পোর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_94",
+      "type": "single",
+      "question": "হাইফার মাথায় স্পোর উৎপন্ন হলে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পোরাঞ্জিওস্পোর",
+        "b": "জুস্পোর",
+        "c": "হিপনোস্পোর",
+        "d": "কনিডিয়া"
+      },
+      "answer": "d",
+      "explanation": "হাইফার মাথায় স্পোর উৎপন্ন হলে তাকে কনিডিয়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "হাইফার মাথায় স্পোর উৎপন্ন হলে তাকে বলে → কনিডিয়া।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_95",
+      "type": "single",
+      "question": "ছত্রাকের জননাঙ্গকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পোরাঞ্জিয়াম",
+        "b": "হস্টোরিয়াম",
+        "c": "গ্যামিট্যান্জিয়াম",
+        "d": "রাইজোমর্ফ"
+      },
+      "answer": "c",
+      "explanation": "ছত্রাকের জননাঙ্গকে গ্যামিট্যান্জিয়াম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "ছত্রাকের জননাঙ্গকে বলে → গ্যামিট্যান্জিয়াম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_96",
+      "type": "single",
+      "question": "পুং ও স্ত্রী গ্যামিট একই রকম হলে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আইসোগ্যামিট",
+        "b": "অ্যানাইসোগ্যামিট",
+        "c": "হেটারোগ্যামিট",
+        "d": "উগ্যামিট"
+      },
+      "answer": "a",
+      "explanation": "পুং ও স্ত্রী গ্যামিট একই রকম হলে তাকে আইসোগ্যামিট বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "পুং ও স্ত্রী গ্যামিট একই রকম হলে তাকে বলে → আইসোগ্যামিট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_97",
+      "type": "single",
+      "question": "বহুকোষী ছত্রাকের দেহ কিসের দ্বারা গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রাইকোম",
+        "b": "হাইফি",
+        "c": "রাইজয়েড",
+        "d": "হোল্ডফাস্ট"
+      },
+      "answer": "b",
+      "explanation": "বহুকোষী ছত্রাকের দেহ হাইফি দ্বারা গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "বহুকোষী ছত্রাকের দেহ গঠিত → হাইফি দ্বারা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_98",
+      "type": "single",
+      "question": "Coenocytic মাইসেলিয়াম নিচের কোন ছত্রাকে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Agaricus",
+        "b": "Penicillium",
+        "c": "Saccharomyces",
+        "d": "Saprolegnia"
+      },
+      "answer": "d",
+      "explanation": "Saprolegnia ছত্রাকে Coenocytic মাইসেলিয়াম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "Coenocytic মাইসেলিয়াম থাকে → Saprolegnia এ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_99",
+      "type": "single",
+      "question": "মুগুর আকৃতির আণুবীক্ষণিক জনন অঙ্গ ব্যাসিডিয়াম কোনটিতে থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Penicillium",
+        "b": "Saprolegnia",
+        "c": "Agaricus",
+        "d": "Saccharomyces"
+      },
+      "answer": "c",
+      "explanation": "Agaricus-এ মুগুর আকৃতির আণুবীক্ষণিক জনন অঙ্গ ব্যাসিডিয়াম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "মুগুর আকৃতির আণুবীক্ষণিক জনন অঙ্গ ব্যাসিডিয়াম থাকে → Agaricus-এ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_100",
+      "type": "single",
+      "question": "ছত্রাকের হাইফি জট পাকানো অবস্থাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাইসেলিয়াম",
+        "b": "ব্যাসিডিওকার্প",
+        "c": "হস্টোরিয়াম",
+        "d": "লোমোজোম"
+      },
+      "answer": "a",
+      "explanation": "ছত্রাকের জট পাকানোর অবস্থাকে মাইসেলিয়াম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "ছত্রাকের জট পাকানোর অবস্থাকে বলে → মাইসেলিয়াম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_101",
+      "type": "multiple_completion",
+      "question": "সিনোসাইট মাইসেলিয়ামের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. প্রস্থপ্রাচীরবিহীন",
+        "ii. সালোকসংশ্লেষণে সক্ষম",
+        "iii. বহুনিউক্লিয়াসযুক্ত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "প্রস্থপ্রাচীরবিহীন বহুনিউক্লিয়াসযুক্ত ছত্রাকের মাইসেলিয়ামকে সিনোসাইট বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "প্রস্থপ্রাচীরবিহীন বহুনিউক্লিয়াসযুক্ত ছত্রাকের মাইসেলিয়ামকে বলে → সিনোসাইট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_102",
+      "type": "single",
+      "question": "ছত্রাকের যৌন জনন প্রক্রিয়া নিচের কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোরকোদগম",
+        "b": "খণ্ডায়ন",
+        "c": "দ্বিভাজন",
+        "d": "প্লাজমোগ্যামি"
+      },
+      "answer": "d",
+      "explanation": "প্লাজমোগ্যামি হলো ছত্রাকের যৌন জনন প্রক্রিয়া।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "ছত্রাকের যৌন জনন প্রক্রিয়া → প্লাজমোগ্যামি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_103",
+      "type": "single",
+      "question": "নিচের কোনটি ছত্রাকের অঙ্গজ জননের পদ্ধতি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোরকোদগম (Budding)",
+        "b": "প্লাজমোগ্যামি",
+        "c": "উগ্যামি",
+        "d": "স্পোর উৎপাদন"
+      },
+      "answer": "a",
+      "explanation": "ছত্রাকের অঙ্গজ জননের একটি পদ্ধতি হলো কোরকোদগম (Budding)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "ছত্রাকের অঙ্গজ জনন এর পদ্ধতি → কোরকোদগম (Budding).",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_104",
+      "type": "single",
+      "question": "Agaricus-এর বায়বীয় অংশ বা ফ্রুটবডির নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পোরাঞ্জিয়াম",
+        "b": "ব্যাসিডিওকার্প",
+        "c": "রাইজোমর্ফ",
+        "d": "হস্টোরিয়াম"
+      },
+      "answer": "b",
+      "explanation": "Agaricus-এর বায়বীয় অংশ বা ফ্রুটবডিকে ব্যাসিডিওকার্প বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "Agaricus-এর বায়বীয় অংশ/Agaricus এর ফ্রুটবডির নাম → ব্যাসিডিওকার্প।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_105",
+      "type": "single",
+      "question": "ছত্রাকের কোষঝিল্লির পকেটের ন্যায় গঠনকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাইরিনয়েড",
+        "b": "হস্টোরিয়াম",
+        "c": "লোমোজোম",
+        "d": "রাইজোমর্ফ"
+      },
+      "answer": "c",
+      "explanation": "ছত্রাকের কোষঝিল্লির পকেটের ন্যায় গঠন হলো লোমোজোম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "ছত্রাকের কোষঝিল্লির পকেটের ন্যায় গঠন হলো → লোমোজোম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_106",
+      "type": "single",
+      "question": "হিস্টোপ্লাজমোসিস রোগটির জন্য দায়ী জীব কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শৈবাল",
+        "b": "ব্যাকটেরিয়া",
+        "c": "ভাইরাস",
+        "d": "ছত্রাক"
+      },
+      "answer": "d",
+      "explanation": "হিস্টোপ্লাজমোসিস রোগটির জন্য দায়ী জীব হলো ছত্রাক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "হিস্টোপ্লাজমোসিস রোগটির জন্য দায়ী জীব → ছত্রাক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_107",
+      "type": "single",
+      "question": "একজোড়া বিপরীত যৌনতার নিউক্লিয়াসবিশিষ্ট কোষকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডাইক্যারিওট",
+        "b": "সিনোসাইট",
+        "c": "হলোকার্পিক",
+        "d": "সিনোবিয়াম"
+      },
+      "answer": "a",
+      "explanation": "একজোড়া বিপরীত যৌনতার নিউক্লিয়াসবিশিষ্ট কোষকে ডাইক্যারিওট বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "একজোড়া বিপরীত যৌনতার নিউক্লিয়াসবিশিষ্ট কোষকে বলে → ডাইক্যারিওট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_108",
+      "type": "multiple_completion",
+      "question": "টাটকা মাশরুমে উপস্থিত থাকে—",
+      "statements": [
+        "i. থায়ামিন ও রিবোফ্লাবিন",
+        "ii. Vit-E, D ও K",
+        "iii. প্যান্টোথেনিক এসিড"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "টাটকা মাশরুমে থায়ামিন, রিবোফ্লাবিন, Vit-E, D, K এবং প্যান্টোথেনিক এসিড উপস্থিত থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "টাটকা মাশরুমে উপস্থিত → থায়ামিন, রিবোফ্লাবিন, Vit-E, D, K, প্যান্টোথেনিক এসিড।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_109",
+      "type": "single",
+      "question": "মাইসেলিয়াম থেকে ছাতার ন্যায় বায়বীয় অংশ সৃষ্টিকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Plasmogamy",
+        "b": "Fructification",
+        "c": "Budding",
+        "d": "Bioluminescence"
+      },
+      "answer": "b",
+      "explanation": "মাইসেলিয়াম থেকে ছাতার ন্যায় বায়বীয় অংশ সৃষ্টিকে Fructification বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "মাইসেলিয়াম থেকে ছাতার ন্যায় বায়বীয় অংশ সৃষ্টিকে বলে → Fructification.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_110",
+      "type": "single",
+      "question": "একটি ব্যাসিডিয়ামের মাথায় কয়টি ব্যাসিডিওস্পোর থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ টি",
+        "b": "৬ টি",
+        "c": "৪ টি",
+        "d": "৮ টি"
+      },
+      "answer": "c",
+      "explanation": "ব্যাসিডিয়ামের মাথায় ৪ টি ব্যাসিডিওস্পোর থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "ব্যাসিডিয়ামের মাথায় ব্যাসিডিওস্পোর থাকে → ৪ টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_111",
+      "type": "single",
+      "question": "Agaricus-এর যৌন স্পোর উৎপাদনকারী অঙ্গের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পোরাঞ্জিয়াম",
+        "b": "পাইলিয়াস",
+        "c": "হস্টোরিয়াম",
+        "d": "ব্যাসিডিয়াম"
+      },
+      "answer": "d",
+      "explanation": "Agaricus-এর যৌন স্পোর উৎপাদনকারী অঙ্গের নাম ব্যাসিডিয়াম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "Agaricus এর যৌন স্পোর উৎপাদনকারী অঙ্গের নাম → ব্যাসিডিয়াম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_112",
+      "type": "single",
+      "question": "Agaricus-এর স্পোরের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যাসিডিওস্পোর",
+        "b": "স্পোরাঞ্জিওস্পোর",
+        "c": "জুস্পোর",
+        "d": "অটোস্পোর"
+      },
+      "answer": "a",
+      "explanation": "Agaricus-এর স্পোরের নাম ব্যাসিডিওস্পোর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "Agaricus এর স্পোরের নাম → ব্যাসিডিওস্পোর।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_113",
+      "type": "multiple_completion",
+      "question": "বিষাক্ত মাশরুম প্রজাতির বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. উজ্জ্বল বর্ণের হয়",
+        "ii. বর্ণহীন ও গন্ধহীন হয়",
+        "iii. অম্লগন্ধযুক্ত ও ঝাঁঝালো হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "বিষাক্ত মাশরুম প্রজাতির বৈশিষ্ট্য হলো এরা উজ্জ্বল এবং অম্লগন্ধযুক্ত ঝাঁঝালো।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "বিষাক্ত মাশরুম প্রজাতি বৈশিষ্ট্য → উজ্জ্বল, অম্লগন্ধ যুক্ত ঝাঁঝালো।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_114",
+      "type": "multiple_completion",
+      "question": "নিচের কোনগুলো বিষাক্ত মাশরুম প্রজাতি—",
+      "statements": [
+        "i. Agaricus xanthodermus",
+        "ii. Agaricus campestris",
+        "iii. Amanita virosa ও A. phalloides"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "Agaricus xanthodermus, Amanita virosa ও A. phalloides বিষাক্ত মাশরুম প্রজাতি; আর Agaricus campestris খাদ্য হিসেবে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "বিষাক্ত মাশরুম প্রজাতি → Agaricus xanthodermus, Amanita virosa, A. phalloides.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_115",
+      "type": "single",
+      "question": "মাশরুমে উপস্থিত কোন পদার্থটি কোলেস্টেরল কমায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাইকেনিন",
+        "b": "প্যারামাইলন",
+        "c": "ইরিটাডেনিন",
+        "d": "ফাইকোসায়ানিন"
+      },
+      "answer": "c",
+      "explanation": "মাশরুমে উপস্থিত ইরিটাডেনিন নামক পদার্থটি কোলেস্টেরল কমায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "মাশরুমে উপস্থিত যে পদার্থটি কোলেস্টেরল কমায় → ইরিটাডেনিন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_116",
+      "type": "multiple_completion",
+      "question": "মাশরুম বিষয়ে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. এতে প্রথম শ্রেণির আমিষ থাকে",
+        "ii. এতে স্টেরল উপস্থিত থাকে",
+        "iii. এতে পলিস্যাকারাইড থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মাশরুমে প্রথম শ্রেণির আমিষ, স্টেরল এবং পলিস্যাকারাইড উপস্থিত থাকে।",
+      "exam_tags": [
+        "MAT: 11-12"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "মাশরুম বিষয়ে সঠিক → প্রথম শ্রেণির আমিষ, স্টেরল, পলিস্যাকারাইড। [MAT: 11-12]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_117",
+      "type": "single",
+      "question": "একশত গ্রাম মাশরুমে শর্করার পরিমাণ কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "1-2 gram",
+        "b": "4-5 gram",
+        "c": "8-10 gram",
+        "d": "12-15 gram"
+      },
+      "answer": "b",
+      "explanation": "একশত গ্রাম মাশরুমে শর্করার পরিমাণ 4-5 gram।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "একশত গ্রাম মাশরুমে শর্করার পরিমাণ → 4-5 gram. [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_118",
+      "type": "single",
+      "question": "মাশরুম কোন শ্রেণির অন্তর্ভুক্ত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ascomycetes",
+        "b": "Zygomycetes",
+        "c": "Deuteromycetes",
+        "d": "Basidiomycetes"
+      },
+      "answer": "d",
+      "explanation": "মাশরুমের শ্রেণি হলো Basidiomycetes।",
+      "exam_tags": [
+        "DAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "মাশরুমের শ্রেণি → Basidiomycetes. [DAT: 18-19]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_119",
+      "type": "single",
+      "question": "অ্যাগারিকাসের জনন অংশ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্রুট বডি",
+        "b": "হস্টোরিয়াম",
+        "c": "রাইজোমর্ফ",
+        "d": "হোল্ডফাস্ট"
+      },
+      "answer": "a",
+      "explanation": "অ্যাগারিকাসের জনন অংশ হলো ফ্রুট বডি।",
+      "exam_tags": [
+        "MAT: 13-14"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "অ্যাগারিকাস এর জনন অংশ → ফ্রুট বডি। [MAT: 13-14]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_120",
+      "type": "single",
+      "question": "কোন ছত্রাকটি খাদ্য হিসেবে ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Agaricus xanthodermus",
+        "b": "Amanita virosa",
+        "c": "Agaricus campestris",
+        "d": "Amanita phalloides"
+      },
+      "answer": "c",
+      "explanation": "Agaricus campestris ছত্রাকটি খাদ্য হিসেবে ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "ছত্রাক যে খাদ্য হিসাবে ব্যবহৃত হয় → Agaricus campestris. [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_121",
+      "type": "single",
+      "question": "অ্যাথলেট'স ফুট (Athlete's foot) রোগের কারণ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শৈবাল ও ভাইরাসের সংক্রমণ",
+        "b": "ছত্রাক ও ব্যাকটেরিয়ার সংক্রমণ",
+        "c": "কেবল ভাইরাসের সংক্রমণ",
+        "d": "প্রোটোজোয়া ও শৈবালের সংক্রমণ"
+      },
+      "answer": "b",
+      "explanation": "ছত্রাক ও ব্যাকটেরিয়ার সংক্রমণে অ্যাথলেট'স ফুট (Athlete's foot) রোগ হয়।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "অ্যাথলেট'স ফুট (Athlete's foot) এর কারণ → ছত্রাক ও ব্যাকটেরিয়ার সংক্রমণ। [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_122",
+      "type": "single",
+      "question": "চিনিকে অ্যালকোহলে রূপান্তরিত করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাসপারজিলাস (Aspergillus)",
+        "b": "পেনিসিলিয়াম (Penicillium)",
+        "c": "অ্যাগারিকাস (Agaricus)",
+        "d": "স্যাকারোমাইসেস (Saccharomyces)"
+      },
+      "answer": "d",
+      "explanation": "স্যাকারোমাইসেস (Saccharomyces) চিনিকে অ্যালকোহলে রূপান্তরিত করে।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "চিনিকে অ্যালকোহলে রূপান্তরিত করে → স্যাকারোমাইসেস (Saccharomyces)। [DAT: 19-20]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_123",
+      "type": "single",
+      "question": "আলুর বিলম্বিত ধ্বসা রোগ সৃষ্টিকারী জীবাণু কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Phytophthora",
+        "b": "Helminthosporium",
+        "c": "Saprolegnia",
+        "d": "Puccinia"
+      },
+      "answer": "a",
+      "explanation": "আলুর বিলম্বিত ধ্বসা রোগ সৃষ্টিকারী জীবাণু হলো Phytophthora।",
+      "exam_tags": [
+        "MAT: 14-15"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "আলুর বিলম্বিত ধ্বসা রোগ সৃষ্টিকারী জীবাণু → Phytophthora. [MAT: 14-15]",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_124",
+      "type": "multiple_completion",
+      "question": "সিনোসাইটিক মাইসেলিয়াম হলো এমন হাইফা যা—",
+      "statements": [
+        "i. বহু নিউক্লিয়াসবিশিষ্ট",
+        "ii. প্রস্থপ্রাচীরবিহীন",
+        "iii. কেবল এককোষী শৈবালে দেখা যায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "বহু নিউক্লিয়াস বিশিষ্ট ও প্রস্থপ্রাচীরবিহীন হাইফাকে সিনোসাইটিক মাইসেলিয়াম বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "বহু নিউক্লিয়াস বিশিষ্ট ও প্রস্থপ্রাচীরবিহীন হাইফাকে বলে → সিনোসাইটিক মাইসেলিয়াম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_125",
+      "type": "single",
+      "question": "মাইসেলিয়ামের প্রতিটি শাখাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ট্রাইকোম",
+        "b": "হাইফা",
+        "c": "হোল্ডফাস্ট",
+        "d": "ব্যাসিডিয়াম"
+      },
+      "answer": "b",
+      "explanation": "মাইসেলিয়ামের প্রতিটি শাখাকে হাইফা বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "মাইসেলিয়ামের প্রতিটি শাখাকে বলে → হাইফা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_126",
+      "type": "single",
+      "question": "Agaricus-এর ব্যাসিডিয়াম কোন অংশে উৎপন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টাইপ",
+        "b": "রাইজোমর্ফ",
+        "c": "গিল",
+        "d": "অ্যানুলাস"
+      },
+      "answer": "c",
+      "explanation": "Agaricus-এর ব্যাসিডিয়াম গিলে উৎপন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "Agaricus এর ব্যাসিডিয়াম উৎপন্ন হয় → গিল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_127",
+      "type": "single",
+      "question": "Agaricus-এর প্রতিটি ব্যাসিডিয়াম থেকে কয়টি ব্যাসিডিওস্পোর উৎপন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২ টি",
+        "b": "৬ টি",
+        "c": "৮ টি",
+        "d": "৪ টি"
+      },
+      "answer": "d",
+      "explanation": "Agaricus-এর প্রতিটি ব্যাসিডিয়াম থেকে ৪ টি ব্যাসিডিওস্পোর উৎপন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "Agaricus-এর প্রতিটি ব্যাসিডিয়াম থেকে ব্যাসিডিওস্পোর উৎপন্ন হয় → ৪ টি।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_128",
+      "type": "single",
+      "question": "Agaricus-এর ছাতার মতো অংশের নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাইলিয়াস",
+        "b": "গিল",
+        "c": "স্টাইপ",
+        "d": "ব্যাসিডিয়াম"
+      },
+      "answer": "a",
+      "explanation": "Agaricus-এর ছাতার মতো অংশের নাম পাইলিয়াস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "Agaricus এর ছাতার মত অংশের নাম → পাইলিয়াস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_129",
+      "type": "single",
+      "question": "কোন ছত্রাক থেকে Ergot ওষুধ তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Penicillium chrysogenum",
+        "b": "Claviceps purpurea",
+        "c": "Saccharomyces cerevisiae",
+        "d": "Agaricus campestris"
+      },
+      "answer": "b",
+      "explanation": "Claviceps purpurea ছত্রাক থেকে Ergot ওষুধ তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "Ergot ওষুধ তৈরি হয় → Claviceps purpurea.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_130",
+      "type": "multiple_completion",
+      "question": "Aspergillus ছত্রাকটি ব্যবহৃত হয়—",
+      "statements": [
+        "i. ডায়াস্টেজ তৈরিতে",
+        "ii. পেনিসিলিন তৈরিতে",
+        "iii. জৈব এসিড তৈরিতে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ডায়াস্টেজ এবং জৈব এসিড তৈরিতে Aspergillus ব্যবহৃত হয়; পেনিসিলিন তৈরি হয় P. chrysogenum থেকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "ডায়াস্টেজ এবং জৈব এসিড তৈরিতে ব্যবহৃত হয় → Aspergillus.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_131",
+      "type": "single",
+      "question": "সন্তান প্রসবের পর রক্তক্ষরণ বন্ধ করার ঔষধ কোনটি থেকে তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Aspergillus",
+        "b": "Saprolegnia",
+        "c": "Claviceps",
+        "d": "Rhizopus"
+      },
+      "answer": "c",
+      "explanation": "সন্তান প্রসবের পর রক্তক্ষরণ বন্ধ করার ঔষধ Claviceps থেকে তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "সন্তান প্রসবের পর রক্তক্ষরণ বন্ধ করতে ঔষধ তৈরি হয় → Claviceps থেকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_132",
+      "type": "multiple_completion",
+      "question": "Penicillium ব্যবহৃত হয়—",
+      "statements": [
+        "i. অ্যান্টিবায়োটিক ওষুধ উৎপাদনে",
+        "ii. পনির উৎপাদনে",
+        "iii. জৈব এসিড তৈরিতে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "অ্যান্টিবায়োটিক ওষুধ উৎপাদন, পনির উৎপাদন এবং জৈব এসিড তৈরিতে Penicillium ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "অ্যান্টিবায়োটিক ওষুধ উৎপাদন, পনির উৎপাদন, জৈব এসিড তৈরিতে ব্যবহৃত হয় → Penicillium.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_133",
+      "type": "single",
+      "question": "কোন ছত্রাকের আক্রমণে মাছ মারা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Phytophthora",
+        "b": "Claviceps",
+        "c": "Microsporum",
+        "d": "Saprolegnia"
+      },
+      "answer": "d",
+      "explanation": "Saprolegnia ছত্রাকের আক্রমণে মাছ মারা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "যে ছত্রাকের আক্রমণে মাছ মারা যায় → Saprolegnia.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_134",
+      "type": "single",
+      "question": "ধানের পাতার বাদামি দাগ রোগ হয় কোনটির কারণে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "H. oryzae",
+        "b": "P. infestans",
+        "c": "P. chrysogenum",
+        "d": "G. fujikuroi"
+      },
+      "answer": "a",
+      "explanation": "H. oryzae ছত্রাকের কারণে ধানের পাতার বাদামি দাগ রোগ হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১৩৪",
+        "raw_fact": "ধানের পাতার বাদামি দাগ রোগ হয় → H. oryzae.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_135",
+      "type": "single",
+      "question": "নিচের কোনটি থেকে স্টেরয়েড পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Claviceps",
+        "b": "Aspergillus",
+        "c": "Saprolegnia",
+        "d": "Trichophyton"
+      },
+      "answer": "b",
+      "explanation": "Aspergillus ছত্রাক থেকে স্টেরয়েড পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১৩৫",
+        "raw_fact": "স্টেরয়েড পাওয়া যায় → Aspergillus থেকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_136",
+      "type": "single",
+      "question": "ইনভারটেজ নামক এনজাইম পাওয়া যায় কোনটি থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "P. chrysogenum",
+        "b": "G. fujikuroi",
+        "c": "S. cerevisiae",
+        "d": "H. oryzae"
+      },
+      "answer": "c",
+      "explanation": "ইনভারটেজ নামক এনজাইম S. cerevisiae থেকে পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১৩৬",
+        "raw_fact": "ইনভারটেজ নামক এনজাইম পাওয়া যায় → S. cerevisiae থেকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_137",
+      "type": "single",
+      "question": "পেনিসিলিন তৈরি করা হয় কোনটি থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "S. cerevisiae",
+        "b": "P. infestans",
+        "c": "A. corymbifera",
+        "d": "P. chrysogenum"
+      },
+      "answer": "d",
+      "explanation": "P. chrysogenum থেকে পেনিসিলিন তৈরি করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১৩৭",
+        "raw_fact": "পেনিসিলিন তৈরি করা হয় → P. chrysogenum থেকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_138",
+      "type": "multiple_completion",
+      "question": "Saccharomyces থেকে প্রস্তুত করা হয়—",
+      "statements": [
+        "i. মদ ও পাউরুটি",
+        "ii. কেক ও পনির",
+        "iii. পেনিসিলিন অ্যান্টিবায়োটিক"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "Saccharomyces থেকে মদ, পাউরুটি, কেক, পনির প্রভৃতি প্রস্তুত করা হয়; পেনিসিলিন তৈরি হয় P. chrysogenum থেকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১৩৮",
+        "raw_fact": "মদ, পাউরুটি, কেক, পনির প্রভৃতি প্রস্তুত করা হয় → Saccharomyces থেকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_139",
+      "type": "single",
+      "question": "বৃদ্ধি সহায়ক হরমোন জিবেরিলিন উৎপাদন করা হয় কোন ছত্রাক থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "S. cerevisiae",
+        "b": "G. fujikuroi",
+        "c": "P. chrysogenum",
+        "d": "H. oryzae"
+      },
+      "answer": "b",
+      "explanation": "G. fujikuroi ছত্রাক থেকে বৃদ্ধি সহায়ক হরমোন জিবেরিলিন উৎপাদন করা হচ্ছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 16,
+        "book_page": null,
+        "fact_no": "১৩৯",
+        "raw_fact": "বৃদ্ধি সহায়ক হরমোন জিবেরিলিন উৎপাদন করা হচ্ছে → G. fujikuroi ছত্রাক থেকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_140",
+      "type": "single",
+      "question": "কোন ছত্রাকটি মানুষের দেহে ব্রঙ্কোমাইকোসিস নামক রোগ সৃষ্টি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "G. fujikuroi",
+        "b": "H. oryzae",
+        "c": "A. corymbifera",
+        "d": "P. infestans"
+      },
+      "answer": "c",
+      "explanation": "A. corymbifera ছত্রাকটি মানুষের দেহে ব্রঙ্কোমাইকোসিস নামক রোগ সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৪০",
+        "raw_fact": "যে ছত্রাকটি মানুষের দেহে ব্রঙ্কোমাইকোসিস নামক রোগ সৃষ্টি করে → A. corymbifera.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_141",
+      "type": "multiple_completion",
+      "question": "Microsporum ছত্রাকের আক্রমণে—",
+      "statements": [
+        "i. ব্রঙ্কোমাইকোসিস রোগ হয়",
+        "ii. চুল উঠে যায়",
+        "iii. মাথায় টাক পড়ে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "Microsporum ছত্রাকটির আক্রমণে চুল উঠে যায় ও মাথায় টাক পড়ে; ব্রঙ্কোমাইকোসিস সৃষ্টি করে A. corymbifera।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৪১",
+        "raw_fact": "যে ছত্রাকটির আক্রমণে চুল উঠে যায় ও মাথায় টাক পড়ে → Microsporum.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_142",
+      "type": "single",
+      "question": "P. infestans ছত্রাকের মাইসেলিয়াম কোন প্রকৃতির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রস্থপ্রাচীরযুক্ত",
+        "b": "সিনোবিয়াম প্রকৃতির",
+        "c": "একনিউক্লিয়াসবিশিষ্ট",
+        "d": "সিনোসাইটিক"
+      },
+      "answer": "d",
+      "explanation": "P. infestans ছত্রাকের মাইসেলিয়াম সিনোসাইটিক প্রকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৪২",
+        "raw_fact": "P. infestans ছত্রাকের মাইসেলিয়াম → সিনোসাইটিক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_143",
+      "type": "single",
+      "question": "দাদমর্দন গাছ হিসেবে পরিচিত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cassia alata",
+        "b": "Cetraria islandica",
+        "c": "Cladonia rangiferina",
+        "d": "Neurospora crassa"
+      },
+      "answer": "a",
+      "explanation": "Cassia alata দাদমর্দন গাছ হিসেবে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৪৩",
+        "raw_fact": "দাদমর্দন গাছ হিসেবে পরিচিত → Cassia alata.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_144",
+      "type": "single",
+      "question": "ত্বকের দাদ চিকিৎসার জন্য কার্যকর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Ergot",
+        "b": "Miconazole",
+        "c": "Cyclosporin",
+        "d": "Penicillin"
+      },
+      "answer": "b",
+      "explanation": "ত্বকের দাদ চিকিৎসার জন্য কার্যকর হলো Miconazole।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৪৪",
+        "raw_fact": "ত্বকের দাদ চিকিৎসার জন্য কার্যকর → Miconazole.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_145",
+      "type": "multiple_completion",
+      "question": "ছত্রাকের ব্যবহারিক প্রয়োগ হলো—",
+      "statements": [
+        "i. আর্থাইটিস নিরাময়",
+        "ii. অঙ্গ ট্রান্সপ্ল্যান্ট",
+        "iii. রক্তক্ষরণ হ্রাস"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ছত্রাকের ব্যবহারিক প্রয়োগের মধ্যে রয়েছে আর্থাইটিস নিরাময়, অঙ্গ ট্রান্সপ্ল্যান্ট এবং রক্তক্ষরণ হ্রাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৪৫",
+        "raw_fact": "ছত্রাকের ব্যবহারিক প্রয়োগ → আর্থাইটিস নিরাময়, অঙ্গ ট্রান্সপ্ল্যান্ট, রক্তক্ষরণ হ্রাস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_146",
+      "type": "single",
+      "question": "শাখা-প্রশাখাবিশিষ্ট আকর্ষণীয় লাইকেন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফোলিয়োজ",
+        "b": "লেপ্রোজ",
+        "c": "ফ্রুটিকোজ",
+        "d": "ক্রাস্টোজ"
+      },
+      "answer": "c",
+      "explanation": "শাখা-প্রশাখাবিশিষ্ট আকর্ষণীয় লাইকেন হলো ফ্রুটিকোজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৪৬",
+        "raw_fact": "শাখা-প্রশাখাবিশিষ্ট আকর্ষণীয় লাইকেন → ফ্রুটিকোজ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_147",
+      "type": "single",
+      "question": "বায়ু দূষণ বৃদ্ধি পেলে দূষক পদার্থ শোষণ করে নিয়ে মরে যায় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সবুজ শৈবাল",
+        "b": "মধু ছত্রাক",
+        "c": "সায়ানোব্যাকটেরিয়া",
+        "d": "লাইকেন"
+      },
+      "answer": "d",
+      "explanation": "বায়ু দূষণ বৃদ্ধি পেলে দূষক পদার্থ শোষণ করে নিয়ে লাইকেন মরে যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৪৭",
+        "raw_fact": "বায়ু দূষণ বৃদ্ধি পেলে দূষক পদার্থ শোষণ করে নিয়ে মরে যায় → লাইকেন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_148",
+      "type": "single",
+      "question": "লাইকেন কাদের সহাবস্থান?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ছত্রাক-শৈবাল",
+        "b": "ছত্রাক-ব্যাকটেরিয়া",
+        "c": "শৈবাল-ভাইরাস",
+        "d": "ব্যাকটেরিয়া-ভাইরাস"
+      },
+      "answer": "a",
+      "explanation": "লাইকেন হলো ছত্রাক ও শৈবালের সহাবস্থান।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৪৮",
+        "raw_fact": "লাইকেন যাদের সহাবস্থান → ছত্রাক-শৈবাল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_149",
+      "type": "single",
+      "question": "লাইকেনে শৈবাল ও ছত্রাকের সম্পর্ক কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরজীবিতা",
+        "b": "মিথোজীবিতা",
+        "c": "মৃতজীবিতা",
+        "d": "প্রতিযোগিতা"
+      },
+      "answer": "b",
+      "explanation": "লাইকেনে শৈবাল ও ছত্রাকের সম্পর্ক হলো মিথোজীবিতা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৪৯",
+        "raw_fact": "লাইকেনে শৈবাল ও ছত্রাক এর সম্পর্ক → মিথোজীবিতা।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_150",
+      "type": "multiple_completion",
+      "question": "লাইকেনের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. স্বয়ংসম্পূর্ণ বিষমপৃষ্ঠ",
+        "ii. থ্যালয়েড ও অপুষ্পক",
+        "iii. সপুষ্পক ও পরজীবী"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "লাইকেন স্বয়ংসম্পূর্ণ বিষমপৃষ্ঠ, থ্যালয়েড এবং অপুষ্পক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৫০",
+        "raw_fact": "লাইকেন → স্বয়ংসম্পূর্ণ বিষমপৃষ্ঠ, থ্যালয়েড, কিন্তু অপুষ্পক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_151",
+      "type": "single",
+      "question": "লাইকেনের ছত্রাক সদস্যকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফাইকোবায়োন্ট",
+        "b": "রাইজোমর্ফ",
+        "c": "মাইকোবায়োন্ট",
+        "d": "হস্টোরিয়াম"
+      },
+      "answer": "c",
+      "explanation": "লাইকেনের ছত্রাক সদস্যকে মাইকোবায়োন্ট বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৫১",
+        "raw_fact": "লাইকেনের ছত্রাক সদস্য → মাইকোবায়োন্ট।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_152",
+      "type": "single",
+      "question": "সবচেয়ে সরল প্রকৃতির লাইকেন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্রুটিকোজ লাইকেন",
+        "b": "ফোলিয়োজ লাইকেন",
+        "c": "ক্রাস্টোজ লাইকেন",
+        "d": "লেপ্রোজ লাইকেন"
+      },
+      "answer": "d",
+      "explanation": "সবচেয়ে সরল প্রকৃতির লাইকেন হলো লেপ্রোজ লাইকেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৫২",
+        "raw_fact": "সবচেয়ে সরল প্রকৃতির লাইকেন → লেপ্রোজ লাইকেন।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_153",
+      "type": "single",
+      "question": "লাইকেনের যৌনজনন কাজ নিয়ন্ত্রণ করে কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ছত্রাক",
+        "b": "শৈবাল",
+        "c": "ব্যাকটেরিয়া",
+        "d": "ভাইরাস"
+      },
+      "answer": "a",
+      "explanation": "লাইকেনের যৌনজনন কাজ নিয়ন্ত্রণ করে ছত্রাক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৫৩",
+        "raw_fact": "লাইকেনের যৌনজনন কাজ নিয়ন্ত্রণ করে → ছত্রাক।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_154",
+      "type": "single",
+      "question": "তুন্দ্রা অঞ্চলে বরফাচ্ছাদিত মাটি অথবা পাহাড়ের ঢালে বসবাসকারী লাইকেনের ঘন আস্তরণকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেল্প ফরেস্ট",
+        "b": "রেইনডিয়ার মস",
+        "c": "স্টোন মাশরুম",
+        "d": "মধু ছত্রাক"
+      },
+      "answer": "b",
+      "explanation": "তুন্দ্রা অঞ্চলে বরফাচ্ছাদিত মাটি অথবা পাহাড়ের ঢালে বসবাসকারী লাইকেনের ঘন আস্তরণকে রেইনডিয়ার মস বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৫৪",
+        "raw_fact": "তুন্দ্রা অঞ্চলে বরফাচ্ছাদিত মাটি অথবা পাহাড়ের ঢালে বসবাসকারী লাইকেনের ঘন আস্তরণকে বলে → রেইনডিয়ার মস।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_155",
+      "type": "single",
+      "question": "শৈবাল ও ছত্রাকের মিথোজীবিতার অপর নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লাজমোগ্যামি",
+        "b": "উগ্যামি",
+        "c": "হেলোটিজম",
+        "d": "আইসোগ্যামি"
+      },
+      "answer": "c",
+      "explanation": "শৈবাল ও ছত্রাকের মিথোজীবিতার অপর নাম হেলোটিজম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৫৫",
+        "raw_fact": "শৈবাল ছত্রাকের মিথোজীবিতার অপর নাম → হেলোটিজম।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_156",
+      "type": "single",
+      "question": "বিষমপৃষ্ঠ পাতার ন্যায় দেখতে লাইকেন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্রুটিকোজ",
+        "b": "লেপ্রোজ",
+        "c": "ক্রাস্টোজ",
+        "d": "ফোলিয়োজ"
+      },
+      "answer": "d",
+      "explanation": "বিষমপৃষ্ঠ পাতার ন্যায় দেখতে লাইকেন হলো ফোলিয়োজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৫৬",
+        "raw_fact": "বিষমপৃষ্ঠ পাতার ন্যায় দেখতে লাইকেন → ফোলিয়োজ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_157",
+      "type": "multiple_completion",
+      "question": "লাইকেনে শৈবালের প্রাপ্ত উপকার হলো—",
+      "statements": [
+        "i. আশ্রয় ও দৈহিক নিরাপত্তা",
+        "ii. ছত্রাক থেকে শর্করা খাদ্য গ্রহণ",
+        "iii. ছত্রাকের CO₂ ব্যবহার"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "লাইকেনে শৈবালের প্রাপ্ত উপকার হলো আশ্রয়, দৈহিক নিরাপত্তা এবং ছত্রাকের CO₂ ব্যবহার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৫৭",
+        "raw_fact": "লাইকেনে শৈবালের প্রাপ্ত উপকার → আশ্রয়, দৈহিক নিরাপত্তা, ছত্রাকের CO₂ ব্যবহার।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_158",
+      "type": "single",
+      "question": "নিচের কোন শৈবালটি মানুষের খাদ্য হিসেবে ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chlorella",
+        "b": "Cephaleuros",
+        "c": "Gymnodinium",
+        "d": "Chaetophora"
+      },
+      "answer": "a",
+      "explanation": "Chlorella শৈবাল মানুষের খাদ্য হিসেবে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৫৮",
+        "raw_fact": "মানুষের খাদ্য হিসেবে ব্যবহৃত হয় → Chlorella শৈবাল।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_159",
+      "type": "single",
+      "question": "Pithophora শৈবালের কোন উপাদানটির জন্য এটি ফিল্টার হিসেবে ব্যবহার হতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কাইটিন",
+        "b": "সেলুলোজ",
+        "c": "পেকটিন",
+        "d": "সিলিকা"
+      },
+      "answer": "b",
+      "explanation": "Pithophora শৈবালের সেলুলোজ উপাদানটির জন্য এটি ফিল্টার হিসেবে ব্যবহার হতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৫৯",
+        "raw_fact": "Pithophora শৈবালের যে উপাদানটির জন্য এটি ফিল্টার হিসেবে ব্যবহার হতে পারে → সেলুলোজ।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_160",
+      "type": "single",
+      "question": "হুপিং কফ নিরাময়ের জন্য কোন লাইকেনটি ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Rocella",
+        "b": "Parmelia",
+        "c": "Cladonia",
+        "d": "Cetraria"
+      },
+      "answer": "c",
+      "explanation": "হুপিং কফ নিরাময়ের জন্য Cladonia ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৬০",
+        "raw_fact": "হুপিং কফ নিরাময়ের জন্য ব্যবহৃত হয় → Cladonia.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_161",
+      "type": "single",
+      "question": "'লাইকেনিন' নামক শর্করা কোনটির দেহে পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cladonia rangiferina",
+        "b": "Cassia alata",
+        "c": "Neurospora crassa",
+        "d": "Cetraria islandica"
+      },
+      "answer": "d",
+      "explanation": "'লাইকেনিন' নামক শর্করা Cetraria islandica-এর দেহে পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৬১",
+        "raw_fact": "'লাইকেনিন' নামক শর্করা পাওয়া যায় → Cetraria islandica এর দেহে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_162",
+      "type": "single",
+      "question": "কোন লাইকেন থেকে Erythrin পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Rocella",
+        "b": "Cladonia",
+        "c": "Parmelia",
+        "d": "Cetraria"
+      },
+      "answer": "a",
+      "explanation": "Rocella লাইকেন থেকে Erythrin পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৬২",
+        "raw_fact": "Erythrin পাওয়া যায় → Rocella লাইকেন থেকে।",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_163",
+      "type": "single",
+      "question": "স্টোন মাশরুম নামে পরিচিত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "A. campestris",
+        "b": "E. miniatum",
+        "c": "A. virosa",
+        "d": "C. alata"
+      },
+      "answer": "b",
+      "explanation": "E. miniatum স্টোন মাশরুম নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৬৩",
+        "raw_fact": "স্টোন মাশরুম নামে পরিচিত → E. miniatum.",
+        "section": "রেফারেন্স বুক (হাসান স্যার)",
+        "author": "হাসান স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_164",
+      "type": "single",
+      "question": "সমুদ্রের অলংকার বলা হয় কাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লোহিত শৈবালকে",
+        "b": "বাদামি শৈবালকে",
+        "c": "ডায়াটমকে",
+        "d": "নীলাভ-সবুজ শৈবালকে"
+      },
+      "answer": "c",
+      "explanation": "ডায়াটমকে সমুদ্রের অলংকার বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৬৪",
+        "raw_fact": "সমুদ্রের অলংকার বলা হয় → ডায়াটমকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_165",
+      "type": "single",
+      "question": "নিচের কোনটি ডায়াটমের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Volvox",
+        "b": "Polysiphonia",
+        "c": "Sargassum",
+        "d": "Navicula"
+      },
+      "answer": "d",
+      "explanation": "Navicula হলো ডায়াটমের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৬৫",
+        "raw_fact": "ডায়াটমের উদাহরণ → Navicula.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_166",
+      "type": "single",
+      "question": "সাইফোনয়েড শৈবালের বৈশিষ্ট্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কোষপ্রাচীর বিহীন",
+        "b": "ক্লোরোফিলবিহীন",
+        "c": "একনিউক্লিয়াসবিশিষ্ট",
+        "d": "পরজীবী প্রকৃতির"
+      },
+      "answer": "a",
+      "explanation": "সাইফোনয়েড শৈবাল কোষপ্রাচীর বিহীন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৬৬",
+        "raw_fact": "সাইফোনয়েড শৈবাল → কোষপ্রাচীর বিহীন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_167",
+      "type": "single",
+      "question": "কেল্প ফরেস্ট গঠনকারী শৈবাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লোহিত শৈবাল",
+        "b": "বাদামি শৈবাল",
+        "c": "সবুজ শৈবাল",
+        "d": "সোনালি হলুদ শৈবাল"
+      },
+      "answer": "b",
+      "explanation": "বাদামি শৈবাল কেল্প ফরেস্ট গঠনকারী শৈবাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৬৭",
+        "raw_fact": "কেল্প ফরেস্ট গঠনকারী শৈবাল → বাদামি শৈবাল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_168",
+      "type": "single",
+      "question": "প্রবাল প্রাচীর গঠনে সর্বাধিক গুরুত্বপূর্ণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "বাদামি শৈবাল",
+        "b": "সবুজ শৈবাল",
+        "c": "লোহিত শৈবাল",
+        "d": "নীলাভ-সবুজ শৈবাল"
+      },
+      "answer": "c",
+      "explanation": "প্রবাল প্রাচীর গঠনে সর্বাধিক গুরুত্বপূর্ণ হলো লোহিত শৈবাল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৬৮",
+        "raw_fact": "প্রবাল প্রাচীর গঠনে সর্বাধিক গুরুত্বপূর্ণ → লোহিত শৈবাল।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_169",
+      "type": "single",
+      "question": "ফাইটোপ্ল্যাঙ্কটন বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লোহিত শৈবালকে",
+        "b": "বাদামি শৈবালকে",
+        "c": "অগ্নিশৈবালকে",
+        "d": "সোনালি হলুদ শৈবালকে"
+      },
+      "answer": "d",
+      "explanation": "সোনালি হলুদ শৈবালকে ফাইটোপ্ল্যাঙ্কটন বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৬৯",
+        "raw_fact": "ফাইটোপ্ল্যাঙ্কটন বলা হয় → সোনালি হলুদ শৈবালকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_170",
+      "type": "single",
+      "question": "হলুদ-সোনালি শৈবালের সঞ্চিত খাদ্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভলিউটিন",
+        "b": "ফ্লোরিডিয়ান স্টার্চ",
+        "c": "ম্যানিটল",
+        "d": "প্যারামাইলন"
+      },
+      "answer": "a",
+      "explanation": "হলুদ-সোনালি শৈবালের সঞ্চিত খাদ্য হলো ভলিউটিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৭০",
+        "raw_fact": "হলুদ-সোনালি শৈবালের সঞ্চিত খাদ্য → ভলিউটিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_171",
+      "type": "single",
+      "question": "অ্যারামি ও ক্যুমবো কী হিসেবে ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যান্টিবায়োটিক ওষুধ",
+        "b": "মানুষের খাদ্য",
+        "c": "জৈব সার",
+        "d": "ফিল্টার উপাদান"
+      },
+      "answer": "b",
+      "explanation": "অ্যারামি ও ক্যুমবো মানুষের খাদ্য হিসেবে ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৭১",
+        "raw_fact": "অ্যারামি ও ক্যুমবো → মানুষের খাদ্য।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_172",
+      "type": "single",
+      "question": "ফল, রুটি এবং অন্যান্য খাদ্যের উপরে জন্মায় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মধু ছত্রাক",
+        "b": "জলজ ছত্রাক",
+        "c": "জাইগোট ছত্রাক",
+        "d": "অসম্পূর্ণ ছত্রাক"
+      },
+      "answer": "c",
+      "explanation": "জাইগোট ছত্রাক ফল, রুটি এবং অন্যান্য খাদ্যের উপরে জন্মায়।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৭২",
+        "raw_fact": "ফল, রুটি এবং অন্যান্য খাদ্যের উপরে জন্মায় → জাইগোট ছত্রাক। [MAT: 23-24]",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_173",
+      "type": "single",
+      "question": "নিচের কোনটি জলজ ছত্রাক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Agaricus",
+        "b": "Claviceps",
+        "c": "Trichophyton",
+        "d": "Saprolegnia"
+      },
+      "answer": "d",
+      "explanation": "Saprolegnia হলো জলজ ছত্রাক।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৭৩",
+        "raw_fact": "জলজ ছত্রাক → Saprolegnia.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_174",
+      "type": "single",
+      "question": "অন্ধকারে আলোক বিচ্ছুরণ ঘটায় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Noctiluca",
+        "b": "Navicula",
+        "c": "Nostoc",
+        "d": "Chlorella"
+      },
+      "answer": "a",
+      "explanation": "Noctiluca অন্ধকারে আলোক বিচ্ছুরণ ঘটায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৭৪",
+        "raw_fact": "অন্ধকারে আলোক বিচ্ছুরণ ঘটায় → Noctiluca.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_175",
+      "type": "single",
+      "question": "অয়ডিয়া সৃষ্টির মাধ্যমে অযৌন জনন ঘটায় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Agaricus",
+        "b": "Rhizopus",
+        "c": "Saccharomyces",
+        "d": "Puccinia"
+      },
+      "answer": "b",
+      "explanation": "Rhizopus অয়ডিয়া সৃষ্টির মাধ্যমে অযৌন জনন ঘটায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৭৫",
+        "raw_fact": "অয়ডিয়া সৃষ্টির মাধ্যমে অযৌন জনন ঘটায় → Rhizopus.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_176",
+      "type": "single",
+      "question": "অসম্পূর্ণ ছত্রাক নামে পরিচিত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Basidiomycota",
+        "b": "Ascomycota",
+        "c": "Deuteromycota",
+        "d": "Zygomycota"
+      },
+      "answer": "c",
+      "explanation": "Deuteromycota অসম্পূর্ণ ছত্রাক নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৭৬",
+        "raw_fact": "অসম্পূর্ণ ছত্রাক নামে পরিচিত → Deuteromycota.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_177",
+      "type": "single",
+      "question": "নিউরাইটিস রোগের ক্ষেত্রে আক্রান্ত অঙ্গ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শ্বসনতন্ত্র",
+        "b": "পরিপাকতন্ত্র",
+        "c": "সংবহনতন্ত্র",
+        "d": "প্রান্তীয় স্নায়ুতন্ত্র"
+      },
+      "answer": "d",
+      "explanation": "নিউরাইটিস রোগের ক্ষেত্রে আক্রান্ত অঙ্গ হলো প্রান্তীয় স্নায়ুতন্ত্র।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৭৭",
+        "raw_fact": "নিউরাইটিস রোগের ক্ষেত্রে আক্রান্ত অঙ্গ → প্রান্তীয় স্নায়ুতন্ত্র।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_178",
+      "type": "single",
+      "question": "ভেজিটেটিভ মাইসেলিয়ামের বিশেষ রূপ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রাইজোমর্ফ",
+        "b": "ব্যাসিডিয়াম",
+        "c": "গ্যামিট্যান্জিয়াম",
+        "d": "স্পোরাঞ্জিয়াম"
+      },
+      "answer": "a",
+      "explanation": "রাইজোমর্ফ হলো ভেজিটেটিভ মাইসেলিয়ামের বিশেষ রূপ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৭৮",
+        "raw_fact": "ভেজিটেটিভ মাইসেলিয়ামের বিশেষ রূপ → রাইজোমর্ফ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_179",
+      "type": "single",
+      "question": "Ecological indicator বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডায়াটম",
+        "b": "লাইকেন",
+        "c": "অ্যাগারিকাস",
+        "d": "সায়ানোব্যাকটেরিয়া"
+      },
+      "answer": "b",
+      "explanation": "লাইকেনকে Ecological indicator বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৭৯",
+        "raw_fact": "Ecological indicator → লাইকেন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_180",
+      "type": "single",
+      "question": "সাইক্লোস্পোরিন ওষুধ কোনটি থেকে তৈরি করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Claviceps",
+        "b": "Penicillium",
+        "c": "Tolypocladium",
+        "d": "Aspergillus"
+      },
+      "answer": "c",
+      "explanation": "Tolypocladium থেকে সাইক্লোস্পোরিন ওষুধ তৈরি করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৮০",
+        "raw_fact": "সাইক্লোস্পোরিন ওষুধ তৈরি করা হয় → Tolypocladium থেকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_181",
+      "type": "single",
+      "question": "ক্যানসার প্রতিরোধী অ্যান্টি অক্সিডেন্ট বিদ্যমান থাকে কোনটিতে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লোহিত শৈবালে",
+        "b": "সবুজ শৈবালে",
+        "c": "সোনালি হলুদ শৈবালে",
+        "d": "বাদামি শৈবালে"
+      },
+      "answer": "d",
+      "explanation": "বাদামি শৈবালে ক্যানসার প্রতিরোধী অ্যান্টি অক্সিডেন্ট বিদ্যমান থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৮১",
+        "raw_fact": "ক্যানসার প্রতিরোধী অ্যান্টি অক্সিডেন্ট বিদ্যমান থাকে → বাদামি শৈবালে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_182",
+      "type": "single",
+      "question": "গলগণ্ড রোগের চিকিৎসায় কোন শৈবাল ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Sargassum",
+        "b": "Chlorella",
+        "c": "Ulothrix",
+        "d": "Polysiphonia"
+      },
+      "answer": "a",
+      "explanation": "গলগণ্ড রোগের চিকিৎসায় Sargassum শৈবাল ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৮২",
+        "raw_fact": "গলগণ্ড রোগের চিকিৎসায় যে শৈবাল ব্যবহৃত হয় → Sargassum.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_183",
+      "type": "single",
+      "question": "কোন লাইকেন থেকে লেকানরিক এসিড তৈরি করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cladonia",
+        "b": "Parmelia",
+        "c": "Rocella",
+        "d": "Cetraria"
+      },
+      "answer": "b",
+      "explanation": "Parmelia লাইকেন থেকে লেকানরিক এসিড তৈরি করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৮৩",
+        "raw_fact": "যে লাইকেন থেকে লেকানরিক এসিড তৈরি করা হয় → Parmelia.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_184",
+      "type": "single",
+      "question": "Jock Itch নামে পরিচিত রোগটি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হিস্টোপ্লাজমোসিস",
+        "b": "ব্রঙ্কোমাইকোসিস",
+        "c": "Tinea Cruris",
+        "d": "অ্যাথলেট'স ফুট"
+      },
+      "answer": "c",
+      "explanation": "Tinea Cruris রোগটি Jock Itch নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৮৪",
+        "raw_fact": "Jock Itch নামে পরিচিত → Tinea Cruris রোগটি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_185",
+      "type": "single",
+      "question": "সায়ানোব্যাকটেরিয়ার সঞ্চিত খাদ্য কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ম্যানিটল",
+        "b": "প্যারামাইলন",
+        "c": "ভলিউটিন",
+        "d": "গ্লাইকোজেন"
+      },
+      "answer": "d",
+      "explanation": "সায়ানোব্যাকটেরিয়ার সঞ্চিত খাদ্য হলো গ্লাইকোজেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৮৫",
+        "raw_fact": "সায়ানোব্যাকটেরিয়ার সঞ্চিত খাদ্য → গ্লাইকোজেন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_186",
+      "type": "single",
+      "question": "ইউলোথ্রিক্স-এ মায়োসিস ঘটে কোথায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জাইগোটে",
+        "b": "হোল্ডফাস্টে",
+        "c": "জুস্পোরে",
+        "d": "গ্যামিটে"
+      },
+      "answer": "a",
+      "explanation": "ইউলোথ্রিক্স-এ মায়োসিস ঘটে জাইগোটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৮৬",
+        "raw_fact": "ইউলোথ্রিক্স-এ মায়োসিস ঘটে → জাইগোটে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_187",
+      "type": "single",
+      "question": "Ulothrix-এর কোষপ্রাচীরের ভিতরের ২টি স্তর কী দ্বারা নির্মিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পেকটিন দ্বারা",
+        "b": "সেলুলোজ দ্বারা",
+        "c": "কাইটিন দ্বারা",
+        "d": "সিলিকা দ্বারা"
+      },
+      "answer": "b",
+      "explanation": "Ulothrix-এর কোষপ্রাচীরের ভিতরের ২টি স্তর সেলুলোজ দ্বারা নির্মিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৮৭",
+        "raw_fact": "Ulothrix এর কোষপ্রাচীরের ভিতরের ২টি স্তর নির্মিত → সেলুলোজ দ্বারা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_188",
+      "type": "single",
+      "question": "Ulothrix-এর কোষপ্রাচীরের বাইরের স্তরটি কী দ্বারা নির্মিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেলুলোজ দ্বারা",
+        "b": "কাইটিন দ্বারা",
+        "c": "পেকটিন দ্বারা",
+        "d": "সিলিকা দ্বারা"
+      },
+      "answer": "c",
+      "explanation": "Ulothrix-এর কোষপ্রাচীরের বাইরের স্তরটি পেকটিন দ্বারা নির্মিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৮৮",
+        "raw_fact": "Ulothrix এর কোষপ্রাচীরের বাইরের স্তরটি নির্মিত → পেকটিন দ্বারা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_189",
+      "type": "single",
+      "question": "ছত্রাকের কনিডিয়ার সঞ্চিত বস্তু কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্টার্চ",
+        "b": "ম্যানিটল",
+        "c": "প্যারামাইলন",
+        "d": "তেলবিন্দু"
+      },
+      "answer": "d",
+      "explanation": "ছত্রাকের কনিডিয়ার সঞ্চিত বস্তু হলো তেলবিন্দু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৮৯",
+        "raw_fact": "ছত্রাকের কনিডিয়ার সঞ্চিত বস্তু → তেলবিন্দু।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_190",
+      "type": "multiple_completion",
+      "question": "ইউরেডোস্পোর সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. এটি দ্বি-নিউক্লিয়াস বিশিষ্ট স্পোর",
+        "ii. রাস্ট ছত্রাকে (Puccinia) সৃষ্টি হয়",
+        "iii. Agaricus-এ উৎপন্ন হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ইউরেডোস্পোর হলো দ্বি-নিউক্লিয়াস বিশিষ্ট স্পোর, যা রাস্ট ছত্রাকে (Puccinia) সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৯০",
+        "raw_fact": "ইউরেডোস্পোর (দ্বি-নিউক্লিয়াস বিশিষ্ট স্পোর) সৃষ্টি হয় → রাস্ট ছত্রাকে (Puccinia).",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_191",
+      "type": "multiple_completion",
+      "question": "কনিডিয়া নামক নগ্ন ও নিশ্চল স্পোর উৎপন্ন হয়—",
+      "statements": [
+        "i. Agaricus ছত্রাকে",
+        "ii. Penicillium ও Aspergillus ছত্রাকে",
+        "iii. Alternaria ও Phytophthora ছত্রাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "Penicillium, Aspergillus, Alternaria ও Phytophthora ছত্রাকে কনিডিয়া নামক নগ্ন ও নিশ্চল স্পোর উৎপন্ন হয়; Agaricus-এর স্পোর হলো ব্যাসিডিওস্পোর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৯১",
+        "raw_fact": "কনিডিয়া নামক নগ্ন ও নিশ্চল স্পোর উৎপন্ন হয় → Penicillium, Aspergillus, Alternaria, Phytophthora ছত্রাকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_192",
+      "type": "single",
+      "question": "আলুর বিলম্বিত ধ্বসা রোগে কোনটি ব্যবহার করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫% বোর্দো মিশ্রণ",
+        "b": "১% বোর্দো মিশ্রণ",
+        "c": "১০% বোর্দো মিশ্রণ",
+        "d": "০.১% বোর্দো মিশ্রণ"
+      },
+      "answer": "b",
+      "explanation": "আলুর বিলম্বিত ধ্বসা রোগে ১% বোর্দো মিশ্রণ ব্যবহার করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৯২",
+        "raw_fact": "আলুর বিলম্বিত ধ্বসা রোগে ব্যবহার করা হয় → ১% বোর্দো মিশ্রণ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_193",
+      "type": "single",
+      "question": "দাদরোগের জন্য দায়ী ছত্রাক কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Phytophthora",
+        "b": "Saprolegnia",
+        "c": "Claviceps",
+        "d": "Trichophyton"
+      },
+      "answer": "d",
+      "explanation": "দাদরোগের জন্য দায়ী হলো Trichophyton।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৯৩",
+        "raw_fact": "দাদরোগের জন্য দায়ী → Trichophyton.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_194",
+      "type": "single",
+      "question": "নিচের কোনটি সিমবায়োটিক অ্যাসোসিয়েশনের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Bean-bacteria",
+        "b": "Potato-Phytophthora",
+        "c": "Fish-Saprolegnia",
+        "d": "Tea-Cephaleuros"
+      },
+      "answer": "a",
+      "explanation": "Bean-bacteria হলো সিমবায়োটিক অ্যাসোসিয়েশনের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৯৪",
+        "raw_fact": "সিমবায়োটিক অ্যাসোসিয়েশন → Bean-bacteria.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_195",
+      "type": "multiple_completion",
+      "question": "লাইকেন থেকে পাওয়া যায়—",
+      "statements": [
+        "i. উসনিক অ্যাসিড",
+        "ii. জিবেরিলিন",
+        "iii. লিকানোরিক এসিড"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "লাইকেন থেকে উসনিক অ্যাসিড ও লিকানোরিক এসিড পাওয়া যায়; জিবেরিলিন পাওয়া যায় G. fujikuroi ছত্রাক থেকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৯৫",
+        "raw_fact": "লাইকেন থেকে পাওয়া যায় → উসনিক অ্যাসিড, লিকানোরিক এসিড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_196",
+      "type": "single",
+      "question": "চা গাছে রোগ সৃষ্টি করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Chlorella",
+        "b": "Ulothrix",
+        "c": "Cephaleuros",
+        "d": "Sargassum"
+      },
+      "answer": "c",
+      "explanation": "Cephaleuros চা গাছে রোগ সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৯৬",
+        "raw_fact": "চা গাছে রোগ সৃষ্টি করে → Cephaleuros.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_197",
+      "type": "single",
+      "question": "রেইনডিয়ার মস নামে পরিচিত কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Cetraria islandica",
+        "b": "Cassia alata",
+        "c": "Neurospora crassa",
+        "d": "Cladonia rangiferina"
+      },
+      "answer": "d",
+      "explanation": "Cladonia rangiferina রেইনডিয়ার মস নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৯৭",
+        "raw_fact": "রেইনডিয়ার মস নামে পরিচিত → Cladonia rangiferina.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_198",
+      "type": "single",
+      "question": "ছিয়াত্তরের মন্বন্তর কোন ছত্রাকের জন্য হয়েছিল?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Helminthosporium oryzae",
+        "b": "Phytophthora infestans",
+        "c": "Claviceps purpurea",
+        "d": "Gibberella fujikuroi"
+      },
+      "answer": "a",
+      "explanation": "ছিয়াত্তরের মন্বন্তর Helminthosporium oryzae ছত্রাকের জন্য হয়েছিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৯৮",
+        "raw_fact": "ছিয়াত্তরের মন্বন্তর যে ছত্রাকের জন্য হয়েছিল → Helminthosporium oryzae.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_199",
+      "type": "single",
+      "question": "জিনতত্ত্বীয় গবেষণায় ব্যবহৃত হয় কোন ছত্রাক?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Agaricus campestris",
+        "b": "Neurospora crassa",
+        "c": "Claviceps purpurea",
+        "d": "Helminthosporium oryzae"
+      },
+      "answer": "b",
+      "explanation": "জিনতত্ত্বীয় গবেষণায় Neurospora crassa ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "১৯৯",
+        "raw_fact": "জিনতত্ত্বীয় গবেষণায় ব্যবহৃত হয় → Neurospora crassa.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_200",
+      "type": "single",
+      "question": "পোডোজেনেসিসে ভূমিকা আছে কোনটির?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ভাইরাসের",
+        "b": "ডায়াটমের",
+        "c": "লাইকেনের",
+        "d": "মধু ছত্রাকের"
+      },
+      "answer": "c",
+      "explanation": "পোডোজেনেসিসে লাইকেনের ভূমিকা আছে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "২০০",
+        "raw_fact": "পোডোজেনেসিসে ভূমিকা আছে → লাইকেনের।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আজিবুর স্যার)",
+        "author": "আজিবুর স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_T01",
+      "type": "multiple_completion",
+      "question": "সিনোবিয়াম ও সিনোসাইটিক গঠন সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. সিনোবিয়াম হলো শৈবালে বিশেষভাবে সজ্জিত নির্দিষ্ট সংখ্যক কোষের কলোনি",
+        "ii. Vaucheria, Botrydium ও Polysiphonia সিনোসাইটিক শৈবাল",
+        "iii. Saprolegnia sp. ছত্রাকে সিনোসাইটিক মাইসেলিয়াম থাকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "সিনোবিয়াম হলো শৈবালে বিশেষভাবে সজ্জিত নির্দিষ্ট সংখ্যক কোষের কলোনি; Vaucheria, Botrydium ও Polysiphonia (সাইফোনয়েড) হলো সিনোসাইটিক শৈবাল এবং Saprolegnia sp. ছত্রাকে সিনোসাইটিক মাইসেলিয়াম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "সিনোবিয়াম → শৈবালে বিশেষভাবে সজ্জিত নির্দিষ্ট সংখ্যক কোষের কলোনি; সিনোসাইটিক শৈবাল → Vaucheria, Botrydium, Polysiphonia (সাইফোনয়েড); সিনোসাইটিক মাইসেলিয়াম → Saprolegnia sp. (ছত্রাক)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_T02",
+      "type": "multiple_completion",
+      "question": "শৈবালের স্পোর হলো—",
+      "statements": [
+        "i. জুস্পোর, অ্যাপ্লানোস্পোর ও অটোস্পোর",
+        "ii. অ্যাকাইনিটি, হিপনোস্পোর ও অক্সোস্পোর",
+        "iii. এন্ডোস্পোর ও সিস্ট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "শৈবালের স্পোরগুলো হলো জুস্পোর, অ্যাপ্লানোস্পোর, অটোস্পোর, অ্যাকাইনিটি, হিপনোস্পোর, অক্সোস্পোর, এন্ডোস্পোর ও সিস্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "শৈবালের স্পোর → জুস্পোর, অ্যাপ্লানোস্পোর, অটোস্পোর, অ্যাকাইনিটি, হিপনোস্পোর, অক্সোস্পোর, এন্ডোস্পোর, সিস্ট।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_T03",
+      "type": "multiple_completion",
+      "question": "Ulothrix-এর জুস্পোর সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. জুস্পোরাঞ্জিয়াম থেকে ১-৩২ টি জুস্পোর তৈরি হয়",
+        "ii. মাইক্রোজুস্পোরের সংখ্যা ১-৪টি",
+        "iii. মেগাজুস্পোর/ম্যাক্রোজুস্পোরের সংখ্যা ১-৪টি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "Ulothrix-এর জুস্পোরাঞ্জিয়াম থেকে ১-৩২ টি জুস্পোর তৈরি হয়; এর মধ্যে মাইক্রোজুস্পোর ৮-৩২টি এবং মেগাজুস্পোর বা ম্যাক্রোজুস্পোর ১-৪টি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "Ulothrix-এর স্পোর → জুস্পোরাঞ্জিয়াম থেকে (১-৩২ টি জুস্পোর তৈরি হয়); মাইক্রোজুস্পোর (৮-৩২টি); মেগাজুস্পোর/ ম্যাক্রোজুস্পোর (১-৪টি)।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_botany_ch05_T04",
+      "type": "multiple_completion",
+      "question": "ছত্রাকের স্পোর সম্পর্কে সঠিক তথ্য হলো—",
+      "statements": [
+        "i. ছত্রাকের জুস্পোর ৪ ফ্ল্যাজেলা বিশিষ্ট",
+        "ii. অ্যাপ্লানোস্পোর, ক্ল্যামাইডোস্পোর, কনিডিয়া ও অয়ডিয়া ছত্রাকের স্পোর",
+        "iii. Agaricus-এর স্পোর হলো ব্যাসিডিওস্পোর"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "ছত্রাকের স্পোরগুলো হলো অ্যাপ্লানোস্পোর, জুস্পোর (১-২ ফ্ল্যাজেলা বিশিষ্ট), ক্ল্যামাইডোস্পোর, কনিডিয়া ও অয়ডিয়া; আর Agaricus-এর স্পোর হলো ব্যাসিডিওস্পোর।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 17,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "ছত্রাকের স্পোর → অ্যাপ্লানোস্পোর, জুস্পোর (১-২ ফ্ল্যাজেলা বিশিষ্ট), ক্ল্যামাইডোস্পোর, কনিডিয়া, অয়ডিয়া। Agaricus এর স্পোর → ব্যাসিডিওস্পোর।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}

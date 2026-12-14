@@ -1,0 +1,5768 @@
+{
+  "chapter_id": "zoology_ch10",
+  "subject_id": "biology",
+  "subject_name": "জীববিজ্ঞান",
+  "paper": "প্রাণিবিজ্ঞান",
+  "chapter_no": 10,
+  "chapter_title": "মানবদেহের প্রতিরক্ষা (ইমিউনিটি)",
+  "reference_book": "আজমল স্যার",
+  "questions": [
+    {
+      "id": "biology_zoology_ch10_01",
+      "type": "single",
+      "question": "রোগ জীবাণুর প্রতিরোধ ব্যবস্থার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রতিরক্ষা",
+        "b": "অ্যান্টিজেনিসিটি",
+        "c": "অপসোনাইজেশন",
+        "d": "ফ্যাগোসাইটোসিস"
+      },
+      "answer": "a",
+      "explanation": "রোগ জীবাণুর প্রতিরোধ ব্যবস্থার নাম প্রতিরক্ষা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "০১",
+        "raw_fact": "রোগ জীবাণুর প্রতিরোধ ব্যবস্থার নাম → প্রতিরক্ষা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_02",
+      "type": "single",
+      "question": "মানুষের অনাক্রম্যতার সাথে সংশ্লিষ্ট অঙ্গসমূহকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অন্তঃক্ষরা অঙ্গ",
+        "b": "রেচন অঙ্গ",
+        "c": "বহিঃক্ষরা অঙ্গ",
+        "d": "লিম্ফয়েড অঙ্গ"
+      },
+      "answer": "d",
+      "explanation": "মানুষের অনাক্রম্যতার সাথে সংশ্লিষ্ট অঙ্গসমূহকে লিম্ফয়েড অঙ্গ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "০২",
+        "raw_fact": "মানুষের অনাক্রম্যতার সাথে সংশ্লিষ্ট অঙ্গসমূহকে বলে → লিম্ফয়েড অঙ্গ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_03",
+      "type": "multiple_completion",
+      "question": "মানবদেহের লিম্ফয়েড অঙ্গ হলো—",
+      "statements": [
+        "i. অ্যাপেন্ডিক্স",
+        "ii. প্লীহা",
+        "iii. অগ্ন্যাশয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "থাইমাস, অ্যাডিনয়েড, অ্যাপেন্ডিক্স, অস্থিমজ্জা, প্লীহা, টনসিল, লসিকা গ্রন্থি, পেয়ার্স প্যাচ প্রভৃতি লিম্ফয়েড অঙ্গ; অগ্ন্যাশয় লিম্ফয়েড অঙ্গ নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "০৩",
+        "raw_fact": "লিম্ফয়েড অঙ্গ → থাইমাস, অ্যাডিনয়েড, অ্যাপেন্ডিক্স, অস্থিমজ্জা, রক্তনালি, প্লীহা, টনসিল, লসিকা, লসিকা গ্রন্থি, লসিকা নালি, পেয়ার্স প্যাচ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_04",
+      "type": "single",
+      "question": "থাইমাস কোন কোষের সাথে জড়িত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "B কোষ",
+        "b": "প্লাজমা কোষ",
+        "c": "T কোষ",
+        "d": "মাস্ট কোষ"
+      },
+      "answer": "c",
+      "explanation": "থাইমাস T কোষের সাথে জড়িত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "০৪",
+        "raw_fact": "থাইমাস জড়িত → T কোষ এর সাথে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_05",
+      "type": "single",
+      "question": "শ্বাসনালির পিছনে অবস্থিত গ্রন্থি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাডিনয়েড",
+        "b": "টনসিল",
+        "c": "পিনিয়াল",
+        "d": "থাইমাস"
+      },
+      "answer": "d",
+      "explanation": "শ্বাসনালির পিছনে অবস্থিত গ্রন্থি হলো থাইমাস।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "০৫",
+        "raw_fact": "শ্বাসনালির পিছনে অবস্থিত গ্রন্থি → থাইমাস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_06",
+      "type": "single",
+      "question": "শৈশবকালের গ্রন্থি বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থাইমাস",
+        "b": "পিটুইটারি",
+        "c": "অ্যাডিনয়েড",
+        "d": "থাইরয়েড"
+      },
+      "answer": "a",
+      "explanation": "থাইমাসকে শৈশবকালের গ্রন্থি বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "০৬",
+        "raw_fact": "শৈশবকালের গ্রন্থি বলা হয় → থাইমাসকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_07",
+      "type": "single",
+      "question": "নাসিকা নালির পেছনে অবস্থিত গ্রন্থি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থাইমাস",
+        "b": "অ্যাডিনয়েড",
+        "c": "টনসিল",
+        "d": "পিনিয়াল"
+      },
+      "answer": "b",
+      "explanation": "নাসিকা নালির পেছনে অবস্থিত গ্রন্থি হলো অ্যাডিনয়েড।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "০৭",
+        "raw_fact": "নাসিকা নালির পেছনে অবস্থিত গ্রন্থি → অ্যাডিনয়েড।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_08",
+      "type": "single",
+      "question": "ক্ষুদ্রান্ত্রে অবস্থিত বিশেষ ধরনের লসিকা টিস্যুগুচ্ছকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যাডিনয়েড",
+        "b": "টনসিল",
+        "c": "পেয়ার্স প্যাচ",
+        "d": "লসিকা গ্রন্থি"
+      },
+      "answer": "c",
+      "explanation": "ক্ষুদ্রান্ত্রে অবস্থিত বিশেষ ধরনের লসিকা টিস্যুগুচ্ছ হলো পেয়ার্স প্যাচ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "০৮",
+        "raw_fact": "ক্ষুদ্রান্ত্রে অবস্থিত বিশেষ ধরনের লসিকা টিস্যুগুচ্ছ → পেয়ার্স প্যাচ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_09",
+      "type": "multiple_completion",
+      "question": "পরিণত স্টেমকোষ পাওয়া যায়—",
+      "statements": [
+        "i. অস্থিমজ্জায়",
+        "ii. চর্বিকোষে",
+        "iii. রক্তে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "পরিণত স্টেমকোষের অবস্থান অস্থিমজ্জা, চর্বিকোষ ও রক্তে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "০৯",
+        "raw_fact": "পরিণত স্টেমকোষ এর অবস্থান → অস্থিমজ্জা, চর্বিকোষ ও রক্তে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_10",
+      "type": "single",
+      "question": "লিম্ফরসের প্রায় ৯৯% কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মনোসাইট",
+        "b": "নিউট্রোফিল",
+        "c": "ইওসিনোফিল",
+        "d": "লিম্ফোসাইট"
+      },
+      "answer": "d",
+      "explanation": "লিম্ফরসের প্রায় ৯৯% হলো লিম্ফোসাইট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "১০",
+        "raw_fact": "লিম্ফরসের প্রায় ৯৯% → লিম্ফোসাইট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_11",
+      "type": "single",
+      "question": "কোন কোষ থাইমাসে বড় হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T কোষ",
+        "b": "B কোষ",
+        "c": "প্রাকৃতিক মারণ কোষ",
+        "d": "প্লাজমা কোষ"
+      },
+      "answer": "a",
+      "explanation": "থাইমাসে T কোষ বড় হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "১১",
+        "raw_fact": "থাইমাসে বড় হয় → T কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_12",
+      "type": "multiple_completion",
+      "question": "লিম্ফোসাইটের প্রকারভেদ হলো—",
+      "statements": [
+        "i. B কোষ",
+        "ii. মাস্ট কোষ",
+        "iii. প্রাকৃতিক মারণ কোষ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "লিম্ফোসাইট ৩ ধরনের — T কোষ, B কোষ ও প্রাকৃতিক মারণ কোষ; মাস্ট কোষ লিম্ফোসাইট নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "১২",
+        "raw_fact": "লিম্ফোসাইট ৩ ধরনের → T কোষ, B কোষ, প্রাকৃতিক মারণ কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_13",
+      "type": "multiple_completion",
+      "question": "T কোষ ধ্বংস করতে পারে—",
+      "statements": [
+        "i. লোহিত রক্তকণিকা",
+        "ii. ক্যান্সার কোষ",
+        "iii. প্রতিস্থাপিত টিস্যুর কোষ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "T কোষ ক্যান্সার কোষ এবং প্রতিস্থাপিত টিস্যুর কোষ ধ্বংস করতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "১৩",
+        "raw_fact": "T কোষ ধ্বংস করতে পারে → ক্যান্সার কোষ এবং প্রতিস্থাপিত টিস্যুর কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_14",
+      "type": "single",
+      "question": "T কোষ কত ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২",
+        "b": "৩",
+        "c": "৪",
+        "d": "৫"
+      },
+      "answer": "b",
+      "explanation": "T কোষ ৩ ধরনের — Helper-1 T cell, Helper-2 T cell ও Cytotoxic T cell।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "১৪",
+        "raw_fact": "T কোষ ৩ ধরনের → (Helper-1 T cell, Helper-2 T cell, Cytotoxic T cell)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_15",
+      "type": "single",
+      "question": "Helper-1 T cell কোন কোষকে সহায়তা করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "B কোষ",
+        "b": "প্লাজমা কোষ",
+        "c": "ফ্যাগোসাইট কোষ",
+        "d": "মাস্ট কোষ"
+      },
+      "answer": "c",
+      "explanation": "Helper-1 T cell ফ্যাগোসাইট কোষকে সহায়তা করে; Helper-2 T cell B কোষের সংযোগ রক্ষা করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "১৫",
+        "raw_fact": "Helper-1 T cell → ফ্যাগোসাইট কোষকে সহায়তা করে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_16",
+      "type": "single",
+      "question": "B কোষের সংযোগ রক্ষা করে অ্যান্টিবডি তৈরিতে সহায়তা করে কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Helper-1 T cell",
+        "b": "Cytotoxic T cell",
+        "c": "Suppressor T cell",
+        "d": "Helper-2 T cell"
+      },
+      "answer": "d",
+      "explanation": "Helper-2 T cell B কোষের সংযোগ রক্ষা করে ও অ্যান্টিবডি তৈরিতে সহায়তা করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "১৬",
+        "raw_fact": "Helper-2 T cell → B কোষের সংযোগ রক্ষা করে, অ্যান্টিবডি তৈরিতে সহায়তা করে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_17",
+      "type": "single",
+      "question": "কোষ বিধ্বংসী ক্রিয়ার সাথে যুক্ত কোন T কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সাইটোটক্সিক T কোষ",
+        "b": "হেলপার-১ T কোষ",
+        "c": "হেলপার-২ T কোষ",
+        "d": "সাপ্রেসর T কোষ"
+      },
+      "answer": "a",
+      "explanation": "সাইটোটক্সিক T কোষ কোষ বিধ্বংসী ক্রিয়ার সাথে যুক্ত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "১৭",
+        "raw_fact": "সাইটোটক্সিক T কোষ → কোষ বিধ্বংসী ক্রিয়ার সাথে যুক্ত।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_18",
+      "type": "single",
+      "question": "রেগুলেটর কোষ বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হেলপার T-কোষ",
+        "b": "সাপ্রেসর T-কোষ",
+        "c": "সাইটোটক্সিক T-কোষ",
+        "d": "প্লাজমা কোষ"
+      },
+      "answer": "b",
+      "explanation": "সাপ্রেসর T-কোষকে রেগুলেটর কোষ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "১৮",
+        "raw_fact": "রেগুলেটর কোষ বলা হয় → সাপ্রেসর T-কোষকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_19",
+      "type": "single",
+      "question": "B কোষ কোথায় বৃদ্ধিপ্রাপ্ত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থাইমাসে",
+        "b": "যকৃতে",
+        "c": "অস্থিমজ্জায়",
+        "d": "অ্যাডিনয়েডে"
+      },
+      "answer": "c",
+      "explanation": "B কোষ অস্থিমজ্জায় বৃদ্ধিপ্রাপ্ত হয়; T কোষ থাইমাসে বড় হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "১৯",
+        "raw_fact": "B কোষ বৃদ্ধিপ্রাপ্ত হয় → অস্থিমজ্জায়।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_20",
+      "type": "single",
+      "question": "কিলার কোষ নিঃসৃত কোন পদার্থ জীবাণুর কোষপর্দাকে ছিদ্র করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রানজাইম",
+        "b": "লাইসোজাইম",
+        "c": "ইন্টারফেরন",
+        "d": "পারফোরিন"
+      },
+      "answer": "d",
+      "explanation": "কিলার কোষের পারফোরিন জীবাণুর কোষপর্দাকে ছিদ্র করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "২০",
+        "raw_fact": "জীবাণুর কোষপর্দাকে ছিদ্র করে → কিলার কোষের পারফোরিন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_21",
+      "type": "single",
+      "question": "B কোষ আকারে বড় হলে কোন কোষে পরিণত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লাজমা কোষে",
+        "b": "ম্যাক্রোফেজে",
+        "c": "মাস্ট কোষে",
+        "d": "ডেনড্রাইটিক কোষে"
+      },
+      "answer": "a",
+      "explanation": "B কোষ আকারে বড় হলে প্লাজমা কোষে পরিণত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "২১",
+        "raw_fact": "B কোষ আকারে বড় হলে পরিণত হয় → প্লাজমা কোষে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_22",
+      "type": "multiple_completion",
+      "question": "প্লাজমা কোষের উৎপত্তি হয়—",
+      "statements": [
+        "i. থাইমাস থেকে",
+        "ii. টনসিল থেকে",
+        "iii. লসিকা গ্রন্থি থেকে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "প্লাজমা কোষের উৎপত্তি হয় প্লীহা, টনসিল ও লসিকা গ্রন্থি থেকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "২২",
+        "raw_fact": "প্লাজমা কোষের উৎপত্তি হয় → প্লীহা, টনসিল, লসিকা গ্রন্থি থেকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_23",
+      "type": "single",
+      "question": "অ্যান্টিবডি ক্ষরণ করে প্লাজমা কোষ কত দিন পর মারা যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২-৩ দিন",
+        "b": "৪-৫ দিন",
+        "c": "৬-৭ দিন",
+        "d": "৮-১০ দিন"
+      },
+      "answer": "b",
+      "explanation": "অ্যান্টিবডি ক্ষরণ করে প্লাজমা কোষ ৪-৫ দিন পর মারা যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "২৩",
+        "raw_fact": "অ্যান্টিবডি ক্ষরণ করে প্লাজমা কোষ মারা যায় → ৪-৫ দিন পর।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_24",
+      "type": "single",
+      "question": "প্লাজমা কোষ থেকে কী তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যান্টিজেন",
+        "b": "ইন্টারফেরন",
+        "c": "অ্যান্টিবডি",
+        "d": "হিস্টামিন"
+      },
+      "answer": "c",
+      "explanation": "প্লাজমা কোষ থেকে অ্যান্টিবডি তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "২৪",
+        "raw_fact": "প্লাজমা কোষ থেকে তৈরি হয় → অ্যান্টিবডি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_25",
+      "type": "multiple_completion",
+      "question": "প্রাকৃতিক মারণ কোষ থেকে নিঃসৃত হয়—",
+      "statements": [
+        "i. পারফোরিন",
+        "ii. গ্রানজাইম",
+        "iii. হিস্টামিন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "প্রাকৃতিক মারণ কোষ থেকে সাইটোটক্সিন, পারফোরিন ও গ্রানজাইম নিঃসৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "২৫",
+        "raw_fact": "প্রাকৃতিক মারণ কোষ থেকে নিঃসৃত হয় → সাইটোটক্সিন, পারফোরিন, গ্রানজাইম।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_26",
+      "type": "single",
+      "question": "ভাইরাস ও ক্যান্সার আক্রান্ত কোষের সাথে যুক্ত হয়ে সেগুলো ধ্বংস করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লাজমা কোষ",
+        "b": "মাস্ট কোষ",
+        "c": "B কোষ",
+        "d": "প্রাকৃতিক মারণ কোষ"
+      },
+      "answer": "d",
+      "explanation": "প্রাকৃতিক মারণ কোষ ভাইরাস ও ক্যান্সার আক্রান্ত কোষের সাথে যুক্ত হয়ে ধ্বংস করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "২৬",
+        "raw_fact": "ভাইরাস ও ক্যান্সার আক্রান্ত কোষের সাথে যুক্ত হয়ে ধ্বংস করে → প্রাকৃতিক মারণ কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_27",
+      "type": "single",
+      "question": "শ্বেত রক্তকণিকার মধ্যে সবচেয়ে বেশি থাকে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউট্রোফিল",
+        "b": "লিম্ফোসাইট",
+        "c": "মনোসাইট",
+        "d": "ইওসিনোফিল"
+      },
+      "answer": "a",
+      "explanation": "শ্বেত রক্তকণিকার মধ্যে সবচেয়ে বেশি থাকে নিউট্রোফিল।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "২৭",
+        "raw_fact": "শ্বেত রক্তকণিকার মধ্যে সবচেয়ে বেশি থাকে → নিউট্রোফিল।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_28",
+      "type": "single",
+      "question": "নিচের কোনটি গ্রানুলোসাইটের অন্তর্ভুক্ত নয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউট্রোফিল",
+        "b": "মনোসাইট",
+        "c": "ইওসিনোফিল",
+        "d": "বেসোফিল"
+      },
+      "answer": "b",
+      "explanation": "নিউট্রোফিল, ইওসিনোফিল ও বেসোফিল গ্রানুলোসাইটের অন্তর্ভুক্ত; মনোসাইট নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "২৮",
+        "raw_fact": "গ্রানুলোসাইট এর অন্তর্ভুক্ত → নিউট্রোফিল, ইওসিনোফিল, বেসোফিল।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_29",
+      "type": "single",
+      "question": "যোজক টিস্যুর ম্যাক্রোফেজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অস্টিওক্লাস্ট",
+        "b": "মেসেঞ্জিয়াল কোষ",
+        "c": "হিস্টিওসাইট",
+        "d": "মাইক্রোগ্লিয়াল কোষ"
+      },
+      "answer": "c",
+      "explanation": "যোজক টিস্যুর ম্যাক্রোফেজ হলো হিস্টিওসাইট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "২৯",
+        "raw_fact": "যোজক টিস্যুর ম্যাক্রোফেজ → হিস্টিওসাইট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_30",
+      "type": "single",
+      "question": "অস্থির ম্যাক্রোফেজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হিস্টিওসাইট",
+        "b": "মেসেঞ্জিয়াল কোষ",
+        "c": "মাইক্রোগ্লিয়াল কোষ",
+        "d": "অস্টিওক্লাস্ট"
+      },
+      "answer": "d",
+      "explanation": "অস্থির ম্যাক্রোফেজ হলো অস্টিওক্লাস্ট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৩০",
+        "raw_fact": "অস্থির ম্যাক্রোফেজ → অস্টিওক্লাস্ট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_31",
+      "type": "single",
+      "question": "বৃক্কের ম্যাক্রোফেজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেসেঞ্জিয়াল কোষ",
+        "b": "হিস্টিওসাইট",
+        "c": "অস্টিওক্লাস্ট",
+        "d": "মাইক্রোগ্লিয়াল কোষ"
+      },
+      "answer": "a",
+      "explanation": "বৃক্কের ম্যাক্রোফেজ হলো মেসেঞ্জিয়াল কোষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৩১",
+        "raw_fact": "বৃক্কের ম্যাক্রোফেজ → মেসেঞ্জিয়াল কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_32",
+      "type": "single",
+      "question": "মস্তিষ্কের ম্যাক্রোফেজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হিস্টিওসাইট",
+        "b": "মাইক্রোগ্লিয়াল কোষ",
+        "c": "অস্টিওক্লাস্ট",
+        "d": "মেসেঞ্জিয়াল কোষ"
+      },
+      "answer": "b",
+      "explanation": "মস্তিষ্কের ম্যাক্রোফেজ হলো মাইক্রোগ্লিয়াল কোষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৩২",
+        "raw_fact": "মস্তিষ্কের ম্যাক্রোফেজ → মাইক্রোগ্লিয়াল কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_33",
+      "type": "single",
+      "question": "ল্যাঙ্গারহ্যান্স কোষ কোথায় পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফুসফুস ও যকৃতে",
+        "b": "অস্থিমজ্জা ও প্লীহায়",
+        "c": "ত্বকে ও মিউকাস পর্দায়",
+        "d": "বৃক্ক ও মস্তিষ্কে"
+      },
+      "answer": "c",
+      "explanation": "ল্যাঙ্গারহ্যান্স কোষ ত্বকে ও মিউকাস পর্দায় পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৩৩",
+        "raw_fact": "ল্যাঙ্গারহ্যান্স কোষ পাওয়া যায় → ত্বকে ও মিউকাস পর্দায়।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_34",
+      "type": "multiple_completion",
+      "question": "ইন্টারস্টিশিয়াল ডেনড্রাইটিক কোষ পাওয়া যায়—",
+      "statements": [
+        "i. ফুসফুসে",
+        "ii. বৃক্কে",
+        "iii. হৃৎপিণ্ডে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ইন্টারস্টিশিয়াল ডেনড্রাইটিক কোষ ফুসফুস, যকৃত ও হৃৎপিণ্ডে পাওয়া যায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৩৪",
+        "raw_fact": "ইন্টারস্টিশিয়াল ডেনড্রাইটিক কোষ পাওয়া যায় → ফুসফুস, যকৃত, হৃৎপিণ্ড এ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_35",
+      "type": "single",
+      "question": "অ্যালার্জি সৃষ্টির জন্য দায়ী কোষ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লাজমা কোষ",
+        "b": "নিউট্রোফিল",
+        "c": "মেগাক্যারিওসাইট",
+        "d": "মাস্ট কোষ"
+      },
+      "answer": "d",
+      "explanation": "অ্যালার্জি সৃষ্টির জন্য দায়ী কোষ হলো মাস্ট কোষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৩৫",
+        "raw_fact": "অ্যালার্জি সৃষ্টির জন্য দায়ী কোষ → মাস্ট কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_36",
+      "type": "single",
+      "question": "অস্থিমজ্জার কোন কোষ থেকে অণুচক্রিকা সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেগাক্যারিওসাইট",
+        "b": "মনোসাইট",
+        "c": "মাস্ট কোষ",
+        "d": "হিস্টিওসাইট"
+      },
+      "answer": "a",
+      "explanation": "অণুচক্রিকা অস্থিমজ্জার মেগাক্যারিওসাইট কোষ থেকে সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৩৬",
+        "raw_fact": "অণুচক্রিকা সৃষ্টি হয় অস্থিমজ্জার → মেগাক্যারিওসাইট কোষ থেকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_37",
+      "type": "single",
+      "question": "মানবদেহে প্রতিরক্ষা ব্যবস্থা কত ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪",
+        "b": "২",
+        "c": "৫",
+        "d": "৭"
+      },
+      "answer": "b",
+      "explanation": "মানবদেহে প্রতিরক্ষা ব্যবস্থা ২ ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৩৭",
+        "raw_fact": "মানবদেহে প্রতিরক্ষা ব্যবস্থা → ২ ধরনের।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_38",
+      "type": "multiple_completion",
+      "question": "অন্ত্রের প্রথম প্রতিরক্ষার স্তর হলো—",
+      "statements": [
+        "i. ইন্টারফেরন",
+        "ii. মাইক্রোবায়োম",
+        "iii. মলত্যাগ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "অন্ত্রের প্রথম প্রতিরক্ষার স্তর হলো পাকস্থলির অ্যাসিড, মাইক্রোবায়োম ও মলত্যাগ; ইন্টারফেরন দ্বিতীয় প্রতিরক্ষা স্তরের উপাদান।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৩৮",
+        "raw_fact": "অন্ত্রের প্রথম প্রতিরক্ষার স্তর → পাকস্থলির অ্যাসিড, মাইক্রোবায়োম ও মলত্যাগ। [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_39",
+      "type": "single",
+      "question": "রক্ততঞ্চন মানবদেহের কোন প্রতিরক্ষা স্তরের সাথে সম্পর্কিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রথম প্রতিরক্ষা স্তর",
+        "b": "তৃতীয় প্রতিরক্ষা স্তর",
+        "c": "দ্বিতীয় প্রতিরক্ষা স্তর",
+        "d": "স্পেসিফিক প্রতিরক্ষা স্তর"
+      },
+      "answer": "c",
+      "explanation": "রক্ততঞ্চন মানবদেহের দ্বিতীয় প্রতিরক্ষা স্তরের সাথে সম্পর্কিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৩৯",
+        "raw_fact": "রক্ততঞ্চন সম্পর্কিত → মানবদেহের দ্বিতীয় প্রতিরক্ষা স্তরের সাথে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_40",
+      "type": "single",
+      "question": "মানবদেহের সর্ববৃহৎ অঙ্গ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যকৃত",
+        "b": "ফুসফুস",
+        "c": "ক্ষুদ্রান্ত্র",
+        "d": "ত্বক"
+      },
+      "answer": "d",
+      "explanation": "মানবদেহের সর্ববৃহৎ অঙ্গ ত্বক; সর্ববৃহৎ গ্রন্থি যকৃত।",
+      "exam_tags": [
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৪০",
+        "raw_fact": "মানব দেহে সর্ববৃহৎ অঙ্গ → ত্বক। [DAT: 16-17]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_41",
+      "type": "single",
+      "question": "ত্বকের বাইরের স্তর কী দ্বারা নির্মিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এপিডার্মিস",
+        "b": "ডার্মিস",
+        "c": "হাইপোডার্মিস",
+        "d": "মিউকাস পর্দা"
+      },
+      "answer": "a",
+      "explanation": "ত্বকের বাইরের স্তর এপিডার্মিস দ্বারা নির্মিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৪১",
+        "raw_fact": "ত্বকের বাইরের স্তর নির্মিত → এপিডার্মিস দ্বারা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_42",
+      "type": "single",
+      "question": "ত্বকের এপিডার্মিস কী নামে পরিচিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্ট্র্যাটাম বেসালে",
+        "b": "স্ট্র্যাটাম কর্নিয়াম",
+        "c": "স্ট্র্যাটাম গ্র্যানুলোসাম",
+        "d": "স্ট্র্যাটাম লুসিডাম"
+      },
+      "answer": "b",
+      "explanation": "ত্বকের এপিডার্মিস স্ট্র্যাটাম কর্নিয়াম নামে পরিচিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৪২",
+        "raw_fact": "ত্বকের এপিডার্মিস পরিচিত → স্ট্র্যাটাম কর্নিয়াম নামে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_43",
+      "type": "single",
+      "question": "অক্ষত ত্বকে বসবাসকারী ব্যাকটেরিয়া কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Salmonella typhi",
+        "b": "Mycobacterium tuberculosis",
+        "c": "Staphylococcus aureus",
+        "d": "Escherichia coli"
+      },
+      "answer": "c",
+      "explanation": "অক্ষত ত্বকে বসবাসকারী ব্যাকটেরিয়া হলো Staphylococcus aureus।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৪৩",
+        "raw_fact": "অক্ষত ত্বকে বসবাসকারী ব্যাকটেরিয়া → Staphylococcus aureus.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_44",
+      "type": "single",
+      "question": "কেরাটিনময় ও বায়ুরোধী ত্বকের pH কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ক্ষারীয়",
+        "b": "নিরপেক্ষ",
+        "c": "উভধর্মী",
+        "d": "এসিডিক"
+      },
+      "answer": "d",
+      "explanation": "ত্বকের pH এসিডিক (কেরাটিনময়, বায়ুরোধী)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৪৪",
+        "raw_fact": "ত্বকের pH → এসিডিক pH (কেরাটিনময়, বায়ুরোধী)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_45",
+      "type": "single",
+      "question": "অতিবেগুনি রশ্মি হতে ত্বককে সুরক্ষা দেয় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মেলানিন",
+        "b": "কেরাটিন",
+        "c": "সেরুমেন",
+        "d": "সিবাম"
+      },
+      "answer": "a",
+      "explanation": "মেলানিন ক্যান্সার ও অতিবেগুনি রশ্মি থেকে ত্বককে রক্ষা করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৪৫",
+        "raw_fact": "ক্যান্সার থেকে ত্বককে রক্ষা করে/অতিবেগুনি রশ্মি হতে ত্বককে সুরক্ষা দেয় → মেলানিন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_46",
+      "type": "single",
+      "question": "ঘামের কোন এনজাইম ব্যাকটেরিয়া ধ্বংস করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ল্যাক্টোপারঅক্সিডেজ",
+        "b": "লাইসোজাইম",
+        "c": "টায়ালিন",
+        "d": "পেপসিন"
+      },
+      "answer": "b",
+      "explanation": "ঘামের লাইসোজাইম এনজাইম ব্যাকটেরিয়া ধ্বংস করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৪৬",
+        "raw_fact": "ঘামের যে এনজাইম ব্যাকটেরিয়া ধ্বংস করে → লাইসোজাইম।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_47",
+      "type": "single",
+      "question": "সিমেনের ব্যাকটেরিয়ানাশক পদার্থ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ল্যাক্টোপারঅক্সিডেজ",
+        "b": "লাইসোজাইম",
+        "c": "স্পার্মিন",
+        "d": "ডার্মিসিডিন"
+      },
+      "answer": "c",
+      "explanation": "সিমেনের ব্যাকটেরিয়ানাশক হলো স্পার্মিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৪৭",
+        "raw_fact": "সিমেনের ব্যাকটেরিয়ানাশক → স্পার্মিন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_48",
+      "type": "single",
+      "question": "দুধের ব্যাকটেরিয়ানাশক পদার্থ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পার্মিন",
+        "b": "লাইসোজাইম",
+        "c": "ডার্মিসিডিন",
+        "d": "ল্যাক্টোপারঅক্সিডেজ"
+      },
+      "answer": "d",
+      "explanation": "দুধের ব্যাকটেরিয়ানাশক হলো ল্যাক্টোপারঅক্সিডেজ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৪৮",
+        "raw_fact": "দুধের ব্যাকটেরিয়ানাশক → ল্যাক্টোপারঅক্সিডেজ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_49",
+      "type": "single",
+      "question": "অশ্রু ও লালার ব্যাকটেরিয়ানাশক এনজাইম কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাইসোজাইম",
+        "b": "ল্যাক্টোপারঅক্সিডেজ",
+        "c": "টায়ালিন",
+        "d": "পেপসিন"
+      },
+      "answer": "a",
+      "explanation": "অশ্রুগ্রন্থি ও লালাগ্রন্থিতে থাকা ব্যাকটেরিয়ানাশক এনজাইম হলো লাইসোজাইম।",
+      "exam_tags": [
+        "MAT: 23-24"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৪৯",
+        "raw_fact": "অশ্রুগ্রন্থি, লালাগ্রন্থিতে যে এনজাইম থাকে/অশ্রু ও লালার ব্যাকটেরিয়ানাশক এনজাইম → লাইসোজাইম। [MAT: 23-24]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_50",
+      "type": "single",
+      "question": "ব্যাকটেরিয়ার পলিস্যাকারাইড নির্মিত কোষপ্রাচীর বিগলিত করে নষ্ট করে কোন মিউকোলাইটিক এনজাইম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "গ্রানজাইম",
+        "b": "লাইসোজাইম",
+        "c": "ল্যাক্টোপারঅক্সিডেজ",
+        "d": "পেপসিন"
+      },
+      "answer": "b",
+      "explanation": "মিউকোলাইটিক এনজাইম লাইসোজাইম ব্যাকটেরিয়ার পলিস্যাকারাইড নির্মিত কোষপ্রাচীর বিগলিত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৫০",
+        "raw_fact": "মিউকোলাইটিক এনজাইম/ব্যাকটেরিয়ার পলিস্যাকারাইড নির্মিত কোষ প্রাচীরকে বিগলিত করে নষ্ট করে → লাইসোজাইম এনজাইম।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_51",
+      "type": "single",
+      "question": "মুখবিবরে ব্যাকটেরিয়া ধ্বংস করে কোন এনজাইম?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টায়ালিন",
+        "b": "পেপসিন",
+        "c": "লাইসোজাইম",
+        "d": "মল্টেজ"
+      },
+      "answer": "c",
+      "explanation": "মুখবিবরে লাইসোজাইম ব্যাকটেরিয়া ধ্বংস করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৫১",
+        "raw_fact": "মুখবিবরে ব্যাকটেরিয়া ধ্বংস করে → লাইসোজাইম।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_52",
+      "type": "single",
+      "question": "গ্যাস্ট্রিক জুসের pH কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩-৪",
+        "b": "৫-৬",
+        "c": "৭-৮",
+        "d": "১-২"
+      },
+      "answer": "d",
+      "explanation": "গ্যাস্ট্রিক জুসের pH ১-২।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৫২",
+        "raw_fact": "গ্যাস্ট্রিক জুসের pH → ১-২।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_53",
+      "type": "multiple_completion",
+      "question": "গ্যাস্ট্রিক জুসে বিপুল পরিমাণে থাকে—",
+      "statements": [
+        "i. শক্তিশালী হাইড্রোক্লোরিক এসিড",
+        "ii. প্রোটিওলাইটিক এনজাইম",
+        "iii. লাইসোজাইম"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "গ্যাস্ট্রিক জুসে বিপুল পরিমাণে শক্তিশালী হাইড্রোক্লোরিক এসিড ও প্রোটিওলাইটিক এনজাইম থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৫৩",
+        "raw_fact": "গ্যাস্ট্রিক জুসে বিপুল পরিমাণে থাকে → শক্তিশালী হাইড্রোক্লোরিক এসিড ও প্রোটিওলাইটিক এনজাইম।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_54",
+      "type": "multiple_completion",
+      "question": "মুখ ও গলায় সংক্রমণকারী ব্যাকটেরিয়া হলো—",
+      "statements": [
+        "i. Staphylococcus",
+        "ii. Streptococcus",
+        "iii. Bacillus"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "মুখ ও গলায় সংক্রমণকারী ব্যাকটেরিয়া হলো Staphylococcus, Streptococcus ও Bacillus।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৫৪",
+        "raw_fact": "মুখ ও গলায় সংক্রমণকারী ব্যাকটেরিয়া → Staphylococcus, Streptococcus, Bacillus.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_55",
+      "type": "single",
+      "question": "দাঁতকে ক্ষয়ের হাত থেকে রক্ষা করে কোন আয়ন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইড্রোজেন কার্বনেট আয়ন (HCO₃⁻)",
+        "b": "ক্লোরাইড আয়ন (Cl⁻)",
+        "c": "হাইড্রোজেন আয়ন (H⁺)",
+        "d": "সালফেট আয়ন (SO₄²⁻)"
+      },
+      "answer": "a",
+      "explanation": "হাইড্রোজেন কার্বনেট আয়ন (HCO₃⁻) দাঁতকে ক্ষয়ের হাত থেকে রক্ষা করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৫৫",
+        "raw_fact": "দাঁতকে ক্ষয়ের হাত থেকে রক্ষা করে → হাইড্রোজেন কার্বনেট আয়ন (HCO₃⁻).",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_56",
+      "type": "single",
+      "question": "পিত্তের pH কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৭.০",
+        "b": "৮.০",
+        "c": "৬.৫",
+        "d": "৯.০"
+      },
+      "answer": "b",
+      "explanation": "পিত্তের pH ৮.০।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৫৬",
+        "raw_fact": "পিত্তের pH → ৮.০।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_57",
+      "type": "single",
+      "question": "কর্ণকুহরে মোমের ন্যায় পদার্থকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সিবাম",
+        "b": "মেলানিন",
+        "c": "সেরুমেন",
+        "d": "কেরাটিন"
+      },
+      "answer": "c",
+      "explanation": "কর্ণকুহরে মোমের ন্যায় পদার্থ হলো সেরুমেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৫৭",
+        "raw_fact": "কর্ণকুহরে মোমের ন্যায় পদার্থ → সেরুমেন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_58",
+      "type": "single",
+      "question": "যোনির ব্যাকটেরিয়া কোন এসিড ক্ষরণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাইড্রোক্লোরিক এসিড",
+        "b": "হায়ালোরনিক অ্যাসিড",
+        "c": "অ্যাসিটিক এসিড",
+        "d": "ল্যাকটিক এসিড"
+      },
+      "answer": "d",
+      "explanation": "যোনির ব্যাকটেরিয়া ল্যাকটিক এসিড ক্ষরণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৫৮",
+        "raw_fact": "যোনির ব্যাকটেরিয়া ক্ষরণ করে → ল্যাকটিক এসিড।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_59",
+      "type": "single",
+      "question": "দ্বিতীয় প্রতিরক্ষা স্তর কয় ধরনের প্রতিরক্ষা পদ্ধতি নিয়ে গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬",
+        "b": "৪",
+        "c": "৫",
+        "d": "৮"
+      },
+      "answer": "a",
+      "explanation": "দ্বিতীয় প্রতিরক্ষা স্তর ৬ ধরনের প্রতিরক্ষা পদ্ধতি নিয়ে গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৫৯",
+        "raw_fact": "দ্বিতীয় প্রতিরক্ষা স্তর গঠিত → ৬ ধরনের প্রতিরক্ষা পদ্ধতি নিয়ে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_60",
+      "type": "multiple_completion",
+      "question": "দ্বিতীয় প্রতিরক্ষা ব্যবস্থার উপাদান হলো—",
+      "statements": [
+        "i. অ্যান্টিবডি",
+        "ii. ইন্টারফেরন",
+        "iii. কমপ্লিমেন্ট"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "দ্বিতীয় প্রতিরক্ষা ব্যবস্থার উপাদান ফ্যাগোসাইট, মারণ কোষ, প্রদাহ, জ্বর, ইন্টারফেরন ও কমপ্লিমেন্ট; অ্যান্টিবডি তৃতীয় প্রতিরক্ষা ব্যবস্থার উপাদান।",
+      "exam_tags": [
+        "DAT: 22-23",
+        "MAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৬০",
+        "raw_fact": "দ্বিতীয় প্রতিরক্ষা ব্যবস্থার উপাদানসমূহ → ফ্যাগোসাইট, মারণ কোষ, প্রদাহ, জ্বর [DAT: 22-23], ইন্টারফেরন [MAT: 17-18], কমপ্লিমেন্ট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_61",
+      "type": "single",
+      "question": "ধাঙর কোষ বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউট্রোফিল",
+        "b": "ম্যাক্রোফেজ",
+        "c": "মাস্ট কোষ",
+        "d": "প্লাজমা কোষ"
+      },
+      "answer": "b",
+      "explanation": "ম্যাক্রোফেজকে ধাঙর কোষ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৬১",
+        "raw_fact": "ধাঙর কোষ বলা হয় → ম্যাক্রোফেজকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_62",
+      "type": "single",
+      "question": "NK cell কী ধ্বংস করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরজীবী কীট ও ছত্রাক",
+        "b": "অণুচক্রিকা ও লোহিতকণিকা",
+        "c": "টিউমার কোষ ও ভাইরাস",
+        "d": "পরাগরেণু ও ধূলিকণা"
+      },
+      "answer": "c",
+      "explanation": "NK cell টিউমার কোষ ও ভাইরাস ধ্বংস করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 86,
+        "book_page": null,
+        "fact_no": "৬২",
+        "raw_fact": "NK cell ধ্বংস করে → টিউমার কোষ ও ভাইরাস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_63",
+      "type": "single",
+      "question": "নিচের কোনটি প্রদাহ সাড়ার উপাদান নয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লাল হওয়া",
+        "b": "ফুলে যাওয়া",
+        "c": "ব্যথা",
+        "d": "ঠান্ডা হওয়া"
+      },
+      "answer": "d",
+      "explanation": "প্রদাহ সাড়ার উপাদান হলো লাল হওয়া, ফুলে যাওয়া, গরম হওয়া ও ব্যথা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৬৩",
+        "raw_fact": "প্রদাহ সাড়ার উপাদান → লাল হওয়া, ফুলে যাওয়া, গরম হওয়া, ব্যথা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_64",
+      "type": "single",
+      "question": "কমপ্লিমেন্ট সিস্টেম কত ধরনের প্লাজমা প্রোটিনে গঠিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০",
+        "b": "১০",
+        "c": "১৫",
+        "d": "২৫"
+      },
+      "answer": "a",
+      "explanation": "কমপ্লিমেন্ট সিস্টেম ২০ ধরনের প্লাজমা প্রোটিনে গঠিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৬৪",
+        "raw_fact": "কমপ্লিমেন্ট সিস্টেম গঠিত → ২০ ধরনের প্লাজমা প্রোটিনে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_65",
+      "type": "single",
+      "question": "ব্যাকটেরিয়া ধ্বংসে অ্যান্টিবডিকে সহায়তা করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইন্টারফেরন",
+        "b": "কমপ্লিমেন্ট সিস্টেম",
+        "c": "পাইরোজেন",
+        "d": "হিস্টামিন"
+      },
+      "answer": "b",
+      "explanation": "কমপ্লিমেন্ট সিস্টেম ব্যাকটেরিয়া ধ্বংসে অ্যান্টিবডিকে সহায়তা করে।",
+      "exam_tags": [
+        "MAT: 15-16"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৬৫",
+        "raw_fact": "ব্যাকটেরিয়া ধ্বংসে অ্যান্টিবডিকে সহায়তা করে → কমপ্লিমেন্ট সিস্টেম। [MAT: 15-16]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_66",
+      "type": "single",
+      "question": "ভাইরাসের আক্রমণে শরীরের ভিতরে স্বতঃস্ফূর্তভাবে তৈরি হয় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাইরোজেন",
+        "b": "হিস্টামিন",
+        "c": "ইন্টারফেরন",
+        "d": "প্রোস্টাগ্লান্ডিন"
+      },
+      "answer": "c",
+      "explanation": "ভাইরাসের আক্রমণে শরীরের ভিতরে স্বতঃস্ফূর্তভাবে ইন্টারফেরন তৈরি হয়।",
+      "exam_tags": [
+        "DAT: 17-18"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৬৬",
+        "raw_fact": "ভাইরাসের আক্রমণে শরীরের ভিতরে স্বতঃস্ফূর্তভাবে তৈরি হয় → ইন্টারফেরন। [DAT: 17-18]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_67",
+      "type": "single",
+      "question": "বিশেষ ধরনের ক্ষুদ্র গ্লাইকোপ্রোটিন যা ভাইরাসকে ধ্বংস করে—",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পারফোরিন",
+        "b": "পাইরোজেন",
+        "c": "গ্রানজাইম",
+        "d": "ইন্টারফেরন"
+      },
+      "answer": "d",
+      "explanation": "ইন্টারফেরন বিশেষ ধরনের ক্ষুদ্র গ্লাইকোপ্রোটিন যা ভাইরাসকে ধ্বংস করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৬৭",
+        "raw_fact": "বিশেষ ধরনের ক্ষুদ্র গ্লাইকোপ্রোটিন যা ভাইরাসকে ধ্বংস করে → ইন্টারফেরন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_68",
+      "type": "multiple_completion",
+      "question": "ইন্টারফেরনের কাজের প্রকৃতি হলো—",
+      "statements": [
+        "i. দ্রুত",
+        "ii. কার্যকাল দীর্ঘস্থায়ী",
+        "iii. ক্রিয়াস্থল কোষের ভেতরে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ইন্টারফেরনের কাজ দ্রুত, ক্রিয়াস্থল কোষের ভেতরে এবং কার্যকাল ক্ষণস্থায়ী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৬৮",
+        "raw_fact": "ইন্টারফেরন কাজের প্রকৃতি → দ্রুত, ক্রিয়াস্থল কোষের ভেতরে, কার্যকাল ক্ষণস্থায়ী।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_69",
+      "type": "single",
+      "question": "দেহের স্বাভাবিক তাপমাত্রা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "97-99°F",
+        "b": "95-97°F",
+        "c": "99-101°F",
+        "d": "101-103°F"
+      },
+      "answer": "a",
+      "explanation": "দেহের স্বাভাবিক তাপমাত্রা 97-99°F বা 36-37.2°C।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৬৯",
+        "raw_fact": "দেহের স্বাভাবিক তাপমাত্রা → 97-99°F/36-37.2°C.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_70",
+      "type": "single",
+      "question": "জ্বরে ক্ষরিত পলিপেপটাইড কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোস্টাগ্লান্ডিন",
+        "b": "পাইরোজেন",
+        "c": "ইন্টারফেরন",
+        "d": "হিস্টামিন"
+      },
+      "answer": "b",
+      "explanation": "জ্বরে ক্ষরিত পলিপেপটাইড হলো পাইরোজেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৭০",
+        "raw_fact": "জ্বরে ক্ষরিত পলিপেপটাইড → পাইরোজেন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_71",
+      "type": "single",
+      "question": "পরিণত মনোসাইটকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "মাস্ট কোষ",
+        "b": "প্লাজমা কোষ",
+        "c": "ম্যাক্রোফেজ",
+        "d": "মেগাক্যারিওসাইট"
+      },
+      "answer": "c",
+      "explanation": "পরিণত মনোসাইটকে ম্যাক্রোফেজ বলা হয়।",
+      "exam_tags": [
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৭১",
+        "raw_fact": "পরিণত মনোসাইটকে বলা হয় → ম্যাক্রোফেজ। [MAT: 20-21]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_72",
+      "type": "single",
+      "question": "ম্যাক্রোফেজ কোন কোষের রূপান্তরিত রূপ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউট্রোফিল",
+        "b": "লিম্ফোসাইট",
+        "c": "বেসোফিল",
+        "d": "মনোসাইট"
+      },
+      "answer": "d",
+      "explanation": "ম্যাক্রোফেজ হলো রূপান্তরিত মনোসাইট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৭২",
+        "raw_fact": "ম্যাক্রোফেজ হলো → রূপান্তরিত মনোসাইট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_73",
+      "type": "multiple_completion",
+      "question": "ম্যাক্রোফেজের কাজ হলো—",
+      "statements": [
+        "i. ফ্যাগোসাইটোসিস",
+        "ii. অ্যান্টিবডি ক্ষরণ",
+        "iii. হেলপার T-কোষের কাছে অ্যান্টিজেন উপস্থাপন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "ম্যাক্রোফেজ ফ্যাগোসাইটোসিস, মৃত ও আঘাতপ্রাপ্ত কোষ ভক্ষণ, মনোকাইনস ক্ষরণ ও হেলপার T-কোষের কাছে অ্যান্টিজেন উপস্থাপন করে; অ্যান্টিবডি তৈরি হয় প্লাজমা কোষ থেকে।",
+      "exam_tags": [
+        "MAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৭৩",
+        "raw_fact": "ম্যাক্রোফেজের কাজ → দেহের মৃতকোষ, আঘাতপ্রাপ্ত কোষ ও অন্যান্য বর্জ্য ভক্ষণ, মনোকাইনস ক্ষরণ করে অনাক্রম্যতার সাড়া প্রদান, ফ্যাগোসাইটোসিস, হেলপার T-কোষের কাছে অ্যান্টিজেন উপস্থাপন, প্রদাহের সময় সাইটোকাইন ক্ষরণ (আশরাফ স্যার), ২ ধরনের কোষ বিষ (cytotoxin) তৈরি করে। (আলীম স্যার) [MAT: 22-23]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_74",
+      "type": "single",
+      "question": "নিউট্রোফিল দেহের মোট শ্বেতকণিকার কত ভাগ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৬০-৭০%",
+        "b": "৫০-৬০%",
+        "c": "৭০-৮০%",
+        "d": "২০-৩০%"
+      },
+      "answer": "a",
+      "explanation": "নিউট্রোফিল দেহের মোট শ্বেতকণিকার ৬০-৭০%।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৭৪",
+        "raw_fact": "নিউট্রোফিল দেহের মোট শ্বেত কণিকার → ৬০-৭০%।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_75",
+      "type": "single",
+      "question": "একটি নিউট্রোফিল কয়টি ব্যাকটেরিয়া গ্রাস করতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫-১০টি",
+        "b": "৩-২০টি",
+        "c": "২০-৪০টি",
+        "d": "৫০-৭০টি"
+      },
+      "answer": "b",
+      "explanation": "একটি নিউট্রোফিল ৩-২০টি ব্যাকটেরিয়া গ্রাস করতে পারে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৭৫",
+        "raw_fact": "একটি নিউট্রোফিল ব্যাকটেরিয়া গ্রাস করতে পারে → ৩-২০টি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_76",
+      "type": "single",
+      "question": "দেহে প্রবিষ্ট ব্যাকটেরিয়া ধ্বংসে প্রধানত কয় ধরনের ফ্যাগোসাইটিক কোষ ভূমিকা পালন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "চার",
+        "b": "পাঁচ",
+        "c": "দুই",
+        "d": "ছয়"
+      },
+      "answer": "c",
+      "explanation": "দেহে প্রবিষ্ট ব্যাকটেরিয়া ধ্বংসে প্রধানত দুই ধরনের ফ্যাগোসাইটিক কোষ ভূমিকা পালন করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৭৬",
+        "raw_fact": "দেহে প্রবিষ্ট ব্যাকটেরিয়া ধ্বংসে ভূমিকা পালন করে → প্রধানত দুই ধরনের ফ্যাগোসাইটিক কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_77",
+      "type": "single",
+      "question": "নিচের কোনটি ফ্যাগোসাইটিক কোষ নয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিউট্রোফিল",
+        "b": "মনোসাইট",
+        "c": "ম্যাক্রোফেজ",
+        "d": "প্লাজমা কোষ"
+      },
+      "answer": "d",
+      "explanation": "নিউট্রোফিল, মনোসাইট ও ম্যাক্রোফেজ ফ্যাগোসাইটিক কোষ; প্লাজমা কোষ নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৭৭",
+        "raw_fact": "ফ্যাগোসাইটিক কোষ → নিউট্রোফিল, মনোসাইট ও ম্যাক্রোফেজ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_78",
+      "type": "single",
+      "question": "ফ্যাগোসাইটিক ঝিল্লিবেষ্টিত খাদ্যগহ্বরকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ফ্যাগোজোম",
+        "b": "ফ্যাগোলাইসোসোম",
+        "c": "লাইসোজোম",
+        "d": "পারঅক্সিজোম"
+      },
+      "answer": "a",
+      "explanation": "ফ্যাগোসাইটিক ঝিল্লিবেষ্টিত খাদ্যগহ্বর হলো ফ্যাগোজোম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৭৮",
+        "raw_fact": "ফ্যাগোসাইটিক ঝিল্লিবেষ্টিত খাদ্যগহ্বর → ফ্যাগোজোম।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_79",
+      "type": "single",
+      "question": "ফ্যাগোজোম ও লাইসোজোম মিলিত হয়ে কী গঠন করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অটোফ্যাগোজোম",
+        "b": "ফ্যাগোলাইসোসোম",
+        "c": "এন্ডোজোম",
+        "d": "রেসিডুয়াল বডি"
+      },
+      "answer": "b",
+      "explanation": "ফ্যাগোজোম + লাইসোজোম → ফ্যাগোলাইসোসোম।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৭৯",
+        "raw_fact": "ফ্যাগোজোম + লাইসোজোম → ফ্যাগোলাইসোসোম।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_80",
+      "type": "single",
+      "question": "প্রতিটি কোষঝিল্লিতে উপস্থিত প্রোটিন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পারফোরিন",
+        "b": "HBsAg",
+        "c": "MHC",
+        "d": "ইন্টারফেরন"
+      },
+      "answer": "c",
+      "explanation": "প্রতিটি কোষঝিল্লিতে উপস্থিত প্রোটিন হলো MHC।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৮০",
+        "raw_fact": "প্রতিটি কোষ ঝিল্লিতে উপস্থিত প্রোটিন → MHC.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_81",
+      "type": "multiple_completion",
+      "question": "তৃতীয় প্রতিরক্ষা ব্যবস্থার উপাদান হলো—",
+      "statements": [
+        "i. লিম্ফোসাইট",
+        "ii. অ্যান্টিবডি",
+        "iii. স্মৃতিকোষ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "তৃতীয় প্রতিরক্ষা ব্যবস্থার উপাদান হলো লিম্ফোসাইট, অ্যান্টিবডি ও স্মৃতিকোষ।",
+      "exam_tags": [
+        "DAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৮১",
+        "raw_fact": "তৃতীয় প্রতিরক্ষা ব্যবস্থার উপাদান → লিম্ফোসাইট [DAT: 24-25], অ্যান্টিবডি, স্মৃতিকোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_82",
+      "type": "single",
+      "question": "স্পেসিফিক প্রতিরক্ষা স্তর কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রথম প্রতিরক্ষা স্তর",
+        "b": "দ্বিতীয় প্রতিরক্ষা স্তর",
+        "c": "সহজাত প্রতিরক্ষা স্তর",
+        "d": "তৃতীয় প্রতিরক্ষা স্তর"
+      },
+      "answer": "d",
+      "explanation": "তৃতীয় প্রতিরক্ষা স্তরকে স্পেসিফিক প্রতিরক্ষা স্তর বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৮২",
+        "raw_fact": "স্পেসিফিক প্রতিরক্ষা স্তর → তৃতীয় প্রতিরক্ষা স্তর।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_83",
+      "type": "multiple_completion",
+      "question": "সহজাত প্রতিরক্ষার ধরন হলো—",
+      "statements": [
+        "i. প্রজাতিগত",
+        "ii. সক্রিয়",
+        "iii. ব্যক্তিগত"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "সহজাত প্রতিরক্ষা ৩ ধরনের — প্রজাতিগত, গোষ্ঠীগত ও ব্যক্তিগত; সক্রিয় ও অক্রিয় হলো অর্জিত প্রতিরক্ষার প্রকার।",
+      "exam_tags": [
+        "MAT: 18-19"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৮৩",
+        "raw_fact": "সহজাত প্রতিরক্ষা হতে পারে → ৩ ধরনের (প্রজাতিগত, গোষ্ঠীগত, ব্যক্তিগত)। [MAT: 18-19]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_84",
+      "type": "single",
+      "question": "কোলনে বাসকারী ব্যাকটেরিয়া কোন ভিটামিন সংশ্লেষ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Vit B ও Vit K",
+        "b": "Vit A ও Vit D",
+        "c": "Vit C ও Vit E",
+        "d": "Vit D ও Vit E"
+      },
+      "answer": "a",
+      "explanation": "কোলনে বাসকারী ব্যাকটেরিয়া Vit B ও Vit K সংশ্লেষ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৮৪",
+        "raw_fact": "কোলনে বাসকারী ব্যাকটেরিয়া সংশ্লেষ করে → Vit B & Vit K",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_85",
+      "type": "single",
+      "question": "অর্জিত প্রতিরক্ষা ব্যবস্থার দুটি প্রকার কোনগুলো?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রজাতিগত ও গোষ্ঠীগত",
+        "b": "সক্রিয় ও অক্রিয়",
+        "c": "গোষ্ঠীগত ও ব্যক্তিগত",
+        "d": "প্রাইমারি ও সেকেন্ডারি"
+      },
+      "answer": "b",
+      "explanation": "অর্জিত প্রতিরক্ষা ব্যবস্থা ২ প্রকার — সক্রিয় ও অক্রিয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৮৫",
+        "raw_fact": "অর্জিত প্রতিরক্ষা ব্যবস্থা → ২ প্রকার (সক্রিয় ও অক্রিয়)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_86",
+      "type": "single",
+      "question": "হাসপাতালে সংক্রমণ কোন ধরনের প্রতিরক্ষা সৃষ্টি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কৃত্রিম সক্রিয়",
+        "b": "প্রাকৃতিক অক্রিয়",
+        "c": "প্রাকৃতিক সক্রিয়",
+        "d": "কৃত্রিম অক্রিয়"
+      },
+      "answer": "c",
+      "explanation": "হাসপাতালে সংক্রমণ প্রাকৃতিক সক্রিয় ধরনের প্রতিরক্ষা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৮৬",
+        "raw_fact": "হাসপাতালে সংক্রমণ → প্রাকৃতিক সক্রিয় ধরনের প্রতিরক্ষা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_87",
+      "type": "single",
+      "question": "ভ্যাক্সিনেশন কোন ধরনের প্রতিরক্ষা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রাকৃতিক সক্রিয়",
+        "b": "প্রাকৃতিক অক্রিয়",
+        "c": "কৃত্রিম অক্রিয়",
+        "d": "কৃত্রিম সক্রিয়"
+      },
+      "answer": "d",
+      "explanation": "ভ্যাক্সিনেশন কৃত্রিম সক্রিয় ধরনের প্রতিরক্ষা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৮৭",
+        "raw_fact": "ভ্যাক্সিনেশন → কৃত্রিম সক্রিয় ধরনের প্রতিরক্ষা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_88",
+      "type": "single",
+      "question": "শালদুধ কোন ধরনের প্রতিরক্ষা সৃষ্টি করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রাকৃতিক অক্রিয়",
+        "b": "প্রাকৃতিক সক্রিয়",
+        "c": "কৃত্রিম সক্রিয়",
+        "d": "কৃত্রিম অক্রিয়"
+      },
+      "answer": "a",
+      "explanation": "শালদুধ প্রাকৃতিক অক্রিয় ধরনের প্রতিরক্ষা সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৮৮",
+        "raw_fact": "শালদুধ সৃষ্টি করে → প্রাকৃতিক অক্রিয় ধরনের প্রতিরক্ষা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_89",
+      "type": "single",
+      "question": "রোগ থেকে সেরে ওঠা ব্যক্তির সিরাম কোন ধরনের প্রতিরক্ষা ব্যবস্থা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রাকৃতিক সক্রিয়",
+        "b": "কৃত্রিম অক্রিয়",
+        "c": "কৃত্রিম সক্রিয়",
+        "d": "প্রাকৃতিক অক্রিয়"
+      },
+      "answer": "b",
+      "explanation": "রোগ থেকে সেরে ওঠা ব্যক্তির সিরাম কৃত্রিম অক্রিয় ধরনের প্রতিরক্ষা ব্যবস্থা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৮৯",
+        "raw_fact": "রোগ থেকে সেরে ওঠা ব্যক্তির সিরাম → কৃত্রিম অক্রিয় ধরনের প্রতিরক্ষা ব্যবস্থা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_90",
+      "type": "multiple_completion",
+      "question": "APC (Antigen Presenting Cell) হলো—",
+      "statements": [
+        "i. মাস্ট কোষ",
+        "ii. B কোষ",
+        "iii. ডেনড্রাইটিক কোষ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "APC কোষ হলো ম্যাক্রোফেজ, B কোষ ও ডেনড্রাইটিক কোষ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৯০",
+        "raw_fact": "APC (Antigen Presenting Cell) কোষ → ম্যাক্রোফেজ, B কোষ, ডেনড্রাইটিক কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_91",
+      "type": "single",
+      "question": "সমগ্র অর্জিত প্রতিরক্ষা সাড়ার মেইন সুইচের মতো কাজ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "B কোষ",
+        "b": "প্লাজমা কোষ",
+        "c": "T কোষ",
+        "d": "ম্যাক্রোফেজ"
+      },
+      "answer": "c",
+      "explanation": "T কোষ সমগ্র অর্জিত প্রতিরক্ষা সাড়ার মেইন সুইচের মতো কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৯১",
+        "raw_fact": "সমগ্র অর্জিত প্রতিরক্ষা সাড়ার মেইন সুইচের মতো কাজ করে → T কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_92",
+      "type": "single",
+      "question": "কোষ নির্ভর সাড়া প্রদান করে কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লাজমা কোষ",
+        "b": "মাস্ট কোষ",
+        "c": "নিউট্রোফিল",
+        "d": "T কোষ"
+      },
+      "answer": "d",
+      "explanation": "কোষ নির্ভর সাড়া T কোষ প্রদান করে; অ্যান্টিবডি নির্ভর সাড়া প্লাজমা কোষ প্রদান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৯২",
+        "raw_fact": "কোষ নির্ভর সাড়া → T কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_93",
+      "type": "single",
+      "question": "অ্যান্টিবডি নির্ভর সাড়া প্রদান করে কোন কোষ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লাজমা কোষ",
+        "b": "T কোষ",
+        "c": "মাস্ট কোষ",
+        "d": "নিউট্রোফিল"
+      },
+      "answer": "a",
+      "explanation": "অ্যান্টিবডি নির্ভর সাড়া প্লাজমা কোষ প্রদান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৯৩",
+        "raw_fact": "অ্যান্টিবডি নির্ভর সাড়া → প্লাজমা কোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_94",
+      "type": "single",
+      "question": "তাৎক্ষণিক সাড়া দান করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্জিত প্রতিরক্ষা",
+        "b": "সহজাত প্রতিরক্ষা",
+        "c": "প্রাইমারি সাড়া",
+        "d": "তৃতীয় প্রতিরক্ষা স্তর"
+      },
+      "answer": "b",
+      "explanation": "সহজাত প্রতিরক্ষা তাৎক্ষণিক সাড়া দান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৯৪",
+        "raw_fact": "তাৎক্ষণিক সাড়া দান করে → সহজাত প্রতিরক্ষা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_95",
+      "type": "single",
+      "question": "জিনের বহিঃপ্রকাশের ফলে কোন প্রতিরক্ষা ঘটে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অর্জিত প্রতিরক্ষা",
+        "b": "কৃত্রিম সক্রিয় প্রতিরক্ষা",
+        "c": "সহজাত প্রতিরক্ষা",
+        "d": "কৃত্রিম অক্রিয় প্রতিরক্ষা"
+      },
+      "answer": "c",
+      "explanation": "জিনের বহিঃপ্রকাশের ফলে সহজাত প্রতিরক্ষা ঘটে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৯৫",
+        "raw_fact": "জিনের বহিঃপ্রকাশ এর ফলে ঘটে → সহজাত প্রতিরক্ষা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_96",
+      "type": "single",
+      "question": "স্মৃতিকোষের উদাহরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লাজমা কোষ ও মাস্ট কোষ",
+        "b": "নিউট্রোফিল ও মনোসাইট",
+        "c": "ম্যাক্রোফেজ ও মনোসাইট",
+        "d": "B কোষ ও T কোষ"
+      },
+      "answer": "d",
+      "explanation": "স্মৃতিকোষের উদাহরণ হলো B কোষ ও T কোষ।",
+      "exam_tags": [
+        "DAT: 21-22"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৯৬",
+        "raw_fact": "স্মৃতিকোষের উদাহরণ → B কোষ ও T কোষ। [DAT: 21-22]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_97",
+      "type": "single",
+      "question": "মানবদেহের স্থায়ী সংক্রমণ নিয়ন্ত্রণে কাজ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্মৃতিকোষ",
+        "b": "মাস্ট কোষ",
+        "c": "প্লাজমা কোষ",
+        "d": "নিউট্রোফিল"
+      },
+      "answer": "a",
+      "explanation": "স্মৃতিকোষ মানবদেহের স্থায়ী সংক্রমণ নিয়ন্ত্রণে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৯৭",
+        "raw_fact": "মানবদেহের স্থায়ী সংক্রমণ নিয়ন্ত্রণে কাজ করে → স্মৃতিকোষ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_98",
+      "type": "single",
+      "question": "প্রথমবার জীবাণুর আক্রমণে দেহে কোন সাড়া তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সেকেন্ডারি সাড়া",
+        "b": "প্রাইমারি সাড়া",
+        "c": "প্রদাহ সাড়া",
+        "d": "অ্যালার্জিক সাড়া"
+      },
+      "answer": "b",
+      "explanation": "প্রথমবার জীবাণুর আক্রমণে দেহে প্রাইমারি সাড়া তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৯৮",
+        "raw_fact": "প্রথমবার জীবাণুর আক্রমণে দেহে তৈরি হয় → প্রাইমারি সাড়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_99",
+      "type": "single",
+      "question": "একই জীবাণুর পুনরায় আক্রমণে স্মৃতিকোষ যে সাড়া প্রদান করে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রাইমারি সাড়া",
+        "b": "প্রদাহ সাড়া",
+        "c": "সেকেন্ডারি সাড়া",
+        "d": "অ্যালার্জিক সাড়া"
+      },
+      "answer": "c",
+      "explanation": "স্মৃতিকোষ দ্বারা দ্বিতীয়বার প্রদত্ত সাড়াকে সেকেন্ডারি সাড়া বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "৯৯",
+        "raw_fact": "স্মৃতিকোষ দ্বারা দ্বিতীয়বার প্রদান করে → সেকেন্ডারি সাড়া।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_100",
+      "type": "multiple_completion",
+      "question": "সহজাত প্রতিরক্ষার বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. স্থায়িত্ব আজীবন",
+        "ii. সাড়াদান কাল তাৎক্ষণিক",
+        "iii. স্মৃতিকোষ সৃষ্টি হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "সহজাত প্রতিরক্ষার স্থায়িত্ব আজীবন, সাড়াদান কাল তাৎক্ষণিক এবং এতে স্মৃতিকোষ সৃষ্টি হয় না।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১০০",
+        "raw_fact": "সহজাত প্রতিরক্ষা → স্থায়িত্ব আজীবন, সাড়াদান কাল তাৎক্ষণিক, স্মৃতিকোষ সৃষ্টি হয় না।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_101",
+      "type": "single",
+      "question": "নিউট্রোফিলকে প্রচণ্ডভাবে ফ্যাগোসাইটোসিসে উদ্বুদ্ধ করার প্রক্রিয়ার নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যান্টিজেনিসিটি",
+        "b": "কেমোট্যাক্সিস",
+        "c": "ডায়াপেডেসিস",
+        "d": "অপসোনাইজেশন"
+      },
+      "answer": "d",
+      "explanation": "নিউট্রোফিলকে প্রচণ্ডভাবে ফ্যাগোসাইটোসিসে উদ্বুদ্ধ করার প্রক্রিয়ার নাম অপসোনাইজেশন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১০১",
+        "raw_fact": "নিউট্রোফিলকে প্রচণ্ডভাবে ফ্যাগোসাইটোসিসে উদ্বুদ্ধ করার প্রক্রিয়ার নাম → অপসোনাইজেশন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_102",
+      "type": "single",
+      "question": "বহিরাগত অণুজীবকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যান্টিজেন",
+        "b": "অ্যান্টিবডি",
+        "c": "হ্যাপ্টেন",
+        "d": "অপসোনিন"
+      },
+      "answer": "a",
+      "explanation": "বহিরাগত অণুজীবকে অ্যান্টিজেন বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১০২",
+        "raw_fact": "বহিরাগত অণুজীবকে বলা হয় → অ্যান্টিজেন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_103",
+      "type": "single",
+      "question": "Antigen এর অপর নাম কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Paratope",
+        "b": "Immunogen",
+        "c": "Hapten",
+        "d": "Opsonin"
+      },
+      "answer": "b",
+      "explanation": "Antigen এর অপর নাম Immunogen।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১০৩",
+        "raw_fact": "Antigen এর অপর নাম → Immunogen.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_104",
+      "type": "single",
+      "question": "অ্যান্টিজেন কত ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩",
+        "b": "৪",
+        "c": "২",
+        "d": "৫"
+      },
+      "answer": "c",
+      "explanation": "অ্যান্টিজেন ২ ধরনের।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১০৪",
+        "raw_fact": "অ্যান্টিজেন → ২ ধরনের।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_105",
+      "type": "multiple_completion",
+      "question": "এক্সোজেনাস অ্যান্টিজেনের উদাহরণ হলো—",
+      "statements": [
+        "i. পরাগরেণু",
+        "ii. প্রোটোজোয়া",
+        "iii. কৃমি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "Virus, Bacteria, ছত্রাক, পরাগরেণু, প্রোটোজোয়া ও কৃমি এক্সোজেনাস অ্যান্টিজেনের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১০৫",
+        "raw_fact": "এক্সোজেনাস অ্যান্টিজেনের উদাহরণ → Virus, Bacteria, ছত্রাক, পরাগরেণু, প্রোটোজোয়া, কৃমি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_106",
+      "type": "single",
+      "question": "দ্রবণীয় অ্যান্টিজেনের উদাহরণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পরাগরেণু",
+        "b": "কৃমি",
+        "c": "প্রোটোজোয়া",
+        "d": "টিটেনাস"
+      },
+      "answer": "d",
+      "explanation": "টিটেনাস দ্রবণীয় অ্যান্টিজেনের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১০৬",
+        "raw_fact": "দ্রবণীয় অ্যান্টিজেন → টিটেনাস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_107",
+      "type": "single",
+      "question": "অ্যান্টিজেন B লিম্ফোসাইটকে অ্যান্টিবডি তৈরিতে উদ্দীপনা দেয় — এ ক্ষমতাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যান্টিজেনিসিটি",
+        "b": "অপসোনাইজেশন",
+        "c": "ফ্যাগোসাইটোসিস",
+        "d": "অ্যাগ্লুটিনেশন"
+      },
+      "answer": "a",
+      "explanation": "অ্যান্টিজেনের B লিম্ফোসাইটকে অ্যান্টিবডি তৈরিতে উদ্দীপনা দেওয়ার ক্ষমতাকে অ্যান্টিজেনিসিটি বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১০৭",
+        "raw_fact": "অ্যান্টিজেন B লিম্ফোসাইটকে অ্যান্টিবডি তৈরিতে উদ্দীপনা দেয়, এ ক্ষমতাকে বলে → অ্যান্টিজেনিসিটি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_108",
+      "type": "single",
+      "question": "অ্যান্টিজেন নয় তবে অ্যান্টিজেনধর্মী পদার্থকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এপিটোপ",
+        "b": "হ্যাপ্টেন",
+        "c": "প্যারাটোপ",
+        "d": "অপসোনিন"
+      },
+      "answer": "b",
+      "explanation": "অ্যান্টিজেন নয় তবে অ্যান্টিজেনধর্মী পদার্থকে হ্যাপ্টেন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১০৮",
+        "raw_fact": "অ্যান্টিজেন নয় তবে অ্যান্টিজেনধর্মী → হ্যাপ্টেন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_109",
+      "type": "multiple_completion",
+      "question": "হ্যাপ্টেনের উদাহরণ হলো—",
+      "statements": [
+        "i. লিপিড",
+        "ii. নিউক্লিক এসিড",
+        "iii. গ্লাইকোপ্রোটিন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "হ্যাপ্টেনের উদাহরণ হলো লিপিড, নিউক্লিক এসিড ও সরল কার্বোহাইড্রেট।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১০৯",
+        "raw_fact": "হ্যাপ্টেনের উদাহরণ → লিপিড, নিউক্লিক এসিড, সরল কার্বোহাইড্রেট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_110",
+      "type": "single",
+      "question": "অ্যান্টিজেনের যে নির্দিষ্ট গ্রুপের সাথে অ্যান্টিবডি যুক্ত হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারাটোপ",
+        "b": "হ্যাপ্টেন",
+        "c": "এপিটোপ",
+        "d": "কব্জা অঞ্চল"
+      },
+      "answer": "c",
+      "explanation": "অ্যান্টিজেনের যে নির্দিষ্ট গ্রুপের সাথে অ্যান্টিবডি যুক্ত হয় তাকে এপিটোপ বা অ্যান্টিজেনিক ডিটারমিন্যান্ট বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১১০",
+        "raw_fact": "অ্যান্টিজেন এর নির্দিষ্ট যে গ্রুপের সাথে অ্যান্টিবডি যুক্ত হয় তাকে বলে → এপিটোপ বা অ্যান্টিজেনিক ডিটারমিন্যান্ট।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_111",
+      "type": "single",
+      "question": "অ্যান্টিজেনের নির্দিষ্ট গ্রুপকে কী বলা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এপিটোপ",
+        "b": "প্যারাটোপ",
+        "c": "ইমিউনোজেন",
+        "d": "হ্যাপ্টেন"
+      },
+      "answer": "a",
+      "explanation": "অ্যান্টিজেনের নির্দিষ্ট গ্রুপকে এপিটোপ বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১১১",
+        "raw_fact": "অ্যান্টিজেনের নির্দিষ্ট গ্রুপকে বলা হয় → এপিটোপ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_112",
+      "type": "multiple_completion",
+      "question": "অ্যান্টিজেনের রাসায়নিক প্রকৃতি হতে পারে—",
+      "statements": [
+        "i. লিপোপ্রোটিন",
+        "ii. পলিস্যাকারাইড",
+        "iii. নিউক্লিওপ্রোটিন"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "অ্যান্টিজেন সাধারণত প্রোটিন, লিপোপ্রোটিন, পলিস্যাকারাইড, গ্লাইকোপ্রোটিন, নিউক্লিওপ্রোটিন প্রভৃতি প্রকৃতির হয়।",
+      "exam_tags": [
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১১২",
+        "raw_fact": "অ্যান্টিজেনের রাসায়নিক প্রকৃতি → সাধারণত প্রোটিন, লিপোপ্রোটিন, পলিস্যাকারাইড, গ্লাইকোপ্রোটিন, নিউক্লিওপ্রোটিন প্রভৃতি। [DAT: 19-20]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_113",
+      "type": "single",
+      "question": "রাসায়নিকভাবে অ্যান্টিবডি কী ধরনের অণু?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লিপোপ্রোটিন",
+        "b": "নিউক্লিওপ্রোটিন",
+        "c": "গ্লাইকোপ্রোটিন",
+        "d": "পলিস্যাকারাইড"
+      },
+      "answer": "c",
+      "explanation": "অ্যান্টিবডি এক ধরনের গ্লাইকোপ্রোটিন অণু।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১১৩",
+        "raw_fact": "অ্যান্টিবডি → এক ধরনের গ্লাইকোপ্রোটিন অণু।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_114",
+      "type": "single",
+      "question": "মানবদেহে উৎপন্ন হওয়া অ্যান্টিবডির সংখ্যা কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১ মিলিয়ন",
+        "b": "১০ মিলিয়ন",
+        "c": "৫০ মিলিয়ন",
+        "d": "১০০ মিলিয়ন"
+      },
+      "answer": "d",
+      "explanation": "মানবদেহে প্রায় ১০০ মিলিয়ন অ্যান্টিবডি উৎপন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১১৪",
+        "raw_fact": "মানবদেহে উৎপন্ন হওয়া অ্যান্টিবডির সংখ্যা → ১০০ মিলিয়ন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_115",
+      "type": "single",
+      "question": "দেহে অ্যান্টিবডি তৈরি করে কোন রক্তকণিকা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টি-লিম্ফোসাইট",
+        "b": "বি-লিম্ফোসাইট",
+        "c": "নিউট্রোফিল",
+        "d": "মনোসাইট"
+      },
+      "answer": "b",
+      "explanation": "দেহে অ্যান্টিবডি তৈরি করে বি-লিম্ফোসাইট।",
+      "exam_tags": [
+        "DAT: 21-22",
+        "MAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১১৫",
+        "raw_fact": "দেহে antibody তৈরি করে যে রক্তকণিকা → বি-লিম্ফোসাইট। [DAT: 21-22; MAT: 19-20]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_116",
+      "type": "multiple_completion",
+      "question": "অ্যান্টিবডির গঠনে রয়েছে—",
+      "statements": [
+        "i. প্যারাটোপ",
+        "ii. এপিটোপ",
+        "iii. ডাইসালফাইড বন্ড"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "অ্যান্টিবডির গঠনে প্যারাটোপ, পলিপেপটাইড শিকল ও ডাইসালফাইড বন্ড থাকে; এপিটোপ অ্যান্টিজেনের অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১১৬",
+        "raw_fact": "অ্যান্টিবডির গঠনে রয়েছে → প্যারাটোপ, পলিপেপটাইড শিকল, ডাই সালফাইড বন্ড।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_117",
+      "type": "single",
+      "question": "অ্যান্টিবডির গড়ন কেমন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "'Y' আকৃতির",
+        "b": "'T' আকৃতির",
+        "c": "'V' আকৃতির",
+        "d": "'X' আকৃতির"
+      },
+      "answer": "a",
+      "explanation": "অ্যান্টিবডির গড়ন 'Y' আকৃতির।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১১৭",
+        "raw_fact": "অ্যান্টিবডির গড়ন → 'Y' আকৃতির।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_118",
+      "type": "single",
+      "question": "অ্যান্টিবডিতে কয়টি ডাইসালফাইড বন্ড থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অন্তত ১টি",
+        "b": "অন্তত ২টি",
+        "c": "অন্তত ৩টি",
+        "d": "অন্তত ৪টি"
+      },
+      "answer": "c",
+      "explanation": "অ্যান্টিবডিতে অন্তত ৩টি ডাইসালফাইড বন্ড থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১১৮",
+        "raw_fact": "অ্যান্টিবডিতে ডাইসালফাইড বন্ড থাকে → অন্তত ৩ টি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_119",
+      "type": "single",
+      "question": "অ্যান্টিবডির যে অংশে অ্যান্টিজেন আবদ্ধ হয় তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এপিটোপ",
+        "b": "কব্জা অঞ্চল",
+        "c": "হ্যাপ্টেন",
+        "d": "প্যারাটোপ"
+      },
+      "answer": "d",
+      "explanation": "অ্যান্টিবডির অ্যান্টিজেন ধরার অংশকে প্যারাটোপ বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১১৯",
+        "raw_fact": "অ্যান্টিজেন ধরার অংশের নাম/ অ্যান্টিবডি যে অংশে অ্যান্টিজেনের সাথে আবদ্ধ হয় তাকে বলে → প্যারাটোপ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_120",
+      "type": "single",
+      "question": "অ্যান্টিবডিকে নমনীয়তা দান করে কোন অংশ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্যারাটোপ",
+        "b": "কব্জা অঞ্চল",
+        "c": "ডাইসালফাইড বন্ড",
+        "d": "হালকা শৃঙ্খল"
+      },
+      "answer": "b",
+      "explanation": "কব্জা অঞ্চল অ্যান্টিবডিকে নমনীয়তা দান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১২০",
+        "raw_fact": "অ্যান্টিবডিকে নমনীয়তা দান করে → কব্জা অঞ্চল।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_121",
+      "type": "single",
+      "question": "অ্যান্টিবডির ভারী শৃঙ্খলের আণবিক ওজন কত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২০-২৫ kDa",
+        "b": "৩০-৪০ kDa",
+        "c": "৫০-৭০ kDa",
+        "d": "৮০-১০০ kDa"
+      },
+      "answer": "c",
+      "explanation": "অ্যান্টিবডির ভারী শৃঙ্খলের আণবিক ওজন ৫০-৭০ kDa।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১২১",
+        "raw_fact": "অ্যান্টিবডির ভারী শৃঙ্খলের আণবিক ওজন → ৫০ - ৭০ kDa.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_122",
+      "type": "single",
+      "question": "γ (গামা) ইমিউনোগ্লোবিউলিন কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "IgA",
+        "b": "IgM",
+        "c": "IgE",
+        "d": "IgG"
+      },
+      "answer": "d",
+      "explanation": "γ (গামা) ইমিউনোগ্লোবিউলিন হলো IgG।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১২২",
+        "raw_fact": "γ (গামা) ইম্যুনোগ্লোবিউলিন → IgG.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_123",
+      "type": "single",
+      "question": "সিবেসিয়াস গ্রন্থি নিঃসৃত পদার্থের কাজ কী?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ব্যাকটেরিয়া ধ্বংস করা",
+        "b": "দেহের তাপ নিয়ন্ত্রণ করা",
+        "c": "অতিবেগুনি রশ্মি শোষণ করা",
+        "d": "রক্ত তঞ্চনে সাহায্য করা"
+      },
+      "answer": "a",
+      "explanation": "সিবেসিয়াস গ্রন্থি নিঃসৃত পদার্থ ব্যাকটেরিয়া ধ্বংস করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১২৩",
+        "raw_fact": "সিবেসিয়াস গ্রন্থি নিঃসৃত পদার্থের কাজ → ব্যাকটেরিয়া ধ্বংস করা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_124",
+      "type": "single",
+      "question": "ভারী শৃঙ্খলের ভিত্তিতে অ্যান্টিবডি কত প্রকার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪ প্রকার",
+        "b": "৫ প্রকার",
+        "c": "৬ প্রকার",
+        "d": "৭ প্রকার"
+      },
+      "answer": "b",
+      "explanation": "ভারী শৃঙ্খলের ভিত্তিতে অ্যান্টিবডি ৫ প্রকার: IgG, IgM, IgA, IgE ও IgD।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১২৪",
+        "raw_fact": "ভারী শৃঙ্খলের ভিত্তিতে Antibody → ৫ প্রকার (IgG, IgM, IgA, IgE, IgD).",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_125",
+      "type": "single",
+      "question": "গর্ভাবস্থায় অমরা অতিক্রম করে কমপ্লিমেন্ট সিস্টেমকে সক্রিয় করে কোন অ্যান্টিবডি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "IgG",
+        "b": "IgM",
+        "c": "IgA",
+        "d": "IgE"
+      },
+      "answer": "a",
+      "explanation": "IgG গর্ভাবস্থায় অমরা অতিক্রম করে এবং কমপ্লিমেন্ট সিস্টেমকে সক্রিয় করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১২৫",
+        "raw_fact": "গর্ভাবস্থায় অমরা অতিক্রম করে কমপ্লিমেন্ট সিস্টেমকে সক্রিয় করে → IgG.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_126",
+      "type": "single",
+      "question": "দেহে সবচেয়ে বেশি পরিমাণে থাকে কোন ইমিউনোগ্লোবিউলিন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "IgA",
+        "b": "IgM",
+        "c": "IgG",
+        "d": "IgD"
+      },
+      "answer": "c",
+      "explanation": "দেহে সবচেয়ে বেশি পরিমাণে থাকে IgG।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১২৬",
+        "raw_fact": "দেহে সবচেয়ে বেশি পরিমাণে থাকে যে ধরনের ইমিউনোগ্লোবিন → IgG.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_127",
+      "type": "single",
+      "question": "মানুষের যক্ষ্মা রোগের জীবাণুর বিরুদ্ধে কোন টিকা ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ডিপিটি টিকা",
+        "b": "এমআর টিকা",
+        "c": "ওপিভি টিকা",
+        "d": "বিসিজি টিকা"
+      },
+      "answer": "d",
+      "explanation": "যক্ষ্মা রোগের জীবাণুর বিরুদ্ধে বিসিজি টিকা ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১২৭",
+        "raw_fact": "মানুষের যক্ষ্মা রোগের জীবাণুর বিরুদ্ধে ব্যবহৃত হয় → বিসিজি টিকা।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_128",
+      "type": "single",
+      "question": "নবজাতকের প্রতিরক্ষায় কার্যকর মাতৃদুগ্ধের উপাদান কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইমিউনোগ্লোবিউলিন-এম",
+        "b": "ইমিউনোগ্লোবিউলিন-এ",
+        "c": "ইমিউনোগ্লোবিউলিন-ই",
+        "d": "ইমিউনোগ্লোবিউলিন-ডি"
+      },
+      "answer": "b",
+      "explanation": "মাতৃদুগ্ধের ইমিউনোগ্লোবিউলিন-এ (IgA) নবজাতকের প্রতিরক্ষায় কার্যকর।",
+      "exam_tags": [
+        "MAT: 21-22",
+        "MAT: 16-17",
+        "MAT: 22-23",
+        "DAT: 19-20"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১২৮",
+        "raw_fact": "নবজাতকের প্রতিরক্ষায় কার্যকর মাতৃদুগ্ধের/ বুকের দুধের উপাদান → ইমিউনোগ্লোবিউলিন-এ। [MAT: 21-22, 16-17, 22-23; DAT: 19-20]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_129",
+      "type": "single",
+      "question": "ছত্রাকের সংক্রমণ প্রতিহত করতে পারে কোন অ্যান্টিবডি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "IgE",
+        "b": "IgM",
+        "c": "IgD",
+        "d": "IgA"
+      },
+      "answer": "d",
+      "explanation": "IgA ছত্রাকের সংক্রমণ প্রতিহত করতে পারে।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১২৯",
+        "raw_fact": "ছত্রাকের সংক্রমণ প্রতিহত করতে পারে → IgA [DAT: 22-23]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_130",
+      "type": "single",
+      "question": "ABO ব্লাড গ্রুপের রক্তকণিকায় কোন অ্যান্টিবডি পাওয়া যায়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "IgA",
+        "b": "IgE",
+        "c": "IgM",
+        "d": "IgD"
+      },
+      "answer": "c",
+      "explanation": "ABO ব্লাড গ্রুপের রক্তকণিকায় IgM পাওয়া যায়, যা রক্ত ও লসিকায় থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১৩০",
+        "raw_fact": "ABO ব্লাড গ্রুপের রক্তকণিকায় যে অ্যান্টিবডি Ig পাওয়া যায় → IgM (রক্ত ও লসিকায় পাওয়া যায়)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_131",
+      "type": "single",
+      "question": "নিচের কোন অ্যান্টিবডিটি কমপ্লিমেন্ট সিস্টেম সক্রিয় করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "IgM",
+        "b": "IgA",
+        "c": "IgE",
+        "d": "IgD"
+      },
+      "answer": "a",
+      "explanation": "IgM কমপ্লিমেন্ট সিস্টেম সক্রিয়কারী অ্যান্টিবডি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১৩১",
+        "raw_fact": "কমপ্লিমেন্ট সিস্টেম সক্রিয়কারী অ্যান্টিবডি → IgM.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_132",
+      "type": "single",
+      "question": "আকারে সবচেয়ে বড় অ্যান্টিবডি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "IgG",
+        "b": "IgM",
+        "c": "IgA",
+        "d": "IgE"
+      },
+      "answer": "b",
+      "explanation": "আকারে সবচেয়ে বড় অ্যান্টিবডি হলো IgM।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১৩২",
+        "raw_fact": "আকারে সবচেয়ে বড় অ্যান্টিবডি → IgM.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_133",
+      "type": "single",
+      "question": "হিস্টামিন ক্ষরণকে উদ্দীপ্ত করে কোন দুর্লভ ইমিউনোগ্লোবিউলিন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "IgA",
+        "b": "IgD",
+        "c": "IgM",
+        "d": "IgE"
+      },
+      "answer": "d",
+      "explanation": "দুর্লভ ইমিউনোগ্লোবিউলিন IgE হিস্টামিন ক্ষরণকে উদ্দীপ্ত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১৩৩",
+        "raw_fact": "দুর্লভ ইমিউনোগ্লোবিন/হিস্টামিন ক্ষরণকে উদ্দীপ্ত করে → IgE.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_134",
+      "type": "single",
+      "question": "প্রধানত অ্যালার্জির সাথে সংশ্লিষ্ট অ্যান্টিবডি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "IgE",
+        "b": "IgG",
+        "c": "IgA",
+        "d": "IgM"
+      },
+      "answer": "a",
+      "explanation": "IgE প্রধানত অ্যালার্জির সাথে সংশ্লিষ্ট।",
+      "exam_tags": [
+        "MAT: 24-25"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১৩৪",
+        "raw_fact": "প্রধানত এলার্জির সাথে সংশ্লিষ্ট → IgE. [MAT: 24-25]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_135",
+      "type": "multiple_completion",
+      "question": "IgE পাওয়া যায়—",
+      "statements": [
+        "i. মাস্টকোষে",
+        "ii. নিউট্রোফিলে",
+        "iii. বেসোফিলে"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "IgE থাকে B-কোষ, মাস্টকোষ ও বেসোফিলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১৩৫",
+        "raw_fact": "IgE থাকে → B-কোষ, মাস্টকোষ ও বেসোফিলে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_136",
+      "type": "single",
+      "question": "টিউমার নির্ণয়ে ব্যবহৃত হয় কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কমপ্লিমেন্ট প্রোটিন",
+        "b": "প্রোস্টাগ্লান্ডিন",
+        "c": "মনোক্লোনাল অ্যান্টিবডি",
+        "d": "সাইটোটক্সিন"
+      },
+      "answer": "c",
+      "explanation": "টিউমার নির্ণয়ে মনোক্লোনাল অ্যান্টিবডি ব্যবহৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১৩৬",
+        "raw_fact": "টিউমার নির্ণয়ে ব্যবহৃত হয় → মনোক্লোনাল অ্যান্টিবডি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_137",
+      "type": "single",
+      "question": "দেহে অর্জিত ইমিউনিটি সৃষ্টি করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইন্টারফেরন",
+        "b": "অ্যান্টিবডি",
+        "c": "লাইসোজাইম",
+        "d": "পাইরোজেন"
+      },
+      "answer": "b",
+      "explanation": "অ্যান্টিবডি দেহে অর্জিত ইমিউনিটি সৃষ্টি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১৩৭",
+        "raw_fact": "দেহে অর্জিত ইমিউনিটি সৃষ্টি করে → অ্যান্টিবডি।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_138",
+      "type": "single",
+      "question": "প্রথম কোন রোগের ভ্যাকসিন আবিষ্কৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "জলাতঙ্ক",
+        "b": "যক্ষ্মা",
+        "c": "গুটি বসন্ত",
+        "d": "পোলিও"
+      },
+      "answer": "c",
+      "explanation": "সর্বপ্রথম গুটি বসন্তের ভ্যাকসিন আবিষ্কৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১৩৮",
+        "raw_fact": "প্রথম যে রোগের ভ্যাকসিন আবিষ্কৃত হয় → গুটি বসন্ত।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_139",
+      "type": "single",
+      "question": "গুটি বসন্তের ভ্যাকসিন আবিষ্কার করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লুই পাস্তুর",
+        "b": "রবার্ট কক",
+        "c": "জোনাস সাল্ক",
+        "d": "এডওয়ার্ড জেনার"
+      },
+      "answer": "d",
+      "explanation": "এডওয়ার্ড জেনার গুটি বসন্তের ভ্যাকসিন আবিষ্কার করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১৩৯",
+        "raw_fact": "গুটি বসন্তের ভ্যাকসিন আবিষ্কার করেন → এডওয়ার্ড জেনার।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_140",
+      "type": "multiple_completion",
+      "question": "আদর্শ ভ্যাকসিনের বৈশিষ্ট্য হলো—",
+      "statements": [
+        "i. সস্তা, নিরাপদ ও স্বল্পমাত্রায় কার্যকর",
+        "ii. সারাজীবনের জন্য দেহকে অনাক্রম্য করে",
+        "iii. ধীরে ধীরে অনাক্রম্যতার সূচনা ঘটায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "আদর্শ ভ্যাকসিন সস্তা, নিরাপদ, স্বল্পমাত্রায় কার্যকর, সারাজীবনের জন্য অনাক্রম্য করে এবং খুব দ্রুত অনাক্রম্যতার সূচনা ঘটায়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১৪০",
+        "raw_fact": "আদর্শ ভ্যাকসিনের বৈশিষ্ট্য → সস্তা, নিরাপদ, স্বল্প মাত্রায় কার্যকর; সারাজীবনের জন্য দেহকে অনাক্রম্য করে; সুনির্দিষ্ট জীবাণু থেকে দেহকে সুরক্ষা দেয়; খুব দ্রুত অনাক্রম্যতার সূচনা ঘটায়; অনাক্রম্যতাকে সন্তানে সঞ্চারিত করে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_141",
+      "type": "single",
+      "question": "নিচের কোনটি মৃত বা নিষ্ক্রিয় ভ্যাকসিনের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাম",
+        "b": "কলেরা",
+        "c": "মাম্পস",
+        "d": "রুবেলা"
+      },
+      "answer": "b",
+      "explanation": "কলেরা মৃত বা নিষ্ক্রিয় ভ্যাকসিনের উদাহরণ; হাম, মাম্পস ও রুবেলা শক্তি হ্রাস ভ্যাকসিন।",
+      "exam_tags": [
+        "DAT: 16-17"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 87,
+        "book_page": null,
+        "fact_no": "১৪১",
+        "raw_fact": "মৃত বা নিষ্ক্রিয় ভ্যাকসিনের উদাহরণ → টাইফয়েড, প্লেগ, হুপিং কাশি, কলেরা, ইনফ্লুয়েঞ্জা, পোলিও [DAT: 16-17], হেপাটাইটিস-এ, র‍্যাবিস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_142",
+      "type": "multiple_completion",
+      "question": "শক্তি হ্রাসকৃত জীবন্ত (Live attenuated) ভ্যাকসিনের উদাহরণ—",
+      "statements": [
+        "i. হাম",
+        "ii. কলেরা",
+        "iii. রুবেলা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "হাম, পানিবসন্ত, মুখে খাওয়া পোলিও, মাম্পস, BCG, রুবেলা ও টাইফয়েড শক্তি হ্রাস ভ্যাকসিন; কলেরা মৃত বা নিষ্ক্রিয় ভ্যাকসিন।",
+      "exam_tags": [
+        "DAT: 21-22",
+        "MAT: 22-23",
+        "MAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৪২",
+        "raw_fact": "Live attenuated বা জীবস্মৃত জীবন্ত বা শক্তি হ্রাস ভ্যাকসিনের উদাহরণ → হাম [DAT: 21-22], পানিবসন্ত (চিকেন পক্স), মুখে খাওয়া পোলিও ভ্যাকসিন [MAT: 22-23], মাম্পস, যক্ষ্মা (BCG) [MAT: 20-21], রুবেলা, টাইফয়েড।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_143",
+      "type": "single",
+      "question": "বিষভিত্তিক বা টক্সয়েড ভ্যাকসিন কোন রোগের বিরুদ্ধে ব্যবহৃত হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাম",
+        "b": "কলেরা",
+        "c": "ডিপথেরিয়া",
+        "d": "মাম্পস"
+      },
+      "answer": "c",
+      "explanation": "ডিপথেরিয়া ও টিটেনাসের ভ্যাকসিন বিষভিত্তিক বা টক্সয়েড ভ্যাকসিন।",
+      "exam_tags": [
+        "DAT: 20-21"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৪৩",
+        "raw_fact": "বিষভিত্তিক বা টক্সয়েড ভ্যাকসিন → ডিপথেরিয়া [DAT: 20-21], টিটেনাস।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_144",
+      "type": "single",
+      "question": "নিচের কোনটি উপএকক (Subunit) ভ্যাকসিনের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "BCG",
+        "b": "OPV",
+        "c": "MMR",
+        "d": "HPV"
+      },
+      "answer": "d",
+      "explanation": "HPV ও Hepa-B উপএকক (Subunit) ভ্যাকসিনের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৪৪",
+        "raw_fact": "Subunit বা উপএকক ভ্যাকসিনের উদাহরণ → HPV, Hepa-B.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_145",
+      "type": "single",
+      "question": "Hepa-B ভ্যাকসিন কোন অ্যান্টিজেন থেকে তৈরি করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "HBsAg",
+        "b": "HBcAg",
+        "c": "HBeAg",
+        "d": "HLA"
+      },
+      "answer": "a",
+      "explanation": "Hepa-B ভ্যাকসিন HBsAg অ্যান্টিজেন থেকে তৈরি করা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৪৫",
+        "raw_fact": "Hepa-B ভ্যাকসিন তৈরি করা হয় → HBsAg অ্যান্টিজেন থেকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_146",
+      "type": "single",
+      "question": "নিচের কোনটি অনুবন্ধী বা কনজুগেট ভ্যাকসিনের উদাহরণ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হাম",
+        "b": "নিউমোকক্কাল",
+        "c": "ডিপথেরিয়া",
+        "d": "HPV"
+      },
+      "answer": "b",
+      "explanation": "হিমোফিলাস, ইনফ্লুয়েঞ্জা ও নিউমোকক্কাল অনুবন্ধী বা কনজুগেট ভ্যাকসিনের উদাহরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৪৬",
+        "raw_fact": "অনুবন্ধী বা কনজুগেট ভ্যাকসিনের উদাহরণ → হিমোফিলাস, ইনফ্লুয়েঞ্জা ও নিউমোকক্কাল।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_147",
+      "type": "single",
+      "question": "টাইফয়েড জ্বরের টিকা কোন ব্যাকটেরিয়া থেকে তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Mycobacterium tuberculosis",
+        "b": "Staphylococcus aureus",
+        "c": "Salmonella typhi",
+        "d": "Vibrio cholerae"
+      },
+      "answer": "c",
+      "explanation": "টাইফয়েড জ্বরের টিকা Salmonella typhi ব্যাকটেরিয়া থেকে তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৪৭",
+        "raw_fact": "টাইফয়েড জ্বরের টিকা তৈরি হয় → Salmonella typhi ব্যাকটেরিয়া থেকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_148",
+      "type": "single",
+      "question": "জলাতঙ্ক রোগের ভ্যাকসিন কোন জীবাণু থেকে তৈরি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Rabies ভাইরাস",
+        "b": "Enterovirus",
+        "c": "Salmonella typhi",
+        "d": "Mycobacterium tuberculosis"
+      },
+      "answer": "a",
+      "explanation": "Rabies ভাইরাস থেকে Rabies (জলাতঙ্ক) ভ্যাকসিন তৈরি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৪৮",
+        "raw_fact": "Rabies ভাইরাসের থেকে তৈরি হয় → Rabies ভ্যাকসিন।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_149",
+      "type": "single",
+      "question": "জলাতঙ্ক রোগের প্রতিষেধক আবিষ্কার করেন কে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এডওয়ার্ড জেনার",
+        "b": "লুই পাস্তুর",
+        "c": "রবার্ট কক",
+        "d": "জোনাস সাল্ক"
+      },
+      "answer": "b",
+      "explanation": "লুই পাস্তুর জলাতঙ্ক রোগের প্রতিষেধক আবিষ্কার করেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৪৯",
+        "raw_fact": "জলাতঙ্ক রোগের প্রতিষেধক আবিষ্কার করেন → লুই পাস্তুর।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_150",
+      "type": "single",
+      "question": "নিচের কোনটি মিশ্র ভ্যাক্সিন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "BCG",
+        "b": "OPV",
+        "c": "MMR",
+        "d": "TT"
+      },
+      "answer": "c",
+      "explanation": "MMR একটি মিশ্র ভ্যাক্সিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৫০",
+        "raw_fact": "মিশ্র ভ্যাক্সিন → MMR.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_151",
+      "type": "multiple_completion",
+      "question": "DPT টিকা যেসব রোগ প্রতিরোধী—",
+      "statements": [
+        "i. Diptheria",
+        "ii. Pertussis",
+        "iii. Measles"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "DPT টিকা Diptheria, Pertussis ও Tetanus রোগ প্রতিরোধী।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৫১",
+        "raw_fact": "DPT টিকা যেসব রোগ প্রতিরোধী → Diptheria, Pertussis, Tetanus.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_152",
+      "type": "single",
+      "question": "নিচের কোনটি যৌথ টিকা?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "BCG",
+        "b": "OPV",
+        "c": "TT",
+        "d": "DPT"
+      },
+      "answer": "d",
+      "explanation": "DPT একটি যৌথ টিকা।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৫২",
+        "raw_fact": "যৌথ টিকা → DPT.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_153",
+      "type": "multiple_completion",
+      "question": "MMR যেসব রোগ প্রতিরোধী—",
+      "statements": [
+        "i. Measles",
+        "ii. Tetanus",
+        "iii. Rubella"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "MMR টিকা Measles, Mumps ও Rubella প্রতিরোধী; Tetanus নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৫৩",
+        "raw_fact": "MMR যেসব রোগ প্রতিরোধী → Measles, Mumps, Rubella.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_154",
+      "type": "single",
+      "question": "বিশ্বব্যাপী টিকাদান প্রোগ্রামে কয়টি রোগের বিরুদ্ধে টিকা দেয়া হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪টি",
+        "b": "৫টি",
+        "c": "৬টি",
+        "d": "৮টি"
+      },
+      "answer": "c",
+      "explanation": "বিশ্বব্যাপী টিকাদান প্রোগ্রামে ৬টি রোগের বিরুদ্ধে টিকা দেয়া হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৫৪",
+        "raw_fact": "বিশ্বব্যাপী টিকাদান প্রোগ্রামে টিকা দেয়া হয় → ৬ টি রোগের বিরুদ্ধে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_155",
+      "type": "single",
+      "question": "EPI schedule-এ কয়টি রোগের বিরুদ্ধে টিকা দেয়া হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৯টি",
+        "b": "১০টি",
+        "c": "১১টি",
+        "d": "১২টি"
+      },
+      "answer": "d",
+      "explanation": "EPI schedule-এ ১২টি রোগের বিরুদ্ধে টিকা দেয়া হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৫৫",
+        "raw_fact": "EPI schedule এ টিকা দেয়া হয় → ১২টি রোগের বিরুদ্ধে (যক্ষ্মা, ডিপথেরিয়া, হুপিংকাশি, ধনুষ্টংকার, হেপাটাইটিস-বি, হিমোফিলাস ইনফ্লুয়েঞ্জা-বি, নিউমোকক্কাল নিউমোনিয়া, পোলিওমাইলাইটিস, হাম ও রুবেলা, টাইফয়েড, জরায়ুমুখ ক্যান্সার)।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_156",
+      "type": "single",
+      "question": "EPI schedule অনুযায়ী বিসিজি টিকার ডোজসংখ্যা ও সময়কাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১; জন্মের পর থেকে",
+        "b": "২; ৬ সপ্তাহ",
+        "c": "৩; ৬ সপ্তাহ",
+        "d": "১; ৯ মাস বয়স পূর্ণ হলে"
+      },
+      "answer": "a",
+      "explanation": "EPI schedule অনুযায়ী বিসিজি টিকা ১ ডোজ, জন্মের পর থেকে দেয়া হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৫৬",
+        "raw_fact": "EPI schedule অনুযায়ী বিসিজি টিকার ডোজসংখ্যা ও সময়কাল → ১; জন্মের পর থেকে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_157",
+      "type": "single",
+      "question": "EPI schedule অনুযায়ী পেন্টাভ্যালেন্ট ভ্যাকসিনের ডোজসংখ্যা ও সময়কাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১; জন্মের পর থেকে",
+        "b": "৩; ৬ সপ্তাহ",
+        "c": "৪; ৬ সপ্তাহ",
+        "d": "১; ৯ মাস বয়স পূর্ণ হলে"
+      },
+      "answer": "b",
+      "explanation": "EPI schedule অনুযায়ী পেন্টাভ্যালেন্ট ভ্যাকসিন ৩ ডোজ, ৬ সপ্তাহ বয়স থেকে দেয়া হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৫৭",
+        "raw_fact": "EPI schedule অনুযায়ী পেন্টাভ্যালেন্ট ভ্যাকসিন (ডিপিটি, হেপাটাইটিস-বি, হিব) টিকার ডোজসংখ্যা ও সময়কাল → ৩; ৬ সপ্তাহ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_158",
+      "type": "single",
+      "question": "EPI schedule অনুযায়ী পিসিভি টিকার ডোজসংখ্যা ও সময়কাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "২; ৬ সপ্তাহ",
+        "b": "৪; ৬ সপ্তাহ",
+        "c": "৩; ৬ সপ্তাহ",
+        "d": "১; ৯ মাস বয়স পূর্ণ হলে"
+      },
+      "answer": "c",
+      "explanation": "EPI schedule অনুযায়ী পিসিভি টিকা ৩ ডোজ, ৬ সপ্তাহ বয়স থেকে দেয়া হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৫৮",
+        "raw_fact": "EPI schedule অনুযায়ী পিসিভি টিকার ডোজসংখ্যা ও সময়কাল → ৩; ৬ সপ্তাহ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_159",
+      "type": "single",
+      "question": "EPI schedule অনুযায়ী ওপিভি টিকার ডোজসংখ্যা ও সময়কাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩; ৬ সপ্তাহ",
+        "b": "২; ১০ সপ্তাহ",
+        "c": "১; জন্মের পর থেকে",
+        "d": "৪; ৬ সপ্তাহ"
+      },
+      "answer": "d",
+      "explanation": "EPI schedule অনুযায়ী ওপিভি টিকা ৪ ডোজ, ৬ সপ্তাহ বয়স থেকে দেয়া হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৫৯",
+        "raw_fact": "EPI schedule অনুযায়ী ওপিভি টিকার ডোজসংখ্যা ও সময়কাল → ৪; ৬ সপ্তাহ।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_160",
+      "type": "single",
+      "question": "EPI schedule অনুযায়ী এমআর (হাম ও রুবেলা) টিকার ডোজসংখ্যা ও সময়কাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১; ৯ মাস বয়স পূর্ণ হলে",
+        "b": "১; ১৫ মাস বয়স পূর্ণ হলে",
+        "c": "২; ৬ সপ্তাহ",
+        "d": "৩; ১৮ মাস বয়স পূর্ণ হলে"
+      },
+      "answer": "a",
+      "explanation": "EPI schedule অনুযায়ী এমআর টিকা ১ ডোজ, ৯ মাস বয়স পূর্ণ হলে দেয়া হয়।",
+      "exam_tags": [
+        "DAT: 22-23"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৬০",
+        "raw_fact": "EPI schedule অনুযায়ী এমআর (হাম ও রুবেলা) টিকার ডোজসংখ্যা ও সময়কাল → ১; ৯ মাস বয়স পূর্ণ হলে। [DAT: 22-23]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_161",
+      "type": "single",
+      "question": "EPI schedule অনুযায়ী হামের টিকার ডোজসংখ্যা ও সময়কাল কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "১; ১২ মাস বয়স পূর্ণ হলে",
+        "b": "১; ১৫ মাস বয়স পূর্ণ হলে",
+        "c": "২; ১৮ মাস বয়স পূর্ণ হলে",
+        "d": "১; ২৪ মাস বয়স পূর্ণ হলে"
+      },
+      "answer": "b",
+      "explanation": "EPI schedule অনুযায়ী হামের টিকা ১ ডোজ, ১৫ মাস বয়স পূর্ণ হলে দেয়া হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৬১",
+        "raw_fact": "EPI schedule অনুযায়ী হামের টিকার ডোজসংখ্যা ও সময়কাল → ১; ১৫ মাস বয়স পূর্ণ হলে।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_162",
+      "type": "multiple_completion",
+      "question": "সংক্রামক ব্যাধি নিয়ন্ত্রণে বাংলাদেশে ব্যবহৃত হয়—",
+      "statements": [
+        "i. টিকাদান",
+        "ii. উদ্বুদ্ধকরণ",
+        "iii. এন্টিবডি"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "সংক্রামক ব্যাধি নিয়ন্ত্রণে বাংলাদেশে টিকাদান, উদ্বুদ্ধকরণ ও এন্টিবডি ব্যবহৃত হয়।",
+      "exam_tags": [
+        "MAT: 11-12"
+      ],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৬২",
+        "raw_fact": "সংক্রামক ব্যাধি নিয়ন্ত্রণে বাংলাদেশে ব্যবহৃত হয় → টিকাদান, উদ্বুদ্ধকরণ, এন্টিবডি। [MAT: 11-12]",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_163",
+      "type": "single",
+      "question": "পেন্টাভ্যালেন্ট ভ্যাকসিন নিচের কোন রোগের বিরুদ্ধে কাজ করে না?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হেপাটাইটিস-বি",
+        "b": "হুপিংকাশি",
+        "c": "হাম",
+        "d": "ধনুষ্টংকার"
+      },
+      "answer": "c",
+      "explanation": "পেন্টাভ্যালেন্ট ভ্যাকসিন ডিপথেরিয়া, হুপিংকাশি, ধনুষ্টংকার, হেপাটাইটিস-বি ও হিমোফিলাস ইনফ্লুয়েঞ্জা-B এর বিরুদ্ধে কাজ করে; হামের বিরুদ্ধে নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৬৩",
+        "raw_fact": "পেন্টাভ্যালেন্ট ভ্যাকসিন যেসব রোগের বিরুদ্ধে কাজ করে → ডিপথেরিয়া, হুপিংকাশি, ধনুষ্টংকার, হেপাটাইটিস-বি, হিমোফিলাস ইনফ্লুয়েঞ্জা-B.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_164",
+      "type": "single",
+      "question": "পোলিও রোগের কারণ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Adenovirus (DNA virus)",
+        "b": "Rotavirus (RNA virus)",
+        "c": "Herpesvirus (DNA virus)",
+        "d": "Enterovirus (RNA virus)"
+      },
+      "answer": "d",
+      "explanation": "পোলিও রোগের কারণ Enterovirus (RNA virus)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৬৪",
+        "raw_fact": "পোলিও রোগের কারণ → Enterovirus (RNA virus).",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_165",
+      "type": "single",
+      "question": "পোলিও টিকা দেয়া হয় কোন বয়সী শিশুদের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "এক বছরের নিচের",
+        "b": "দুই বছরের নিচের",
+        "c": "পাঁচ বছরের নিচের",
+        "d": "দশ বছরের নিচের"
+      },
+      "answer": "c",
+      "explanation": "পোলিও টিকা পাঁচ বছরের নিচের শিশুদের দেয়া হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৬৫",
+        "raw_fact": "পোলিও টিকা দেয়া হয় → পাঁচ বছরের নিচের শিশুদের।",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_166",
+      "type": "single",
+      "question": "যক্ষ্মা রোগ সৃষ্টিকারী ব্যাকটেরিয়া কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Salmonella typhi",
+        "b": "Staphylococcus aureus",
+        "c": "Mycobacterium leprae",
+        "d": "Mycobacterium tuberculosis"
+      },
+      "answer": "d",
+      "explanation": "যক্ষ্মা রোগ সৃষ্টিকারী ব্যাকটেরিয়া Mycobacterium tuberculosis।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৬৬",
+        "raw_fact": "যক্ষ্মা রোগ সৃষ্টিকারী ব্যাকটেরিয়া → Mycobacterium tuberculosis.",
+        "section": "রেফারেন্স বুক (আজমল স্যার)",
+        "author": "আজমল স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_167",
+      "type": "multiple_completion",
+      "question": "ত্বকের প্রধান সংক্রমণসমূহের মধ্যে রয়েছে—",
+      "statements": [
+        "i. দাদ (Ringworm)",
+        "ii. আঁচিল (Wart)",
+        "iii. কলেরা (Cholera)"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "ত্বকের প্রধান সংক্রমণ হলো ফোঁড়া, ছোঁয়াচে ঘা, দাদ, আঁচিল, খোস-পাঁচড়া, একজিমা ও কচ্ছুরোগ; কলেরা ত্বকের সংক্রমণ নয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৬৭",
+        "raw_fact": "ত্বকের প্রধান সংক্রমণসমূহ → ফোঁড়া (Boil), ছোঁয়াচে ঘা (Impetigo), দাদ (Ringworm), আঁচিল (Wart), খোস-পাঁচড়া (Scabies), একজিমা (Eczema), কচ্ছুরোগ (Psoriasis)।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_168",
+      "type": "single",
+      "question": "ত্বকে বিদ্যমান কোন অ্যাসিড জীবাণু ধ্বংস করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "হায়ালোরনিক অ্যাসিড",
+        "b": "হাইড্রোক্লোরিক অ্যাসিড",
+        "c": "নিউক্লিক অ্যাসিড",
+        "d": "অ্যাসকরবিক অ্যাসিড"
+      },
+      "answer": "a",
+      "explanation": "ত্বকে বিদ্যমান হায়ালোরনিক অ্যাসিড জীবাণু ধ্বংস করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৬৮",
+        "raw_fact": "ত্বকে বিদ্যমান যে অ্যাসিড জীবাণু ধ্বংস করে → হায়ালোরনিক অ্যাসিড।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_169",
+      "type": "single",
+      "question": "ত্বকের এপিডার্মিসে উপস্থিত কোন পদার্থ অতিবেগুনি রশ্মি শোষণ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "কেরাটিন",
+        "b": "মেলানিন",
+        "c": "সেরুমেন",
+        "d": "ডার্মিসিডিন"
+      },
+      "answer": "b",
+      "explanation": "ত্বকের এপিডার্মিসে উপস্থিত মেলানিন অতিবেগুনি রশ্মি শোষণ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৬৯",
+        "raw_fact": "অতিবেগুনি রশ্মি শোষণ করে → ত্বকের এপিডার্মিসে উপস্থিত মেলানিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_170",
+      "type": "multiple_completion",
+      "question": "অশ্রু, মিউকাস ও লালায় উপস্থিত থাকে—",
+      "statements": [
+        "i. ডার্মিসিডিন",
+        "ii. হিস্টাটিন",
+        "iii. ফসফোলাইপেজ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "অশ্রু, মিউকাস ও লালায় লাইসোজাইম এনজাইম, ফসফোলাইপেজ ও হিস্টাটিন থাকে; ডার্মিসিডিন থাকে ঘামে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৭০",
+        "raw_fact": "অশ্রু, মিউকাস ও লালায় উপস্থিত → লাইসোজাইম এনজাইম, ফসফোলাইপেজ, হিস্টাটিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_171",
+      "type": "single",
+      "question": "ইন্টারফেরন উৎপন্ন হয় কোন কোষ থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "B-লিম্ফোসাইট",
+        "b": "নিউট্রোফিল",
+        "c": "মাস্ট কোষ",
+        "d": "T-লিম্ফোসাইট"
+      },
+      "answer": "d",
+      "explanation": "ইন্টারফেরন T-লিম্ফোসাইট হতে উৎপন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৭১",
+        "raw_fact": "ইন্টারফেরন উৎপন্ন হয় → T-লিম্ফোসাইট হতে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_172",
+      "type": "single",
+      "question": "ডেনড্রাইট কোষ কোথায় সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "থাইমাসে",
+        "b": "প্লীহায়",
+        "c": "অস্থিমজ্জায়",
+        "d": "যকৃতে"
+      },
+      "answer": "c",
+      "explanation": "ডেনড্রাইট কোষ অস্থিমজ্জায় সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৭২",
+        "raw_fact": "ডেনড্রাইট কোষ সৃষ্টি হয় → অস্থিমজ্জায়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_173",
+      "type": "single",
+      "question": "প্রফেশনাল ফ্যাগোসাইটস বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইওসিনোফিল",
+        "b": "নিউট্রোফিল",
+        "c": "বেসোফিল",
+        "d": "লিম্ফোসাইট"
+      },
+      "answer": "b",
+      "explanation": "নিউট্রোফিলকে প্রফেশনাল ফ্যাগোসাইটস বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৭৩",
+        "raw_fact": "প্রফেশনাল ফ্যাগোসাইটস বলা হয় → নিউট্রোফিলকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_174",
+      "type": "single",
+      "question": "ক্ষতস্থানে পুঁজ তৈরি করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "লোহিত কণিকা",
+        "b": "অণুচক্রিকা",
+        "c": "শ্বেতকণিকা",
+        "d": "প্লাজমা প্রোটিন"
+      },
+      "answer": "c",
+      "explanation": "শ্বেতকণিকা ক্ষতস্থানে পুঁজ তৈরি করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৭৪",
+        "raw_fact": "ক্ষতস্থানে পুঁজ তৈরি করে → শ্বেতকণিকা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_175",
+      "type": "single",
+      "question": "কমপ্লিমেন্ট তন্ত্রের প্রোটিনগুলো কোথায় উৎপন্ন হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্লীহায়",
+        "b": "অস্থিমজ্জায়",
+        "c": "থাইমাসে",
+        "d": "যকৃতে"
+      },
+      "answer": "d",
+      "explanation": "কমপ্লিমেন্ট তন্ত্রের প্রোটিনগুলো যকৃতে উৎপন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৭৫",
+        "raw_fact": "কমপ্লিমেন্ট তন্ত্রের প্রোটিনগুলো উৎপন্ন হয় → যকৃতে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_176",
+      "type": "single",
+      "question": "সাইটোকাইন নিঃসৃত হয় কোন কোষ থেকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "T লিম্ফোসাইট",
+        "b": "B লিম্ফোসাইট",
+        "c": "প্লাজমা কোষ",
+        "d": "অণুচক্রিকা"
+      },
+      "answer": "a",
+      "explanation": "সাইটোকাইন T লিম্ফোসাইট কোষ থেকে নিঃসৃত হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৭৬",
+        "raw_fact": "সাইটোকাইন নিঃসৃত হয় → T লিম্ফোসাইট কোষ থেকে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_177",
+      "type": "single",
+      "question": "কোন লিপিড যৌগের উদ্দীপনায় মানবদেহে জ্বর সৃষ্টি হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পাইরোজেন",
+        "b": "প্রোস্টাগ্লান্ডিন",
+        "c": "হিস্টামিন",
+        "d": "ইন্টারফেরন"
+      },
+      "answer": "b",
+      "explanation": "লিপিড যৌগ প্রোস্টাগ্লান্ডিনের উদ্দীপনায় মানবদেহে জ্বর সৃষ্টি হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৭৭",
+        "raw_fact": "যে লিপিড যৌগের উদ্দীপনায় মানবদেহে জ্বর সৃষ্টি হয় → প্রোস্টাগ্লান্ডিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_178",
+      "type": "single",
+      "question": "T লিম্ফোসাইটের কাজ কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "অ্যান্টিবডি ক্ষরণ",
+        "b": "হিস্টামিন ক্ষরণ",
+        "c": "লাইসোজাইম ক্ষরণ",
+        "d": "সাইটোকাইন নিঃসরণ"
+      },
+      "answer": "d",
+      "explanation": "T লিম্ফোসাইটের কাজ সাইটোকাইন নিঃসরণ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৭৮",
+        "raw_fact": "T লিম্ফোসাইটের কাজ → সাইটোকাইন নিঃসরণ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_179",
+      "type": "single",
+      "question": "MHC-কে অপর কী নামে ডাকা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "APC",
+        "b": "HBsAg",
+        "c": "HLA",
+        "d": "EPI"
+      },
+      "answer": "c",
+      "explanation": "MHC-কে HLA বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৭৯",
+        "raw_fact": "MHC বলে → HLA কে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_180",
+      "type": "multiple_completion",
+      "question": "এক্সোজেনাস অ্যান্টিজেনের উদাহরণ—",
+      "statements": [
+        "i. ধূলিকণা",
+        "ii. খাদ্যকণা",
+        "iii. পরাগরেণু"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "d",
+      "explanation": "ব্যাকটেরিয়া, ভাইরাস, ছত্রাক, প্রোটোজোয়া, কৃমি, ধূলিকণা, খাদ্যকণা, পরাগরেণু ইত্যাদি এক্সোজেনাস অ্যান্টিজেন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৮০",
+        "raw_fact": "এক্সোজেনাস অ্যান্টিজেন → ব্যাকটেরিয়া, ভাইরাস, ছত্রাক, প্রোটোজোয়া, কৃমি, ধূলিকণা, খাদ্যকণা, পরাগরেণু ইত্যাদি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_181",
+      "type": "single",
+      "question": "যেসব অ্যান্টিজেন T-কোষের নন-স্পেসিফিক সক্রিয়করণ ঘটিয়ে বিপুল পরিমাণ সাইটোকাইন নিঃসরণ ঘটায় তাদের কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "সুপার অ্যান্টিজেন",
+        "b": "হ্যাপ্টেন",
+        "c": "ইমিউনোজেন",
+        "d": "এপিটোপ"
+      },
+      "answer": "a",
+      "explanation": "T-কোষের নন-স্পেসিফিক সক্রিয়করণ ঘটিয়ে বিপুল সাইটোকাইন নিঃসরণকারী অ্যান্টিজেনকে সুপার অ্যান্টিজেন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৮১",
+        "raw_fact": "যেসব অ্যান্টিজেন T-কোষের নন-স্পেসিফিক ধরনের সক্রিয়করণ করে বিপুল পরিমাণ সাইটোকাইন নিঃসরণ ঘটায় তাদেরকে বলে → সুপার অ্যান্টিজেন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_182",
+      "type": "single",
+      "question": "দেহের প্রধান সৈনিক হিসেবে কাজ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইন্টারফেরন",
+        "b": "অ্যান্টিবডি",
+        "c": "কমপ্লিমেন্ট",
+        "d": "লাইসোজাইম"
+      },
+      "answer": "b",
+      "explanation": "অ্যান্টিবডি দেহের প্রধান সৈনিক হিসেবে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৮২",
+        "raw_fact": "দেহের প্রধান সৈনিক হিসেবে কাজ করে → অ্যান্টিবডি।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_183",
+      "type": "single",
+      "question": "Colostrum-এ প্রচুর পরিমাণে থাকে কোন অ্যান্টিবডি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "IgM",
+        "b": "IgE",
+        "c": "IgD",
+        "d": "IgA"
+      },
+      "answer": "d",
+      "explanation": "Colostrum বা শালদুধে প্রচুর পরিমাণে IgA থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৮৩",
+        "raw_fact": "Colostrum এ প্রচুর পরিমাণে থাকে → IgA.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_184",
+      "type": "multiple_completion",
+      "question": "IgA পাওয়া যায়—",
+      "statements": [
+        "i. অশ্রুতে",
+        "ii. মাস্টকোষে",
+        "iii. লালায়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "IgA পাওয়া যায় অশ্রু, লালা ও লসিকায়; মাস্টকোষে থাকে IgE।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৮৪",
+        "raw_fact": "IgA পাওয়া যায় → অশ্রুতে, লালায়, লসিকায়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_185",
+      "type": "single",
+      "question": "পরজীবী কীটের বিরুদ্ধে প্রতিরোধ গড়ে তোলে কোন অ্যান্টিবডি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "IgA",
+        "b": "IgM",
+        "c": "IgE",
+        "d": "IgD"
+      },
+      "answer": "c",
+      "explanation": "IgE পরজীবী কীটের বিরুদ্ধে প্রতিরোধ গড়ে তোলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৮৫",
+        "raw_fact": "পরজীবী কীটের বিরুদ্ধে প্রতিরোধ গড়ে তোলে → IgE.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_186",
+      "type": "single",
+      "question": "নিচের কোনটি অটোইমিউন রোগ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "আর্থ্রাইটিস",
+        "b": "যক্ষ্মা",
+        "c": "পোলিও",
+        "d": "হাম"
+      },
+      "answer": "a",
+      "explanation": "আর্থ্রাইটিস এবং ডায়াবেটিসের কিছু ধরন অটোইমিউন রোগ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৮৬",
+        "raw_fact": "অটোইমিউন রোগ → আর্থ্রাইটিস এবং ডায়াবেটিস-এর কিছু ধরন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_187",
+      "type": "single",
+      "question": "যে অ্যান্টিবডি কোনো অ্যান্টিজেনকে ফ্যাগোসাইটোসিসের জন্য সংবেদনশীল করে তাকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "পারফোরিন",
+        "b": "ইন্টারফেরন",
+        "c": "পাইরোজেন",
+        "d": "অপসোনিন"
+      },
+      "answer": "d",
+      "explanation": "যে অ্যান্টিবডি অ্যান্টিজেনকে ফ্যাগোসাইটোসিসের জন্য সংবেদনশীল করে তাকে অপসোনিন বলে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৮৭",
+        "raw_fact": "যে অ্যান্টিবডি দ্বারা কোন অ্যান্টিজেনকে ফ্যাগোসাইটোসিসের জন্য সংবেদনশীল করা হয় তাকে বলে → অপসোনিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_188",
+      "type": "multiple_completion",
+      "question": "অ্যান্টিজেন-অ্যান্টিবডি বিক্রিয়াজনিত সমস্যা হলো—",
+      "statements": [
+        "i. Polio",
+        "ii. AIDS",
+        "iii. Allergy"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "c",
+      "explanation": "অ্যান্টিজেন-অ্যান্টিবডি বিক্রিয়াজনিত সমস্যা হলো Allergy, AIDS ও Autoimmune disease।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৮৮",
+        "raw_fact": "অ্যান্টিজেন অ্যান্টিবডি বিক্রিয়াজনিত সমস্যা → Allergy, AIDS, Autoimmune disease.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_189",
+      "type": "single",
+      "question": "উৎপাদনের ধরনের ভিত্তিতে ভ্যাক্সিন কত প্রকার?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "তিন প্রকার",
+        "b": "চার প্রকার",
+        "c": "পাঁচ প্রকার",
+        "d": "ছয় প্রকার"
+      },
+      "answer": "c",
+      "explanation": "উৎপাদনের ধরনের ভিত্তিতে ভ্যাক্সিন পাঁচ প্রকার।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৮৯",
+        "raw_fact": "উৎপাদনের ধরনের উপর ভিত্তি করে ভ্যাক্সিন → পাঁচ প্রকার।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_190",
+      "type": "single",
+      "question": "জন্মের এক মাসের মধ্যে কোন টিকা সুপারিশ করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "OPV",
+        "b": "BCG",
+        "c": "MMR",
+        "d": "TT"
+      },
+      "answer": "b",
+      "explanation": "জন্মের এক মাসের মধ্যে BCG টিকা সুপারিশকৃত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৯০",
+        "raw_fact": "জন্মের এক মাসের মধ্যে সুপারিশকৃত টিকা → BCG.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_191",
+      "type": "single",
+      "question": "10-16 বছর বয়সে কোন টিকা সুপারিশ করা হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "TT Vaccine",
+        "b": "BCG Vaccine",
+        "c": "OPV Vaccine",
+        "d": "PCV Vaccine"
+      },
+      "answer": "a",
+      "explanation": "10-16 বছর বয়সে TT Vaccine সুপারিশকৃত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৯১",
+        "raw_fact": "10-16 বছরে সুপারিশকৃত টিকা → TT Vaccine.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_192",
+      "type": "single",
+      "question": "OPV-এর Booster dose কত বয়সে দেয়া হয়?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৯ মাস বয়সে",
+        "b": "১২ মাস বয়সে",
+        "c": "১৫ মাস বয়সে",
+        "d": "১৮ মাস বয়সে"
+      },
+      "answer": "d",
+      "explanation": "OPV-এর Booster dose ১৮ মাস বয়সে দেয়া হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৯২",
+        "raw_fact": "OPV এর Booster dose দেয়া হয় → ১৮ মাস বয়সে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (আলীম স্যার)",
+        "author": "আলীম স্যার",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_193",
+      "type": "multiple_completion",
+      "question": "প্রাথমিক লিম্ফয়েড অঙ্গ হলো—",
+      "statements": [
+        "i. থাইমাস গ্রন্থি",
+        "ii. অস্থিমজ্জা",
+        "iii. প্লীহা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "প্রাথমিক লিম্ফয়েড অঙ্গ হলো থাইমাস গ্রন্থি, অস্থিমজ্জা, লসিকা ও লসিকানালি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৯৩",
+        "raw_fact": "প্রাথমিক লিম্ফয়েড অঙ্গ → থাইমাস গ্রন্থি, অস্থিমজ্জা, লসিকা, লসিকানালি/লসিকাবাহী।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_194",
+      "type": "single",
+      "question": "মানুষের কোন অঙ্গটি আত্মরোগজীবাণু নাশক অঙ্গ হিসেবে কাজ করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ত্বক",
+        "b": "যকৃত",
+        "c": "প্লীহা",
+        "d": "পাকস্থলি"
+      },
+      "answer": "a",
+      "explanation": "ত্বক আত্মরোগজীবাণু নাশক অঙ্গ হিসেবে কাজ করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৯৪",
+        "raw_fact": "মানুষের যে অঙ্গটি আত্মরোগজীবাণু নাশক অঙ্গ হিসেবে কাজ করে → ত্বক।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_195",
+      "type": "single",
+      "question": "স্বেদ ও ঘাম গ্রন্থির ক্ষরণে কোন পদার্থ থাকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "স্পার্মিন",
+        "b": "ডার্মিসিডিন",
+        "c": "ল্যাক্টোপারঅক্সিডেজ",
+        "d": "হিস্টাটিন"
+      },
+      "answer": "b",
+      "explanation": "স্বেদ ও ঘাম গ্রন্থির ক্ষরণে ডার্মিসিডিন থাকে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৯৫",
+        "raw_fact": "স্বেদ ও ঘাম গ্রন্থির ক্ষরণে থাকে → ডার্মিসিডিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_196",
+      "type": "single",
+      "question": "মানবদেহের দ্বিতীয় প্রতিরক্ষা স্তর কী দ্বারা নিয়ন্ত্রিত?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রক্ত দ্বারা",
+        "b": "ত্বক দ্বারা",
+        "c": "মিউকাস পর্দা দ্বারা",
+        "d": "স্নায়ুতন্ত্র দ্বারা"
+      },
+      "answer": "a",
+      "explanation": "মানবদেহের দ্বিতীয় প্রতিরক্ষা স্তর রক্ত দ্বারা নিয়ন্ত্রিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৯৬",
+        "raw_fact": "মানবদেহের দ্বিতীয় প্রতিরক্ষা স্তর নিয়ন্ত্রিত → রক্ত দ্বারা।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_197",
+      "type": "multiple_completion",
+      "question": "জীবাণু ভক্ষণ করে দেহের প্রতিরক্ষায় অংশ নেয়—",
+      "statements": [
+        "i. নিউট্রোফিল",
+        "ii. মনোসাইট",
+        "iii. লোহিত কণিকা"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "নিউট্রোফিল, ম্যাক্রোফেজ ও মনোসাইট জীবাণু ভক্ষণ করে প্রতিরক্ষায় অংশ নেয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৯৭",
+        "raw_fact": "জীবাণু ভক্ষণ করে দেহের প্রতিরক্ষায় অংশ নেয় → নিউট্রোফিল, ম্যাক্রোফেজ, মনোসাইট।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_198",
+      "type": "single",
+      "question": "ম্যাক্রোফেজ কোথায় অবস্থান করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "রক্তপ্রবাহে",
+        "b": "কলায়",
+        "c": "লালায়",
+        "d": "অশ্রুতে"
+      },
+      "answer": "b",
+      "explanation": "ম্যাক্রোফেজ কলায় অবস্থান করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৯৮",
+        "raw_fact": "ম্যাক্রোফেজের অবস্থান করে → কলায়।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_199",
+      "type": "single",
+      "question": "পাইরোজেন কোন জাতীয় পদার্থ?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "প্রোটিন জাতীয় পদার্থ",
+        "b": "লিপিড জাতীয় পদার্থ",
+        "c": "কার্বোহাইড্রেট জাতীয় পদার্থ",
+        "d": "নিউক্লিক এসিড জাতীয় পদার্থ"
+      },
+      "answer": "a",
+      "explanation": "পাইরোজেন প্রোটিন জাতীয় পদার্থ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "১৯৯",
+        "raw_fact": "পাইরোজেন → প্রোটিন জাতীয় পদার্থ।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_200",
+      "type": "single",
+      "question": "দেহে অনুপ্রবেশিত ব্যাকটেরিয়া শনাক্ত করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ইন্টারফেরন",
+        "b": "পাইরোজেন",
+        "c": "অপসোনিন",
+        "d": "পারফোরিন"
+      },
+      "answer": "c",
+      "explanation": "অপসোনিন দেহে অনুপ্রবেশিত ব্যাকটেরিয়া শনাক্ত করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "২০০",
+        "raw_fact": "দেহে অনুপ্রবেশিত ব্যাকটেরিয়া শনাক্ত করে → অপসোনিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_201",
+      "type": "single",
+      "question": "'Maternal antibody' বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "IgG",
+        "b": "IgM",
+        "c": "IgE",
+        "d": "IgD"
+      },
+      "answer": "a",
+      "explanation": "IgG-কে 'Maternal antibody' বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "২০১",
+        "raw_fact": "'Maternal antibody' বলা হয় → IgG কে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_202",
+      "type": "single",
+      "question": "'Secretory Antibody' বলা হয় কোনটিকে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "IgM",
+        "b": "IgA",
+        "c": "IgE",
+        "d": "IgD"
+      },
+      "answer": "b",
+      "explanation": "IgA-কে 'Secretory Antibody' বলা হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "২০২",
+        "raw_fact": "'Secretory Antibody' বলা হয় → IgA কে।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_203",
+      "type": "single",
+      "question": "কালচার করার মাধ্যমে উৎপন্ন হয় কোন ভ্যাক্সিন?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "টক্সয়েড ভ্যাক্সিন",
+        "b": "উপএকক ভ্যাক্সিন",
+        "c": "কনজুগেট ভ্যাক্সিন",
+        "d": "শক্তি হ্রাস ভ্যাক্সিন"
+      },
+      "answer": "d",
+      "explanation": "শক্তি হ্রাস ভ্যাক্সিন কালচার করার মাধ্যমে উৎপন্ন হয়।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "২০৩",
+        "raw_fact": "কালচার করার মাধ্যমে উৎপন্ন হয় → শক্তি হ্রাস ভ্যাক্সিন।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_204",
+      "type": "single",
+      "question": "প্লেগের ভ্যাকসিন কোন ধরনের?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "Live attenuated vaccine",
+        "b": "Toxoid vaccine",
+        "c": "Subunit vaccine",
+        "d": "Conjugate vaccine"
+      },
+      "answer": "a",
+      "explanation": "প্লেগের ভ্যাকসিন Live attenuated vaccine হিসেবে উল্লেখিত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "২০৪",
+        "raw_fact": "প্লেগ → Live attenuated vaccine.",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_205",
+      "type": "single",
+      "question": "পীতজ্বর ভ্যাকসিন কী দিয়ে তৈরি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "নিষ্ক্রিয় ব্যাকটেরিয়া",
+        "b": "টক্সয়েড",
+        "c": "নিষ্ক্রিয় ভাইরাস",
+        "d": "উপএকক প্রোটিন"
+      },
+      "answer": "c",
+      "explanation": "পীতজ্বর ভ্যাকসিন নিষ্ক্রিয় ভাইরাস দিয়ে তৈরি।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 88,
+        "book_page": null,
+        "fact_no": "২০৫",
+        "raw_fact": "পীতজ্বর ভ্যাকসিন → নিষ্ক্রিয় ভাইরাস।",
+        "section": "এক্সট্রা রাইটার'স ইনফো (মাজেদা ম্যাডাম)",
+        "author": "মাজেদা ম্যাডাম",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_206",
+      "type": "single",
+      "question": "মিউকাস গ্রন্থি ও লালা গ্রন্থি থেকে নিঃসৃত Lysozyme এনজাইম কী ধ্বংস করে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "শুধু গ্রাম পজিটিভ ব্যাকটেরিয়া",
+        "b": "শুধু গ্রাম নেগেটিভ ব্যাকটেরিয়া",
+        "c": "গ্রাম পজিটিভ ও গ্রাম নেগেটিভ ব্যাকটেরিয়া",
+        "d": "শুধু DNA ভাইরাস"
+      },
+      "answer": "c",
+      "explanation": "মিউকাস ও লালা গ্রন্থি নিঃসৃত Lysozyme গ্রাম পজিটিভ ও গ্রাম নেগেটিভ উভয় ব্যাকটেরিয়া ধ্বংস করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 89,
+        "book_page": null,
+        "fact_no": "২০৬",
+        "raw_fact": "মিউকাস গ্রন্থি ও লালা গ্রন্থি থেকে নিঃসৃত Lysozyme এনজাইম → গ্রাম পজিটিভ ও গ্রাম নেগেটিভ ব্যাকটেরিয়া ধ্বংস করে।",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_207",
+      "type": "single",
+      "question": "দেহের মোট ইমিউনোগ্লোবিউলিনের কত শতাংশ IgG?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৪০-৪৫%",
+        "b": "৫০-৫৫%",
+        "c": "৬০-৬৫%",
+        "d": "৭০-৭৫%"
+      },
+      "answer": "d",
+      "explanation": "দেহের মোট ইমিউনোগ্লোবিউলিনের ৭০-৭৫% IgG।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 89,
+        "book_page": null,
+        "fact_no": "২০৭",
+        "raw_fact": "দেহের মোট ইমিউনোগ্লোবিউলিনের (Ig) → ৭০-৭৫% IgG.",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_208",
+      "type": "single",
+      "question": "দেহের মোট ইমিউনোগ্লোবিউলিনের কত শতাংশ IgA?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৫-৮%",
+        "b": "১০-১৫%",
+        "c": "২০-২৫%",
+        "d": "৩০-৩৫%"
+      },
+      "answer": "b",
+      "explanation": "দেহের মোট ইমিউনোগ্লোবিউলিনের ১০-১৫% IgA।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 89,
+        "book_page": null,
+        "fact_no": "২০৮",
+        "raw_fact": "দেহের মোট ইমিউনোগ্লোবিউলিনের (Ig) → ১০-১৫% IgA.",
+        "section": "আপডেট ইনফো (আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬))",
+        "author": "আজমল স্যার (ত্রয়োদশ সংস্করণ- ২০২৬)",
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_T01",
+      "type": "single",
+      "question": "মানবদেহের সর্ববৃহৎ গ্রন্থি কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "যকৃত",
+        "b": "ত্বক",
+        "c": "অগ্ন্যাশয়",
+        "d": "থাইমাস"
+      },
+      "answer": "a",
+      "explanation": "মানবদেহের সর্ববৃহৎ অঙ্গ ত্বক; কিন্তু সর্ববৃহৎ গ্রন্থি যকৃত।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 89,
+        "book_page": null,
+        "fact_no": "T-01",
+        "raw_fact": "মানবদেহের সর্ববৃহৎ অঙ্গ → ত্বক; সর্ববৃহৎ গ্রন্থি → যকৃত।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_T02",
+      "type": "single",
+      "question": "অস্থিমজ্জা, প্লীহা ও লসিকা গ্রন্থিতে অবস্থিত ম্যাক্রোফেজকে কী বলে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "ল্যাঙ্গারহ্যানস কোষ",
+        "b": "জালক কোষ (Raticulum)",
+        "c": "হিস্টিওসাইট",
+        "d": "মাইক্রোগ্লিয়াল কোষ"
+      },
+      "answer": "b",
+      "explanation": "ত্বক ও মিউকাস পর্দার ম্যাক্রোফেজ ল্যাঙ্গারহ্যানস/ডেনড্রাইটিক কোষ; অস্থিমজ্জা, প্লীহা ও লসিকা গ্রন্থির ম্যাক্রোফেজ জালক কোষ (Raticulum)।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 89,
+        "book_page": null,
+        "fact_no": "T-02",
+        "raw_fact": "ত্বক ও মিউকাস পর্দায় উপস্থিত ম্যাক্রোফেজ → ল্যাঙ্গারহ্যানস কোষ/ডেনড্রাইটিক কোষ; অস্থিমজ্জা, প্লীহা ও লসিকা গ্রন্থিতে ম্যাক্রোফেজ → জালক কোষ (Raticulum).",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_T03",
+      "type": "single",
+      "question": "দেহে হিস্টামিন ক্ষরণ করে কোনটি?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "IgE",
+        "b": "নিউট্রোফিল",
+        "c": "মাস্ট কোষ",
+        "d": "প্লাজমা কোষ"
+      },
+      "answer": "c",
+      "explanation": "মাস্ট কোষ হিস্টামিন ক্ষরণ করে ও অ্যালার্জি সৃষ্টির জন্য দায়ী; তবে হিস্টামিন ক্ষরণকে উদ্দীপ্ত করে IgE।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 89,
+        "book_page": null,
+        "fact_no": "T-03",
+        "raw_fact": "অ্যালার্জিক সাড়াদানে ভূমিকা রাখে IgE, দেহে এলার্জি সৃষ্টির জন্য দায়ী মাস্ট কোষ। মাস্টকোষ হিস্টামিন ক্ষরণ করে, তবে হিস্টামিন ক্ষরণকে উদ্দীপ্ত করে IgE।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_T04",
+      "type": "multiple_completion",
+      "question": "পোলিও ভ্যাক্সিন সম্পর্কে—",
+      "statements": [
+        "i. OPV একটি শক্তি হ্রাস (Live attenuated) ভ্যাক্সিন",
+        "ii. IPV একটি মৃত বা নিষ্ক্রিয় ভ্যাক্সিন",
+        "iii. IPV মুখে খাওয়ানো হয়"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "a",
+      "explanation": "মুখে খাওয়ার পোলিও ভ্যাক্সিন (OPV) শক্তি হ্রাস ভ্যাক্সিন; ইঞ্জেকশনে দেওয়া পোলিও ভ্যাক্সিন (IPV) মৃত বা নিষ্ক্রিয় ভ্যাক্সিন।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 89,
+        "book_page": null,
+        "fact_no": "T-04",
+        "raw_fact": "মুখে খাওয়ার পোলিও ভ্যাক্সিন (OPV) হচ্ছে জীবস্মৃত জীবন্ত বা শক্তি হ্রাস ভ্যাক্সিন (Live Attenuated vaccine) অন্যদিকে সাধারণ ইঞ্জেকশন এ নেওয়া পোলিও ভ্যাক্সিন (IPV) হচ্ছে মৃত বা নিষ্ক্রিয় ভ্যাক্সিন।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_T05",
+      "type": "multiple_completion",
+      "question": "প্যারাটোপ ও এপিটোপ সম্পর্কে—",
+      "statements": [
+        "i. প্যারাটোপ অ্যান্টিবডির অংশ",
+        "ii. এপিটোপ অ্যান্টিবডির অংশ",
+        "iii. এপিটোপ অ্যান্টিজেনের অংশ"
+      ],
+      "question_footer": "নিচের কোনটি সঠিক?",
+      "options": {
+        "a": "i ও ii",
+        "b": "i ও iii",
+        "c": "ii ও iii",
+        "d": "i, ii ও iii"
+      },
+      "answer": "b",
+      "explanation": "প্যারাটোপ অ্যান্টিবডির অংশ; আর এপিটোপ অ্যান্টিজেনের অংশ।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 89,
+        "book_page": null,
+        "fact_no": "T-05",
+        "raw_fact": "প্যারাটপ অ্যান্টিবডির অংশ; আর এপিটোপ অ্যান্টিজেন এর অংশ।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    },
+    {
+      "id": "biology_zoology_ch10_T06",
+      "type": "single",
+      "question": "একটি ম্যাক্রোফেজ একসাথে প্রায় কতটি ব্যাকটেরিয়া গ্রাস করতে পারে?",
+      "statements": [],
+      "question_footer": null,
+      "options": {
+        "a": "৩-২০টির মতো",
+        "b": "৫০-টির মতো",
+        "c": "১০০-টির মতো",
+        "d": "২০০-টির মতো"
+      },
+      "answer": "c",
+      "explanation": "১টি ম্যাক্রোফেজ একসাথে ১০০টির মতো ব্যাকটেরিয়া গ্রাস করতে পারে; অন্যদিকে ১টি নিউট্রোফিল ৩-২০টির মতো গ্রাস করে।",
+      "exam_tags": [],
+      "source": {
+        "pdf": "Medi- Biology .pdf",
+        "page": 89,
+        "book_page": null,
+        "fact_no": "T-06",
+        "raw_fact": "১ টি ম্যাক্রোফেজ একসাথে ১০০-টির মতো ব্যাকটেরিয়া গ্রাস করতে পারে। অন্যদিকে, ১টি নিউট্রোফিল একসাথে ৩-২০ টির মতো ব্যাকটেরিয়া গ্রাস করতে পারে।",
+        "section": "ইনফরমেশন টুইস্ট",
+        "author": null,
+        "correction": null
+      }
+    }
+  ]
+}
